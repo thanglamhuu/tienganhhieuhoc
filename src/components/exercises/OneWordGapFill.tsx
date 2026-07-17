@@ -196,16 +196,13 @@ export default function OneWordGapFill({
   };
 
   return (
-    <div className="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden transition-all duration-300">
+    <div className="bg-white  shadow-sm overflow-hidden transition-all duration-300">
       {/* Header */}
-      <div className="px-6 py-4 bg-slate-50 border-b border-slate-150 flex justify-between items-center">
+      <div className="px-1 py-1  border-b border-slate-150 flex justify-between items-center">
         <div>
-          <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-wider">
+          <span className="text-xs font-bold text-indigo-600 px-1 py-1 rounded-full uppercase tracking-wider">
             Cloze Test - Write one word in each gap
           </span>
-          <h3 className="text-lg font-bold text-slate-800 mt-2">
-            {quiz.title || "Holiday Blues"}
-          </h3>
           <p className="text-xs text-slate-500 mt-1 italic">
             {quiz.instruction || "Điền MỘT TỪ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."}
           </p>
@@ -229,8 +226,8 @@ export default function OneWordGapFill({
       </div>
 
       {/* Main Paragraph Display Panel */}
-      <div className="p-6 space-y-6">
-        <div className="bg-slate-50/50 rounded-2xl p-6 md:p-8 border border-slate-200/60 leading-loose text-slate-800 text-base md:text-[17px] font-normal select-text">
+      <div className="p-1 space-y-1">
+        <div className=" rounded-2xl p-1 md:p-1 border border-slate-200/60 leading-loose text-slate-800 text-base md:text-[17px] font-normal select-text">
           {quiz.paragraphSegments?.map((seg, idx) => {
             if (seg.type === "text") {
               return (
@@ -276,7 +273,7 @@ export default function OneWordGapFill({
             return (
               <span key={idx} className="inline-block mx-1 relative align-baseline select-none">
                 {/* Micro gap number above input */}
-                <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 text-[10px] font-extrabold text-slate-400 font-mono">
+                <span className="absolute top-1.5 left-3 -translate-x-1/2 text-[10px] font-extrabold text-slate-400 font-mono">
                   ({gapNum})
                 </span>
                 <input
@@ -291,7 +288,7 @@ export default function OneWordGapFill({
                 />
                 {/* Floating check/x indicators after submit */}
                 {isSubmitted && (
-                  <span className="absolute -top-4 -right-1 bg-white rounded-full p-0.5 border shadow-sm flex items-center justify-center z-10">
+                  <span className="absolute top-2 right-1 bg-white rounded-full p-0.5 border shadow-sm flex items-center justify-center z-10">
                     {isGapCorrect ? (
                       <Check size={10} className="text-emerald-600 stroke-[3]" />
                     ) : (
@@ -337,7 +334,7 @@ export default function OneWordGapFill({
                 return (
                   <div
                     key={gap.id}
-                    className={`p-3 border rounded-xl space-y-1.5 text-xs ${
+                    className={`p-3 border  rounded-xl space-y-1.5 text-xs ${
                       isCorrect
                         ? "bg-emerald-50/60 border-emerald-100 text-emerald-800"
                         : "bg-rose-50/50 border-rose-100 text-rose-800"
@@ -350,21 +347,18 @@ export default function OneWordGapFill({
                         ) : (
                           <X size={14} className="text-rose-600" />
                         )}
-                        <span>Chỗ trống ({idx + 1}):</span>
+                        <span className="text-[14px]">Từ ({idx + 1}): {correctAnswerDisplay}</span>
                       </div>
-                      <span className="bg-white px-2 py-0.5 rounded border font-mono text-[10px]">
-                        {correctAnswerDisplay}
-                      </span>
+                      {!isCorrect && (
+                        <span className="bg-white px-2 py-0.5 rounded border font-mono text-[10px] text-rose-700">
+                          {userVal ? (<span className="font-mono italic font-bold">Bạn nhập: ${userVal}</span>):"(chưa điền)"}
+                        </span>
+                      )}
                     </div>
 
-                    {!isCorrect && (
-                      <p className="text-[10px] text-rose-700">
-                        Bạn nhập: <span className="font-mono italic font-bold">"{userVal || "(bỏ trống)"}"</span>
-                      </p>
-                    )}
 
                     {gap.explanation && (
-                      <p className="text-[10px] text-slate-500 italic leading-relaxed pt-1 border-t border-slate-100">
+                      <p className="text-[12px] text-slate-900 italic leading-relaxed pt-1 border-t border-slate-100">
                         Giải thích: {gap.explanation}
                       </p>
                     )}
@@ -377,7 +371,7 @@ export default function OneWordGapFill({
       </div>
 
       {/* Control Action Footer */}
-      <div className="px-6 py-4 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
+      <div className="px-6 pt-2 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (
             <p className="text-sm font-semibold text-slate-700">
@@ -397,7 +391,7 @@ export default function OneWordGapFill({
                 className="flex items-center justify-center gap-1.5 border border-slate-200 hover:border-slate-300 bg-white text-slate-700 px-4 py-2 rounded-xl transition font-bold text-xs cursor-pointer active:scale-95"
               >
                 {showAnswers ? <EyeOff size={14} /> : <Eye size={14} />}
-                {showAnswers ? "Ẩn đáp án" : "Hiện đáp án"}
+                {showAnswers ? "Ẩn đáp án" : "Hiện đáp án & giải thích"}
               </button>
               <button
                 onClick={handleReset}
