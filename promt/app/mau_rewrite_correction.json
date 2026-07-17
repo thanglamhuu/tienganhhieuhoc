@@ -1,0 +1,27 @@
+{
+  "title": "Bài tập viết lại câu đúng (Rewrite Correctly)",
+  "type": "rewrite_correction",
+  "instruction": "Rewrite correctly. Change the words or phrases in bold.",
+  "questions": [
+    {
+      "id": "rc1",
+      "originalSentence": "My dad is often getting up late on Saturday mornings.",
+      "boldPhrase": "is often getting up",
+      "acceptedAnswers": [
+        "My dad often gets up late on Saturday mornings",
+        "My dad often gets up late on Saturday mornings."
+      ],
+      "explanation": "Saturday mornings chỉ thói quen lặp đi lặp lại vào sáng thứ Bảy, cần dùng hiện tại đơn (often gets up)."
+    },
+    {
+      "id": "rc2",
+      "originalSentence": "Are you speaking any other languages apart from English?",
+      "boldPhrase": "Are you speaking",
+      "acceptedAnswers": [
+        "Do you speak any other languages apart from English",
+        "Do you speak any other languages apart from English?"
+      ],
+      "explanation": "Câu hỏi về khả năng ngôn ngữ lâu dài, thường trực, cần dùng hiện tại đơn (Do you speak)."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Bài tập Lựa chọn từ/cụm từ đúng",
+  "type": "inline_choice",
+  "instruction": "Circle the correct word or phrase.",
+  "questions": [
+    {
+      "id": "q1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Elizabeth "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "q1_g1",
+          "options": [
+            {
+              "id": "q1_g1_o1",
+              "text": "usually goes",
+              "isCorrect": true
+            },
+            {
+              "id": "q1_g1_o2",
+              "text": "is usually going",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " to bed at around eleven o’clock."
+        }
+      ],
+      "explanation": "usually + hiện tại đơn chỉ hành động lặp đi lặp lại như một thói quen."
+    },
+    {
+      "id": "q2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I don’t go / I’m not going out much during the week but "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "q2_g1",
+          "options": [
+            {
+              "id": "q2_g1_o1",
+              "text": "I always try",
+              "isCorrect": true
+            },
+            {
+              "id": "q2_g1_o2",
+              "text": "I’m always trying",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " to go out somewhere on Saturday night."
+        }
+      ],
+      "explanation": "always try diễn tả một nỗ lực đều đặn, thói quen tốt."
+    }
+  ]
+}

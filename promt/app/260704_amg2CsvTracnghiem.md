@@ -1,0 +1,1 @@
+ghi nhớ kỹ yêu cầu để mỗi khi tôi gửi ảnh, hãy chuyển đổi thành các câu hỏi trắc nghiệm trình bày dưới dạng bảng gồm các cột question,	correct,	choiceA,	choiceB,	choiceC,	choiceD,	explanation, trong đó correct với explanation  bạn phải đóng vai giáo viên có kinh nghiệm lâu năm trong thi ielt hoặc cambridge để làm bổ sung vào file

@@ -1,0 +1,64 @@
+mô tả chức năng màn hình học từ vựng và cách tích hợp tính năng Lặp lại ngắt quãng (Spaced Repetition) cho phần mềm của bạn:
+THêm màn hình học từ vựng, cho chọn bộ từ vựng, tài khoản là teacher thì có thể thêm sửa bộ từ vựng (các trường tiêu đề, mô tả, url thumbnail).
+Khi chọn một bộ từ vựng thì sẽ có các bài học, tài khoản là teacher thì có thể thêm sửa bài học (các trường tiêu đề, mô tả, url thumbnail).
+Một bài học có section từ mới, gồm các cột:
+từ tiếng anh
+nút bấm giải thích, bấm vào thì bật modal pop up phần giải thích nội dung hỗ trợ xuống dòng, bôi đậm: các nghĩa tiếng việt, các Collocations, độ khó
+phiên âm ipa , nút phát âm bấm vào để nghe phát âm AudioButton (kiểm tra lại là đọc bằng ngôn ngữ tiếng Anh)
+nghĩa tiếng việt
+hiện ảnh thumnail nếu có
+ví dụ
+độ khó (A1,A2,B1,B2,C1,C2)
+Là teacher cũng có thể thêm từ vựng mới được, với trường ipa được tự tạo ra dựa trên từ tiếng anh.
+Phần từ mới có nút bấm xem ở chế độ flashcard, Mô tả: lần lượt học các từ vựng (thứ tự được tráo ngẫu nhiên các từ trong danh sách) Mỗi từ vựng được thể hiện dưới dạng một thẻ thông minh gồm hai mặt.
+Tiện ích:
+Mặt trước: Từ vựng + Phiên âm + Nút bấm nghe âm thanh (giọng AI tự nhiên).
+Mặt sau: Nghĩa tiếng Việt + ảnh thumnail nếu có + câu ví dụ + nội dung giải thích.
+Nút ghim (pin) -> bấm vào sẽ lưu vào kho Lưu trữ (từ cần ôn luyện nhiều lần cho đến khi bỏ ghim)
+Một bài học cũng có thể có nhiều dạng section thi trắc nghiệm.
+Teacher có thể tự tạo section trắc nghiệm, đặt tiêu đề section và thêm thủ công từng câu hỏi.
+Ngoài ra có các nút bấm thêm section tự động cho Teacher để tạo section trắc nghiệm:
+Trắc nghiệm Anh - Việt: tạo tự động đề trắc nghiệm câu hỏi tiếng anh, các đáp án là nghĩa việt, xáo trộn thứ tự từ
+Trắc nghiệm Việt - Anh: tạo tự động đề trắc nghiệm câu hỏi nghĩa việt, các đáp án là từ tiếng Anh, xáo trộn thứ tự từ
+Import file csv: câu hỏi, đáp án đúng, lựa chọn A, lựa chọn B, lựa chọn C
+mỗi section có nút collapse, nút expan. có nút lên đầu trang
+Khi làm trắc nghiệm sai sẽ lưu câu trắc nghiệm sai vào kho Câu sai (bài học, câu hỏi, đáp án đúng, các lựa chọn)
+Khi người học mở bài học và bấm vào nút Xem flashcard hoặc nút đánh giá, sẽ ghi nhận thời gian học từ đó lần đầu tiên và mức độ khó
+Giao diện và Trải nghiệm (UI/UX)
+Mô tả: Giao diện cần tươi sáng, sử dụng các gam màu năng động (xanh lá, xanh dương hoặc cam). Tránh thiết kế quá nhiều chữ hay bảng biểu phức tạp.
+Tiện ích:
+Dashboard tối giản: Chỉ hiển thị 3 mục chính: "Học từ mới", "Ôn tập" (Dựa trên thuật toán lặp lại) và "Tiến độ".
+Chế độ tối (Dark Mode): Để bảo vệ mắt khi các em học bài vào buổi tối.
+Thêm màn hình luyện tập:
+Nút bấm luyện tập các câu đã làm sai gần đây: lần lượt hiện ngẫu nhiên các câu trắc nghiệm đã từng làm sai, câu nào làm đúng 2 lần thì loại khỏi kho câu sai, mỗi lần làm sai lại bị trừ 1 lần làm đúng (ví dụ: đang chưa trả lời đúng lần nào mà trả lời sai thì phải trả lời thành 3 lần đúng). Làm đúng hiện chúc mừng trong 2 giây rồi chuyển sang câu hỏi tiếp theo. Làm sai hiển thị lựa chọn sai màu đỏ, lựa chọn đúng màu xanh, có nút bấm tiếp tục để chuyển sang câu sau.
+nút bấm Trắc nghiệm Lưu trữ Anh - Việt: luyện tập từ trong kho Lưu trữ, lần lượt hiện ngẫu nhiên các câu trắc nghiệm câu hỏi là từ tiếng anh, lựa chọn là từ tiếng việt của các từ trong kho. Mỗi khi làm đúng, hiện màn hình chúc mừng 3s và có nút bỏ ghim, có nút tiếp tục. Làm sai hiển thị lựa chọn sai màu đỏ, lựa chọn đúng màu xanh, có nút bấm tiếp tục để chuyển sang câu sau.
+nút bấm Trắc nghiệm Lưu trữ Việt - Anh: luyện tập từ trong kho Lưu trữ, lần lượt hiện ngẫu nhiên các câu trắc nghiệm câu hỏi là từ nghĩa việt, lựa chọn là từ tiếng anh của các từ trong kho lưu trữ. Mỗi khi làm đúng, hiện màn hình chúc mừng 3s và có nút bỏ ghim, có nút tiếp tục. Làm sai hiển thị lựa chọn sai màu đỏ, lựa chọn đúng màu xanh, có nút bấm tiếp tục để chuyển sang câu sau.
+Chế độ luyện tập lặp lại ngắt quãng:
+Thuật toán Lặp lại ngắt quãng (Spaced Repetition System - SRS)
+Cơ chế hoạt động: Phần mềm sẽ dựa vào lựa chọn của học sinh ở mục "Nút đánh giá" để xếp lịch ôn tập:
+độ khó C1 va C2 và B1 và B2, hoặc từ trong Kho lưu trữ, từ trong làm trắc nghiệm sai: Từ sẽ xuất hiện ngay khi vào ôn tập.
+độ khó A1, A2, C1 va C2 và B1 và B2, hoặc từ trong Kho lưu trữ, từ trong làm trắc nghiệm sai: các từ học cách đây 1 ngày và 3 ngày, 7 ngày.
+Mô tả tính năng: Tạo một mục "Nhiệm vụ hôm nay". Thuật toán sẽ tự động tính toán và đẩy những từ sắp quên vào mục này. Học sinh chỉ cần hoàn thành danh sách này là đảm bảo ghi nhớ tốt nhất.
+Game hóa (Gamification) để tăng động lực
+Thêm các yếu tố thi đua:
+Streak (Chuỗi ngày học): Hiển thị số ngày học liên tiếp để khuyến khích các em duy trì thói quen hàng ngày.
+Bảng xếp hạng (Leaderboard): Cho phép các em kết bạn và thi đua xem ai có vốn từ vựng lớn hơn hoặc chuỗi ngày học dài hơn.
+Hệ thống danh hiệu: hiện huy hiệu như theo số ngày vào học liên tục
+Day 1: 🌱 Mầm Non Chăm Học
+Day 2: 🌿 Chớm Nở Kiên Trì
+Day 3: 🍀 Ba Ngày Bền Bỉ
+Day 5: 🔥 Chiến Binh 5 Ngày
+Day 7: 💪 Một Tuần Kỷ Luật
+Day 10: ⚡ 10 Ngày Không Bỏ Cuộc
+Day 14: 🚀 Hai Tuần Bứt Phá
+Day 21: 🧠 21 Ngày Tạo Thói Quen
+Day 30: 👑 30 Ngày Huyền Thoại
+Day 60: 🏆 60 Ngày Kiên Định
+Day 90: 🔥 90 Ngày Bất Bại
+Day 120: 💎 Chiến Thần 120 Ngày
+Day 180: 🥇 Nửa Năm Phi Thường
+Day 365: 🌍 Huyền Thoại 1 Năm
+Nhập liệu thông minh và Tiện ích mở rộng
+Cho phép import từ vựng 1 bài
+Thông báo đẩy (Push Notification): Nhắc nhở nhắc khéo: "Đã đến giờ vàng để ôn tập 5 từ bạn sắp quên rồi!" thay vì dùng những câu mệnh lệnh khô khan.
+Theo dõi: Biểu đồ hiển thị số lượng từ đã "vững" (Mastered) và từ đang "học" (Learning).
