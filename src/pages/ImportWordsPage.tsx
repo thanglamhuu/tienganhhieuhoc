@@ -40,6 +40,23 @@ export default function ImportWordsPage({ user }: { user: UserProfile }) {
     Papa.parse(file, {
       header: true,
       skipEmptyLines: true,
+      transformHeader: (header) => {
+        const cleaned = header.toLowerCase().replace(/[\s_-]/g, "");
+        const headerMapping: Record<string, string> = {
+          english: "english",
+          vietnamese: "vietnamese",
+          ipa: "ipa",
+          difficulty: "difficulty",
+          partsofspeech: "partsOfSpeech",
+          partofspeech: "partsOfSpeech",
+          example: "example",
+          viexample: "viexample",
+          exampleipa: "exampleIpa",
+          explanation: "explanation",
+          thumbnail: "thumbnail",
+        };
+        return headerMapping[cleaned] || cleaned;
+      },
       complete: async (results) => {
         if (results.errors.length > 0) {
           alert("Lỗi đọc file CSV. Vui lòng kiểm tra lại định dạng.");
