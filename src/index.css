@@ -30,6 +30,9 @@
   --bg-gray-200: #e5e7eb;
   --text-p-xanh: #00D2FF;
   --text-p-tim: #6C5CE7;
+  --color-giaithich: #fbbf24;
+  --color-correct: #33dd33;
+  --color-wrong: #ff3333;
   --text-p-vang: #fbbf24;
   --text-gray-500: #6b7280;
   --text-gray-700: #374151;
@@ -80,20 +83,79 @@
   }
 }
 
-.tahh_textXanh {
-  color: var(--text-p-xanh);
+.tahhInputGap {
+  color: var(--color-giaithich) !important;
+  width: 150px; 
+  text-align: center;
+  vertical-align: middle;
+  padding: 2px 8px;
+  font-weight: bold; 
+  font-size: 14px;
+  height: 24px;
+  border: 1px solid #888888;
+  border-radius: 8px;
+  color: #ffffff;
+  transition: all;
+  animation-duration: 200;
+  display: inline-block;
 }
 
-.tahh_textXanh :hover {
+.tahhInputGap :hover {
+  border-color: var(--text-p-vang);
+}
+
+.tahhInputGap :focus{
+  border-color: indigo;
+}
+
+.tahhInputGapCorrect {
+  color: var(--color-correct) !important;
+  border-color: var(--color-correct) !important;
+}
+
+.tahhInputGapWrong {
+  color: var(--color-wrong) !important;
+  border-color: var(--color-wrong) !important;
+
+}
+
+.tahhGt {
+  color: var(--color-giaithich) !important;
+  font-style: italic;
+  font-size: 12px;
+  font-weight: lighter;
+}
+
+.tahhCorrect {
+  color: var(--color-correct) !important;
+  font-weight: bold;
+}
+
+.tahhCorrectNotSelect {
+  color: var(--color-correct) !important;
+  opacity: 0.4;
+  font-weight: bold;
+}
+
+.tahhWrong {
+  font-weight: bold;
+  color: var(--color-wrong) !important;
+}
+
+.tahhXanh {
+  color: var(--text-p-xanh) !important;
+}
+
+.tahhXanh :hover {
   color: var(--text-p-vang);
 }
 
-.tahh_textTim {
-  color: var(--text-p-tim);
+.tahhTim {
+  color: var(--text-p-tim) !important;
 }
 
 
-.tahh-button-xanh {
+.tahhBtnXanh {
   margin-top: auto;
   display: flex;
   align-items: center;
@@ -111,10 +173,10 @@
   transition: background-color 0.2s, transform 0.1s;
 }
 
-.tahh-button-xanh:hover {
+.tahhBtnXanh:hover {
   background-color: #fbbf24;
 }
-.tahh-button-tim {
+.tahhBtnTim {
   margin-top: auto;
   display: flex;
   align-items: center;
@@ -132,7 +194,7 @@
   transition: background-color 0.2s, transform 0.1s;
 }
 
-.tahh-button-tim:hover {
+.tahhBtnTim:hover {
   background-color: #fbbf24;
 }
 

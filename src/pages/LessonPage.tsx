@@ -1357,7 +1357,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
 
       <div className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm flex flex-col md:flex-row justify-between items-start md:items-center gap-4 relative overflow-hidden">
         <div className="relative z-10">
-          <h1 className="text-3xl font-bold tracking-tight tahh_textXanh mb-2">
+          <h1 className="text-3xl font-bold tracking-tight tahhXanh mb-2">
             {lesson.title}
           </h1>
           <p className="text-slate-600">{lesson.description}</p>
@@ -1432,7 +1432,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
               onClick={() => toggleSection(quiz.id)}
             >
               <div className="flex items-center gap-2">
-                <RefreshCw className="tahh_textXanh" size={24} />
+                <RefreshCw className="tahhXanh" size={24} />
                 {editingQuizTitleId === quiz.id && user?.role === "teacher" ? (
                   <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                     <input

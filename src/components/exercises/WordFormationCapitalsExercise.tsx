@@ -451,7 +451,7 @@ export default function WordFormationCapitalsExercise({
           <button
             onClick={handleSubmit}
             disabled={isSubmitted && correctCount === totalGaps}
-            className="tahh-button-xanh"
+            className="tahhBtnXanh"
           >
             {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"}
           </button>

@@ -176,7 +176,7 @@ export default function WordCard({
                 <div className="flex items-center gap-2">
                   <AudioButton
                     text={word.english}
-                    className="p-1 tahh_textXanh hover:bg-emerald-50 rounded transition-colors shrink-0"
+                    className="p-1 tahhXanh hover:bg-emerald-50 rounded transition-colors shrink-0"
                     iconSize={16}
                   />
                   <AutoIpa
@@ -239,7 +239,7 @@ export default function WordCard({
                   </span>
                   <AudioButton
                     text={word.example}
-                    className="p-1 tahh_textXanh hover:bg-emerald-50 rounded transition-colors self-end"
+                    className="p-1 tahhXanh hover:bg-emerald-50 rounded transition-colors self-end"
                     iconSize={16}
                   />
                 </div>
@@ -269,13 +269,13 @@ export default function WordCard({
 
       {/* Bottom Footer Area */}
       <div className="px-4 py-2 border-t border-slate-100 flex justify-between items-center bg-slate-50/50 mt-auto rounded-b-2xl">
-        <span className="tahh_textXanh text-[12px] font-bold select-none">
+        <span className="tahhXanh text-[12px] font-bold select-none">
           Độ khó {word.difficulty || "A1"}
         </span>
         {onViewDetail && hasDetails && (
           <button
             onClick={() => onViewDetail(word)}
-            className="flex items-center gap-1.5 tahh_textXanh hover:text-emerald-600 transition-colors font-semibold text-sm"
+            className="flex items-center gap-1.5 tahhXanh hover:text-emerald-600 transition-colors font-semibold text-sm"
             title="Xem giải thích và ví dụ"
           >
             <Info size={16} /> <span>Giải thích</span>

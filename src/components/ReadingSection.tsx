@@ -100,7 +100,7 @@ export default function ReadingSection({
         onClick={onToggle}
       >
         <div className="flex items-center gap-2">
-          <BookOpen className="tahh_textXanh" size={24} />
+          <BookOpen className="tahhXanh" size={24} />
           {isEditingTitle && user?.role === "teacher" ? (
             <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
               <input
