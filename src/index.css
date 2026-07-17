@@ -92,6 +92,50 @@
   color: var(--text-p-tim);
 }
 
+
+.tahh-button-xanh {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--text-p-xanh);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.tahh-button-xanh:hover {
+  background-color: #fbbf24;
+}
+.tahh-button-tim {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--text-p-tim);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.tahh-button-tim:hover {
+  background-color: #fbbf24;
+}
+
 .aitv_help-text {
   font-size: 0.75rem;
   color: var(--text-gray-500);
@@ -177,49 +221,6 @@
 .aitv_slider {
   width: 100%;
   accent-color: var(--blue-600);
-}
-
-.tahh-button-xanh {
-  margin-top: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background-color: var(--text-p-xanh);
-  color: white;
-  padding: 6px 16px;
-  border-radius: 0.5rem;
-  border: none;
-  font-weight: 600;
-  cursor: pointer;
-  border-radius: 10px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  transition: background-color 0.2s, transform 0.1s;
-}
-
-.tahh-button-xanh:hover {
-  background-color: #fbbf24;
-}
-.tahh-button-tim {
-  margin-top: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background-color: var(--text-p-tim);
-  color: white;
-  padding: 6px 16px;
-  border-radius: 0.5rem;
-  border: none;
-  font-weight: 600;
-  cursor: pointer;
-  border-radius: 10px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  transition: background-color 0.2s, transform 0.1s;
-}
-
-.tahh-button-tim:hover {
-  background-color: #fbbf24;
 }
 
 .aitv_preview-area {
