@@ -260,8 +260,8 @@ export default function VerbFormGapFillExercise({
                         className={`px-0.5 py-0.5 text-sm text-center rounded-lg border font-bold focus:outline-none transition-all duration-200 ${
                           isSubmitted
                             ? isCorrect
-                              ? "border-emerald-500 text-emerald-800"
-                              : " border-red-500 text-red-800"
+                              ? "border-emerald-500 tahhCorrect"
+                              : " border-red-500 tahhWrong"
                             : " border-white  focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
                         }`}
                         style={{
@@ -292,8 +292,8 @@ export default function VerbFormGapFillExercise({
 
                   {/* Feedbacks / Answers */}
                   {isSubmitted && (
-                    <div className="p-1   rounded-lg text-xs text-emerald-800 animate-fadeIn">
-                      <div className="font-bold flex items-center justify-between text-emerald-900">
+                    <div className="p-1 rounded-lg text-xs text-emerald-800 animate-fadeIn">
+                      <div className="font-bold flex items-center justify-between tahhCorrect">
                         <div className="flex items-center gap-0.5">
                           <Check size={14} /> Đáp án được chấp nhận: {getQuestionAnswers(q).join(', ')}
                         </div>
@@ -362,7 +362,7 @@ export default function VerbFormGapFillExercise({
           ) : (
             <button
               onClick={handleSubmit}
-              className="tahh-button-xanh"
+              className="tahhBtnXanh"
             >
               Nộp bài
             </button>
@@ -494,7 +494,7 @@ export default function VerbFormGapFillExercise({
                         </div>
 
                         <div className="space-y-1">
-                          <label className="text-xs font-bold text-slate-600">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng)</label>
+                          <label className="text-xs tahhCorrect">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng)</label>
                           <textarea
                             value={q.acceptedAnswers?.join("\n") || ""}
                             onChange={(e) => handleUpdateField(qIdx, "acceptedAnswers", e.target.value)}

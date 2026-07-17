@@ -200,7 +200,7 @@ export default function OneWordGapFill({
       {/* Header */}
       <div className="px-1 py-1  border-b border-slate-150 flex justify-between items-center">
         <div>
-          <span className="text-xs font-bold tahh_textXanh px-1 py-1 rounded-full uppercase tracking-wider">
+          <span className="text-xs font-bold tahhXanh px-1 py-1 rounded-full uppercase tracking-wider">
             Cloze Test - Write one word in each gap
           </span>
           <p className="text-xs text-slate-500 mt-1 italic">
@@ -260,9 +260,9 @@ export default function OneWordGapFill({
             let inputClass = "bg-white border-slate-300 hover:border-slate-400 text-slate-800 focus:border-indigo-500 focus:ring-indigo-500";
             if (isSubmitted) {
               if (isGapCorrect) {
-                inputClass = "bg-emerald-50 border-emerald-300 text-emerald-800 font-bold focus:ring-0 cursor-default";
+                inputClass = "tahhCorrect focus:ring-0 cursor-default";
               } else {
-                inputClass = "bg-rose-50 border-rose-300 text-rose-800 font-bold focus:ring-0 cursor-default";
+                inputClass = "tahhWrong focus:ring-0 cursor-default";
               }
             } else if (isGapFocused) {
               inputClass = "bg-indigo-50/30 border-indigo-500 ring-2 ring-indigo-100 text-indigo-900 font-bold shadow-sm";
@@ -336,8 +336,8 @@ export default function OneWordGapFill({
                     key={gap.id}
                     className={`p-3 border  rounded-xl space-y-1.5 text-xs ${
                       isCorrect
-                        ? "bg-emerald-50/60 border-emerald-100 text-emerald-800"
-                        : "bg-rose-50/50 border-rose-100 text-rose-800"
+                        ? "bg-emerald-50/20 border-emerald-100 tahhCorrect"
+                        : "bg-rose-50/20 border-rose-100 tahhWrong"
                     }`}
                   >
                     <div className="flex items-center justify-between font-bold">
@@ -388,14 +388,14 @@ export default function OneWordGapFill({
             <>
               <button
                 onClick={() => setShowAnswers(!showAnswers)}
-                className="flex items-center justify-center gap-1.5 tahh-button-xanh"
+                className="flex items-center justify-center gap-1.5 tahhBtnXanh"
               >
                 {showAnswers ? <EyeOff size={14} /> : <Eye size={14} />}
                 {showAnswers ? "Ẩn đáp án" : "Hiện đáp án & giải thích"}
               </button>
               <button
                 onClick={handleReset}
-                className="flex items-center justify-center gap-1.5 tahh-button-xanh"
+                className="flex items-center justify-center gap-1.5 tahhBtnXanh"
               >
                 <RotateCcw size={14} /> Làm lại
               </button>
@@ -404,7 +404,7 @@ export default function OneWordGapFill({
             <button
               onClick={handleSubmit}
               disabled={Object.keys(answers).length === 0}
-              className={`flex items-center justify-center tahh-button-xanh`}
+              className={`flex items-center justify-center tahhBtnXanh`}
             >
               <Check size={14} /> Kiểm tra kết quả
             </button>

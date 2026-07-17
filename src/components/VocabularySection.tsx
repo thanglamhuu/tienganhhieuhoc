@@ -176,7 +176,7 @@ export default function VocabularySection({
           onClick={onToggle}
         >
           <div className="flex items-center gap-2">
-            <Layers className="tahh_textXanh" size={24} />
+            <Layers className="tahhXanh" size={24} />
             {isEditingTitle && user?.role === "teacher" ? (
               <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                 <input

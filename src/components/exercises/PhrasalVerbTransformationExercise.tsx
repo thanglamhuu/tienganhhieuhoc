@@ -326,9 +326,8 @@ export default function PhrasalVerbTransformationExercise({
 
                   {/* Show explanation if requested */}
                   {(showAnswers || isSubmitted) && q.explanation && (
-                    <div className="text-xs text-slate-600 p-0.5 leading-relaxed">
-                      <span className="font-semibold text-slate-600">Giải thích: </span>
-                      {q.explanation}
+                    <div className="tahhGt">
+                      Giải thích: {q.explanation}
                     </div>
                   )}
                 </div>
@@ -344,7 +343,7 @@ export default function PhrasalVerbTransformationExercise({
           {!isSubmitted ? (
             <button
               onClick={handleSubmit}
-              className="tahh-button-xanh"
+              className="tahhBtnXanh"
             >
               Nộp bài
             </button>

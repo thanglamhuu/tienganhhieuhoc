@@ -247,6 +247,8 @@ export default function InlineChoiceExercise({
 
   // Helper to render inline segment correctly
   const renderSegment = (seg: InlineChoiceSegment) => {
+    let statusIcon = null;
+
     if (seg.type === "text") {
       return (
         <span className="inline font-medium text-slate-700 whitespace-pre-wrap leading-relaxed align-middle">
@@ -261,69 +263,70 @@ export default function InlineChoiceExercise({
       const correctOpt = seg.options.find((o) => o.isCorrect);
 
       return (
-        <span
-          className={`inline-flex flex-wrap items-center gap-1 mx-1 px-1.5 py-0.5 rounded-lg border transition-all duration-200 align-middle select-none ${
-            isSubmitted
-              ? userSelectedId === correctOpt?.id
-                ? "bg-emerald-50 border-emerald-500 text-emerald-800"
-                : userSelectedId
-                ? "bg-red-50 border-red-500 text-red-800"
-                : "bg-amber-50 border-amber-300 text-amber-800"
-              : "bg-slate-50 border-slate-200"
-          }`}
-          style={{ minHeight: "32px" }}
-        >
-          {seg.options.map((opt, idx) => {
-            const isSelected = userSelectedId === opt.id;
-            const isOptCorrect = opt.isCorrect;
+        <div className="pr-2">
+          <span
+            className={`inline-flex flex-wrap items-center gap-1 mx-1 px-1.5 py-0.5 rounded-lg border transition-all duration-200 align-middle select-none ${
+              isSubmitted
+                ? userSelectedId === correctOpt?.id
+                  ? "bg-emerald-50 border-emerald-500 text-emerald-800"
+                  : userSelectedId
+                  ? "border-red-500 text-red-800"
+                  : "bg-amber-50 border-amber-300 text-amber-800"
+                : "bg-slate-50 border-slate-200"
+            }`}
+            style={{ minHeight: "32px" }}
+          >
+            {seg.options.map((opt, idx) => {
+              const isSelected = userSelectedId === opt.id;
+              const isOptCorrect = opt.isCorrect;
 
-            let buttonClass = "";
-            let statusIcon = null;
+              let buttonClass = "";
 
-            if (isSubmitted) {
-              if (isSelected) {
-                if (isOptCorrect) {
-                  // Selected & Correct
-                  buttonClass = "font-bold text-emerald-700 bg-emerald-100/50 px-2.5 py-0.5 rounded-md";
-                  statusIcon = <Check size={14} className="text-emerald-600 inline mr-0.5" />;
+              if (isSubmitted) {
+                if (isSelected) {
+                  if (isOptCorrect) {
+                    // Selected & Correct
+                    buttonClass = "tahhCorrect px-2.5 py-0.5 rounded-md";
+                    statusIcon = <Check size={14} className="tahhCorrect inline" />;
+                  } else {
+                    // Selected & Incorrect
+                    buttonClass = "tahhWrong line-through";
+                    statusIcon = <X size={14} className="tahhWrong inline " />;
+                  }
                 } else {
-                  // Selected & Incorrect
-                  buttonClass = "font-bold text-red-700 bg-red-100/50 px-2.5 py-0.5 rounded-md line-through";
-                  statusIcon = <X size={14} className="text-red-600 inline mr-0.5" />;
+                  if (isOptCorrect && (showAnswers || userSelectedId !== undefined)) {
+                    // Not selected, but is correct (highlight correct answer)
+                    buttonClass = "tahhCorrectNotSelect border border-dashed border-emerald-400  px-2 py-0.5 rounded-md";
+                  } else {
+                    buttonClass = "text-slate-400 opacity-60 px-1.5 py-0.5";
+                  }
                 }
               } else {
-                if (isOptCorrect && (showAnswers || userSelectedId !== undefined)) {
-                  // Not selected, but is correct (highlight correct answer)
-                  buttonClass = "font-bold text-emerald-600 border border-dashed border-emerald-400 bg-emerald-50/40 px-2 py-0.5 rounded-md";
+                // Regular state
+                if (isSelected) {
+                  buttonClass = "font-bold bg-blue-100 border border-blue-400 text-blue-700 shadow-sm px-2.5 py-0.5 rounded-md";
                 } else {
-                  buttonClass = "text-slate-400 opacity-60 px-1.5 py-0.5";
+                  buttonClass =
+                    "font-semibold text-slate-700 hover:text-blue-600 border-b border-dashed border-slate-400 hover:border-blue-500 px-1.5 py-0.5 rounded-sm hover:bg-blue-50/40 transition cursor-pointer";
                 }
               }
-            } else {
-              // Regular state
-              if (isSelected) {
-                buttonClass = "font-bold bg-blue-100 border border-blue-400 text-blue-700 shadow-sm px-2.5 py-0.5 rounded-md";
-              } else {
-                buttonClass =
-                  "font-semibold text-slate-700 hover:text-blue-600 border-b border-dashed border-slate-400 hover:border-blue-500 px-1.5 py-0.5 rounded-sm hover:bg-blue-50/40 transition cursor-pointer";
-              }
-            }
 
-            return (
-              <React.Fragment key={opt.id}>
-                {idx > 0 && <span className="text-slate-300 font-medium select-none">/</span>}
-                <button
-                  disabled={isSubmitted}
-                  onClick={() => handleSelectOption(groupId, opt.id)}
-                  className={`text-sm focus:outline-none transition-all duration-150 active:scale-95 ${buttonClass}`}
-                >
-                  {statusIcon}
-                  {opt.text}
-                </button>
-              </React.Fragment>
-            );
-          })}
-        </span>
+              return (
+                <React.Fragment key={opt.id}>
+                  {idx > 0 && <span className="text-slate-300 font-medium select-none">/</span>}
+                  <button
+                    disabled={isSubmitted}
+                    onClick={() => handleSelectOption(groupId, opt.id)}
+                    className={`text-sm focus:outline-none transition-all duration-150 active:scale-95 ${buttonClass}`}
+                  >
+                    {opt.text}
+                  </button>
+                </React.Fragment>
+              );
+            })}
+          </span>
+          {statusIcon}
+        </div>
       );
     }
 
@@ -397,9 +400,8 @@ export default function InlineChoiceExercise({
 
                 {/* Explanation text after submitted */}
                 {isSubmitted && q.explanation && (
-                  <div className="mt-2 text-xs text-slate-500 bg-slate-50 border border-slate-150 p-1 rounded-lg flex items-start">
-                    <span className="font-bold text-blue-600 shrink-0">Giải thích:</span>
-                    <span className="leading-relaxed">{q.explanation}</span>
+                  <div className="text-[12px] italic text-slate-500 bg-slate-50 flex items-start">
+                    <span className="tahhGt">Giải thích: {q.explanation}</span>
                   </div>
                 )}
               </div>
@@ -414,14 +416,14 @@ export default function InlineChoiceExercise({
           {!isSubmitted ? (
             <button
               onClick={handleSubmit}
-              className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition flex items-center gap-2 active:scale-95 cursor-pointer"
+              className="tahhBtnXanh  cursor-pointer"
             >
               <Check size={18} /> Nộp bài (Submit)
             </button>
           ) : (
             <button
               onClick={handleReset}
-              className="px-5 py-3 bg-slate-150 hover:bg-slate-200 text-slate-700 font-bold rounded-xl transition flex items-center gap-2 cursor-pointer active:scale-95"
+              className="tahhBtnTim cursor-pointer active:scale-95"
             >
               <RotateCcw size={18} /> Làm lại (Reset)
             </button>
@@ -430,7 +432,7 @@ export default function InlineChoiceExercise({
           {isSubmitted && (
             <button
               onClick={() => setShowAnswers(!showAnswers)}
-              className="px-5 py-3 bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold rounded-xl transition flex items-center gap-2 cursor-pointer"
+              className="tahhBtnXanh cursor-pointer"
             >
               {showAnswers ? <EyeOff size={18} /> : <Eye size={18} />}
               {showAnswers ? "Ẩn đáp án đúng" : "Hiển thị đáp án đúng"}
