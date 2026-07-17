@@ -229,16 +229,13 @@ export default function KeyWordTransformation({
   };
 
   return (
-    <div className="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden transition-all duration-300">
+    <div className="transition-all duration-300">
       {/* Header */}
-      <div className="px-6 py-4 bg-slate-50 border-b border-slate-150 flex justify-between items-center">
+      <div className="px-1 py-1 flex justify-between items-center">
         <div>
           <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-wider">
             Key word transformation
           </span>
-          <h3 className="text-lg font-bold text-slate-800 mt-2">
-            {quiz.title || "Complete each second sentence using the word given"}
-          </h3>
           <p className="text-xs text-slate-500 mt-1 italic leading-relaxed">
             {quiz.instruction || "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ."}
           </p>
@@ -262,8 +259,8 @@ export default function KeyWordTransformation({
       </div>
 
       {/* Main Questions List */}
-      <div className="p-6 space-y-6">
-        <div className="space-y-6 divide-y divide-slate-100">
+      <div className="p-2 ">
+        <div className="">
           {quiz.questions?.map((q, idx) => {
             const userVal = answers[q.id] || "";
             const isCorrect = isSubmitted && isQuestionCorrect(userVal, q);
@@ -284,58 +281,45 @@ export default function KeyWordTransformation({
               beforeText = template;
             }
 
-            // Word count styling
-            const isWordCountInvalid = wordCount > 0 && (wordCount < 2 || wordCount > 5);
-
             // Input class matching state
-            let inputBorderClass = "border-slate-200 hover:border-slate-300 focus:border-indigo-500 focus:ring-indigo-500";
+            let inputBorderClass = "tahhInputGap";
             if (isSubmitted) {
               inputBorderClass = isCorrect
-                ? "border-emerald-300 bg-emerald-50 text-emerald-800 font-bold"
-                : "border-rose-300 bg-rose-50 text-rose-800 font-bold line-through";
-            } else if (isFocused) {
-              inputBorderClass = "border-indigo-500 ring-2 ring-indigo-100 bg-indigo-50/10 font-medium";
-            } else if (userVal) {
-              inputBorderClass = "border-slate-300 font-medium bg-slate-50";
-            }
+                ? "tahhInputGapCorrect"
+                : "tahhInputGapWrong";
+            } 
 
             return (
               <div
                 key={q.id}
-                className={`pt-5 first:pt-0 flex flex-col md:flex-row gap-4 items-start justify-between transition-all duration-200 ${
+                className={` first:pt-0 flex flex-col md:flex-row gap-1 items-start justify-between transition-all duration-200 ${
                   isSubmitted
                     ? isCorrect
-                      ? "bg-emerald-50/10 -mx-4 px-4 py-3 rounded-xl"
-                      : "bg-rose-50/10 -mx-4 px-4 py-3 rounded-xl"
+                      ? "-mx-4 px-4 py-1 rounded-xl"
+                      : "-mx-4 px-4 py-1 rounded-xl"
                     : ""
                 }`}
               >
                 {/* Left Side: Number & Sentences */}
-                <div className="flex-1 space-y-3.5 w-full">
-                  <div className="flex items-start gap-3">
+                <div className="flex-1 full">
+                  <div className="flex items-start ">
                     {/* Number Badge */}
                     <span className="flex items-center justify-center w-6 h-6 rounded-lg bg-slate-100 text-xs font-bold text-slate-500 shrink-0 mt-0.5">
                       {q.number || idx + 1}
                     </span>
 
-                    <div className="space-y-2 w-full">
+                    <div className=" w-full">
                       {/* Original Sentence */}
-                      <p className="text-slate-700 font-medium text-base select-text leading-relaxed">
+                      <div className="text-slate-700 font-medium text-base select-text leading-relaxed">
                         {q.firstSentence}
-                      </p>
-
-                      {/* Highlighted Keyword Capsule */}
-                      <div className="flex items-center gap-2">
-                        <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                          Keyword:
-                        </span>
-                        <span className="font-mono bg-indigo-50 border border-indigo-100 text-indigo-700 font-extrabold uppercase px-2.5 py-0.5 rounded-lg text-xs tracking-wider">
+                        <span className="ml-3 font-mono bg-indigo-50 border border-indigo-100 text-indigo-700 font-extrabold uppercase px-2.5 py-0.5 rounded-lg text-xs tracking-wider inline-block">
                           {q.keyword}
                         </span>
                       </div>
 
+
                       {/* Second Sentence with Gap */}
-                      <div className="pt-2 flex flex-col sm:flex-row sm:items-center gap-2 flex-wrap leading-relaxed select-none">
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-2 flex-wrap leading-relaxed select-none">
                         {beforeText && (
                           <span className="text-slate-600 font-medium text-base">
                             {beforeText}
@@ -351,32 +335,17 @@ export default function KeyWordTransformation({
                             onFocus={() => setFocusedQuestionId(q.id)}
                             onBlur={() => setFocusedQuestionId(null)}
                             onChange={(e) => handleInputChange(q.id, e.target.value)}
-                            className={`w-full sm:w-80 px-3.5 py-1.5 text-center font-medium rounded-xl border focus:outline-none focus:ring-2 transition-all duration-200 text-sm ${inputBorderClass}`}
+                            className={`tahhInputGap w-60  ${inputBorderClass}`}
                           />
 
                           {/* Floating Status Check/X Icons */}
                           {isSubmitted && (
-                            <span className="absolute -top-3.5 -right-1 bg-white rounded-full p-0.5 border shadow-sm flex items-center justify-center z-10">
+                            <span className="absolute top-1 right-1 bg-white rounded-full p-0.5 border shadow-sm flex items-center justify-center z-10">
                               {isCorrect ? (
                                 <Check size={12} className="text-emerald-600 stroke-[3]" />
                               ) : (
                                 <X size={12} className="text-rose-600 stroke-[3]" />
                               )}
-                            </span>
-                          )}
-
-                          {/* Dynamic Word Count Indicator */}
-                          {!isSubmitted && userVal.trim().length > 0 && (
-                            <span
-                              className={`absolute -bottom-4 right-2 text-[9px] font-bold px-1.5 py-0.1 rounded ${
-                                isWordCountInvalid
-                                  ? "text-rose-500 bg-rose-50"
-                                  : "text-slate-400 bg-slate-50"
-                              }`}
-                              title={isWordCountInvalid ? "Độ dài đề xuất từ 2 đến 5 từ" : ""}
-                            >
-                              {wordCount} {wordCount === 1 ? "word" : "words"}
-                              {isWordCountInvalid && " ⚠️"}
                             </span>
                           )}
                         </div>
@@ -392,17 +361,12 @@ export default function KeyWordTransformation({
 
                   {/* Feedback explanation or correction show */}
                   {isSubmitted && (
-                    <div className="pl-9 space-y-1.5">
-                      {!isCorrect && (
-                        <p className="text-xs text-rose-700">
-                          Đáp án đúng:{" "}
-                          <span className="font-semibold select-all font-mono bg-rose-50/50 px-2 py-0.5 rounded border border-rose-100">
-                            {q.answer}
-                          </span>
-                        </p>
-                      )}
+                    <div className="pl-9 ">
+                      <p className="tahhGt">
+                        Đáp án đúng: {q.acceptedAnswers? q.acceptedAnswers.join(', '): q.answer}
+                      </p>
                       {(q.explanation || q.explain || q.explaination) && (
-                        <p className="text-xs text-slate-500 italic bg-slate-50 p-2.5 rounded-xl border border-slate-100">
+                        <p className="tahhGt">
                           Giải thích: {q.explanation || q.explain || q.explaination}
                         </p>
                       )}
@@ -466,14 +430,14 @@ export default function KeyWordTransformation({
             <>
               <button
                 onClick={() => setShowAnswers(!showAnswers)}
-                className="flex items-center justify-center gap-1.5 border border-slate-200 hover:border-slate-300 bg-white text-slate-700 px-4 py-2 rounded-xl transition font-bold text-xs cursor-pointer active:scale-95"
+                className="tahhBtnXanh"
               >
                 {showAnswers ? <EyeOff size={14} /> : <Eye size={14} />}
                 {showAnswers ? "Ẩn đáp án" : "Xem đáp án"}
               </button>
               <button
                 onClick={handleReset}
-                className="flex items-center justify-center gap-1.5 border border-slate-200 hover:border-slate-300 bg-white text-slate-700 px-4 py-2 rounded-xl transition font-bold text-xs cursor-pointer active:scale-95"
+                className="tahhBtnTim"
               >
                 <RotateCcw size={14} /> Làm lại
               </button>
@@ -482,10 +446,10 @@ export default function KeyWordTransformation({
             <button
               onClick={handleSubmit}
               disabled={Object.keys(answers).length === 0}
-              className={`flex items-center justify-center gap-1.5 px-5 py-2 rounded-xl transition font-bold text-xs cursor-pointer active:scale-95 shadow-sm ${
+              className={`tahhBtnXanh ${
                 Object.keys(answers).length === 0
                   ? "bg-slate-200 text-slate-400 cursor-not-allowed"
-                  : "bg-indigo-600 hover:bg-indigo-700 text-white"
+                  : ""
               }`}
             >
               <Check size={14} /> Kiểm tra kết quả
