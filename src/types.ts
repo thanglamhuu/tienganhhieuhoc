@@ -1,0 +1,280 @@
+export interface MockExam {
+  id: string;
+  title: string;
+  year: number;
+  type: string;
+  isOfficial: boolean;
+  createdAt: string;
+  createdBy?: string;
+}
+
+export interface MockExamSection {
+  id: string;
+  examId: string;
+  title: string;
+  type: "multiple_choice" | "error_correction" | "text" | "video" | "link";
+  pointsPerQuestion: number;
+  order: number;
+  content?: string;
+  url?: string;
+  showTitle?: boolean;
+  createdAt: string;
+}
+
+export interface MultipleChoiceQuestion {
+  id: string;
+  question: string;
+  optionA: string;
+  optionB: string;
+  optionC: string;
+  optionD: string;
+  correctAnswer: "A" | "B" | "C" | "D";
+  explanation?: string;
+  order: number;
+}
+
+export interface ErrorCorrectionItem {
+  id: string;
+  mistake: string;
+  correction: string;
+  order: number;
+}
+
+export interface UserProfile {
+  uid: string;
+  email: string;
+  displayName: string;
+  photoURL?: string;
+  role: "student" | "teacher";
+  lastLoginDate?: string;
+  streak?: number;
+  consecutiveDays?: number;
+  score?: number;
+  questionsSolved?: number;
+  createdAt?: string;
+}
+
+export interface Course {
+  id: string;
+  title: string;
+  description?: string;
+  thumbnail?: string;
+  createdAt: string;
+  createdBy: string;
+}
+
+export interface Lesson {
+  id: string;
+  courseId: string;
+  title: string;
+  description?: string;
+  thumbnail?: string;
+  order: number;
+  readingContent?: string;
+  readingVideoUrl?: string;
+  readingAudioUrl?: string;
+  readingImageUrl?: string;
+  readingTitle?: string;
+  vocabularyTitle?: string;
+  sentencesTitle?: string;
+  sentencesConfig?: {
+    urlCsv: string;
+    urlFolderAudio: string;
+  };
+  createdAt: string;
+}
+
+export interface ReadingSection {
+  id: string;
+  content: string;
+  videoUrl?: string;
+  audioUrl?: string;
+  imageUrl?: string;
+}
+
+export type Difficulty = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+
+export interface Word {
+  id: string;
+  english: string;
+  vietnamese: string;
+  ipa?: string;
+  explanation?: string;
+  audioUrl?: string;
+  thumbnail?: string;
+  example?: string;
+  viexample?: string;
+  exampleIpa?: string;
+  difficulty?: Difficulty;
+  partsOfSpeech?: string;
+  lessonId: string;
+  createdAt: string;
+}
+
+export interface InlineChoiceOption {
+  id: string;
+  text: string;
+  isCorrect: boolean;
+}
+
+export interface InlineChoiceSegment {
+  type: "text" | "choice";
+  value?: string;
+  choiceGroupId?: string;
+  options?: InlineChoiceOption[];
+}
+
+export interface QuizQuestion {
+  id: string;
+  question: string;
+  options: string[];
+  correctAnswerIndex: number;
+  explanation?: string;
+  explain?: string;
+  explaination?: string;
+  segments?: InlineChoiceSegment[];
+  
+  // Fields for rewrite_correction
+  originalSentence?: string;
+  boldPhrase?: string;
+  
+  // Fields for verb_form_gap_fill
+  beforeGap?: string;
+  afterGap?: string;
+  bracketPrompt?: string;
+
+  // Fields for word_bank_gap_fill
+  sentence?: string;
+  gaps?: {
+    id?: string;
+    gapId?: string; // for word_formation_capitals
+    answer?: string; // for word_formation_capitals
+    baseWord?: string; // for word_formation_capitals
+    acceptedAnswers?: string[];
+    explanation?: string;
+  }[];
+
+  // Fields for word_formation_capitals
+  textBeforeGap?: string;
+  textAfterGap?: string;
+  textAfterGap2?: string;
+
+  // Fields for key_word_transformation
+  firstSentence?: string;
+  keyword?: string;
+  secondSentenceTemplate?: string;
+
+  // General accepted answers for fill-in types
+  acceptedAnswers?: string[];
+  left?: string;
+  right?: string;
+
+  // Fields for extra_word_find
+  tokens?: {
+    id: string;
+    text: string;
+    isExtra?: boolean;
+  }[];
+  sentenceSegments?: {
+    type: "text" | "italic";
+    value: string;
+  }[];
+  answer?: string;
+  number?: number;
+}
+
+export interface ParagraphSegmentOption {
+  id: string;
+  text: string;
+  isCorrect: boolean;
+}
+
+export interface ParagraphSegment {
+  type: "text" | "gap" | "choice";
+  value?: string;
+  id?: string;
+  answer?: string;
+  acceptedAnswers?: string[];
+  explanation?: string;
+  // Fields for grammar_tense_choice
+  choiceGroupId?: string;
+  options?: ParagraphSegmentOption[];
+}
+
+export interface QuizSection {
+  id: string;
+  lessonId: string;
+  title: string;
+  type:
+    | "manual"
+    | "auto_en_vi"
+    | "auto_vi_en"
+    | "imported"
+    | "sentences_en_vi"
+    | "sentences_vi_en"
+    | "scrambled_sentences"
+    | "inline_choice"
+    | "rewrite_correction"
+    | "verb_form_gap_fill"
+    | "word_bank_gap_fill"
+    | "sentence_matching"
+    | "extra_word_find"
+    | "one_word_gap_fill"
+    | "key_word_transformation"
+    | "word_formation_capitals"
+    | "grammar_tense_choice"
+    | "phrasal_verb_transformation";
+  questions: QuizQuestion[];
+  createdAt: string;
+  instruction?: string;
+  wordBank?: string[];
+  reuseAllowed?: boolean;
+  isParagraphMode?: boolean;
+  paragraphSegments?: ParagraphSegment[];
+  sortOrder?: number;
+  pronounceQuestion?: boolean;
+  pronounceAnswer?: boolean;
+}
+
+export interface PinnedWord {
+  id: string; // wordId
+  english: string;
+  vietnamese: string;
+  ipa?: string;
+  pinnedAt: string;
+}
+
+export interface WrongQuestion {
+  id: string; // questionId
+  lessonId: string;
+  question: string;
+  options: string[];
+  correctAnswerIndex: number;
+  wrongCount: number;
+  targetCorrects: number;
+  currentCorrects: number;
+  wrongAt: string;
+}
+
+export type ReviewStatus = "learning" | "reviewing" | "mastered";
+
+export interface WordReview {
+  id: string; // wordId
+  english: string;
+  vietnamese: string;
+  difficulty: Difficulty;
+  nextReviewDate: string;
+  interval: number;
+  step: number;
+  status: ReviewStatus;
+  lastReviewedAt: string;
+}
+
+export interface UserGoal {
+  id: string;
+  title: string;
+  iconName: string;
+  dueDate: string; // "YYYY-MM-DD"
+  createdAt: string;
+}
+

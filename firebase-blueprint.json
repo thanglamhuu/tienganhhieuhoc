@@ -1,0 +1,260 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Information about a registered user",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "role": { "type": "string", "enum": ["student", "teacher"] },
+        "lastLoginDate": { "type": "string", "format": "date-time" },
+        "streak": { "type": "number" },
+        "consecutiveDays": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName"]
+    },
+    "Course": {
+      "title": "Course",
+      "description": "A course containing multiple lessons",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "thumbnail": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string" }
+      },
+      "required": ["title", "createdAt", "createdBy"]
+    },
+    "Lesson": {
+      "title": "Lesson",
+      "description": "A lesson within a course",
+      "type": "object",
+      "properties": {
+        "courseId": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "thumbnail": { "type": "string" },
+        "order": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["courseId", "title", "order", "createdAt"]
+    },
+    "Word": {
+      "title": "English Word",
+      "type": "object",
+      "properties": {
+        "english": { "type": "string" },
+        "vietnamese": { "type": "string" },
+        "ipa": { "type": "string" },
+        "explanation": { "type": "string" },
+        "audioUrl": { "type": "string" },
+        "thumbnail": { "type": "string" },
+        "example": { "type": "string" },
+        "difficulty": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+        "lessonId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["english", "vietnamese", "lessonId", "createdAt"]
+    },
+    "Quiz": {
+      "title": "Quiz Section",
+      "type": "object",
+      "properties": {
+        "lessonId": { "type": "string" },
+        "title": { "type": "string" },
+        "type": { "type": "string", "enum": ["manual", "auto_en_vi", "auto_vi_en", "imported"] },
+        "questions": { 
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "question": { "type": "string" },
+              "options": { "type": "array", "items": { "type": "string" } },
+              "correctAnswerIndex": { "type": "number" },
+              "explanation": { "type": "string" }
+            }
+          }
+        },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["lessonId", "title", "type", "createdAt"]
+    },
+    "PinnedWord": {
+      "title": "Pinned Word",
+      "type": "object",
+      "properties": {
+        "wordId": { "type": "string" },
+        "english": { "type": "string" },
+        "vietnamese": { "type": "string" },
+        "ipa": { "type": "string" },
+        "pinnedAt": { "type": "object" }
+      },
+      "required": ["wordId", "english", "vietnamese", "pinnedAt"]
+    },
+    "WrongQuestion": {
+      "title": "Wrong Question",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string" },
+        "lessonId": { "type": "string" },
+        "question": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "correctAnswerIndex": { "type": "number" },
+        "wrongCount": { "type": "number" },
+        "targetCorrects": { "type": "number" },
+        "currentCorrects": { "type": "number" },
+        "wrongAt": { "type": "object" }
+      },
+      "required": ["question", "options", "targetCorrects", "wrongAt"]
+    },
+    "WordReview": {
+      "title": "Word Review Progress (SRS)",
+      "type": "object",
+      "properties": {
+        "wordId": { "type": "string" },
+        "english": { "type": "string" },
+        "vietnamese": { "type": "string" },
+        "difficulty": { "type": "string" },
+        "nextReviewDate": { "type": "object" },
+        "interval": { "type": "number" },
+        "step": { "type": "number" },
+        "status": { "type": "string", "enum": ["learning", "reviewing", "mastered"] },
+        "lastReviewedAt": { "type": "object" }
+      },
+      "required": ["wordId", "english", "nextReviewDate", "status"]
+    },
+    "MockExam": {
+      "title": "Mock Exam",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "year": { "type": "number" },
+        "type": { "type": "string" },
+        "isOfficial": { "type": "boolean" },
+        "createdAt": { "type": "string" },
+        "createdBy": { "type": "string" }
+      },
+      "required": ["title", "year", "type", "isOfficial"]
+    },
+    "MockExamSection": {
+      "title": "Mock Exam Section",
+      "type": "object",
+      "properties": {
+        "examId": { "type": "string" },
+        "title": { "type": "string" },
+        "type": { "type": "string", "enum": ["multiple_choice", "error_correction", "text", "video", "link"] },
+        "pointsPerQuestion": { "type": "number" },
+        "order": { "type": "number" },
+        "content": { "type": "string" },
+        "url": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["examId", "title", "type", "pointsPerQuestion"]
+    },
+    "MultipleChoiceQuestion": {
+      "title": "Multiple Choice Question",
+      "type": "object",
+      "properties": {
+        "question": { "type": "string" },
+        "optionA": { "type": "string" },
+        "optionB": { "type": "string" },
+        "optionC": { "type": "string" },
+        "optionD": { "type": "string" },
+        "correctAnswer": { "type": "string" },
+        "explanation": { "type": "string" },
+        "order": { "type": "number" }
+      },
+      "required": ["question", "optionA", "optionB", "optionC", "optionD", "correctAnswer"]
+    },
+    "ErrorCorrectionItem": {
+      "title": "Error Correction Item",
+      "type": "object",
+      "properties": {
+        "mistake": { "type": "string" },
+        "correction": { "type": "string" },
+        "order": { "type": "number" }
+      },
+      "required": ["mistake", "correction"]
+    },
+    "LoginSession": {
+      "title": "User Login Session",
+      "description": "Records user login sessions, devices, and approximate locations",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "displayName": { "type": "string" },
+        "month": { "type": "string", "description": "Format: YYYY-MM" },
+        "date": { "type": "string", "description": "Format: YYYY-MM-DD" },
+        "createdAt": { "type": "object", "description": "Firestore server timestamp" },
+        "ip": { "type": "string" },
+        "os": { "type": "string" },
+        "browser": { "type": "string" },
+        "deviceType": { "type": "string" },
+        "city": { "type": "string" },
+        "country": { "type": "string" }
+      },
+      "required": ["uid", "email", "displayName", "month", "date", "createdAt", "ip", "os", "browser", "deviceType", "city", "country"]
+    }
+  },
+  "firestore": {
+    "/login_sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/LoginSession" },
+      "description": "User login sessions and device tracking data"
+    },
+    "/mockExams/{examId}": {
+      "schema": { "$ref": "#/entities/MockExam" },
+      "description": "Mock exams"
+    },
+    "/mockExams/{examId}/sections/{sectionId}": {
+      "schema": { "$ref": "#/entities/MockExamSection" },
+      "description": "Mock exam sections"
+    },
+    "/mockExams/{examId}/sections/{sectionId}/questions/{questionId}": {
+      "schema": { "$ref": "#/entities/MultipleChoiceQuestion" },
+      "description": "Multiple choice questions"
+    },
+    "/mockExams/{examId}/sections/{sectionId}/errors/{errorId}": {
+      "schema": { "$ref": "#/entities/ErrorCorrectionItem" },
+      "description": "Error correction items"
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profiles"
+    },
+    "/users/{userId}/pinnedWords/{wordId}": {
+      "schema": { "$ref": "#/entities/PinnedWord" },
+      "description": "Pinned words"
+    },
+    "/users/{userId}/wrongQuestions/{questionId}": {
+      "schema": { "$ref": "#/entities/WrongQuestion" },
+      "description": "Wrong quiz questions"
+    },
+    "/users/{userId}/wordReviews/{wordId}": {
+      "schema": { "$ref": "#/entities/WordReview" },
+      "description": "SRS states for words"
+    },
+    "/courses/{courseId}": {
+      "schema": { "$ref": "#/entities/Course" },
+      "description": "Courses"
+    },
+    "/courses/{courseId}/lessons/{lessonId}": {
+      "schema": { "$ref": "#/entities/Lesson" },
+      "description": "Lessons within a course"
+    },
+    "/courses/{courseId}/lessons/{lessonId}/words/{wordId}": {
+      "schema": { "$ref": "#/entities/Word" },
+      "description": "Words in a lesson"
+    },
+    "/courses/{courseId}/lessons/{lessonId}/quizzes/{quizId}": {
+      "schema": { "$ref": "#/entities/Quiz" },
+      "description": "Quizzes in a lesson"
+    }
+  }
+}
