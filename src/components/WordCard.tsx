@@ -3,6 +3,7 @@ import { Trash2, Pin, PinOff, Info } from "lucide-react";
 import { Word, UserProfile } from "../types";
 import { AutoIpa } from "./AutoIpa";
 import AudioButton from "./AudioButton";
+import Papa from "papaparse";
 
 interface WordCardProps {
   word: Word;
@@ -13,6 +14,87 @@ interface WordCardProps {
   onTogglePin?: (word: Word, e: React.MouseEvent) => void;
   onViewDetail?: (word: Word) => void;
   className?: string; // Additional classes for customization if needed
+}
+
+interface TuLoaiEntry {
+  "Ký hiệu viết tắt": string;
+  "Từ loại tiếng Anh": string;
+  "Nghĩa tiếng Việt": string;
+  "Giải thích & Ví dụ": string;
+}
+
+let tuLoaiCache: TuLoaiEntry[] | null = null;
+let tuLoaiPromise: Promise<TuLoaiEntry[]> | null = null;
+
+function loadTuLoai(): Promise<TuLoaiEntry[]> {
+  if (tuLoaiCache) return Promise.resolve(tuLoaiCache);
+  if (tuLoaiPromise) return tuLoaiPromise;
+
+  tuLoaiPromise = fetch("/TuLoai.csv")
+    .then((res) => {
+      if (!res.ok) throw new Error("Failed to fetch");
+      return res.text();
+    })
+    .then((csvText) => {
+      return new Promise<TuLoaiEntry[]>((resolve) => {
+        Papa.parse<TuLoaiEntry>(csvText, {
+          header: true,
+          skipEmptyLines: true,
+          complete: (results) => {
+            tuLoaiCache = results.data;
+            resolve(results.data);
+          },
+          error: () => {
+            resolve([]);
+          },
+        });
+      });
+    })
+    .catch((err) => {
+      console.error("Lỗi khi tải TuLoai.csv:", err);
+      return [];
+    });
+
+  return tuLoaiPromise;
+}
+
+function findMatchingTuLoai(partsOfSpeech: string, tuLoaiList: TuLoaiEntry[]): TuLoaiEntry[] {
+  if (!partsOfSpeech || !tuLoaiList.length) return [];
+  
+  const target = partsOfSpeech.toLowerCase();
+  
+  // Sort entries by length descending to match longer abbreviations first (e.g., "v phr" before "v")
+  const sortedEntries = [...tuLoaiList].sort((a, b) => {
+    const lenA = (a["Ký hiệu viết tắt"] || "").length;
+    const lenB = (b["Ký hiệu viết tắt"] || "").length;
+    return lenB - lenA;
+  });
+  
+  const matchedEntries: TuLoaiEntry[] = [];
+  let remainingText = target;
+  
+  for (const entry of sortedEntries) {
+    const abbr = (entry["Ký hiệu viết tắt"] || "").toLowerCase();
+    if (!abbr) continue;
+    
+    const escapedAbbr = abbr.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+    const regex = new RegExp(`\\b${escapedAbbr}\\b`, "g");
+    
+    if (regex.test(remainingText)) {
+      matchedEntries.push(entry);
+      // Replace with spaces to avoid duplicate sub-matching
+      remainingText = remainingText.replace(regex, " ".repeat(abbr.length));
+    }
+  }
+  
+  // Sort back by original index of occurrence in partsOfSpeech to maintain left-to-right order
+  matchedEntries.sort((a, b) => {
+    const indexA = target.indexOf((a["Ký hiệu viết tắt"] || "").toLowerCase());
+    const indexB = target.indexOf((b["Ký hiệu viết tắt"] || "").toLowerCase());
+    return indexA - indexB;
+  });
+  
+  return matchedEntries;
 }
 
 export default function WordCard({
@@ -28,9 +110,20 @@ export default function WordCard({
   // Check if we have additional details
   const hasDetails = word.example || word.viexample || word.explanation;
 
+  const [matchedTuLoai, setMatchedTuLoai] = React.useState<TuLoaiEntry[]>([]);
+
+  React.useEffect(() => {
+    if (word.partsOfSpeech) {
+      loadTuLoai().then((list) => {
+        const matches = findMatchingTuLoai(word.partsOfSpeech || "", list);
+        setMatchedTuLoai(matches);
+      });
+    }
+  }, [word.partsOfSpeech]);
+
   return (
     <div
-      className={`bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group relative ${className}`}
+      className={`bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col group relative ${className}`}
     >
       <div className="px-3 pt-3 flex-1 space-y-3">
         <div className="flex flex-col gap-2">
@@ -93,8 +186,36 @@ export default function WordCard({
                   />
                 </div>
                 {word.partsOfSpeech && (
-                  <span className="text-xs text-slate-800 font-medium px-1.5 py-0.5 bg-slate-800/10 rounded">
+                  <span className="text-xs text-slate-800 font-medium px-1.5 py-0.5 bg-slate-800/10 rounded cursor-help relative group/tooltip">
                     Loại từ: {word.partsOfSpeech}
+
+                    {matchedTuLoai.length > 0 && (
+                      <div className="hidden group-hover/tooltip:block absolute bottom-full right-0 mb-2 w-80 bg-white rounded-xl border border-slate-200 shadow-xl p-4 z-50 text-left cursor-default transition-all duration-200">
+                        <div className="space-y-4 max-h-96 overflow-y-auto pr-1">
+                          {matchedTuLoai.map((item, idx) => (
+                            <div key={idx} className={idx > 0 ? "pt-3 border-t border-slate-100" : ""}>
+                              <div className="flex items-center gap-2 mb-1.5">
+                                <span className="text-xs font-bold px-1.5 py-0.5 bg-emerald-50 text-emerald-700 rounded border border-emerald-100 shrink-0">
+                                  {item["Ký hiệu viết tắt"]}
+                                </span>
+                                <span className="font-bold text-slate-800 text-sm">
+                                  {item["Từ loại tiếng Anh"]}
+                                </span>
+                                <span className="text-slate-400 text-xs">—</span>
+                                <span className="font-medium text-emerald-600 text-xs">
+                                  {item["Nghĩa tiếng Việt"]}
+                                </span>
+                              </div>
+                              <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-wrap">
+                                {item["Giải thích & Ví dụ"]}
+                              </p>
+                            </div>
+                          ))}
+                        </div>
+                        {/* Little indicator arrow */}
+                        <div className="absolute top-full right-4 w-2.5 h-2.5 bg-white border-r border-b border-slate-200 transform rotate-45 -translate-y-1/2"></div>
+                      </div>
+                    )}
                   </span>
                 )}
               </div>
@@ -147,7 +268,7 @@ export default function WordCard({
       )}
 
       {/* Bottom Footer Area */}
-      <div className="px-4 py-2 border-t border-slate-100 flex justify-between items-center bg-slate-50/50 mt-auto">
+      <div className="px-4 py-2 border-t border-slate-100 flex justify-between items-center bg-slate-50/50 mt-auto rounded-b-2xl">
         <span className="tahh_textXanh text-[12px] font-bold select-none">
           Độ khó {word.difficulty || "A1"}
         </span>
