@@ -93,8 +93,8 @@ export default function WordCard({
                   />
                 </div>
                 {word.partsOfSpeech && (
-                  <span className="text-xs text-slate-400 italic font-medium px-1.5 py-0.5 bg-slate-800/10 rounded">
-                    {word.partsOfSpeech}
+                  <span className="text-xs text-slate-800 font-medium px-1.5 py-0.5 bg-slate-800/10 rounded">
+                    Loại từ: {word.partsOfSpeech}
                   </span>
                 )}
               </div>
