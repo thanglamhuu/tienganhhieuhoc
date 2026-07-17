@@ -273,7 +273,7 @@ export default function MultipleChoiceExercise({
                   setRedoAnswers({});
                 }
               }}
-              className="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl transition text-sm flex items-center gap-1.5 shadow-sm active:scale-95 cursor-pointer"
+              className="tahhBtnTim"
             >
               <RotateCcw size={16} /> Làm lại
             </button>
@@ -345,17 +345,17 @@ export default function MultipleChoiceExercise({
                   if (hasAnsweredRedo) {
                     if (isCorrectOpt) {
                       btnClass =
-                        "p-2 px-2.5 text-left border border-emerald-500 rounded-xl bg-emerald-50 text-emerald-800 shadow-sm font-bold transition text-sm";
+                        "p-1 px-2.5 text-left border border-emerald-500 rounded-xl bg-emerald-50 text-emerald-800 shadow-sm font-bold transition text-sm";
                       badgeClass =
                         "inline-block w-5 h-5 rounded-full bg-emerald-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                     } else if (isUserSelected) {
                       btnClass =
-                        "p-2 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-800 shadow-sm font-bold transition text-sm";
+                        "p-1 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-800 shadow-sm font-bold transition text-sm";
                       badgeClass =
                         "inline-block w-5 h-5 rounded-full bg-red-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                     } else {
                       btnClass =
-                        "p-2 px-2.5 text-left border border-slate-200 rounded-xl bg-slate-50 text-slate-400 font-medium transition opacity-60 text-sm";
+                        "p-1 px-2.5 text-left border border-slate-200 rounded-xl bg-slate-50 text-slate-400 font-medium transition opacity-60 text-sm";
                     }
                   }
 
@@ -476,17 +476,17 @@ export default function MultipleChoiceExercise({
                     if (hasAnswered) {
                       if (oIdx === question.correctAnswerIndex) {
                         btnClass =
-                          "p-2 px-2.5 text-left border border-emerald-500 rounded-xl bg-emerald-50 text-emerald-800 shadow-sm font-bold transition text-sm";
+                          "p-1 px-2.5 text-left border border-emerald-500 rounded-xl bg-emerald-50 text-emerald-800 shadow-sm font-bold transition text-sm";
                         badgeClass =
                           "inline-block w-5 h-5 rounded-full bg-emerald-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                       } else if (oIdx === selectedAnswer) {
                         btnClass =
-                          "p-2 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-850 shadow-sm font-bold transition text-sm";
+                          "p-1 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-850 shadow-sm font-bold transition text-sm";
                         badgeClass =
                           "inline-block w-5 h-5 rounded-full bg-red-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                       } else {
                         btnClass =
-                          "p-2 px-2.5 text-left border border-slate-200 rounded-xl bg-slate-50 text-slate-400 font-medium transition opacity-60 text-sm";
+                          "p-1 px-2.5 text-left border border-slate-200 rounded-xl bg-slate-50 text-slate-400 font-medium transition opacity-60 text-sm";
                       }
                     }
 
@@ -507,9 +507,8 @@ export default function MultipleChoiceExercise({
                 </div>
 
                 {hasAnswered && (question.explanation || question.explain || question.explaination) && (
-                  <div className="p-3 bg-purple-50/50 rounded-xl border border-purple-100 text-xs sm:text-sm text-purple-950 leading-relaxed mt-1 animate-fadeIn">
-                    <span className="font-extrabold text-purple-800 mr-1 block sm:inline">Giải thích:</span>
-                    {question.explanation || question.explain || question.explaination}
+                  <div className="tahhGt">
+                    Giải thích: {question.explanation || question.explain || question.explaination}
                   </div>
                 )}
               </div>

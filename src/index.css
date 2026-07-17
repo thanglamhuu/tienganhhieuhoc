@@ -30,7 +30,7 @@
   --bg-gray-200: #e5e7eb;
   --text-p-xanh: #00D2FF;
   --text-p-tim: #6C5CE7;
-  --color-giaithich: #fbbf24;
+  --color-giaithich: #fbbf24dd;
   --color-correct: #33dd33;
   --color-wrong: #ff3333;
   --text-p-vang: #fbbf24;
@@ -85,14 +85,14 @@
 
 .tahhInputGap {
   color: var(--color-giaithich) !important;
-  width: 150px; 
+  min-width: 150px; 
   text-align: center;
   vertical-align: middle;
   padding: 2px 8px;
   font-weight: bold; 
   font-size: 14px;
   height: 24px;
-  border: 1px solid #888888;
+  border: 1px solid #888888  !important;
   border-radius: 8px;
   color: #ffffff;
   transition: all;
@@ -101,11 +101,11 @@
 }
 
 .tahhInputGap :hover {
-  border-color: var(--text-p-vang);
+  border-color: var(--text-p-vang) !important;
 }
 
 .tahhInputGap :focus{
-  border-color: indigo;
+  border-color: indigo !important;
 }
 
 .tahhInputGapCorrect {
@@ -122,7 +122,7 @@
 .tahhGt {
   color: var(--color-giaithich) !important;
   font-style: italic;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: lighter;
 }
 
