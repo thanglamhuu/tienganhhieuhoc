@@ -90,7 +90,7 @@ const calculateProgressSummary = (
   sections.forEach((quiz) => {
     if (quiz.type === "scrambled_sentences") {
       const answers = sAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         if (answers[q.id] === true) {
           correctCount++;
@@ -98,7 +98,7 @@ const calculateProgressSummary = (
       });
     } else if (quiz.type === "inline_choice") {
       const answers = iAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         q.segments?.forEach((seg) => {
           if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
             totalQuestions++;
@@ -111,7 +111,7 @@ const calculateProgressSummary = (
       });
     } else if (quiz.type === "rewrite_correction" || quiz.type === "verb_form_gap_fill" || quiz.type === "phrasal_verb_transformation") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         const userAnswer = answers[q.id] || "";
         if (isCorrectAnswer(userAnswer, q)) {
@@ -120,7 +120,7 @@ const calculateProgressSummary = (
       });
     } else if (quiz.type === "word_bank_gap_fill") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         const gaps = q.gaps && q.gaps.length > 0 ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
         gaps.forEach((gap: any, gapIdx: number) => {
           totalQuestions++;
@@ -136,7 +136,7 @@ const calculateProgressSummary = (
       });
     } else if (quiz.type === "sentence_matching") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         if (answers[q.id] === q.id) {
           correctCount++;
@@ -144,7 +144,7 @@ const calculateProgressSummary = (
       });
     } else if (quiz.type === "extra_word_find") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         const correctToken = q.tokens?.find((t) => t.isExtra);
         if (correctToken && answers[q.id] === correctToken.id) {
@@ -177,7 +177,7 @@ const calculateProgressSummary = (
          .replace(/\s+/g, " ")
          .trim();
 
-      quiz.questions?.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         const userVal = answers[q.id] || "";
         if (!userVal) return;
@@ -236,9 +236,32 @@ const calculateProgressSummary = (
           }
         }
       });
+    } else if (quiz.type === "word_formation_capitals") {
+      const answers = fAns[quiz.id] || {};
+      (quiz.questions || []).forEach((q) => {
+        q.gaps?.forEach((gap: any) => {
+          totalQuestions++;
+          const userVal = (answers[gap.gapId] || "").trim().toLowerCase();
+          const correctVal = (gap.answer || "").trim().toLowerCase();
+          if (userVal === correctVal && correctVal !== "") {
+            correctCount++;
+          }
+        });
+      });
+    } else if (quiz.type === "grammar_tense_choice") {
+      const answers = iAns[quiz.id] || {};
+      (quiz.paragraphSegments || []).forEach((seg) => {
+        if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
+          totalQuestions++;
+          const correctOpt = seg.options.find((o) => o.isCorrect);
+          if (correctOpt && answers[seg.choiceGroupId] === correctOpt.id) {
+            correctCount++;
+          }
+        }
+      });
     } else {
       const answers = qAns[quiz.id] || {};
-      quiz.questions.forEach((q, idx) => {
+      (quiz.questions || []).forEach((q, idx) => {
         totalQuestions++;
         if (answers[idx] === q.correctAnswerIndex) {
           correctCount++;
@@ -259,11 +282,11 @@ const calculateDetailedSectionBreakdown = (
 ) => {
   return sections.map((quiz) => {
     let sectionCorrect = 0;
-    let sectionTotal = quiz.questions.length;
+    let sectionTotal = quiz.questions?.length || 0;
 
     if (quiz.type === "scrambled_sentences") {
       const answers = sAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         if (answers[q.id] === true) {
           sectionCorrect++;
         }
@@ -271,7 +294,7 @@ const calculateDetailedSectionBreakdown = (
     } else if (quiz.type === "inline_choice") {
       const answers = iAns[quiz.id] || {};
       let totalChoiceGroups = 0;
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         q.segments?.forEach((seg) => {
           if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
             totalChoiceGroups++;
@@ -285,7 +308,7 @@ const calculateDetailedSectionBreakdown = (
       sectionTotal = totalChoiceGroups;
     } else if (quiz.type === "rewrite_correction" || quiz.type === "verb_form_gap_fill" || quiz.type === "phrasal_verb_transformation") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         const userAnswer = answers[q.id] || "";
         if (isCorrectAnswer(userAnswer, q)) {
           sectionCorrect++;
@@ -294,7 +317,7 @@ const calculateDetailedSectionBreakdown = (
     } else if (quiz.type === "word_bank_gap_fill") {
       const answers = fAns[quiz.id] || {};
       let totalGaps = 0;
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         const gaps = q.gaps && q.gaps.length > 0 ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
         gaps.forEach((gap: any, gapIdx: number) => {
           totalGaps++;
@@ -311,21 +334,21 @@ const calculateDetailedSectionBreakdown = (
       sectionTotal = totalGaps;
     } else if (quiz.type === "sentence_matching") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         if (answers[q.id] === q.id) {
           sectionCorrect++;
         }
       });
-      sectionTotal = quiz.questions.length;
+      sectionTotal = quiz.questions?.length || 0;
     } else if (quiz.type === "extra_word_find") {
       const answers = fAns[quiz.id] || {};
-      quiz.questions.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         const correctToken = q.tokens?.find((t) => t.isExtra);
         if (correctToken && answers[q.id] === correctToken.id) {
           sectionCorrect++;
         }
       });
-      sectionTotal = quiz.questions.length;
+      sectionTotal = quiz.questions?.length || 0;
     } else if (quiz.type === "one_word_gap_fill") {
       const answers = fAns[quiz.id] || {};
       const gaps = quiz.paragraphSegments?.filter((seg) => seg.type === "gap") || [];
@@ -352,7 +375,7 @@ const calculateDetailedSectionBreakdown = (
          .replace(/\s+/g, " ")
          .trim();
 
-      quiz.questions?.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         const userVal = answers[q.id] || "";
         if (!userVal) return;
 
@@ -414,7 +437,7 @@ const calculateDetailedSectionBreakdown = (
     } else if (quiz.type === "word_formation_capitals") {
       const answers = fAns[quiz.id] || {};
       let totalGaps = 0;
-      quiz.questions?.forEach((q) => {
+      (quiz.questions || []).forEach((q) => {
         q.gaps?.forEach((gap: any) => {
           totalGaps++;
           const userVal = (answers[gap.gapId] || "").trim().toLowerCase();
@@ -428,7 +451,7 @@ const calculateDetailedSectionBreakdown = (
     } else if (quiz.type === "grammar_tense_choice") {
       const answers = iAns[quiz.id] || {};
       let totalChoiceGroups = 0;
-      quiz.paragraphSegments?.forEach((seg) => {
+      (quiz.paragraphSegments || []).forEach((seg) => {
         if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
           totalChoiceGroups++;
           const correctOpt = seg.options.find((o) => o.isCorrect);
@@ -440,7 +463,7 @@ const calculateDetailedSectionBreakdown = (
       sectionTotal = totalChoiceGroups;
     } else {
       const answers = qAns[quiz.id] || {};
-      quiz.questions.forEach((q, idx) => {
+      (quiz.questions || []).forEach((q, idx) => {
         if (answers[idx] === q.correctAnswerIndex) {
           sectionCorrect++;
         }
