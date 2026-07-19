@@ -187,6 +187,7 @@ export interface ParagraphSegmentOption {
   id: string;
   text: string;
   isCorrect: boolean;
+  explanation?: string;
 }
 
 export interface ParagraphSegment {

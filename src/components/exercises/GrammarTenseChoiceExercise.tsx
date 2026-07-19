@@ -328,7 +328,7 @@ export default function GrammarTenseChoiceExercise({
                     }
 
                     return (
-                      <span key={opt.id} className="flex items-center">
+                      <span key={opt.id} className="flex items-center" title={opt.explanation || undefined}>
                         {optIdx > 0 && <span className="text-slate-300 mx-1">/</span>}
                         <button
                           onClick={() => handleOptionClick(seg.choiceGroupId!, opt.id)}
@@ -366,6 +366,47 @@ export default function GrammarTenseChoiceExercise({
           return null;
         })}
       </div>
+
+      {/* Detailed Explanations */}
+      {isSubmitted && choiceSegments.some((seg) => seg.options?.some((opt) => opt.explanation)) && (
+        <div className="mt-4 p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-4 animate-fade-in">
+          <h4 className="text-sm font-bold text-slate-800 flex items-center gap-2">
+            <span className="w-1.5 h-4 bg-indigo-600 rounded-full inline-block"></span>
+            Giải thích lựa chọn
+          </h4>
+          <div className="space-y-3.5">
+            {choiceSegments.map((seg, idx) => {
+              const gapIndex = quiz.paragraphSegments
+                ? quiz.paragraphSegments.slice(0, quiz.paragraphSegments.indexOf(seg)).filter((s) => s.type === "choice").length + 1
+                : 1;
+
+              const hasExplanations = seg.options?.some((opt) => opt.explanation);
+              if (!hasExplanations) return null;
+
+              return (
+                <div key={seg.choiceGroupId || idx} className="text-xs sm:text-sm border-l-2 border-slate-200 pl-3.5 space-y-1.5">
+                  <div className="font-bold text-slate-700">
+                    Ô trống ({gapIndex}): {seg.options?.map((o) => o.text).join(" / ")}
+                  </div>
+                  <div className="space-y-1 pl-1">
+                    {seg.options?.map((opt) => {
+                      if (!opt.explanation) return null;
+                      return (
+                        <div key={opt.id} className="tahhGt">
+                          <span className="font-semibold text-slate-600 not-italic">
+                            + {opt.text} {opt.isCorrect && <span className="text-emerald-600 text-[10px] font-black uppercase ml-1">(Đúng)</span>}:
+                          </span>{" "}
+                          {opt.explanation}
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Action Submit */}
       <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -525,40 +566,59 @@ export default function GrammarTenseChoiceExercise({
                                 />
                               </div>
                             ) : (
-                              <div className="flex-1 w-full grid grid-cols-1 md:grid-cols-3 gap-3 items-center">
-                                <div className="space-y-0.5">
-                                  <label className="text-[10px] font-bold text-slate-500 uppercase">Group ID</label>
-                                  <input
-                                    type="text"
-                                    value={seg.choiceGroupId || ""}
-                                    onChange={(e) => {
-                                      const updated = [...editSegments];
-                                      updated[sIdx].choiceGroupId = e.target.value;
-                                      setEditSegments(updated);
-                                      setRawJson(JSON.stringify(updated, null, 2));
-                                    }}
-                                    className="w-full px-2 py-1 rounded border border-slate-200 text-xs bg-white font-mono"
-                                  />
-                                </div>
-
-                                {seg.options?.map((opt, oIdx) => (
-                                  <div key={opt.id} className="bg-white p-2 rounded-xl border border-slate-200 flex items-center gap-2">
-                                    <input
-                                      type="radio"
-                                      name={`correct_${sIdx}`}
-                                      checked={opt.isCorrect}
-                                      onChange={() => handleUpdateChoiceOption(sIdx, oIdx, "isCorrect", true)}
-                                      className="text-indigo-600 focus:ring-indigo-500 h-3.5 w-3.5"
-                                    />
+                              <div className="flex-1 w-full space-y-3">
+                                <div className="flex items-center gap-4">
+                                  <div className="w-1/3 min-w-[150px] space-y-0.5">
+                                    <label className="text-[10px] font-bold text-slate-500 uppercase">Group ID</label>
                                     <input
                                       type="text"
-                                      value={opt.text}
-                                      onChange={(e) => handleUpdateChoiceOption(sIdx, oIdx, "text", e.target.value)}
-                                      className="flex-1 px-1.5 py-0.5 border-b border-slate-200 hover:border-indigo-400 focus:border-indigo-500 text-xs font-semibold outline-none bg-transparent"
-                                      placeholder={`Option ${oIdx + 1}`}
+                                      value={seg.choiceGroupId || ""}
+                                      onChange={(e) => {
+                                        const updated = [...editSegments];
+                                        updated[sIdx].choiceGroupId = e.target.value;
+                                        setEditSegments(updated);
+                                        setRawJson(JSON.stringify(updated, null, 2));
+                                      }}
+                                      className="w-full px-2 py-1 rounded border border-slate-200 text-xs bg-white font-mono"
                                     />
                                   </div>
-                                ))}
+                                  <div className="text-[10px] font-bold text-slate-500 uppercase pt-4">
+                                    Các phương án lựa chọn:
+                                  </div>
+                                </div>
+
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                  {seg.options?.map((opt, oIdx) => (
+                                    <div key={opt.id} className="bg-white p-3 rounded-xl border border-slate-200 space-y-2 flex flex-col justify-between">
+                                      <div className="flex items-center gap-2">
+                                        <input
+                                          type="radio"
+                                          name={`correct_${sIdx}`}
+                                          checked={opt.isCorrect}
+                                          onChange={() => handleUpdateChoiceOption(sIdx, oIdx, "isCorrect", true)}
+                                          className="text-indigo-600 focus:ring-indigo-500 h-3.5 w-3.5 cursor-pointer"
+                                        />
+                                        <input
+                                          type="text"
+                                          value={opt.text}
+                                          onChange={(e) => handleUpdateChoiceOption(sIdx, oIdx, "text", e.target.value)}
+                                          className="flex-1 px-1.5 py-0.5 border-b border-slate-200 hover:border-indigo-400 focus:border-indigo-500 text-xs font-semibold outline-none bg-transparent"
+                                          placeholder={`Lựa chọn ${oIdx + 1}`}
+                                        />
+                                      </div>
+                                      <div className="space-y-0.5">
+                                        <label className="text-[9px] font-bold text-slate-400 uppercase">Giải thích</label>
+                                        <input
+                                          type="text"
+                                          value={opt.explanation || ""}
+                                          onChange={(e) => handleUpdateChoiceOption(sIdx, oIdx, "explanation", e.target.value)}
+                                          className="w-full px-2 py-1 border border-slate-150 rounded text-[11px] font-medium focus:outline-none focus:border-indigo-500 bg-slate-50/50"
+                                          placeholder="Giải thích tại sao chọn / không chọn..."
+                                        />
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
                               </div>
                             )}
                           </div>

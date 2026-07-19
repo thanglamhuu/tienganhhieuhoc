@@ -60,6 +60,7 @@ export default function QuizImportGrammarTenseChoiceExercise({
               id: opt.id || `${uniqueGroupId}_o${optIdx + 1}`,
               text: String(opt.text || "").trim(),
               isCorrect: !!opt.isCorrect,
+              explanation: opt.explanation ? String(opt.explanation).trim() : undefined,
             }));
 
             return {
@@ -119,8 +120,8 @@ export default function QuizImportGrammarTenseChoiceExercise({
           "type": "choice",
           "choiceGroupId": "c1",
           "options": [
-            { "id": "c1_o1", "text": "just left", "isCorrect": false },
-            { "id": "c1_o2", "text": "had just left", "isCorrect": true }
+            { "id": "c1_o1", "text": "just left", "isCorrect": false, "explanation": "Sai, vì hành động xảy ra trước khi nhìn thấy người đưa thư, cần chia thì Quá khứ hoàn thành." },
+            { "id": "c1_o2", "text": "had just left", "isCorrect": true, "explanation": "Đúng, dùng Quá khứ hoàn thành để tả hành động đã xảy ra trước một hành động khác trong quá khứ." }
           ]
         },
         {
@@ -131,8 +132,8 @@ export default function QuizImportGrammarTenseChoiceExercise({
           "type": "choice",
           "choiceGroupId": "c2",
           "options": [
-            { "id": "c2_o1", "text": "gave", "isCorrect": true },
-            { "id": "c2_o2", "text": "had given", "isCorrect": false }
+            { "id": "c2_o1", "text": "gave", "isCorrect": true, "explanation": "Đúng, hành động xen vào hoặc xảy ra nối tiếp trong quá khứ chia Quá khứ đơn." },
+            { "id": "c2_o2", "text": "had given", "isCorrect": false, "explanation": "Sai, không cần dùng thì Quá khứ hoàn thành ở đây vì hành động không xảy ra trước hành động nhìn thấy." }
           ]
         },
         {
