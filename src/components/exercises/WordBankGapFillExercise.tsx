@@ -4,6 +4,48 @@ import confetti from "canvas-confetti";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+  import InputGap from "./InputGap";
+
+// Helper to extract gaps from a question
+const getQuestionGaps = (q: any) => {
+  if (q.gaps && q.gaps.length > 0) {
+    return q.gaps;
+  }
+  // Fallback to single gap
+  return [
+    {
+      id: "gap_main",
+      acceptedAnswers: q.acceptedAnswers || [],
+      explanation: q.explanation || q.explain || q.explaination || "",
+    },
+  ];
+};
+
+function getGapIndex(questions: any, qIdxf: number, partIdxf: number){
+  var i=0,j=0, count = 0;
+  for(i=0;i<=qIdxf;i++){
+    var q = questions[i];
+    const gaps = getQuestionGaps(q);
+
+    const hasSentence = !!q.sentence;
+    const sentenceParts = hasSentence
+      ? q.sentence!.split("[gap]")
+      : [q.beforeGap || "", q.afterGap || ""];
+
+    for(j=0;j<sentenceParts.length;j++){
+      if(gaps[j] && gaps[j].acceptedAnswers && gaps[j].acceptedAnswers.length > 0){
+        
+        count ++;
+        // console.log('gaps',gaps,'j',j,'gaps[j]',gaps[j],'gaps[j].acceptedAnswers',gaps[j].acceptedAnswers,'count',count);
+      }
+      if(i===qIdxf && j===partIdxf ){
+        // console.log('q************',q,'gaps',gaps,'qIdxf',qIdxf, 'partIdxf', partIdxf);
+        return count;
+      }
+    }
+  }
+  return count;
+}
 
 export interface WordBankGapFillExerciseProps {
   quiz: QuizSection;
@@ -67,37 +109,24 @@ export default function WordBankGapFillExercise({
     }
   }, [initialAnswers]);
 
-  // Helper to extract gaps from a question
-  const getQuestionGaps = (q: any) => {
-    if (q.gaps && q.gaps.length > 0) {
-      return q.gaps;
-    }
-    // Fallback to single gap
-    return [
-      {
-        id: "gap_main",
-        acceptedAnswers: q.acceptedAnswers || [],
-        explanation: q.explanation || q.explain || q.explaination || "",
-      },
-    ];
-  };
-
   // Generate word bank list
   const getWordBankWords = (): string[] => {
     if (quiz.wordBank && quiz.wordBank.length > 0) {
       return quiz.wordBank;
+    } else {
+      return [];
     }
     // Auto-generate from correct answers across all questions
-    const collected = new Set<string>();
-    quiz.questions.forEach((q) => {
-      const gaps = getQuestionGaps(q);
-      gaps.forEach((gap: any) => {
-        if (gap.acceptedAnswers && gap.acceptedAnswers.length > 0) {
-          collected.add(gap.acceptedAnswers[0].trim().toLowerCase());
-        }
-      });
-    });
-    return Array.from(collected);
+    // const collected = new Set<string>();
+    // quiz.questions.forEach((q) => {
+    //   const gaps = getQuestionGaps(q);
+    //   gaps.forEach((gap: any) => {
+    //     if (gap.acceptedAnswers && gap.acceptedAnswers.length > 0) {
+    //       collected.add(gap.acceptedAnswers[0].trim().toLowerCase());
+    //     }
+    //   });
+    // });
+    // return Array.from(collected);
   };
 
   const wordBankWords = getWordBankWords();
@@ -403,7 +432,7 @@ export default function WordBankGapFillExercise({
 
       {/* Questions list */}
       {quiz.isParagraphMode ? (
-        <div className="bg-white border border-slate-200/80 shadow-sm rounded-2xl p-6 md:p-8 space-y-6">
+        <div className="bg-white ">
           <div className="text-slate-800 text-base md:text-[17px] leading-loose font-normal">
             {quiz.questions.map((q, qIdx) => {
               const gaps = getQuestionGaps(q);
@@ -432,35 +461,8 @@ export default function WordBankGapFillExercise({
                       <span key={partIdx} className="inline">
                         <span className="whitespace-pre-wrap">{part}</span>
                         {!isLast && gap && (
-                          <span className="inline-block mx-1.5 relative select-none">
-                            <input
-                              type="text"
-                              placeholder="..."
-                              disabled={isSubmitted}
-                              value={userVal}
-                              onChange={(e) => handleInputChange(gapKey, e.target.value)}
-                              onClick={() => handleGapClick(gapKey)}
-                              className={`w-28 tahhInputGap ${
-                                isSubmitted
-                                  ? isGapCorrectVal
-                                    ? "tahhInputGapCorrect"
-                                    : "tahhInputGapWrong"
-                                  : isActive
-                                  ? "bg-amber-50 border-amber-400 ring-2 ring-amber-300 text-amber-900 shadow-sm"
-                                  : "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100"
-                              }`}
-                            />
-                            {/* Floating indicators after submit */}
-                            {isSubmitted && (
-                              <span className="absolute -top-3.5 -right-1.5 bg-white rounded-full p-0.5 border shadow-sm flex items-center justify-center z-10">
-                                {isGapCorrectVal ? (
-                                  <Check size={11} className="text-emerald-600 stroke-[3]" />
-                                ) : (
-                                  <X size={11} className="text-rose-600 stroke-[3]" />
-                                )}
-                              </span>
-                            )}
-                          </span>
+                          <InputGap userVal={userVal} handleInputChange={handleInputChange} handleGapClick={handleGapClick} 
+                           gapKey={gapKey} text={`${getGapIndex(quiz.questions, qIdx, partIdx)}`}  isSubmitted={isSubmitted} isGapCorrectVal={isGapCorrectVal} />
                         )}
                       </span>
                     );
@@ -485,14 +487,18 @@ export default function WordBankGapFillExercise({
                   // Extract number pattern like (1), (2), etc.
                   const preText = q.sentence || "";
                   const matchNum = preText.match(/\((\d+)\)/);
-                  const gapLabel = matchNum ? `Chỗ trống (${matchNum[1]})` : `Câu ${qIdx + 1} (Chỗ trống ${gapIdx + 1})`;
+                  const gapLabel = `Chỗ trống (${getGapIndex(quiz.questions, qIdx, gapIdx)})`;
+
+                  if(!gap.acceptedAnswers || gap.acceptedAnswers.length === 0){
+                    return ('');
+                  }
 
                   return (
                     <div
                       key={gapKey}
-                      className="p-3 bg-emerald-50/70 border border-emerald-100 rounded-xl space-y-1 text-xs text-emerald-800"
+                      className={`p-1 border border-emerald-100 rounded-xl space-y-1 text-xs ${isGapCorrectVal?"tahhCorrect":"tahhWrong"}`}
                     >
-                      <div className="flex items-center justify-between font-bold text-emerald-900">
+                      <div className="flex items-center justify-between font-bold ">
                         <div className="flex items-center gap-1.5">
                           {isGapCorrectVal ? (
                             <Check size={14} className="text-emerald-600" />
@@ -502,38 +508,24 @@ export default function WordBankGapFillExercise({
                           <span>
                             {gapLabel}:
                           </span>
-                          <span className="bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded font-mono text-[11px] border border-emerald-200 ml-1">
-                            {(gap.acceptedAnswers || []).join(" / ")}
+                          <span className=" px-2 py-0.5 rounded font-mono text-[11px] border border-emerald-200 ml-1 tahhCorrect">
+                            Đáp án đúng: {(gap.acceptedAnswers || []).join(" / ")}
                           </span>
                         </div>
-
-                        {/* Hover explanation card */}
-                        {(gap.explanation || gap.explain || gap.explaination) && (
-                          <div className="relative inline-block group">
-                            <button
-                              type="button"
-                              className="flex items-center gap-1 px-2.5 py-1 bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 rounded-lg text-[10px] font-bold cursor-help shadow-sm transition-all duration-200"
-                            >
-                              <span>💡</span> Giải thích
-                            </button>
-
-                            {/* Hover explanation card */}
-                            <div className="absolute right-0 bottom-full mb-2 w-80 p-3 bg-slate-950 text-slate-100 text-xs rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none border border-slate-800 before:content-[''] before:absolute before:top-full before:right-6 before:border-4 before:border-transparent before:border-t-slate-950">
-                              <div className="font-bold text-amber-400 mb-1 flex items-center gap-1">
-                                <span>💡</span> Giải thích chi tiết:
-                              </div>
-                              <p className="leading-relaxed font-normal text-slate-200 text-[11px]">
-                                {gap.explanation || gap.explain || gap.explaination}
-                              </p>
-                            </div>
+                        {isGapCorrectVal ? (
+                          <div className="tahhCorrect">
+                            Đáp án của bạn: <span className="font-mono">{userVal || "(bỏ trống)"}</span>
+                          </div>
+                        ) : (
+                          <div className="tahhWrong relative inline-block group">
+                            Đáp án của bạn: <span className="line-through font-mono">{userVal || "(bỏ trống)"}</span>
                           </div>
                         )}
                       </div>
-                      {!isGapCorrectVal && (
-                        <div className="text-[11px] text-rose-700 mt-1 font-semibold">
-                          Đáp án của bạn: <span className="line-through font-mono">{userVal || "(bỏ trống)"}</span>
-                        </div>
-                      )}
+                      <div className="tahhGt">
+                        <span>💡</span> Giải thích: {gap.explanation || gap.explain || gap.explaination}
+                      </div>
+
                     </div>
                   );
                 });
@@ -553,7 +545,7 @@ export default function WordBankGapFillExercise({
             return (
               <div
                 key={q.id || idx}
-                className="bg-white p-1 shadow-sm hover:shadow-md transition-all duration-300 "
+                className="bg-white px-1 shadow-sm hover:shadow-md transition-all duration-300 "
               >
                 {/* Question text with inline gaps */}
                 <div className="text-slate-800 text-[15px] leading-loose font-medium flex flex-wrap items-center">
@@ -579,35 +571,8 @@ export default function WordBankGapFillExercise({
                       <span key={partIdx} className="inline flex items-center">
                         <span>{part}</span>
                         {!isLast && gap && (
-                          <span className="inline-block mx-1.5 relative">
-                            <input
-                              type="text"
-                              placeholder="..."
-                              disabled={isSubmitted}
-                              value={userVal}
-                              onChange={(e) => handleInputChange(gapKey, e.target.value)}
-                              onClick={() => handleGapClick(gapKey)}
-                              className={`w-30 tahhInputGap ${
-                                isSubmitted
-                                  ? isGapCorrectVal
-                                    ? "tahhInputGapCorrect"
-                                    : "tahhInputGapWrong"
-                                  : isActive
-                                  ? "bg-amber-50 border-amber-400 ring-2 ring-amber-300 text-amber-900 shadow-sm"
-                                  : "bg-slate-50 border-slate-200 text-slate-800 hover:bg-slate-100"
-                              }`}
-                            />
-                            {/* Floating indicators after submit */}
-                            {isSubmitted && (
-                              <span className="absolute -top-0 -right-0 bg-white rounded-full">
-                                {isGapCorrectVal ? (
-                                  <Check size={12} className="text-emerald-600 stroke-[3]" />
-                                ) : (
-                                  <X size={12} className="text-rose-600 stroke-[3]" />
-                                )}
-                              </span>
-                            )}
-                          </span>
+                          <InputGap userVal={userVal} handleInputChange={handleInputChange} handleGapClick={handleGapClick} 
+                           gapKey={gapKey} text={idx+1+''}  isSubmitted={isSubmitted} isGapCorrectVal={isGapCorrectVal} topIcon="tahhIconResultLeftT6"/>
                         )}
                       </span>
                     );
@@ -623,7 +588,7 @@ export default function WordBankGapFillExercise({
 
                 {/* Individual Gap Explanations & Correct Answers list */}
                 {isSubmitted && showAnswers && (
-                  <div className="space-y-1 ">
+                  <div className=" ">
                     {gaps.map((gap: any, gapIdx: number) => {
                       const gapKey = `${q.id}_${gap.id || gapIdx}`;
                       const userVal = answers[gapKey] || "";
@@ -634,7 +599,7 @@ export default function WordBankGapFillExercise({
                       return (
                         <div
                           key={gapKey}
-                          className="p-1 text-xs text-[#ffffff]"
+                          className="px-1 text-xs text-[#ffffff]"
                         >
                           <div className="flex items-center justify-between font-bold text-[#ffffff]">
                             <div className="flex items-center gap-0.5">

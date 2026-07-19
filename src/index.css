@@ -31,7 +31,9 @@
   --text-p-xanh: #00D2FF;
   --text-p-tim: #6C5CE7;
   --color-giaithich: #fbbf24dd;
+  --input-gap-height: 24px;
   --color-correct: #33dd33;
+  --color-bordernhat: #888888;
   --color-wrong: #ff3333;
   --text-p-vang: #fbbf24;
   --text-gray-500: #6b7280;
@@ -85,19 +87,40 @@
 
 .tahhInputGap {
   color: var(--color-giaithich) !important;
-  min-width: 150px; 
+  min-width: 180px; 
   text-align: center;
   vertical-align: middle;
   padding: 2px 8px;
   font-weight: bold; 
   font-size: 14px;
   height: 24px;
-  border: 1px solid #888888  !important;
-  border-radius: 8px;
+  border: 1px solid var(--color-bordernhat)  !important;
+  border-radius:  999px ;
+
   color: #ffffff;
   transition: all;
   animation-duration: 200;
   display: inline-block;
+}
+
+.tahhIconResultLeft {
+  display: flex;
+  font-size: 11px;
+  position: absolute;
+  top: 8px  !important;
+  left: 0;
+  height: var(--input-gap-height);
+  width: var(--input-gap-height);
+  border: 1px solid var(--color-bordernhat);
+  border-radius:  50% ;
+  padding: 0px;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.tahhIconResultLeftT6 {
+  top: 6px  !important;
 }
 
 .tahhInputGap :hover {
