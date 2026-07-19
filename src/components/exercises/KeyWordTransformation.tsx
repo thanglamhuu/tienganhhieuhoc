@@ -29,7 +29,6 @@ export default function KeyWordTransformation({
   const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers || {});
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [showAnswers, setShowAnswers] = useState(false);
-  const [focusedQuestionId, setFocusedQuestionId] = useState<string | null>(null);
 
   // Teacher edit states
   const [showEditModal, setShowEditModal] = useState(false);
@@ -221,12 +220,7 @@ export default function KeyWordTransformation({
     }
   };
 
-  // Word count utility
-  const getWordCount = (str: string) => {
-    const clean = str.trim();
-    if (!clean) return 0;
-    return clean.split(/\s+/).length;
-  };
+
 
   return (
     <div className="transition-all duration-300">
@@ -264,8 +258,6 @@ export default function KeyWordTransformation({
           {quiz.questions?.map((q, idx) => {
             const userVal = answers[q.id] || "";
             const isCorrect = isSubmitted && isQuestionCorrect(userVal, q);
-            const isFocused = focusedQuestionId === q.id;
-            const wordCount = getWordCount(userVal);
 
             // Render sentence template with input
             const template = q.secondSentenceTemplate || "______";
@@ -332,8 +324,6 @@ export default function KeyWordTransformation({
                             placeholder="Nhập 2-5 từ..."
                             disabled={isSubmitted}
                             value={userVal}
-                            onFocus={() => setFocusedQuestionId(q.id)}
-                            onBlur={() => setFocusedQuestionId(null)}
                             onChange={(e) => handleInputChange(q.id, e.target.value)}
                             className={`tahhInputGap w-60  ${inputBorderClass}`}
                           />
