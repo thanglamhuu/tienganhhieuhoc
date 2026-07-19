@@ -474,7 +474,7 @@ export default function WordBankGapFillExercise({
 
           {/* Individual Gap Explanations & Correct Answers list */}
           {isSubmitted && showAnswers && (
-            <div className="space-y-2 mt-4 pt-4 border-t border-dashed border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="space-y-0.5 mt-1 pt-1 border-t border-dashed border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-1">
               {quiz.questions.map((q, qIdx) => {
                 const gaps = getQuestionGaps(q);
                 return gaps.map((gap: any, gapIdx: number) => {
@@ -496,7 +496,7 @@ export default function WordBankGapFillExercise({
                   return (
                     <div
                       key={gapKey}
-                      className={`p-1 border border-emerald-100 rounded-xl space-y-1 text-xs ${isGapCorrectVal?"tahhCorrect":"tahhWrong"}`}
+                      className={`p-1 border border-emerald-100 rounded-xl text-xs ${isGapCorrectVal?"tahhCorrect":"tahhWrong"}`}
                     >
                       <div className="flex items-center justify-between font-bold ">
                         <div className="flex items-center gap-1.5">
