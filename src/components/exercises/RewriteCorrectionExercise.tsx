@@ -286,13 +286,13 @@ export default function RewriteCorrectionExercise({
                           : ""
                       }`}
                     />
-                    <span className={`tahhIconResultLeft ${isSubmitted? (isCorrect ? "text-emerald-600" : "text-rose-600"):""} tahhIconResultLeftT2`} >
+                    {isSubmitted && (<span className={`tahhIconResultLeft ${isSubmitted? (isCorrect ? "text-emerald-600" : "text-rose-600"):""} tahhIconResultLeftT2`} >
                       {isSubmitted && (isCorrect ? (
                         <Check size={11}  />
                       ) : (
                         <X size={11} />
                       ))}
-                    </span>
+                    </span>)}
                   </span>
                   {/* Feedbacks / Answers */}
                   {isSubmitted && (
