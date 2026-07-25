@@ -224,9 +224,9 @@ export default function RewriteCorrectionExercise({
   };
 
   return (
-    <div id={`rewrite-exercise-${quiz.id}`} className="space-y-1">
+    <div id={`rewrite-exercise-${quiz.id}`} >
       {/* Instruction Card */}
-      <div className=" p-1 flex items-start justify-between">
+      <div className=" flex items-start justify-between">
         <h3 className="text-lg font-bold text-slate-300 leading-snug">
           {quiz.instruction || "Hãy viết lại phần bôi đậm sau khi đã sửa đúng."}
         </h3>
@@ -257,8 +257,8 @@ export default function RewriteCorrectionExercise({
               className={`p-0 rounded-lg border transition-all duration-300 ${
                 isSubmitted
                   ? isCorrect
-                    ? "bg-emerald-50/40 border-emerald-200"
-                    : "bg-red-50/40 border-red-200"
+                    ? " border-emerald-200"
+                    : " border-red-200"
                   : "bg-white border-slate-200 hover:border-purple-300 shadow-sm"
               }`}
             >
@@ -271,66 +271,42 @@ export default function RewriteCorrectionExercise({
                   <div className="text-sm sm:text-base font-semibold leading-relaxed">
                     {renderSentenceWithBold(q.originalSentence || q.question || "", q.boldPhrase)}
                   </div>
-
-                  <div className="relative">
+                  <span className="inline-block mx-1.5 relative select-none">
                     <input
                       type="text"
                       value={userAnswer}
                       disabled={isSubmitted}
                       onChange={(e) => handleInputChange(q.id, e.target.value)}
                       placeholder="Nhập phần bôi đậm sau khi sửa đúng tại đây..."
-                      className={`w-full px-3.5 rounded-lg border font-medium focus:outline-none focus:ring-2 focus:ring-offset-1 transition-all duration-200 text-sm ${
+                      className={`w-50 tahhInputGap ${
                         isSubmitted
-                          ? isCorrect
-                            ? "bg-emerald-50 border-emerald-500 text-emerald-900 focus:ring-emerald-200"
-                            : "bg-red-50 border-red-500 text-red-900 focus:ring-red-200"
-                          : "bg-slate-50/50 border-slate-200 focus:bg-white focus:border-purple-500 focus:ring-purple-200"
+                          ? (isSubmitted && isCorrect)
+                            ? "tahhInputGapCorrect"
+                            : "tahhInputGapWrong"
+                          : ""
                       }`}
                     />
-                    {isSubmitted && (
-                      <span className="absolute right-3 top-2.5">
-                        {isCorrect ? (
-                          <Check className="text-emerald-600" size={18} />
-                        ) : (
-                          <X className="text-red-600" size={18} />
-                        )}
-                      </span>
-                    )}
-                  </div>
-
+                    <span className={`tahhIconResultLeft ${isSubmitted? (isCorrect ? "text-emerald-600" : "text-rose-600"):""} tahhIconResultLeftT2`} >
+                      {isSubmitted && (isCorrect ? (
+                        <Check size={11}  />
+                      ) : (
+                        <X size={11} />
+                      ))}
+                    </span>
+                  </span>
                   {/* Feedbacks / Answers */}
                   {isSubmitted && (
-                    <div className="mt-2 p-1 bg-emerald-50/80 border border-emerald-200 rounded-lg text-xs text-emerald-800">
-                      <div className="font-bold flex items-center justify-between gap-1.5 text-emerald-900">
+                    <div className=" rounded-lg text-xs">
+                      <div className="flex items-center justify-between gap-1.5 text-white-900">
                         <div className="flex items-center gap-1.5">
-                          <Check size={14} /> Đáp án được chấp nhận:
+                          Đáp án được chấp nhận: {getQuestionAnswers(q).join(' / ')}
                         </div>
-                        {(q.explanation || q.explain || q.explaination) && (
-                          <div className="relative inline-block group">
-                            <button
-                              type="button"
-                              className="flex items-center gap-1 px-2.5 py-1 bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 rounded-lg text-xs font-semibold cursor-help shadow-sm transition-all duration-200"
-                            >
-                              <span>💡</span> Giải thích
-                            </button>
-                            
-                            {/* Hover explanation card */}
-                            <div className="absolute right-0 bottom-full mb-2 w-80 p-3 bg-slate-950 text-slate-100 text-xs rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none border border-slate-800 before:content-[''] before:absolute before:top-full before:right-6 before:border-4 before:border-transparent before:border-t-slate-950">
-                              <div className="font-bold text-amber-400 mb-1 flex items-center gap-1">
-                                <span>💡</span> Giải thích chi tiết:
-                              </div>
-                              <p className="leading-relaxed font-normal text-slate-200 text-[11px]">
-                                {q.explanation || q.explain || q.explaination}
-                              </p>
-                            </div>
-                          </div>
-                        )}
                       </div>
-                      <ul className="list-disc pl-5 font-semibold space-y-1 font-sans text-emerald-900">
-                        {getQuestionAnswers(q).map((ans, aIdx) => (
-                          <li key={aIdx}>{ans}</li>
-                        ))}
-                      </ul>
+                      {(q.explanation || q.explain || q.explaination) && (
+                        <p className="tahhGt">
+                            Giải thích: {q.explanation || q.explain || q.explaination}
+                        </p>
+                      )}                        
                     </div>
                   )}
                 </div>
