@@ -332,15 +332,9 @@ export default function SentenceMatchExercise({
       {/* Header */}
       <div className="px-6 py-4 bg-[#141C2E] border-b border-slate-800 flex justify-between items-center">
         <div>
-          <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full uppercase tracking-wider">
-            Match to make sentences
-          </span>
-          <h3 className="text-lg font-bold text-slate-100 mt-2">
-            {quiz.title || "Match to Make Sentences"}
-          </h3>
           {quiz.instruction && (
             <p className="text-xs text-slate-400 mt-1 italic">
-              {quiz.instruction}
+              {quiz.instruction || "Click vế trái rồi click vế phải tương ứng để chọn thành câu"}
             </p>
           )}
         </div>
