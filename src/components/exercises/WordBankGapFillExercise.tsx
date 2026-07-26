@@ -572,7 +572,7 @@ export default function WordBankGapFillExercise({
                         <span>{part}</span>
                         {!isLast && gap && (
                           <InputGap userVal={userVal} handleInputChange={handleInputChange} handleGapClick={handleGapClick} 
-                           gapKey={gapKey} text={idx+1+''}  isSubmitted={isSubmitted} isGapCorrectVal={isGapCorrectVal} topIcon="tahhIconResultLeftT6"/>
+                           gapKey={gapKey} text={`${idx+1}${sentenceParts.length<=2? '' : ('.' +(partIdx+1))}`}  isSubmitted={isSubmitted} isGapCorrectVal={isGapCorrectVal} topIcon="tahhIconResultLeftT6"/>
                         )}
                       </span>
                     );
