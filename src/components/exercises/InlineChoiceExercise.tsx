@@ -428,16 +428,6 @@ export default function InlineChoiceExercise({
               <RotateCcw size={18} /> Làm lại (Reset)
             </button>
           )}
-
-          {isSubmitted && (
-            <button
-              onClick={() => setShowAnswers(!showAnswers)}
-              className="tahhBtnXanh cursor-pointer"
-            >
-              {showAnswers ? <EyeOff size={18} /> : <Eye size={18} />}
-              {showAnswers ? "Ẩn đáp án đúng" : "Hiển thị đáp án đúng"}
-            </button>
-          )}
         </div>
 
         {!isSubmitted && (
