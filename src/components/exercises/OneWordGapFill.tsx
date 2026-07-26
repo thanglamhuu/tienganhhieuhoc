@@ -200,11 +200,8 @@ export default function OneWordGapFill({
       {/* Header */}
       <div className="px-1 py-1  border-b border-slate-150 flex justify-between items-center">
         <div>
-          <span className="text-xs font-bold tahhXanh px-1 py-1 rounded-full uppercase tracking-wider">
-            Cloze Test - Write one word in each gap
-          </span>
           <p className="text-xs text-slate-500 mt-1 italic">
-            {quiz.instruction || "Điền MỘT TỪ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."}
+            {quiz.instruction || "Điền một từ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."}
           </p>
         </div>
 
@@ -311,11 +308,11 @@ export default function OneWordGapFill({
 
         {/* Explanations & Correct answers list on submission */}
         {isSubmitted && showAnswers && (
-          <div className="space-y-3 bg-slate-50 border border-slate-200 rounded-2xl p-5">
-            <h4 className="text-sm font-bold text-slate-700 border-b border-slate-200 pb-2 flex items-center gap-2">
+          <div className="space-y-1 bg-slate-50 border border-slate-200 rounded-2xl p-1">
+            <h4 className="text-sm font-bold text-slate-700 border-b border-slate-200 flex items-center gap-2">
               <span>💡</span> Giải thích & Đáp án chi tiết:
             </h4>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1">
               {gaps.map((gap, idx) => {
                 if (!gap.id) return null;
                 const userVal = answers[gap.id] || "";
@@ -324,7 +321,7 @@ export default function OneWordGapFill({
                 if (gap.answer) possibleAnswers.push(gap.answer);
                 if (gap.acceptedAnswers) {
                   gap.acceptedAnswers.forEach((ans) => {
-                    if (ans) possibleAnswers.push(ans);
+                    if (ans && gap.answer !== ans) possibleAnswers.push(ans);
                   });
                 }
 
@@ -334,14 +331,14 @@ export default function OneWordGapFill({
                 return (
                   <div
                     key={gap.id}
-                    className={`p-3 border  rounded-xl space-y-1.5 text-xs ${
+                    className={`p-1 border  rounded-xl space-y-0.5 text-xs ${
                       isCorrect
                         ? "bg-emerald-50/20 border-emerald-100 tahhCorrect"
                         : "bg-rose-50/20 border-rose-100 tahhWrong"
                     }`}
                   >
                     <div className="flex items-center justify-between font-bold">
-                      <div className="flex items-center gap-1.5">
+                      <div className="flex items-center gap-0.5">
                         {isCorrect ? (
                           <Check size={14} className="text-emerald-600" />
                         ) : (
@@ -350,8 +347,8 @@ export default function OneWordGapFill({
                         <span className="text-[14px]">Từ ({idx + 1}): {correctAnswerDisplay}</span>
                       </div>
                       {!isCorrect && (
-                        <span className="bg-white px-2 py-0.5 rounded border font-mono text-[10px] text-rose-700">
-                          {userVal ? (<span className="font-mono italic font-bold">Bạn nhập: ${userVal}</span>):"(chưa điền)"}
+                        <span className="bg-white px-2 py-0.5 rounded border font-mono text-[12px] text-rose-700">
+                          {userVal ? (<span className="font-mono italic linethrough text-rose font-bold tahhWrong">Bạn nhập: ${userVal}</span>):"(chưa điền)"}
                         </span>
                       )}
                     </div>
