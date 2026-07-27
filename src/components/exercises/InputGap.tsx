@@ -1,19 +1,18 @@
 import { Check, X } from "lucide-react";
 
 interface InputGapProps {
-  userVal: string,
-  handleInputChange: (gapKey: string, val: string) => void,
-  handleGapClick: (gapKey: string) => void,
-  gapKey: string,
+  userVal: string;
+  handleInputChange: (gapKey: string, val: string) => void;
+  handleGapClick: (gapKey: string) => void;
+  gapKey: string;
   text?: string;
   isSubmitted: boolean;
   isGapCorrectVal: boolean;
   explaination?: string;
   topIcon?: string;
-  
 }
 
-export default function InputGap({ userVal, handleInputChange, handleGapClick, gapKey, text, isSubmitted,isGapCorrectVal,explaination,topIcon}: InputGapProps) {
+export default function InputGap({ userVal, handleInputChange, handleGapClick, gapKey, text, isSubmitted, isGapCorrectVal, topIcon }: InputGapProps) {
   return (
     <span className="inline-block mx-1.5 relative select-none">
       <input

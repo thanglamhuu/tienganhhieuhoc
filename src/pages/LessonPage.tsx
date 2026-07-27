@@ -15,6 +15,7 @@ import {
   ArrowUp,
   ArrowDown,
   ChevronsUp,
+  Sparkles,
 } from "lucide-react";
 
 import {
@@ -30,12 +31,12 @@ import {
   setDoc,
 } from "firebase/firestore";
 import { db } from "../firebase";
-import { UserProfile, Lesson, Word, QuizSection, QuizQuestion } from "../types";
+import { UserProfile, Lesson, Word, QuizSection, QuizQuestion, VocabSection } from "../types";
 import SectionMauCau from "../components/SectionMauCau";
 import ScrambledSentencesList from "../components/exercises/ScrambledSentencesList";
 import InlineChoiceExercise from "../components/exercises/InlineChoiceExercise";
 import ReadingSection from "../components/ReadingSection";
-import VocabularySection from "../components/VocabularySection";
+import TuVungSection from "../components/TuVungSection";
 import WordInfoModal from "../components/WordInfoModal";
 import QuizCSVImport from "../components/exercises/QuizCSVImport";
 import QuizInlineChoiceImport from "../components/exercises/QuizInlineChoiceImport";
@@ -509,6 +510,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   const [loading, setLoading] = useState(true);
 
   // Section states
+  const [vocabSections, setVocabSections] = useState<VocabSection[]>([]);
   const [quizSections, setQuizSections] = useState<QuizSection[]>([]);
   const [collapsedSections, setCollapsedSections] = useState<
     Record<string, boolean>
@@ -595,6 +597,38 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         (doc) => ({ id: doc.id, ...doc.data() }) as Word,
       );
       setWords(wordsData);
+
+      // Fetch Vocab Sections
+      try {
+        const vocabSubQ = query(
+          collection(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`),
+          orderBy("sortOrder", "asc")
+        );
+        const vocabSnap = await getDocs(vocabSubQ);
+        let sectionsData: VocabSection[] = vocabSnap.docs.map(
+          (doc) => ({ id: doc.id, ...doc.data() }) as VocabSection
+        );
+
+        if (sectionsData.length === 0) {
+          sectionsData = [
+            {
+              id: "default",
+              title: (lessonDoc.exists() && lessonDoc.data().vocabularyTitle) || "Từ vựng",
+              sortOrder: 0,
+            },
+          ];
+        }
+        setVocabSections(sectionsData);
+      } catch (err) {
+        console.error("Lỗi fetch vocabSections:", err);
+        setVocabSections([
+          {
+            id: "default",
+            title: (lessonDoc.exists() && lessonDoc.data().vocabularyTitle) || "Từ vựng",
+            sortOrder: 0,
+          },
+        ]);
+      }
 
       // Fetch Quizzes
       const quizQ = query(
@@ -840,6 +874,274 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
       );
     } catch (err) {
       console.error("Error saving lesson progress:", err);
+    }
+  };
+
+  const handleAddVocabSection = async () => {
+    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    try {
+      const nextIndex = vocabSections.length + 1;
+      const maxOrder = vocabSections.reduce(
+        (max, s) => Math.max(max, s.sortOrder || 0),
+        0
+      );
+      await addDoc(
+        collection(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`),
+        {
+          title: `Từ vựng ${nextIndex}`,
+          sortOrder: maxOrder + 100,
+          createdAt: new Date().toISOString(),
+        }
+      );
+      if (vocabSections.length === 1 && vocabSections[0].id === "default") {
+        await setDoc(
+          doc(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`, "default"),
+          {
+            title: vocabSections[0].title,
+            sortOrder: 0,
+            createdAt: new Date().toISOString(),
+          }
+        );
+      }
+      fetchLessonAndWords();
+    } catch (e) {
+      console.error("Lỗi khi thêm section từ vựng:", e);
+      alert("Lỗi khi thêm section từ vựng mới");
+    }
+  };
+
+  const handleUpdateVocabSectionTitle = async (secId: string, newTitle: string) => {
+    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    try {
+      if (secId === "default") {
+        await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
+          vocabularyTitle: newTitle,
+        });
+        await setDoc(
+          doc(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`, "default"),
+          { title: newTitle, sortOrder: 0 },
+          { merge: true }
+        );
+      } else {
+        await updateDoc(
+          doc(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`, secId),
+          { title: newTitle }
+        );
+      }
+      fetchLessonAndWords();
+    } catch (e) {
+      console.error("Lỗi cập nhật tiêu đề section từ vựng:", e);
+    }
+  };
+
+  const handleDeleteVocabSection = async (secId: string) => {
+    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    const sec = vocabSections.find((s) => s.id === secId);
+    const secWords = words.filter((w) => (w.sectionId || "default") === secId);
+
+    if (
+      !confirm(
+        `Bạn có chắc chắn muốn xóa section từ vựng "${sec?.title || secId}" không? (${secWords.length} từ vựng thuộc section này cũng sẽ bị xóa!)`
+      )
+    )
+      return;
+
+    try {
+      setLoading(true);
+      for (const w of secWords) {
+        await deleteDoc(
+          doc(db, `courses/${courseId}/lessons/${lessonId}/words`, w.id)
+        );
+      }
+      if (secId !== "default") {
+        await deleteDoc(
+          doc(db, `courses/${courseId}/lessons/${lessonId}/vocabSections`, secId)
+        );
+      }
+      fetchLessonAndWords();
+    } catch (e) {
+      console.error("Lỗi khi xóa section từ vựng:", e);
+      alert("Không thể xóa section từ vựng này.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleAddAutoQuizFromSection = async (
+    type: "auto_en_vi" | "auto_vi_en",
+    sectionId: string,
+    sectionWords: Word[]
+  ) => {
+    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (sectionWords.length < 4) {
+      alert("Cần ít nhất 4 từ vựng trong section này để tạo bài trắc nghiệm tự động.");
+      return;
+    }
+
+    try {
+      setLoading(true);
+      const secObj = vocabSections.find((s) => s.id === sectionId);
+      const secTitle = secObj?.title || "Từ vựng";
+
+      const shuffledWords = [...sectionWords].sort(() => Math.random() - 0.5);
+      const questions: QuizQuestion[] = shuffledWords.map((word) => {
+        const normalizedEng = word.english.toLowerCase().trim();
+        const normalizedVi = word.vietnamese.toLowerCase().trim();
+        const answerText = type === "auto_en_vi" ? word.vietnamese : word.english;
+
+        const validDistractorPool = sectionWords.filter(
+          (w) =>
+            w.id !== word.id &&
+            w.english.toLowerCase().trim() !== normalizedEng &&
+            w.vietnamese.toLowerCase().trim() !== normalizedVi
+        );
+
+        const shuffledPool = [...validDistractorPool].sort(() => Math.random() - 0.5);
+        const optionsSet = new Set<string>([answerText.toLowerCase().trim()]);
+        const distractors: typeof sectionWords = [];
+
+        for (const w of shuffledPool) {
+          if (distractors.length >= 3) break;
+          const optText = type === "auto_en_vi" ? w.vietnamese : w.english;
+          const normalizedOptText = optText.toLowerCase().trim();
+          if (!optionsSet.has(normalizedOptText)) {
+            optionsSet.add(normalizedOptText);
+            distractors.push(w);
+          }
+        }
+
+        if (distractors.length < 3) {
+          const globalPool = words.filter(
+            (w) =>
+              w.id !== word.id &&
+              w.english.toLowerCase().trim() !== normalizedEng &&
+              w.vietnamese.toLowerCase().trim() !== normalizedVi
+          ).sort(() => Math.random() - 0.5);
+
+          for (const w of globalPool) {
+            if (distractors.length >= 3) break;
+            const optText = type === "auto_en_vi" ? w.vietnamese : w.english;
+            const normalizedOptText = optText.toLowerCase().trim();
+            if (!optionsSet.has(normalizedOptText)) {
+              optionsSet.add(normalizedOptText);
+              distractors.push(w);
+            }
+          }
+        }
+
+        const options = [...distractors, word]
+          .map((o) => (type === "auto_en_vi" ? o.vietnamese : o.english))
+          .sort(() => Math.random() - 0.5);
+
+        const correctAnswerIndex = options.indexOf(answerText);
+
+        return {
+          id: generateQuestionId(lessonId || "BH"),
+          question: type === "auto_en_vi" ? word.english : word.vietnamese,
+          options,
+          correctAnswerIndex,
+          explanation: "",
+        };
+      });
+
+      const quizTitle =
+        type === "auto_en_vi"
+          ? `Trắc nghiệm Anh - Việt (${secTitle})`
+          : `Trắc nghiệm Việt - Anh (${secTitle})`;
+
+      const currentSectionOrder = secObj?.sortOrder ?? 0;
+      const attachedQuizzes = quizSections.filter((q) => q.parentSectionId === sectionId);
+      let maxAttachedOrder = currentSectionOrder;
+      attachedQuizzes.forEach((q) => {
+        if (q.sortOrder !== undefined && q.sortOrder > maxAttachedOrder) {
+          maxAttachedOrder = q.sortOrder;
+        }
+      });
+
+      const newSortOrder = maxAttachedOrder + 10;
+
+      await addDoc(
+        collection(db, `courses/${courseId}/lessons/${lessonId}/quizSections`),
+        {
+          title: quizTitle,
+          type,
+          questions,
+          parentSectionId: sectionId,
+          sortOrder: newSortOrder,
+          createdAt: new Date().toISOString(),
+        }
+      );
+
+      alert(`Đã tạo ${quizTitle} thành công!`);
+      fetchLessonAndWords();
+    } catch (e) {
+      console.error("Lỗi khi tạo trắc nghiệm tự động:", e);
+      alert("Lỗi khi tạo trắc nghiệm tự động");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleAddScrambledFromSection = async (
+    sectionId: string,
+    sectionWords: Word[]
+  ) => {
+    if (!courseId || !lessonId || user?.role !== "teacher") return;
+
+    const validWords = sectionWords.filter(
+      (w) => w.example && w.example.trim() && w.viexample && w.viexample.trim()
+    );
+
+    if (validWords.length === 0) {
+      alert(
+        "Không có từ vựng nào trong section này có cả ví dụ (example) và dịch nghĩa ví dụ (viexample) để tạo bài tập Sắp xếp câu."
+      );
+      return;
+    }
+
+    try {
+      setLoading(true);
+      const secObj = vocabSections.find((s) => s.id === sectionId);
+      const secTitle = secObj?.title || "Từ vựng";
+
+      const questions: QuizQuestion[] = validWords.map((w) => ({
+        id: generateQuestionId(lessonId || "BH"),
+        question: w.viexample!.trim(),
+        options: [w.example!.trim()],
+        correctAnswerIndex: 0,
+        explanation: "",
+      }));
+
+      const currentSectionOrder = secObj?.sortOrder ?? 0;
+      const attachedQuizzes = quizSections.filter((q) => q.parentSectionId === sectionId);
+      let maxAttachedOrder = currentSectionOrder;
+      attachedQuizzes.forEach((q) => {
+        if (q.sortOrder !== undefined && q.sortOrder > maxAttachedOrder) {
+          maxAttachedOrder = q.sortOrder;
+        }
+      });
+
+      const newSortOrder = maxAttachedOrder + 10;
+
+      await addDoc(
+        collection(db, `courses/${courseId}/lessons/${lessonId}/quizSections`),
+        {
+          title: `Bài tập Sắp xếp câu (${secTitle})`,
+          type: "scrambled_sentences",
+          questions,
+          parentSectionId: sectionId,
+          sortOrder: newSortOrder,
+          createdAt: new Date().toISOString(),
+        }
+      );
+
+      alert(`Đã tạo Bài tập Sắp xếp câu (${secTitle}) thành công!`);
+      fetchLessonAndWords();
+    } catch (e) {
+      console.error("Lỗi khi tạo bài tập sắp xếp câu:", e);
+      alert("Lỗi khi tạo bài tập Sắp xếp câu!");
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -1232,69 +1534,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     }
   };
 
-  const handleAddScrambledFromWords = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
 
-    // Filter words that have both example and viexample
-    const validWords = words.filter(
-      (w) => w.example && w.example.trim() && w.viexample && w.viexample.trim(),
-    );
-
-    if (validWords.length === 0) {
-      alert(
-        "Không có từ vựng nào có cả ví dụ (example) và dịch nghĩa ví dụ (viexample) để tạo bài tập Sắp xếp câu.",
-      );
-      return;
-    }
-
-    try {
-      setLoading(true);
-      // Map valid words to the scrambled questions, with id as the index/number ("số thứ tự từ")
-      const questions = words
-        .map((w) => {
-          if (
-            w.example &&
-            w.example.trim() &&
-            w.viexample &&
-            w.viexample.trim()
-          ) {
-            return {
-              id: generateQuestionId(lessonId || "BH"),
-              question: w.viexample.trim(),
-              options: [w.example.trim()],
-              correctAnswerIndex: 0,
-              explanation: "",
-            };
-          }
-          return null;
-        })
-        .filter(Boolean) as QuizQuestion[];
-
-      if (questions.length === 0) {
-        alert("Không tạo được câu hỏi nào.");
-        setLoading(false);
-        return;
-      }
-
-      await addDoc(
-        collection(db, `courses/${courseId}/lessons/${lessonId}/quizSections`),
-        {
-          title: "Bài tập Sắp xếp câu từ Từ vựng",
-          type: "scrambled_sentences",
-          questions,
-          createdAt: new Date().toISOString(),
-        },
-      );
-
-      alert("Đã tạo bài tập Sắp xếp câu từ ví dụ từ vựng thành công!");
-      fetchLessonAndWords();
-    } catch (e) {
-      console.error(e);
-      alert("Lỗi khi tạo bài tập Sắp xếp câu từ ví dụ từ vựng!");
-    } finally {
-      setLoading(false);
-    }
-  };
 
   const deleteQuizSection = async (id: string) => {
     if (!confirm("Xóa phần trắc nghiệm này?")) return;
@@ -1400,21 +1640,205 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         />
       )}
 
+      {/* VOCABULARY SECTIONS & ATTACHED QUIZZES */}
       {courseId && lessonId && lesson && (
-        <VocabularySection
-          user={user}
-          courseId={courseId}
-          lessonId={lessonId}
-          words={words}
-          isCollapsed={isSectionCollapsed("vocabulary")}
-          onToggle={() => toggleSection("vocabulary")}
-          pinnedWordIds={pinnedWordIds}
-          onTogglePin={togglePin}
-          onViewDetail={(w) => setSelectedWord(w)}
-          onRefresh={fetchLessonAndWords}
-          onAddScrambled={handleAddScrambledFromWords}
-          vocabularyTitle={lesson.vocabularyTitle}
-        />
+        <div className="space-y-6">
+          {vocabSections.map((sec) => {
+            const sectionWords = words.filter(
+              (w) => (w.sectionId || "default") === sec.id
+            );
+            const attachedQuizzes = quizSections.filter(
+              (q) => q.parentSectionId === sec.id
+            );
+
+            return (
+              <div key={sec.id} className="space-y-3">
+                <TuVungSection
+                  user={user}
+                  courseId={courseId}
+                  lessonId={lessonId}
+                  section={sec}
+                  words={sectionWords}
+                  isCollapsed={isSectionCollapsed(`vocab_${sec.id}`)}
+                  onToggle={() => toggleSection(`vocab_${sec.id}`)}
+                  pinnedWordIds={pinnedWordIds}
+                  onTogglePin={togglePin}
+                  onViewDetail={(w) => setSelectedWord(w)}
+                  onRefresh={fetchLessonAndWords}
+                  onAddScrambled={handleAddScrambledFromSection}
+                  onAddAutoQuiz={handleAddAutoQuizFromSection}
+                  onDeleteSection={handleDeleteVocabSection}
+                  onUpdateTitle={handleUpdateVocabSectionTitle}
+                  canDeleteSection={vocabSections.length > 1}
+                />
+
+                {attachedQuizzes.length > 0 && (
+                  <div className="pl-2 sm:pl-4 border-l-2 border-emerald-300 space-y-3 my-3">
+                    <p className="text-xs font-semibold text-emerald-800 uppercase tracking-wider flex items-center gap-1">
+                      <Sparkles size={14} className="text-emerald-600" /> Bài tập của "{sec.title}"
+                    </p>
+                    {attachedQuizzes.map((quiz) => (
+                      <div
+                        key={quiz.id}
+                        className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden"
+                      >
+                        <div
+                          className="py-2 px-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-1 cursor-pointer"
+                          onClick={() => toggleSection(quiz.id)}
+                        >
+                          <div className="flex items-center gap-2">
+                            <RefreshCw className="tahhXanh" size={24} />
+                            {editingQuizTitleId === quiz.id && user?.role === "teacher" ? (
+                              <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
+                                <input
+                                  type="text"
+                                  value={tempQuizTitle}
+                                  onChange={(e) => setTempQuizTitle(e.target.value)}
+                                  onKeyDown={(e) => {
+                                    if (e.key === "Enter") handleUpdateQuizTitle(quiz.id);
+                                    if (e.key === "Escape") setEditingQuizTitleId(null);
+                                  }}
+                                  className="px-2 py-1 text-sm border-2 border-purple-500 rounded-lg focus:outline-none font-bold text-slate-800 bg-white"
+                                  autoFocus
+                                />
+                                <button
+                                  onClick={() => handleUpdateQuizTitle(quiz.id)}
+                                  className="p-1 text-emerald-600 hover:bg-emerald-50 rounded transition cursor-pointer"
+                                >
+                                  <Check size={16} />
+                                </button>
+                                <button
+                                  onClick={() => {
+                                    setEditingQuizTitleId(null);
+                                  }}
+                                  className="p-1 text-red-500 hover:bg-red-50 rounded transition cursor-pointer"
+                                >
+                                  <X size={16} />
+                                </button>
+                              </div>
+                            ) : (
+                              <div className="flex items-center gap-2 group">
+                                <h2 className="text-xl font-bold text-slate-800">
+                                  {quiz.title}
+                                </h2>
+                                {user?.role === "teacher" && (
+                                  <button
+                                    onClick={(e) => {
+                                      e.stopPropagation();
+                                      setTempQuizTitle(quiz.title);
+                                      setEditingQuizTitleId(quiz.id);
+                                    }}
+                                    className="p-1 text-slate-400 hover:text-purple-600 hover:bg-purple-50 rounded opacity-0 group-hover:opacity-100 transition cursor-pointer"
+                                    title="Sửa tiêu đề"
+                                  >
+                                    <Edit3 size={14} />
+                                  </button>
+                                )}
+                              </div>
+                            )}
+                          </div>
+
+                          {/* Right Side Actions & Controls */}
+                          <div className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
+                            {user?.role === "teacher" && (
+                              <button
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  deleteQuizSection(quiz.id);
+                                }}
+                                className="p-2 text-slate-400 hover:text-red-500 hover:bg-white rounded-lg transition"
+                                title="Xóa session"
+                              >
+                                <Trash2 size={18} />
+                              </button>
+                            )}
+
+                            <div 
+                              className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-amber-700 transition"
+                              onClick={() => toggleSection(quiz.id)}
+                            >
+                              <span>{isSectionCollapsed(quiz.id) ? "Hiện nội dung" : "Thu gọn"}</span>
+                              {isSectionCollapsed(quiz.id) ? (
+                                <ChevronDown
+                                  size={18}
+                                  className="text-amber-600"
+                                  strokeWidth={3}
+                                />
+                              ) : (
+                                <ChevronUp
+                                  size={18}
+                                  className="text-amber-600"
+                                  strokeWidth={3}
+                                />
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        {!isSectionCollapsed(quiz.id) && (
+                          <div className="p-2 sm:p-3">
+                            {quiz.type === "scrambled_sentences" ? (
+                              <ScrambledSentencesList
+                                quizId={quiz.id}
+                                questionList={quiz.questions.map((q) => ({
+                                  id: q.id,
+                                  correctSentence: q.options[0],
+                                  vietnameseMeaning: q.question,
+                                }))}
+                                user={user}
+                                courseId={courseId}
+                                lessonId={lessonId}
+                                initialAnswers={scrambledAnswers[quiz.id]}
+                                onAnswersChange={(qId, sAns) => {
+                                  setScrambledAnswers((prev) => {
+                                    const updated = { ...prev, [qId]: sAns };
+                                    saveLessonProgress(quizAnswers, updated);
+                                    return updated;
+                                  });
+                                }}
+                                onRequireAuth={onRequireAuth}
+                              />
+                            ) : (
+                              <MultipleChoiceExercise
+                                quiz={quiz}
+                                user={user}
+                                courseId={courseId}
+                                lessonId={lessonId}
+                                initialAnswers={quizAnswers[quiz.id]}
+                                onAnswersChange={(qId, qAns) => {
+                                  setQuizAnswers((prev) => {
+                                    const updated = { ...prev, [qId]: qAns };
+                                    saveLessonProgress(updated, scrambledAnswers, inlineChoiceAnswers, fillInAnswers);
+                                    return updated;
+                                  });
+                                }}
+                                onRequireAuth={onRequireAuth}
+                                pronounceQuestion={!!pronounceQuestion[quiz.id]}
+                                pronounceAnswer={!!pronounceAnswer[quiz.id]}
+                                onRefresh={fetchLessonAndWords}
+                              />
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+
+          {user?.role === "teacher" && (
+            <div className="flex justify-center pt-2 pb-4">
+              <button
+                onClick={handleAddVocabSection}
+                className="flex items-center gap-2 bg-emerald-50 border-2 border-dashed border-emerald-300 text-emerald-700 hover:bg-emerald-100 hover:border-emerald-400 px-6 py-3 rounded-2xl transition font-bold text-sm shadow-sm cursor-pointer"
+              >
+                <Plus size={20} /> Thêm Section Từ Vựng Mới
+              </button>
+            </div>
+          )}
+        </div>
       )}
 
       {/* SENTENCES SECTION */}
@@ -1445,7 +1869,9 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
 
       {/* QUIZ SECTIONS */}
       <div className="space-y-2">
-        {quizSections.map((quiz) => (
+        {quizSections
+          .filter((quiz) => !quiz.parentSectionId || !vocabSections.some((s) => s.id === quiz.parentSectionId))
+          .map((quiz) => (
           <div
             key={quiz.id}
             className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden"

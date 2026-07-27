@@ -448,7 +448,6 @@ export default function WordBankGapFillExercise({
                     const gap = gaps[partIdx];
                     const gapKey = `${q.id}_${gap?.id || partIdx}`;
                     const userVal = answers[gapKey] || "";
-                    const isActive = activeGapKey === gapKey;
 
                     // Evaluate correct/incorrect if submitted
                     const isGapCorrectVal =
@@ -485,8 +484,6 @@ export default function WordBankGapFillExercise({
                   );
 
                   // Extract number pattern like (1), (2), etc.
-                  const preText = q.sentence || "";
-                  const matchNum = preText.match(/\((\d+)\)/);
                   const gapLabel = `Chỗ trống (${getGapIndex(quiz.questions, qIdx, gapIdx)})`;
 
                   if(!gap.acceptedAnswers || gap.acceptedAnswers.length === 0){
@@ -558,7 +555,6 @@ export default function WordBankGapFillExercise({
                     const gap = gaps[partIdx];
                     const gapKey = `${q.id}_${gap?.id || partIdx}`;
                     const userVal = answers[gapKey] || "";
-                    const isActive = activeGapKey === gapKey;
 
                     // Evaluate correct/incorrect if submitted
                     const isGapCorrectVal =

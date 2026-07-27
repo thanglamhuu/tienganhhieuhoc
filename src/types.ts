@@ -81,7 +81,15 @@ export interface Lesson {
     urlCsv: string;
     urlFolderAudio: string;
   };
+  vocabSections?: VocabSection[];
   createdAt: string;
+}
+
+export interface VocabSection {
+  id: string;
+  title: string;
+  sortOrder?: number;
+  createdAt?: string;
 }
 
 export interface ReadingSection {
@@ -108,6 +116,7 @@ export interface Word {
   difficulty?: Difficulty;
   partsOfSpeech?: string;
   lessonId: string;
+  sectionId?: string;
   createdAt: string;
 }
 
@@ -233,6 +242,7 @@ export interface QuizSection {
   isParagraphMode?: boolean;
   paragraphSegments?: ParagraphSegment[];
   sortOrder?: number;
+  parentSectionId?: string;
   pronounceQuestion?: boolean;
   pronounceAnswer?: boolean;
 }

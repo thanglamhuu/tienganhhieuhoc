@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
 import { Loader2, ArrowLeft, Volume2, RotateCcw, ThumbsUp, Check, Pin, PinOff } from 'lucide-react';
 import { collection, query, getDocs, setDoc, doc, getDoc, deleteDoc } from 'firebase/firestore';
 import { db } from '../firebase';
@@ -8,6 +8,8 @@ import { useAutoIpa } from '../components/AutoIpa';
 
 export default function FlashcardPage({ user, mode = 'lesson' }: { user: UserProfile, mode?: 'lesson' | 'pinned' }) {
   const { courseId, lessonId } = useParams<{ courseId: string, lessonId: string }>();
+  const [searchParams] = useSearchParams();
+  const sectionId = searchParams.get('sectionId');
   const navigate = useNavigate();
   
   const [words, setWords] = useState<Word[]>([]);
@@ -32,7 +34,10 @@ export default function FlashcardPage({ user, mode = 'lesson' }: { user: UserPro
           const q = query(collection(db, `courses/${courseId}/lessons/${lessonId}/words`));
           snapshot = await getDocs(q);
         }
-        const data = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Word));
+        let data = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Word));
+        if (mode === 'lesson' && sectionId) {
+          data = data.filter(w => (w.sectionId || 'default') === sectionId);
+        }
         // Shuffle words
         setWords(data.sort(() => Math.random() - 0.5));
 

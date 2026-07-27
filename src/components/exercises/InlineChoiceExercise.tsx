@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Check, X, RotateCcw, Eye, EyeOff, Edit3, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
+import { Check, X, RotateCcw, Edit3, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import confetti from "canvas-confetti";
 import { UserProfile, QuizSection, InlineChoiceSegment, InlineChoiceOption } from "../../types";

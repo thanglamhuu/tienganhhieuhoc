@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, useSearchParams } from "react-router-dom";
 import { collection, query, getDocs } from "firebase/firestore";
 import { db } from "../firebase";
 import { ArrowLeft, Check, FastForward, Lightbulb } from "lucide-react";
@@ -17,6 +17,8 @@ export default function SpellingTestPage({
     courseId: string;
     lessonId: string;
   }>();
+  const [searchParams] = useSearchParams();
+  const sectionId = searchParams.get("sectionId");
   const navigate = useNavigate();
 
   const [words, setWords] = useState<Word[]>([]);
@@ -64,9 +66,12 @@ export default function SpellingTestPage({
             collection(db, `courses/${courseId}/lessons/${lessonId}/words`),
           );
           snapshot = await getDocs(q);
-          const data = snapshot.docs.map(
+          let data = snapshot.docs.map(
             (doc) => ({ id: doc.id, ...doc.data() }) as Word,
           );
+          if (mode === "lesson" && sectionId) {
+            data = data.filter((w) => (w.sectionId || "default") === sectionId);
+          }
           setWords(data.sort(() => Math.random() - 0.5));
         }
       } catch (e) {
