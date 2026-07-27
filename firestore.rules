@@ -76,6 +76,11 @@ service cloud.firestore {
           allow write: if isTeacher();
         }
 
+        match /vocabSections/{vocabSectionId} {
+          allow read: if true;
+          allow write: if isTeacher();
+        }
+
         match /quizSections/{quizId} {
           allow read: if true;
           allow write: if isTeacher();
