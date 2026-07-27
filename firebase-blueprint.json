@@ -252,6 +252,9 @@
       "schema": { "$ref": "#/entities/Word" },
       "description": "Words in a lesson"
     },
+    "/courses/{courseId}/lessons/{lessonId}/vocabSections/{secId}": {
+      "description": "Vocabulary sections in a lesson"
+    },
     "/courses/{courseId}/lessons/{lessonId}/quizzes/{quizId}": {
       "schema": { "$ref": "#/entities/Quiz" },
       "description": "Quizzes in a lesson"

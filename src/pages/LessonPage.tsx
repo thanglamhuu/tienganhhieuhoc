@@ -15,7 +15,6 @@ import {
   ArrowUp,
   ArrowDown,
   ChevronsUp,
-  Sparkles,
 } from "lucide-react";
 
 import {
@@ -1640,238 +1639,9 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         />
       )}
 
-      {/* VOCABULARY SECTIONS & ATTACHED QUIZZES */}
-      {courseId && lessonId && lesson && (
-        <div className="space-y-6">
-          {vocabSections.map((sec) => {
-            const sectionWords = words.filter(
-              (w) => (w.sectionId || "default") === sec.id
-            );
-            const attachedQuizzes = quizSections.filter(
-              (q) => q.parentSectionId === sec.id
-            );
-
-            return (
-              <div key={sec.id} className="space-y-3">
-                <TuVungSection
-                  user={user}
-                  courseId={courseId}
-                  lessonId={lessonId}
-                  section={sec}
-                  words={sectionWords}
-                  isCollapsed={isSectionCollapsed(`vocab_${sec.id}`)}
-                  onToggle={() => toggleSection(`vocab_${sec.id}`)}
-                  pinnedWordIds={pinnedWordIds}
-                  onTogglePin={togglePin}
-                  onViewDetail={(w) => setSelectedWord(w)}
-                  onRefresh={fetchLessonAndWords}
-                  onAddScrambled={handleAddScrambledFromSection}
-                  onAddAutoQuiz={handleAddAutoQuizFromSection}
-                  onDeleteSection={handleDeleteVocabSection}
-                  onUpdateTitle={handleUpdateVocabSectionTitle}
-                  canDeleteSection={vocabSections.length > 1}
-                />
-
-                {attachedQuizzes.length > 0 && (
-                  <div className="pl-2 sm:pl-4 border-l-2 border-emerald-300 space-y-3 my-3">
-                    <p className="text-xs font-semibold text-emerald-800 uppercase tracking-wider flex items-center gap-1">
-                      <Sparkles size={14} className="text-emerald-600" /> Bài tập của "{sec.title}"
-                    </p>
-                    {attachedQuizzes.map((quiz) => (
-                      <div
-                        key={quiz.id}
-                        className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden"
-                      >
-                        <div
-                          className="py-2 px-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-1 cursor-pointer"
-                          onClick={() => toggleSection(quiz.id)}
-                        >
-                          <div className="flex items-center gap-2">
-                            <RefreshCw className="tahhXanh" size={24} />
-                            {editingQuizTitleId === quiz.id && user?.role === "teacher" ? (
-                              <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
-                                <input
-                                  type="text"
-                                  value={tempQuizTitle}
-                                  onChange={(e) => setTempQuizTitle(e.target.value)}
-                                  onKeyDown={(e) => {
-                                    if (e.key === "Enter") handleUpdateQuizTitle(quiz.id);
-                                    if (e.key === "Escape") setEditingQuizTitleId(null);
-                                  }}
-                                  className="px-2 py-1 text-sm border-2 border-purple-500 rounded-lg focus:outline-none font-bold text-slate-800 bg-white"
-                                  autoFocus
-                                />
-                                <button
-                                  onClick={() => handleUpdateQuizTitle(quiz.id)}
-                                  className="p-1 text-emerald-600 hover:bg-emerald-50 rounded transition cursor-pointer"
-                                >
-                                  <Check size={16} />
-                                </button>
-                                <button
-                                  onClick={() => {
-                                    setEditingQuizTitleId(null);
-                                  }}
-                                  className="p-1 text-red-500 hover:bg-red-50 rounded transition cursor-pointer"
-                                >
-                                  <X size={16} />
-                                </button>
-                              </div>
-                            ) : (
-                              <div className="flex items-center gap-2 group">
-                                <h2 className="text-xl font-bold text-slate-800">
-                                  {quiz.title}
-                                </h2>
-                                {user?.role === "teacher" && (
-                                  <button
-                                    onClick={(e) => {
-                                      e.stopPropagation();
-                                      setTempQuizTitle(quiz.title);
-                                      setEditingQuizTitleId(quiz.id);
-                                    }}
-                                    className="p-1 text-slate-400 hover:text-purple-600 hover:bg-purple-50 rounded opacity-0 group-hover:opacity-100 transition cursor-pointer"
-                                    title="Sửa tiêu đề"
-                                  >
-                                    <Edit3 size={14} />
-                                  </button>
-                                )}
-                              </div>
-                            )}
-                          </div>
-
-                          {/* Right Side Actions & Controls */}
-                          <div className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
-                            {user?.role === "teacher" && (
-                              <button
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  deleteQuizSection(quiz.id);
-                                }}
-                                className="p-2 text-slate-400 hover:text-red-500 hover:bg-white rounded-lg transition"
-                                title="Xóa session"
-                              >
-                                <Trash2 size={18} />
-                              </button>
-                            )}
-
-                            <div 
-                              className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-amber-700 transition"
-                              onClick={() => toggleSection(quiz.id)}
-                            >
-                              <span>{isSectionCollapsed(quiz.id) ? "Hiện nội dung" : "Thu gọn"}</span>
-                              {isSectionCollapsed(quiz.id) ? (
-                                <ChevronDown
-                                  size={18}
-                                  className="text-amber-600"
-                                  strokeWidth={3}
-                                />
-                              ) : (
-                                <ChevronUp
-                                  size={18}
-                                  className="text-amber-600"
-                                  strokeWidth={3}
-                                />
-                              )}
-                            </div>
-                          </div>
-                        </div>
-
-                        {!isSectionCollapsed(quiz.id) && (
-                          <div className="p-2 sm:p-3">
-                            {quiz.type === "scrambled_sentences" ? (
-                              <ScrambledSentencesList
-                                quizId={quiz.id}
-                                questionList={quiz.questions.map((q) => ({
-                                  id: q.id,
-                                  correctSentence: q.options[0],
-                                  vietnameseMeaning: q.question,
-                                }))}
-                                user={user}
-                                courseId={courseId}
-                                lessonId={lessonId}
-                                initialAnswers={scrambledAnswers[quiz.id]}
-                                onAnswersChange={(qId, sAns) => {
-                                  setScrambledAnswers((prev) => {
-                                    const updated = { ...prev, [qId]: sAns };
-                                    saveLessonProgress(quizAnswers, updated);
-                                    return updated;
-                                  });
-                                }}
-                                onRequireAuth={onRequireAuth}
-                              />
-                            ) : (
-                              <MultipleChoiceExercise
-                                quiz={quiz}
-                                user={user}
-                                courseId={courseId}
-                                lessonId={lessonId}
-                                initialAnswers={quizAnswers[quiz.id]}
-                                onAnswersChange={(qId, qAns) => {
-                                  setQuizAnswers((prev) => {
-                                    const updated = { ...prev, [qId]: qAns };
-                                    saveLessonProgress(updated, scrambledAnswers, inlineChoiceAnswers, fillInAnswers);
-                                    return updated;
-                                  });
-                                }}
-                                onRequireAuth={onRequireAuth}
-                                pronounceQuestion={!!pronounceQuestion[quiz.id]}
-                                pronounceAnswer={!!pronounceAnswer[quiz.id]}
-                                onRefresh={fetchLessonAndWords}
-                              />
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            );
-          })}
-
-          {user?.role === "teacher" && (
-            <div className="flex justify-center pt-2 pb-4">
-              <button
-                onClick={handleAddVocabSection}
-                className="flex items-center gap-2 bg-emerald-50 border-2 border-dashed border-emerald-300 text-emerald-700 hover:bg-emerald-100 hover:border-emerald-400 px-6 py-3 rounded-2xl transition font-bold text-sm shadow-sm cursor-pointer"
-              >
-                <Plus size={20} /> Thêm Section Từ Vựng Mới
-              </button>
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* SENTENCES SECTION */}
-      <SectionMauCau
-        user={user}
-        sentencesData={sentencesData}
-        loadingSentences={loadingSentences}
-        isCollapsed={isSectionCollapsed("sentences")}
-        onToggle={() => toggleSection("sentences")}
-        isConfigOpen={isSentencesConfigOpen}
-        onToggleConfig={() =>
-          setIsSentencesConfigOpen(!isSentencesConfigOpen)
-        }
-        csvUrl={sentencesCsvUrl}
-        onCsvUrlChange={setSentencesCsvUrl}
-        audioFolder={sentencesAudioFolder}
-        onAudioFolderChange={setSentencesAudioFolder}
-        onSaveConfig={handleSaveSentencesConfig}
-        onCancelConfig={() => setIsSentencesConfigOpen(false)}
-        onCreateEnglishVietnameseQuiz={generateSentencesEnglishVietnameseQuiz}
-        onCreateVietnameseEnglishQuiz={generateSentencesVietnameseEnglishQuiz}
-        onCreateScrambledSentences={generateScrambledSentencesQuiz}
-        courseId={courseId}
-        lessonId={lessonId}
-        sentencesTitle={lesson.sentencesTitle}
-        onRefresh={fetchLessonAndWords}
-      />
-
-      {/* QUIZ SECTIONS */}
-      <div className="space-y-2">
-        {quizSections
-          .filter((quiz) => !quiz.parentSectionId || !vocabSections.some((s) => s.id === quiz.parentSectionId))
-          .map((quiz) => (
+      {/* RENDER QUIZ CARD HELPER */}
+      {(() => {
+        const renderQuizCard = (quiz: QuizSection) => (
           <div
             key={quiz.id}
             className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden"
@@ -2304,7 +2074,96 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
               </div>
             )}
           </div>
-        ))}
+        );
+
+        return (
+          <>
+            {/* VOCABULARY SECTIONS & ATTACHED STANDALONE EXERCISES */}
+            {courseId && lessonId && lesson && (
+              <div className="space-y-4">
+                {vocabSections.map((sec) => {
+                  const sectionWords = words.filter(
+                    (w) => (w.sectionId || "default") === sec.id
+                  );
+                  const attachedQuizzes = quizSections.filter(
+                    (q) => q.parentSectionId === sec.id
+                  );
+
+                  return (
+                    <React.Fragment key={sec.id}>
+                      <TuVungSection
+                        user={user}
+                        courseId={courseId}
+                        lessonId={lessonId}
+                        section={sec}
+                        words={sectionWords}
+                        isCollapsed={isSectionCollapsed(`vocab_${sec.id}`)}
+                        onToggle={() => toggleSection(`vocab_${sec.id}`)}
+                        pinnedWordIds={pinnedWordIds}
+                        onTogglePin={togglePin}
+                        onViewDetail={(w) => setSelectedWord(w)}
+                        onRefresh={fetchLessonAndWords}
+                        onAddScrambled={handleAddScrambledFromSection}
+                        onAddAutoQuiz={handleAddAutoQuizFromSection}
+                        onDeleteSection={handleDeleteVocabSection}
+                        onUpdateTitle={handleUpdateVocabSectionTitle}
+                        canDeleteSection={vocabSections.length > 1}
+                      />
+
+                      {/* Standalone independent quiz sections generated from this vocab section */}
+                      {attachedQuizzes.map((quiz) => renderQuizCard(quiz))}
+                    </React.Fragment>
+                  );
+                })}
+
+                {user?.role === "teacher" && (
+                  <div className="flex justify-center pt-2 pb-2">
+                    <button
+                      onClick={handleAddVocabSection}
+                      className="flex items-center gap-2 bg-emerald-50 border-2 border-dashed border-emerald-300 text-emerald-700 hover:bg-emerald-100 hover:border-emerald-400 px-6 py-3 rounded-2xl transition font-bold text-sm shadow-sm cursor-pointer"
+                    >
+                      <Plus size={20} /> Thêm Section Từ Vựng Mới
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* SENTENCES SECTION */}
+            <SectionMauCau
+              user={user}
+              sentencesData={sentencesData}
+              loadingSentences={loadingSentences}
+              isCollapsed={isSectionCollapsed("sentences")}
+              onToggle={() => toggleSection("sentences")}
+              isConfigOpen={isSentencesConfigOpen}
+              onToggleConfig={() =>
+                setIsSentencesConfigOpen(!isSentencesConfigOpen)
+              }
+              csvUrl={sentencesCsvUrl}
+              onCsvUrlChange={setSentencesCsvUrl}
+              audioFolder={sentencesAudioFolder}
+              onAudioFolderChange={setSentencesAudioFolder}
+              onSaveConfig={handleSaveSentencesConfig}
+              onCancelConfig={() => setIsSentencesConfigOpen(false)}
+              onCreateEnglishVietnameseQuiz={generateSentencesEnglishVietnameseQuiz}
+              onCreateVietnameseEnglishQuiz={generateSentencesVietnameseEnglishQuiz}
+              onCreateScrambledSentences={generateScrambledSentencesQuiz}
+              courseId={courseId}
+              lessonId={lessonId}
+              sentencesTitle={lesson.sentencesTitle}
+              onRefresh={fetchLessonAndWords}
+            />
+
+            {/* OTHER QUIZ SECTIONS */}
+            <div className="space-y-4">
+              {quizSections
+                .filter((quiz) => !quiz.parentSectionId || !vocabSections.some((s) => s.id === quiz.parentSectionId))
+                .map((quiz) => renderQuizCard(quiz))}
+            </div>
+          </>
+        );
+      })()}
 
         {user?.role === "teacher" && (
           <div className="p-10 border-2 border-dashed border-slate-200 rounded-3xl flex flex-col items-center gap-6 bg-slate-50/50">
@@ -2408,7 +2267,6 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
             </div>
           </div>
         )}
-      </div>
 
       {/* COLLAPSE ALL SECTIONS */}
       <button
