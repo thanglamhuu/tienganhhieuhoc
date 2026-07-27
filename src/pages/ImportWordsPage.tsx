@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-import { useParams, useNavigate, Link } from "react-router-dom";
+import { useParams, useNavigate, Link, useSearchParams } from "react-router-dom";
 import Papa from "papaparse";
 import { Loader2, ArrowLeft, Upload, X } from "lucide-react";
 import {
@@ -18,6 +18,8 @@ export default function ImportWordsPage({ user }: { user: UserProfile }) {
     courseId: string;
     lessonId: string;
   }>();
+  const [searchParams] = useSearchParams();
+  const targetSectionId = searchParams.get("sectionId") || "default";
   const navigate = useNavigate();
   const [importData, setImportData] = useState<any[]>([]);
   const [showImportModal, setShowImportModal] = useState(false);
@@ -161,6 +163,7 @@ export default function ImportWordsPage({ user }: { user: UserProfile }) {
           explanation: word.explanation?.trim() || "",
           thumbnail: word.thumbnail?.trim() || "",
           lessonId,
+          sectionId: targetSectionId,
         };
 
         const existingDocId = existingWordsMap.get(wordKey);
