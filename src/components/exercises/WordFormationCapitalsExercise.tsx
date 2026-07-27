@@ -321,12 +321,6 @@ export default function WordFormationCapitalsExercise({
                 {/* Question text with inline gaps */}
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 flex-1">
                   {/* Line or Question number */}
-                  {q.number && (
-                    <span className="inline-flex items-center justify-center w-6 h-6 bg-slate-800 text-[#00D2FF] text-xs font-bold rounded-full mr-1 shrink-0">
-                      {q.number}
-                    </span>
-                  )}
-
                   {/* Part 1: textBeforeGap */}
                   {q.textBeforeGap && <span className="text-slate-700 font-medium">{q.textBeforeGap}</span>}
 
@@ -355,7 +349,8 @@ export default function WordFormationCapitalsExercise({
                     // Determine input gap index/label
                     // If there is only 1 question, we might show gapIdx + 1. Or if we want global gap count...
                     // Let's just render the gap index cleanly.
-                    const gapLabelNumber = gap.number || (qIdx * 2 + gapIdx + 1);
+                    // const gapLabelNumber = gap.number || (qIdx * 2 + gapIdx + 1);
+                    const gapLabelNumber = gap.gapId;
 
                     return (
                       <span key={gap.gapId || gapIdx} className="inline-flex items-center gap-0.5 relative">
@@ -419,24 +414,20 @@ export default function WordFormationCapitalsExercise({
 
               {/* Explanations List for each gap in this question */}
               {isSubmitted && hasExplanations && (
-                <div className="bg-amber-50/60 border border-amber-100 rounded-2xl p-0.5 pl-4 space-y-1.5 text-xs text-amber-900 animate-fade-in animate-duration-300">
-                  <div className="font-bold text-amber-850 flex items-center gap-1 mb-1 select-none">
-                    <span>💡</span> Giải thích đáp án:
-                  </div>
+                  <span className="tahhGt">
+                    Giải thích:
                   {q.gaps.map((gap: any, gapIdx: number) => {
                     const gapExpl = gap.explanation || gap.explain || gap.explaination;
                     if (!gapExpl) return null;
-                    const gapLabelNumber = gap.number || (qIdx * 2 + gapIdx + 1);
+                    // const gapLabelNumber = gap.number || (qIdx * 2 + gapIdx + 1);
+                    const gapLabelNumber = gap.gapId;
                     return (
-                      <div key={gapIdx} className="flex items-start gap-1.5 pl-1 leading-relaxed">
-                        <span className="font-extrabold text-amber-800 shrink-0 select-none">
-                          ({gapLabelNumber}) {gap.baseWord ? `${gap.baseWord} ➔ ${gap.answer}` : `Chỗ trống ${gapLabelNumber}`}:
-                        </span>
-                        <span className="font-medium text-amber-950/80">{gapExpl}</span>
-                      </div>
+                      <span >
+                        ({gapLabelNumber}){gap.baseWord ? ` ${gap.baseWord} ➔ ${gap.answer} ` : ` Chỗ trống ${gapLabelNumber}`}:{gapExpl}
+                      </span>
                     );
                   })}
-                </div>
+                </span>
               )}
             </div>
           );
