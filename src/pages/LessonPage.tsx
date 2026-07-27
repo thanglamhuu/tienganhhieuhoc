@@ -1158,8 +1158,13 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         );
         return !hasReadingContent;
       }
-      if (id === "vocabulary") {
+      if (id === "vocabulary" || id === "vocab_default") {
         return words.length === 0;
+      }
+      if (id.startsWith("vocab_")) {
+        const secId = id.replace("vocab_", "");
+        const secWords = words.filter((w) => (w.sectionId || "default") === secId);
+        return secWords.length === 0;
       }
       return true;
     }
@@ -1179,6 +1184,9 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
       vocabulary: true,
       sentences: true,
     };
+    vocabSections.forEach((sec) => {
+      nextCollapsed[`vocab_${sec.id}`] = true;
+    });
     quizSections.forEach((quiz) => {
       nextCollapsed[quiz.id] = true;
     });
