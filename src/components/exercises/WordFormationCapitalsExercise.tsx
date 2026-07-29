@@ -416,7 +416,7 @@ export default function WordFormationCapitalsExercise({
               {isSubmitted && hasExplanations && (
                   <span className="tahhGt">
                     Giải thích:
-                  {q.gaps.map((gap: any, gapIdx: number) => {
+                  {q.gaps.map((gap: any) => {
                     const gapExpl = gap.explanation || gap.explain || gap.explaination;
                     if (!gapExpl) return null;
                     // const gapLabelNumber = gap.number || (qIdx * 2 + gapIdx + 1);
