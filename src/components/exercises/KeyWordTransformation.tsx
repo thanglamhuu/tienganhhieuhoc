@@ -244,7 +244,7 @@ export default function KeyWordTransformation({
               setRawJson(JSON.stringify(quiz.questions || [], null, 2));
               setShowEditModal(true);
             }}
-            className="p-2 text-slate-400 hover:text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition cursor-pointer"
+            className="p-2 text-slate-800 hover:text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition cursor-pointer"
             title="Chỉnh sửa (Giáo viên)"
           >
             <Settings size={18} />
@@ -376,30 +376,7 @@ export default function KeyWordTransformation({
           </div>
         )}
 
-        {/* Explanations list on demand */}
-        {isSubmitted && showAnswers && (
-          <div className="space-y-3 bg-slate-50 border border-slate-200 rounded-2xl p-5 animate-slideUp">
-            <h4 className="text-sm font-bold text-slate-700 border-b border-slate-200 pb-2 flex items-center gap-2">
-              <span>💡</span> Xem tất cả đáp án đúng:
-            </h4>
-            <div className="space-y-2">
-              {quiz.questions?.map((q, idx) => (
-                <div key={q.id} className="text-xs flex items-start gap-2 text-slate-600">
-                  <span className="font-bold text-slate-500">Câu {idx + 1}:</span>
-                  <div>
-                    <span className="font-semibold text-indigo-600">{q.answer}</span>
-                    {q.acceptedAnswers && q.acceptedAnswers.length > 1 && (
-                      <span className="text-slate-400">
-                        {" "}
-                        (Chấp nhận thêm: {q.acceptedAnswers.slice(1).join(", ")})
-                      </span>
-                    )}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+
       </div>
 
       {/* Footer Controls */}
@@ -419,13 +396,6 @@ export default function KeyWordTransformation({
           {isSubmitted ? (
             <>
               <button
-                onClick={() => setShowAnswers(!showAnswers)}
-                className="tahhBtnXanh"
-              >
-                {showAnswers ? <EyeOff size={14} /> : <Eye size={14} />}
-                {showAnswers ? "Ẩn đáp án" : "Xem đáp án"}
-              </button>
-              <button
                 onClick={handleReset}
                 className="tahhBtnTim"
               >
@@ -438,7 +408,7 @@ export default function KeyWordTransformation({
               disabled={Object.keys(answers).length === 0}
               className={`tahhBtnXanh ${
                 Object.keys(answers).length === 0
-                  ? "bg-slate-200 text-slate-400 cursor-not-allowed"
+                  ? "bg-slate-200 text-slate-800 cursor-not-allowed"
                   : ""
               }`}
             >
@@ -460,7 +430,7 @@ export default function KeyWordTransformation({
               </h3>
               <button
                 onClick={() => setShowEditModal(false)}
-                className="text-slate-400 hover:text-slate-600 rounded-lg p-1.5 transition cursor-pointer hover:bg-slate-100"
+                className="text-slate-800 hover:text-slate-600 rounded-lg p-1.5 transition cursor-pointer hover:bg-slate-100"
               >
                 <X size={18} />
               </button>
@@ -562,13 +532,13 @@ export default function KeyWordTransformation({
                       {editQuestions.map((q, idx) => (
                         <div
                           key={q.id}
-                          className="border border-slate-150 rounded-xl p-4 space-y-3 relative group bg-slate-50/50"
+                          className="border border-slate-150 rounded-xl p-4 space-y-3 relative group"
                         >
                           <button
                             onClick={() => {
                               setEditQuestions(editQuestions.filter((item) => item.id !== q.id));
                             }}
-                            className="absolute top-3 right-3 text-slate-400 hover:text-red-500 cursor-pointer transition opacity-0 group-hover:opacity-100"
+                            className="absolute top-3 right-3 text-slate-800 hover:text-red-500 cursor-pointer transition opacity-0 group-hover:opacity-100"
                             title="Xóa câu hỏi này"
                           >
                             <Trash2 size={14} />
@@ -577,7 +547,7 @@ export default function KeyWordTransformation({
                           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <div className="md:col-span-2 grid grid-cols-3 gap-2">
                               <div>
-                                <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                                <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                   Số thứ tự
                                 </label>
                                 <input
@@ -595,20 +565,20 @@ export default function KeyWordTransformation({
                                 />
                               </div>
                               <div className="col-span-2">
-                                <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                                <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                   ID câu hỏi
                                 </label>
                                 <input
                                   type="text"
                                   value={q.id}
                                   disabled
-                                  className="w-full bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs outline-none text-slate-400 cursor-not-allowed"
+                                  className="w-full bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs outline-none text-slate-800 cursor-not-allowed"
                                 />
                               </div>
                             </div>
 
                             <div className="md:col-span-2">
-                              <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                              <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                 Câu gốc (First Sentence)
                               </label>
                               <input
@@ -627,7 +597,7 @@ export default function KeyWordTransformation({
                             </div>
 
                             <div>
-                              <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                              <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                 Keyword (Từ khóa)
                               </label>
                               <input
@@ -646,7 +616,7 @@ export default function KeyWordTransformation({
                             </div>
 
                             <div>
-                              <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                              <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                 Mẫu câu thứ hai (Second Sentence Template)
                               </label>
                               <input
@@ -666,7 +636,7 @@ export default function KeyWordTransformation({
                             </div>
 
                             <div className="md:col-span-2">
-                              <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                              <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                 Đáp án đúng (Phần điền vào chỗ trống hoặc toàn bộ câu biến đổi)
                               </label>
                               <input
@@ -688,7 +658,7 @@ export default function KeyWordTransformation({
                             </div>
 
                             <div className="md:col-span-2">
-                              <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
+                              <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
                                 Giải thích đáp án
                               </label>
                               <input
@@ -728,7 +698,7 @@ export default function KeyWordTransformation({
 
             {/* Modal Footer */}
             <div className="px-6 py-4 bg-slate-50 border-t border-slate-150 flex justify-between items-center">
-              <span className="text-[10px] text-slate-400 font-medium">
+              <span className="text-[10px] text-slate-800 font-medium">
                 Sử dụng form hoặc chỉnh trực tiếp JSON để thiết lập các câu hỏi cho bài tập biến đổi câu.
               </span>
               <div className="flex gap-2">

@@ -38,6 +38,45 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState("");
   const [isSyncing, setIsSyncing] = useState(false);
+  const [sortByActivity, setSortByActivity] = useState(false);
+
+  const formatLastActive = (dateStr?: string) => {
+    if (!dateStr) return "Chưa có hoạt động";
+    try {
+      const d = new Date(dateStr);
+      if (isNaN(d.getTime())) return "Chưa có hoạt động";
+      const now = new Date();
+      const diffMs = now.getTime() - d.getTime();
+      if (diffMs < 0) {
+        return d.toLocaleString("vi-VN", {
+          hour: "2-digit",
+          minute: "2-digit",
+          day: "2-digit",
+          month: "2-digit",
+          year: "numeric",
+        });
+      }
+
+      const diffMins = Math.floor(diffMs / (1000 * 60));
+      const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
+      const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+
+      if (diffMins < 1) return "Vừa xong";
+      if (diffMins < 60) return `${diffMins} phút trước`;
+      if (diffHours < 24) return `${diffHours} giờ trước`;
+      if (diffDays < 7) return `${diffDays} ngày trước`;
+
+      return d.toLocaleString("vi-VN", {
+        hour: "2-digit",
+        minute: "2-digit",
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+      });
+    } catch {
+      return dateStr;
+    }
+  };
 
   // Sync the current user to the leaderboard if not already present or needs update
   const syncCurrentUser = async () => {
@@ -129,9 +168,20 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
     player.displayName.toLowerCase().includes(searchTerm.toLowerCase()),
   );
 
+  const sortedRankings = [...filteredRankings].sort((a, b) => {
+    if (sortByActivity) {
+      const timeA = a.lastActiveAt ? new Date(a.lastActiveAt).getTime() : 0;
+      const timeB = b.lastActiveAt ? new Date(b.lastActiveAt).getTime() : 0;
+      if (timeB !== timeA) {
+        return timeB - timeA;
+      }
+    }
+    return b.score - a.score;
+  });
+
   // Split into Top 3 and Others
-  const top3 = filteredRankings.slice(0, 3);
-  const others = filteredRankings.slice(3);
+  const top3 = sortedRankings.slice(0, 3);
+  const others = sortedRankings.slice(3);
 
   // Sort order of podium display: [2nd, 1st, 3rd]
   const podiumOrder = [];
@@ -207,21 +257,43 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
         </div>
 
         {/* Control bar */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-between items-center bg-slate-950/40 backdrop-blur-xl p-4 rounded-2xl border border-slate-800/80 hover:border-[#6C5CE7]/30 transition duration-300">
-          <div className="relative w-full sm:w-80">
-            <span className="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
-              <Search className="h-4 w-4 text-slate-500" />
-            </span>
-            <input
-              type="text"
-              className="w-full pl-9 pr-4 py-2 border border-slate-800 rounded-xl text-xs bg-slate-900/60 text-white placeholder-slate-500 focus:outline-none focus:border-[#00D2FF] focus:bg-slate-900 transition-all shadow-inner"
-              placeholder="Tìm kiếm họ tên học viên..."
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-            />
+        <div className="flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center bg-slate-950/40 backdrop-blur-xl p-4 rounded-2xl border border-slate-800/80 hover:border-[#6C5CE7]/30 transition duration-300">
+          <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+            <div className="relative w-full sm:w-72">
+              <span className="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                <Search className="h-4 w-4 text-slate-500" />
+              </span>
+              <input
+                type="text"
+                className="w-full pl-9 pr-4 py-2 border border-slate-800 rounded-xl text-xs bg-slate-900/60 text-white placeholder-slate-500 focus:outline-none focus:border-[#00D2FF] focus:bg-slate-900 transition-all shadow-inner"
+                placeholder="Tìm kiếm họ tên học viên..."
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+              />
+            </div>
+
+            {user?.role === "teacher" && (
+              <button
+                onClick={() => setSortByActivity((prev) => !prev)}
+                className={`w-full sm:w-auto px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 transition-all border cursor-pointer shrink-0 ${
+                  sortByActivity
+                    ? "bg-gradient-to-r from-[#6C5CE7] to-[#00D2FF] text-slate-950 font-bold border-[#00D2FF] shadow-[0_0_15px_rgba(0,210,255,0.3)]"
+                    : "bg-slate-900/80 text-slate-300 border-slate-800 hover:bg-slate-800 hover:text-white hover:border-slate-700"
+                }`}
+                title="Sắp xếp danh sách theo Hoạt động gần nhất"
+              >
+                <Clock className={`w-3.5 h-3.5 ${sortByActivity ? "text-slate-950" : "text-[#00D2FF]"}`} />
+                <span>Sắp xếp theo Hoạt động</span>
+                {sortByActivity && (
+                  <span className="text-[10px] bg-slate-950/20 text-slate-950 px-1.5 py-0.5 rounded-md font-extrabold uppercase">
+                    Mới nhất
+                  </span>
+                )}
+              </button>
+            )}
           </div>
 
-          <div className="flex items-center gap-2 text-xs text-slate-400 font-mono">
+          <div className="flex items-center justify-end gap-2 text-xs text-slate-400 font-mono pt-1 sm:pt-0">
             <Clock className="w-4 h-4 text-[#00D2FF]" />
             <span>Tự cập nhật realtime</span>
             {isSyncing && (
@@ -287,8 +359,8 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
           </div>
         ) : (
           <div className="space-y-8">
-            {/* Top 3 Podium Displays (only if search term doesn't break top 3) */}
-            {podiumOrder.length > 0 && !searchTerm && (
+            {/* Top 3 Podium Displays (only if search term or sortByActivity doesn't override layout) */}
+            {podiumOrder.length > 0 && !searchTerm && !sortByActivity && (
               <div className="grid grid-cols-3 gap-3 md:gap-6 items-end pt-10 pb-6">
                 {podiumOrder.map((player) => {
                   const style = getRankBadgeAndColors(player.originalRank);
@@ -409,7 +481,7 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
             <div className="bg-slate-950/40 backdrop-blur-xl rounded-[2rem] border border-slate-800/80 overflow-hidden shadow-xl">
               <div className="px-6 py-4 bg-slate-950/60 border-b border-slate-800/60 flex justify-between items-center">
                 <span className="font-black text-xs uppercase tracking-wider text-slate-400">
-                  Lộ trình thăng tiến
+                  {sortByActivity ? "Xếp theo Hoạt động gần nhất" : "Lộ trình thăng tiến"}
                 </span>
                 <span className="font-black text-xs uppercase tracking-wider text-slate-400">
                   Tổng tích luỹ
@@ -417,8 +489,8 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
               </div>
 
               <div className="divide-y divide-slate-850">
-                {(searchTerm ? filteredRankings : others).map((player, idx) => {
-                  const rankIndex = searchTerm ? idx + 1 : idx + 4;
+                {(searchTerm || sortByActivity ? sortedRankings : others).map((player, idx) => {
+                  const rankIndex = searchTerm || sortByActivity ? idx + 1 : idx + 4;
                   const isCurrentUser = player.uid === user?.uid;
 
                   return (
@@ -495,16 +567,19 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
                               </span>
                             )}
                           </div>
-                          {player.lastActiveAt && (
+                          {player.lastActiveAt ? (
+                            <p
+                              className="text-slate-400 text-[10px] flex items-center gap-1 mt-1 font-mono"
+                              title={new Date(player.lastActiveAt).toLocaleString("vi-VN")}
+                            >
+                              <Clock className="w-3 h-3 text-[#00D2FF]" /> Hoạt động:{" "}
+                              <span className="text-slate-300 font-medium">
+                                {formatLastActive(player.lastActiveAt)}
+                              </span>
+                            </p>
+                          ) : (
                             <p className="text-slate-500 text-[10px] flex items-center gap-1 mt-1 font-mono">
-                              <Clock className="w-3 text-slate-500" /> Hoạt động:{" "}
-                              {new Date(player.lastActiveAt).toLocaleDateString(
-                                "vi-VN",
-                                {
-                                  hour: "2-digit",
-                                  minute: "2-digit",
-                                },
-                              )}
+                              <Clock className="w-3 h-3 text-slate-600" /> Chưa có hoạt động
                             </p>
                           )}
                         </div>
