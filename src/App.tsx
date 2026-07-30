@@ -28,6 +28,7 @@ import {
   Trophy,
   ShieldAlert,
   User,
+  MessageSquare,
 } from "lucide-react";
 import AuthModal from "./components/AuthModal";
 import { backupFirestore, restoreFirestore } from "./utils/backupRestore";
@@ -50,6 +51,8 @@ import SessionTracker from "./components/SessionTracker";
 import ProfilePage from "./pages/ProfilePage";
 import MotivationalQuote from "./components/MotivationalQuote";
 import LandingPage from "./components/LandingPage";
+import FeedbackWidget from "./components/FeedbackWidget";
+import FeedbacksPage from "./pages/FeedbacksPage";
 
 function AppContent() {
   const [user, setUser] = useState<any>(null);
@@ -268,6 +271,14 @@ function AppContent() {
                       {user.role === "teacher" && (
                         <>
                           <Link
+                            to="/admin/feedbacks"
+                            onClick={() => setIsUserMenuOpen(false)}
+                            className="w-full text-left block px-4 py-2 text-sm text-emerald-400 hover:bg-slate-800/60 flex items-center gap-2 transition"
+                          >
+                            <MessageSquare size={16} className="text-emerald-400" /> Quản lý góp ý
+                          </Link>
+
+                          <Link
                             to="/admin/sessions"
                             onClick={() => setIsUserMenuOpen(false)}
                             className="w-full text-left block px-4 py-2 text-sm text-red-400 hover:bg-slate-800/60 flex items-center gap-2 transition"
@@ -364,13 +375,22 @@ function AppContent() {
                     <User size={18} /> Thông tin người dùng
                   </Link>
                   {user.role === "teacher" && (
-                    <Link
-                      to="/admin/sessions"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="block px-3 py-2 rounded-md text-base font-medium text-red-400 hover:text-red-300 hover:bg-slate-800/50 flex items-center gap-2"
-                    >
-                      <ShieldAlert size={18} /> Thống kê thiết bị
-                    </Link>
+                    <>
+                      <Link
+                        to="/admin/feedbacks"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="block px-3 py-2 rounded-md text-base font-medium text-emerald-400 hover:text-emerald-300 hover:bg-slate-800/50 flex items-center gap-2"
+                      >
+                        <MessageSquare size={18} /> Quản lý góp ý
+                      </Link>
+                      <Link
+                        to="/admin/sessions"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="block px-3 py-2 rounded-md text-base font-medium text-red-400 hover:text-red-300 hover:bg-slate-800/50 flex items-center gap-2"
+                      >
+                        <ShieldAlert size={18} /> Thống kê thiết bị
+                      </Link>
+                    </>
                   )}
                   {user.role === "teacher" && (
                     <>
@@ -477,6 +497,10 @@ function AppContent() {
             element={<LeaderboardPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} />}
           />
           <Route
+            path="/admin/feedbacks"
+            element={user?.role === "teacher" ? <FeedbacksPage user={user} /> : <Navigate to="/" />}
+          />
+          <Route
             path="/admin/sessions"
             element={user?.role === "teacher" ? <SessionTrackingPage user={user} /> : <Navigate to="/" />}
           />
@@ -491,12 +515,23 @@ function AppContent() {
         </Routes>
       </main>
 
+      <FeedbackWidget user={user} />
+
       <footer className="bg-[#030408] border-t border-slate-800/60 text-slate-500 mt-auto print:hidden transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
           <div>
             &copy; {new Date().getFullYear()} Tiếng Anh Hiếu Học.
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-6">
+            <a
+              href="https://zalo.me/g/ggjhruunjuorrwelibip"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 transition duration-200 text-slate-400 hover:text-[#00D2FF]"
+            >
+              <img src="/izalo.svg" alt="Zalo" className="w-4 h-4 object-contain" />
+              <span>Group Cộng Đồng Zalo</span>
+            </a>
             <a
               href="https://facebook.com/tienganhhieuhoc"
               target="_blank"
