@@ -75,8 +75,8 @@ export default function QuizCSVImport({
           })
           .filter((item) => item.rawQuestion && item.rawCorrect)
           .map((item) => {
-            const rawOptions = [
-              item.rawCorrect,
+            const rawCorrectStr = item.rawCorrect?.toString()?.trim() || "";
+            const rawChoices = [
               item.rawChoiceA,
               item.rawChoiceB,
               item.rawChoiceC,
@@ -84,17 +84,48 @@ export default function QuizCSVImport({
             ]
               .map(val => val?.toString()?.trim())
               .filter((val): val is string => typeof val === "string" && val !== "");
-            
-            // Lấy các lựa chọn duy nhất, loại bỏ trùng lặp hoặc rỗng
-            const options = Array.from(new Set(rawOptions));
-            
-            const shuffledOptions = [...options].sort(() => Math.random() - 0.5);
-            const correctAnswerIndex = shuffledOptions.indexOf(item.rawCorrect?.toString()?.trim());
+
+            let options: string[] = [];
+            if (rawChoices.length > 0) {
+              if (rawChoices.includes(rawCorrectStr)) {
+                options = [...rawChoices];
+              } else {
+                const upper = rawCorrectStr.toUpperCase();
+                if (["A", "B", "C", "D"].includes(upper)) {
+                  options = [...rawChoices];
+                } else {
+                  options = [rawCorrectStr, ...rawChoices];
+                }
+              }
+            } else {
+              const rawAll = [
+                item.rawCorrect,
+                item.rawChoiceA,
+                item.rawChoiceB,
+                item.rawChoiceC,
+                item.rawChoiceD
+              ]
+                .map(val => val?.toString()?.trim())
+                .filter((val): val is string => typeof val === "string" && val !== "");
+              options = Array.from(new Set(rawAll));
+            }
+
+            options = Array.from(new Set(options.filter(Boolean)));
+
+            let correctAnswerIndex = options.indexOf(rawCorrectStr);
+            if (correctAnswerIndex === -1) {
+              const upper = rawCorrectStr.toUpperCase();
+              if (upper === "A" && options.length > 0) correctAnswerIndex = 0;
+              else if (upper === "B" && options.length > 1) correctAnswerIndex = 1;
+              else if (upper === "C" && options.length > 2) correctAnswerIndex = 2;
+              else if (upper === "D" && options.length > 3) correctAnswerIndex = 3;
+              else correctAnswerIndex = 0;
+            }
 
             return {
               id: generateQuestionId(lessonId || "BH"),
               question: item.rawQuestion?.toString()?.trim() || "",
-              options: shuffledOptions,
+              options,
               correctAnswerIndex: correctAnswerIndex >= 0 ? correctAnswerIndex : 0,
               explanation: item.rawExplanation?.toString()?.trim() || "",
             };

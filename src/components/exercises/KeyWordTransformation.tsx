@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
+import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
@@ -28,7 +28,6 @@ export default function KeyWordTransformation({
 }: KeyWordTransformationProps) {
   const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers || {});
   const [isSubmitted, setIsSubmitted] = useState(false);
-  const [showAnswers, setShowAnswers] = useState(false);
 
   // Teacher edit states
   const [showEditModal, setShowEditModal] = useState(false);
@@ -127,7 +126,6 @@ export default function KeyWordTransformation({
   const handleReset = () => {
     setAnswers({});
     setIsSubmitted(false);
-    setShowAnswers(false);
     onAnswersChange?.(quiz.id, {});
   };
 
