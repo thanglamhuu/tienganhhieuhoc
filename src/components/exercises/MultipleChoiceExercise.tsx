@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { RotateCcw, Award, Check, Edit3, X } from "lucide-react";
+import { RotateCcw, Award, Check, Edit3, X, Plus, Trash2 } from "lucide-react";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import confetti from "canvas-confetti";
@@ -217,6 +217,34 @@ export default function MultipleChoiceExercise({
   const openEditQuestion = (qIdx: number, question: QuizQuestion) => {
     setEditingQuestionIdx(qIdx);
     setEditQuestionData(JSON.parse(JSON.stringify(question)));
+  };
+
+  const handleDeleteOption = (optIdx: number) => {
+    if (!editQuestionData) return;
+    if (editQuestionData.options.length <= 2) {
+      alert("Mỗi câu hỏi trắc nghiệm cần tối thiểu 2 lựa chọn.");
+      return;
+    }
+    const newOpts = editQuestionData.options.filter((_, i) => i !== optIdx);
+    let newCorrect = editQuestionData.correctAnswerIndex;
+    if (optIdx === editQuestionData.correctAnswerIndex) {
+      newCorrect = Math.min(optIdx, newOpts.length - 1);
+    } else if (optIdx < editQuestionData.correctAnswerIndex) {
+      newCorrect = editQuestionData.correctAnswerIndex - 1;
+    }
+    setEditQuestionData({
+      ...editQuestionData,
+      options: newOpts,
+      correctAnswerIndex: newCorrect,
+    });
+  };
+
+  const handleAddOption = () => {
+    if (!editQuestionData) return;
+    setEditQuestionData({
+      ...editQuestionData,
+      options: [...editQuestionData.options, ""],
+    });
   };
 
   const handleSaveQuestion = async () => {
@@ -555,9 +583,18 @@ export default function MultipleChoiceExercise({
               </div>
 
               <div>
-                <label className="block text-sm font-bold text-slate-700 mb-1">
-                  Các lựa chọn (chọn nút bên phải để đặt làm đáp án đúng)
-                </label>
+                <div className="flex justify-between items-center mb-2">
+                  <label className="block text-sm font-bold text-slate-700">
+                    Các lựa chọn (chọn nút bên phải để đặt làm đáp án đúng)
+                  </label>
+                  <button
+                    type="button"
+                    onClick={handleAddOption}
+                    className="text-xs font-bold text-purple-600 hover:text-purple-800 bg-purple-50 hover:bg-purple-100 px-3 py-1.5 rounded-xl border border-purple-200 transition flex items-center gap-1.5 cursor-pointer shadow-sm active:scale-95"
+                  >
+                    <Plus size={14} /> Thêm lựa chọn
+                  </button>
+                </div>
                 <div className="space-y-3">
                   {editQuestionData.options.map((opt, idx) => (
                     <div key={idx} className="flex gap-2 items-center">
@@ -567,6 +604,7 @@ export default function MultipleChoiceExercise({
                       <input
                         type="text"
                         className="flex-1 border-2 border-slate-200 rounded-xl px-4 py-2 focus:outline-none focus:border-purple-500 transition text-sm"
+                        placeholder={`Nhập lựa chọn ${String.fromCharCode(97 + idx).toUpperCase()}...`}
                         value={opt}
                         onChange={(e) => {
                           const newOpts = [...editQuestionData.options];
@@ -578,6 +616,7 @@ export default function MultipleChoiceExercise({
                         }}
                       />
                       <button
+                        type="button"
                         onClick={() =>
                           setEditQuestionData({
                             ...editQuestionData,
@@ -592,6 +631,19 @@ export default function MultipleChoiceExercise({
                         title="Đánh dấu là đáp án đúng"
                       >
                         <Check size={20} />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleDeleteOption(idx)}
+                        disabled={editQuestionData.options.length <= 2}
+                        className={`p-2 rounded-xl border-2 transition flex-shrink-0 ${
+                          editQuestionData.options.length <= 2
+                            ? "border-slate-200 text-slate-300 cursor-not-allowed opacity-50"
+                            : "border-slate-200 text-slate-400 hover:text-red-600 hover:bg-red-50 hover:border-red-200 cursor-pointer"
+                        }`}
+                        title={editQuestionData.options.length <= 2 ? "Cần tối thiểu 2 lựa chọn" : "Xóa lựa chọn này"}
+                      >
+                        <Trash2 size={20} />
                       </button>
                     </div>
                   ))}
