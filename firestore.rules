@@ -113,5 +113,10 @@ service cloud.firestore {
       allow read: if isAuthenticated() && (resource.data.uid == request.auth.uid || isTeacher());
       allow update, delete: if false;
     }
+
+    match /feedbacks/{feedbackId} {
+      allow create: if true;
+      allow read, update, delete: if isTeacher();
+    }
   }
 }
