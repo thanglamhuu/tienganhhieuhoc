@@ -130,24 +130,64 @@ export default function RewriteCorrectionExercise({
     onAnswersChange?.(quiz.id, {});
   };
 
-  const renderSentenceWithBold = (sentence: string, boldText?: string) => {
-    if (!boldText) return <span className="text-slate-700">{sentence}</span>;
-    const index = sentence.toLowerCase().indexOf(boldText.toLowerCase());
-    if (index === -1) {
-      return <span className="text-slate-700">{sentence}</span>;
+  const renderSentenceWithBold = (sentence: string, boldText?: string, questionId?: string) => {
+    const handleClick = (textToFill: string) => {
+      if (questionId && !isSubmitted) {
+        handleInputChange(questionId, textToFill);
+      }
+    };
+
+    if (boldText) {
+      const index = sentence.toLowerCase().indexOf(boldText.toLowerCase());
+      if (index !== -1) {
+        const before = sentence.substring(0, index);
+        const match = sentence.substring(index, index + boldText.length);
+        const after = sentence.substring(index + boldText.length);
+        return (
+          <span className="text-slate-700">
+            {before}
+            <strong
+              onClick={() => handleClick(match)}
+              className={`text-amber-700 font-extrabold underline decoration-2 underline-offset-4 decoration-amber-500 bg-amber-50 px-1 rounded ${
+                !isSubmitted ? "cursor-pointer hover:bg-amber-200 hover:text-amber-900 transition-colors" : ""
+              }`}
+              title={!isSubmitted ? "Nhấp vào đây để điền nhanh vào ô trống" : undefined}
+            >
+              {match}
+            </strong>
+            {after}
+          </span>
+        );
+      }
     }
-    const before = sentence.substring(0, index);
-    const match = sentence.substring(index, index + boldText.length);
-    const after = sentence.substring(index + boldText.length);
-    return (
-      <span className="text-slate-700">
-        {before}
-        <strong className="text-amber-700 font-extrabold underline decoration-2 underline-offset-4 decoration-amber-500 bg-amber-50 px-1 rounded">
-          {match}
-        </strong>
-        {after}
-      </span>
-    );
+
+    // Fallback: check if sentence has <b>...</b> or <strong>...</strong> or **...**
+    const regex = /(<b>|<strong>|\*\*)(.*?)(<\/b>|<\/strong>|\*\*)/gi;
+    const match = regex.exec(sentence);
+    if (match) {
+      const fullMatch = match[0];
+      const boldContent = match[2];
+      const index = sentence.indexOf(fullMatch);
+      const before = sentence.substring(0, index);
+      const after = sentence.substring(index + fullMatch.length);
+      return (
+        <span className="text-slate-700">
+          {before}
+          <strong
+            onClick={() => handleClick(boldContent)}
+            className={`text-amber-700 font-extrabold underline decoration-2 underline-offset-4 decoration-amber-500 bg-amber-50 px-1 rounded ${
+              !isSubmitted ? "cursor-pointer hover:bg-amber-200 hover:text-amber-900 transition-colors" : ""
+            }`}
+            title={!isSubmitted ? "Nhấp vào đây để điền nhanh vào ô trống" : undefined}
+          >
+            {boldContent}
+          </strong>
+          {after}
+        </span>
+      );
+    }
+
+    return <span className="text-slate-700">{sentence}</span>;
   };
 
   // Teacher edit functions
@@ -269,7 +309,7 @@ export default function RewriteCorrectionExercise({
 
                 <div className="flex-1 space-y-0">
                   <div className="text-sm sm:text-base font-semibold leading-relaxed">
-                    {renderSentenceWithBold(q.originalSentence || q.question || "", q.boldPhrase)}
+                    {renderSentenceWithBold(q.originalSentence || q.question || "", q.boldPhrase, q.id)}
                   </div>
                   <span className="inline-block mx-1.5 relative select-none">
                     <input

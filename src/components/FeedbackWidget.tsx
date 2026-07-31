@@ -109,7 +109,6 @@ export default function FeedbackWidget({ user }: FeedbackWidgetProps) {
                     rel="noopener noreferrer"
                     className="text-blue-400 hover:text-blue-300 font-bold text-sm underline flex items-center gap-1.5 mt-0.5"
                   >
-                    <img src="/izalo.svg" alt="Zalo" className="w-3.5 h-3.5 object-contain" />
                     <span>0941863493</span>
                   </a>
                 </div>
