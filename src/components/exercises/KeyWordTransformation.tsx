@@ -86,8 +86,22 @@ export default function KeyWordTransformation({
     }
 
     // Support acceptedAnswers list
-    if (q.acceptedAnswers && q.acceptedAnswers.length > 0) {
-      for (const ans of q.acceptedAnswers) {
+    const rawAccepted: any = q.acceptedAnswers || [];
+    const normalizedAcceptedList: string[] = [];
+    if (typeof rawAccepted === "string") {
+      normalizedAcceptedList.push(...rawAccepted.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean));
+    } else if (Array.isArray(rawAccepted)) {
+      rawAccepted.forEach((item: any) => {
+        if (typeof item === "string") {
+          normalizedAcceptedList.push(...item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean));
+        } else if (item) {
+          normalizedAcceptedList.push(String(item).trim());
+        }
+      });
+    }
+
+    if (normalizedAcceptedList.length > 0) {
+      for (const ans of normalizedAcceptedList) {
         const normalizedAns = cleanStr(ans);
         if (normalizedUser === normalizedAns) return true;
         if (matches.length > 0) {
@@ -196,6 +210,28 @@ export default function KeyWordTransformation({
         return;
       }
     }
+
+    // Normalize acceptedAnswers for every question
+    parsedQuestions = parsedQuestions.map((q: any) => {
+      let rawAns = q.acceptedAnswers;
+      let answersArray: string[] = [];
+      if (typeof rawAns === "string") {
+        answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+      } else if (Array.isArray(rawAns)) {
+        answersArray = rawAns.flatMap((item: any) =>
+          typeof item === "string"
+            ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+            : [String(item).trim()]
+        ).filter(Boolean);
+      } else if (q.answer) {
+        answersArray = [q.answer];
+      }
+      return {
+        ...q,
+        answer: answersArray[0] || q.answer || "",
+        acceptedAnswers: answersArray,
+      };
+    });
 
     try {
       const docRef = doc(
@@ -349,12 +385,12 @@ export default function KeyWordTransformation({
 
                   {/* Feedback explanation or correction show */}
                   {isSubmitted && (
-                    <div className="pl-9 ">
+                    <div className="pl-9 space-y-1">
                       <p className="tahhGt">
-                        Đáp án đúng: {q.acceptedAnswers? q.acceptedAnswers.join(', '): q.answer}
+                        Đáp án đúng: {Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join(' / ') : (q.answer || "")}
                       </p>
                       {(q.explanation || q.explain || q.explaination) && (
-                        <p className="tahhGt">
+                        <p className="tahhGt whitespace-pre-line">
                           Giải thích: {q.explanation || q.explain || q.explaination}
                         </p>
                       )}
@@ -635,33 +671,30 @@ export default function KeyWordTransformation({
 
                             <div className="md:col-span-2">
                               <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
-                                Đáp án đúng (Phần điền vào chỗ trống hoặc toàn bộ câu biến đổi)
+                                Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)
                               </label>
-                              <input
-                                type="text"
-                                value={q.acceptedAnswers?.join(", ") || q.answer || ""}
+                              <textarea
+                                value={typeof q.acceptedAnswers === "string" ? q.acceptedAnswers : (Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join("\n") : (q.answer || ""))}
                                 onChange={(e) => {
-                                  const parts = e.target.value.split(",").map((p) => p.trim());
                                   const updated = [...editQuestions];
                                   const matchIdx = updated.findIndex((item) => item.id === q.id);
                                   if (matchIdx !== -1) {
-                                    updated[matchIdx].answer = parts[0] || "";
-                                    updated[matchIdx].acceptedAnswers = parts;
+                                    updated[matchIdx].acceptedAnswers = e.target.value as any;
                                     setEditQuestions(updated);
                                   }
                                 }}
-                                className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2.5 py-1.5 text-xs outline-none"
-                                placeholder="Do these belong to, do these belong"
+                                rows={3}
+                                className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2.5 py-1.5 text-xs outline-none font-mono"
+                                placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                               />
                             </div>
 
                             <div className="md:col-span-2">
                               <label className="block text-[10px] font-bold text-slate-800 mb-0.5">
-                                Giải thích đáp án
+                                Giải thích đáp án (có thể nhập nhiều dòng)
                               </label>
-                              <input
-                                type="text"
-                                value={q.explanation || q.explain || ""}
+                              <textarea
+                                value={q.explanation || q.explain || q.explaination || ""}
                                 onChange={(e) => {
                                   const updated = [...editQuestions];
                                   const matchIdx = updated.findIndex((item) => item.id === q.id);
@@ -670,8 +703,9 @@ export default function KeyWordTransformation({
                                     setEditQuestions(updated);
                                   }
                                 }}
+                                rows={3}
                                 className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2.5 py-1.5 text-xs outline-none"
-                                placeholder="Cấu trúc: belong to sb (thuộc về ai đó)"
+                                placeholder="Nhập giải thích cho đáp án (có thể nhập nhiều dòng)..."
                               />
                             </div>
                           </div>

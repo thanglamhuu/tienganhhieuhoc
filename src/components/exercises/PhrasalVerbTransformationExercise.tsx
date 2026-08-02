@@ -88,10 +88,29 @@ export default function PhrasalVerbTransformationExercise({
     }
   }, [initialAnswers]);
 
+  // Helper to extract and normalize accepted answers (split by both newlines and commas)
+  const getNormalizedAnswers = (q: any): string[] => {
+    const raw: any[] = Array.isArray(q.acceptedAnswers)
+      ? q.acceptedAnswers
+      : typeof q.acceptedAnswers === "string"
+      ? [q.acceptedAnswers]
+      : [];
+    const result: string[] = [];
+    raw.forEach((ans: any) => {
+      if (typeof ans === "string") {
+        const parts = ans.split(/[\n,]+/).map((p: string) => p.trim()).filter(Boolean);
+        result.push(...parts);
+      } else if (ans) {
+        result.push(String(ans).trim());
+      }
+    });
+    return result.length > 0 ? result : raw.map((x) => String(x));
+  };
+
   // Determine if all questions are correct
   const correctCount = quiz.questions.reduce((acc, q) => {
     const userAnswer = answers[q.id] || "";
-    return acc + (isCorrectAnswer(userAnswer, q) ? 1 : 0);
+    return acc + (isCorrectAnswer(userAnswer, getNormalizedAnswers(q)) ? 1 : 0);
   }, 0);
 
   const totalQuestions = quiz.questions.length;
@@ -167,9 +186,7 @@ export default function PhrasalVerbTransformationExercise({
   // Teacher edit functions
   const handleUpdateField = (qIdx: number, field: string, value: any) => {
     const updated = [...editQuestions];
-    if (field === "acceptedAnswers") {
-      updated[qIdx][field] = value.split("\n").map((x: string) => x.trim()).filter(Boolean);
-    } else if (field === "sentenceInput") {
+    if (field === "sentenceInput") {
       updated[qIdx]["sentenceSegments"] = stringToSegments(value);
     } else {
       updated[qIdx][field] = value;
@@ -218,6 +235,27 @@ export default function PhrasalVerbTransformationExercise({
           return;
         }
       }
+
+      // Normalize acceptedAnswers for every question
+      finalQuestions = finalQuestions.map((q: any) => {
+        let rawAns = q.acceptedAnswers;
+        let answersArray: string[] = [];
+        if (typeof rawAns === "string") {
+          answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+        } else if (Array.isArray(rawAns)) {
+          answersArray = rawAns.flatMap((item: any) =>
+            typeof item === "string"
+              ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+              : [String(item).trim()]
+          ).filter(Boolean);
+        } else {
+          answersArray = [];
+        }
+        return {
+          ...q,
+          acceptedAnswers: answersArray,
+        };
+      });
 
       if (!courseId || !lessonId) {
         throw new Error("Thiếu courseId hoặc lessonId");
@@ -325,9 +363,9 @@ export default function PhrasalVerbTransformationExercise({
                   </div>
 
                   {/* Show explanation if requested */}
-                  {(showAnswers || isSubmitted) && q.explanation && (
-                    <div className="tahhGt">
-                      Giải thích: {q.explanation}
+                  {(showAnswers || isSubmitted) && (q.explanation || q.explain || q.explaination) && (
+                    <div className="tahhGt whitespace-pre-line">
+                      Giải thích: {q.explanation || q.explain || q.explaination}
                     </div>
                   )}
                 </div>
@@ -484,14 +522,14 @@ export default function PhrasalVerbTransformationExercise({
                             {/* Accepted answers text area */}
                             <div>
                               <label className="block text-xs font-semibold text-slate-500 mb-1">
-                                Danh sách đáp án được chấp nhận (Mỗi đáp án 1 dòng)
+                                Danh sách đáp án được chấp nhận (Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)
                               </label>
                               <textarea
-                                value={(q.acceptedAnswers || []).join("\n")}
+                                value={Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join("\n") : (q.acceptedAnswers || "")}
                                 onChange={(e) => handleUpdateField(qIdx, "acceptedAnswers", e.target.value)}
                                 className="w-full border border-slate-200 rounded-xl px-3 py-1.5 text-sm outline-none focus:border-blue-500 font-mono"
-                                rows={2}
-                                placeholder="set off&#10;started off"
+                                rows={3}
+                                placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                               />
                             </div>
 
@@ -500,12 +538,12 @@ export default function PhrasalVerbTransformationExercise({
                               <label className="block text-xs font-semibold text-slate-500 mb-1">
                                 Giải thích đáp án (Optional)
                               </label>
-                              <input
-                                type="text"
-                                value={q.explanation || ""}
+                              <textarea
+                                value={q.explanation || q.explain || q.explaination || ""}
                                 onChange={(e) => handleUpdateField(qIdx, "explanation", e.target.value)}
+                                rows={3}
                                 className="w-full border border-slate-200 rounded-xl px-3 py-1.5 text-sm outline-none focus:border-blue-500"
-                                placeholder="Giải thích cho học sinh hiểu..."
+                                placeholder="Nhập giải thích cho học sinh (có thể nhập nhiều dòng)..."
                               />
                             </div>
                           </div>

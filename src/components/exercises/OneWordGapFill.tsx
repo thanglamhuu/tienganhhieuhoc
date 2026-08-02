@@ -169,6 +169,29 @@ export default function OneWordGapFill({
       }
     }
 
+    // Normalize acceptedAnswers for every gap segment
+    parsedSegments = parsedSegments.map((seg: any) => {
+      if (seg.type !== "gap") return seg;
+      let rawAns = seg.acceptedAnswers;
+      let answersArray: string[] = [];
+      if (typeof rawAns === "string") {
+        answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+      } else if (Array.isArray(rawAns)) {
+        answersArray = rawAns.flatMap((item: any) =>
+          typeof item === "string"
+            ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+            : [String(item).trim()]
+        ).filter(Boolean);
+      } else if (seg.answer) {
+        answersArray = [seg.answer];
+      }
+      return {
+        ...seg,
+        answer: answersArray[0] || seg.answer || "",
+        acceptedAnswers: answersArray,
+      };
+    });
+
     try {
       const docRef = doc(
         db,
@@ -590,39 +613,37 @@ export default function OneWordGapFill({
                                 </div>
                                 <div>
                                   <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
-                                    Đáp án đúng (ngăn cách bằng dấu phẩy)
+                                    Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)
                                   </label>
-                                  <input
-                                    type="text"
-                                    value={seg.acceptedAnswers?.join(", ") || seg.answer || ""}
+                                  <textarea
+                                    value={typeof seg.acceptedAnswers === "string" ? seg.acceptedAnswers : (Array.isArray(seg.acceptedAnswers) ? seg.acceptedAnswers.join("\n") : (seg.answer || ""))}
                                     onChange={(e) => {
-                                      const parts = e.target.value.split(",").map((p) => p.trim());
                                       const updated = [...editSegments];
                                       updated[idx] = {
                                         ...updated[idx],
-                                        answer: parts[0] || "",
-                                        acceptedAnswers: parts,
+                                        acceptedAnswers: e.target.value as any,
                                       };
                                       setEditSegments(updated);
                                     }}
-                                    className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2 py-1 text-xs outline-none"
-                                    placeholder="correct_word, alternative_word"
+                                    rows={3}
+                                    className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2 py-1 text-xs outline-none font-mono"
+                                    placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                                   />
                                 </div>
                                 <div className="md:col-span-2">
                                   <label className="block text-[10px] font-bold text-slate-400 mb-0.5">
-                                    Giải thích đáp án
+                                    Giải thích đáp án (có thể nhập nhiều dòng)
                                   </label>
-                                  <input
-                                    type="text"
+                                  <textarea
                                     value={seg.explanation || ""}
                                     onChange={(e) => {
                                       const updated = [...editSegments];
                                       updated[idx] = { ...updated[idx], explanation: e.target.value };
                                       setEditSegments(updated);
                                     }}
+                                    rows={3}
                                     className="w-full bg-white border border-slate-200 focus:border-indigo-500 rounded-lg px-2 py-1 text-xs outline-none"
-                                    placeholder="Giải thích vì sao từ này chính xác..."
+                                    placeholder="Nhập giải thích vì sao từ này chính xác (có thể nhập nhiều dòng)..."
                                   />
                                 </div>
                               </div>

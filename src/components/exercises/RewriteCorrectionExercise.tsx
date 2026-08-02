@@ -208,14 +208,7 @@ export default function RewriteCorrectionExercise({
   // Teacher edit functions
   const handleUpdateField = (qIdx: number, field: string, value: any) => {
     const updated = [...editQuestions];
-    if (field === "acceptedAnswers") {
-      updated[qIdx][field] = value
-        .split(/[\n,]+/)
-        .map((x: string) => x.trim())
-        .filter(Boolean);
-    } else {
-      updated[qIdx][field] = value;
-    }
+    updated[qIdx][field] = value;
     setEditQuestions(updated);
     setRawJson(JSON.stringify(updated, null, 2));
   };

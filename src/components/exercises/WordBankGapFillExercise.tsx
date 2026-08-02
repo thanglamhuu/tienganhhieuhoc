@@ -342,6 +342,32 @@ export default function WordBankGapFillExercise({
         }
       }
 
+      // Normalize acceptedAnswers for every gap in every question
+      finalQuestions = finalQuestions.map((q: any) => {
+        const rawGaps = q.gaps || [];
+        const normalizedGaps = rawGaps.map((gap: any) => {
+          let rawAns = gap.acceptedAnswers;
+          let answersArray: string[] = [];
+          if (typeof rawAns === "string") {
+            answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+          } else if (Array.isArray(rawAns)) {
+            answersArray = rawAns.flatMap((item: any) =>
+              typeof item === "string"
+                ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+                : [String(item).trim()]
+            ).filter(Boolean);
+          }
+          return {
+            ...gap,
+            acceptedAnswers: answersArray,
+          };
+        });
+        return {
+          ...q,
+          gaps: normalizedGaps,
+        };
+      });
+
       if (!courseId || !lessonId) {
         throw new Error("Thiếu courseId hoặc lessonId");
       }
@@ -519,7 +545,7 @@ export default function WordBankGapFillExercise({
                           </div>
                         )}
                       </div>
-                      <div className="tahhGt">
+                      <div className="tahhGt whitespace-pre-line">
                         <span>💡</span> Giải thích: {gap.explanation || gap.explain || gap.explaination}
                       </div>
 
@@ -849,34 +875,30 @@ export default function WordBankGapFillExercise({
                               >
                                 <div className="space-y-1">
                                   <label className="text-[10px] font-bold text-slate-400 uppercase">
-                                    Đáp án được chấp nhận (Gap {gapIdx + 1}) - cách nhau bằng dấu phẩy
+                                    Đáp án được chấp nhận (Gap {gapIdx + 1}) - Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy
                                   </label>
-                                  <input
-                                    type="text"
-                                    value={(gap.acceptedAnswers || []).join(", ")}
+                                  <textarea
+                                    value={typeof gap.acceptedAnswers === "string" ? gap.acceptedAnswers : (Array.isArray(gap.acceptedAnswers) ? gap.acceptedAnswers.join("\n") : "")}
                                     onChange={(e) => {
                                       const updatedGaps = [...(q.gaps || [])];
                                       updatedGaps[gapIdx] = {
                                         ...updatedGaps[gapIdx],
-                                        acceptedAnswers: e.target.value
-                                          .split(",")
-                                          .map((a) => a.trim())
-                                          .filter(Boolean),
+                                        acceptedAnswers: e.target.value,
                                       };
                                       handleUpdateQuestionField(qIdx, "gaps", updatedGaps);
                                     }}
-                                    className="w-full px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg"
-                                    placeholder="E.g. ever"
+                                    rows={3}
+                                    className="w-full px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg font-mono"
+                                    placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                                   />
                                 </div>
 
                                 <div className="space-y-1">
                                   <label className="text-[10px] font-bold text-slate-400 uppercase">
-                                    Giải thích chi tiết (Gap {gapIdx + 1})
+                                    Giải thích chi tiết (Gap {gapIdx + 1}) - Có thể nhập nhiều dòng
                                   </label>
-                                  <input
-                                    type="text"
-                                    value={gap.explanation || ""}
+                                  <textarea
+                                    value={gap.explanation || gap.explain || gap.explaination || ""}
                                     onChange={(e) => {
                                       const updatedGaps = [...(q.gaps || [])];
                                       updatedGaps[gapIdx] = {
@@ -885,8 +907,9 @@ export default function WordBankGapFillExercise({
                                       };
                                       handleUpdateQuestionField(qIdx, "gaps", updatedGaps);
                                     }}
+                                    rows={3}
                                     className="w-full px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg"
-                                    placeholder="Giải thích ngữ pháp..."
+                                    placeholder="Nhập giải thích chi tiết (có thể nhập nhiều dòng)..."
                                   />
                                 </div>
                               </div>
