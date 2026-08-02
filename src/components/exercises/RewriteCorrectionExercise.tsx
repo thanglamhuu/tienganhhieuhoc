@@ -54,10 +54,25 @@ export default function RewriteCorrectionExercise({
     }
   }, [initialAnswers]);
 
+  // Helper to extract and normalize accepted answers (split by both newlines and commas)
+  const getNormalizedAnswers = (q: any): string[] => {
+    const raw = getQuestionAnswers(q);
+    const result: string[] = [];
+    raw.forEach((ans) => {
+      if (typeof ans === "string") {
+        const parts = ans.split(/[\n,]+/).map((p) => p.trim()).filter(Boolean);
+        result.push(...parts);
+      } else if (ans) {
+        result.push(String(ans).trim());
+      }
+    });
+    return result.length > 0 ? result : raw;
+  };
+
   // Determine if all questions are correct
   const correctCount = quiz.questions.reduce((acc, q) => {
     const userAnswer = answers[q.id] || "";
-    return acc + (isCorrectAnswer(userAnswer, q) ? 1 : 0);
+    return acc + (isCorrectAnswer(userAnswer, getNormalizedAnswers(q)) ? 1 : 0);
   }, 0);
 
   const totalQuestions = quiz.questions.length;
@@ -194,7 +209,10 @@ export default function RewriteCorrectionExercise({
   const handleUpdateField = (qIdx: number, field: string, value: any) => {
     const updated = [...editQuestions];
     if (field === "acceptedAnswers") {
-      updated[qIdx][field] = value.split("\n").map((x: string) => x.trim()).filter(Boolean);
+      updated[qIdx][field] = value
+        .split(/[\n,]+/)
+        .map((x: string) => x.trim())
+        .filter(Boolean);
     } else {
       updated[qIdx][field] = value;
     }
@@ -243,6 +261,27 @@ export default function RewriteCorrectionExercise({
         }
       }
 
+      // Normalize acceptedAnswers for every question
+      finalQuestions = finalQuestions.map((q: any) => {
+        let rawAns = q.acceptedAnswers;
+        let answersArray: string[] = [];
+        if (Array.isArray(rawAns)) {
+          answersArray = rawAns.flatMap((item: any) =>
+            typeof item === "string"
+              ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+              : [String(item)]
+          );
+        } else if (typeof rawAns === "string") {
+          answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+        } else {
+          answersArray = getQuestionAnswers(q);
+        }
+        return {
+          ...q,
+          acceptedAnswers: answersArray,
+        };
+      });
+
       if (!courseId || !lessonId) {
         throw new Error("Thiếu courseId hoặc lessonId");
       }
@@ -289,7 +328,8 @@ export default function RewriteCorrectionExercise({
       <div className="space-y-0">
         {quiz.questions.map((q, idx) => {
           const userAnswer = answers[q.id] || "";
-          const isCorrect = isCorrectAnswer(userAnswer, q);
+          const isCorrect = isCorrectAnswer(userAnswer, getNormalizedAnswers(q));
+          const normalizedAnswers = getNormalizedAnswers(q);
 
           return (
             <div
@@ -339,11 +379,11 @@ export default function RewriteCorrectionExercise({
                     <div className=" rounded-lg text-xs">
                       <div className="flex items-center justify-between gap-1.5 text-white-900">
                         <div className="flex items-center gap-1.5">
-                          Đáp án được chấp nhận: {getQuestionAnswers(q).join(' / ')}
+                          Đáp án được chấp nhận: {normalizedAnswers.join(' / ')}
                         </div>
                       </div>
                       {(q.explanation || q.explain || q.explaination) && (
-                        <p className="tahhGt">
+                        <p className="tahhGt whitespace-pre-line">
                             Giải thích: {q.explanation || q.explain || q.explaination}
                         </p>
                       )}                        
@@ -512,24 +552,24 @@ export default function RewriteCorrectionExercise({
                         </div>
 
                         <div className="space-y-1">
-                          <label className="text-xs font-bold text-slate-600">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng)</label>
+                          <label className="text-xs font-bold text-slate-600">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)</label>
                           <textarea
-                            value={q.acceptedAnswers?.join("\n") || ""}
+                            value={Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join("\n") : (q.acceptedAnswers || "")}
                             onChange={(e) => handleUpdateField(qIdx, "acceptedAnswers", e.target.value)}
                             rows={3}
                             className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-purple-500 text-xs bg-white font-mono"
-                            placeholder="My dad often gets up late on Saturday mornings&#10;My dad often gets up late on Saturday mornings."
+                            placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                           />
                         </div>
 
                         <div className="space-y-1">
                           <label className="text-xs font-bold text-slate-600">Giải thích (explanation - Tùy chọn)</label>
-                          <input
-                            type="text"
-                            value={q.explanation || ""}
+                          <textarea
+                            value={q.explanation || q.explain || q.explaination || ""}
                             onChange={(e) => handleUpdateField(qIdx, "explanation", e.target.value)}
+                            rows={3}
                             className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-purple-500 text-xs bg-white"
-                            placeholder="Hiện tại đơn chỉ thói quen..."
+                            placeholder="Nhập giải thích cho đáp án (có thể nhập nhiều dòng)..."
                           />
                         </div>
                       </div>
