@@ -509,7 +509,7 @@ export default function RewriteCorrectionExercise({
 
                   <div className="space-y-1">
                     {editQuestions.map((q, qIdx) => (
-                      <div key={q.id || qIdx} className="p-4 bg-slate-50 rounded-2xl border border-slate-200 relative space-y-4">
+                      <div key={q.id || qIdx} className="p-4 bg-slate-50 rounded-2xl border border-slate-200 relative space-y-1">
                         <button
                           onClick={() => handleDeleteQuestion(qIdx)}
                           className="absolute top-4 right-4 text-slate-400 hover:text-red-500 p-1.5 hover:bg-slate-200/50 rounded-lg transition"
@@ -570,7 +570,7 @@ export default function RewriteCorrectionExercise({
                   </div>
                 </div>
               ) : (
-                <div className="space-y-2 h-[45vh]">
+                <div className="space-y-1 h-[45vh]">
                   <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">Cấu trúc JSON thô</label>
                   <textarea
                     value={rawJson}
