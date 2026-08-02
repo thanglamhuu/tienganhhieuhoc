@@ -1670,7 +1670,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                         if (e.key === "Enter") handleUpdateQuizTitle(quiz.id);
                         if (e.key === "Escape") setEditingQuizTitleId(null);
                       }}
-                      className="px-2 py-1 text-sm border-2 border-purple-500 rounded-lg focus:outline-none font-bold text-slate-800 bg-white"
+                      className="w-200 px-2 py-1 text-sm border-2 border-purple-500 rounded-lg focus:outline-none font-bold text-slate-800 bg-white"
                       autoFocus
                     />
                     <button
@@ -1690,7 +1690,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   </div>
                 ) : (
                   <div className="flex items-center gap-2 group">
-                    <h2 className="text-xl font-bold text-slate-800">
+                    <h2 className="text-xl font-bold text-slate-800 -tracking-[.07em]">
                       {quiz.title}
                     </h2>
                     {user?.role === "teacher" && (
@@ -1711,7 +1711,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
               </div>
 
               {/* Right Side Actions & Controls */}
-              <div className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
+              <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                 {/* Teacher Toggle Pronunciation checkboxes */}
                 {user?.role === "teacher" && ["manual", "auto_en_vi", "auto_vi_en", "imported", "sentences_en_vi", "sentences_vi_en"].includes(quiz.type) && (
                   <div
