@@ -507,7 +507,7 @@ export default function RewriteCorrectionExercise({
                     </button>
                   </div>
 
-                  <div className="space-y-6">
+                  <div className="space-y-1">
                     {editQuestions.map((q, qIdx) => (
                       <div key={q.id || qIdx} className="p-4 bg-slate-50 rounded-2xl border border-slate-200 relative space-y-4">
                         <button
@@ -518,7 +518,7 @@ export default function RewriteCorrectionExercise({
                           <Trash2 size={16} />
                         </button>
 
-                        <div className="text-xs font-bold text-slate-400">Câu hỏi #{qIdx + 1}</div>
+                        <div className="text-xs font-bold text-amber-700">Câu hỏi #{qIdx + 1}</div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                           <div className="space-y-1">
