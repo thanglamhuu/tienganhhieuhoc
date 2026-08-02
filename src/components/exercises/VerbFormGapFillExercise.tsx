@@ -54,10 +54,25 @@ export default function VerbFormGapFillExercise({
     }
   }, [initialAnswers]);
 
+  // Helper to extract and normalize accepted answers (split by both newlines and commas)
+  const getNormalizedAnswers = (q: any): string[] => {
+    const raw = getQuestionAnswers(q);
+    const result: string[] = [];
+    raw.forEach((ans) => {
+      if (typeof ans === "string") {
+        const parts = ans.split(/[\n,]+/).map((p) => p.trim()).filter(Boolean);
+        result.push(...parts);
+      } else if (ans) {
+        result.push(String(ans).trim());
+      }
+    });
+    return result.length > 0 ? result : raw;
+  };
+
   // Determine if all questions are correct
   const correctCount = quiz.questions.reduce((acc, q) => {
     const userAnswer = answers[q.id] || "";
-    return acc + (isCorrectAnswer(userAnswer, q) ? 1 : 0);
+    return acc + (isCorrectAnswer(userAnswer, getNormalizedAnswers(q)) ? 1 : 0);
   }, 0);
 
   const totalQuestions = quiz.questions.length;
@@ -133,11 +148,7 @@ export default function VerbFormGapFillExercise({
   // Teacher edit functions
   const handleUpdateField = (qIdx: number, field: string, value: any) => {
     const updated = [...editQuestions];
-    if (field === "acceptedAnswers") {
-      updated[qIdx][field] = value.split("\n").map((x: string) => x.trim()).filter(Boolean);
-    } else {
-      updated[qIdx][field] = value;
-    }
+    updated[qIdx][field] = value;
     setEditQuestions(updated);
     setRawJson(JSON.stringify(updated, null, 2));
   };
@@ -183,6 +194,27 @@ export default function VerbFormGapFillExercise({
           return;
         }
       }
+
+      // Normalize acceptedAnswers for every question
+      finalQuestions = finalQuestions.map((q: any) => {
+        let rawAns = q.acceptedAnswers;
+        let answersArray: string[] = [];
+        if (typeof rawAns === "string") {
+          answersArray = rawAns.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean);
+        } else if (Array.isArray(rawAns)) {
+          answersArray = rawAns.flatMap((item: any) =>
+            typeof item === "string"
+              ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+              : [String(item).trim()]
+          ).filter(Boolean);
+        } else {
+          answersArray = getQuestionAnswers(q);
+        }
+        return {
+          ...q,
+          acceptedAnswers: answersArray,
+        };
+      });
 
       if (!courseId || !lessonId) {
         throw new Error("Thiếu courseId hoặc lessonId");
@@ -295,7 +327,7 @@ export default function VerbFormGapFillExercise({
                     <div className="p-1 rounded-lg text-xs text-emerald-800 animate-fadeIn">
                       <div className="font-bold flex items-center justify-between tahhCorrect">
                         <div className="flex items-center gap-0.5">
-                          <Check size={14} /> Đáp án được chấp nhận: {getQuestionAnswers(q).join(', ')}
+                          <Check size={14} /> Đáp án được chấp nhận: {getNormalizedAnswers(q).join(' / ')}
                         </div>
                         {(q.explanation || q.explain || q.explaination) && (
                           <div className="relative inline-block group">
@@ -307,11 +339,11 @@ export default function VerbFormGapFillExercise({
                             </button>
                             
                             {/* Hover explanation card */}
-                            <div className="absolute right-0 bottom-full mb-0.5 w-80 p-1 bg-slate-950 text-slate-100 text-xs rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none border border-slate-800 before:content-[''] before:absolute before:top-full before:right-6 before:border-4 before:border-transparent before:border-t-slate-950">
-                              <div className="font-bold text-amber-400 flex items-center gap-1">
+                            <div className="absolute right-0 bottom-full mb-0.5 w-80 p-3 bg-slate-950 text-slate-100 text-xs rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none border border-slate-800 before:content-[''] before:absolute before:top-full before:right-6 before:border-4 before:border-transparent before:border-t-slate-950">
+                              <div className="font-bold text-amber-400 flex items-center gap-1 mb-1">
                                 <span>💡</span> Giải thích chi tiết:
                               </div>
-                              <p className="leading-relaxed font-normal text-slate-200 text-[11px]">
+                              <p className="leading-relaxed font-normal text-slate-200 text-[11px] whitespace-pre-line">
                                 {q.explanation || q.explain || q.explaination}
                               </p>
                             </div>
@@ -494,24 +526,24 @@ export default function VerbFormGapFillExercise({
                         </div>
 
                         <div className="space-y-1">
-                          <label className="text-xs tahhCorrect">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng)</label>
+                          <label className="text-xs tahhCorrect font-bold">Các đáp án đúng được chấp nhận (Mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)</label>
                           <textarea
-                            value={q.acceptedAnswers?.join("\n") || ""}
+                            value={Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join("\n") : (q.acceptedAnswers || "")}
                             onChange={(e) => handleUpdateField(qIdx, "acceptedAnswers", e.target.value)}
                             rows={3}
                             className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 text-xs bg-white font-mono"
-                            placeholder="I've ever eaten&#10;I have ever eaten"
+                            placeholder="Nhập các đáp án chấp nhận (mỗi đáp án 1 dòng hoặc cách nhau dấu phẩy)..."
                           />
                         </div>
 
                         <div className="space-y-1">
                           <label className="text-xs font-bold text-slate-600">Giải thích (explanation - Tùy chọn)</label>
-                          <input
-                            type="text"
-                            value={q.explanation || ""}
+                          <textarea
+                            value={q.explanation || q.explain || q.explaination || ""}
                             onChange={(e) => handleUpdateField(qIdx, "explanation", e.target.value)}
+                            rows={3}
                             className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 text-xs bg-white"
-                            placeholder="Hiện tại hoàn thành chỉ trải nghiệm lần đầu..."
+                            placeholder="Nhập giải thích cho đáp án (có thể nhập nhiều dòng)..."
                           />
                         </div>
                       </div>
