@@ -14,6 +14,7 @@ import { updateDoc, doc } from "firebase/firestore";
 import { db } from "../firebase";
 import { Lesson, UserProfile } from "../types";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 interface ReadingSectionProps {
   user: UserProfile | null;
@@ -194,6 +195,7 @@ export default function ReadingSection({
                   <p className="font-semibold text-slate-700">Cú pháp Hỗ trợ Markdown:</p>
                   <ul className="list-disc list-inside space-y-0.5 text-slate-600">
                     <li>Định dạng chữ: <code># Tiêu đề</code>, <code>**Chữ đậm**</code>, <code>*Chữ nghiêng*</code>, <code>- Danh sách</code></li>
+                    <li>Tạo bảng dữ liệu (Table): <code>| Tiêu đề 1 | Tiêu đề 2 |</code> phân cách bằng dấu <code>|</code> và hàng gạch <code>|---|---|</code></li>
                     <li>Chèn hình ảnh: <code>![Tên ảnh](URL_ảnh)</code></li>
                     <li>Liên kết / Audio / YouTube: <code>[Tiêu đề](URL_liên_kết)</code> hoặc dán trực tiếp liên kết.</li>
                   </ul>
@@ -264,8 +266,86 @@ export default function ReadingSection({
               )}
 
               {lesson.readingContent && (
-                <div className="prose prose-slate max-w-none text-slate-800 leading-relaxed markdown-body">
-                  <ReactMarkdown>{lesson.readingContent}</ReactMarkdown>
+                <div className="prose prose-slate max-w-none text-slate-800 leading-relaxed markdown-body overflow-x-auto">
+                  <ReactMarkdown
+                    remarkPlugins={[remarkGfm]}
+                    components={{
+                      table: ({ children }) => (
+                        <div className="overflow-x-auto my-4 rounded-xl border border-slate-700/80 shadow-md">
+                          <table className="w-full text-left border-collapse text-sm min-w-full">
+                            {children}
+                          </table>
+                        </div>
+                      ),
+                      thead: ({ children }) => (
+                        <thead className="bg-slate-800/90 text-amber-400 font-bold border-b border-slate-700">
+                          {children}
+                        </thead>
+                      ),
+                      tbody: ({ children }) => (
+                        <tbody className="divide-y divide-slate-700/60 bg-slate-900/40 text-slate-200">
+                          {children}
+                        </tbody>
+                      ),
+                      tr: ({ children }) => (
+                        <tr className="hover:bg-slate-800/60 transition-colors">
+                          {children}
+                        </tr>
+                      ),
+                      th: ({ children }) => (
+                        <th className="px-4 py-3 font-bold border-r last:border-r-0 border-slate-700/80 text-amber-400">
+                          {children}
+                        </th>
+                      ),
+                      td: ({ children }) => (
+                        <td className="px-4 py-2.5 border-r last:border-r-0 border-slate-700/80 text-slate-200">
+                          {children}
+                        </td>
+                      ),
+                      p: ({ children }) => (
+                        <p className="mb-3 last:mb-0 leading-relaxed text-slate-200">
+                          {children}
+                        </p>
+                      ),
+                      h1: ({ children }) => (
+                        <h1 className="text-2xl font-bold text-slate-100 my-4 border-b border-slate-700 pb-2">
+                          {children}
+                        </h1>
+                      ),
+                      h2: ({ children }) => (
+                        <h2 className="text-xl font-bold text-slate-100 my-3">
+                          {children}
+                        </h2>
+                      ),
+                      h3: ({ children }) => (
+                        <h3 className="text-lg font-bold text-slate-200 my-2">
+                          {children}
+                        </h3>
+                      ),
+                      blockquote: ({ children }) => (
+                        <blockquote className="border-l-4 border-blue-500 pl-4 py-2 my-3 bg-blue-950/40 text-slate-300 italic rounded-r-lg">
+                          {children}
+                        </blockquote>
+                      ),
+                      ul: ({ children }) => (
+                        <ul className="list-disc list-inside space-y-1 my-2 pl-2 text-slate-200">
+                          {children}
+                        </ul>
+                      ),
+                      ol: ({ children }) => (
+                        <ol className="list-decimal list-inside space-y-1 my-2 pl-2 text-slate-200">
+                          {children}
+                        </ol>
+                      ),
+                      a: ({ href, children }) => (
+                        <a href={href} target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline">
+                          {children}
+                        </a>
+                      ),
+                    }}
+                  >
+                    {lesson.readingContent}
+                  </ReactMarkdown>
                 </div>
               )}
 
