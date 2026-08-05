@@ -17,6 +17,16 @@ export interface InlineChoiceExerciseProps {
   onRefresh?: () => void;
 }
 
+// Helper to parse selected option IDs from string or array
+const parseSelectedOptionIds = (raw: any): string[] => {
+  if (!raw) return [];
+  if (Array.isArray(raw)) return raw.map((s) => String(s).trim()).filter(Boolean);
+  if (typeof raw === "string") {
+    return raw.split(",").map((s) => s.trim()).filter(Boolean);
+  }
+  return [String(raw).trim()].filter(Boolean);
+};
+
 export default function InlineChoiceExercise({
   quiz,
   user,
@@ -27,7 +37,7 @@ export default function InlineChoiceExercise({
   onRequireAuth,
   onRefresh,
 }: InlineChoiceExerciseProps) {
-  // Store user selections: record of choiceGroupId -> optionId
+  // Store user selections: record of choiceGroupId -> comma-separated string of optionIds
   const [selections, setSelections] = useState<Record<string, string>>(initialAnswers || {});
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [showAnswers, setShowAnswers] = useState(false);
@@ -64,11 +74,34 @@ export default function InlineChoiceExercise({
 
   const handleToggleChoiceOptionCorrect = (qIdx: number, segIdx: number, optIdx: number) => {
     const updated = [...editQuestions];
-    updated[qIdx].segments[segIdx].options.forEach((opt: any, idx: number) => {
-      opt.isCorrect = (idx === optIdx);
+    const current = !!updated[qIdx].segments[segIdx].options[optIdx].isCorrect;
+    updated[qIdx].segments[segIdx].options[optIdx].isCorrect = !current;
+    setEditQuestions(updated);
+    setRawJson(JSON.stringify(updated, null, 2));
+  };
+
+  const handleAddChoiceOption = (qIdx: number, segIdx: number) => {
+    const updated = [...editQuestions];
+    const seg = updated[qIdx].segments[segIdx];
+    const groupId = seg.choiceGroupId || `g_${Date.now()}`;
+    if (!seg.options) seg.options = [];
+    seg.options.push({
+      id: `${groupId}_o${Date.now()}_${seg.options.length + 1}`,
+      text: "Lựa chọn mới",
+      isCorrect: false,
     });
     setEditQuestions(updated);
     setRawJson(JSON.stringify(updated, null, 2));
+  };
+
+  const handleDeleteChoiceOption = (qIdx: number, segIdx: number, optIdx: number) => {
+    const updated = [...editQuestions];
+    const opts = updated[qIdx].segments[segIdx].options;
+    if (opts && opts.length > 1) {
+      opts.splice(optIdx, 1);
+      setEditQuestions(updated);
+      setRawJson(JSON.stringify(updated, null, 2));
+    }
   };
 
   const handleUpdateExplanation = (qIdx: number, explanation: string) => {
@@ -154,14 +187,20 @@ export default function InlineChoiceExercise({
   }, [initialAnswers]);
 
   // Extract all choice groups in the quiz to compute scores
-  const allChoiceGroups: { groupId: string; correctAnswerId: string; options: InlineChoiceOption[]; questionId: string }[] = [];
+  const allChoiceGroups: {
+    groupId: string;
+    correctOptIds: string[];
+    options: InlineChoiceOption[];
+    questionId: string;
+  }[] = [];
+
   quiz.questions.forEach((q) => {
     q.segments?.forEach((seg) => {
       if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
-        const correctOpt = seg.options.find((o) => o.isCorrect);
+        const correctOptIds = seg.options.filter((o) => o.isCorrect).map((o) => o.id);
         allChoiceGroups.push({
           groupId: seg.choiceGroupId,
-          correctAnswerId: correctOpt?.id || "",
+          correctOptIds,
           options: seg.options,
           questionId: q.id,
         });
@@ -173,15 +212,29 @@ export default function InlineChoiceExercise({
 
   // Calculate score based on selections
   const correctCount = allChoiceGroups.reduce((acc, group) => {
-    const userSelection = selections[group.groupId];
-    return acc + (userSelection === group.correctAnswerId ? 1 : 0);
+    const userSelectedIds = parseSelectedOptionIds(selections[group.groupId]);
+    const isCorrect =
+      group.correctOptIds.length > 0 &&
+      userSelectedIds.length === group.correctOptIds.length &&
+      group.correctOptIds.every((id) => userSelectedIds.includes(id));
+
+    return acc + (isCorrect ? 1 : 0);
   }, 0);
 
   const handleSelectOption = (groupId: string, optionId: string) => {
     if (isSubmitted) return; // Prevent change after submit
+    const currentIds = parseSelectedOptionIds(selections[groupId]);
+    let newIds: string[];
+    if (currentIds.includes(optionId)) {
+      // Toggle OFF
+      newIds = currentIds.filter((id) => id !== optionId);
+    } else {
+      // Toggle ON
+      newIds = [...currentIds, optionId];
+    }
     const newSelections = {
       ...selections,
-      [groupId]: optionId,
+      [groupId]: newIds.join(","),
     };
     setSelections(newSelections);
     onAnswersChange?.(quiz.id, newSelections);
@@ -247,8 +300,6 @@ export default function InlineChoiceExercise({
 
   // Helper to render inline segment correctly
   const renderSegment = (seg: InlineChoiceSegment) => {
-    let statusIcon = null;
-
     if (seg.type === "text") {
       return (
         <span className="inline font-medium text-slate-700 whitespace-pre-wrap leading-relaxed align-middle">
@@ -259,26 +310,39 @@ export default function InlineChoiceExercise({
 
     if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
       const groupId = seg.choiceGroupId;
-      const userSelectedId = selections[groupId];
-      const correctOpt = seg.options.find((o) => o.isCorrect);
+      const userSelectedIds = parseSelectedOptionIds(selections[groupId]);
+      const correctOptIds = seg.options.filter((o) => o.isCorrect).map((o) => o.id);
+      const isGroupCorrect =
+        correctOptIds.length > 0 &&
+        userSelectedIds.length === correctOptIds.length &&
+        correctOptIds.every((id) => userSelectedIds.includes(id));
+
+      let statusIcon = null;
+      if (isSubmitted) {
+        if (isGroupCorrect) {
+          statusIcon = <Check size={16} className="tahhCorrect inline ml-1" />;
+        } else {
+          statusIcon = <X size={16} className="tahhWrong inline ml-1" />;
+        }
+      }
 
       return (
-        <div className="pr-2">
+        <div className="pr-2 inline-flex items-center">
           <span
             className={`inline-flex flex-wrap items-center gap-1 mx-1 px-1.5 py-0.5 rounded-lg border transition-all duration-200 align-middle select-none ${
               isSubmitted
-                ? userSelectedId === correctOpt?.id
+                ? isGroupCorrect
                   ? "bg-emerald-50 border-emerald-500 text-emerald-800"
-                  : userSelectedId
-                  ? "border-red-500 text-red-800"
+                  : userSelectedIds.length > 0
+                  ? "border-red-500 text-red-800 bg-red-50/30"
                   : "bg-amber-50 border-amber-300 text-amber-800"
                 : "bg-slate-50 border-slate-200"
             }`}
             style={{ minHeight: "32px" }}
           >
             {seg.options.map((opt, idx) => {
-              const isSelected = userSelectedId === opt.id;
-              const isOptCorrect = opt.isCorrect;
+              const isSelected = userSelectedIds.includes(opt.id);
+              const isOptCorrect = !!opt.isCorrect;
 
               let buttonClass = "";
 
@@ -286,17 +350,15 @@ export default function InlineChoiceExercise({
                 if (isSelected) {
                   if (isOptCorrect) {
                     // Selected & Correct
-                    buttonClass = "tahhCorrect px-2.5 py-0.5 rounded-md";
-                    statusIcon = <Check size={14} className="tahhCorrect inline" />;
+                    buttonClass = "tahhCorrect px-2.5 py-0.5 rounded-md font-bold";
                   } else {
                     // Selected & Incorrect
-                    buttonClass = "tahhWrong line-through";
-                    statusIcon = <X size={14} className="tahhWrong inline " />;
+                    buttonClass = "tahhWrong line-through font-bold";
                   }
                 } else {
-                  if (isOptCorrect && (showAnswers || userSelectedId !== undefined)) {
-                    // Not selected, but is correct (highlight correct answer)
-                    buttonClass = "tahhCorrectNotSelect border border-dashed border-emerald-400  px-2 py-0.5 rounded-md";
+                  if (isOptCorrect && (showAnswers || userSelectedIds.length > 0)) {
+                    // Not selected, but is correct (highlight missed correct answer)
+                    buttonClass = "tahhCorrectNotSelect border border-dashed border-emerald-400 bg-emerald-50/60 text-emerald-700 px-2 py-0.5 rounded-md font-semibold";
                   } else {
                     buttonClass = "text-slate-400 opacity-60 px-1.5 py-0.5";
                   }
@@ -432,7 +494,7 @@ export default function InlineChoiceExercise({
 
         {!isSubmitted && (
           <p className="text-xs text-slate-400 italic font-medium">
-            * Chọn một từ hoặc cụm từ đúng cho mỗi vị trí rồi nhấn nút Nộp bài để xem kết quả.
+            * Nhấp vào đáp án để bật/tắt lựa chọn (có thể chọn nhiều đáp án đúng nếu có) rồi nhấn nút Nộp bài để xem kết quả.
           </p>
         )}
       </div>
@@ -543,7 +605,16 @@ export default function InlineChoiceExercise({
                                 </div>
                               ) : (
                                 <div className="space-y-1.5 bg-blue-50/40 p-2.5 rounded-xl border border-blue-100">
-                                  <span className="text-[11px] font-extrabold text-blue-700">Vị trí lựa chọn (Choice Group: {seg.choiceGroupId})</span>
+                                  <div className="flex items-center justify-between">
+                                    <span className="text-[11px] font-extrabold text-blue-700">Vị trí lựa chọn (Choice Group: {seg.choiceGroupId})</span>
+                                    <button
+                                      type="button"
+                                      onClick={() => handleAddChoiceOption(qIdx, segIdx)}
+                                      className="px-2 py-0.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-[10px] rounded-md transition flex items-center gap-1 cursor-pointer"
+                                    >
+                                      <Plus size={10} /> Thêm lựa chọn
+                                    </button>
+                                  </div>
                                   <div className="space-y-2">
                                     {seg.options?.map((opt: any, optIdx: number) => (
                                       <div key={opt.id || optIdx} className="flex gap-2 items-center">
@@ -554,6 +625,7 @@ export default function InlineChoiceExercise({
                                           onChange={(e) => handleUpdateChoiceOptionText(qIdx, segIdx, optIdx, e.target.value)}
                                         />
                                         <button
+                                          type="button"
                                           onClick={() => handleToggleChoiceOptionCorrect(qIdx, segIdx, optIdx)}
                                           className={`px-2.5 py-1 rounded-lg text-[10px] font-bold border transition cursor-pointer ${
                                             opt.isCorrect
@@ -563,6 +635,16 @@ export default function InlineChoiceExercise({
                                         >
                                           {opt.isCorrect ? "✓ Đáp án đúng" : "Đặt làm đúng"}
                                         </button>
+                                        {seg.options.length > 1 && (
+                                          <button
+                                            type="button"
+                                            onClick={() => handleDeleteChoiceOption(qIdx, segIdx, optIdx)}
+                                            className="p-1 text-red-400 hover:text-red-600 hover:bg-red-50 rounded transition cursor-pointer"
+                                            title="Xóa lựa chọn này"
+                                          >
+                                            <Trash2 size={13} />
+                                          </button>
+                                        )}
                                       </div>
                                     ))}
                                   </div>
