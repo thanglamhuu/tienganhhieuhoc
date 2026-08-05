@@ -102,8 +102,19 @@ const calculateProgressSummary = (
         q.segments?.forEach((seg) => {
           if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
             totalQuestions++;
-            const correctOpt = seg.options.find((o) => o.isCorrect);
-            if (correctOpt && answers[seg.choiceGroupId] === correctOpt.id) {
+            const correctOptIds = seg.options.filter((o) => o.isCorrect).map((o) => o.id);
+            const userRaw = answers[seg.choiceGroupId];
+            let userOptIds: string[] = [];
+            if (Array.isArray(userRaw)) {
+              userOptIds = userRaw.map((s) => String(s).trim()).filter(Boolean);
+            } else if (typeof userRaw === "string") {
+              userOptIds = userRaw.split(",").map((s) => s.trim()).filter(Boolean);
+            }
+            if (
+              correctOptIds.length > 0 &&
+              userOptIds.length === correctOptIds.length &&
+              correctOptIds.every((id) => userOptIds.includes(id))
+            ) {
               correctCount++;
             }
           }
@@ -298,8 +309,19 @@ const calculateDetailedSectionBreakdown = (
         q.segments?.forEach((seg) => {
           if (seg.type === "choice" && seg.choiceGroupId && seg.options) {
             totalChoiceGroups++;
-            const correctOpt = seg.options.find((o) => o.isCorrect);
-            if (correctOpt && answers[seg.choiceGroupId] === correctOpt.id) {
+            const correctOptIds = seg.options.filter((o) => o.isCorrect).map((o) => o.id);
+            const userRaw = answers[seg.choiceGroupId];
+            let userOptIds: string[] = [];
+            if (Array.isArray(userRaw)) {
+              userOptIds = userRaw.map((s) => String(s).trim()).filter(Boolean);
+            } else if (typeof userRaw === "string") {
+              userOptIds = userRaw.split(",").map((s) => s.trim()).filter(Boolean);
+            }
+            if (
+              correctOptIds.length > 0 &&
+              userOptIds.length === correctOptIds.length &&
+              correctOptIds.every((id) => userOptIds.includes(id))
+            ) {
               sectionCorrect++;
             }
           }
