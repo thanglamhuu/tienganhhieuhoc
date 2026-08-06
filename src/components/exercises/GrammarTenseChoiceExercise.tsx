@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -242,10 +243,8 @@ export default function GrammarTenseChoiceExercise({
           <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full uppercase tracking-wider">
             Tense Contrast Choice
           </span>
-          <h3 className="text-lg font-extrabold text-slate-800 mt-1">{quiz.title || "Tense Contrast"}</h3>
-          {quiz.instruction && (
-            <p className="text-xs text-slate-500 font-medium mt-1 italic">{quiz.instruction}</p>
-          )}
+          <h3 className="text-lg font-extrabold text-slate-800 mt-1 mb-1">{quiz.title || "Tense Contrast"}</h3>
+          <InstructionMarkdown instruction={quiz.instruction} />
         </div>
 
         <div className="flex items-center gap-2 self-start md:self-auto">

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -239,10 +240,11 @@ export default function VerbFormGapFillExercise({
   return (
     <div id={`gapfill-exercise-${quiz.id}`} className="space-y-0.5">
       {/* Instruction Card */}
-      <div className="flex items-start justify-between">
-        <h3 className="text-lg font-bold text-slate-300 leading-snug">
-          {quiz.instruction || "Hãy điền dạng đúng của động từ hoặc cụm động từ trong ngoặc đơn để hoàn chỉnh câu."}
-        </h3>
+      <div className="flex items-start justify-between gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Hãy điền dạng đúng của động từ hoặc cụm động từ trong ngoặc đơn để hoàn chỉnh câu."
+        />
 
         {user?.role === "teacher" && (
           <button

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -184,16 +185,12 @@ export default function ExtraWordFindExercise({
   return (
     <div className=" overflow-hidden transition-all duration-300">
       {/* Header */}
-      <div className="px-6 py-1 flex justify-between items-center">
-        <div>
-          <h3 className="text-lg font-bold text-slate-100 mt-2">
+      <div className="px-6 py-1 flex justify-between items-start gap-2">
+        <div className="flex-1">
+          <h3 className="text-lg font-bold text-slate-800 mt-2 mb-1">
             {"Phát hiện các từ bị lặp lại hoặc dùng sai ngữ pháp trong từng câu (click lên từ đó để đánh dấu)"}
           </h3>
-          {quiz.instruction && (
-            <p className="text-xs text-slate-400 mt-1 italic">
-              {quiz.instruction}
-            </p>
-          )}
+          <InstructionMarkdown instruction={quiz.instruction} />
         </div>
 
         {user?.role === "teacher" && (

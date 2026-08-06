@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -301,87 +300,10 @@ export default function RewriteCorrectionExercise({
     <div id={`rewrite-exercise-${quiz.id}`} >
       {/* Instruction Card */}
       <div className="flex items-start justify-between">
-        <div className="text-sm sm:text-base text-slate-800 leading-snug markdown-body overflow-x-auto flex-1">
-          <ReactMarkdown
-            remarkPlugins={[remarkGfm]}
-            components={{
-              table: ({ children }) => (
-                <div className="overflow-x-auto my-3 rounded-xl border border-slate-700/80 shadow-md">
-                  <table className="w-full text-left border-collapse text-sm min-w-full">
-                    {children}
-                  </table>
-                </div>
-              ),
-              thead: ({ children }) => (
-                <thead className="bg-slate-800/90 text-amber-400 font-bold border-b border-slate-700">
-                  {children}
-                </thead>
-              ),
-              tbody: ({ children }) => (
-                <tbody className="divide-y divide-slate-700/60 bg-slate-900/40 text-slate-200 font-normal">
-                  {children}
-                </tbody>
-              ),
-              tr: ({ children }) => (
-                <tr className="hover:bg-slate-800/60 transition-colors">
-                  {children}
-                </tr>
-              ),
-              th: ({ children }) => (
-                <th className="px-4 py-2.5 font-bold border-r last:border-r-0 border-slate-700/80 text-amber-400">
-                  {children}
-                </th>
-              ),
-              td: ({ children }) => (
-                <td className="px-4 py-2 border-r last:border-r-0 border-slate-700/80 text-slate-200">
-                  {children}
-                </td>
-              ),
-              p: ({ children }) => (
-                <p className="mb-2 last:mb-0 leading-relaxed font-semibold text-slate-800">
-                  {children}
-                </p>
-              ),
-              h1: ({ children }) => (
-                <h1 className="text-xl font-bold text-slate-900 my-2 border-b border-slate-200 pb-1">
-                  {children}
-                </h1>
-              ),
-              h2: ({ children }) => (
-                <h2 className="text-lg font-bold text-slate-900 my-2">
-                  {children}
-                </h2>
-              ),
-              h3: ({ children }) => (
-                <h3 className="text-base font-bold text-slate-800 my-1.5">
-                  {children}
-                </h3>
-              ),
-              blockquote: ({ children }) => (
-                <blockquote className="border-l-4 border-amber-500 pl-3 py-1 my-2 bg-amber-50 text-slate-800 italic rounded-r-lg">
-                  {children}
-                </blockquote>
-              ),
-              ul: ({ children }) => (
-                <ul className="list-disc list-inside space-y-1 my-2 pl-2 text-slate-800">
-                  {children}
-                </ul>
-              ),
-              ol: ({ children }) => (
-                <ol className="list-decimal list-inside space-y-1 my-2 pl-2 text-slate-800">
-                  {children}
-                </ol>
-              ),
-              a: ({ href, children }) => (
-                <a href={href} target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:underline">
-                  {children}
-                </a>
-              ),
-            }}
-          >
-            {quiz.instruction || "Hãy viết lại phần bôi đậm sau khi đã sửa đúng."}
-          </ReactMarkdown>
-        </div>
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Hãy viết lại phần bôi đậm sau khi đã sửa đúng."
+        />
 
         {user?.role === "teacher" && (
           <button

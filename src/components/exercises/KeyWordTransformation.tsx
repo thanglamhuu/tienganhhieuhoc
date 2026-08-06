@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -259,14 +260,15 @@ export default function KeyWordTransformation({
   return (
     <div className="transition-all duration-300">
       {/* Header */}
-      <div className="px-1 py-1 flex justify-between items-center">
-        <div>
-          <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-wider">
+      <div className="px-1 py-1 flex justify-between items-start gap-2">
+        <div className="flex-1">
+          <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-wider inline-block mb-1">
             Key word transformation
           </span>
-          <p className="text-xs text-slate-500 mt-1 italic leading-relaxed">
-            {quiz.instruction || "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ."}
-          </p>
+          <InstructionMarkdown
+            instruction={quiz.instruction}
+            defaultText="Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ."
+          />
         </div>
 
         {user?.role === "teacher" && (

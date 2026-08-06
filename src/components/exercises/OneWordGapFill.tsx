@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -218,12 +219,11 @@ export default function OneWordGapFill({
   return (
     <div className="bg-white  shadow-sm overflow-hidden transition-all duration-300">
       {/* Header */}
-      <div className="px-1 py-1  border-b border-slate-150 flex justify-between items-center">
-        <div>
-          <span className="text-xs text-slate-800  italic">
-            {quiz.instruction || "Điền một từ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."}
-          </span>
-        </div>
+      <div className="px-1 py-1 border-b border-slate-150 flex justify-between items-start gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Điền một từ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."
+        />
 
         {user?.role === "teacher" && (
           <button

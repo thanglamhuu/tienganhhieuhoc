@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -280,10 +281,11 @@ export default function PhrasalVerbTransformationExercise({
   return (
     <div id={`phrasal-verb-transformation-${quiz.id}`} className="space-y-1">
       {/* Instruction Card */}
-      <div className="flex items-start justify-between p-1">
-        <h3 className="text-base font-semibold text-slate-700 leading-snug">
-          {quiz.instruction || "Write a phrasal verb in the correct form to replace the words in italics. Add any other words you need."}
-        </h3>
+      <div className="flex items-start justify-between p-1 gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Write a phrasal verb in the correct form to replace the words in italics. Add any other words you need."
+        />
 
         {user?.role === "teacher" && (
           <button

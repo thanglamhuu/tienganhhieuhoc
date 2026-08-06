@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -394,10 +395,11 @@ export default function WordBankGapFillExercise({
   return (
     <div id={`wordbank-exercise-${quiz.id}`} className="space-y-1">
       {/* Instruction Card */}
-      <div className="p-1 flex items-start justify-between">
-        <h3 className="text-lg font-bold text-slate-300 leading-snug">
-          {quiz.instruction || "Click vào từ trong hộp, sau đó click vào ô trống để điền, hoặc gõ trực tiếp đáp án của bạn."}
-        </h3>
+      <div className="p-1 flex items-start justify-between gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Click vào từ trong hộp, sau đó click vào ô trống để điền, hoặc gõ trực tiếp đáp án của bạn."
+        />
 
         {user?.role === "teacher" && (
           <button
