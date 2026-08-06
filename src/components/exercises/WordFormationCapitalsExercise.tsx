@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -263,12 +264,8 @@ export default function WordFormationCapitalsExercise({
   return (
     <div id={`word-formation-capitals-${quiz.id}`} className="bg-white ">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-1 border-b border-slate-100">
-        <div>
-          {quiz.instruction && (
-            <p className="text-xs text-slate-500 font-medium mt-1 italic">{quiz.instruction}</p>
-          )}
-        </div>
+      <div className="flex flex-col md:flex-row md:items-start justify-between gap-1 border-b border-slate-100 pb-2">
+        <InstructionMarkdown instruction={quiz.instruction} />
 
         <div className="flex items-center gap-2 self-start md:self-auto">
           {user?.role === "teacher" && (

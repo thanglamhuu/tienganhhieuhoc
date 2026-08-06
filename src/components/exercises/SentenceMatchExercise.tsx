@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -330,14 +331,12 @@ export default function SentenceMatchExercise({
   return (
     <div className="bg-[#0D131F] border border-slate-800/80 rounded-2xl shadow-xl overflow-hidden transition-all duration-300">
       {/* Header */}
-      <div className="px-6 py-4 bg-[#141C2E] border-b border-slate-800 flex justify-between items-center">
-        <div>
-          {quiz.instruction && (
-            <p className="text-xs text-slate-400 mt-1 italic">
-              {quiz.instruction || "Click vế trái rồi click vế phải tương ứng để chọn thành câu"}
-            </p>
-          )}
-        </div>
+      <div className="px-6 py-4 bg-[#141C2E] border-b border-slate-800 flex justify-between items-start gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Click vế trái rồi click vế phải tương ứng để chọn thành câu"
+          isDark={true}
+        />
 
         {user?.role === "teacher" && (
           <button

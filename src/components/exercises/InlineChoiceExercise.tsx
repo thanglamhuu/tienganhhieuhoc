@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Edit3, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
+import InstructionMarkdown from "./InstructionMarkdown";
 import confetti from "canvas-confetti";
 import { UserProfile, QuizSection, InlineChoiceSegment, InlineChoiceOption } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
@@ -398,14 +399,11 @@ export default function InlineChoiceExercise({
   return (
     <div className="space-y-1">
       {/* Exercise Instruction Header */}
-      <div className="p-1 flex flex-col sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex-1">
-          {quiz.instruction && (
-            <div className="text-slate-700 font-semibold text-base flex items-center">
-              <ReactMarkdown components={{ p: "span" }}>{quiz.instruction || "Chọn từ/cụm từ đúng"}</ReactMarkdown>
-            </div>
-          )}
-        </div>
+      <div className="p-1 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <InstructionMarkdown
+          instruction={quiz.instruction}
+          defaultText="Chọn từ/cụm từ đúng"
+        />
 
         <div className="flex items-center gap-3 shrink-0">
           {user?.role === "teacher" && (
