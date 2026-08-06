@@ -220,9 +220,9 @@ export default function OneWordGapFill({
       {/* Header */}
       <div className="px-1 py-1  border-b border-slate-150 flex justify-between items-center">
         <div>
-          <p className="text-xs text-slate-500 mt-1 italic">
+          <span className="text-xs text-slate-800  italic">
             {quiz.instruction || "Điền một từ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."}
-          </p>
+          </span>
         </div>
 
         {user?.role === "teacher" && (
@@ -244,7 +244,7 @@ export default function OneWordGapFill({
 
       {/* Main Paragraph Display Panel */}
       <div className="p-1 space-y-1">
-        <div className=" rounded-2xl p-1 md:p-1 border border-slate-200/60 leading-loose text-slate-800 text-base md:text-[17px] font-normal select-text">
+        <div className=" rounded-2xl p-1 md:p-1 leading-loose text-slate text-base md:text-[17px] font-normal select-text">
           {quiz.paragraphSegments?.map((seg, idx) => {
             if (seg.type === "text") {
               return (
@@ -376,8 +376,8 @@ export default function OneWordGapFill({
 
 
                     {gap.explanation && (
-                      <p className="text-[12px] text-slate-900 italic leading-relaxed pt-1 border-t border-slate-100">
-                        Giải thích: {gap.explanation}
+                      <p className="text-[12px] italic leading-relaxed pt-1 border-t border-slate-100 tahhGt">
+                        Giải thích.: {gap.explanation}
                       </p>
                     )}
                   </div>
