@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
-import InstructionMarkdown from "./InstructionMarkdown";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -236,15 +235,17 @@ export default function GrammarTenseChoiceExercise({
   };
 
   return (
-    <div id={`grammar-tense-choice-${quiz.id}`} className="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-6">
+    <div id={`grammar-tense-choice-${quiz.id}`} className="bg-white  p-1 shadow-sm space-y-1">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+      <div className="flex flex-col md:flex-row md:items-center justify-between ">
         <div>
           <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full uppercase tracking-wider">
             Tense Contrast Choice
           </span>
-          <h3 className="text-lg font-extrabold text-slate-800 mt-1 mb-1">{quiz.title || "Tense Contrast"}</h3>
-          <InstructionMarkdown instruction={quiz.instruction} />
+          <h3 className="text-lg font-extrabold text-slate-800 mt-1">{quiz.title || "Tense Contrast"}</h3>
+          {quiz.instruction && (
+            <p className="text-xs text-slate-500 font-medium mt-1 italic">{quiz.instruction}</p>
+          )}
         </div>
 
         <div className="flex items-center gap-2 self-start md:self-auto">
@@ -285,7 +286,7 @@ export default function GrammarTenseChoiceExercise({
       </div>
 
       {/* Main Narrative Paragraph */}
-      <div className="bg-slate-50/50 hover:bg-slate-50 p-6 rounded-2xl border border-slate-100 transition leading-relaxed text-slate-700 font-sans text-sm md:text-base whitespace-pre-line">
+      <div className=" rounded-2xl transition leading-relaxed text-slate-700 font-sans text-sm md:text-base whitespace-pre-line">
         {quiz.paragraphSegments?.map((seg, idx) => {
           if (seg.type === "text") {
             return <span key={idx}>{seg.value}</span>;
@@ -422,7 +423,7 @@ export default function GrammarTenseChoiceExercise({
         <button
           onClick={handleSubmit}
           disabled={isSubmitted && correctCount === totalChoices}
-          className="w-full sm:w-auto px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs rounded-2xl shadow-md shadow-emerald-100 hover:shadow-emerald-200 active:scale-95 disabled:opacity-50 disabled:active:scale-100 transition cursor-pointer"
+          className=" tahhBtnXanh"
         >
           {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"}
         </button>
