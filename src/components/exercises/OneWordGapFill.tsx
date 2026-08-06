@@ -64,14 +64,14 @@ export default function OneWordGapFill({
   let correctGapsCount = 0;
   gaps.forEach((gap) => {
     if (!gap.id) return;
-    const userVal = (answers[gap.id] || "").trim().toLowerCase();
+    const userVal = (answers[gap.id] || "").trim().toLowerCase().replace(/\s+/g, " ");
     
     // Check if correct (can be matched against gap.answer or gap.acceptedAnswers)
     const possibleAnswers: string[] = [];
-    if (gap.answer) possibleAnswers.push(gap.answer.trim().toLowerCase());
+    if (gap.answer) possibleAnswers.push(gap.answer.trim().toLowerCase().replace(/\s+/g, " "));
     if (gap.acceptedAnswers) {
       gap.acceptedAnswers.forEach((ans) => {
-        if (ans) possibleAnswers.push(ans.trim().toLowerCase());
+        if (ans) possibleAnswers.push(ans.trim().toLowerCase().replace(/\s+/g, " "));
       });
     }
 
@@ -83,11 +83,8 @@ export default function OneWordGapFill({
   const handleInputChange = (gapId: string, val: string) => {
     if (isSubmitted) return;
     
-    // Write one word: block spaces, keep only alphanumeric or punctuation but NO whitespace
-    const cleanVal = val.replace(/\s/g, "");
-
     setAnswers((prev) => {
-      const updated = { ...prev, [gapId]: cleanVal };
+      const updated = { ...prev, [gapId]: val };
       onAnswersChange?.(quiz.id, updated);
       return updated;
     });
@@ -264,17 +261,18 @@ export default function OneWordGapFill({
 
             // Correct/Incorrect calculation for this gap
             const possibleAnswers: string[] = [];
-            if (seg.answer) possibleAnswers.push(seg.answer.trim().toLowerCase());
+            if (seg.answer) possibleAnswers.push(seg.answer.trim().toLowerCase().replace(/\s+/g, " "));
             if (seg.acceptedAnswers) {
               seg.acceptedAnswers.forEach((ans) => {
-                if (ans) possibleAnswers.push(ans.trim().toLowerCase());
+                if (ans) possibleAnswers.push(ans.trim().toLowerCase().replace(/\s+/g, " "));
               });
             }
 
+            const normalizedUserVal = userVal.trim().toLowerCase().replace(/\s+/g, " ");
             const isGapCorrect =
               isSubmitted &&
-              userVal &&
-              possibleAnswers.includes(userVal.trim().toLowerCase());
+              normalizedUserVal &&
+              possibleAnswers.includes(normalizedUserVal);
 
             // Styling state classes
             let inputClass = "bg-white border-slate-300 hover:border-slate-400 text-slate-800 focus:border-indigo-500 focus:ring-indigo-500";
@@ -304,7 +302,7 @@ export default function OneWordGapFill({
                   onChange={(e) => handleInputChange(gapId, e.target.value)}
                   onFocus={() => setFocusedGapId(gapId)}
                   onBlur={() => setFocusedGapId(null)}
-                  className={`w-36 text-center px-2 py-0.5 font-semibold rounded-lg border focus:outline-none focus:ring-2 transition-all duration-200 inline-block align-middle text-sm ${inputClass}`}
+                  className={`min-w-[8rem] px-2 py-0.5 text-center font-semibold rounded-lg border focus:outline-none focus:ring-2 transition-all duration-200 inline-block align-middle text-sm ${inputClass}`}
                 />
                 {/* Floating check/x indicators after submit */}
                 {isSubmitted && (
@@ -325,7 +323,7 @@ export default function OneWordGapFill({
         {!isSubmitted && Object.keys(answers).length === 0 && (
           <div className="flex items-center gap-2 bg-indigo-50 border border-indigo-150 rounded-xl p-3.5 text-xs text-indigo-700">
             <HelpCircle size={16} className="shrink-0" />
-            <span>Điền đúng 1 từ duy nhất vào mỗi chỗ trống được đánh số. Bấm phím **Space** sẽ không tạo khoảng trắng vì mỗi gap chỉ nhận một từ duy nhất.</span>
+            <span>Điền đáp án thích hợp vào mỗi chỗ trống được đánh số (có thể gõ nhiều từ hoặc dấu phẩy nếu bài tập yêu cầu).</span>
           </div>
         )}
 
