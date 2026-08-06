@@ -377,7 +377,7 @@ export default function OneWordGapFill({
 
                     {gap.explanation && (
                       <p className="text-[12px] italic leading-relaxed pt-1 border-t border-slate-100 tahhGt">
-                        Giải thích.: {gap.explanation}
+                        Giải thích: {gap.explanation}
                       </p>
                     )}
                   </div>
