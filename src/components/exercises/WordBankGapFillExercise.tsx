@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -239,14 +239,8 @@ export default function WordBankGapFillExercise({
     setSelectedWord(null);
     setActiveGapKey(null);
 
-    // If completely correct, trigger confetti
-    if (correctGapsCount === totalGapsCount && totalGapsCount > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalGapsCount > 0 ? Math.round((correctGapsCount / totalGapsCount) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -660,6 +654,13 @@ export default function WordBankGapFillExercise({
       )}
 
       {/* Control Buttons */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalGapsCount > 0 ? Math.round((correctGapsCount / totalGapsCount) * 100) : 0}
+          correctCount={correctGapsCount}
+          totalCount={totalGapsCount}
+        />
+      )}
       <div className="flex items-center gap-3 pt-3">
         {!isSubmitted ? (
           <button

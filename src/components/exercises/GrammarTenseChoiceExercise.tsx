@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -93,13 +93,8 @@ export default function GrammarTenseChoiceExercise({
 
     setIsSubmitted(true);
 
-    if (correctCount === totalChoices && totalChoices > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalChoices > 0 ? Math.round((correctCount / totalChoices) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     if (user?.uid && lessonId) {
       try {
@@ -418,6 +413,13 @@ export default function GrammarTenseChoiceExercise({
       )}
 
       {/* Action Submit */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalChoices > 0 ? Math.round((correctCount / totalChoices) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalChoices}
+        />
+      )}
       <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="text-xs text-slate-500 font-medium">
           {isSubmitted ? (

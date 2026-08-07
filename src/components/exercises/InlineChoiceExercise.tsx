@@ -3,7 +3,7 @@ import { Check, X, RotateCcw, Edit3, Settings, AlertTriangle, Save, Plus, Trash2
 import ReactMarkdown from "react-markdown";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
-import confetti from "canvas-confetti";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, InlineChoiceSegment, InlineChoiceOption } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -250,14 +250,8 @@ export default function InlineChoiceExercise({
 
     setIsSubmitted(true);
 
-    // If perfectly correct, play confetti
-    if (correctCount === totalGroups && totalGroups > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalGroups > 0 ? Math.round((correctCount / totalGroups) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firestore
     if (user?.uid && lessonId) {
@@ -481,6 +475,13 @@ export default function InlineChoiceExercise({
       </div>
 
       {/* Control Actions Footer */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalGroups > 0 ? Math.round((correctCount / totalGroups) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalGroups}
+        />
+      )}
       <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
         <div className="flex gap-2">
           {!isSubmitted ? (

@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -99,14 +99,8 @@ export default function WordFormationCapitalsExercise({
 
     setIsSubmitted(true);
 
-    // Play confetti if perfectly correct
-    if (correctCount === totalGaps && totalGaps > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalGaps > 0 ? Math.round((correctCount / totalGaps) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firestore
     if (user?.uid && lessonId) {
@@ -441,6 +435,13 @@ export default function WordFormationCapitalsExercise({
       </div>
 
       {/* Action Submit */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalGaps > 0 ? Math.round((correctCount / totalGaps) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalGaps}
+        />
+      )}
       {isSubmitted ? "" :<div className="pt-1 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-1">
           <div className="text-xs text-slate-500 font-medium">
           </div>

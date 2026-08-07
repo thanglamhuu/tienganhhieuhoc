@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -85,11 +85,9 @@ export default function OneWordGapFill({
   const handleInputChange = (gapId: string, val: string) => {
     if (isSubmitted) return;
     
-    setAnswers((prev) => {
-      const updated = { ...prev, [gapId]: val };
-      onAnswersChange?.(quiz.id, updated);
-      return updated;
-    });
+    const updated = { ...answers, [gapId]: val };
+    setAnswers(updated);
+    onAnswersChange?.(quiz.id, updated);
   };
 
   const handleReset = () => {
@@ -107,13 +105,8 @@ export default function OneWordGapFill({
 
     setIsSubmitted(true);
 
-    if (correctGapsCount === totalGaps && totalGaps > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalGaps > 0 ? Math.round((correctGapsCount / totalGaps) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -399,6 +392,15 @@ export default function OneWordGapFill({
       </div>
 
       {/* Control Action Footer */}
+      {isSubmitted && (
+        <div className="px-6 pt-2 bg-slate-50 border-t border-slate-150">
+          <CongratulationBanner
+            scorePercent={totalGaps > 0 ? Math.round((correctGapsCount / totalGaps) * 100) : 0}
+            correctCount={correctGapsCount}
+            totalCount={totalGaps}
+          />
+        </div>
+      )}
       <div className="px-6 pt-2 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (

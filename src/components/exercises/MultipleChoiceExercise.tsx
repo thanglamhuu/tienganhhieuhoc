@@ -3,6 +3,7 @@ import { RotateCcw, Award, Check, Edit3, X, Plus, Trash2 } from "lucide-react";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import confetti from "canvas-confetti";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { QuizSection, QuizQuestion, UserProfile } from "../../types";
 import { trackCompleteQuiz } from "../../utils/analytics";
 
@@ -169,6 +170,8 @@ export default function MultipleChoiceExercise({
       quiz.questions.forEach((q, idx) => {
         if (updatedAnswers[idx] === q.correctAnswerIndex) sectionScore++;
       });
+      const scorePercent = Math.round((sectionScore / quiz.questions.length) * 100);
+      triggerHighResultConfetti(scorePercent);
       trackCompleteQuiz(sectionScore, quiz.questions.length, "lesson");
       if (user?.uid) {
         import("../../utils/userUtils")
@@ -542,6 +545,19 @@ export default function MultipleChoiceExercise({
               </div>
             );
           })}
+          {Object.keys(quizAnswers).length === quiz.questions.length && quiz.questions.length > 0 && (
+            <CongratulationBanner
+              scorePercent={Math.round(
+                (quiz.questions.filter((q, idx) => quizAnswers[idx] === q.correctAnswerIndex).length /
+                  quiz.questions.length) *
+                  100
+              )}
+              correctCount={
+                quiz.questions.filter((q, idx) => quizAnswers[idx] === q.correctAnswerIndex).length
+              }
+              totalCount={quiz.questions.length}
+            />
+          )}
         </div>
       )}
 

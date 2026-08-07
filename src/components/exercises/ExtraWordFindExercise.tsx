@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -73,17 +73,15 @@ export default function ExtraWordFindExercise({
   const handleWordClick = (questionId: string, tokenId: string) => {
     if (isSubmitted) return;
 
-    setAnswers((prev) => {
-      const updated = { ...prev };
-      if (updated[questionId] === tokenId) {
-        // Toggle off
-        delete updated[questionId];
-      } else {
-        updated[questionId] = tokenId;
-      }
-      onAnswersChange?.(quiz.id, updated);
-      return updated;
-    });
+    const updated = { ...answers };
+    if (updated[questionId] === tokenId) {
+      // Toggle off
+      delete updated[questionId];
+    } else {
+      updated[questionId] = tokenId;
+    }
+    setAnswers(updated);
+    onAnswersChange?.(quiz.id, updated);
   };
 
   const handleReset = () => {
@@ -101,13 +99,8 @@ export default function ExtraWordFindExercise({
 
     setIsSubmitted(true);
 
-    if (correctLinesCount === totalLines && totalLines > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalLines > 0 ? Math.round((correctLinesCount / totalLines) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -364,6 +357,15 @@ export default function ExtraWordFindExercise({
       </div>
 
       {/* Action Footer */}
+      {isSubmitted && (
+        <div className="px-6">
+          <CongratulationBanner
+            scorePercent={totalLines > 0 ? Math.round((correctLinesCount / totalLines) * 100) : 0}
+            correctCount={correctLinesCount}
+            totalCount={totalLines}
+          />
+        </div>
+      )}
       <div className="px-6 py-1 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (

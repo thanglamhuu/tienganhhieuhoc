@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -135,14 +135,8 @@ export default function PhrasalVerbTransformationExercise({
 
     setIsSubmitted(true);
 
-    // If perfectly correct, play confetti
-    if (correctCount === totalQuestions && totalQuestions > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firestore
     if (user?.uid && lessonId) {
@@ -388,6 +382,13 @@ export default function PhrasalVerbTransformationExercise({
       </div>
 
       {/* Buttons */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalQuestions}
+        />
+      )}
       <div className="flex items-center justify-between pt-2">
         <div className="flex items-center gap-2">
           {!isSubmitted ? (

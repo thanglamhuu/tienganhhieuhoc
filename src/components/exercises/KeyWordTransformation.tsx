@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -132,11 +132,9 @@ export default function KeyWordTransformation({
 
   const handleInputChange = (questionId: string, val: string) => {
     if (isSubmitted) return;
-    setAnswers((prev) => {
-      const updated = { ...prev, [questionId]: val };
-      onAnswersChange?.(quiz.id, updated);
-      return updated;
-    });
+    const updated = { ...answers, [questionId]: val };
+    setAnswers(updated);
+    onAnswersChange?.(quiz.id, updated);
   };
 
   const handleReset = () => {
@@ -153,13 +151,8 @@ export default function KeyWordTransformation({
 
     setIsSubmitted(true);
 
-    if (correctCount === totalQuestions && totalQuestions > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -426,6 +419,15 @@ export default function KeyWordTransformation({
       </div>
 
       {/* Footer Controls */}
+      {isSubmitted && (
+        <div className="px-6 pt-2">
+          <CongratulationBanner
+            scorePercent={totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0}
+            correctCount={correctCount}
+            totalCount={totalQuestions}
+          />
+        </div>
+      )}
       <div className="px-6 py-4 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (

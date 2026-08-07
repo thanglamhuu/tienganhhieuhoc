@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Check, Award, RotateCcw } from "lucide-react";
 import ScrambledSentences from "./ScrambledSentences";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile } from "../../types";
 import { db } from "../../firebase";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
@@ -114,6 +115,9 @@ export default function ScrambledSentencesList({
       const scoreVal = Object.values(answeredCorrectly).filter(Boolean).length;
       setIsFinished(true);
 
+      const scorePercent = questionList.length > 0 ? Math.round((scoreVal / questionList.length) * 100) : 0;
+      triggerHighResultConfetti(scorePercent);
+
       if (user?.uid) {
         try {
           const { recordActivityAndAwardScore } =
@@ -162,9 +166,15 @@ export default function ScrambledSentencesList({
   );
 
   if (isFinished) {
+    const scorePercent = totalSentences > 0 ? Math.round((correctSentencesCount / totalSentences) * 100) : 0;
     return (
       <div className="p-6 text-center">
-        <div className="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <CongratulationBanner
+          scorePercent={scorePercent}
+          correctCount={correctSentencesCount}
+          totalCount={totalSentences}
+        />
+        <div className="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4 mt-2">
           <Check className="text-emerald-500" size={32} />
         </div>
         <h3 className="text-xl font-bold text-slate-800 mb-1">
