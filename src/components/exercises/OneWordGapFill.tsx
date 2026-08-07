@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -84,11 +85,9 @@ export default function OneWordGapFill({
   const handleInputChange = (gapId: string, val: string) => {
     if (isSubmitted) return;
     
-    setAnswers((prev) => {
-      const updated = { ...prev, [gapId]: val };
-      onAnswersChange?.(quiz.id, updated);
-      return updated;
-    });
+    const updated = { ...answers, [gapId]: val };
+    setAnswers(updated);
+    onAnswersChange?.(quiz.id, updated);
   };
 
   const handleReset = () => {
@@ -106,13 +105,8 @@ export default function OneWordGapFill({
 
     setIsSubmitted(true);
 
-    if (correctGapsCount === totalGaps && totalGaps > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalGaps > 0 ? Math.round((correctGapsCount / totalGaps) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -216,8 +210,17 @@ export default function OneWordGapFill({
     return gaps.findIndex((g) => g.id === gapId) + 1;
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div className="bg-white  shadow-sm overflow-hidden transition-all duration-300">
+    <div ref={containerRef} data-exercise-container="true" className="bg-white  shadow-sm overflow-hidden transition-all duration-300">
       {/* Header */}
       <div className="px-1 py-1 border-b border-slate-150 flex justify-between items-start gap-2">
         <InstructionMarkdown
@@ -389,6 +392,15 @@ export default function OneWordGapFill({
       </div>
 
       {/* Control Action Footer */}
+      {isSubmitted && (
+        <div className="px-6 pt-2 bg-slate-50 border-t border-slate-150">
+          <CongratulationBanner
+            scorePercent={totalGaps > 0 ? Math.round((correctGapsCount / totalGaps) * 100) : 0}
+            correctCount={correctGapsCount}
+            totalCount={totalGaps}
+          />
+        </div>
+      )}
       <div className="px-6 pt-2 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (
@@ -424,7 +436,7 @@ export default function OneWordGapFill({
               disabled={Object.keys(answers).length === 0}
               className={`flex items-center justify-center tahhBtnXanh`}
             >
-              <Check size={14} /> Kiểm tra kết quả
+              <Check size={14} /> Kiểm tra kết quả <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           )}
         </div>

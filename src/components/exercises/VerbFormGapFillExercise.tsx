@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -96,14 +97,8 @@ export default function VerbFormGapFillExercise({
 
     setIsSubmitted(true);
 
-    // If perfectly correct, play confetti
-    if (correctCount === totalQuestions && totalQuestions > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firestore
     if (user?.uid && lessonId) {
@@ -237,8 +232,17 @@ export default function VerbFormGapFillExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div id={`gapfill-exercise-${quiz.id}`} className="space-y-0.5">
+    <div ref={containerRef} data-exercise-container="true" id={`gapfill-exercise-${quiz.id}`} className="space-y-0.5">
       {/* Instruction Card */}
       <div className="flex items-start justify-between gap-2">
         <InstructionMarkdown
@@ -362,6 +366,13 @@ export default function VerbFormGapFillExercise({
       </div>
 
       {/* Control Buttons */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalQuestions}
+        />
+      )}
       <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-100">
         {isSubmitted ? (
           <div className="flex items-center gap-2">
@@ -398,7 +409,7 @@ export default function VerbFormGapFillExercise({
               onClick={handleSubmit}
               className="tahhBtnXanh"
             >
-              Nộp bài
+              Nộp bài <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           )}
         </div>

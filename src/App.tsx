@@ -53,6 +53,7 @@ import MotivationalQuote from "./components/MotivationalQuote";
 import LandingPage from "./components/LandingPage";
 import FeedbackWidget from "./components/FeedbackWidget";
 import FeedbacksPage from "./pages/FeedbacksPage";
+import { ThemeProvider, ThemeToggleBtn } from "./components/ThemeToggle";
 
 function AppContent() {
   const [user, setUser] = useState<any>(null);
@@ -223,7 +224,8 @@ function AppContent() {
               </nav>
             </div>
 
-            <div className="flex items-center">
+            <div className="flex items-center gap-2">
+              <ThemeToggleBtn />
               {user ? (
                 <div className="relative">
                   <button
@@ -334,8 +336,12 @@ function AppContent() {
 
         {/* Mobile menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden border-t border-slate-800 bg-[#080B11] text-slate-100">
-            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <div className="md:hidden border-t border-slate-800 bg-[#080B11] text-slate-100 p-3 space-y-2">
+            <div className="flex items-center justify-between px-3 py-1">
+              <span className="text-sm font-semibold text-slate-400">Giao diện</span>
+              <ThemeToggleBtn />
+            </div>
+            <div className="space-y-1">
               <Link
                 to="/dashboard"
                 onClick={() => setIsMobileMenuOpen(false)}
@@ -566,8 +572,10 @@ function AppContent() {
 
 export default function App() {
   return (
-    <Router>
-      <AppContent />
-    </Router>
+    <ThemeProvider>
+      <Router>
+        <AppContent />
+      </Router>
+    </ThemeProvider>
   );
 }

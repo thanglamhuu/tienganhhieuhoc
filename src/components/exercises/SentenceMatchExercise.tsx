@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
-import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -246,13 +247,8 @@ export default function SentenceMatchExercise({
     setSelectedLeftId(null);
     setSelectedRightId(null);
 
-    if (correctPairsCount === totalPairs && totalPairs > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalPairs > 0 ? Math.round((correctPairsCount / totalPairs) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     // Save progress to Firebase
     if (user?.uid && lessonId) {
@@ -328,8 +324,15 @@ export default function SentenceMatchExercise({
     }
   };
 
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div className="bg-[#0D131F] border border-slate-800/80 rounded-2xl shadow-xl overflow-hidden transition-all duration-300">
+    <div data-exercise-container="true" className="bg-[#0D131F] border border-slate-800/80 rounded-2xl shadow-xl overflow-hidden transition-all duration-300">
       {/* Header */}
       <div className="px-6 py-4 bg-[#141C2E] border-b border-slate-800 flex justify-between items-start gap-2">
         <InstructionMarkdown
@@ -635,6 +638,15 @@ export default function SentenceMatchExercise({
       </div>
 
       {/* Action Footer */}
+      {isSubmitted && (
+        <div className="px-6 bg-[#141C2E]">
+          <CongratulationBanner
+            scorePercent={totalPairs > 0 ? Math.round((correctPairsCount / totalPairs) * 100) : 0}
+            correctCount={correctPairsCount}
+            totalCount={totalPairs}
+          />
+        </div>
+      )}
       <div className="px-6 py-4 bg-[#141C2E] border-t border-slate-800 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (
@@ -674,7 +686,7 @@ export default function SentenceMatchExercise({
                   : "bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-white shadow-emerald-500/10 border border-emerald-500"
               }`}
             >
-              <Check size={14} /> Kiểm tra kết quả
+              <Check size={14} /> Kiểm tra kết quả <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           )}
         </div>

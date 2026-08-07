@@ -1,6 +1,7 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
-import confetti from "canvas-confetti";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
+import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -92,13 +93,8 @@ export default function GrammarTenseChoiceExercise({
 
     setIsSubmitted(true);
 
-    if (correctCount === totalChoices && totalChoices > 0) {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 },
-      });
-    }
+    const scorePercent = totalChoices > 0 ? Math.round((correctCount / totalChoices) * 100) : 0;
+    triggerHighResultConfetti(scorePercent);
 
     if (user?.uid && lessonId) {
       try {
@@ -234,8 +230,16 @@ export default function GrammarTenseChoiceExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    isSubmitted,
+  });
+
   return (
-    <div id={`grammar-tense-choice-${quiz.id}`} className="bg-white  p-1 shadow-sm space-y-1">
+    <div ref={containerRef} data-exercise-container="true" id={`grammar-tense-choice-${quiz.id}`} className="bg-white  p-1 shadow-sm space-y-1">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between ">
         <div>
@@ -409,6 +413,13 @@ export default function GrammarTenseChoiceExercise({
       )}
 
       {/* Action Submit */}
+      {isSubmitted && (
+        <CongratulationBanner
+          scorePercent={totalChoices > 0 ? Math.round((correctCount / totalChoices) * 100) : 0}
+          correctCount={correctCount}
+          totalCount={totalChoices}
+        />
+      )}
       <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="text-xs text-slate-500 font-medium">
           {isSubmitted ? (
@@ -425,7 +436,7 @@ export default function GrammarTenseChoiceExercise({
           disabled={isSubmitted && correctCount === totalChoices}
           className=" tahhBtnXanh"
         >
-          {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"}
+          {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"} <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
         </button>
       </div>
 
