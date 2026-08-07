@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -278,8 +279,17 @@ export default function PhrasalVerbTransformationExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div id={`phrasal-verb-transformation-${quiz.id}`} className="space-y-1">
+    <div ref={containerRef} data-exercise-container="true" id={`phrasal-verb-transformation-${quiz.id}`} className="space-y-1">
       {/* Instruction Card */}
       <div className="flex items-start justify-between p-1 gap-2">
         <InstructionMarkdown
@@ -385,7 +395,7 @@ export default function PhrasalVerbTransformationExercise({
               onClick={handleSubmit}
               className="tahhBtnXanh"
             >
-              Nộp bài
+              Nộp bài <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           ) : (
             <button

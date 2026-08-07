@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -182,8 +183,17 @@ export default function ExtraWordFindExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div className=" overflow-hidden transition-all duration-300">
+    <div ref={containerRef} data-exercise-container="true" className=" overflow-hidden transition-all duration-300">
       {/* Header */}
       <div className="px-6 py-1 flex justify-between items-start gap-2">
         <div className="flex-1">
@@ -393,7 +403,7 @@ export default function ExtraWordFindExercise({
                   : ""
               }`}
             >
-              <Check size={14} /> Kiểm tra kết quả
+              <Check size={14} /> Kiểm tra kết quả <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           )}
         </div>

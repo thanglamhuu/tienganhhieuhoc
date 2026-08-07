@@ -1,7 +1,8 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Edit3, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import confetti from "canvas-confetti";
 import { UserProfile, QuizSection, InlineChoiceSegment, InlineChoiceOption } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
@@ -396,8 +397,17 @@ export default function InlineChoiceExercise({
     return null;
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div className="space-y-1">
+    <div ref={containerRef} data-exercise-container="true" className="space-y-1">
       {/* Exercise Instruction Header */}
       <div className="p-1 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
         <InstructionMarkdown
@@ -478,7 +488,7 @@ export default function InlineChoiceExercise({
               onClick={handleSubmit}
               className="tahhBtnXanh  cursor-pointer"
             >
-              <Check size={18} /> Nộp bài (Submit)
+              <Check size={18} /> Nộp bài (Submit) <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
           ) : (
             <button

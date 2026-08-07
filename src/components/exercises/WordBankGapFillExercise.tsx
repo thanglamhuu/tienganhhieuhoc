@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -392,8 +393,17 @@ export default function WordBankGapFillExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    onReset: handleReset,
+    isSubmitted,
+  });
+
   return (
-    <div id={`wordbank-exercise-${quiz.id}`} className="space-y-1">
+    <div ref={containerRef} data-exercise-container="true" id={`wordbank-exercise-${quiz.id}`} className="space-y-1">
       {/* Instruction Card */}
       <div className="p-1 flex items-start justify-between gap-2">
         <InstructionMarkdown
@@ -656,7 +666,7 @@ export default function WordBankGapFillExercise({
             onClick={handleSubmit}
             className="tahhBtnXanh"
           >
-            Nộp bài
+            Nộp bài <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
           </button>
         ) : (
           <>

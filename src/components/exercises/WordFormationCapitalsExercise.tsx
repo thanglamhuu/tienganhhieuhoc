@@ -1,7 +1,8 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
@@ -261,8 +262,16 @@ export default function WordFormationCapitalsExercise({
     }
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: handleSubmit,
+    isSubmitted,
+  });
+
   return (
-    <div id={`word-formation-capitals-${quiz.id}`} className="bg-white ">
+    <div ref={containerRef} data-exercise-container="true" id={`word-formation-capitals-${quiz.id}`} className="bg-white ">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-start justify-between gap-1 border-b border-slate-100 pb-2">
         <InstructionMarkdown instruction={quiz.instruction} />
@@ -441,7 +450,7 @@ export default function WordFormationCapitalsExercise({
             disabled={isSubmitted && correctCount === totalGaps}
             className="tahhBtnXanh"
           >
-            {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"}
+            {isSubmitted ? "Cập nhật kết quả" : "Nộp bài"} <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
           </button>
         </div>
       }

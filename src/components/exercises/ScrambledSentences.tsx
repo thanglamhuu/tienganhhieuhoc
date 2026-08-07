@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Check, RotateCcw, AlertTriangle, Eye, EyeOff, Sparkles } from "lucide-react";
 import confetti from "canvas-confetti";
+import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 
 interface ScrambledQuestion {
   id: string;
@@ -180,8 +181,23 @@ export default function ScrambledSentences({
     setIsCorrect(null);
   };
 
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useExerciseKeyboardShortcut({
+    containerRef,
+    onSubmit: () => {
+      if (isCorrect === true && onNext) {
+        onNext();
+      }
+    },
+    onReset: handleReset,
+    isSubmitted: isCorrect === true,
+  });
+
   return (
     <motion.div
+      ref={containerRef}
+      data-exercise-container="true"
       initial={{ opacity: 0, y: 15 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -15 }}
