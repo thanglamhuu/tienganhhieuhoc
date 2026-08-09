@@ -52,7 +52,7 @@ export default function MultipleChoiceSection({
         
         let added = 0;
         for (const row of data as any[]) {
-          if (row.Question && row.Answer) {
+          if (row.Answer || row['option A'] || row['Option A']) {
             await addDoc(collection(db, `mockExams/${examId}/sections/${section.id}/questions`), {
               question: row.Question?.toString() || '',
               optionA: row['option A']?.toString() || row['Option A']?.toString() || '',

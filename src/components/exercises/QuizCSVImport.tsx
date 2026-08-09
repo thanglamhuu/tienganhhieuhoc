@@ -73,7 +73,11 @@ export default function QuizCSVImport({
               rawExplanation: explanation
             };
           })
-          .filter((item) => item.rawQuestion && item.rawCorrect)
+          .filter((item) => {
+            const hasCorrect = item.rawCorrect !== undefined && item.rawCorrect !== null && String(item.rawCorrect).trim() !== "";
+            const hasChoices = Boolean(item.rawChoiceA || item.rawChoiceB || item.rawChoiceC || item.rawChoiceD);
+            return hasCorrect || hasChoices;
+          })
           .map((item) => {
             const rawCorrectStr = item.rawCorrect?.toString()?.trim() || "";
             const rawChoices = [
@@ -193,7 +197,7 @@ export default function QuizCSVImport({
           </button>
         </h4>
         <p className="text-xs text-slate-500 leading-relaxed">
-          Tải câu hỏi trắc nghiệm hỗ trợ linh hoạt 2, 3 hoặc 4 lựa chọn (tự động phát hiện dựa trên số cột điền sẵn).
+          Tải câu hỏi trắc nghiệm hỗ trợ linh hoạt 2, 3 hoặc 4 lựa chọn (cho phép để trống cột question).
         </p>
         <p className="text-xs text-slate-500 leading-relaxed bg-slate-50 p-2.5 rounded-xl border border-slate-100">
           Các cột: <code className="bg-white px-1 py-0.5 rounded font-mono text-purple-600 border border-slate-200 font-bold">question, correct, choiceA, choiceB, choiceC, choiceD, explanation</code>

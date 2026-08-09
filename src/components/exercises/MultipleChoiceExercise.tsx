@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
-import { RotateCcw, Award, Check, Edit3, X, Plus, Trash2 } from "lucide-react";
+import { RotateCcw, Award, Check, Edit3, X, Plus, Trash2, Settings } from "lucide-react";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import confetti from "canvas-confetti";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { QuizSection, QuizQuestion, UserProfile } from "../../types";
 import { trackCompleteQuiz } from "../../utils/analytics";
@@ -38,7 +39,9 @@ export default function MultipleChoiceExercise({
   const [redoAnswers, setRedoAnswers] = useState<Record<number, number>>({});
   const [loading, setLoading] = useState(false);
 
-  // States for editing questions (Teacher mode)
+  // States for editing instruction / questions (Teacher mode)
+  const [showInstructionModal, setShowInstructionModal] = useState(false);
+  const [editInstructionText, setEditInstructionText] = useState(quiz.instruction || "");
   const [editingQuestionIdx, setEditingQuestionIdx] = useState<number | null>(null);
   const [editQuestionData, setEditQuestionData] = useState<QuizQuestion | null>(null);
 
@@ -276,8 +279,46 @@ export default function MultipleChoiceExercise({
     }
   };
 
+  const handleSaveInstruction = async () => {
+    if (!courseId || !lessonId) return;
+    try {
+      setLoading(true);
+      const quizSectionRef = doc(db, `courses/${courseId}/lessons/${lessonId}/quizSections`, quiz.id);
+      await updateDoc(quizSectionRef, {
+        instruction: editInstructionText,
+      });
+      alert("Lưu hướng dẫn thành công!");
+      setShowInstructionModal(false);
+      onRefresh?.();
+    } catch (e) {
+      console.error(e);
+      alert("Lỗi khi lưu hướng dẫn");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <div className="space-y-4">
+      {/* Instruction */}
+      {(quiz.instruction || user?.role === "teacher") && (
+        <div className="flex items-start justify-between gap-2">
+          <InstructionMarkdown instruction={quiz.instruction} />
+          {user?.role === "teacher" && (
+            <button
+              onClick={() => {
+                setEditInstructionText(quiz.instruction || "");
+                setShowInstructionModal(true);
+              }}
+              className="p-1.5 text-slate-400 hover:text-purple-600 hover:bg-purple-50 rounded-lg transition cursor-pointer flex-shrink-0"
+              title="Chỉnh sửa hướng dẫn (Giáo viên)"
+            >
+              <Settings size={18} />
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Score and Redo Buttons */}
       {answeredCount > 0 && (
         <div className="flex flex-wrap items-center justify-between gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
@@ -484,7 +525,7 @@ export default function MultipleChoiceExercise({
               <div key={question.id} className="space-y-1.5">
                 <div className="flex justify-between items-start">
                   <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base">
-                    Câu {qIdx + 1}: {question.question}
+                    Câu {qIdx + 1}{question.question ? `: ${question.question}` : ""}
                   </p>
                   {user?.role === "teacher" && (
                     <button
@@ -701,6 +742,52 @@ export default function MultipleChoiceExercise({
                 className="px-6 py-2.5 bg-emerald-600 text-white hover:bg-emerald-700 rounded-xl transition font-bold shadow-sm cursor-pointer text-sm disabled:opacity-50"
               >
                 {loading ? "Đang lưu..." : "Lưu thay đổi"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* EDIT INSTRUCTION MODAL */}
+      {showInstructionModal && (
+        <div className="fixed inset-0 bg-black/60 z-[100] flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl w-full max-w-lg p-6 shadow-2xl mx-auto flex flex-col">
+            <div className="flex justify-between items-center mb-4">
+              <h2 className="text-xl font-bold text-slate-800">Sửa hướng dẫn bài tập (Markdown)</h2>
+              <button
+                onClick={() => setShowInstructionModal(false)}
+                className="p-2 text-slate-400 hover:text-slate-600 border border-transparent hover:bg-slate-100 rounded-full transition cursor-pointer"
+              >
+                <X size={20} />
+              </button>
+            </div>
+            <div className="space-y-4">
+              <div>
+                <label className="block text-sm font-bold text-slate-700 mb-1">
+                  Hướng dẫn (Hỗ trợ định dạng Markdown)
+                </label>
+                <textarea
+                  className="w-full border-2 border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-500 transition text-sm font-mono text-slate-800 bg-white"
+                  rows={5}
+                  value={editInstructionText}
+                  onChange={(e) => setEditInstructionText(e.target.value)}
+                  placeholder="Nhập hướng dẫn làm bài bằng Markdown (ví dụ: **Chọn đáp án đúng nhất**)..."
+                />
+              </div>
+            </div>
+            <div className="mt-6 flex justify-end gap-3 pt-3 border-t border-slate-100">
+              <button
+                onClick={() => setShowInstructionModal(false)}
+                className="px-5 py-2 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl transition font-bold cursor-pointer text-sm"
+              >
+                Hủy
+              </button>
+              <button
+                disabled={loading}
+                onClick={handleSaveInstruction}
+                className="px-5 py-2 bg-emerald-600 text-white hover:bg-emerald-700 rounded-xl transition font-bold shadow-sm cursor-pointer text-sm disabled:opacity-50"
+              >
+                {loading ? "Đang lưu..." : "Lưu hướng dẫn"}
               </button>
             </div>
           </div>
