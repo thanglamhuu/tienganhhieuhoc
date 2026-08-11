@@ -467,13 +467,13 @@ export default function VerbFormGapFillExercise({
 
               <div className="space-y-2">
                 <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">
-                  Lời dẫn (Instruction)
+                  Lời dẫn (Instruction - Hỗ trợ Markdown & xuống dòng)
                 </label>
-                <input
-                  type="text"
+                <textarea
+                  rows={3}
                   value={editInstruction}
                   onChange={(e) => setEditInstruction(e.target.value)}
-                  className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-blue-500 focus:outline-none text-sm font-medium"
+                  className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-blue-500 focus:outline-none text-sm font-medium font-mono"
                   placeholder="Complete using the correct form of the verb in brackets."
                 />
               </div>

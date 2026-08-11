@@ -482,13 +482,14 @@ export default function ExtraWordFindExercise({
                     </div>
                     <div>
                       <label className="block text-xs font-bold text-slate-400 mb-1">
-                        Hướng dẫn (Instruction)
+                        Hướng dẫn (Instruction - Hỗ trợ Markdown & xuống dòng)
                       </label>
-                      <input
-                        type="text"
+                      <textarea
+                        rows={3}
                         value={editInstruction}
                         onChange={(e) => setEditInstruction(e.target.value)}
-                        className="w-full bg-[#111827] border border-slate-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-xl px-3 py-2 text-xs text-slate-200 outline-none"
+                        className="w-full bg-[#111827] border border-slate-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-xl px-3 py-2 text-xs text-slate-200 outline-none font-mono"
+                        placeholder="Find the extra word in each line..."
                       />
                     </div>
                   </div>
