@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
+import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
@@ -247,9 +248,7 @@ export default function GrammarTenseChoiceExercise({
             Tense Contrast Choice
           </span>
           <h3 className="text-lg font-extrabold text-slate-800 mt-1">{quiz.title || "Tense Contrast"}</h3>
-          {quiz.instruction && (
-            <p className="text-xs text-slate-500 font-medium mt-1 italic">{quiz.instruction}</p>
-          )}
+          <InstructionMarkdown instruction={quiz.instruction} />
         </div>
 
         <div className="flex items-center gap-2 self-start md:self-auto">
@@ -507,12 +506,14 @@ export default function GrammarTenseChoiceExercise({
                       />
                     </div>
                     <div className="space-y-1.5">
-                      <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">Yêu cầu đề bài (Instruction)</label>
-                      <input
-                        type="text"
+                      <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">
+                        Yêu cầu đề bài (Instruction - Hỗ trợ Markdown & xuống dòng)
+                      </label>
+                      <textarea
+                        rows={3}
                         value={editInstruction}
                         onChange={(e) => setEditInstruction(e.target.value)}
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-100 text-xs font-medium"
+                        className="w-full px-4 py-2 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-100 text-xs font-medium font-mono"
                         placeholder="Circle the correct word or phrase."
                       />
                     </div>

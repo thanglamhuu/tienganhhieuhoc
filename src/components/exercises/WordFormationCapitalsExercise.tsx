@@ -511,14 +511,16 @@ export default function WordFormationCapitalsExercise({
               {activeTab === "form" ? (
                 <div className="space-y-1">
                   {/* Title / Instruction */}
-                  <div className="space-y-0.5">
-                    <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">Yêu cầu đề bài (Instruction)</label>
-                    <input
-                      type="text"
+                  <div className="space-y-1">
+                    <label className="text-xs font-bold text-slate-600 uppercase tracking-wider">
+                      Yêu cầu đề bài (Instruction - Hỗ trợ Markdown & xuống dòng)
+                    </label>
+                    <textarea
+                      rows={3}
                       value={editInstruction}
                       onChange={(e) => setEditInstruction(e.target.value)}
-                      className="w-full px-4 py-0 .5 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-100 text-xs font-medium"
-                      placeholder="Use the word given in capitals..."
+                      className="w-full px-4 py-2 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-100 text-xs font-medium font-mono"
+                      placeholder="Use the word given in capitals to form a word that fits in the gap..."
                     />
                   </div>
 

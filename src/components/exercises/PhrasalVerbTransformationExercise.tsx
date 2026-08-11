@@ -478,13 +478,13 @@ export default function PhrasalVerbTransformationExercise({
               {/* Common Instruction */}
               <div>
                 <label className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">
-                  Yêu cầu đề bài (Instruction)
+                  Yêu cầu đề bài (Instruction - Hỗ trợ Markdown & xuống dòng)
                 </label>
-                <input
-                  type="text"
+                <textarea
+                  rows={3}
                   value={editInstruction}
                   onChange={(e) => setEditInstruction(e.target.value)}
-                  className="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-200 outline-none"
+                  className="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-200 outline-none font-mono"
                   placeholder="Ví dụ: Write a phrasal verb in the correct form to replace the words in italics..."
                 />
               </div>

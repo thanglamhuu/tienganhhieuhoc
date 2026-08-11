@@ -762,13 +762,13 @@ export default function WordBankGapFillExercise({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-100">
                 <div className="space-y-1">
                   <label className="text-xs font-bold text-slate-500 uppercase">
-                    Yêu cầu đề bài (Instruction)
+                    Yêu cầu đề bài (Instruction - Hỗ trợ Markdown & xuống dòng)
                   </label>
-                  <input
-                    type="text"
+                  <textarea
+                    rows={3}
                     value={editInstruction}
                     onChange={(e) => setEditInstruction(e.target.value)}
-                    className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-amber-500"
+                    className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-amber-500 font-mono"
                     placeholder="E.g. Complete using the words in the box."
                   />
                 </div>

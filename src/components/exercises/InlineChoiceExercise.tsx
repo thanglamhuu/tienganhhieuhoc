@@ -554,11 +554,11 @@ export default function InlineChoiceExercise({
               {/* Instruction Edit */}
               <div>
                 <label className="block text-sm font-extrabold text-slate-700 mb-1">
-                  Yêu cầu bài tập (Instruction)
+                  Yêu cầu bài tập (Instruction - Hỗ trợ Markdown & xuống dòng)
                 </label>
-                <input
-                  type="text"
-                  className="w-full border-2 border-slate-200 rounded-xl px-4 py-2 focus:outline-none focus:border-purple-500 transition font-medium"
+                <textarea
+                  rows={3}
+                  className="w-full border-2 border-slate-200 rounded-xl px-4 py-2 focus:outline-none focus:border-purple-500 transition font-medium text-sm font-mono"
                   value={editInstruction}
                   onChange={(e) => setEditInstruction(e.target.value)}
                   placeholder="Ví dụ: Circle the correct word or phrase."
