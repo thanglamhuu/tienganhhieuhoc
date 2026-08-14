@@ -1,5 +1,6 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import rehypeRaw from "rehype-raw";
 
 interface InstructionMarkdownProps {
   instruction?: string;
@@ -25,6 +26,7 @@ export default function InstructionMarkdown({
     >
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
+        rehypePlugins={[rehypeRaw]}
         components={{
           table: ({ children }) => (
             <div
@@ -72,7 +74,7 @@ export default function InstructionMarkdown({
           ),
           th: ({ children }) => (
             <th
-              className={`px-4 py-2.5 font-bold border-r last:border-r-0 ${
+              className={`px-4 py-2.5 font-bold border-r last:border-r-0 align-top ${
                 isDark
                   ? "border-slate-700/80 text-amber-400"
                   : "border-slate-200 text-slate-900"
@@ -83,7 +85,7 @@ export default function InstructionMarkdown({
           ),
           td: ({ children }) => (
             <td
-              className={`px-4 py-2 border-r last:border-r-0 ${
+              className={`px-4 py-2 border-r last:border-r-0 align-top ${
                 isDark
                   ? "border-slate-700/80 text-slate-200"
                   : "border-slate-200 text-slate-800"
