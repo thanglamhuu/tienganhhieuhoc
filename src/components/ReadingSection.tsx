@@ -15,6 +15,7 @@ import { db } from "../firebase";
 import { Lesson, UserProfile } from "../types";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import rehypeRaw from "rehype-raw";
 
 interface ReadingSectionProps {
   user: UserProfile | null;
@@ -269,6 +270,7 @@ export default function ReadingSection({
                 <div className="prose prose-slate max-w-none text-slate-800 leading-relaxed markdown-body overflow-x-auto">
                   <ReactMarkdown
                     remarkPlugins={[remarkGfm]}
+                    rehypePlugins={[rehypeRaw]}
                     components={{
                       table: ({ children }) => (
                         <div className="overflow-x-auto my-4 rounded-xl border border-slate-700/80 shadow-md">
@@ -293,12 +295,12 @@ export default function ReadingSection({
                         </tr>
                       ),
                       th: ({ children }) => (
-                        <th className="px-4 py-3 font-bold border-r last:border-r-0 border-slate-700/80 text-amber-400">
+                        <th className="px-4 py-3 font-bold border-r last:border-r-0 border-slate-700/80 text-amber-400 align-top">
                           {children}
                         </th>
                       ),
                       td: ({ children }) => (
-                        <td className="px-4 py-2.5 border-r last:border-r-0 border-slate-700/80 text-slate-200">
+                        <td className="px-4 py-2.5 border-r last:border-r-0 border-slate-700/80 text-slate-200 align-top">
                           {children}
                         </td>
                       ),
