@@ -18,6 +18,26 @@ export interface ExtraWordFindExerciseProps {
   onRefresh?: () => void;
 }
 
+export const getQuestionExtraInfo = (q: QuizQuestion) => {
+  let correctToken = q.tokens?.find((t) => t.isExtra);
+  const cleanAnswer = (q.answer || "").trim();
+  const isAnswerMarkedCorrect =
+    cleanAnswer === "✓" ||
+    cleanAnswer === "✔" ||
+    cleanAnswer.toLowerCase() === "correct" ||
+    cleanAnswer.toLowerCase() === "ok" ||
+    cleanAnswer.toLowerCase() === "right";
+
+  if (!correctToken && cleanAnswer && !isAnswerMarkedCorrect) {
+    correctToken = q.tokens?.find(
+      (t) => t.text.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAnswer.toLowerCase()
+    );
+  }
+
+  const hasExtraWord = !!correctToken || (cleanAnswer.length > 0 && !isAnswerMarkedCorrect);
+  return { correctToken, hasExtraWord };
+};
+
 export default function ExtraWordFindExercise({
   quiz,
   user,
@@ -63,9 +83,16 @@ export default function ExtraWordFindExercise({
   if (quiz.questions) {
     quiz.questions.forEach((q) => {
       const selectedTokenId = answers[q.id];
-      const correctToken = q.tokens?.find((t) => t.isExtra);
-      if (selectedTokenId && correctToken && selectedTokenId === correctToken.id) {
-        correctLinesCount++;
+      const { correctToken, hasExtraWord } = getQuestionExtraInfo(q);
+      if (hasExtraWord) {
+        if (selectedTokenId && correctToken && selectedTokenId === correctToken.id) {
+          correctLinesCount++;
+        }
+      } else {
+        // Line has NO extra word (Từ thừa để trống)
+        if (!selectedTokenId) {
+          correctLinesCount++;
+        }
       }
     });
   }
@@ -218,7 +245,7 @@ export default function ExtraWordFindExercise({
         <div className="p-1 ">
           {quiz.questions?.map((q, lineIdx) => {
             const selectedTokenId = answers[q.id];
-            const correctToken = q.tokens?.find((t) => t.isExtra);
+            const { correctToken, hasExtraWord } = getQuestionExtraInfo(q);
 
             return (
               <div
@@ -236,7 +263,7 @@ export default function ExtraWordFindExercise({
                 <div className="flex-1 flex flex-wrap select-none items-center">
                   {q.tokens?.map((token) => {
                     const isSelected = selectedTokenId === token.id;
-                    const isTokenExtra = token.isExtra;
+                    const isTokenExtra = hasExtraWord && (token.isExtra || (correctToken && token.id === correctToken.id));
 
                     let wordClass = "bg-slate-800/30 hover:bg-slate-800 border-slate-800 text-slate-300";
                     
@@ -278,20 +305,33 @@ export default function ExtraWordFindExercise({
                 {/* Icon feedback */}
                 {isSubmitted && (
                   <div className="shrink-0 flex items-center gap-2">
-                    {selectedTokenId ? (
-                      selectedTokenId === correctToken?.id ? (
-                        <div className="flex items-center gap-1 text-emerald-400 font-bold text-xs bg-emerald-500/10 px-2.5 py-1 rounded-lg">
-                          <Check size={14} /> Correct
-                        </div>
+                    {hasExtraWord ? (
+                      selectedTokenId ? (
+                        selectedTokenId === correctToken?.id ? (
+                          <div className="flex items-center gap-1 text-emerald-400 font-bold text-xs bg-emerald-500/10 px-2.5 py-1 rounded-lg">
+                            <Check size={14} /> Correct
+                          </div>
+                        ) : (
+                          <div className="flex items-center gap-1 text-red-400 font-bold text-xs bg-red-500/10 px-2.5 py-1 rounded-lg">
+                            <X size={14} /> Incorrect
+                          </div>
+                        )
                       ) : (
-                        <div className="flex items-center gap-1 text-red-400 font-bold text-xs bg-red-500/10 px-2.5 py-1 rounded-lg">
-                          <X size={14} /> Incorrect
+                        <div className="text-slate-500 font-bold text-xs bg-slate-800/40 px-2.5 py-1 rounded-lg">
+                          Skipped
                         </div>
                       )
                     ) : (
-                      <div className="text-slate-500 font-bold text-xs bg-slate-800/40 px-2.5 py-1 rounded-lg">
-                        Skipped
-                      </div>
+                      // Line has NO extra word
+                      !selectedTokenId ? (
+                        <div className="flex items-center gap-1 text-emerald-400 font-bold text-xs bg-emerald-500/10 px-2.5 py-1 rounded-lg">
+                          <Check size={14} /> Correct (Không có từ thừa)
+                        </div>
+                      ) : (
+                        <div className="flex items-center gap-1 text-red-400 font-bold text-xs bg-red-500/10 px-2.5 py-1 rounded-lg">
+                          <X size={14} /> Incorrect (Dòng đúng, không có từ thừa)
+                        </div>
+                      )
                     )}
                   </div>
                 )}
@@ -304,7 +344,7 @@ export default function ExtraWordFindExercise({
         {!isSubmitted && Object.keys(answers).length === 0 && (
           <div className="flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 rounded-xl p-3 text-xs text-amber-300 animate-pulse">
             <HelpCircle size={16} />
-            <span>Đọc kỹ từng dòng và click vào đúng **một từ thừa** không cần thiết về mặt ngữ pháp/ngữ nghĩa.</span>
+            <span>Đọc kỹ từng dòng và click vào đúng **một từ thừa** không cần thiết về mặt ngữ pháp/ngữ nghĩa. Nếu dòng nào không có từ thừa (câu đúng), hãy để trống.</span>
           </div>
         )}
 
@@ -317,9 +357,11 @@ export default function ExtraWordFindExercise({
             <div className="space-y-3 max-h-72 overflow-y-auto pr-1">
               {quiz.questions?.map((q, idx) => {
                 const selectedTokenId = answers[q.id];
-                const correctToken = q.tokens?.find((t) => t.isExtra);
+                const { correctToken, hasExtraWord } = getQuestionExtraInfo(q);
                 const selectedToken = q.tokens?.find((t) => t.id === selectedTokenId);
-                const isCorrect = selectedTokenId === correctToken?.id;
+                const isCorrect = hasExtraWord
+                  ? !!(selectedTokenId && correctToken && selectedTokenId === correctToken.id)
+                  : !selectedTokenId;
 
                 return (
                   <div
@@ -333,12 +375,18 @@ export default function ExtraWordFindExercise({
                         <X className="text-red-400 shrink-0" size={14} />
                       )}
                       <span className="font-bold text-slate-300">Dòng {q.number || idx + 1}:</span>
-                      <span className="text-slate-400">
-                        Từ thừa chính xác: <span className="text-emerald-400 font-bold">"{correctToken?.text || q.answer}"</span>
-                      </span>
+                      {hasExtraWord ? (
+                        <span className="text-slate-400">
+                          Từ thừa chính xác: <span className="text-emerald-400 font-bold">"{correctToken?.text || q.answer}"</span>
+                        </span>
+                      ) : (
+                        <span className="text-slate-400">
+                          Kết quả: <span className="text-emerald-400 font-bold">Không có từ thừa (Dòng đúng)</span>
+                        </span>
+                      )}
                       {!isCorrect && (
                         <span className="text-red-400">
-                          (Bạn chọn: {selectedToken ? `"${selectedToken.text}"` : "Chưa chọn"})
+                          (Bạn chọn: {selectedToken ? `"${selectedToken.text}"` : "Chưa chọn từ thừa"})
                         </span>
                       )}
                     </div>
@@ -398,12 +446,7 @@ export default function ExtraWordFindExercise({
           ) : (
             <button
               onClick={handleSubmit}
-              disabled={Object.keys(answers).length === 0}
-              className={`tahhBtnXanh ${
-                Object.keys(answers).length === 0
-                  ? "bg-slate-800 text-slate-500 cursor-not-allowed border border-slate-800"
-                  : ""
-              }`}
+              className="tahhBtnXanh"
             >
               <Check size={14} /> Kiểm tra kết quả <span className="text-[10px] opacity-75 font-normal ml-1">(Ctrl+Enter)</span>
             </button>
@@ -591,13 +634,14 @@ export default function ExtraWordFindExercise({
                             </div>
                             <div className="md:col-span-5">
                               <label className="block text-[10px] font-bold text-slate-500 mb-0.5">
-                                Từ thừa (Extra Word)
+                                Từ thừa (Extra Word - Để trống nếu câu đúng)
                               </label>
                               <input
                                 type="text"
                                 value={q.answer || ""}
                                 onChange={(e) => {
-                                  const extraText = e.target.value.trim();
+                                  const extraText = e.target.value;
+                                  const cleanExtraText = extraText.trim();
                                   const updated = [...editQuestions];
                                   updated[idx].answer = extraText;
                                   // Update tokens `isExtra` flag based on this
@@ -606,14 +650,14 @@ export default function ExtraWordFindExercise({
                                       const cleanTokenText = t.text.replace(/[,.?!]/g, "").trim();
                                       return {
                                         ...t,
-                                        isExtra: cleanTokenText.toLowerCase() === extraText.toLowerCase(),
+                                        isExtra: cleanExtraText ? cleanTokenText.toLowerCase() === cleanExtraText.toLowerCase() : false,
                                       };
                                     });
                                   }
                                   setEditQuestions(updated);
                                 }}
                                 className="w-full bg-[#111827] border border-slate-800 focus:border-amber-500 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 outline-none"
-                                placeholder="to"
+                                placeholder="Để trống nếu dòng đúng không có từ thừa"
                               />
                             </div>
                           </div>
@@ -656,7 +700,7 @@ export default function ExtraWordFindExercise({
             {/* Footer */}
             <div className="px-6 py-4 bg-[#141C2E] border-t border-slate-800 flex justify-between items-center">
               <span className="text-[10px] text-slate-500 font-medium">
-                Mỗi dòng text cần có đúng 1 từ được đánh dấu isExtra = true.
+                Dòng có từ thừa điền từ vào ô 'Từ thừa'. Nếu dòng không có từ thừa (câu đúng), hãy để trống ô 'Từ thừa'.
               </span>
               <div className="flex gap-2">
                 <button
