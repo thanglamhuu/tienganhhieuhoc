@@ -158,8 +158,28 @@ const calculateProgressSummary = (
       (quiz.questions || []).forEach((q) => {
         totalQuestions++;
         const correctToken = q.tokens?.find((t) => t.isExtra);
-        if (correctToken && answers[q.id] === correctToken.id) {
-          correctCount++;
+        const cleanAnswer = (q.answer || "").trim();
+        const isMarkedOk =
+          cleanAnswer === "✓" ||
+          cleanAnswer === "✔" ||
+          cleanAnswer.toLowerCase() === "correct" ||
+          cleanAnswer.toLowerCase() === "ok" ||
+          cleanAnswer.toLowerCase() === "right";
+        const hasExtra = !!correctToken || (cleanAnswer.length > 0 && !isMarkedOk);
+
+        if (hasExtra) {
+          const expectedTokenId =
+            correctToken?.id ||
+            q.tokens?.find(
+              (t) => t.text.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAnswer.toLowerCase()
+            )?.id;
+          if (expectedTokenId && answers[q.id] === expectedTokenId) {
+            correctCount++;
+          }
+        } else {
+          if (!answers[q.id]) {
+            correctCount++;
+          }
         }
       });
     } else if (quiz.type === "one_word_gap_fill") {
@@ -366,8 +386,28 @@ const calculateDetailedSectionBreakdown = (
       const answers = fAns[quiz.id] || {};
       (quiz.questions || []).forEach((q) => {
         const correctToken = q.tokens?.find((t) => t.isExtra);
-        if (correctToken && answers[q.id] === correctToken.id) {
-          sectionCorrect++;
+        const cleanAnswer = (q.answer || "").trim();
+        const isMarkedOk =
+          cleanAnswer === "✓" ||
+          cleanAnswer === "✔" ||
+          cleanAnswer.toLowerCase() === "correct" ||
+          cleanAnswer.toLowerCase() === "ok" ||
+          cleanAnswer.toLowerCase() === "right";
+        const hasExtra = !!correctToken || (cleanAnswer.length > 0 && !isMarkedOk);
+
+        if (hasExtra) {
+          const expectedTokenId =
+            correctToken?.id ||
+            q.tokens?.find(
+              (t) => t.text.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAnswer.toLowerCase()
+            )?.id;
+          if (expectedTokenId && answers[q.id] === expectedTokenId) {
+            sectionCorrect++;
+          }
+        } else {
+          if (!answers[q.id]) {
+            sectionCorrect++;
+          }
         }
       });
       sectionTotal = quiz.questions?.length || 0;
