@@ -331,31 +331,16 @@ export default function VerbFormGapFillExercise({
                   {/* Feedbacks / Answers */}
                   {isSubmitted && (
                     <div className="p-1 rounded-lg text-xs text-emerald-800 animate-fadeIn">
-                      <div className="font-bold flex items-center justify-between tahhCorrect">
+                      <div className=" flex items-center justify-between tahhCorrect">
                         <div className="flex items-center gap-0.5">
                           <Check size={14} /> Đáp án được chấp nhận: {getNormalizedAnswers(q).join(' / ')}
                         </div>
-                        {(q.explanation || q.explain || q.explaination) && (
-                          <div className="relative inline-block group">
-                            <button
-                              type="button"
-                              className="flex items-center gap-1 px-2.5 py-1 bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 rounded-lg text-xs font-semibold cursor-help shadow-sm transition-all duration-200"
-                            >
-                              <span>💡</span> Giải thích
-                            </button>
-                            
-                            {/* Hover explanation card */}
-                            <div className="absolute right-0 bottom-full mb-0.5 w-80 p-3 bg-slate-950 text-slate-100 text-xs rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none border border-slate-800 before:content-[''] before:absolute before:top-full before:right-6 before:border-4 before:border-transparent before:border-t-slate-950">
-                              <div className="font-bold text-amber-400 flex items-center gap-1 mb-1">
-                                <span>💡</span> Giải thích chi tiết:
-                              </div>
-                              <p className="leading-relaxed font-normal text-slate-200 text-[11px] whitespace-pre-line">
-                                {q.explanation || q.explain || q.explaination}
-                              </p>
-                            </div>
-                          </div>
-                        )}
                       </div>
+                        {(q.explanation || q.explain || q.explaination) && (
+                          <p className="leading-relaxed font-normal text-slate-200 text-[11px] whitespace-pre-line">
+                            <span>💡</span> Gợi ý: {q.explanation || q.explain || q.explaination}
+                          </p>
+                        )}
                     </div>
                   )}
                 </div>
