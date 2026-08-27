@@ -445,13 +445,7 @@ export default function WordBankGapFillExercise({
                   disabled={isSubmitted}
                   onClick={() => handleWordSelect(word)}
                   className={`px-2.5 py-1 rounded-lg text-sm font-semibold transition-all duration-200 shadow-sm border select-none cursor-pointer ${
-                    isSelected
-                      ? "bg-amber-500 text-white border-amber-500 shadow-md scale-105 ring-2 ring-amber-300"
-                      : isUsedUp
-                      ? "bg-slate-50 text-slate-300 border-slate-200 line-through opacity-25 cursor-not-allowed"
-                      : usageCount > 0
-                      ? "bg-amber-50/10 text-slate-300 border-slate-200 border-dashed opacity-30 hover:opacity-60 active:scale-95"
-                      : "bg-amber-50/50 hover:bg-amber-50 text-slate-700 border-amber-100 hover:border-amber-200 active:scale-95"
+                    "bg-amber-50/50 hover:bg-amber-50 text-slate-700 border-amber-100 hover:border-amber-200 active:scale-95"
                   }`}
                 >
                   {word}
