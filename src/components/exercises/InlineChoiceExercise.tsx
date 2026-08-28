@@ -463,9 +463,11 @@ export default function InlineChoiceExercise({
                 )}
 
                 {/* Explanation text after submitted */}
-                {isSubmitted && q.explanation && (
-                  <div className="text-[12px] italic text-slate-500 bg-slate-50 flex items-start">
-                    <span className="tahhGt">Giải thích: {q.explanation}</span>
+                {isSubmitted && (q.explanation || q.explain || q.explaination) && (
+                  <div className="text-[12px] italic text-slate-500 bg-slate-50 flex items-start mt-1 p-1 rounded-lg">
+                    <p className="tahhGt whitespace-pre-line leading-relaxed">
+                      Giải thích: {(q.explanation || q.explain || q.explaination || "").replace(/\\n/g, "\n")}
+                    </p>
                   </div>
                 )}
               </div>
@@ -666,14 +668,14 @@ export default function InlineChoiceExercise({
                         {/* Explanation input */}
                         <div className="pt-2 border-t border-slate-200/60">
                           <label className="block text-xs font-bold text-slate-500 mb-1">
-                            Giải thích lựa chọn đúng
+                            Giải thích lựa chọn đúng (Hỗ trợ nhiều dòng / xuống dòng)
                           </label>
-                          <input
-                            type="text"
-                            className="w-full border border-slate-300 bg-white rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:border-purple-500"
-                            value={q.explanation || ""}
+                          <textarea
+                            rows={2}
+                            className="w-full border border-slate-300 bg-white rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:border-purple-500 font-sans"
+                            value={q.explanation || q.explain || q.explaination || ""}
                             onChange={(e) => handleUpdateExplanation(qIdx, e.target.value)}
-                            placeholder="Nhập giải thích chi tiết vì sao chọn từ đó..."
+                            placeholder="Nhập giải thích chi tiết vì sao chọn từ đó (hỗ trợ xuống dòng)..."
                           />
                         </div>
                       </div>

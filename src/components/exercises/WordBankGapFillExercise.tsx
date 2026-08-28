@@ -434,19 +434,13 @@ export default function WordBankGapFillExercise({
           </div>
           <div className="flex flex-wrap gap-2">
             {wordBankWords.map((word, idx) => {
-              const isSelected = selectedWord === word;
-              const usageCount = getWordUsageCount(word);
-              const isUsedUp = !reuseAllowed && usageCount > 0;
-
               return (
                 <button
                   key={`${word}_${idx}`}
                   type="button"
                   disabled={isSubmitted}
                   onClick={() => handleWordSelect(word)}
-                  className={`px-2.5 py-1 rounded-lg text-sm font-semibold transition-all duration-200 shadow-sm border select-none cursor-pointer ${
-                    "bg-amber-50/50 hover:bg-amber-50 text-slate-700 border-amber-100 hover:border-amber-200 active:scale-95"
-                  }`}
+                  className="px-2.5 py-1 rounded-lg text-sm font-semibold transition-all duration-200 shadow-sm border select-none cursor-pointer bg-amber-50/50 hover:bg-amber-50 text-slate-700 border-amber-100 hover:border-amber-200 active:scale-95"
                 >
                   {word}
                 </button>
