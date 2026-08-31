@@ -132,7 +132,7 @@ const calculateProgressSummary = (
     } else if (quiz.type === "word_bank_gap_fill") {
       const answers = fAns[quiz.id] || {};
       (quiz.questions || []).forEach((q) => {
-        const gaps = q.gaps && q.gaps.length > 0 ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
+        const gaps = q.gaps !== undefined ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
         gaps.forEach((gap: any, gapIdx: number) => {
           totalQuestions++;
           const gapKey = `${q.id}_${gap.id || gapIdx}`;
@@ -360,7 +360,7 @@ const calculateDetailedSectionBreakdown = (
       const answers = fAns[quiz.id] || {};
       let totalGaps = 0;
       (quiz.questions || []).forEach((q) => {
-        const gaps = q.gaps && q.gaps.length > 0 ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
+        const gaps = q.gaps !== undefined ? q.gaps : [{ id: "gap_main", acceptedAnswers: q.acceptedAnswers || [] }];
         gaps.forEach((gap: any, gapIdx: number) => {
           totalGaps++;
           const gapKey = `${q.id}_${gap.id || gapIdx}`;
