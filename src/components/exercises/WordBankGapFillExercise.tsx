@@ -10,7 +10,7 @@ import { db } from "../../firebase";
 
 // Helper to extract gaps from a question
 const getQuestionGaps = (q: any) => {
-  if (q.gaps && q.gaps.length > 0) {
+  if (q.gaps !== undefined) {
     return q.gaps;
   }
   // Fallback to single gap
