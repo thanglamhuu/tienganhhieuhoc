@@ -2,6 +2,7 @@ import { useState } from "react";
 import { MessageSquarePlus, X, Send, Phone, CheckCircle } from "lucide-react";
 import { collection, addDoc } from "firebase/firestore";
 import { db } from "../firebase";
+import { HOTLINE_NUMBER, ZALO_HOTLINE_URL } from "../utils/settings";
 
 interface FeedbackWidgetProps {
   user?: any;
@@ -104,12 +105,12 @@ export default function FeedbackWidget({ user }: FeedbackWidgetProps) {
                 <div className="text-xs">
                   <p className="text-slate-400 font-medium">Chat trực tiếp qua Zalo:</p>
                   <a
-                    href="http://zalo.me/0941863493"
+                    href={ZALO_HOTLINE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-400 hover:text-blue-300 font-bold text-sm underline flex items-center gap-1.5 mt-0.5"
                   >
-                    <span>0941863493</span>
+                    <span>{HOTLINE_NUMBER}</span>
                   </a>
                 </div>
               </div>

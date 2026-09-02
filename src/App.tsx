@@ -32,6 +32,7 @@ import {
 } from "lucide-react";
 import AuthModal from "./components/AuthModal";
 import { backupFirestore, restoreFirestore } from "./utils/backupRestore";
+import { ZALO_GROUP_URL } from "./utils/settings";
 
 import DashboardPage from "./pages/DashboardPage";
 import CoursesPage from "./pages/CoursesPage";
@@ -534,7 +535,7 @@ function AppContent() {
           </div>
           <div className="flex flex-wrap items-center gap-6">
             <a
-              href="https://zalo.me/g/ggjhruunjuorrwelibip"
+              href={ZALO_GROUP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 transition duration-200 text-slate-400 hover:text-[#00D2FF]"
