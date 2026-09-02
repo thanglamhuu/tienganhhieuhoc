@@ -54,11 +54,21 @@ export interface UserProfile {
   createdAt?: string;
 }
 
+export interface InboxMember {
+  email: string;
+  addedAt: string;
+  duration: "1_year" | "5_years" | "lifetime";
+  expiresAt?: string | null;
+}
+
 export interface Course {
   id: string;
   title: string;
   description?: string;
   thumbnail?: string;
+  isHidden?: boolean;
+  accessMode?: "free" | "inbox";
+  inboxMembers?: InboxMember[];
   createdAt: string;
   createdBy: string;
 }
@@ -70,6 +80,7 @@ export interface Lesson {
   description?: string;
   thumbnail?: string;
   order: number;
+  accessType?: "free" | "inbox";
   readingContent?: string;
   readingVideoUrl?: string;
   readingAudioUrl?: string;

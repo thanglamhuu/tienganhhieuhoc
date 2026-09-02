@@ -9,6 +9,8 @@ import {
   Edit3,
   Save,
   X,
+  Lock,
+  Unlock,
 } from "lucide-react";
 import {
   collection,
@@ -35,6 +37,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const [newTitle, setNewTitle] = useState("");
   const [newDesc, setNewDesc] = useState("");
   const [newThumb, setNewThumb] = useState("");
+  const [newAccessType, setNewAccessType] = useState<"free" | "inbox">("free");
 
   // Edit Course State
   const [isEditingCourse, setIsEditingCourse] = useState(false);
@@ -49,6 +52,9 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const [editLessonDesc, setEditLessonDesc] = useState("");
   const [editLessonThumb, setEditLessonThumb] = useState("");
   const [editLessonId, setEditLessonId] = useState("");
+  const [editLessonAccessType, setEditLessonAccessType] = useState<"free" | "inbox">("free");
+
+  const isTeacher = user?.role === "teacher" || user?.email === "hocdichchuhan@gmail.com";
 
   const fetchCourseAndLessons = async () => {
     if (!courseId) return;
@@ -109,7 +115,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
 
   const handleAddLesson = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!newTitle.trim() || user?.role !== "teacher" || !courseId) return;
+    if (!newTitle.trim() || !isTeacher || !courseId) return;
     try {
       const generatedLessonId = generateAutoId("BH");
       await setDoc(doc(db, `courses/${courseId}/lessons`, generatedLessonId), {
@@ -117,12 +123,14 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
         title: newTitle.trim(),
         description: newDesc.trim(),
         thumbnail: formatThumbnailUrl(newThumb.trim()),
+        accessType: newAccessType,
         order: lessons.length,
         createdAt: new Date().toISOString(),
       });
       setNewTitle("");
       setNewDesc("");
       setNewThumb("");
+      setNewAccessType("free");
       setIsAdding(false);
       fetchCourseAndLessons();
     } catch (e) {
@@ -263,7 +271,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
     oldLessonId: string,
   ) => {
     e.preventDefault();
-    if (!courseId || user?.role !== "teacher") return;
+    if (!courseId || !isTeacher) return;
     try {
       setLoading(true);
       const trimmedNewLessonId = editLessonId.trim();
@@ -278,10 +286,12 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
 
         // Copy old lesson's data with new values
         await setDoc(newLessonRef, {
+          ...(targetLesson || {}),
           courseId,
           title: editLessonTitle.trim(),
           description: editLessonDesc.trim(),
           thumbnail: formatThumbnailUrl(editLessonThumb.trim()),
+          accessType: editLessonAccessType,
           order: targetLesson?.order ?? 0,
           createdAt: targetLesson?.createdAt || new Date().toISOString(),
         });
@@ -304,6 +314,31 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
               db,
               `courses/${courseId}/lessons/${oldLessonId}/words`,
               wDoc.id,
+            ),
+          );
+        }
+
+        // Fetch and copy vocabSections for this lesson
+        const vocabSnap = await getDocs(
+          collection(
+            db,
+            `courses/${courseId}/lessons/${oldLessonId}/vocabSections`,
+          ),
+        );
+        for (const vDoc of vocabSnap.docs) {
+          await setDoc(
+            doc(
+              db,
+              `courses/${courseId}/lessons/${trimmedNewLessonId}/vocabSections`,
+              vDoc.id,
+            ),
+            vDoc.data(),
+          );
+          await deleteDoc(
+            doc(
+              db,
+              `courses/${courseId}/lessons/${oldLessonId}/vocabSections`,
+              vDoc.id,
             ),
           );
         }
@@ -343,6 +378,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
           title: editLessonTitle.trim(),
           description: editLessonDesc.trim(),
           thumbnail: formatThumbnailUrl(editLessonThumb.trim()),
+          accessType: editLessonAccessType,
         });
         setEditingLessonId(null);
         fetchCourseAndLessons();
@@ -370,6 +406,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
     setEditLessonTitle(lesson.title);
     setEditLessonDesc(lesson.description || "");
     setEditLessonThumb(lesson.thumbnail || "");
+    setEditLessonAccessType(lesson.accessType || "free");
     setEditLessonId(lesson.id);
     setEditingLessonId(lesson.id);
   };
@@ -558,6 +595,46 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
               className="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-emerald-500 focus:border-emerald-500"
             />
           </div>
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-1.5">
+              Quyền truy cập bài học
+            </label>
+            <div className="flex items-center gap-3">
+              <label className={`flex items-center gap-2 px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-semibold cursor-pointer transition ${
+                newAccessType === "free"
+                  ? "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-xs"
+                  : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+              }`}>
+                <input
+                  type="radio"
+                  name="newAccessType"
+                  value="free"
+                  checked={newAccessType === "free"}
+                  onChange={() => setNewAccessType("free")}
+                  className="sr-only"
+                />
+                <Unlock size={15} className={newAccessType === "free" ? "text-emerald-600" : "text-slate-400"} />
+                <span>Free (Miễn phí - Mặc định)</span>
+              </label>
+
+              <label className={`flex items-center gap-2 px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-semibold cursor-pointer transition ${
+                newAccessType === "inbox"
+                  ? "bg-amber-50 border-amber-500 text-amber-800 shadow-xs"
+                  : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+              }`}>
+                <input
+                  type="radio"
+                  name="newAccessType"
+                  value="inbox"
+                  checked={newAccessType === "inbox"}
+                  onChange={() => setNewAccessType("inbox")}
+                  className="sr-only"
+                />
+                <Lock size={15} className={newAccessType === "inbox" ? "text-amber-600" : "text-slate-400"} />
+                <span>Inbox (Cần cấp quyền)</span>
+              </label>
+            </div>
+          </div>
           <div className="flex justify-end gap-2">
             <button
               type="button"
@@ -650,6 +727,46 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
                       className="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-emerald-500 focus:border-emerald-500"
                     />
                   </div>
+                  <div>
+                    <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                      Quyền truy cập bài học
+                    </label>
+                    <div className="flex items-center gap-3">
+                      <label className={`flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs sm:text-sm font-semibold cursor-pointer transition ${
+                        editLessonAccessType === "free"
+                          ? "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-xs"
+                          : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+                      }`}>
+                        <input
+                          type="radio"
+                          name={`editLessonAccessType_${lesson.id}`}
+                          value="free"
+                          checked={editLessonAccessType === "free"}
+                          onChange={() => setEditLessonAccessType("free")}
+                          className="sr-only"
+                        />
+                        <Unlock size={14} className={editLessonAccessType === "free" ? "text-emerald-600" : "text-slate-400"} />
+                        <span>Free (Miễn phí)</span>
+                      </label>
+
+                      <label className={`flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs sm:text-sm font-semibold cursor-pointer transition ${
+                        editLessonAccessType === "inbox"
+                          ? "bg-amber-50 border-amber-500 text-amber-800 shadow-xs"
+                          : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+                      }`}>
+                        <input
+                          type="radio"
+                          name={`editLessonAccessType_${lesson.id}`}
+                          value="inbox"
+                          checked={editLessonAccessType === "inbox"}
+                          onChange={() => setEditLessonAccessType("inbox")}
+                          className="sr-only"
+                        />
+                        <Lock size={14} className={editLessonAccessType === "inbox" ? "text-amber-600" : "text-slate-400"} />
+                        <span>Inbox (Cần cấp quyền)</span>
+                      </label>
+                    </div>
+                  </div>
                   <div className="flex justify-end gap-2 pt-2">
                     <button
                       type="button"
@@ -675,22 +792,39 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
                     <div className="bg-white rounded-xl p-3 border border-slate-200 shadow-sm hover:shadow-md hover:border-emerald-200 transition flex flex-col justify-between relative h-full group">
                       <div className="flex items-start gap-2.5">
                         {lesson.thumbnail ? (
-                          <div className="w-14 h-10 bg-slate-100 rounded-lg shrink-0 overflow-hidden shadow-sm border border-slate-100">
+                          <div className="w-14 h-10 bg-slate-100 rounded-lg shrink-0 overflow-hidden shadow-sm border border-slate-100 relative">
                             <img
                               src={lesson.thumbnail}
                               alt={lesson.title}
                               className="w-full h-full object-cover"
                             />
+                            {lesson.accessType === "inbox" && (
+                              <span className="absolute bottom-0 inset-x-0 bg-amber-600/90 text-white text-[9px] font-black text-center uppercase tracking-wider py-0.2">
+                                Inbox
+                              </span>
+                            )}
                           </div>
                         ) : (
-                          <div className="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 font-bold text-base shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition">
-                            {idx + 1}
+                          <div className="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 font-bold text-base shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition relative">
+                            <span>{idx + 1}</span>
+                            {lesson.accessType === "inbox" && (
+                              <span className="text-[8px] bg-amber-500 text-slate-950 font-black px-1 rounded absolute -top-1.5 -right-1.5 shadow">
+                                VIP
+                              </span>
+                            )}
                           </div>
                         )}
                         <div className="flex-1 min-w-0 pr-6">
-                          <h3 className="font-bold text-sm text-slate-700 group-hover:text-emerald-600 transition truncate leading-snug">
-                            {lesson.title}
-                          </h3>
+                          <div className="flex items-center gap-1.5 truncate">
+                            <h3 className="font-bold text-sm text-slate-700 group-hover:text-emerald-600 transition truncate leading-snug">
+                              {lesson.title}
+                            </h3>
+                            {lesson.accessType === "inbox" && (
+                              <span className="inline-flex items-center gap-0.5 bg-amber-100 text-amber-800 border border-amber-300 text-[10px] font-bold px-1.5 py-0.2 rounded shrink-0">
+                                <Lock size={9} /> Inbox
+                              </span>
+                            )}
+                          </div>
                           {lesson.description && (
                             <p className="text-slate-500 text-[11px] line-clamp-1 mt-0.5">
                               {lesson.description}

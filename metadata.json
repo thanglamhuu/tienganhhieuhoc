@@ -1,5 +1,6 @@
 {
   "name": "Tiếng Anh Hiếu Học",
   "description": "Ứng dụng học từ vựng hiệu quả với Spaced Repetition",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -30,7 +30,8 @@ import {
   setDoc,
 } from "firebase/firestore";
 import { db } from "../firebase";
-import { UserProfile, Lesson, Word, QuizSection, QuizQuestion, VocabSection } from "../types";
+import { UserProfile, Course, Lesson, Word, QuizSection, QuizQuestion, VocabSection } from "../types";
+import InboxPlz from "../components/InboxPlz";
 import SectionMauCau from "../components/SectionMauCau";
 import ScrambledSentencesList from "../components/exercises/ScrambledSentencesList";
 import InlineChoiceExercise from "../components/exercises/InlineChoiceExercise";
@@ -622,6 +623,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     { stt: string; en: string; vi: string; ipa: string }[]
   >([]);
   const [loadingSentences, setLoadingSentences] = useState(false);
+  const [course, setCourse] = useState<Course | null>(null);
   const [courseTitle, setCourseTitle] = useState("");
 
   const fetchLessonAndWords = async () => {
@@ -630,7 +632,9 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
       if (courseId) {
         const courseDoc = await getDoc(doc(db, "courses", courseId));
         if (courseDoc.exists()) {
-          setCourseTitle(courseDoc.data().title || "");
+          const cData = { id: courseDoc.id, ...courseDoc.data() } as Course;
+          setCourse(cData);
+          setCourseTitle(cData.title || "");
         }
       }
 
@@ -1672,6 +1676,43 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     );
   if (!lesson)
     return <div className="text-center p-12">Không tìm thấy bài học</div>;
+
+  const isTeacher = user?.role === "teacher" || user?.email === "hocdichchuhan@gmail.com";
+  const isInboxLesson = lesson.accessType === "inbox";
+
+  let hasAccess = true;
+  if (isInboxLesson) {
+    if (isTeacher) {
+      hasAccess = true;
+    } else if (user?.email) {
+      const userEmailClean = user.email.trim().toLowerCase();
+      const member = course?.inboxMembers?.find(
+        (m) => m.email.trim().toLowerCase() === userEmailClean
+      );
+      if (member) {
+        if (!member.expiresAt) {
+          hasAccess = true; // lifetime
+        } else {
+          hasAccess = new Date(member.expiresAt).getTime() > Date.now();
+        }
+      } else {
+        hasAccess = false;
+      }
+    } else {
+      hasAccess = false;
+    }
+  }
+
+  if (!hasAccess) {
+    return (
+      <InboxPlz
+        courseTitle={courseTitle || course?.title}
+        lessonTitle={lesson.title}
+        courseId={courseId}
+        userEmail={user?.email}
+      />
+    );
+  }
 
   return (
     <div className="space-y-6">
