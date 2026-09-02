@@ -15,7 +15,7 @@ import {
 } from "react-router-dom";
 import { auth, db } from "./firebase";
 import { onAuthStateChanged, signOut } from "firebase/auth";
-import { doc, getDoc } from "firebase/firestore";
+import { doc, getDoc, setDoc } from "firebase/firestore";
 import {
   LogOut,
   Menu,
@@ -68,15 +68,24 @@ function AppContent() {
       if (currentUser) {
         try {
           const userDoc = await getDoc(doc(db, "users", currentUser.uid));
+          const isAdmin = currentUser.email === "hocdichchuhan@gmail.com";
           if (userDoc.exists()) {
-            setUser(userDoc.data());
+            const userData = userDoc.data();
+            if (isAdmin && userData.role !== "teacher") {
+              await setDoc(doc(db, "users", currentUser.uid), { role: "teacher" }, { merge: true });
+              userData.role = "teacher";
+            }
+            setUser(userData);
           } else {
             // Basic fallback
-            setUser({
+            const newUser: any = {
               uid: currentUser.uid,
               email: currentUser.email,
               displayName: currentUser.displayName || "User",
-            });
+              role: isAdmin ? "teacher" : "student",
+            };
+            await setDoc(doc(db, "users", currentUser.uid), newUser, { merge: true });
+            setUser(newUser);
           }
         } catch (e) {
           console.error("Error fetching user", e);

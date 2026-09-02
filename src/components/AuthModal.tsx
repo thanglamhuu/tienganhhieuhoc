@@ -52,6 +52,7 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
       }
 
       const now = new Date().toISOString();
+      const isDefaultTeacher = user.email === "hocdichchuhan@gmail.com";
       const userData: any = {
         uid: user.uid,
         email: user.email,
@@ -59,6 +60,10 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
         photoURL: user.photoURL || "",
         lastLoginDate: now,
       };
+
+      if (isDefaultTeacher) {
+        userData.role = "teacher";
+      }
 
       if (phoneNumber) {
         userData.phoneNumber = phoneNumber;
