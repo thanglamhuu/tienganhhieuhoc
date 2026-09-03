@@ -47,6 +47,33 @@ export default function QuizImportExtraWordFindImporter({
           return;
         }
 
+        // Chuẩn hóa và đồng bộ cờ isExtra với trường answer nếu có sự mâu thuẫn
+        const sanitizedQuestions = parsed.questions.map((q: any) => {
+          const cleanAns = (q.answer || "").trim().toLowerCase();
+          const isMarkedOk =
+            cleanAns === "✓" ||
+            cleanAns === "✔" ||
+            cleanAns === "correct" ||
+            cleanAns === "ok" ||
+            cleanAns === "right";
+
+          if (cleanAns && !isMarkedOk && Array.isArray(q.tokens)) {
+            const hasMatchingToken = q.tokens.some(
+              (t: any) => t.text?.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAns
+            );
+            if (hasMatchingToken) {
+              return {
+                ...q,
+                tokens: q.tokens.map((t: any) => ({
+                  ...t,
+                  isExtra: t.text?.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAns,
+                })),
+              };
+            }
+          }
+          return q;
+        });
+
         // Add to firestore under quizSections
         await addDoc(
           collection(db, `courses/${courseId}/lessons/${lessonId}/quizSections`),
@@ -54,7 +81,7 @@ export default function QuizImportExtraWordFindImporter({
             title: parsed.title || "International friends",
             type: "extra_word_find",
             instruction: parsed.instruction || "Find the extra word in each line.",
-            questions: parsed.questions,
+            questions: sanitizedQuestions,
             createdAt: new Date().toISOString(),
           }
         );
