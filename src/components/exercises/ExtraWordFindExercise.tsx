@@ -19,7 +19,6 @@ export interface ExtraWordFindExerciseProps {
 }
 
 export const getQuestionExtraInfo = (q: QuizQuestion) => {
-  let correctToken = q.tokens?.find((t) => t.isExtra);
   const cleanAnswer = (q.answer || "").trim();
   const isAnswerMarkedCorrect =
     cleanAnswer === "✓" ||
@@ -28,14 +27,54 @@ export const getQuestionExtraInfo = (q: QuizQuestion) => {
     cleanAnswer.toLowerCase() === "ok" ||
     cleanAnswer.toLowerCase() === "right";
 
-  if (!correctToken && cleanAnswer && !isAnswerMarkedCorrect) {
-    correctToken = q.tokens?.find(
-      (t) => t.text.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAnswer.toLowerCase()
+  const tokenWithIsExtra = q.tokens?.find((t) => t.isExtra);
+  let correctToken = tokenWithIsExtra;
+
+  if (cleanAnswer && !isAnswerMarkedCorrect) {
+    const cleanAnswerNorm = cleanAnswer.toLowerCase();
+    const tokenMatchingAnswer = q.tokens?.find(
+      (t) => t.text.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAnswerNorm
     );
+
+    if (tokenMatchingAnswer) {
+      if (!tokenWithIsExtra) {
+        correctToken = tokenMatchingAnswer;
+      } else {
+        const extraTextClean = tokenWithIsExtra.text.replace(/[,.?!]/g, "").trim().toLowerCase();
+        // Nếu token có isExtra bị lệch với answer tường minh (ví dụ isExtra ở "to" nhưng answer là "had"),
+        // ưu tiên token khớp với answer tường minh
+        if (extraTextClean !== cleanAnswerNorm) {
+          correctToken = tokenMatchingAnswer;
+        }
+      }
+    }
   }
 
   const hasExtraWord = !!correctToken || (cleanAnswer.length > 0 && !isAnswerMarkedCorrect);
   return { correctToken, hasExtraWord };
+};
+
+export const isUserTokenCorrect = (
+  selectedTokenId: string | undefined,
+  correctToken: { id: string; text: string } | undefined,
+  q: QuizQuestion
+) => {
+  if (!selectedTokenId) return false;
+  if (correctToken && selectedTokenId === correctToken.id) return true;
+
+  const selectedToken = q.tokens?.find((t) => t.id === selectedTokenId);
+  if (!selectedToken) return false;
+
+  const selText = selectedToken.text.replace(/[,.?!]/g, "").trim().toLowerCase();
+  if (correctToken) {
+    const corrText = correctToken.text.replace(/[,.?!]/g, "").trim().toLowerCase();
+    if (selText === corrText) return true;
+  }
+
+  const cleanAnswer = (q.answer || "").trim().toLowerCase();
+  if (cleanAnswer && selText === cleanAnswer) return true;
+
+  return false;
 };
 
 export default function ExtraWordFindExercise({
@@ -85,7 +124,7 @@ export default function ExtraWordFindExercise({
       const selectedTokenId = answers[q.id];
       const { correctToken, hasExtraWord } = getQuestionExtraInfo(q);
       if (hasExtraWord) {
-        if (selectedTokenId && correctToken && selectedTokenId === correctToken.id) {
+        if (isUserTokenCorrect(selectedTokenId, correctToken, q)) {
           correctLinesCount++;
         }
       } else {
@@ -182,6 +221,33 @@ export default function ExtraWordFindExercise({
       }
     }
 
+    // Tự động chuẩn hóa và đồng bộ cờ isExtra với trường answer nếu có sự mâu thuẫn
+    parsedQuestions = parsedQuestions.map((q: any) => {
+      const cleanAns = (q.answer || "").trim().toLowerCase();
+      const isMarkedOk =
+        cleanAns === "✓" ||
+        cleanAns === "✔" ||
+        cleanAns === "correct" ||
+        cleanAns === "ok" ||
+        cleanAns === "right";
+
+      if (cleanAns && !isMarkedOk && Array.isArray(q.tokens)) {
+        const hasMatchingToken = q.tokens.some(
+          (t: any) => t.text?.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAns
+        );
+        if (hasMatchingToken) {
+          return {
+            ...q,
+            tokens: q.tokens.map((t: any) => ({
+              ...t,
+              isExtra: t.text?.replace(/[,.?!]/g, "").trim().toLowerCase() === cleanAns,
+            })),
+          };
+        }
+      }
+      return q;
+    });
+
     try {
       const docRef = doc(
         db,
@@ -263,7 +329,14 @@ export default function ExtraWordFindExercise({
                 <div className="flex-1 flex flex-wrap select-none items-center">
                   {q.tokens?.map((token) => {
                     const isSelected = selectedTokenId === token.id;
-                    const isTokenExtra = hasExtraWord && (token.isExtra || (correctToken && token.id === correctToken.id));
+                    const cleanTokenText = token.text.replace(/[,.?!]/g, "").trim().toLowerCase();
+                    const cleanCorrectText = correctToken?.text.replace(/[,.?!]/g, "").trim().toLowerCase();
+                    const cleanAns = (q.answer || "").trim().toLowerCase();
+                    const isTokenExtra = hasExtraWord && (
+                      (correctToken && token.id === correctToken.id) ||
+                      (cleanCorrectText && cleanTokenText === cleanCorrectText) ||
+                      (cleanAns && cleanTokenText === cleanAns)
+                    );
 
                     let wordClass = "bg-slate-800/30 hover:bg-slate-800 border-slate-800 text-slate-300";
                     
@@ -307,7 +380,7 @@ export default function ExtraWordFindExercise({
                   <div className="shrink-0 flex items-center gap-2">
                     {hasExtraWord ? (
                       selectedTokenId ? (
-                        selectedTokenId === correctToken?.id ? (
+                        isUserTokenCorrect(selectedTokenId, correctToken, q) ? (
                           <div className="flex items-center gap-1 text-emerald-400 font-bold text-xs bg-emerald-500/10 px-2.5 py-1 rounded-lg">
                             <Check size={14} /> Correct
                           </div>
@@ -360,7 +433,7 @@ export default function ExtraWordFindExercise({
                 const { correctToken, hasExtraWord } = getQuestionExtraInfo(q);
                 const selectedToken = q.tokens?.find((t) => t.id === selectedTokenId);
                 const isCorrect = hasExtraWord
-                  ? !!(selectedTokenId && correctToken && selectedTokenId === correctToken.id)
+                  ? isUserTokenCorrect(selectedTokenId, correctToken, q)
                   : !selectedTokenId;
 
                 return (
@@ -377,7 +450,7 @@ export default function ExtraWordFindExercise({
                       <span className="font-bold text-slate-300">Dòng {q.number || idx + 1}:</span>
                       {hasExtraWord ? (
                         <span className="text-slate-400">
-                          Từ thừa chính xác: <span className="text-emerald-400 font-bold">"{correctToken?.text || q.answer}"</span>
+                          Từ thừa chính xác: <span className="text-emerald-400 font-bold">"{q.answer || correctToken?.text}"</span>
                         </span>
                       ) : (
                         <span className="text-slate-400">
