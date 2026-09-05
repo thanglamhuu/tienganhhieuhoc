@@ -1214,27 +1214,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     if (collapsedSections[id] !== undefined) {
       return collapsedSections[id];
     }
-    if (user?.role !== "teacher") {
-      if (id === "reading") {
-        const hasReadingContent = !!(
-          lesson?.readingContent?.trim() ||
-          lesson?.readingVideoUrl?.trim() ||
-          lesson?.readingAudioUrl?.trim() ||
-          lesson?.readingImageUrl?.trim()
-        );
-        return !hasReadingContent;
-      }
-      if (id === "vocabulary" || id === "vocab_default") {
-        return words.length === 0;
-      }
-      if (id.startsWith("vocab_")) {
-        const secId = id.replace("vocab_", "");
-        const secWords = words.filter((w) => (w.sectionId || "default") === secId);
-        return secWords.length === 0;
-      }
-      return true;
-    }
-    return false;
+    return true;
   };
 
   const toggleSection = (id: string) => {
