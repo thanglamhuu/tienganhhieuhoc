@@ -31,7 +31,7 @@ import {
   MessageSquare,
 } from "lucide-react";
 import AuthModal from "./components/AuthModal";
-import { backupFirestore, restoreFirestore } from "./utils/backupRestore";
+import { downloadBackup, restoreFirestore } from "./utils/backupRestore";
 import { ZALO_GROUP_URL } from "./utils/settings";
 
 import DashboardPage from "./pages/DashboardPage";
@@ -55,6 +55,7 @@ import LandingPage from "./components/LandingPage";
 import FeedbackWidget from "./components/FeedbackWidget";
 import FeedbacksPage from "./pages/FeedbacksPage";
 import { ThemeProvider } from "./components/ThemeToggle";
+import { isTeacherRole, isTAdminRole, isAdminEmail } from "./utils/roles";
 
 function AppContent() {
   const [user, setUser] = useState<any>(null);
@@ -69,12 +70,17 @@ function AppContent() {
       if (currentUser) {
         try {
           const userDoc = await getDoc(doc(db, "users", currentUser.uid));
-          const isAdmin = currentUser.email === "hocdichchuhan@gmail.com";
+          const isAdmin = isAdminEmail(currentUser.email);
           if (userDoc.exists()) {
             const userData = userDoc.data();
-            if (isAdmin && userData.role !== "teacher") {
-              await setDoc(doc(db, "users", currentUser.uid), { role: "teacher" }, { merge: true });
-              userData.role = "teacher";
+            if (isAdmin && !isTAdminRole(userData.role)) {
+              userData.role = "tadmin";
+              try {
+                await setDoc(doc(db, "users", currentUser.uid), { role: "tadmin" }, { merge: true });
+              } catch (err) {
+                // Rules trên Firebase chưa cho email này tự đổi role.
+                console.warn("Không ghi được role tadmin lên Firestore", err);
+              }
             }
             setUser(userData);
           } else {
@@ -83,7 +89,7 @@ function AppContent() {
               uid: currentUser.uid,
               email: currentUser.email,
               displayName: currentUser.displayName || "User",
-              role: isAdmin ? "teacher" : "student",
+              role: isAdmin ? "tadmin" : "student",
             };
             await setDoc(doc(db, "users", currentUser.uid), newUser, { merge: true });
             setUser(newUser);
@@ -107,26 +113,32 @@ function AppContent() {
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
+  const [backupStatus, setBackupStatus] = useState<string | null>(null);
+
   const handleBackup = async () => {
+    if (backupStatus || !isTAdminRole(user?.role)) return;
+    setIsUserMenuOpen(false);
     try {
-      const data = await backupFirestore();
-      const blob = new Blob([JSON.stringify(data, null, 2)], {
-        type: "application/json",
-      });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `backup_${new Date().toISOString()}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
-      setIsUserMenuOpen(false);
+      setBackupStatus("Đang sao lưu...");
+      const meta = await downloadBackup(setBackupStatus);
+      const counts = Object.entries(meta.counts)
+        .map(([k, v]) => `${k}: ${v}`)
+        .join("\n");
+      const errors = meta.errors.length
+        ? `\n\n${meta.errors.length} nhánh không đọc được (xem console).`
+        : "";
+      if (meta.errors.length) console.warn("Backup errors", meta.errors);
+      alert(`Sao lưu thành công!\n\n${counts}${errors}`);
     } catch (e) {
       console.error("Backup failed", e);
       alert("Lỗi sao lưu dữ liệu!");
+    } finally {
+      setBackupStatus(null);
     }
   };
 
   const handleRestoreClick = () => {
+    if (!isTAdminRole(user?.role)) return;
     if (fileInputRef.current) {
       fileInputRef.current.click();
     }
@@ -146,12 +158,24 @@ function AppContent() {
             "Bạn có chắc chắn muốn ghi đè dữ liệu hiện tại bằng dữ liệu từ file backup không?",
           )
         ) {
-          await restoreFirestore(data);
-          alert("Phục hồi dữ liệu thành công!");
           setIsUserMenuOpen(false);
+          setBackupStatus("Đang khôi phục...");
+          const report = await restoreFirestore(data, {
+            onProgress: setBackupStatus,
+          });
+          setBackupStatus(null);
+          if (report.failed.length) {
+            console.warn("Restore failed docs", report.failed);
+            alert(
+              `Đã khôi phục ${report.written} document.\n${report.failed.length} document bị từ chối (xem console).`,
+            );
+          } else {
+            alert(`Phục hồi dữ liệu thành công! (${report.written} document)`);
+          }
           window.location.reload();
         }
       } catch (err) {
+        setBackupStatus(null);
         console.error("Khôi phục thất bại", err);
         alert("Lỗi khôi phục dữ liệu!");
       }
@@ -188,6 +212,11 @@ function AppContent() {
         accept=".json"
         onChange={handleFileChange}
       />
+      {backupStatus && (
+        <div className="fixed bottom-4 right-4 z-50 rounded-lg border border-slate-700 bg-slate-900/95 px-4 py-3 text-sm text-slate-100 shadow-lg">
+          {backupStatus}
+        </div>
+      )}
       <header className="bg-[#080B11]/80 backdrop-blur-xl border-b border-slate-800/80 text-slate-100 sticky top-0 z-40 transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
@@ -264,7 +293,7 @@ function AppContent() {
                         <p className="text-sm text-slate-400 truncate">
                           {user.email}
                         </p>
-                        {user.role === "teacher" && (
+                        {isTeacherRole(user.role) && (
                           <span className="inline-block mt-1 px-2 py-0.5 bg-purple-950/40 text-purple-300 border border-purple-800/50 text-xs rounded-full font-medium">
                             Giáo viên
                           </span>
@@ -279,7 +308,7 @@ function AppContent() {
                         <User size={16} className="text-[#00D2FF]" /> Thông tin cá nhân
                       </Link>
 
-                      {user.role === "teacher" && (
+                      {isTeacherRole(user.role) && (
                         <>
                           <Link
                             to="/admin/feedbacks"
@@ -297,6 +326,8 @@ function AppContent() {
                             <ShieldAlert size={16} className="text-red-400" /> Thống kê thiết bị
                           </Link>
                           
+                          {isTAdminRole(user.role) && (
+                          <>
                           <div className="border-t border-slate-800 my-1"></div>
                           
                           <button
@@ -317,6 +348,8 @@ function AppContent() {
                           >
                             <Upload size={16} /> Restore dữ liệu
                           </button>
+                          </>
+                          )}
                         </>
                       )}
 
@@ -385,7 +418,7 @@ function AppContent() {
                   >
                     <User size={18} /> Thông tin người dùng
                   </Link>
-                  {user.role === "teacher" && (
+                  {isTeacherRole(user.role) && (
                     <>
                       <Link
                         to="/admin/feedbacks"
@@ -403,7 +436,7 @@ function AppContent() {
                       </Link>
                     </>
                   )}
-                  {user.role === "teacher" && (
+                  {isTAdminRole(user.role) && (
                     <>
                       <button
                         onClick={() => {
@@ -509,11 +542,11 @@ function AppContent() {
           />
           <Route
             path="/admin/feedbacks"
-            element={user?.role === "teacher" ? <FeedbacksPage user={user} /> : <Navigate to="/" />}
+            element={isTeacherRole(user?.role) ? <FeedbacksPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/admin/sessions"
-            element={user?.role === "teacher" ? <SessionTrackingPage user={user} /> : <Navigate to="/" />}
+            element={isTeacherRole(user?.role) ? <SessionTrackingPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/profile"

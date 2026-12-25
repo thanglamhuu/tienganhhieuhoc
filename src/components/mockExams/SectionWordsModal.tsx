@@ -15,6 +15,7 @@ import confetti from "canvas-confetti";
 import { db } from "../../firebase";
 import { UserProfile, Word, Difficulty, QuizQuestion } from "../../types";
 import WordCard from "../WordCard";
+import { isTeacherRole } from "../../utils/roles";
 
 interface SectionWordsModalProps {
   examId: string;
@@ -164,7 +165,7 @@ export default function SectionWordsModal({
 
   const handleAddWord = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!newEnglish.trim() || !newVietnamese.trim() || user?.role !== "teacher")
+    if (!newEnglish.trim() || !newVietnamese.trim() || !isTeacherRole(user?.role))
       return;
     try {
       await addDoc(collection(db, wordsCollectionPath), {
@@ -191,7 +192,7 @@ export default function SectionWordsModal({
 
   const handleImportCSV = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
-    if (!file || user?.role !== "teacher") return;
+    if (!file || !isTeacherRole(user?.role)) return;
 
     Papa.parse(file, {
       header: true,
@@ -438,7 +439,7 @@ export default function SectionWordsModal({
                 </div>
               </div>
 
-              {user?.role === "teacher" && (
+              {isTeacherRole(user?.role) && (
                 <div className="flex flex-wrap gap-3 mb-4">
                   <button
                     onClick={() => setIsAdding(!isAdding)}

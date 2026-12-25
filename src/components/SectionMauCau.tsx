@@ -16,6 +16,7 @@ import {
 import { updateDoc, doc } from "firebase/firestore";
 import { db } from "../firebase";
 import { UserProfile } from "../types";
+import { isTeacherRole } from "../utils/roles";
 
 interface SectionMauCauProps {
   user: UserProfile | null;
@@ -75,7 +76,7 @@ export default function SectionMauCau({
   }, [sentencesTitle]);
 
   const handleSaveTitle = async () => {
-    if (!tempTitle.trim() || user?.role !== "teacher" || !courseId || !lessonId) return;
+    if (!tempTitle.trim() || !isTeacherRole(user?.role) || !courseId || !lessonId) return;
     try {
       await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
         sentencesTitle: tempTitle.trim(),
@@ -89,7 +90,7 @@ export default function SectionMauCau({
   };
 
   if (
-    !((sentencesData && sentencesData.length > 0) || user?.role === "teacher")
+    !((sentencesData && sentencesData.length > 0) || isTeacherRole(user?.role))
   ) {
     return null;
   }
@@ -103,7 +104,7 @@ export default function SectionMauCau({
         >
           <div className="flex items-center gap-2">
             <BookOpen className="text-blue-600" size={24} />
-            {isEditingTitle && user?.role === "teacher" ? (
+            {isEditingTitle && isTeacherRole(user?.role) ? (
               <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                 <input
                   type="text"
@@ -137,7 +138,7 @@ export default function SectionMauCau({
                 <h2 className="text-xl font-bold text-slate-800">
                   {sentencesTitle || "Mẫu câu"} ({sentencesData.length})
                 </h2>
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <button
                     onClick={(e) => {
                       e.stopPropagation();
@@ -154,7 +155,7 @@ export default function SectionMauCau({
             )}
           </div>
           <div className="flex items-center gap-3">
-            {user?.role === "teacher" && (
+            {isTeacherRole(user?.role) && (
               <button
                 onClick={(e) => {
                   e.stopPropagation();
@@ -179,7 +180,7 @@ export default function SectionMauCau({
 
       {!isCollapsed && (
         <>
-          {isConfigOpen && user?.role === "teacher" && (
+          {isConfigOpen && isTeacherRole(user?.role) && (
             <div className="bg-white p-6 rounded-2xl border border-blue-200 shadow-sm space-y-4 mb-6">
               <h3 className="font-bold text-slate-800">Cấu hình Mẫu Câu</h3>
               <div className="space-y-4">
@@ -233,7 +234,7 @@ export default function SectionMauCau({
             </div>
           )}
 
-          {user?.role === "teacher" && sentencesData.length > 0 && (
+          {isTeacherRole(user?.role) && sentencesData.length > 0 && (
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 mb-6">
               <h4 className="font-bold text-slate-800 text-sm mb-3 flex items-center gap-1.5">
                 <Sparkles size={16} className="text-purple-600 animate-pulse" />

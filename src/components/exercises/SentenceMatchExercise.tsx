@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface SentenceMatchExerciseProps {
   quiz: QuizSection;
@@ -284,7 +285,7 @@ export default function SentenceMatchExercise({
 
   // Teacher edit saving
   const handleSaveQuiz = async () => {
-    if (!user || user.role !== "teacher") return;
+    if (!user || !isTeacherRole(user.role)) return;
     setIsSaving(true);
     setErrorMsg(null);
 
@@ -341,7 +342,7 @@ export default function SentenceMatchExercise({
           isDark={true}
         />
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setEditTitle(quiz.title || "");

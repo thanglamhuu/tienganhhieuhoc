@@ -12,6 +12,7 @@ import {
 } from "firebase/firestore";
 import { db } from "../firebase";
 import { UserProfile } from "../types";
+import { isTeacherRole } from "../utils/roles";
 
 export default function ImportWordsPage({ user }: { user: UserProfile }) {
   const { courseId, lessonId } = useParams<{
@@ -27,7 +28,7 @@ export default function ImportWordsPage({ user }: { user: UserProfile }) {
   const [progress, setProgress] = useState(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  if (user?.role !== "teacher") {
+  if (!isTeacherRole(user?.role)) {
     return (
       <div className="p-12 text-center text-slate-500">
         Bạn không có quyền truy cập trang này.
@@ -115,7 +116,7 @@ export default function ImportWordsPage({ user }: { user: UserProfile }) {
   };
 
   const confirmImport = async () => {
-    if (!courseId || !lessonId || user.role !== "teacher" || !importData.length)
+    if (!courseId || !lessonId || !isTeacherRole(user.role) || !importData.length)
       return;
 
     try {

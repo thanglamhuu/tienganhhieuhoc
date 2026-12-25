@@ -3,6 +3,7 @@ import { collection, query, orderBy, getDocs, addDoc, updateDoc, doc, deleteDoc 
 import { db } from '../../firebase';
 import { UserProfile, MockExamSection, ErrorCorrectionItem } from '../../types';
 import * as XLSX from 'xlsx';
+import { isTeacherRole } from "../../utils/roles";
 
 export default function ErrorCorrectionSection({ 
   section, 
@@ -113,7 +114,7 @@ export default function ErrorCorrectionSection({
 
   return (
     <div className="space-y-6">
-      {user?.role === 'teacher' && (
+      {isTeacherRole(user?.role) && (
         <div className="flex gap-2 mb-4">
           <button onClick={() => setIsEditingContent(!isEditingContent)} className="bg-emerald-100 text-emerald-700 px-4 py-2 rounded text-sm hover:bg-emerald-200">
             {isEditingContent ? 'Huỷ sửa nội dung' : 'Sửa đoạn văn'}
@@ -125,7 +126,7 @@ export default function ErrorCorrectionSection({
         </div>
       )}
 
-      {isEditingContent && user?.role === 'teacher' ? (
+      {isEditingContent && isTeacherRole(user?.role) ? (
         <div className="space-y-2 mb-6">
           <textarea 
             value={editContent} 
@@ -152,7 +153,7 @@ export default function ErrorCorrectionSection({
 
           return (
             <div key={err.id} className="flex flex-col sm:flex-row items-center gap-3 p-3 border rounded-lg relative group">
-              {user?.role === 'teacher' && (
+              {isTeacherRole(user?.role) && (
                 <button 
                   onClick={async () => {
                     if (confirm('Xoá từ này?')) {

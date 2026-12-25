@@ -4,6 +4,7 @@ import { Word, UserProfile } from "../types";
 import { AutoIpa } from "./AutoIpa";
 import AudioButton from "./AudioButton";
 import Papa from "papaparse";
+import { isTeacherRole } from "../utils/roles";
 
 interface WordCardProps {
   word: Word;
@@ -136,7 +137,7 @@ export default function WordCard({
               </span>
 
               <div className="flex items-center gap-1 shrink-0">
-                {user?.role === "teacher" && onDelete && (
+                {isTeacherRole(user?.role) && onDelete && (
                   <button
                     onClick={(e) => {
                       e.stopPropagation();

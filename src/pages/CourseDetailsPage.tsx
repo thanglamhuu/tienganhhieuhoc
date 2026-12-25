@@ -25,6 +25,7 @@ import {
 } from "firebase/firestore";
 import { db } from "../firebase";
 import { UserProfile, Course, Lesson } from "../types";
+import { isTeacherRole, isAdminEmail } from "../utils/roles";
 
 export default function CourseDetailsPage({ user }: { user: UserProfile | null }) {
   const { courseId } = useParams<{ courseId: string }>();
@@ -54,7 +55,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const [editLessonId, setEditLessonId] = useState("");
   const [editLessonAccessType, setEditLessonAccessType] = useState<"free" | "inbox">("free");
 
-  const isTeacher = user?.role === "teacher" || user?.email === "hocdichchuhan@gmail.com";
+  const isTeacher = isTeacherRole(user?.role) || isAdminEmail(user?.email);
 
   const fetchCourseAndLessons = async () => {
     if (!courseId) return;
@@ -159,7 +160,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
 
   const handleEditCourseSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!courseId || user?.role !== "teacher" || !course) return;
+    if (!courseId || !isTeacherRole(user?.role) || !course) return;
     try {
       setLoading(true);
       const trimmedNewCourseId = editCourseId.trim();
@@ -510,7 +511,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
         </form>
       ) : (
         <div className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm relative group">
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={startEditCourse}
               className="absolute top-4 right-4 p-2 text-slate-400 hover:bg-slate-100 hover:text-blue-600 rounded-lg opacity-0 group-hover:opacity-100 transition-all"
@@ -544,7 +545,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
           >
             <Edit2 size={18} /> Test Chính Tả Toàn Khoá
           </Link>
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={() => setIsAdding(!isAdding)}
               className="flex items-center gap-1 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-lg hover:bg-emerald-200 transition font-medium"
@@ -911,7 +912,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
                     >
                       <Edit3 size={14} />
                     </Link>
-                    {user?.role === "teacher" && (
+                    {isTeacherRole(user?.role) && (
                       <button
                         onClick={(e) => startEditLesson(lesson, e)}
                         className="p-1.5 text-slate-500 hover:bg-emerald-50 hover:text-emerald-600 rounded-lg bg-white shadow-sm border border-slate-200 transition"

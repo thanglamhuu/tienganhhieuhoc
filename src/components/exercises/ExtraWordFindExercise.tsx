@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface ExtraWordFindExerciseProps {
   quiz: QuizSection;
@@ -202,7 +203,7 @@ export default function ExtraWordFindExercise({
 
   // Teacher edit saving
   const handleSaveQuiz = async () => {
-    if (!user || user.role !== "teacher") return;
+    if (!user || !isTeacherRole(user.role)) return;
     setIsSaving(true);
     setErrorMsg(null);
 
@@ -289,7 +290,7 @@ export default function ExtraWordFindExercise({
           <InstructionMarkdown instruction={quiz.instruction} />
         </div>
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setEditTitle(quiz.title || "");

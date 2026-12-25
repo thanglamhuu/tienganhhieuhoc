@@ -3,6 +3,7 @@ import { collection, query, orderBy, getDocs, addDoc, doc, updateDoc, deleteDoc 
 import { db } from '../../firebase';
 import { UserProfile, MockExamSection, MultipleChoiceQuestion } from '../../types';
 import * as XLSX from 'xlsx';
+import { isTeacherRole } from "../../utils/roles";
 
 export default function MultipleChoiceSection({ 
   section, 
@@ -148,7 +149,7 @@ export default function MultipleChoiceSection({
         </div>
       )}
 
-      {user?.role === 'teacher' && (
+      {isTeacherRole(user?.role) && (
         <div className="flex gap-2">
            <input type="file" accept=".xlsx, .xls, .csv" className="hidden" ref={fileInputRef} onChange={handleImportExcel} />
            <button onClick={() => fileInputRef.current?.click()} className="bg-blue-100 text-blue-700 px-4 py-2 rounded text-sm hover:bg-blue-200 cursor-pointer">
@@ -159,7 +160,7 @@ export default function MultipleChoiceSection({
 
       {questions.map((q, idx) => (
         <div key={q.id} className="p-4 border rounded-xl space-y-3 relative group">
-          {user?.role === 'teacher' && (
+          {isTeacherRole(user?.role) && (
             <div className="absolute top-2 right-2 flex gap-2 opacity-0 group-hover:opacity-100 transition">
               <button 
                 onClick={() => handleEditClick(q)}

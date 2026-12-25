@@ -64,6 +64,7 @@ import PhrasalVerbTransformationExercise from "../components/exercises/PhrasalVe
 import QuizImportPhrasalVerbTransformation from "../components/exercises/QuizImportPhrasalVerbTransformation";
 import { isCorrectAnswer } from "../utils/quizHelpers";
 import { trackOpenLesson } from "../utils/analytics";
+import { isTeacherRole, isAdminEmail } from "../utils/roles";
 
 const getRandom3Char = () => {
   const chars = "abcdefghijklmnopqrstuvwxyz0123456789";
@@ -943,7 +944,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   };
 
   const handleAddVocabSection = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     try {
       const nextIndex = vocabSections.length + 1;
       const maxOrder = vocabSections.reduce(
@@ -976,7 +977,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   };
 
   const handleUpdateVocabSectionTitle = async (secId: string, newTitle: string) => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     try {
       if (secId === "default") {
         await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
@@ -1000,7 +1001,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   };
 
   const handleDeleteVocabSection = async (secId: string) => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     const sec = vocabSections.find((s) => s.id === secId);
     const secWords = words.filter((w) => (w.sectionId || "default") === secId);
 
@@ -1037,7 +1038,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     sectionId: string,
     sectionWords: Word[]
   ) => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     if (sectionWords.length < 4) {
       alert("Cần ít nhất 4 từ vựng trong section này để tạo bài trắc nghiệm tự động.");
       return;
@@ -1151,7 +1152,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     sectionId: string,
     sectionWords: Word[]
   ) => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
 
     const validWords = sectionWords.filter(
       (w) => w.example && w.example.trim() && w.viexample && w.viexample.trim()
@@ -1306,7 +1307,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   };
 
   const handleSaveSentencesConfig = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     try {
       await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
         sentencesConfig: {
@@ -1322,7 +1323,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   };
 
   const generateAutoQuiz = async (type: "auto_en_vi" | "auto_vi_en") => {
-    if (!courseId || !lessonId || user?.role !== "teacher" || words.length < 4) {
+    if (!courseId || !lessonId || !isTeacherRole(user?.role) || words.length < 4) {
       alert("Cần ít nhất 4 từ vựng để tạo trắc nghiệm tự động");
       return;
     }
@@ -1401,7 +1402,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     if (
       !courseId ||
       !lessonId ||
-      user?.role !== "teacher" ||
+      !isTeacherRole(user?.role) ||
       sentencesData.length < 4
     ) {
       alert("Cần ít nhất 4 câu mẫu để tạo trắc nghiệm tự động từ mẫu câu.");
@@ -1475,7 +1476,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     if (
       !courseId ||
       !lessonId ||
-      user?.role !== "teacher" ||
+      !isTeacherRole(user?.role) ||
       sentencesData.length < 4
     ) {
       alert("Cần ít nhất 4 câu mẫu để tạo trắc nghiệm tự động từ mẫu câu.");
@@ -1549,7 +1550,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     if (
       !courseId ||
       !lessonId ||
-      user?.role !== "teacher" ||
+      !isTeacherRole(user?.role) ||
       sentencesData.length === 0
     ) {
       alert("Cần ít nhất 1 câu mẫu để tạo bài tập sắp xếp câu.");
@@ -1657,7 +1658,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   if (!lesson)
     return <div className="text-center p-12">Không tìm thấy bài học</div>;
 
-  const isTeacher = user?.role === "teacher" || user?.email === "hocdichchuhan@gmail.com";
+  const isTeacher = isTeacherRole(user?.role) || isAdminEmail(user?.email);
   const isInboxLesson = lesson.accessType === "inbox";
 
   let hasAccess = true;
@@ -1743,7 +1744,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
             >
               <div className="flex items-center gap-2">
                 <RefreshCw className="tahhXanh" size={24} />
-                {editingQuizTitleId === quiz.id && user?.role === "teacher" ? (
+                {editingQuizTitleId === quiz.id && isTeacherRole(user?.role) ? (
                   <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                     <input
                       type="text"
@@ -1776,7 +1777,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                     <h2 className="text-xl font-bold text-slate-800 -tracking-[.07em]">
                       {quiz.title}
                     </h2>
-                    {user?.role === "teacher" && (
+                    {isTeacherRole(user?.role) && (
                       <button
                         onClick={(e) => {
                           e.stopPropagation();
@@ -1796,7 +1797,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
               {/* Right Side Actions & Controls */}
               <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                 {/* Teacher Toggle Pronunciation checkboxes */}
-                {user?.role === "teacher" && ["manual", "auto_en_vi", "auto_vi_en", "imported", "sentences_en_vi", "sentences_vi_en"].includes(quiz.type) && (
+                {isTeacherRole(user?.role) && ["manual", "auto_en_vi", "auto_vi_en", "imported", "sentences_en_vi", "sentences_vi_en"].includes(quiz.type) && (
                   <div
                     className="flex items-center gap-3.5 bg-purple-50 border border-purple-200 px-3 py-1.5 rounded-xl text-purple-800 text-xs font-semibold select-none"
                   > Phát âm 
@@ -1852,7 +1853,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                 )}
 
                 {/* Teacher Reordering buttons */}
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <div className="flex items-center gap-1 bg-slate-100 border border-slate-200 rounded-lg p-1">
                     <button
                       onClick={(e) => {
@@ -1879,7 +1880,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   </div>
                 )}
 
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <button
                     onClick={(e) => {
                       e.stopPropagation();
@@ -2207,7 +2208,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   );
                 })}
 
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <div className="flex justify-center pt-2 pb-2">
                     <button
                       onClick={handleAddVocabSection}
@@ -2256,7 +2257,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         );
       })()}
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <div className="p-10 border-2 border-dashed border-slate-200 rounded-3xl flex flex-col items-center gap-6 bg-slate-50/50">
             <div className="text-center">
               <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">

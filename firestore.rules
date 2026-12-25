@@ -11,17 +11,31 @@ service cloud.firestore {
       return isAuthenticated() && request.auth.uid == userId;
     }
 
-    function isTeacher() {
-      return isAuthenticated() && (
-        request.auth.token.email == 'hocdichchuhan@gmail.com' ||
-        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
-         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'teacher')
-      );
+    // Email quản trị (phải khớp ADMIN_EMAILS trong src/utils/roles.ts)
+    function isAdminEmail() {
+      return isAuthenticated() &&
+        request.auth.token.email in ['hocdichchuhan@gmail.com', 'thanglhssi@gmail.com', 'skcmapp@gmail.com'];
     }
 
-    // Chỉ tài khoản admin gốc mới được tự gán/đổi role
+    function userRole() {
+      return exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        ? get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('role', '')
+        : '';
+    }
+
+    // teacher và tadmin đều có quyền giáo viên
+    function isTeacher() {
+      return isAuthenticated() && (isAdminEmail() || userRole() in ['teacher', 'tadmin']);
+    }
+
+    // tadmin: quyền giáo viên + sao lưu / phục hồi
+    function isTAdmin() {
+      return isAuthenticated() && (isAdminEmail() || userRole() == 'tadmin');
+    }
+
+    // Chỉ email quản trị mới được tự gán/đổi role
     function isSuperAdmin() {
-      return isAuthenticated() && request.auth.token.email == 'hocdichchuhan@gmail.com';
+      return isAdminEmail();
     }
 
     // Rules
@@ -109,6 +123,12 @@ service cloud.firestore {
         allow write: if isTeacher();
 
         match /questions/{questionId} {
+          allow read: if true;
+          allow write: if isTeacher();
+        }
+
+        // Từ vựng của section đề thi (SectionWordsModal dùng)
+        match /words/{wordId} {
           allow read: if true;
           allow write: if isTeacher();
         }

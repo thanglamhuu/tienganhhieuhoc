@@ -7,6 +7,7 @@ import { Loader2, ArrowLeft, Plus, X, Edit2, Check, BookOpen } from 'lucide-reac
 import MultipleChoiceSection from '../components/mockExams/MultipleChoiceSection';
 import ErrorCorrectionSection from '../components/mockExams/ErrorCorrectionSection';
 import SectionWordsModal from '../components/mockExams/SectionWordsModal';
+import { isTeacherRole } from "../utils/roles";
 
 function renderFormattedText(text: string) {
   if (!text) return null;
@@ -79,7 +80,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
 
   const handleAddSection = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!examId || user?.role !== 'teacher' || insertPosition === null) return;
+    if (!examId || !isTeacherRole(user?.role) || insertPosition === null) return;
     try {
       const batch = writeBatch(db);
       
@@ -122,7 +123,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
   };
 
   const handleSaveEditSection = async (sectionId: string) => {
-    if (!examId || user?.role !== 'teacher') return;
+    if (!examId || !isTeacherRole(user?.role)) return;
     const sectionToUpdate = sections.find(s => s.id === sectionId);
     if (!sectionToUpdate) return;
 
@@ -142,7 +143,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
   };
 
   const handleDeleteSection = async (sectionId: string, currentOrder: number) => {
-    if (!examId || user?.role !== 'teacher') return;
+    if (!examId || !isTeacherRole(user?.role)) return;
     if (!confirm('Xóa phần thi này?')) return;
 
     try {
@@ -254,7 +255,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
           <h1 className={`text-2xl font-bold ${!user ? 'text-slate-100' : 'text-slate-800'}`}>{exam.title}</h1>
           <p className={`${!user ? 'text-slate-400' : 'text-slate-500'} text-sm`}>{exam.year} • {exam.type} • {exam.isOfficial ? 'Chính thức' : 'Thi thử'}</p>
         </div>
-        {user?.role === 'teacher' && (
+        {isTeacherRole(user?.role) && (
            <button 
              onClick={async () => {
                if (confirm('Xóa đề thi này?')) {
@@ -271,7 +272,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
       </div>
 
       <div className="space-y-4">
-        {user?.role === 'teacher' && !isAddingSection && (
+        {isTeacherRole(user?.role) && !isAddingSection && (
           <div className="flex justify-center -mb-2">
             <button 
               onClick={() => { setInsertPosition(0); setIsAddingSection(true); }}
@@ -287,7 +288,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
         {sections.map((section, idx) => (
           <React.Fragment key={section.id}>
             <div className={`${(section.type === 'text' && !section.content && editingSectionId !== section.id) ? 'py-2 px-1' : 'bg-white rounded-2xl p-6 border border-slate-200 shadow-sm'} relative group`}>
-              {user?.role === 'teacher' && (
+              {isTeacherRole(user?.role) && (
                 <div className="absolute top-4 right-4 flex items-center gap-2 opacity-0 group-hover:opacity-100 transition">
                   <button 
                     onClick={() => {
@@ -369,7 +370,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
                           {(section.type === 'multiple_choice' || section.type === 'error_correction') && (
                             <p className="text-slate-500 text-sm font-medium">{section.pointsPerQuestion} điểm / câu</p>
                           )}
-                          {(user?.role === 'teacher' || sectionsWithWords.has(section.id)) && (
+                          {(isTeacherRole(user?.role) || sectionsWithWords.has(section.id)) && (
                             <button 
                               onClick={() => setViewingWordsSection(section)}
                               className="flex items-center gap-1 text-emerald-600 hover:text-emerald-700 font-bold text-sm bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100 transition shadow-sm ml-auto"
@@ -430,7 +431,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
               </div>
             </div>
 
-            {user?.role === 'teacher' && !isAddingSection && (
+            {isTeacherRole(user?.role) && !isAddingSection && (
               <div className="flex justify-center py-2 h-4 group/insert">
                 <button 
                   onClick={() => { setInsertPosition(idx + 1); setIsAddingSection(true); }}
@@ -448,7 +449,7 @@ export default function MockExamDetailsPage({ user, onRequireAuth }: { user: Use
         {sections.length === 0 && !isAddingSection && (
           <div className="text-center py-20 bg-slate-50 rounded-3xl border-2 border-dashed border-slate-200">
             <p className="text-slate-500 mb-4">Chưa có phần thi nào.</p>
-            {user?.role === 'teacher' && (
+            {isTeacherRole(user?.role) && (
               <button 
                 onClick={() => { setInsertPosition(0); setIsAddingSection(true); }}
                 className="bg-emerald-600 text-white px-6 py-2 rounded-xl font-bold hover:bg-emerald-700 transition shadow-lg"

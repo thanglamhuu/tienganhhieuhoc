@@ -25,6 +25,7 @@ import { db } from "../firebase";
 import { UserProfile } from "../types";
 import NhatKyHocTap from "../components/NhatKyHocTap";
 import MucTieuCaNhanCard from "../components/MucTieuCaNhanCard";
+import { isTeacherRole } from "../utils/roles";
 
 const parseLog = (log: any) => {
   const desc = log.description || "";
@@ -89,7 +90,7 @@ const parseLog = (log: any) => {
 
 export default function DashboardPage({ user, onRequireAuth }: { user: UserProfile | null; onRequireAuth?: () => void }) {
   const { targetUid } = useParams<{ targetUid?: string }>();
-  const displayUid = (user?.role === "teacher" && targetUid) ? targetUid : user?.uid;
+  const displayUid = (isTeacherRole(user?.role) && targetUid) ? targetUid : user?.uid;
 
   const [localUser, setLocalUser] = useState<UserProfile | null>(null);
   const [completedLessonsCount, setCompletedLessonsCount] = useState(0);

@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface GrammarTenseChoiceExerciseProps {
   quiz: QuizSection;
@@ -252,7 +253,7 @@ export default function GrammarTenseChoiceExercise({
         </div>
 
         <div className="flex items-center gap-2 self-start md:self-auto">
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={() => {
                 setEditTitle(quiz.title || "");

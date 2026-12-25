@@ -15,6 +15,7 @@ import {
   Award,
   Flame
 } from "lucide-react";
+import { isTeacherRole, roleLabel } from "../utils/roles";
 
 interface ProfilePageProps {
   user: any;
@@ -185,12 +186,12 @@ export default function ProfilePage({ user, onUserUpdate }: ProfilePageProps) {
 
             <div className="mt-4">
               <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border ${
-                user.role === "teacher" 
+                isTeacherRole(user.role) 
                   ? "bg-purple-950/40 text-purple-300 border-purple-800/50" 
                   : "bg-emerald-950/40 text-emerald-300 border-emerald-900/50"
               }`}>
                 <Shield className="w-3.5 h-3.5" />
-                {user.role === "teacher" ? "Giáo viên" : "Học viên"}
+                {roleLabel(user.role)}
               </span>
             </div>
 

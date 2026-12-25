@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface WordFormationCapitalsExerciseProps {
   quiz: QuizSection;
@@ -271,7 +272,7 @@ export default function WordFormationCapitalsExercise({
         <InstructionMarkdown instruction={quiz.instruction} />
 
         <div className="flex items-center gap-2 self-start md:self-auto">
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={() => {
                 setEditInstruction(quiz.instruction || "");

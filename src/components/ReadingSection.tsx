@@ -16,6 +16,7 @@ import { Lesson, UserProfile } from "../types";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
+import { isTeacherRole } from "../utils/roles";
 
 interface ReadingSectionProps {
   user: UserProfile | null;
@@ -54,7 +55,7 @@ export default function ReadingSection({
   }, [lesson]);
 
   const handleSaveReading = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     try {
       await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
         readingContent,
@@ -71,7 +72,7 @@ export default function ReadingSection({
   };
 
   const handleSaveTitle = async () => {
-    if (!tempTitle.trim() || user?.role !== "teacher" || !courseId || !lessonId) return;
+    if (!tempTitle.trim() || !isTeacherRole(user?.role) || !courseId || !lessonId) return;
     try {
       await updateDoc(doc(db, `courses/${courseId}/lessons`, lessonId), {
         readingTitle: tempTitle.trim(),
@@ -91,7 +92,7 @@ export default function ReadingSection({
     lesson.readingImageUrl?.trim()
   );
 
-  if (user?.role !== "teacher" && !hasReadingContent) {
+  if (!isTeacherRole(user?.role) && !hasReadingContent) {
     return null;
   }
 
@@ -103,7 +104,7 @@ export default function ReadingSection({
       >
         <div className="flex items-center gap-2">
           <BookOpen className="tahhXanh" size={24} />
-          {isEditingTitle && user?.role === "teacher" ? (
+          {isEditingTitle && isTeacherRole(user?.role) ? (
             <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
               <input
                 type="text"
@@ -137,7 +138,7 @@ export default function ReadingSection({
               <h2 className="text-xl font-bold text-slate-800">
                 {lesson.readingTitle || "Reading / Bài đọc"}
               </h2>
-              {user?.role === "teacher" && (
+              {isTeacherRole(user?.role) && (
                 <button
                   onClick={(e) => {
                     e.stopPropagation();
@@ -154,7 +155,7 @@ export default function ReadingSection({
           )}
         </div>
         <div className="flex items-center gap-3">
-          {user?.role === "teacher" && !isEditing && (
+          {isTeacherRole(user?.role) && !isEditing && (
             <button
               onClick={(e) => {
                 e.stopPropagation();
@@ -179,7 +180,7 @@ export default function ReadingSection({
 
       {!isCollapsed && (
         <div className="p-6">
-          {isEditing && user?.role === "teacher" ? (
+          {isEditing && isTeacherRole(user?.role) ? (
             <div className="space-y-4 bg-slate-50 p-6 rounded-xl border border-slate-200 relative">
               <div>
                 <label className="block text-sm font-bold text-slate-700 mb-2">

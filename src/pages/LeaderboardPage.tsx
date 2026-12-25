@@ -24,6 +24,7 @@ import {
   UserCheck,
   LayoutGrid,
 } from "lucide-react";
+import { isTeacherRole } from "../utils/roles";
 
 interface LeaderboardUser {
   uid: string;
@@ -272,7 +273,7 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
               />
             </div>
 
-            {user?.role === "teacher" && (
+            {isTeacherRole(user?.role) && (
               <button
                 onClick={() => setSortByActivity((prev) => !prev)}
                 className={`w-full sm:w-auto px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 transition-all border cursor-pointer shrink-0 ${
@@ -460,7 +461,7 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
                           </span>
                         </div>
 
-                        {user?.role === "teacher" && !isCurrentUser && (
+                        {isTeacherRole(user?.role) && !isCurrentUser && (
                           <div className="mt-3">
                             <Link
                               to={`/dashboard/${player.uid}`}
@@ -587,7 +588,7 @@ export default function LeaderboardPage({ user, onRequireAuth }: { user: any; on
 
                       {/* Score detail & Actions */}
                       <div className="flex items-center gap-3 shrink-0">
-                        {user?.role === "teacher" && !isCurrentUser && (
+                        {isTeacherRole(user?.role) && !isCurrentUser && (
                           <Link
                             to={`/dashboard/${player.uid}`}
                             className="hidden sm:flex items-center justify-center p-2 bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white rounded-lg transition border border-slate-700/50 hover:border-slate-600 tooltip-trigger relative group"

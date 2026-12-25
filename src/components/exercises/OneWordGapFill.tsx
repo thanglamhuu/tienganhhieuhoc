@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection, ParagraphSegment } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface OneWordGapFillProps {
   quiz: QuizSection;
@@ -142,7 +143,7 @@ export default function OneWordGapFill({
 
   // Teacher edit saving
   const handleSaveQuiz = async () => {
-    if (!user || user.role !== "teacher") return;
+    if (!user || !isTeacherRole(user.role)) return;
     setIsSaving(true);
     setErrorMsg(null);
 
@@ -228,7 +229,7 @@ export default function OneWordGapFill({
           defaultText="Điền một từ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp."
         />
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setEditTitle(quiz.title || "");

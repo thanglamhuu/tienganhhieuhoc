@@ -6,6 +6,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
   import InputGap from "./InputGap";
 
 // Helper to extract gaps from a question
@@ -405,7 +406,7 @@ export default function WordBankGapFillExercise({
           defaultText="Click vào từ trong hộp, sau đó click vào ô trống để điền, hoặc gõ trực tiếp đáp án của bạn."
         />
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setRawJson(JSON.stringify(quiz.questions || [], null, 2));

@@ -7,6 +7,7 @@ import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import { isCorrectAnswer, getQuestionAnswers } from "../../utils/quizHelpers";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface RewriteCorrectionExerciseProps {
   quiz: QuizSection;
@@ -309,7 +310,7 @@ export default function RewriteCorrectionExercise({
           defaultText="Hãy viết lại phần bôi đậm sau khi đã sửa đúng."
         />
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setRawJson(JSON.stringify(quiz.questions || [], null, 2));

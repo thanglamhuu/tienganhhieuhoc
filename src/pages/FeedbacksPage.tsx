@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { collection, onSnapshot, doc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../firebase";
 import { MessageSquare, Phone, Clock, CheckCircle, AlertCircle, Trash2, Check, RefreshCw, ExternalLink, Filter } from "lucide-react";
+import { isTeacherRole } from "../utils/roles";
 
 interface FeedbackItem {
   id: string;
@@ -21,7 +22,7 @@ export default function FeedbacksPage({ user }: { user: any }) {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    if (user?.role !== "teacher") return;
+    if (!isTeacherRole(user?.role)) return;
 
     const unsubscribe = onSnapshot(
       collection(db, "feedbacks"),
@@ -104,7 +105,7 @@ export default function FeedbacksPage({ user }: { user: any }) {
   const pendingCount = feedbacks.filter((f) => f.status !== "processed").length;
   const processedCount = feedbacks.filter((f) => f.status === "processed").length;
 
-  if (user?.role !== "teacher") {
+  if (!isTeacherRole(user?.role)) {
     return (
       <div className="p-8 text-center text-slate-400">
         Bạn không có quyền truy cập trang này.

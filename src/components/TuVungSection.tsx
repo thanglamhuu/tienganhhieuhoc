@@ -20,6 +20,7 @@ import { addDoc, collection, doc, deleteDoc, updateDoc, getDocs, query } from "f
 import { db } from "../firebase";
 import { Word, UserProfile, Difficulty, VocabSection } from "../types";
 import WordCard from "./WordCard";
+import { isTeacherRole } from "../utils/roles";
 
 interface TuVungSectionProps {
   user: UserProfile | null;
@@ -87,7 +88,7 @@ export default function TuVungSection({
   }, [section.title]);
 
   const handleSaveTitle = async () => {
-    if (!tempTitle.trim() || user?.role !== "teacher") return;
+    if (!tempTitle.trim() || !isTeacherRole(user?.role)) return;
     if (onUpdateTitle) {
       await onUpdateTitle(section.id, tempTitle.trim());
     }
@@ -99,7 +100,7 @@ export default function TuVungSection({
     if (
       !newEnglish.trim() ||
       !newVietnamese.trim() ||
-      user?.role !== "teacher" ||
+      !isTeacherRole(user?.role) ||
       !courseId ||
       !lessonId
     )
@@ -138,7 +139,7 @@ export default function TuVungSection({
   };
 
   const handleDeleteAllWords = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher" || words.length === 0)
+    if (!courseId || !lessonId || !isTeacherRole(user?.role) || words.length === 0)
       return;
     if (
       !confirm(
@@ -165,7 +166,7 @@ export default function TuVungSection({
   };
 
   const handleDeleteWord = async (wordId: string) => {
-    if (!courseId || !lessonId || user?.role !== "teacher") return;
+    if (!courseId || !lessonId || !isTeacherRole(user?.role)) return;
     if (!confirm("Bạn có chắc chắn muốn xóa từ vựng này không?")) return;
     try {
       await deleteDoc(
@@ -245,7 +246,7 @@ export default function TuVungSection({
   };
 
   const confirmCsvImport = async () => {
-    if (!courseId || !lessonId || user?.role !== "teacher" || !importData.length)
+    if (!courseId || !lessonId || !isTeacherRole(user?.role) || !importData.length)
       return;
 
     try {
@@ -338,7 +339,7 @@ export default function TuVungSection({
     }
   };
 
-  if (user?.role !== "teacher" && words.length === 0) {
+  if (!isTeacherRole(user?.role) && words.length === 0) {
     return null;
   }
 
@@ -454,7 +455,7 @@ export default function TuVungSection({
           {/* Section Title & Info */}
           <div className="flex items-center gap-2">
             <Layers className="tahhXanh" size={24} />
-            {isEditingTitle && user?.role === "teacher" ? (
+            {isEditingTitle && isTeacherRole(user?.role) ? (
               <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
                 <input
                   type="text"
@@ -488,7 +489,7 @@ export default function TuVungSection({
                 <h2 className="text-xl font-bold text-slate-800">
                   {section.title} ({words.length})
                 </h2>
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <button
                     onClick={(e) => {
                       e.stopPropagation();
@@ -524,7 +525,7 @@ export default function TuVungSection({
             </Link>
 
             {/* Teacher Specific Buttons */}
-            {user?.role === "teacher" && (
+            {isTeacherRole(user?.role) && (
               <>
                 {/* Import CSV */}
                 <button
@@ -781,7 +782,7 @@ export default function TuVungSection({
                 <h3 className="text-sm font-medium text-slate-700">
                   Chưa có từ vựng nào trong section này
                 </h3>
-                {user?.role === "teacher" && (
+                {isTeacherRole(user?.role) && (
                   <p className="text-xs text-slate-500 mt-1">
                     Hãy bấm nút "Thêm mới" hoặc "Import CSV" để thêm từ vựng.
                   </p>

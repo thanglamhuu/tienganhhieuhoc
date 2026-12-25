@@ -45,7 +45,7 @@ export interface UserProfile {
   email: string;
   displayName: string;
   photoURL?: string;
-  role: "student" | "teacher";
+  role: "student" | "teacher" | "tadmin";
   lastLoginDate?: string;
   streak?: number;
   consecutiveDays?: number;

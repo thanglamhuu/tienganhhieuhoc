@@ -10,7 +10,9 @@
     "bdu": "git pull origin master &&  git pull origin main && git push origin master && cd e:/Works/alearn/src/tienganhhieuhoc.github.io && git reset --hard origin/master && git pull origin master &&  cd e:/Works/alearn/src/AppChuHanv3 && rm -rf node_modules/.cache && vite build  && cp dist/index.html dist/404.html &&  touch dist/.nojekyll && cp -rf ./dist/*  e:/Works/alearn/src/tienganhhieuhoc.github.io && cd e:/Works/alearn/src/tienganhhieuhoc.github.io && git add -A && git commit -m 'Deploy' && git push origin master",
     "bdud": "git pull origin master && git pull origin main && git push origin master &&  cd e:/Works/english/srcs/tienganhhieuhoc.github.io && git reset --hard origin/master && git pull origin master &&  cd e:/Works/english/srcs/TahhV3 && rm -rf node_modules/.cache && vite build  && cp dist/index.html dist/404.html &&  touch dist/.nojekyll && cp -rf ./dist/*  e:/Works/english/srcs/tienganhhieuhoc.github.io && cd e:/Works/english/srcs/tienganhhieuhoc.github.io && git add -A && git commit -m 'Deploy' && git push origin master",
     "bdum": " git pull origin master && git pull origin main && cd /Users/lananh/Documents/tlhw/ezlearn/sources/tienganhhieuhoc.github.io && git reset --hard origin/master && git pull origin master && cd /Users/lananh/Documents/tlhw/ezlearn/sources/AppChuHanv3 && rm -rf node_modules/.cache && tsc &&vite build  && cp dist/index.html dist/404.html && touch dist/.nojekyll  && cp -rf ./dist/*  /Users/lananh/Documents/tlhw/ezlearn/sources/tienganhhieuhoc.github.io && cd /Users/lananh/Documents/tlhw/ezlearn/sources/tienganhhieuhoc.github.io && git add -A && git commit -m 'Deploy' && git push origin master",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "node scripts/deploy.mjs",
+    "deploy:dry": "node scripts/deploy.mjs --dry-run"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.5.1",

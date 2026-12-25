@@ -5,6 +5,7 @@ import { collection, query, orderBy, getDocs, doc, setDoc } from 'firebase/fires
 import { db } from '../firebase';
 import { UserProfile, Course } from '../types';
 import CourseConfigModal from '../components/CourseConfigModal';
+import { isTeacherRole, isAdminEmail } from "../utils/roles";
 
 export default function CoursesPage({ user }: { user: UserProfile | null }) {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -14,7 +15,7 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
   const [newDesc, setNewDesc] = useState('');
   const [selectedCourseForConfig, setSelectedCourseForConfig] = useState<Course | null>(null);
 
-  const isTeacher = user?.role === 'teacher' || user?.email === 'hocdichchuhan@gmail.com';
+  const isTeacher = isTeacherRole(user?.role) || isAdminEmail(user?.email);
 
   const fetchCourses = async () => {
     try {

@@ -7,6 +7,7 @@ import InstructionMarkdown from "./InstructionMarkdown";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { QuizSection, QuizQuestion, UserProfile } from "../../types";
 import { trackCompleteQuiz } from "../../utils/analytics";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface MultipleChoiceExerciseProps {
   quiz: QuizSection;
@@ -301,10 +302,10 @@ export default function MultipleChoiceExercise({
   return (
     <div className="space-y-4">
       {/* Instruction */}
-      {(quiz.instruction || user?.role === "teacher") && (
+      {(quiz.instruction || isTeacherRole(user?.role)) && (
         <div className="flex items-start justify-between gap-2">
           <InstructionMarkdown instruction={quiz.instruction} />
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={() => {
                 setEditInstructionText(quiz.instruction || "");
@@ -527,7 +528,7 @@ export default function MultipleChoiceExercise({
                   <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base">
                     Câu {qIdx + 1}{question.question ? `: ${question.question}` : ""}
                   </p>
-                  {user?.role === "teacher" && (
+                  {isTeacherRole(user?.role) && (
                     <button
                       onClick={() => openEditQuestion(qIdx, question)}
                       className="text-slate-400 hover:text-purple-600 p-1 hover:bg-purple-50 rounded-lg transition ml-3 flex-shrink-0 cursor-pointer"

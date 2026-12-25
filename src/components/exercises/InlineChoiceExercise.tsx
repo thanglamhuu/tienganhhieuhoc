@@ -7,6 +7,7 @@ import { CongratulationBanner, triggerHighResultConfetti } from "./Congratulatio
 import { UserProfile, QuizSection, InlineChoiceSegment, InlineChoiceOption } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface InlineChoiceExerciseProps {
   quiz: QuizSection;
@@ -410,7 +411,7 @@ export default function InlineChoiceExercise({
         />
 
         <div className="flex items-center gap-3 shrink-0">
-          {user?.role === "teacher" && (
+          {isTeacherRole(user?.role) && (
             <button
               onClick={() => {
                 setEditInstruction(quiz.instruction || "");

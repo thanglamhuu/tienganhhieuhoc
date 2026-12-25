@@ -15,6 +15,7 @@ import {
   OperationType,
 } from "../utils/firestoreErrorHandler";
 import { trackSignUp, trackLogin } from "../utils/analytics";
+import { isAdminEmail } from "../utils/roles";
 
 type AuthMode = "login" | "signup" | "forgot_password";
 
@@ -52,7 +53,7 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
       }
 
       const now = new Date().toISOString();
-      const isDefaultTeacher = user.email === "hocdichchuhan@gmail.com";
+      const isDefaultAdmin = isAdminEmail(user.email);
       const userData: any = {
         uid: user.uid,
         email: user.email,
@@ -61,10 +62,6 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
         lastLoginDate: now,
       };
 
-      if (isDefaultTeacher) {
-        userData.role = "teacher";
-      }
-
       if (phoneNumber) {
         userData.phoneNumber = phoneNumber;
       }
@@ -72,7 +69,12 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
       try {
         if (!userSnap.exists()) {
           userData.firstLoginDate = now;
-          await setDoc(userRef, { ...userData, createdAt: now });
+          // Role tadmin của email quản trị chỉ gán lúc tạo mới; nâng cấp tài khoản cũ do App.tsx xử lý.
+          await setDoc(userRef, {
+            ...userData,
+            ...(isDefaultAdmin ? { role: "tadmin" } : {}),
+            createdAt: now,
+          });
         } else {
           const existingData = userSnap.data();
           if (!existingData.firstLoginDate) {

@@ -7,6 +7,7 @@ import { UserProfile, QuizSection } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import { isCorrectAnswer } from "../../utils/quizHelpers";
+import { isTeacherRole } from "../../utils/roles";
 
 export interface PhrasalVerbTransformationExerciseProps {
   quiz: QuizSection;
@@ -291,7 +292,7 @@ export default function PhrasalVerbTransformationExercise({
           defaultText="Write a phrasal verb in the correct form to replace the words in italics. Add any other words you need."
         />
 
-        {user?.role === "teacher" && (
+        {isTeacherRole(user?.role) && (
           <button
             onClick={() => {
               setRawJson(JSON.stringify(quiz.questions || [], null, 2));

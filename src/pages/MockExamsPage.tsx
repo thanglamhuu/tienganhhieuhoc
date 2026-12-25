@@ -4,6 +4,7 @@ import { collection, query, orderBy, getDocs, addDoc } from 'firebase/firestore'
 import { db } from '../firebase';
 import { UserProfile, MockExam } from '../types';
 import { FileText, Plus, Search, Loader2 } from 'lucide-react';
+import { isTeacherRole } from "../utils/roles";
 
 export default function MockExamsPage({ user }: { user: UserProfile | null }) {
   const [exams, setExams] = useState<MockExam[]>([]);
@@ -42,7 +43,7 @@ export default function MockExamsPage({ user }: { user: UserProfile | null }) {
 
   const handleAddExam = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!newTitle.trim() || user?.role !== 'teacher' || !user?.uid) return;
+    if (!newTitle.trim() || !isTeacherRole(user?.role) || !user?.uid) return;
     try {
       await addDoc(collection(db, 'mockExams'), {
         title: newTitle.trim(),
@@ -77,7 +78,7 @@ export default function MockExamsPage({ user }: { user: UserProfile | null }) {
           <h1 className={`text-3xl font-bold tracking-tight ${!user ? 'text-slate-100' : 'text-slate-800'}`}>Luyện đề</h1>
           <p className={!user ? 'text-slate-400' : 'text-slate-500'}>Danh sách các đề thi để luyện tập</p>
         </div>
-        {user?.role === 'teacher' && (
+        {isTeacherRole(user?.role) && (
           <button 
             onClick={() => setIsAdding(!isAdding)}
             className="flex items-center gap-2 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition"
