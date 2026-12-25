@@ -19,44 +19,54 @@ service cloud.firestore {
       );
     }
 
+    // Chỉ tài khoản admin gốc mới được tự gán/đổi role
+    function isSuperAdmin() {
+      return isAuthenticated() && request.auth.token.email == 'hocdichchuhan@gmail.com';
+    }
+
     // Rules
     match /users/{userId} {
       allow read: if isOwner(userId) || isTeacher();
-      allow write: if isOwner(userId);
+      // Tạo mới: không có role hoặc role = 'student' (trừ admin gốc)
+      allow create: if isOwner(userId) && (
+        !('role' in request.resource.data) ||
+        request.resource.data.role == 'student' ||
+        isSuperAdmin()
+      );
+      // Cập nhật: không được thay đổi field role (trừ admin gốc)
+      allow update: if isOwner(userId) && (
+        !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']) ||
+        isSuperAdmin()
+      );
+      allow delete: if isOwner(userId);
 
       match /pinnedWords/{wordId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
 
       match /wrongQuestions/{questionId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
       
       match /wordReviews/{wordId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
 
       match /activityLogs/{logId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
 
       match /lessonProgress/{progressId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
 
       match /courseProgress/{progressId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
-
+      
+      
       match /goals/{goalId} {
-        allow read: if isOwner(userId) || isTeacher();
-        allow write: if isOwner(userId);
+        allow read, write: if isOwner(userId) || isTeacher();
       }
     }
 
@@ -109,13 +119,14 @@ service cloud.firestore {
         }
       }
     }
-
+    
+    
     match /login_sessions/{sessionId} {
       allow create: if isAuthenticated() && request.resource.data.uid == request.auth.uid && request.resource.data.createdAt == request.time;
       allow read: if isAuthenticated() && (resource.data.uid == request.auth.uid || isTeacher());
       allow update, delete: if false;
     }
-
+    
     match /feedbacks/{feedbackId} {
       allow create: if true;
       allow read, update, delete: if isTeacher();
