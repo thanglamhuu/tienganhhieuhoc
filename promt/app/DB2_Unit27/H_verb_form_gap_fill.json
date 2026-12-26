@@ -1,0 +1,151 @@
+{
+  "title": "H. Form possessives from the nouns given.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Viết dạng sở hữu ('s hoặc s') của danh từ cho sẵn.",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "beforeGap": "",
+      "afterGap": " opinion",
+      "bracketPrompt": "Billy",
+      "acceptedAnswers": [
+        "Billy's",
+        "Billy’s"
+      ],
+      "explanation": "Dịch nghĩa: Ý kiến của Billy.\nGiải thích: Tên riêng số ít → thêm 's: Billy's. (Câu 1 sách in sẵn đáp án mẫu.)"
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "beforeGap": "",
+      "afterGap": " cooking",
+      "bracketPrompt": "my mum",
+      "acceptedAnswers": [
+        "my mum's",
+        "my mum’s"
+      ],
+      "explanation": "Dịch nghĩa: Món ăn mẹ tôi nấu.\nGiải thích: Danh từ số ít chỉ người → thêm 's vào cuối cụm: my mum's."
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "beforeGap": "",
+      "afterGap": " cat",
+      "bracketPrompt": "our next door neighbours",
+      "acceptedAnswers": [
+        "our next door neighbours'",
+        "our next door neighbours’"
+      ],
+      "explanation": "Dịch nghĩa: Con mèo của nhà hàng xóm sát vách chúng tôi.\nGiải thích: neighbours là danh từ số nhiều có quy tắc tận cùng bằng -s → chỉ thêm dấu ': neighbours'."
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "beforeGap": "",
+      "afterGap": " daughter",
+      "bracketPrompt": "George the Fifth",
+      "acceptedAnswers": [
+        "George the Fifth's",
+        "George the Fifth’s"
+      ],
+      "explanation": "Dịch nghĩa: Con gái của vua George Đệ Ngũ.\nGiải thích: Với cụm từ, 's đặt ở cuối cả cụm: George the Fifth's (không phải George's the Fifth)."
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "beforeGap": "",
+      "afterGap": " prejudices",
+      "bracketPrompt": "people",
+      "acceptedAnswers": [
+        "people's",
+        "people’s"
+      ],
+      "explanation": "Dịch nghĩa: Những định kiến của con người.\nGiải thích: people là danh từ số nhiều bất quy tắc, không tận cùng bằng -s → thêm 's: people's."
+    },
+    {
+      "id": "h6",
+      "number": 6,
+      "beforeGap": "",
+      "afterGap": " holiday home",
+      "bracketPrompt": "the Greenes",
+      "acceptedAnswers": [
+        "the Greenes'",
+        "the Greenes’"
+      ],
+      "explanation": "Dịch nghĩa: Ngôi nhà nghỉ dưỡng của nhà Greene.\nGiải thích: Tên riêng số nhiều (gia đình Greene) tận cùng bằng -s → chỉ thêm dấu ': the Greenes'."
+    },
+    {
+      "id": "h7",
+      "number": 7,
+      "beforeGap": "",
+      "afterGap": " magazines",
+      "bracketPrompt": "women",
+      "acceptedAnswers": [
+        "women's",
+        "women’s"
+      ],
+      "explanation": "Dịch nghĩa: Tạp chí phụ nữ.\nGiải thích: women là danh từ số nhiều bất quy tắc → thêm 's: women's."
+    },
+    {
+      "id": "h8",
+      "number": 8,
+      "beforeGap": "",
+      "afterGap": " car",
+      "bracketPrompt": "the boss",
+      "acceptedAnswers": [
+        "the boss's",
+        "the boss’s"
+      ],
+      "explanation": "Dịch nghĩa: Xe của sếp.\nGiải thích: boss là danh từ số ít (dù tận cùng bằng -s) → thêm 's: the boss's."
+    },
+    {
+      "id": "h9",
+      "number": 9,
+      "beforeGap": "",
+      "afterGap": " wedding",
+      "bracketPrompt": "Jack and Jill",
+      "acceptedAnswers": [
+        "Jack and Jill's",
+        "Jack and Jill’s"
+      ],
+      "explanation": "Dịch nghĩa: Đám cưới của Jack và Jill.\nGiải thích: Hai người cùng sở hữu một thứ → 's chỉ đặt ở cuối cả cụm: Jack and Jill's."
+    },
+    {
+      "id": "h10",
+      "number": 10,
+      "beforeGap": "",
+      "afterGap": " marks",
+      "bracketPrompt": "students",
+      "acceptedAnswers": [
+        "students'",
+        "students’"
+      ],
+      "explanation": "Dịch nghĩa: Điểm số của học sinh.\nGiải thích: students là số nhiều có quy tắc tận cùng bằng -s → chỉ thêm dấu ': students'."
+    },
+    {
+      "id": "h11",
+      "number": 11,
+      "beforeGap": "",
+      "afterGap": " shoes",
+      "bracketPrompt": "children",
+      "acceptedAnswers": [
+        "children's",
+        "children’s"
+      ],
+      "explanation": "Dịch nghĩa: Giày trẻ em.\nGiải thích: children là số nhiều bất quy tắc → thêm 's: children's."
+    },
+    {
+      "id": "h12",
+      "number": 12,
+      "beforeGap": "",
+      "afterGap": " promises",
+      "bracketPrompt": "politicians",
+      "acceptedAnswers": [
+        "politicians'",
+        "politicians’"
+      ],
+      "explanation": "Dịch nghĩa: Những lời hứa của các chính trị gia.\nGiải thích: politicians là số nhiều có quy tắc tận cùng bằng -s → chỉ thêm dấu ': politicians'."
+    }
+  ]
+}

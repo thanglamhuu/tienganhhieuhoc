@@ -1,0 +1,95 @@
+{
+  "title": "F. Complete using the correct form of the verb in brackets.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Chia động từ trong ngoặc ở dạng đúng (to do / doing) theo cấu trúc của từ đứng trước.",
+  "questions": [
+    {
+      "id": "f1",
+      "number": 1,
+      "beforeGap": "I was very proud ",
+      "afterGap": " my designs up there on the catwalk.",
+      "bracketPrompt": "see",
+      "acceptedAnswers": [
+        "to see"
+      ],
+      "explanation": "Dịch nghĩa: Tôi rất tự hào khi thấy các thiết kế của mình trên sàn diễn.\nGiải thích: Cấu trúc 'proud to do' = tự hào khi làm gì. Phân biệt 'proud of sth/doing'. Sau 'proud' không có 'of' nên dùng 'to see'."
+    },
+    {
+      "id": "f2",
+      "number": 2,
+      "beforeGap": "My teacher advised me ",
+      "afterGap": " fashion at university, despite my parents' objections.",
+      "bracketPrompt": "study",
+      "acceptedAnswers": [
+        "to study"
+      ],
+      "explanation": "Dịch nghĩa: Thầy giáo khuyên tôi học thời trang ở đại học, bất chấp sự phản đối của bố mẹ tôi.\nGiải thích: Cấu trúc 'advise sb to do' = khuyên ai làm gì."
+    },
+    {
+      "id": "f3",
+      "number": 3,
+      "beforeGap": "To be a model, you have to be prepared ",
+      "afterGap": " very long hours.",
+      "bracketPrompt": "work",
+      "acceptedAnswers": [
+        "to work"
+      ],
+      "explanation": "Dịch nghĩa: Để làm người mẫu, bạn phải sẵn sàng làm việc nhiều giờ liền.\nGiải thích: Cấu trúc 'prepare to do' / 'be prepared to do' = sẵn sàng làm gì."
+    },
+    {
+      "id": "f4",
+      "number": 4,
+      "beforeGap": "Mario knew that there was still plenty ",
+      "afterGap": " before his first fashion show.",
+      "bracketPrompt": "do",
+      "acceptedAnswers": [
+        "to do"
+      ],
+      "explanation": "Dịch nghĩa: Mario biết rằng vẫn còn nhiều việc phải làm trước buổi trình diễn thời trang đầu tiên của anh.\nGiải thích: Cấu trúc 'plenty to do' = có nhiều việc phải làm."
+    },
+    {
+      "id": "f5",
+      "number": 5,
+      "beforeGap": "I managed to chat to Charlie and she advised me against ",
+      "afterGap": " a model.",
+      "bracketPrompt": "become",
+      "acceptedAnswers": [
+        "becoming"
+      ],
+      "explanation": "Dịch nghĩa: Tôi đã nói chuyện được với Charlie và cô ấy khuyên tôi đừng trở thành người mẫu.\nGiải thích: Cấu trúc 'advise sb against doing' = khuyên ai không nên làm gì. Sau giới từ 'against' dùng V-ing: becoming."
+    },
+    {
+      "id": "f6",
+      "number": 6,
+      "beforeGap": "Westwood's designs didn't seem ",
+      "afterGap": " as interesting as the ones she produced last year.",
+      "bracketPrompt": "be",
+      "acceptedAnswers": [
+        "to be"
+      ],
+      "explanation": "Dịch nghĩa: Các thiết kế của Westwood dường như không thú vị bằng những thiết kế bà làm năm ngoái.\nGiải thích: Cấu trúc 'seem to be' = có vẻ là, dường như."
+    },
+    {
+      "id": "f7",
+      "number": 7,
+      "beforeGap": "When I first started as a fashion photographer, I was anxious ",
+      "afterGap": " everyone.",
+      "bracketPrompt": "please",
+      "acceptedAnswers": [
+        "to please"
+      ],
+      "explanation": "Dịch nghĩa: Khi tôi mới bắt đầu làm nhiếp ảnh gia thời trang, tôi rất nóng lòng muốn làm hài lòng mọi người.\nGiải thích: Cấu trúc 'anxious to do' = nóng lòng, rất muốn làm gì (khác 'anxious about sth' = lo lắng về)."
+    },
+    {
+      "id": "f8",
+      "number": 8,
+      "beforeGap": "My teacher advised me ",
+      "afterGap": " about becoming a fashion model and concentrate on my studies instead.",
+      "bracketPrompt": "forget",
+      "acceptedAnswers": [
+        "to forget"
+      ],
+      "explanation": "Dịch nghĩa: Thầy giáo khuyên tôi quên chuyện trở thành người mẫu thời trang đi mà tập trung vào việc học.\nGiải thích: Cấu trúc 'advise sb to do' = khuyên ai làm gì: advised me to forget ... and (to) concentrate."
+    }
+  ]
+}

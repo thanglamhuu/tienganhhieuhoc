@@ -1,0 +1,140 @@
+{
+  "title": "F. Complete using although, despite, however or while.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền although, despite, however hoặc while vào chỗ trống (có thể dùng lại từ).",
+  "wordBank": [
+    "although",
+    "despite",
+    "however",
+    "while"
+  ],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "f1",
+      "sentence": "[gap] the storm, over ten thousand people took part in the marathon.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "despite",
+            "Despite"
+          ],
+          "explanation": "Dịch nghĩa: Mặc dù có bão, hơn mười nghìn người vẫn tham gia cuộc chạy marathon.\nGiải thích: Sau chỗ trống là cụm danh từ (the storm) → dùng despite + N; although cần một mệnh đề."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "sentence": "[gap] I wrote myself a note to remind me, I still forgot to call George tonight.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "Although",
+            "although"
+          ],
+          "explanation": "Dịch nghĩa: Mặc dù đã tự viết giấy nhắc mình, tối nay tôi vẫn quên gọi cho George.\nGiải thích: Sau chỗ trống là mệnh đề (I wrote ...) và hai vế tương phản → Although + S + V."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "sentence": "Most Egyptologists believe that the Sphinx is about 4000 years old. Some geologists, [gap], argue that it must be at least 14,000 years old.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "however",
+            "However"
+          ],
+          "explanation": "Dịch nghĩa: Hầu hết các nhà Ai Cập học tin rằng tượng Nhân sư khoảng 4000 năm tuổi. Tuy nhiên, một số nhà địa chất lại cho rằng nó phải ít nhất 14.000 năm tuổi.\nGiải thích: Từ nối đứng giữa câu, ngăn bằng dấu phẩy, nối ý tương phản với câu trước → however."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "sentence": "[gap] having taken two aspirin, I had such a bad headache that I had to go home.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "Despite",
+            "despite"
+          ],
+          "explanation": "Dịch nghĩa: Mặc dù đã uống hai viên aspirin, tôi vẫn đau đầu đến mức phải về nhà.\nGiải thích: Sau chỗ trống là V-ing dạng hoàn thành (having taken) → Despite + V-ing."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "sentence": "I've never seen a UFO. [gap], that doesn't mean that I don't believe in them.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "However",
+            "however"
+          ],
+          "explanation": "Dịch nghĩa: Tôi chưa bao giờ nhìn thấy UFO. Tuy nhiên, điều đó không có nghĩa là tôi không tin chúng tồn tại.\nGiải thích: Đầu câu mới, theo sau là dấu phẩy, nối ý tương phản với câu trước → However."
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "sentence": "There are still two million people unemployed [gap] the fact that we're in the middle of an economic boom.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "despite",
+            "Despite"
+          ],
+          "explanation": "Dịch nghĩa: Vẫn còn hai triệu người thất nghiệp mặc dù chúng ta đang ở giữa thời kỳ bùng nổ kinh tế.\nGiải thích: Cấu trúc despite + the fact that + mệnh đề."
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "sentence": "[gap] no European country carries out capital punishment, it is widely used throughout the United States.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "Although",
+            "although"
+          ],
+          "explanation": "Dịch nghĩa: Mặc dù không có nước châu Âu nào áp dụng án tử hình, nó vẫn được sử dụng rộng rãi khắp nước Mỹ.\nGiải thích: Sau chỗ trống là mệnh đề, hai vế tương phản → Although + S + V. (Sách cho đáp án Although.)"
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "sentence": "Technology has benefited humankind enormously. There are drawbacks with our reliance on technology, [gap].",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "however",
+            "However"
+          ],
+          "explanation": "Dịch nghĩa: Công nghệ đã mang lại lợi ích to lớn cho nhân loại. Tuy vậy, việc chúng ta phụ thuộc vào công nghệ cũng có những hạn chế.\nGiải thích: However có thể đứng cuối câu, sau dấu phẩy, để nối ý tương phản với câu trước."
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "sentence": "I couldn't find my keys [gap] searching for them everywhere.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "despite",
+            "Despite"
+          ],
+          "explanation": "Dịch nghĩa: Tôi không tìm thấy chìa khóa mặc dù đã tìm khắp mọi nơi.\nGiải thích: Sau chỗ trống là V-ing (searching) → despite + V-ing; chủ ngữ 'I' cũng là người thực hiện hành động searching."
+        }
+      ]
+    }
+  ]
+}

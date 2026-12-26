@@ -1,0 +1,76 @@
+{
+  "id": "section_h",
+  "sectionLabel": "H",
+  "type": "word_formation_capitals",
+  "instruction": "Use the word given in capitals to form a word that fits the gap.",
+  "title": "Word Formation",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "textBeforeGap": "It’s not always easy being a",
+      "textAfterGap": ". You spend half your time making",
+      "textAfterGap2": " for your holiday.",
+      "gaps": [
+        {
+          "gapId": "h1_g1",
+          "answer": "tourist",
+          "baseWord": "TOUR",
+          "explanation": "being a + danh từ chỉ người ở số ít (tourist)."
+        },
+        {
+          "gapId": "h1_g2",
+          "answer": "arrangements",
+          "baseWord": "ARRANGE",
+          "explanation": "make arrangements for (sắp xếp cho cái gì) - danh từ số nhiều."
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "textBeforeGap": "and the other half worrying about sticking to the",
+      "textAfterGap": ". I think it’s relaxing sometimes.",
+      "gaps": [
+        {
+          "gapId": "h2_g1",
+          "answer": "timetable",
+          "baseWord": "TIME",
+          "explanation": "sticking to the timetable (tuân thủ thời gian biểu) - danh từ ghép."
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "textBeforeGap": "There are no",
+      "textAfterGap": " problems, you don't need someone to be the",
+      "textAfterGap2": " and you know that the local",
+      "gaps": [
+        {
+          "gapId": "h3_g1",
+          "answer": "cultural",
+          "baseWord": "CULTURE"
+        },
+        {
+          "gapId": "h3_g2",
+          "answer": "photographer",
+          "baseWord": "PHOTOGRAPH"
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "textBeforeGap": "inhabitants",
+      "textAfterGap": " are always friendly!",
+      "gaps": [
+        {
+          "gapId": "h4_g1",
+          "answer": "inhabitants",
+          "baseWord": "INHABIT"
+        }
+      ]
+    }
+  ]
+}

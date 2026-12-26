@@ -1,0 +1,125 @@
+{
+  "title": "C. If a word or phrase in bold is correct, put a tick (✓). If it is incorrect, rewrite it correctly.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Nếu cụm từ in đậm đúng, ghi ✓; nếu sai, viết lại cho đúng.",
+  "questions": [
+    {
+      "id": "c1",
+      "number": 1,
+      "beforeGap": "Hardly ",
+      "afterGap": " the door when the dog ran out into the street.",
+      "bracketPrompt": "Tom had opened",
+      "acceptedAnswers": [
+        "had Tom opened"
+      ],
+      "explanation": "Dịch nghĩa: Tom vừa mở cửa thì con chó chạy vụt ra đường.\nGiải thích: Sau Hardly phải đảo ngữ: Hardly + had + S + V3 ... when. Câu gốc chưa đảo (Tom had opened) nên sửa thành had Tom opened."
+    },
+    {
+      "id": "c2",
+      "number": 2,
+      "beforeGap": "Only when ",
+      "afterGap": " the book did I realise why it was so special.",
+      "bracketPrompt": "I read",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "I read"
+      ],
+      "explanation": "Câu đúng (✓).\nDịch nghĩa: Chỉ khi đọc cuốn sách tôi mới nhận ra vì sao nó lại đặc biệt đến vậy.\nGiải thích: Với Only when, mệnh đề ngay sau Only when giữ trật tự thường (I read); đảo ngữ nằm ở mệnh đề chính (did I realise)."
+    },
+    {
+      "id": "c3",
+      "number": 3,
+      "beforeGap": "Not only ",
+      "afterGap": " the exam, but you also got an A!",
+      "bracketPrompt": "you passed",
+      "acceptedAnswers": [
+        "did you pass",
+        "have you passed"
+      ],
+      "explanation": "Dịch nghĩa: Bạn không những thi đỗ mà còn đạt điểm A nữa!\nGiải thích: Sau Not only đứng đầu câu phải đảo ngữ: Not only + did/have + S + V. Có thể dùng quá khứ đơn (did you pass) hoặc hiện tại hoàn thành (have you passed)."
+    },
+    {
+      "id": "c4",
+      "number": 4,
+      "beforeGap": "Not until ",
+      "afterGap": " Greg next week will I know whether he got the job.",
+      "bracketPrompt": "do I see",
+      "acceptedAnswers": [
+        "I see"
+      ],
+      "explanation": "Dịch nghĩa: Mãi đến khi gặp Greg vào tuần sau tôi mới biết liệu anh ấy có được nhận việc không.\nGiải thích: Với Not until, mệnh đề ngay sau Not until KHÔNG đảo ngữ (I see Greg); chỉ đảo ở mệnh đề chính (will I know). Mệnh đề thời gian chỉ tương lai dùng hiện tại đơn."
+    },
+    {
+      "id": "c5",
+      "number": 5,
+      "beforeGap": "No sooner ",
+      "afterGap": " our seats than the film began.",
+      "bracketPrompt": "had we found",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "had we found"
+      ],
+      "explanation": "Câu đúng (✓).\nDịch nghĩa: Chúng tôi vừa tìm được chỗ ngồi thì bộ phim bắt đầu.\nGiải thích: No sooner + had + S + V3 ... than + quá khứ đơn: đã đảo ngữ đúng."
+    },
+    {
+      "id": "c6",
+      "number": 6,
+      "beforeGap": "At no point while the race is taking place ",
+      "afterGap": " onto the track.",
+      "bracketPrompt": "members of the public are not allowed",
+      "acceptedAnswers": [
+        "are members of the public allowed"
+      ],
+      "explanation": "Dịch nghĩa: Trong suốt thời gian cuộc đua diễn ra, công chúng tuyệt đối không được phép vào đường đua.\nGiải thích: At no point đã mang nghĩa phủ định nên không dùng thêm 'not', đồng thời phải đảo ngữ: At no point + are + S + allowed."
+    },
+    {
+      "id": "c7",
+      "number": 7,
+      "beforeGap": "Under no circumstances ",
+      "afterGap": " without supervision.",
+      "bracketPrompt": "do the equipment to be used",
+      "acceptedAnswers": [
+        "is the equipment to be used"
+      ],
+      "explanation": "Dịch nghĩa: Trong bất kỳ hoàn cảnh nào thiết bị cũng không được sử dụng khi không có người giám sát.\nGiải thích: Cấu trúc gốc: The equipment is to be used (be to + bị động: phải/được dùng). Đảo ngữ với động từ be: Under no circumstances is the equipment to be used. Không dùng trợ động từ do; equipment là danh từ không đếm được nên dùng is."
+    },
+    {
+      "id": "c8",
+      "number": 8,
+      "beforeGap": "Little ",
+      "afterGap": " that one day my best friend would become prime minister.",
+      "bracketPrompt": "I thought",
+      "acceptedAnswers": [
+        "did I think"
+      ],
+      "explanation": "Dịch nghĩa: Tôi hoàn toàn không nghĩ rằng một ngày nào đó bạn thân của mình sẽ trở thành thủ tướng.\nGiải thích: Little + did + S + V nguyên mẫu (với động từ chỉ suy nghĩ) = hoàn toàn không nghĩ/biết. Sửa I thought thành did I think."
+    },
+    {
+      "id": "c9",
+      "number": 9,
+      "beforeGap": "Never ",
+      "afterGap": " so pleased to see someone else succeed.",
+      "bracketPrompt": "did I be",
+      "acceptedAnswers": [
+        "was I",
+        "have I been"
+      ],
+      "explanation": "Dịch nghĩa: Chưa bao giờ tôi vui đến thế khi thấy người khác thành công.\nGiải thích: Động từ be không mượn trợ động từ did. Đảo ngữ trực tiếp: Never was I (quá khứ đơn) hoặc Never have I been (hiện tại hoàn thành)."
+    },
+    {
+      "id": "c10",
+      "number": 10,
+      "beforeGap": "Hardly ",
+      "afterGap": " the baby to bed when she started crying.",
+      "bracketPrompt": "I had put",
+      "acceptedAnswers": [
+        "had I put"
+      ],
+      "explanation": "Dịch nghĩa: Tôi vừa đặt em bé lên giường thì bé bắt đầu khóc.\nGiải thích: Hardly + had + S + V3 ... when: phải đảo had lên trước chủ ngữ → had I put."
+    }
+  ]
+}

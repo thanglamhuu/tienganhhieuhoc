@@ -1,0 +1,562 @@
+{
+  "id": "section_e",
+  "sectionLabel": "E",
+  "type": "extra_word_find",
+  "title": "E. Circle the extra word in each sentence.",
+  "instruction": "Tìm và bấm vào từ thừa trong mỗi câu.",
+  "questions": [
+    {
+      "id": "e1",
+      "number": 1,
+      "tokens": [
+        {
+          "id": "e1_t1",
+          "text": "What"
+        },
+        {
+          "id": "e1_t2",
+          "text": "time"
+        },
+        {
+          "id": "e1_t3",
+          "text": "did"
+        },
+        {
+          "id": "e1_t4",
+          "text": "you"
+        },
+        {
+          "id": "e1_t5",
+          "text": "get"
+        },
+        {
+          "id": "e1_t6",
+          "text": "to",
+          "isExtra": true
+        },
+        {
+          "id": "e1_t7",
+          "text": "home"
+        },
+        {
+          "id": "e1_t8",
+          "text": "last"
+        },
+        {
+          "id": "e1_t9",
+          "text": "night?"
+        }
+      ],
+      "answer": "to",
+      "explanation": "Dịch nghĩa: Tối qua mấy giờ bạn về đến nhà?\nGiải thích: 'get home' = về đến nhà; 'home' dùng như trạng từ nên không có giới từ 'to' đứng trước (tương tự go home, leave home)."
+    },
+    {
+      "id": "e2",
+      "number": 2,
+      "tokens": [
+        {
+          "id": "e2_t1",
+          "text": "You"
+        },
+        {
+          "id": "e2_t2",
+          "text": "shouldn't"
+        },
+        {
+          "id": "e2_t3",
+          "text": "make"
+        },
+        {
+          "id": "e2_t4",
+          "text": "the",
+          "isExtra": true
+        },
+        {
+          "id": "e2_t5",
+          "text": "fun"
+        },
+        {
+          "id": "e2_t6",
+          "text": "of"
+        },
+        {
+          "id": "e2_t7",
+          "text": "Tim"
+        },
+        {
+          "id": "e2_t8",
+          "text": "just"
+        },
+        {
+          "id": "e2_t9",
+          "text": "because"
+        },
+        {
+          "id": "e2_t10",
+          "text": "he's"
+        },
+        {
+          "id": "e2_t11",
+          "text": "smaller"
+        },
+        {
+          "id": "e2_t12",
+          "text": "than"
+        },
+        {
+          "id": "e2_t13",
+          "text": "you."
+        }
+      ],
+      "answer": "the",
+      "explanation": "Dịch nghĩa: Bạn không nên chế giễu Tim chỉ vì cậu ấy nhỏ con hơn bạn.\nGiải thích: Cụm cố định 'make fun of sb' = chế giễu ai, không có mạo từ 'the'."
+    },
+    {
+      "id": "e3",
+      "number": 3,
+      "tokens": [
+        {
+          "id": "e3_t1",
+          "text": "A"
+        },
+        {
+          "id": "e3_t2",
+          "text": "number"
+        },
+        {
+          "id": "e3_t3",
+          "text": "of"
+        },
+        {
+          "id": "e3_t4",
+          "text": "contemporary"
+        },
+        {
+          "id": "e3_t5",
+          "text": "art"
+        },
+        {
+          "id": "e3_t6",
+          "text": "installations"
+        },
+        {
+          "id": "e3_t7",
+          "text": "are"
+        },
+        {
+          "id": "e3_t8",
+          "text": "on"
+        },
+        {
+          "id": "e3_t9",
+          "text": "the",
+          "isExtra": true
+        },
+        {
+          "id": "e3_t10",
+          "text": "show"
+        },
+        {
+          "id": "e3_t11",
+          "text": "at"
+        },
+        {
+          "id": "e3_t12",
+          "text": "the"
+        },
+        {
+          "id": "e3_t13",
+          "text": "moment"
+        },
+        {
+          "id": "e3_t14",
+          "text": "at"
+        },
+        {
+          "id": "e3_t15",
+          "text": "the"
+        },
+        {
+          "id": "e3_t16",
+          "text": "Zwyborg"
+        },
+        {
+          "id": "e3_t17",
+          "text": "Gallery."
+        }
+      ],
+      "answer": "the",
+      "explanation": "Dịch nghĩa: Hiện có một số tác phẩm sắp đặt nghệ thuật đương đại đang được trưng bày tại phòng tranh Zwyborg.\nGiải thích: 'on show' = đang được trưng bày, không có mạo từ 'the'."
+    },
+    {
+      "id": "e4",
+      "number": 4,
+      "tokens": [
+        {
+          "id": "e4_t1",
+          "text": "Didn't"
+        },
+        {
+          "id": "e4_t2",
+          "text": "you"
+        },
+        {
+          "id": "e4_t3",
+          "text": "find"
+        },
+        {
+          "id": "e4_t4",
+          "text": "out",
+          "isExtra": true
+        },
+        {
+          "id": "e4_t5",
+          "text": "that"
+        },
+        {
+          "id": "e4_t6",
+          "text": "joke"
+        },
+        {
+          "id": "e4_t7",
+          "text": "funny?"
+        }
+      ],
+      "answer": "out",
+      "explanation": "Dịch nghĩa: Bạn không thấy câu chuyện đùa đó buồn cười à?\nGiải thích: Cấu trúc 'find sth funny' = thấy cái gì buồn cười. 'find out' nghĩa là phát hiện ra, không hợp ở đây, nên 'out' là từ thừa."
+    },
+    {
+      "id": "e5",
+      "number": 5,
+      "tokens": [
+        {
+          "id": "e5_t1",
+          "text": "I"
+        },
+        {
+          "id": "e5_t2",
+          "text": "guess"
+        },
+        {
+          "id": "e5_t3",
+          "text": "we'll"
+        },
+        {
+          "id": "e5_t4",
+          "text": "have"
+        },
+        {
+          "id": "e5_t5",
+          "text": "to"
+        },
+        {
+          "id": "e5_t6",
+          "text": "join"
+        },
+        {
+          "id": "e5_t7",
+          "text": "up",
+          "isExtra": true
+        },
+        {
+          "id": "e5_t8",
+          "text": "the"
+        },
+        {
+          "id": "e5_t9",
+          "text": "queue."
+        }
+      ],
+      "answer": "up",
+      "explanation": "Dịch nghĩa: Tôi đoán là chúng ta sẽ phải xếp vào hàng thôi.\nGiải thích: Collocation 'join a/the queue' = nhập vào hàng. 'join up' (nhập ngũ) không dùng ở đây; còn 'queue up' mới đi với 'up'."
+    },
+    {
+      "id": "e6",
+      "number": 6,
+      "tokens": [
+        {
+          "id": "e6_t1",
+          "text": "Everyone"
+        },
+        {
+          "id": "e6_t2",
+          "text": "sat"
+        },
+        {
+          "id": "e6_t3",
+          "text": "there"
+        },
+        {
+          "id": "e6_t4",
+          "text": "in"
+        },
+        {
+          "id": "e6_t5",
+          "text": "the",
+          "isExtra": true
+        },
+        {
+          "id": "e6_t6",
+          "text": "silence"
+        },
+        {
+          "id": "e6_t7",
+          "text": "as"
+        },
+        {
+          "id": "e6_t8",
+          "text": "the"
+        },
+        {
+          "id": "e6_t9",
+          "text": "comedian"
+        },
+        {
+          "id": "e6_t10",
+          "text": "stumbled"
+        },
+        {
+          "id": "e6_t11",
+          "text": "through"
+        },
+        {
+          "id": "e6_t12",
+          "text": "his"
+        },
+        {
+          "id": "e6_t13",
+          "text": "routine."
+        }
+      ],
+      "answer": "the",
+      "explanation": "Dịch nghĩa: Mọi người ngồi im lặng trong khi diễn viên hài vấp váp suốt tiết mục của mình.\nGiải thích: Cụm cố định 'in silence' = trong im lặng, không có mạo từ 'the'."
+    },
+    {
+      "id": "e7",
+      "number": 7,
+      "tokens": [
+        {
+          "id": "e7_t1",
+          "text": "It's"
+        },
+        {
+          "id": "e7_t2",
+          "text": "not"
+        },
+        {
+          "id": "e7_t3",
+          "text": "often"
+        },
+        {
+          "id": "e7_t4",
+          "text": "I"
+        },
+        {
+          "id": "e7_t5",
+          "text": "laugh"
+        },
+        {
+          "id": "e7_t6",
+          "text": "out"
+        },
+        {
+          "id": "e7_t7",
+          "text": "loud"
+        },
+        {
+          "id": "e7_t8",
+          "text": "during"
+        },
+        {
+          "id": "e7_t9",
+          "text": "a"
+        },
+        {
+          "id": "e7_t10",
+          "text": "movie,"
+        },
+        {
+          "id": "e7_t11",
+          "text": "but"
+        },
+        {
+          "id": "e7_t12",
+          "text": "There's"
+        },
+        {
+          "id": "e7_t13",
+          "text": "Something"
+        },
+        {
+          "id": "e7_t14",
+          "text": "About"
+        },
+        {
+          "id": "e7_t15",
+          "text": "Mary"
+        },
+        {
+          "id": "e7_t16",
+          "text": "had"
+        },
+        {
+          "id": "e7_t17",
+          "text": "me"
+        },
+        {
+          "id": "e7_t18",
+          "text": "roaring"
+        },
+        {
+          "id": "e7_t19",
+          "text": "out",
+          "isExtra": true
+        },
+        {
+          "id": "e7_t20",
+          "text": "with"
+        },
+        {
+          "id": "e7_t21",
+          "text": "laughter"
+        },
+        {
+          "id": "e7_t22",
+          "text": "the"
+        },
+        {
+          "id": "e7_t23",
+          "text": "whole"
+        },
+        {
+          "id": "e7_t24",
+          "text": "time."
+        }
+      ],
+      "answer": "out",
+      "explanation": "Dịch nghĩa: Hiếm khi tôi cười thành tiếng khi xem phim, nhưng phim There's Something About Mary khiến tôi cười phá lên suốt cả buổi.\nGiải thích: 'roar with laughter' = cười phá lên, cười ầm ĩ – không có 'out'. (Chữ 'out' trong 'laugh out loud' ở đầu câu là đúng.)"
+    },
+    {
+      "id": "e8",
+      "number": 8,
+      "tokens": [
+        {
+          "id": "e8_t1",
+          "text": "I'm"
+        },
+        {
+          "id": "e8_t2",
+          "text": "never"
+        },
+        {
+          "id": "e8_t3",
+          "text": "going"
+        },
+        {
+          "id": "e8_t4",
+          "text": "to"
+        },
+        {
+          "id": "e8_t5",
+          "text": "be",
+          "isExtra": true
+        },
+        {
+          "id": "e8_t6",
+          "text": "part"
+        },
+        {
+          "id": "e8_t7",
+          "text": "with"
+        },
+        {
+          "id": "e8_t8",
+          "text": "this"
+        },
+        {
+          "id": "e8_t9",
+          "text": "first"
+        },
+        {
+          "id": "e8_t10",
+          "text": "edition"
+        },
+        {
+          "id": "e8_t11",
+          "text": "of"
+        },
+        {
+          "id": "e8_t12",
+          "text": "Dickens's"
+        },
+        {
+          "id": "e8_t13",
+          "text": "Great"
+        },
+        {
+          "id": "e8_t14",
+          "text": "Expectations."
+        }
+      ],
+      "answer": "be",
+      "explanation": "Dịch nghĩa: Tôi sẽ không bao giờ chia tay cuốn Great Expectations bản in đầu tiên của Dickens này.\nGiải thích: 'part with sth' = rời bỏ, chịu bán/cho đi thứ mình quý. Ở đây 'part' là động từ nên không có 'be' (khác với 'be a part of sth')."
+    },
+    {
+      "id": "e9",
+      "number": 9,
+      "tokens": [
+        {
+          "id": "e9_t1",
+          "text": "I"
+        },
+        {
+          "id": "e9_t2",
+          "text": "have"
+        },
+        {
+          "id": "e9_t3",
+          "text": "the"
+        },
+        {
+          "id": "e9_t4",
+          "text": "impression"
+        },
+        {
+          "id": "e9_t5",
+          "text": "of",
+          "isExtra": true
+        },
+        {
+          "id": "e9_t6",
+          "text": "Sasha's"
+        },
+        {
+          "id": "e9_t7",
+          "text": "thinking"
+        },
+        {
+          "id": "e9_t8",
+          "text": "about"
+        },
+        {
+          "id": "e9_t9",
+          "text": "giving"
+        },
+        {
+          "id": "e9_t10",
+          "text": "up"
+        },
+        {
+          "id": "e9_t11",
+          "text": "ballet"
+        },
+        {
+          "id": "e9_t12",
+          "text": "classes."
+        }
+      ],
+      "answer": "of",
+      "explanation": "Dịch nghĩa: Tôi có cảm giác là Sasha đang tính bỏ học múa ba lê.\nGiải thích: 'have the impression (that) + mệnh đề' = có cảm giác rằng... Sau đó là mệnh đề 'Sasha's (= Sasha is) thinking...', nên 'of' là thừa."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "section_a",
+  "sectionLabel": "A",
+  "type": "one_word_gap_fill",
+  "title": "A. Write one word in each gap.",
+  "instruction": "Điền MỘT từ vào mỗi chỗ trống để hoàn thành bức thư.",
+  "paragraphSegments": [
+    {
+      "type": "text",
+      "value": "Dear Sir,\nI would like to (1) "
+    },
+    {
+      "type": "gap",
+      "id": "a1",
+      "answer": "make",
+      "acceptedAnswers": [
+        "make"
+      ],
+      "explanation": "Dịch nghĩa: Tôi muốn khiếu nại về một bài báo đăng trên tờ báo của ông tuần trước.\nGiải thích: Collocation: 'make a complaint (about sth)' (khiếu nại, phàn nàn về điều gì). Không nói 'do a complaint'."
+    },
+    {
+      "type": "text",
+      "value": " a complaint about an article that appeared in your newspaper last week. In the article, entitled 'Why they are (2) "
+    },
+    {
+      "type": "gap",
+      "id": "a2",
+      "answer": "out",
+      "acceptedAnswers": [
+        "out"
+      ],
+      "explanation": "Dịch nghĩa: Trong bài báo có tựa đề 'Vì sao họ thất nghiệp'...\nGiải thích: Cụm cố định: 'be out of work' (thất nghiệp, không có việc làm), đồng nghĩa với 'be unemployed'."
+    },
+    {
+      "type": "text",
+      "value": " of work', the writer suggested that the unemployed were responsible (3) "
+    },
+    {
+      "type": "gap",
+      "id": "a3",
+      "answer": "for",
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": "Dịch nghĩa: ...người viết cho rằng những người thất nghiệp phải chịu trách nhiệm về chính hoàn cảnh của họ.\nGiải thích: Word pattern: 'be responsible for sth' (chịu trách nhiệm về điều gì). Giới từ đi kèm 'responsible' là 'for'."
+    },
+    {
+      "type": "text",
+      "value": " their own situation. If the writer had (4) "
+    },
+    {
+      "type": "gap",
+      "id": "a4",
+      "answer": "done",
+      "acceptedAnswers": [
+        "done"
+      ],
+      "explanation": "Dịch nghĩa: Nếu người viết đã làm đúng công việc của mình...\nGiải thích: Collocation: 'do one's job' (làm công việc của mình). Câu điều kiện loại 3 'If + had + V3' nên dùng phân từ II 'done'."
+    },
+    {
+      "type": "text",
+      "value": " their job properly and (5) "
+    },
+    {
+      "type": "gap",
+      "id": "a5",
+      "answer": "made",
+      "acceptedAnswers": [
+        "made"
+      ],
+      "explanation": "Dịch nghĩa: ...và đã chịu khó bỏ chút công sức nói chuyện với những người thất nghiệp ở địa phương, thì họ có thể đã nhận ra rằng thực tế không phải như vậy.\nGiải thích: Collocation: 'make an effort (to do sth)' (cố gắng, bỏ công sức làm gì). Song song với 'had done' sau 'had' nên dùng V3 'made'."
+    },
+    {
+      "type": "text",
+      "value": " a little effort to speak to local unemployed people, they might have realised that this is not the case.\nLet me begin (6) "
+    },
+    {
+      "type": "gap",
+      "id": "a6",
+      "answer": "by",
+      "acceptedAnswers": [
+        "by"
+      ],
+      "explanation": "Dịch nghĩa: Cho phép tôi bắt đầu bằng việc nói rằng hầu hết người thất nghiệp đều muốn đi làm.\nGiải thích: Cấu trúc: 'begin by doing sth' (bắt đầu bằng việc làm gì). Sau giới từ 'by' động từ ở dạng V-ing ('saying')."
+    },
+    {
+      "type": "text",
+      "value": " saying that most unemployed people want to work. They apply (7) "
+    },
+    {
+      "type": "gap",
+      "id": "a7",
+      "answer": "for",
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": "Dịch nghĩa: Họ nộp đơn xin việc...\nGiải thích: Word pattern: 'apply for a job' (nộp đơn xin việc). Phân biệt 'apply to + công ty/người' và 'apply for + vị trí/công việc'."
+    },
+    {
+      "type": "text",
+      "value": " jobs and (8) "
+    },
+    {
+      "type": "gap",
+      "id": "a8",
+      "answer": "put",
+      "acceptedAnswers": [
+        "put"
+      ],
+      "explanation": "Dịch nghĩa: ...và bỏ ra rất nhiều công sức để thay đổi hoàn cảnh của mình.\nGiải thích: Collocation: 'put effort into (doing) sth' (dồn công sức vào việc gì). Chủ ngữ 'They' ở hiện tại đơn nên dùng 'put'."
+    },
+    {
+      "type": "text",
+      "value": " a great deal of effort into changing their situation.\nThe truth is that local businesses are simply not taking (9) "
+    },
+    {
+      "type": "gap",
+      "id": "a9",
+      "answer": "on",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanation": "Dịch nghĩa: Sự thật là các doanh nghiệp địa phương đơn giản là không tuyển thêm nhân viên mới.\nGiải thích: Phrasal verb: 'take on (staff)' (tuyển dụng, thuê thêm nhân viên). Không nhầm với 'take over' (tiếp quản) hay 'take up' (bắt đầu một sở thích)."
+    },
+    {
+      "type": "text",
+      "value": " new staff. The government is to blame for the way in which economic growth has (10) "
+    },
+    {
+      "type": "gap",
+      "id": "a10",
+      "answer": "slowed",
+      "acceptedAnswers": [
+        "slowed"
+      ],
+      "explanation": "Dịch nghĩa: Chính phủ phải chịu trách nhiệm về việc tăng trưởng kinh tế chậm lại, khiến cuộc sống trở nên khó khăn cho nhiều doanh nghiệp.\nGiải thích: Phrasal verb: 'slow down' (chậm lại). Thì hiện tại hoàn thành 'has + V3' nên dùng 'slowed'."
+    },
+    {
+      "type": "text",
+      "value": " down, making life difficult for many businesses.\nI look forward to reading a more balanced article in the future.\nYours faithfully,\nRebecca Winterson"
+    }
+  ]
+}

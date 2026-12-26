@@ -1,0 +1,136 @@
+{
+  "id": "section_e",
+  "sectionLabel": "E",
+  "type": "key_word_transformation",
+  "title": "E. Complete the sentences so that the meaning remains the same.",
+  "instruction": "Viết lại câu bắt đầu bằng từ cho sẵn sao cho nghĩa không đổi (dùng đảo ngữ).",
+  "questions": [
+    {
+      "id": "e1",
+      "number": 1,
+      "firstSentence": "Photographs are not permitted under any circumstances.",
+      "keyword": "",
+      "secondSentenceTemplate": "Under ______",
+      "answer": "no circumstances are photographs permitted.",
+      "acceptedAnswers": [
+        "no circumstances are photographs permitted"
+      ],
+      "explanation": "Dịch nghĩa: Trong bất kỳ hoàn cảnh nào cũng không được phép chụp ảnh.\nGiải thích: not ... under any circumstances = Under no circumstances + đảo ngữ. Câu bị động are permitted → are photographs permitted."
+    },
+    {
+      "id": "e2",
+      "number": 2,
+      "firstSentence": "We've never faced such a serious problem as this.",
+      "keyword": "",
+      "secondSentenceTemplate": "Never ______",
+      "answer": "before have we faced such a serious problem as this.",
+      "acceptedAnswers": [
+        "before have we faced such a serious problem as this",
+        "have we faced such a serious problem as this"
+      ],
+      "explanation": "Dịch nghĩa: Trước đây chúng tôi chưa bao giờ đối mặt với vấn đề nghiêm trọng như thế này.\nGiải thích: Never (before) + have + S + V3. Sách dùng Never before have we faced; bỏ before vẫn đúng ngữ pháp."
+    },
+    {
+      "id": "e3",
+      "number": 3,
+      "firstSentence": "I only realised it was Vanessa when she removed her hat.",
+      "keyword": "",
+      "secondSentenceTemplate": "Only ______",
+      "answer": "when Vanessa removed her hat did I realise it was her.",
+      "acceptedAnswers": [
+        "when Vanessa removed her hat did I realise it was her",
+        "when Vanessa removed her hat did I realise it was Vanessa",
+        "when she removed her hat did I realise it was Vanessa",
+        "only when Vanessa removed her hat did I realise it was her"
+      ],
+      "explanation": "Dịch nghĩa: Chỉ khi Vanessa bỏ mũ ra tôi mới nhận ra đó là cô ấy.\nGiải thích: Only when + S + V (không đảo) + đảo ngữ ở mệnh đề chính: did I realise."
+    },
+    {
+      "id": "e4",
+      "number": 4,
+      "firstSentence": "The audience didn't laugh at any point during the show.",
+      "keyword": "",
+      "secondSentenceTemplate": "At ______",
+      "answer": "no point during the show did the audience laugh.",
+      "acceptedAnswers": [
+        "no point during the show did the audience laugh"
+      ],
+      "explanation": "Dịch nghĩa: Khán giả không cười lúc nào trong suốt buổi diễn.\nGiải thích: not ... at any point = At no point + đảo ngữ: did the audience laugh (bỏ not vì At no point đã phủ định)."
+    },
+    {
+      "id": "e5",
+      "number": 5,
+      "firstSentence": "As soon as Patrick had finished the e-mail, he sent it.",
+      "keyword": "",
+      "secondSentenceTemplate": "No ______",
+      "answer": "sooner had Patrick finished the e-mail than he sent it.",
+      "acceptedAnswers": [
+        "sooner had Patrick finished the e-mail than he sent it",
+        "sooner had Patrick finished the email than he sent it"
+      ],
+      "explanation": "Dịch nghĩa: Patrick vừa viết xong e-mail là gửi đi ngay.\nGiải thích: As soon as = No sooner + had + S + V3 ... than + quá khứ đơn."
+    },
+    {
+      "id": "e6",
+      "number": 6,
+      "firstSentence": "It wasn't clear who was going to win the match until the last few minutes.",
+      "keyword": "",
+      "secondSentenceTemplate": "Not ______",
+      "answer": "until the last few minutes was it clear who was going to win the match.",
+      "acceptedAnswers": [
+        "until the last few minutes was it clear who was going to win the match"
+      ],
+      "explanation": "Dịch nghĩa: Mãi đến mấy phút cuối mới rõ ai sẽ thắng trận đấu.\nGiải thích: not ... until = Not until + mốc thời gian + đảo ngữ: was it clear."
+    },
+    {
+      "id": "e7",
+      "number": 7,
+      "firstSentence": "Dennis passed his driving test and had an accident almost immediately afterwards.",
+      "keyword": "",
+      "secondSentenceTemplate": "Hardly ______",
+      "answer": "had Dennis passed his driving test when he had an accident.",
+      "acceptedAnswers": [
+        "had Dennis passed his driving test when he had an accident"
+      ],
+      "explanation": "Dịch nghĩa: Dennis vừa thi đỗ bằng lái thì gần như ngay sau đó đã gặp tai nạn.\nGiải thích: Hành động xảy ra gần như liền nhau → Hardly + had + S + V3 ... when + quá khứ đơn."
+    },
+    {
+      "id": "e8",
+      "number": 8,
+      "firstSentence": "I didn't learn the result of the match until I read the evening paper.",
+      "keyword": "",
+      "secondSentenceTemplate": "Only ______",
+      "answer": "when I read the evening paper did I learn the result of the match.",
+      "acceptedAnswers": [
+        "when I read the evening paper did I learn the result of the match",
+        "after I read the evening paper did I learn the result of the match",
+        "after I had read the evening paper did I learn the result of the match"
+      ],
+      "explanation": "Dịch nghĩa: Chỉ khi đọc báo buổi tối tôi mới biết kết quả trận đấu.\nGiải thích: not ... until = Only when + S + V (không đảo) + đảo ngữ ở mệnh đề chính: did I learn."
+    },
+    {
+      "id": "e9",
+      "number": 9,
+      "firstSentence": "The president will not resign under any circumstances.",
+      "keyword": "",
+      "secondSentenceTemplate": "Under ______",
+      "answer": "no circumstances will the president resign.",
+      "acceptedAnswers": [
+        "no circumstances will the president resign"
+      ],
+      "explanation": "Dịch nghĩa: Trong bất kỳ hoàn cảnh nào tổng thống cũng sẽ không từ chức.\nGiải thích: Under no circumstances + đảo ngữ với will: will the president resign (bỏ not)."
+    },
+    {
+      "id": "e10",
+      "number": 10,
+      "firstSentence": "The accused showed no emotion at any time during the trial.",
+      "keyword": "",
+      "secondSentenceTemplate": "At ______",
+      "answer": "no time during the trial did the accused show any emotion.",
+      "acceptedAnswers": [
+        "no time during the trial did the accused show any emotion"
+      ],
+      "explanation": "Dịch nghĩa: Bị cáo không hề thể hiện cảm xúc vào bất kỳ lúc nào trong suốt phiên tòa.\nGiải thích: At no time + đảo ngữ: did the accused show. Vì At no time đã phủ định nên no emotion chuyển thành any emotion."
+    }
+  ]
+}

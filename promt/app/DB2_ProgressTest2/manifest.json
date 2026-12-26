@@ -1,0 +1,35 @@
+{
+  "lesson": {"title": "Units 15 - 28 Progress Test 2", "accessType": "inbox", "description": "Bài kiểm tra 2 (Unit 15 - 28)"},
+  "theory": null,
+  "vocab": [],
+  "exercises": [
+    {"letter": "A", "file": "A_trac_nghiem.csv", "card": "imported", "title": "A. Choose the correct answer."},
+    {"letter": "B", "file": "B_trac_nghiem.csv", "card": "imported", "title": "B. Choose the correct answer."},
+    {"letter": "C", "file": "C_word_bank_gap_fill.json", "card": "word_bank_gap_fill"},
+    {"letter": "D", "file": "D_trac_nghiem.csv", "card": "imported", "title": "D. Choose the correct answer."},
+    {"letter": "E", "file": "E_sentence_matching.json", "card": "sentence_matching"},
+    {"letter": "F", "file": "F_key_word_transformation.json", "card": "key_word_transformation"},
+    {"letter": "G", "file": "G_extra_word_find.json", "card": "extra_word_find"},
+    {"letter": "H", "file": "H_word_formation_capitals.json", "card": "word_formation_capitals"}
+  ],
+  "answerKey": {
+    "A": ["C","A","D","B","A","D","C","A","B","B","D","A","C","C","A"],
+    "B": ["C","D","A","B","A","C","C","D","C","A"],
+    "C": ["in","as","were","with","the","for","on","up","having","which","of","taking","spite","there","At"],
+    "D": ["D","B","C","D","B","A","B","C","A","B"],
+    "E": ["D","E","H","C","B","A","G"],
+    "F": ["is capable of climbing","are you familiar with","gone to the expense of","has a tendency to phone","gave me the impression that|gave me the impression","in your interest to take","see Gary's point","to prevent passengers from getting","make a real effort|really make an effort"],
+    "G": ["been","✓","that","his","✓","of","a","out","to","it","am","was","✓","up","made"],
+    "H": ["saying","student","financial","boredom","exciting","attention","behaviour","helpless","misunderstood","acceptable"]
+  },
+  "notes": [
+    "C (Write one word in each gap - đoạn văn) dùng word_bank_gap_fill với wordBank [] như Progress Test 1; gom theo câu, một câu có thể có nhiều [gap], số câu (26)...(40) ghi ngay trước [gap].",
+    "Câu ví dụ/ngữ cảnh A: các chỗ trống khác trong cùng câu ghi '(n) ...', chỗ đang hỏi ghi '(n) _________'.",
+    "F62: sách in 'gave me the impression (that)' → answer 'gave me the impression that', chấp nhận cả bản không có 'that'; template 5 chỗ trống.",
+    "F64: sách chỉ cho 'see Gary's point'; file chấp nhận thêm 'see his point' (tự thêm, cần người kiểm tra).",
+    "C40: chấp nhận cả 'At' và 'at'.",
+    "G81: dòng 'just to do with timing!' (không đánh số) được nối vào dòng 81.",
+    "E: vế F là vế thừa (matchId rỗng).",
+    "Trang đáp án PDF 254–255 (trang sách 253–254); không dùng phần Photocopiable Tests."
+  ]
+}

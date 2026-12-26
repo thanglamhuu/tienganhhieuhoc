@@ -1,0 +1,138 @@
+{
+  "id": "section_g",
+  "sectionLabel": "G",
+  "type": "key_word_transformation",
+  "title": "G. Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "g1",
+      "number": 1,
+      "firstSentence": "Although he was exhausted, Mike kept on climbing.",
+      "keyword": "FACT",
+      "secondSentenceTemplate": "In ______ ______ ______ ______ ______ he was exhausted, Mike kept on climbing.",
+      "answer": "spite of the fact that",
+      "acceptedAnswers": [
+        "spite of the fact that",
+        "spite of the fact"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù kiệt sức, Mike vẫn tiếp tục leo.\nGiải thích: Although + mệnh đề = In spite of the fact (that) + mệnh đề; 'that' có thể lược bỏ."
+    },
+    {
+      "id": "g2",
+      "number": 2,
+      "firstSentence": "Sally had been sure she would win the music competition. She came third, however.",
+      "keyword": "BEEN",
+      "secondSentenceTemplate": "Despite ______ ______ ______ ______ ______ would win the music competition, Sally came third.",
+      "answer": "having been sure that she",
+      "acceptedAnswers": [
+        "having been sure that she",
+        "having been sure she"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù đã chắc chắn mình sẽ thắng cuộc thi âm nhạc, Sally chỉ về thứ ba.\nGiải thích: Despite + having + V3 (having been sure) cho hành động xảy ra trước kết quả; 'that' có thể bỏ."
+    },
+    {
+      "id": "g3",
+      "number": 3,
+      "firstSentence": "Doug wasn't shortlisted for the job even though he had a great CV.",
+      "keyword": "SPITE",
+      "secondSentenceTemplate": "Doug wasn't shortlisted for the job ______ ______ ______ ______ ______ a great CV.",
+      "answer": "in spite of his having",
+      "acceptedAnswers": [
+        "in spite of his having",
+        "in spite of having"
+      ],
+      "explanation": "Dịch nghĩa: Doug không lọt vào danh sách phỏng vấn mặc dù anh ấy có một bản CV rất tốt.\nGiải thích: even though + mệnh đề = in spite of (his) having + danh từ; 'his' có thể lược bỏ."
+    },
+    {
+      "id": "g4",
+      "number": 4,
+      "firstSentence": "Planes can still take off and land but ferries have been cancelled.",
+      "keyword": "WHEREAS",
+      "secondSentenceTemplate": "Ferries have been cancelled, ______ ______ ______ ______ able to take off and land.",
+      "answer": "whereas planes are still",
+      "acceptedAnswers": [
+        "whereas planes are still"
+      ],
+      "explanation": "Dịch nghĩa: Các chuyến phà đã bị hủy, trong khi máy bay vẫn có thể cất cánh và hạ cánh.\nGiải thích: whereas nối hai sự việc đối lập; can = be able to → planes are still able to."
+    },
+    {
+      "id": "g5",
+      "number": 5,
+      "firstSentence": "Despite having got a good degree, Sandra couldn't find a well-paid job.",
+      "keyword": "EVEN",
+      "secondSentenceTemplate": "Sandra couldn't find a well-paid job ______ ______ ______ ______ ______ a good degree.",
+      "answer": "even though she had got",
+      "acceptedAnswers": [
+        "even though she had got",
+        "even though she'd got"
+      ],
+      "explanation": "Dịch nghĩa: Sandra không tìm được việc lương cao mặc dù cô ấy có tấm bằng tốt.\nGiải thích: Despite having got = even though + S + had got (quá khứ hoàn thành vì việc có bằng xảy ra trước)."
+    },
+    {
+      "id": "g6",
+      "number": 6,
+      "firstSentence": "Even though he'd been robbed twice, Red still enjoyed living in the city.",
+      "keyword": "HAVING",
+      "secondSentenceTemplate": "Red still enjoyed living in the city ______ ______ ______ ______ twice.",
+      "answer": "despite having been robbed",
+      "acceptedAnswers": [
+        "despite having been robbed",
+        "in spite of having been robbed"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù đã bị cướp hai lần, Red vẫn thích sống ở thành phố.\nGiải thích: Even though + quá khứ hoàn thành bị động = despite having been + V3 (dạng hoàn thành bị động)."
+    },
+    {
+      "id": "g7",
+      "number": 7,
+      "firstSentence": "It's a great film despite the plot being a little complicated.",
+      "keyword": "THOUGH",
+      "secondSentenceTemplate": "It's a great film, ______ ______ ______ ______ ______ a little complicated.",
+      "answer": "even though the plot is",
+      "acceptedAnswers": [
+        "even though the plot is",
+        "though the plot is"
+      ],
+      "explanation": "Dịch nghĩa: Đó là một bộ phim hay mặc dù cốt truyện hơi phức tạp.\nGiải thích: despite + N + V-ing = (even) though + S + V: (even) though the plot is."
+    },
+    {
+      "id": "g8",
+      "number": 8,
+      "firstSentence": "Despite looking everywhere, the kids failed to find the tennis ball.",
+      "keyword": "ALTHOUGH",
+      "secondSentenceTemplate": "The kids failed to find the tennis ball ______ ______ ______ ______ everywhere.",
+      "answer": "although they had looked",
+      "acceptedAnswers": [
+        "although they had looked",
+        "although they'd looked",
+        "although they looked"
+      ],
+      "explanation": "Dịch nghĩa: Bọn trẻ không tìm thấy quả bóng tennis mặc dù chúng đã tìm khắp nơi.\nGiải thích: Despite + V-ing = although + S + V; dùng quá khứ hoàn thành (had looked) hoặc quá khứ đơn (looked)."
+    },
+    {
+      "id": "g9",
+      "number": 9,
+      "firstSentence": "Pat really enjoyed the match even though she was beaten.",
+      "keyword": "OF",
+      "secondSentenceTemplate": "In ______ ______ ______ ______, Pat really enjoyed the match.",
+      "answer": "spite of being beaten",
+      "acceptedAnswers": [
+        "spite of being beaten"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù bị đánh bại, Pat vẫn rất thích trận đấu.\nGiải thích: even though she was beaten = in spite of being beaten (V-ing bị động: being + V3)."
+    },
+    {
+      "id": "g10",
+      "number": 10,
+      "firstSentence": "Despite their thorough investigation of the case, the police didn't manage to catch the culprit.",
+      "keyword": "INVESTIGATED",
+      "secondSentenceTemplate": "Despite ______ ______ ______ ______ ______, the police didn't manage to catch the culprit.",
+      "answer": "having investigated the case thoroughly",
+      "acceptedAnswers": [
+        "having investigated the case thoroughly",
+        "having thoroughly investigated the case"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù đã điều tra vụ án kỹ lưỡng, cảnh sát vẫn không bắt được thủ phạm.\nGiải thích: Despite + having + V3: their thorough investigation (danh từ) → having investigated the case thoroughly (tính từ thorough → trạng từ thoroughly)."
+    }
+  ]
+}

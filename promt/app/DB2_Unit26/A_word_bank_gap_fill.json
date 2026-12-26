@@ -1,0 +1,178 @@
+{
+  "title": "A. Complete using the correct form of the words in the box.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền dạng đúng của các từ trong khung vào chỗ trống (có thể phải thêm -s/-es/-ed).",
+  "wordBank": [
+    "current",
+    "glimpse",
+    "fit",
+    "clothing",
+    "match",
+    "look",
+    "glance",
+    "modern",
+    "suit",
+    "new",
+    "appearance",
+    "cloth"
+  ],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "a1",
+      "sentence": "If you care about your [gap] too much, people might start to think you're vain.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "appearance"
+          ],
+          "explanation": "Dịch nghĩa: Nếu bạn quá quan tâm đến diện mạo của mình, mọi người có thể bắt đầu nghĩ rằng bạn tự phụ.\nGiải thích: Sau tính từ sở hữu 'your' cần danh từ. 'appearance' = diện mạo, vẻ bề ngoài nói chung của một người (care about your appearance). 'look' cũng chỉ vẻ ngoài nhưng ở đây dùng cho câu 12 (a good look = một kiểu ăn mặc hợp)."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "sentence": "It's quite a nice skirt, but I don't think it really [gap] my shoes.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "matches"
+          ],
+          "explanation": "Dịch nghĩa: Đó là một chiếc váy khá đẹp, nhưng tôi không nghĩ nó thực sự hợp với đôi giày của tôi.\nGiải thích: 'match' = (món đồ này) hợp, ăn khớp với (món đồ khác) về màu sắc, kiểu dáng: the skirt matches my shoes. Chủ ngữ 'it' số ít, thì hiện tại đơn nên thêm -es: matches. 'suit' dùng khi đồ hợp với người; 'fit' là vừa kích cỡ."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "sentence": "My mum always looks quite [gap] and tries to keep up with the latest fashions.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "modern"
+          ],
+          "explanation": "Dịch nghĩa: Mẹ tôi lúc nào trông cũng khá hiện đại và cố gắng theo kịp những mốt mới nhất.\nGiải thích: Sau động từ nối 'looks' (trông có vẻ) cần tính từ. 'modern' = hiện đại, hợp thời (trái với cổ điển). 'current' (hiện thời) và 'new' (mới) không dùng để miêu tả phong cách một người theo cách này."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "sentence": "The ancient Romans wore items of [gap] quite different from today's fashions.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "clothing"
+          ],
+          "explanation": "Dịch nghĩa: Người La Mã cổ đại mặc những món trang phục khá khác so với thời trang ngày nay.\nGiải thích: Cụm cố định 'an item of clothing' = một món quần áo. 'clothing' là danh từ không đếm được chỉ quần áo nói chung; 'cloth' là vải (chất liệu)."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "sentence": "As I went into the designer's office, I caught a [gap] of her drawings before she hurriedly put them away.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "glimpse"
+          ],
+          "explanation": "Dịch nghĩa: Khi tôi bước vào văn phòng của nhà thiết kế, tôi thoáng thấy các bản vẽ của cô ấy trước khi cô vội vàng cất chúng đi.\nGiải thích: Collocation 'catch a glimpse of sth' = nhìn thoáng qua, thoáng thấy (chỉ thấy trong khoảnh khắc, không trọn vẹn). 'glance' là chủ động liếc nhìn rồi nhìn đi chỗ khác, không đi với 'catch'."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "sentence": "I know long skirts were in last year, but the [gap] fashion is to wear them quite short.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "current"
+          ],
+          "explanation": "Dịch nghĩa: Tôi biết váy dài là mốt năm ngoái, nhưng mốt hiện nay là mặc váy khá ngắn.\nGiải thích: 'current' = hiện tại, đang diễn ra lúc này (đối lập với 'last year'). 'the current fashion' = mốt hiện thời. 'new' nhấn mạnh mới được làm ra; 'modern' là hiện đại nói chung."
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "sentence": "I've got to buy some [gap] shoes for the wedding on Saturday.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "new"
+          ],
+          "explanation": "Dịch nghĩa: Tôi phải mua một đôi giày mới cho đám cưới vào thứ Bảy.\nGiải thích: 'new shoes' = giày mới (chưa từng dùng, vừa mua). 'current' và 'modern' không mang nghĩa 'mới mua'."
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "sentence": "I didn't get the coat in the end because it didn't [gap] me under the arms.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "fit"
+          ],
+          "explanation": "Dịch nghĩa: Cuối cùng tôi đã không mua chiếc áo khoác vì nó không vừa ở chỗ dưới nách.\nGiải thích: 'fit' = vừa về kích cỡ (size). Ở đây nói về chỗ dưới nách bị chật/rộng nên dùng 'fit'. Sau 'didn't' dùng động từ nguyên mẫu. 'suit' là hợp về phong cách, 'match' là hợp với món đồ khác."
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "sentence": "The shirt is so expensive because it's made out of a special [gap] that has gold in it.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "cloth"
+          ],
+          "explanation": "Dịch nghĩa: Chiếc áo sơ mi đắt như vậy vì nó được làm từ một loại vải đặc biệt có chứa vàng.\nGiải thích: 'cloth' = vải, chất liệu để may quần áo (be made out of cloth). 'clothing' là quần áo đã may xong, không phải chất liệu."
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "sentence": "I don't think this jumper [gap] you because you've got blue eyes and pale skin.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "suits"
+          ],
+          "explanation": "Dịch nghĩa: Tôi không nghĩ chiếc áo len này hợp với bạn vì bạn có mắt xanh và da nhợt nhạt.\nGiải thích: 'suit sb' = (quần áo, màu sắc) hợp với ai, làm ai trông đẹp hơn. Chủ ngữ 'this jumper' số ít nên dùng 'suits'. 'fit' chỉ vừa cỡ, không liên quan đến màu mắt, màu da."
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "sentence": "The designer [gap] at my designs and told me that they needed more work.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "glanced"
+          ],
+          "explanation": "Dịch nghĩa: Nhà thiết kế liếc nhìn các bản thiết kế của tôi và bảo tôi rằng chúng cần chỉnh sửa thêm.\nGiải thích: 'glance at sth' = liếc nhìn nhanh (chủ động nhìn rồi thôi). Câu kể chuyện quá khứ (told) nên dùng 'glanced'. 'glimpse' không đi với giới từ 'at'."
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "sentence": "Long dresses and high heels is quite a good [gap] for you.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "look"
+          ],
+          "explanation": "Dịch nghĩa: Váy dài và giày cao gót là một phong cách khá hợp với bạn.\nGiải thích: 'look' (danh từ) = kiểu dáng, phong cách ăn mặc: a good look for you. 'appearance' chỉ diện mạo chung của một người, không dùng với 'a good ... for you'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "id": "section_j",
+  "sectionLabel": "J",
+  "type": "extra_word_find",
+  "title": "J. If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (First day at work)",
+  "instruction": "Dòng nào đúng thì chọn ✓; dòng nào có từ thừa thì tìm và chọn từ thừa đó.",
+  "questions": [
+    {
+      "id": "j1",
+      "number": 1,
+      "tokens": [
+        {
+          "id": "j1_t1",
+          "text": "Well,"
+        },
+        {
+          "id": "j1_t2",
+          "text": "Trisha,"
+        },
+        {
+          "id": "j1_t3",
+          "text": "that's"
+        },
+        {
+          "id": "j1_t4",
+          "text": "my"
+        },
+        {
+          "id": "j1_t5",
+          "text": "own",
+          "isExtra": true
+        },
+        {
+          "id": "j1_t6",
+          "text": "first"
+        },
+        {
+          "id": "j1_t7",
+          "text": "day"
+        },
+        {
+          "id": "j1_t8",
+          "text": "at"
+        },
+        {
+          "id": "j1_t9",
+          "text": "my"
+        },
+        {
+          "id": "j1_t10",
+          "text": "new"
+        },
+        {
+          "id": "j1_t11",
+          "text": "job"
+        },
+        {
+          "id": "j1_t12",
+          "text": "out"
+        },
+        {
+          "id": "j1_t13",
+          "text": "of"
+        },
+        {
+          "id": "j1_t14",
+          "text": "the"
+        },
+        {
+          "id": "j1_t15",
+          "text": "way."
+        },
+        {
+          "id": "j1_t16",
+          "text": "I"
+        },
+        {
+          "id": "j1_t17",
+          "text": "wasn't"
+        }
+      ],
+      "answer": "own",
+      "explanation": "Dịch nghĩa: Trisha à, vậy là ngày đầu tiên ở công việc mới của tớ đã qua. Tớ đã không\nGiải thích: my first day là đủ; own thừa vì không nhấn mạnh sở hữu riêng ở đây (my own first day sai cách dùng)."
+    },
+    {
+      "id": "j2",
+      "number": 2,
+      "tokens": [
+        {
+          "id": "j2_t1",
+          "text": "sure"
+        },
+        {
+          "id": "j2_t2",
+          "text": "what"
+        },
+        {
+          "id": "j2_t3",
+          "text": "to"
+        },
+        {
+          "id": "j2_t4",
+          "text": "expect,"
+        },
+        {
+          "id": "j2_t5",
+          "text": "but"
+        },
+        {
+          "id": "j2_t6",
+          "text": "it"
+        },
+        {
+          "id": "j2_t7",
+          "text": "turned"
+        },
+        {
+          "id": "j2_t8",
+          "text": "out"
+        },
+        {
+          "id": "j2_t9",
+          "text": "okay."
+        },
+        {
+          "id": "j2_t10",
+          "text": "My"
+        },
+        {
+          "id": "j2_t11",
+          "text": "manager"
+        },
+        {
+          "id": "j2_t12",
+          "text": "was"
+        },
+        {
+          "id": "j2_t13",
+          "text": "really"
+        },
+        {
+          "id": "j2_t14",
+          "text": "nice,"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓).\nDịch nghĩa: chắc điều gì sẽ đến, nhưng hóa ra mọi chuyện ổn. Quản lý của tớ rất tốt,\nGiải thích: Dòng không có từ thừa."
+    },
+    {
+      "id": "j3",
+      "number": 3,
+      "tokens": [
+        {
+          "id": "j3_t1",
+          "text": "much"
+        },
+        {
+          "id": "j3_t2",
+          "text": "nicer"
+        },
+        {
+          "id": "j3_t3",
+          "text": "than"
+        },
+        {
+          "id": "j3_t4",
+          "text": "yours"
+        },
+        {
+          "id": "j3_t5",
+          "text": "boss",
+          "isExtra": true
+        },
+        {
+          "id": "j3_t6",
+          "text": "sounds"
+        },
+        {
+          "id": "j3_t7",
+          "text": "from"
+        },
+        {
+          "id": "j3_t8",
+          "text": "your"
+        },
+        {
+          "id": "j3_t9",
+          "text": "letter."
+        },
+        {
+          "id": "j3_t10",
+          "text": "No"
+        },
+        {
+          "id": "j3_t11",
+          "text": "sooner"
+        },
+        {
+          "id": "j3_t12",
+          "text": "had"
+        },
+        {
+          "id": "j3_t13",
+          "text": "I"
+        },
+        {
+          "id": "j3_t14",
+          "text": "arrived"
+        }
+      ],
+      "answer": "boss",
+      "explanation": "Dịch nghĩa: tốt hơn nhiều so với sếp của cậu qua những gì cậu kể trong thư. Tớ vừa đến\nGiải thích: yours là đại từ sở hữu, đã thay cho danh từ (your boss) nên không thể đi kèm boss → boss thừa."
+    },
+    {
+      "id": "j4",
+      "number": 4,
+      "tokens": [
+        {
+          "id": "j4_t1",
+          "text": "at"
+        },
+        {
+          "id": "j4_t2",
+          "text": "work"
+        },
+        {
+          "id": "j4_t3",
+          "text": "than"
+        },
+        {
+          "id": "j4_t4",
+          "text": "did",
+          "isExtra": true
+        },
+        {
+          "id": "j4_t5",
+          "text": "he"
+        },
+        {
+          "id": "j4_t6",
+          "text": "made"
+        },
+        {
+          "id": "j4_t7",
+          "text": "me"
+        },
+        {
+          "id": "j4_t8",
+          "text": "a"
+        },
+        {
+          "id": "j4_t9",
+          "text": "cup"
+        },
+        {
+          "id": "j4_t10",
+          "text": "of"
+        },
+        {
+          "id": "j4_t11",
+          "text": "tea!"
+        },
+        {
+          "id": "j4_t12",
+          "text": "It"
+        },
+        {
+          "id": "j4_t13",
+          "text": "was"
+        },
+        {
+          "id": "j4_t14",
+          "text": "a"
+        },
+        {
+          "id": "j4_t15",
+          "text": "really"
+        },
+        {
+          "id": "j4_t16",
+          "text": "pleasant"
+        },
+        {
+          "id": "j4_t17",
+          "text": "surprise."
+        }
+      ],
+      "answer": "did",
+      "explanation": "Dịch nghĩa: chỗ làm thì anh ấy đã pha cho tớ một tách trà! Thật là bất ngờ dễ chịu.\nGiải thích: Vế sau than trong No sooner ... than không đảo ngữ: than he made me ... → did thừa."
+    },
+    {
+      "id": "j5",
+      "number": 5,
+      "tokens": [
+        {
+          "id": "j5_t1",
+          "text": "Not"
+        },
+        {
+          "id": "j5_t2",
+          "text": "only"
+        },
+        {
+          "id": "j5_t3",
+          "text": "did"
+        },
+        {
+          "id": "j5_t4",
+          "text": "he"
+        },
+        {
+          "id": "j5_t5",
+          "text": "do"
+        },
+        {
+          "id": "j5_t6",
+          "text": "that,"
+        },
+        {
+          "id": "j5_t7",
+          "text": "but"
+        },
+        {
+          "id": "j5_t8",
+          "text": "he"
+        },
+        {
+          "id": "j5_t9",
+          "text": "was"
+        },
+        {
+          "id": "j5_t10",
+          "text": "also"
+        },
+        {
+          "id": "j5_t11",
+          "text": "kind"
+        },
+        {
+          "id": "j5_t12",
+          "text": "enough"
+        },
+        {
+          "id": "j5_t13",
+          "text": "to"
+        },
+        {
+          "id": "j5_t14",
+          "text": "explain"
+        },
+        {
+          "id": "j5_t15",
+          "text": "to"
+        },
+        {
+          "id": "j5_t16",
+          "text": "me"
+        },
+        {
+          "id": "j5_t17",
+          "text": "how"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓).\nDịch nghĩa: Anh ấy không chỉ làm vậy mà còn tử tế giải thích cho tớ cách\nGiải thích: Dòng không có từ thừa. Not only did he do that đảo ngữ đúng; vế but he was also không đảo."
+    },
+    {
+      "id": "j6",
+      "number": 6,
+      "tokens": [
+        {
+          "id": "j6_t1",
+          "text": "everything"
+        },
+        {
+          "id": "j6_t2",
+          "text": "worked."
+        },
+        {
+          "id": "j6_t3",
+          "text": "The"
+        },
+        {
+          "id": "j6_t4",
+          "text": "office"
+        },
+        {
+          "id": "j6_t5",
+          "text": "is"
+        },
+        {
+          "id": "j6_t6",
+          "text": "really"
+        },
+        {
+          "id": "j6_t7",
+          "text": "modern"
+        },
+        {
+          "id": "j6_t8",
+          "text": "and"
+        },
+        {
+          "id": "j6_t9",
+          "text": "its",
+          "isExtra": true
+        },
+        {
+          "id": "j6_t10",
+          "text": "comfortable."
+        },
+        {
+          "id": "j6_t11",
+          "text": "The"
+        },
+        {
+          "id": "j6_t12",
+          "text": "other"
+        }
+      ],
+      "answer": "its",
+      "explanation": "Dịch nghĩa: mọi thứ vận hành. Văn phòng rất hiện đại và thoải mái. Những\nGiải thích: and nối hai tính từ modern and comfortable cùng sau is → its thừa (its là tính từ sở hữu, không phải it's)."
+    },
+    {
+      "id": "j7",
+      "number": 7,
+      "tokens": [
+        {
+          "id": "j7_t1",
+          "text": "people"
+        },
+        {
+          "id": "j7_t2",
+          "text": "all"
+        },
+        {
+          "id": "j7_t3",
+          "text": "have"
+        },
+        {
+          "id": "j7_t4",
+          "text": "their"
+        },
+        {
+          "id": "j7_t5",
+          "text": "own"
+        },
+        {
+          "id": "j7_t6",
+          "text": "desks,"
+        },
+        {
+          "id": "j7_t7",
+          "text": "but"
+        },
+        {
+          "id": "j7_t8",
+          "text": "mine"
+        },
+        {
+          "id": "j7_t9",
+          "text": "desk",
+          "isExtra": true
+        },
+        {
+          "id": "j7_t10",
+          "text": "still"
+        },
+        {
+          "id": "j7_t11",
+          "text": "hasn't"
+        },
+        {
+          "id": "j7_t12",
+          "text": "been"
+        },
+        {
+          "id": "j7_t13",
+          "text": "delivered,"
+        },
+        {
+          "id": "j7_t14",
+          "text": "so"
+        }
+      ],
+      "answer": "desk",
+      "explanation": "Dịch nghĩa: người khác đều có bàn riêng, nhưng bàn của tớ vẫn chưa được giao, nên\nGiải thích: mine là đại từ sở hữu, đã thay cho my desk → desk thừa (mine still hasn't been delivered)."
+    },
+    {
+      "id": "j8",
+      "number": 8,
+      "tokens": [
+        {
+          "id": "j8_t1",
+          "text": "I"
+        },
+        {
+          "id": "j8_t2",
+          "text": "am"
+        },
+        {
+          "id": "j8_t3",
+          "text": "sharing"
+        },
+        {
+          "id": "j8_t4",
+          "text": "with"
+        },
+        {
+          "id": "j8_t5",
+          "text": "someone"
+        },
+        {
+          "id": "j8_t6",
+          "text": "else"
+        },
+        {
+          "id": "j8_t7",
+          "text": "for"
+        },
+        {
+          "id": "j8_t8",
+          "text": "now."
+        },
+        {
+          "id": "j8_t9",
+          "text": "Little"
+        },
+        {
+          "id": "j8_t10",
+          "text": "did"
+        },
+        {
+          "id": "j8_t11",
+          "text": "I"
+        },
+        {
+          "id": "j8_t12",
+          "text": "not",
+          "isExtra": true
+        },
+        {
+          "id": "j8_t13",
+          "text": "realise"
+        },
+        {
+          "id": "j8_t14",
+          "text": "when"
+        },
+        {
+          "id": "j8_t15",
+          "text": "I"
+        },
+        {
+          "id": "j8_t16",
+          "text": "took"
+        }
+      ],
+      "answer": "not",
+      "explanation": "Dịch nghĩa: giờ tớ đang ngồi chung với người khác. Tớ hoàn toàn không ngờ khi nhận\nGiải thích: Little đã mang nghĩa phủ định (hoàn toàn không) → not thừa: Little did I realise."
+    },
+    {
+      "id": "j9",
+      "number": 9,
+      "tokens": [
+        {
+          "id": "j9_t1",
+          "text": "the"
+        },
+        {
+          "id": "j9_t2",
+          "text": "job"
+        },
+        {
+          "id": "j9_t3",
+          "text": "that"
+        },
+        {
+          "id": "j9_t4",
+          "text": "I"
+        },
+        {
+          "id": "j9_t5",
+          "text": "was"
+        },
+        {
+          "id": "j9_t6",
+          "text": "going"
+        },
+        {
+          "id": "j9_t7",
+          "text": "to"
+        },
+        {
+          "id": "j9_t8",
+          "text": "enjoy"
+        },
+        {
+          "id": "j9_t9",
+          "text": "it"
+        },
+        {
+          "id": "j9_t10",
+          "text": "so"
+        },
+        {
+          "id": "j9_t11",
+          "text": "much."
+        },
+        {
+          "id": "j9_t12",
+          "text": "I"
+        },
+        {
+          "id": "j9_t13",
+          "text": "have"
+        },
+        {
+          "id": "j9_t14",
+          "text": "finally"
+        },
+        {
+          "id": "j9_t15",
+          "text": "found"
+        },
+        {
+          "id": "j9_t16",
+          "text": "a"
+        },
+        {
+          "id": "j9_t17",
+          "text": "job"
+        },
+        {
+          "id": "j9_t18",
+          "text": "that"
+        },
+        {
+          "id": "j9_t19",
+          "text": "I"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓).\nDịch nghĩa: công việc này rằng tớ sẽ thích nó đến vậy. Cuối cùng tớ đã tìm được một công việc mà tớ\nGiải thích: Dòng không có từ thừa."
+    },
+    {
+      "id": "j10",
+      "number": 10,
+      "tokens": [
+        {
+          "id": "j10_t1",
+          "text": "am"
+        },
+        {
+          "id": "j10_t2",
+          "text": "happy"
+        },
+        {
+          "id": "j10_t3",
+          "text": "in,"
+        },
+        {
+          "id": "j10_t4",
+          "text": "and"
+        },
+        {
+          "id": "j10_t5",
+          "text": "so"
+        },
+        {
+          "id": "j10_t6",
+          "text": "will"
+        },
+        {
+          "id": "j10_t7",
+          "text": "you"
+        },
+        {
+          "id": "j10_t8",
+          "text": "have,",
+          "isExtra": true
+        },
+        {
+          "id": "j10_t9",
+          "text": "I'm"
+        },
+        {
+          "id": "j10_t10",
+          "text": "sure."
+        },
+        {
+          "id": "j10_t11",
+          "text": "Hope"
+        },
+        {
+          "id": "j10_t12",
+          "text": "tomorrow's"
+        },
+        {
+          "id": "j10_t13",
+          "text": "as"
+        },
+        {
+          "id": "j10_t14",
+          "text": "much"
+        },
+        {
+          "id": "j10_t15",
+          "text": "fun!"
+        }
+      ],
+      "answer": "have",
+      "explanation": "Dịch nghĩa: thấy vui, và tớ chắc cậu cũng sẽ như vậy. Mong ngày mai cũng vui như thế!\nGiải thích: so + trợ động từ + S: so will you (cậu cũng sẽ vậy) là đủ → have thừa."
+    }
+  ]
+}

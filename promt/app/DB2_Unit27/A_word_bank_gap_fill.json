@@ -1,0 +1,90 @@
+{
+  "title": "A. Write when or than in each gap.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền when hoặc than vào mỗi chỗ trống.",
+  "wordBank": [
+    "when",
+    "than"
+  ],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "a1",
+      "sentence": "Hardly had we started [gap] the fire alarm went.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "when"
+          ],
+          "explanation": "Dịch nghĩa: Chúng tôi vừa mới bắt đầu thì chuông báo cháy reo.\nGiải thích: Cấu trúc Hardly + had + S + V3 ... when + quá khứ đơn (vừa mới ... thì). Hardly luôn đi với when, không đi với than."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "sentence": "No sooner had we set off [gap] my brother needed the toilet.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "than"
+          ],
+          "explanation": "Dịch nghĩa: Chúng tôi vừa mới khởi hành thì em trai tôi lại cần đi vệ sinh.\nGiải thích: Cấu trúc No sooner + had + S + V3 ... than ... (vừa mới ... thì). No sooner mang nghĩa so sánh (sớm hơn) nên đi với than."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "sentence": "No sooner were the animals caught [gap] they escaped again.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "than"
+          ],
+          "explanation": "Dịch nghĩa: Những con vật vừa bị bắt lại thì chúng lại trốn thoát.\nGiải thích: No sooner luôn đi với than. Ở đây đảo ngữ với bị động quá khứ: were + the animals + caught."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "sentence": "Hardly had I closed my eyes [gap] I dropped off to sleep.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "when"
+          ],
+          "explanation": "Dịch nghĩa: Tôi vừa nhắm mắt thì đã ngủ thiếp đi.\nGiải thích: Hardly ... when: vừa mới ... thì. Hardly không đi với than."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "sentence": "No sooner do I do the washing [gap] there's another pile to be done.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "than"
+          ],
+          "explanation": "Dịch nghĩa: Tôi vừa giặt xong thì lại có một đống đồ khác cần giặt.\nGiải thích: No sooner ... than có thể dùng ở hiện tại để nói về việc lặp đi lặp lại: No sooner do I + V ... than ... No sooner luôn đi với than."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "sentence": "Hardly were we in position [gap] the bomb went off.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "when"
+          ],
+          "explanation": "Dịch nghĩa: Chúng tôi vừa vào vị trí thì quả bom phát nổ.\nGiải thích: Hardly ... when. Đảo ngữ với động từ be: Hardly were we in position."
+        }
+      ]
+    }
+  ]
+}

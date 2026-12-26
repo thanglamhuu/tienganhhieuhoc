@@ -1,0 +1,114 @@
+{
+  "id": "section_b",
+  "sectionLabel": "B",
+  "type": "key_word_transformation",
+  "title": "B. Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "b11",
+      "number": 11,
+      "firstSentence": "We didn't have a birthday party for Jake; we took him to the cinema instead.",
+      "keyword": "INSTEAD",
+      "secondSentenceTemplate": "We took Jake to the cinema for his birthday ______ ______ ______ a party.",
+      "answer": "instead of having",
+      "acceptedAnswers": [
+        "instead of having"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi đưa Jake đi xem phim nhân dịp sinh nhật thay vì tổ chức tiệc.\nGiải thích: Cấu trúc 'instead of + V-ing' (thay vì làm gì). Sau giới từ 'of' động từ phải ở dạng V-ing: 'instead of having a party'."
+    },
+    {
+      "id": "b12",
+      "number": 12,
+      "firstSentence": "It doesn't surprise me that Sandra wants to live in Hollywood.",
+      "keyword": "JUST",
+      "secondSentenceTemplate": "It ______ ______ ______ ______ ______ want to live in Hollywood.",
+      "answer": "is just like Sandra to",
+      "acceptedAnswers": [
+        "is just like Sandra to",
+        "'s just like Sandra to",
+        "just like Sandra to"
+      ],
+      "explanation": "Dịch nghĩa: Muốn sống ở Hollywood đúng là tính cách của Sandra.\nGiải thích: Cấu trúc 'It's (just) like sb to do sth' (đúng là kiểu của ai đó khi làm gì; chẳng có gì ngạc nhiên khi ai làm vậy). 'It doesn't surprise me that...' = 'It is just like Sandra to want...'. Sách in đáp án 'just like Sandra to' (ngầm hiểu có 'is/'s' phía trước)."
+    },
+    {
+      "id": "b13",
+      "number": 13,
+      "firstSentence": "I'm sure the audience will go wild when you come on stage.",
+      "keyword": "BOUND",
+      "secondSentenceTemplate": "The audience ______ ______ ______ ______ wild when you come on stage.",
+      "answer": "is bound to go",
+      "acceptedAnswers": [
+        "is bound to go",
+        "are bound to go"
+      ],
+      "explanation": "Dịch nghĩa: Khán giả chắc chắn sẽ phát cuồng khi bạn bước lên sân khấu.\nGiải thích: Cấu trúc 'be bound to do sth' (chắc chắn sẽ làm gì) thay cho 'I'm sure ... will'. 'audience' là danh từ tập hợp nên dùng 'is' hoặc 'are' đều được: is/are bound to go."
+    },
+    {
+      "id": "b14",
+      "number": 14,
+      "firstSentence": "You shouldn't take food into the theatre.",
+      "keyword": "SUPPOSED",
+      "secondSentenceTemplate": "You ______ ______ ______ ______ ______ food into the theatre.",
+      "answer": "are not supposed to take",
+      "acceptedAnswers": [
+        "are not supposed to take",
+        "aren't supposed to take",
+        "'re not supposed to take"
+      ],
+      "explanation": "Dịch nghĩa: Bạn không được phép mang đồ ăn vào rạp hát.\nGiải thích: Cấu trúc 'be (not) supposed to do sth' (được/không được phép làm gì theo quy định). 'shouldn't take' = 'are not supposed to take'."
+    },
+    {
+      "id": "b15",
+      "number": 15,
+      "firstSentence": "At least he said he was sorry that he'd ruined my joke!",
+      "keyword": "APOLOGISED",
+      "secondSentenceTemplate": "At least he ______ ______ ______ my joke!",
+      "answer": "apologised for ruining",
+      "acceptedAnswers": [
+        "apologised for ruining",
+        "apologised to me for ruining",
+        "apologized for ruining",
+        "apologized to me for ruining"
+      ],
+      "explanation": "Dịch nghĩa: Ít ra thì anh ta cũng đã xin lỗi (tôi) vì làm hỏng câu đùa của tôi!\nGiải thích: Cấu trúc 'apologise (to sb) for + V-ing' (xin lỗi ai vì đã làm gì). Sau giới từ 'for' dùng V-ing: 'for ruining'. Có thể thêm 'to me'."
+    },
+    {
+      "id": "b16",
+      "number": 16,
+      "firstSentence": "My parents don't mind you staying with us after the concert.",
+      "keyword": "HAPPY",
+      "secondSentenceTemplate": "My parents ______ ______ ______ ______ ______ stay with us after the concert.",
+      "answer": "are happy for you to",
+      "acceptedAnswers": [
+        "are happy for you to",
+        "'re happy for you to"
+      ],
+      "explanation": "Dịch nghĩa: Bố mẹ tôi sẵn lòng để bạn ở lại nhà chúng tôi sau buổi hòa nhạc.\nGiải thích: Cấu trúc 'be happy for sb to do sth' (sẵn lòng để ai làm gì) tương đương 'don't mind sb doing sth'. Sau chỗ trống là 'stay' (nguyên mẫu) nên cần 'for you to'."
+    },
+    {
+      "id": "b17",
+      "number": 17,
+      "firstSentence": "Don't tease Libby as she doesn't like it.",
+      "keyword": "FUN",
+      "secondSentenceTemplate": "Don't ______ ______ ______ Libby as she doesn't like it.",
+      "answer": "make fun of",
+      "acceptedAnswers": [
+        "make fun of"
+      ],
+      "explanation": "Dịch nghĩa: Đừng chế giễu Libby vì cô ấy không thích điều đó.\nGiải thích: Cụm 'make fun of sb' (trêu chọc, chế giễu ai) = 'tease sb'. Sau 'Don't' dùng động từ nguyên mẫu 'make'."
+    },
+    {
+      "id": "b18",
+      "number": 18,
+      "firstSentence": "That play really affected me.",
+      "keyword": "IMPRESSION",
+      "secondSentenceTemplate": "That play really ______ ______ ______ ______ me.",
+      "answer": "made an impression on",
+      "acceptedAnswers": [
+        "made an impression on"
+      ],
+      "explanation": "Dịch nghĩa: Vở kịch đó thực sự đã để lại ấn tượng sâu sắc cho tôi.\nGiải thích: Collocation 'make an impression on sb' (gây ấn tượng, tác động mạnh tới ai). Câu gốc ở quá khứ (affected) nên dùng 'made'; giới từ đi kèm là 'on'."
+    }
+  ]
+}

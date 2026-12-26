@@ -1,0 +1,175 @@
+{
+  "id": "section_f",
+  "sectionLabel": "F",
+  "type": "key_word_transformation",
+  "title": "F. Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "f1",
+      "number": 1,
+      "firstSentence": "Was the concert fun?",
+      "keyword": "YOURSELF",
+      "secondSentenceTemplate": "Did ______ ______ ______ ______ the concert?",
+      "answer": "you enjoy yourself at",
+      "acceptedAnswers": [
+        "you enjoy yourself at"
+      ],
+      "explanation": "Dịch nghĩa: Bạn có vui ở buổi hòa nhạc không?\nGiải thích: 'enjoy yourself (at sth)' = vui vẻ, tận hưởng. Câu hỏi với 'Did' nên động từ nguyên mẫu 'enjoy'; chủ ngữ 'you' đi với đại từ phản thân 'yourself'."
+    },
+    {
+      "id": "f2",
+      "number": 2,
+      "firstSentence": "I'm sure Kelly will do well in the talent contest.",
+      "keyword": "BOUND",
+      "secondSentenceTemplate": "Kelly ______ ______ ______ ______ well in the talent contest.",
+      "answer": "is bound to do",
+      "acceptedAnswers": [
+        "is bound to do",
+        "'s bound to do"
+      ],
+      "explanation": "Dịch nghĩa: Kelly chắc chắn sẽ làm tốt trong cuộc thi tài năng.\nGiải thích: 'be bound to do sth' = chắc chắn sẽ làm gì. 'I'm sure Kelly will...' = 'Kelly is bound to do...'."
+    },
+    {
+      "id": "f3",
+      "number": 3,
+      "firstSentence": "Don't worry about your costume; concentrate on learning your lines!",
+      "keyword": "INSTEAD",
+      "secondSentenceTemplate": "Concentrate on learning your lines ______ ______ ______ about your costume!",
+      "answer": "instead of worrying",
+      "acceptedAnswers": [
+        "instead of worrying"
+      ],
+      "explanation": "Dịch nghĩa: Hãy tập trung học thuộc lời thoại thay vì lo lắng về trang phục!\nGiải thích: 'instead of + V-ing' = thay vì làm gì. Sau giới từ 'of' động từ phải ở dạng V-ing: 'worrying'."
+    },
+    {
+      "id": "f4",
+      "number": 4,
+      "firstSentence": "We got there early and so we didn't have to queue.",
+      "keyword": "AVOID",
+      "secondSentenceTemplate": "We managed to ______ ______ ______ ______ there early.",
+      "answer": "avoid queuing by getting",
+      "acceptedAnswers": [
+        "avoid queuing by getting",
+        "avoid queueing by getting",
+        "avoid the queue by getting"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi đã tránh được việc xếp hàng nhờ đến đó sớm.\nGiải thích: 'avoid + V-ing/sth' = tránh làm gì/tránh cái gì; 'by + V-ing' = bằng cách. Sách chấp nhận 'avoid queuing/queueing/the queue by getting'."
+    },
+    {
+      "id": "f5",
+      "number": 5,
+      "firstSentence": "Jason said he was sorry that he hadn't invited us to his party.",
+      "keyword": "APOLOGISED",
+      "secondSentenceTemplate": "Jason ______ ______ ______ ______ us to his party.",
+      "answer": "apologised for not inviting",
+      "acceptedAnswers": [
+        "apologised for not inviting",
+        "apologised for not having invited",
+        "apologized for not inviting",
+        "apologized for not having invited"
+      ],
+      "explanation": "Dịch nghĩa: Jason đã xin lỗi vì không mời chúng tôi đến bữa tiệc của anh ấy.\nGiải thích: 'apologise (to sb) for (not) doing sth' = xin lỗi vì (không) làm gì. Phủ định của danh động từ: 'not + V-ing'; có thể dùng 'not having invited' để nhấn mạnh việc đã xảy ra trước."
+    },
+    {
+      "id": "f6",
+      "number": 6,
+      "firstSentence": "I don't mind if you give me the money for the tickets later.",
+      "keyword": "HAPPY",
+      "secondSentenceTemplate": "I ______ ______ ______ ______ ______ give me the money for the tickets later.",
+      "answer": "am happy for you to",
+      "acceptedAnswers": [
+        "am happy for you to"
+      ],
+      "explanation": "Dịch nghĩa: Tôi sẵn lòng để bạn đưa tiền vé cho tôi sau.\nGiải thích: Cấu trúc 'be happy for sb to do sth' = sẵn lòng/vui lòng để ai làm gì. 'I don't mind if you...' = 'I am happy for you to...'."
+    },
+    {
+      "id": "f7",
+      "number": 7,
+      "firstSentence": "Doug isn't usually late.",
+      "keyword": "LIKE",
+      "secondSentenceTemplate": "It ______ ______ ______ ______ be late.",
+      "answer": "isn't like Doug to",
+      "acceptedAnswers": [
+        "isn't like Doug to",
+        "is not like Doug to"
+      ],
+      "explanation": "Dịch nghĩa: Đi muộn không giống tính Doug chút nào.\nGiải thích: Cấu trúc 'It is (not) like sb to do sth' = (không) giống tính cách ai khi làm gì. 'Doug isn't usually late' = 'It isn't like Doug to be late'."
+    },
+    {
+      "id": "f8",
+      "number": 8,
+      "firstSentence": "Sean plays the guitar very well.",
+      "keyword": "TALENTED",
+      "secondSentenceTemplate": "Sean ______ ______ ______ ______ the guitar.",
+      "answer": "is talented at playing",
+      "acceptedAnswers": [
+        "is talented at playing",
+        "is very talented at playing"
+      ],
+      "explanation": "Dịch nghĩa: Sean chơi đàn ghi-ta rất có tài.\nGiải thích: 'be talented at sth/doing' = có tài làm gì. Sau giới từ 'at' dùng V-ing 'playing'. Sách chấp nhận thêm 'very': 'is (very) talented at playing'."
+    },
+    {
+      "id": "f9",
+      "number": 9,
+      "firstSentence": "You shouldn't go backstage without a pass.",
+      "keyword": "SUPPOSED",
+      "secondSentenceTemplate": "You ______ ______ ______ ______ ______ backstage without a pass.",
+      "answer": "are not supposed to go",
+      "acceptedAnswers": [
+        "are not supposed to go",
+        "aren't supposed to go",
+        "'re not supposed to go"
+      ],
+      "explanation": "Dịch nghĩa: Bạn không được phép vào hậu trường nếu không có thẻ.\nGiải thích: 'be (not) supposed to do sth' = (không) được phép/phải làm gì theo quy định. 'shouldn't go' = 'are not supposed to go'."
+    },
+    {
+      "id": "f10",
+      "number": 10,
+      "firstSentence": "'I'll meet you outside the theatre at eight whatever happens,' said Dan to Kyle.",
+      "keyword": "PROMISED",
+      "secondSentenceTemplate": "Dan ______ ______ ______ ______ outside the theatre at eight.",
+      "answer": "promised to meet Kyle",
+      "acceptedAnswers": [
+        "promised to meet Kyle"
+      ],
+      "explanation": "Dịch nghĩa: Dan đã hứa gặp Kyle bên ngoài nhà hát lúc tám giờ.\nGiải thích: Tường thuật lời hứa: 'promise to do sth' = hứa làm gì. Tân ngữ của 'meet' là 'Kyle' (người nghe)."
+    },
+    {
+      "id": "f11",
+      "number": 11,
+      "firstSentence": "I can't understand why he won the award for best video.",
+      "keyword": "DESERVED",
+      "secondSentenceTemplate": "I don't think ______ ______ ______ ______ the award for best video.",
+      "answer": "he deserved to win",
+      "acceptedAnswers": [
+        "he deserved to win"
+      ],
+      "explanation": "Dịch nghĩa: Tôi không nghĩ là anh ta xứng đáng giành giải video hay nhất.\nGiải thích: 'deserve to do sth' = xứng đáng làm gì. Việc thắng giải đã xảy ra nên dùng quá khứ 'deserved'."
+    },
+    {
+      "id": "f12",
+      "number": 12,
+      "firstSentence": "In the end, it was a thoroughly enjoyable evening.",
+      "keyword": "PROVED",
+      "secondSentenceTemplate": "In the end, it ______ ______ ______ a thoroughly enjoyable evening.",
+      "answer": "proved to be",
+      "acceptedAnswers": [
+        "proved to be"
+      ],
+      "explanation": "Dịch nghĩa: Cuối cùng, đó hóa ra là một buổi tối vô cùng thú vị.\nGiải thích: 'prove (to be) sth' = hóa ra là, tỏ ra là. 'it was...' = 'it proved to be...'."
+    },
+    {
+      "id": "f13",
+      "number": 13,
+      "firstSentence": "I can't remember who you said had won.",
+      "keyword": "SAY",
+      "secondSentenceTemplate": "Who ______ ______ ______ ______ the winner?",
+      "answer": "did you say was",
+      "acceptedAnswers": [
+        "did you say was"
+      ],
+      "explanation": "Dịch nghĩa: Bạn đã nói ai là người thắng cuộc nhỉ?\nGiải thích: Câu hỏi với 'say': 'Who did you say was + ...?' – trợ động từ 'did' đứng sau từ để hỏi, động từ 'say' nguyên mẫu, rồi đến 'was the winner'."
+    }
+  ]
+}

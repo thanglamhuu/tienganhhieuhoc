@@ -1,0 +1,322 @@
+{
+  "title": "A. Circle the correct word.",
+  "type": "inline_choice",
+  "instruction": "Chọn từ đúng trong mỗi câu.",
+  "questions": [
+    {
+      "id": "a1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a1_g1",
+          "options": [
+            {
+              "id": "a1_g1_o1",
+              "text": "charity",
+              "isCorrect": false
+            },
+            {
+              "id": "a1_g1_o2",
+              "text": "union",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " I'm a member of is calling for a nationwide strike next week."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Công đoàn mà tôi là thành viên đang kêu gọi một cuộc đình công trên toàn quốc vào tuần tới.\nGiải thích: Kêu gọi đình công (strike) là việc của union (công đoàn – tổ chức bảo vệ quyền lợi người lao động). Charity là tổ chức từ thiện, không tổ chức đình công."
+    },
+    {
+      "id": "a2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "It's "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a2_g1",
+          "options": [
+            {
+              "id": "a2_g1_o1",
+              "text": "company",
+              "isCorrect": true
+            },
+            {
+              "id": "a2_g1_o2",
+              "text": "firm",
+              "isCorrect": false
+            },
+            {
+              "id": "a2_g1_o3",
+              "text": "business",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " policy not to allow the use of phones for personal calls during working hours."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Theo chính sách của công ty, không được dùng điện thoại cho các cuộc gọi cá nhân trong giờ làm việc.\nGiải thích: Cụm cố định company policy = chính sách của công ty. Firm/business về nghĩa gần giống nhưng không đi thành cụm cố định 'firm policy/business policy' với nghĩa này."
+    },
+    {
+      "id": "a3",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The recent "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a3_g1",
+          "options": [
+            {
+              "id": "a3_g1_o1",
+              "text": "raise",
+              "isCorrect": false
+            },
+            {
+              "id": "a3_g1_o2",
+              "text": "rise",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " in the cost of petrol has affected loads of small businesses round here."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Việc giá xăng tăng gần đây đã ảnh hưởng đến rất nhiều doanh nghiệp nhỏ quanh đây.\nGiải thích: a rise in + chi phí/giá cả/số lượng = sự tăng lên. Raise (danh từ) chủ yếu chỉ sự tăng lương (AmE, BrE dùng pay rise); động từ raise cần tân ngữ, còn rise thì không."
+    },
+    {
+      "id": "a4",
+      "segments": [
+        {
+          "type": "text",
+          "value": "In some professions, you have to "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a4_g1",
+          "options": [
+            {
+              "id": "a4_g1_o1",
+              "text": "retire",
+              "isCorrect": true
+            },
+            {
+              "id": "a4_g1_o2",
+              "text": "resign",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " when you're 60 or 65 years old."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Trong một số nghề, bạn phải nghỉ hưu khi 60 hoặc 65 tuổi.\nGiải thích: Nghỉ việc vì đến tuổi (60, 65) là retire (nghỉ hưu). Resign là tự xin thôi việc / từ chức, không liên quan đến tuổi tác."
+    },
+    {
+      "id": "a5",
+      "segments": [
+        {
+          "type": "text",
+          "value": "My grandfather gets a "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a5_g1",
+          "options": [
+            {
+              "id": "a5_g1_o1",
+              "text": "pension",
+              "isCorrect": true
+            },
+            {
+              "id": "a5_g1_o2",
+              "text": "promotion",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " from the company he used to work for."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Ông tôi nhận lương hưu từ công ty mà ông từng làm việc.\nGiải thích: Người đã nghỉ hưu nhận pension (lương hưu) từ công ty cũ. Promotion là sự thăng chức – chỉ dành cho người đang làm việc."
+    },
+    {
+      "id": "a6",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Not only did we all have to work "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a6_g1",
+          "options": [
+            {
+              "id": "a6_g1_o1",
+              "text": "overtime",
+              "isCorrect": true
+            },
+            {
+              "id": "a6_g1_o2",
+              "text": "promotion",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " this weekend, but we didn't get paid for it!"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Cuối tuần này chúng tôi không những phải làm thêm giờ mà còn không được trả tiền!\nGiải thích: Cụm work overtime = làm thêm giờ (overtime dùng như trạng từ). Không nói 'work promotion'."
+    },
+    {
+      "id": "a7",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Have you had any news about that "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a7_g1",
+          "options": [
+            {
+              "id": "a7_g1_o1",
+              "text": "work",
+              "isCorrect": false
+            },
+            {
+              "id": "a7_g1_o2",
+              "text": "job",
+              "isCorrect": true
+            },
+            {
+              "id": "a7_g1_o3",
+              "text": "career",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " you applied for yet?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bạn đã có tin gì về công việc mà bạn nộp đơn chưa?\nGiải thích: apply for a job = nộp đơn xin một công việc cụ thể; job là danh từ đếm được nên đi với 'that'. Work là danh từ không đếm được (công việc nói chung), career là sự nghiệp lâu dài – không 'apply for' được."
+    },
+    {
+      "id": "a8",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The starting "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a8_g1",
+          "options": [
+            {
+              "id": "a8_g1_o1",
+              "text": "salary",
+              "isCorrect": true
+            },
+            {
+              "id": "a8_g1_o2",
+              "text": "wage",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " is €20 000 per year."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Mức lương khởi điểm là 20.000 euro mỗi năm.\nGiải thích: Lương tính theo năm (per year) là salary. Wage là tiền công trả theo giờ/tuần. Cụm thường gặp: starting salary (lương khởi điểm)."
+    },
+    {
+      "id": "a9",
+      "segments": [
+        {
+          "type": "text",
+          "value": "You'll get a weekly "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a9_g1",
+          "options": [
+            {
+              "id": "a9_g1_o1",
+              "text": "pay",
+              "isCorrect": false
+            },
+            {
+              "id": "a9_g1_o2",
+              "text": "wage",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " of about €300 before deductions."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bạn sẽ nhận tiền công hằng tuần khoảng 300 euro trước khi bị khấu trừ.\nGiải thích: Tiền công trả theo tuần là wage (a weekly wage). Pay là danh từ không đếm được (tiền lương nói chung) nên không đi với mạo từ 'a'."
+    },
+    {
+      "id": "a10",
+      "segments": [
+        {
+          "type": "text",
+          "value": "She became a full-time member of "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a10_g1",
+          "options": [
+            {
+              "id": "a10_g1_o1",
+              "text": "employees",
+              "isCorrect": false
+            },
+            {
+              "id": "a10_g1_o2",
+              "text": "staff",
+              "isCorrect": true
+            },
+            {
+              "id": "a10_g1_o3",
+              "text": "employers",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " last year."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Năm ngoái cô ấy đã trở thành nhân viên chính thức làm toàn thời gian.\nGiải thích: Cụm cố định a member of staff = một nhân viên (staff là toàn bộ nhân viên của một tổ chức). Không nói 'a member of employees'; employers là chủ/người sử dụng lao động."
+    }
+  ]
+}

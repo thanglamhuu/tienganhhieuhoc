@@ -1,0 +1,105 @@
+{
+  "id": "section_b",
+  "sectionLabel": "B",
+  "type": "verb_form_gap_fill",
+  "title": "B. Complete the sentences by changing the form of the word in capitals when this is necessary.",
+  "instruction": "Điền dạng đúng của từ in hoa trong ngoặc vào chỗ trống (giữ nguyên nếu không cần đổi).",
+  "questions": [
+    {
+      "id": "b11",
+      "number": 11,
+      "beforeGap": "Dave left the office keys in a pub and he was sacked for being so ",
+      "afterGap": ".",
+      "bracketPrompt": "RESPONSIBLE",
+      "answer": "irresponsible",
+      "acceptedAnswers": [
+        "irresponsible"
+      ],
+      "explanation": "Dịch nghĩa: Dave để quên chìa khóa văn phòng ở quán rượu và anh ta bị sa thải vì quá vô trách nhiệm.\nGiải thích: Sau 'being so' cần một tính từ. Ngữ cảnh mang nghĩa tiêu cực (bị sa thải) nên thêm tiền tố phủ định: 'responsible' → 'irresponsible' (vô trách nhiệm)."
+    },
+    {
+      "id": "b12",
+      "number": 12,
+      "beforeGap": "'Leave it to me. I'll find a solution,' the manager said, ",
+      "afterGap": ".",
+      "bracketPrompt": "HELP",
+      "answer": "helpfully",
+      "acceptedAnswers": [
+        "helpfully"
+      ],
+      "explanation": "Dịch nghĩa: 'Cứ để tôi lo. Tôi sẽ tìm ra giải pháp,' người quản lý nói một cách nhiệt tình giúp đỡ.\nGiải thích: Bổ nghĩa cho động từ 'said' cần một trạng từ. 'help' → tính từ 'helpful' → trạng từ 'helpfully' (một cách sẵn lòng giúp đỡ)."
+    },
+    {
+      "id": "b13",
+      "number": 13,
+      "beforeGap": "All ",
+      "afterGap": " are asked to send their CV to Mrs Simpson in the Personnel Department.",
+      "bracketPrompt": "APPLY",
+      "answer": "applicants",
+      "acceptedAnswers": [
+        "applicants"
+      ],
+      "explanation": "Dịch nghĩa: Tất cả các ứng viên được yêu cầu gửi CV cho bà Simpson ở phòng Nhân sự.\nGiải thích: Sau 'All' cần danh từ số nhiều chỉ người (động từ 'are'). 'apply' → 'applicant' (người nộp đơn, ứng viên) → 'applicants'. Không dùng 'application' (đơn xin) vì người mới gửi CV."
+    },
+    {
+      "id": "b14",
+      "number": 14,
+      "beforeGap": "My job is to ",
+      "afterGap": " the telesales workers.",
+      "bracketPrompt": "SUPERVISE",
+      "answer": "supervise",
+      "acceptedAnswers": [
+        "supervise"
+      ],
+      "explanation": "Dịch nghĩa: Công việc của tôi là giám sát các nhân viên bán hàng qua điện thoại.\nGiải thích: Sau 'to' cần động từ nguyên mẫu, nên giữ nguyên 'supervise' (giám sát). Đề cho 'when this is necessary' nên có câu không cần đổi dạng."
+    },
+    {
+      "id": "b15",
+      "number": 15,
+      "beforeGap": "Carol has worked for us for over twenty years with great loyalty and ",
+      "afterGap": ".",
+      "bracketPrompt": "DEDICATE",
+      "answer": "dedication",
+      "acceptedAnswers": [
+        "dedication"
+      ],
+      "explanation": "Dịch nghĩa: Carol đã làm việc cho chúng tôi hơn hai mươi năm với lòng trung thành và sự tận tụy lớn lao.\nGiải thích: Song song với danh từ 'loyalty' sau 'and' nên cần danh từ. 'dedicate' → 'dedication' (sự cống hiến, tận tụy)."
+    },
+    {
+      "id": "b16",
+      "number": 16,
+      "beforeGap": "All our ",
+      "afterGap": " receive four weeks paid holiday per year.",
+      "bracketPrompt": "EMPLOY",
+      "answer": "employees",
+      "acceptedAnswers": [
+        "employees"
+      ],
+      "explanation": "Dịch nghĩa: Tất cả nhân viên của chúng tôi được nghỉ phép có lương bốn tuần mỗi năm.\nGiải thích: Sau 'All our' cần danh từ số nhiều chỉ người nhận kỳ nghỉ. 'employ' → 'employee' (người làm thuê, nhân viên) → 'employees'. Phân biệt với 'employer' (chủ, người thuê)."
+    },
+    {
+      "id": "b17",
+      "number": 17,
+      "beforeGap": "The managing director didn't think the suggestion would ever be ",
+      "afterGap": ", so we had to think of another solution.",
+      "bracketPrompt": "WORK",
+      "answer": "workable",
+      "acceptedAnswers": [
+        "workable"
+      ],
+      "explanation": "Dịch nghĩa: Giám đốc điều hành không nghĩ đề xuất đó có thể khả thi, nên chúng tôi phải nghĩ ra giải pháp khác.\nGiải thích: Sau 'would ever be' cần tính từ. 'work' → 'workable' (khả thi, có thể thực hiện được). Không dùng 'unworkable' vì câu đã có 'didn't think' mang nghĩa phủ định."
+    },
+    {
+      "id": "b18",
+      "number": 18,
+      "beforeGap": "It seems that Mr Jones lied about his ",
+      "afterGap": " on his application form.",
+      "bracketPrompt": "QUALIFY",
+      "answer": "qualifications",
+      "acceptedAnswers": [
+        "qualifications"
+      ],
+      "explanation": "Dịch nghĩa: Có vẻ ông Jones đã khai gian về bằng cấp của mình trong đơn xin việc.\nGiải thích: Sau tính từ sở hữu 'his' cần danh từ. 'qualify' → 'qualification' (bằng cấp, chứng chỉ); dùng số nhiều 'qualifications' vì nói chung về các bằng cấp."
+    }
+  ]
+}

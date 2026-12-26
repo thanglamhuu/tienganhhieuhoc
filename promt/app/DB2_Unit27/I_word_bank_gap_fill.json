@@ -1,0 +1,123 @@
+{
+  "title": "I. Complete using the words in the box. Use each word only once.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền từ trong khung vào chỗ trống, mỗi từ chỉ dùng một lần.",
+  "wordBank": [
+    "her",
+    "hers",
+    "it's",
+    "its",
+    "mine",
+    "my",
+    "their",
+    "theirs"
+  ],
+  "reuseAllowed": false,
+  "questions": [
+    {
+      "id": "i1",
+      "sentence": "Tell Michelle that it's my problem, not [gap] .",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "hers"
+          ],
+          "explanation": "Dịch nghĩa: Nói với Michelle rằng đó là vấn đề của tôi, không phải của cô ấy.\nGiải thích: Sau not không có danh từ → cần đại từ sở hữu thay cho 'her problem' → hers."
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "sentence": "Are you sure this isn't [gap] , because it looks just like the one I was given for Christmas?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "mine"
+          ],
+          "explanation": "Dịch nghĩa: Bạn có chắc đây không phải của tôi không, vì nó trông giống hệt cái tôi được tặng dịp Giáng sinh?\nGiải thích: Không có danh từ theo sau → đại từ sở hữu; người nói nói về đồ của mình → mine."
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "sentence": "Thanks for the offer, but I think I'll use [gap] own money.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "my"
+          ],
+          "explanation": "Dịch nghĩa: Cảm ơn lời đề nghị, nhưng tôi nghĩ tôi sẽ dùng tiền của chính mình.\nGiải thích: Trước own + danh từ phải dùng tính từ sở hữu; chủ ngữ I → my own money."
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "sentence": "I saw a wallet on the floor next to a couple of tourists and asked them if it was [gap] .",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "theirs"
+          ],
+          "explanation": "Dịch nghĩa: Tôi thấy một chiếc ví trên sàn cạnh một cặp du khách và hỏi họ có phải của họ không.\nGiải thích: Cuối câu, không có danh từ → đại từ sở hữu của them → theirs (không có dấu ')."
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "sentence": "Remind your sister to bring [gap] book to the lesson tomorrow.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "her"
+          ],
+          "explanation": "Dịch nghĩa: Nhắc em gái bạn mang sách của em ấy đến buổi học ngày mai.\nGiải thích: Trước danh từ book cần tính từ sở hữu; your sister → her."
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "sentence": "I'm not sure, but I think [gap] Mark's bag, isn't it?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "it's",
+            "it’s"
+          ],
+          "explanation": "Dịch nghĩa: Tôi không chắc, nhưng tôi nghĩ đó là túi của Mark, đúng không?\nGiải thích: Cần chủ ngữ + động từ (it is) → dạng rút gọn it's. Câu hỏi đuôi isn't it? xác nhận động từ là is."
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "sentence": "Could you make sure that your children don't leave [gap] toys in my garden again, please?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "their"
+          ],
+          "explanation": "Dịch nghĩa: Bạn làm ơn đảm bảo bọn trẻ nhà bạn đừng để đồ chơi của chúng trong vườn nhà tôi nữa nhé?\nGiải thích: Trước danh từ toys cần tính từ sở hữu; your children → their."
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "sentence": "What secrets do you think the Moon might be hiding within [gap] craters?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "its"
+          ],
+          "explanation": "Dịch nghĩa: Bạn nghĩ Mặt Trăng có thể đang giấu những bí mật gì trong các miệng hố của nó?\nGiải thích: Trước danh từ craters cần tính từ sở hữu của the Moon (vật) → its, không có dấu ' (it's = it is/has)."
+        }
+      ]
+    }
+  ]
+}

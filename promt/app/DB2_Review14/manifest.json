@@ -1,0 +1,25 @@
+{
+  "lesson": {"title": "Review 14 (Unit 27 & 28)", "accessType": "inbox", "description": ""},
+  "theory": null,
+  "vocab": [],
+  "exercises": [
+    {"letter": "A", "file": "A_one_word_gap_fill.json", "card": "one_word_gap_fill"},
+    {"letter": "B", "file": "B_verb_form_gap_fill.json", "card": "verb_form_gap_fill"},
+    {"letter": "C", "file": "C_key_word_transformation.json", "card": "key_word_transformation"},
+    {"letter": "D", "file": "D_sentence_matching.json", "card": "sentence_matching"},
+    {"letter": "E", "file": "E_choose_correct_answer.csv", "card": "imported", "title": "E. Choose the correct answer."}
+  ],
+  "answerKey": {
+    "A": ["make","out","for","done","made","by","for","put","on","slowed"],
+    "B": ["irresponsible","helpfully","applicants","supervise","dedication","employees","workable","qualifications"],
+    "C": ["sooner had Yuri qualified than","do women get promoted","did I realise","Tracy rang did I know","good for you to get","reached an agreement on|reached an agreement about|reached agreement on|reached agreement about","no circumstances are","later did I think of","a boring job was it"],
+    "D": ["D","A","F","C","G","B","E"],
+    "E": ["C","B","B","C","D","D","A"]
+  },
+  "notes": [
+    "A: chỉ nhận đáp án sách in (make, out, for...). Câu 1 có thể có người điền 'lodge/file' (lodge a complaint) nhưng sách chỉ cho 'make' nên chưa thêm.",
+    "B14: đáp án giữ nguyên 'supervise' (đề ghi 'when this is necessary').",
+    "C21: thêm biến thể chính tả Mỹ 'did I realize' vào acceptedAnswers (sách chỉ in 'did I realise').",
+    "C24: sách in 'reached (an) agreement on/about' → answer chính 'reached an agreement on' (template 4 ô), acceptedAnswers đủ 4 biến thể."
+  ]
+}

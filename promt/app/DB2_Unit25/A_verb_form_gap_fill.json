@@ -1,0 +1,122 @@
+{
+  "title": "A. Complete using the correct form of the verb in brackets.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Điền dạng đúng của động từ trong ngoặc vào chỗ trống.",
+  "questions": [
+    {
+      "id": "a1",
+      "beforeGap": "Don't you think it's time you ",
+      "afterGap": " Andrea the truth?",
+      "bracketPrompt": "tell",
+      "acceptedAnswers": [
+        "told"
+      ],
+      "explanation": "Dịch nghĩa: Bạn không nghĩ đã đến lúc bạn nói sự thật với Andrea sao?\nGiải thích: Cấu trúc It's time + S + V quá khứ đơn (quá khứ giả định) để nói việc lẽ ra nên làm ngay bây giờ: it's time you told."
+    },
+    {
+      "id": "a2",
+      "beforeGap": "What if we ",
+      "afterGap": " a villa by the sea for the summer?",
+      "bracketPrompt": "rent",
+      "acceptedAnswers": [
+        "rented",
+        "rent"
+      ],
+      "explanation": "Dịch nghĩa: Nếu chúng ta thuê một căn biệt thự bên biển cho mùa hè thì sao?\nGiải thích: What if + thì quá khứ (rented) khi tình huống ít khả năng xảy ra; What if + hiện tại (rent) khi có nhiều khả năng xảy ra. Sách chấp nhận cả hai."
+    },
+    {
+      "id": "a3",
+      "beforeGap": "I'd rather people ",
+      "afterGap": " me e-mails than ......... (phone) me.",
+      "bracketPrompt": "send",
+      "acceptedAnswers": [
+        "sent"
+      ],
+      "explanation": "Dịch nghĩa: Tôi muốn mọi người gửi e-mail cho tôi hơn là gọi điện cho tôi.\nGiải thích: Would rather + chủ ngữ khác (people) + V quá khứ đơn để nói mong muốn ở hiện tại/tương lai: I'd rather people sent."
+    },
+    {
+      "id": "a3b",
+      "beforeGap": "I'd rather people sent me e-mails than ",
+      "afterGap": " me.",
+      "bracketPrompt": "phone",
+      "acceptedAnswers": [
+        "phoned"
+      ],
+      "explanation": "Dịch nghĩa: Tôi muốn mọi người gửi e-mail cho tôi hơn là gọi điện cho tôi.\nGiải thích: Vế sau than song song với vế trước nên cũng chia quá khứ đơn: than phoned me (I'd rather people sent ... than phoned ...)."
+    },
+    {
+      "id": "a4",
+      "beforeGap": "Suppose you ",
+      "afterGap": " open a clothes shop. What kind of clothes would you stock?",
+      "bracketPrompt": "be going to",
+      "acceptedAnswers": [
+        "were going to"
+      ],
+      "explanation": "Dịch nghĩa: Giả sử bạn định mở một cửa hàng quần áo. Bạn sẽ bán loại quần áo nào?\nGiải thích: Suppose + thì quá khứ cho tình huống giả định (vế sau dùng would): be going to → were going to (chủ ngữ you)."
+    },
+    {
+      "id": "a5",
+      "beforeGap": "It's time to ",
+      "afterGap": " now.",
+      "bracketPrompt": "go",
+      "acceptedAnswers": [
+        "go"
+      ],
+      "explanation": "Dịch nghĩa: Đã đến lúc phải đi rồi.\nGiải thích: It's time + to V nguyên mẫu (không có chủ ngữ) → to go. Chỉ khi có chủ ngữ (It's time we went) mới dùng quá khứ."
+    },
+    {
+      "id": "a6",
+      "beforeGap": "If you ",
+      "afterGap": " a time machine, which era would you want to go back to?",
+      "bracketPrompt": "have",
+      "acceptedAnswers": [
+        "had"
+      ],
+      "explanation": "Dịch nghĩa: Nếu bạn có một cỗ máy thời gian, bạn muốn quay về thời đại nào?\nGiải thích: Câu điều kiện loại 2 (giả định không có thật ở hiện tại): If + quá khứ đơn (had), mệnh đề chính would + V."
+    },
+    {
+      "id": "a7",
+      "beforeGap": "Shelia would come with us if she ",
+      "afterGap": " work tomorrow.",
+      "bracketPrompt": "not have to",
+      "acceptedAnswers": [
+        "didn't have to",
+        "did not have to"
+      ],
+      "explanation": "Dịch nghĩa: Shelia sẽ đi cùng chúng ta nếu ngày mai cô ấy không phải đi làm.\nGiải thích: Câu điều kiện loại 2 (vế chính would come): If + quá khứ đơn phủ định → didn't have to, dù nói về ngày mai."
+    },
+    {
+      "id": "a8",
+      "beforeGap": "We'd rather you ",
+      "afterGap": " Brenda any more money – she's got to learn not to spend what she doesn't have.",
+      "bracketPrompt": "not lend",
+      "acceptedAnswers": [
+        "didn't lend",
+        "did not lend"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi muốn bạn đừng cho Brenda vay thêm tiền nữa – cô ấy phải học cách không tiêu số tiền mình không có.\nGiải thích: Would rather + chủ ngữ khác (you) + V quá khứ đơn, phủ định dùng didn't + V: we'd rather you didn't lend."
+    },
+    {
+      "id": "a9",
+      "beforeGap": "It's high time I ",
+      "afterGap": ".",
+      "bracketPrompt": "leave",
+      "acceptedAnswers": [
+        "left",
+        "was leaving"
+      ],
+      "explanation": "Dịch nghĩa: Đã đến lúc tôi phải đi rồi.\nGiải thích: It's high time + S + quá khứ đơn (left) hoặc quá khứ tiếp diễn (was leaving) để nói việc lẽ ra phải làm ngay. Sách chấp nhận cả hai."
+    },
+    {
+      "id": "a10",
+      "beforeGap": "What if we ",
+      "afterGap": " married? Would that make you happy?",
+      "bracketPrompt": "get",
+      "acceptedAnswers": [
+        "got",
+        "get"
+      ],
+      "explanation": "Dịch nghĩa: Nếu chúng ta kết hôn thì sao? Điều đó có làm em hạnh phúc không?\nGiải thích: What if + quá khứ (got) cho giả định ít khả năng, + hiện tại (get) cho khả năng cao hơn. Sách chấp nhận cả got và get."
+    }
+  ]
+}

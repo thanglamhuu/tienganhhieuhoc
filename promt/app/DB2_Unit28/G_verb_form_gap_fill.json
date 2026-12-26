@@ -1,0 +1,108 @@
+{
+  "title": "G. Cross out the incorrect word in each sentence and write the correct word on the line.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Tìm từ sai trong mỗi câu và viết từ đúng vào chỗ trống.",
+  "questions": [
+    {
+      "id": "g1",
+      "number": 1,
+      "beforeGap": "Sadie's quite good in typing.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanation": "Dịch nghĩa: Sadie đánh máy khá giỏi.\nGiải thích: Sai ở 'in' → sửa thành at. Cấu trúc good at sth/doing = giỏi về việc gì."
+    },
+    {
+      "id": "g2",
+      "number": 2,
+      "beforeGap": "Jimmy qualified at a doctor a couple of years ago.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": "Dịch nghĩa: Jimmy đã có bằng hành nghề bác sĩ cách đây vài năm.\nGiải thích: Sai ở 'at' → sửa thành as. qualify as + nghề (a doctor) = đủ tiêu chuẩn/có bằng hành nghề là…"
+    },
+    {
+      "id": "g3",
+      "number": 3,
+      "beforeGap": "You need to be good at languages to work in an interpreter.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": "Dịch nghĩa: Bạn cần giỏi ngoại ngữ để làm phiên dịch viên.\nGiải thích: Sai ở 'in' → sửa thành as. work as + nghề (an interpreter) = làm nghề gì; work in + lĩnh vực."
+    },
+    {
+      "id": "g4",
+      "number": 4,
+      "beforeGap": "It'll be good that Rudy to get some work experience this summer.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": "Dịch nghĩa: Mùa hè này có được chút kinh nghiệm làm việc sẽ tốt cho Rudy.\nGiải thích: Sai ở 'that' → sửa thành for. Cấu trúc it's good for sb to do sth = làm gì thì tốt cho ai."
+    },
+    {
+      "id": "g5",
+      "number": 5,
+      "beforeGap": "You've got to be experienced from dealing with difficult authors if you want to be an editor.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "in",
+        "with",
+        "at"
+      ],
+      "explanation": "Dịch nghĩa: Bạn phải có kinh nghiệm làm việc với những tác giả khó tính nếu muốn làm biên tập viên.\nGiải thích: Sai ở 'from' → sửa thành in (sách chấp nhận in/with/at). experienced in/at sth/doing = có kinh nghiệm về việc gì."
+    },
+    {
+      "id": "g6",
+      "number": 6,
+      "beforeGap": "We specialise for manufacturing tiles for the building industry.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "in"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi chuyên sản xuất gạch lát cho ngành xây dựng.\nGiải thích: Sai ở 'for' (thứ nhất) → sửa thành in. specialise in sth/doing = chuyên về việc gì."
+    },
+    {
+      "id": "g7",
+      "number": 7,
+      "beforeGap": "After qualifying as veterinary medicine, she decided to move to Yorkshire.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "in"
+      ],
+      "explanation": "Dịch nghĩa: Sau khi lấy bằng thú y, cô ấy quyết định chuyển đến Yorkshire.\nGiải thích: Sai ở 'as' → sửa thành in. qualify in + lĩnh vực (veterinary medicine); qualify as + nghề (a vet)."
+    },
+    {
+      "id": "g8",
+      "number": 8,
+      "beforeGap": "I'd love to work as advertising.  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "in"
+      ],
+      "explanation": "Dịch nghĩa: Tôi rất muốn làm việc trong ngành quảng cáo.\nGiải thích: Sai ở 'as' → sửa thành in. work in + ngành/lĩnh vực (advertising); work as + nghề."
+    },
+    {
+      "id": "g9",
+      "number": 9,
+      "beforeGap": "Joanne is training for become a trapeze artist at the moment!  → ",
+      "afterGap": "",
+      "bracketPrompt": "",
+      "acceptedAnswers": [
+        "to"
+      ],
+      "explanation": "Dịch nghĩa: Hiện Joanne đang tập luyện để trở thành nghệ sĩ nhào lộn trên xà đu!\nGiải thích: Sai ở 'for' → sửa thành to. train to do sth = được đào tạo/tập luyện để làm gì; sau đó là động từ nguyên mẫu become."
+    }
+  ]
+}

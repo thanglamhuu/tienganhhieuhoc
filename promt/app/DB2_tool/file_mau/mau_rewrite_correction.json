@@ -1,0 +1,25 @@
+{
+  "title": "Bài tập viết lại cụm từ bôi đậm (Rewrite Bold Phrase)",
+  "type": "rewrite_correction",
+  "instruction": "Correct the words or phrases in bold.",
+  "questions": [
+    {
+      "id": "rc1",
+      "originalSentence": "My dad is often getting up late on Saturday mornings.",
+      "boldPhrase": "is often getting up",
+      "acceptedAnswers": [
+        "often gets up"
+      ],
+      "explanation": "Saturday mornings chỉ thói quen lặp đi lặp lại vào sáng thứ Bảy, cần dùng hiện tại đơn (often gets up)."
+    },
+    {
+      "id": "rc2",
+      "originalSentence": "Are you speaking any other languages apart from English?",
+      "boldPhrase": "Are you speaking",
+      "acceptedAnswers": [
+        "Do you speak"
+      ],
+      "explanation": "Câu hỏi về khả năng ngôn ngữ lâu dài, thường trực, cần dùng hiện tại đơn (Do you speak)."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "phrasal_verb_transformation",
+  "title": "C. Write a phrasal verb in the correct form to replace the words in bold.",
+  "instruction": "Viết một cụm động từ (phrasal verb) ở dạng đúng để thay cho phần được đánh dấu.",
+  "questions": [
+    {
+      "id": "c19",
+      "number": 19,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "My dad "
+        },
+        {
+          "type": "italic",
+          "value": "fell asleep"
+        },
+        {
+          "type": "text",
+          "value": " during the film, as usual!"
+        }
+      ],
+      "acceptedAnswers": [
+        "dropped off",
+        "nodded off"
+      ],
+      "explanation": "Dịch nghĩa: Bố tôi lại ngủ gật trong lúc xem phim, như thường lệ!\nGiải thích: Phrasal verb 'drop off' (ngủ thiếp đi, ngủ gật) = fall asleep. Hành động trong quá khứ nên chia 'dropped off'."
+    },
+    {
+      "id": "c20",
+      "number": 20,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "I felt so "
+        },
+        {
+          "type": "italic",
+          "value": "disappointed"
+        },
+        {
+          "type": "text",
+          "value": " when my parents didn't come to watch me in the school play."
+        }
+      ],
+      "acceptedAnswers": [
+        "let down"
+      ],
+      "explanation": "Dịch nghĩa: Tôi cảm thấy thật thất vọng khi bố mẹ không đến xem tôi diễn vở kịch ở trường.\nGiải thích: Phrasal verb 'let sb down' (làm ai thất vọng); dạng bị động/tính từ 'feel let down' = cảm thấy thất vọng (disappointed)."
+    },
+    {
+      "id": "c21",
+      "number": 21,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Although they're partners in a comedy act, apparently they don't "
+        },
+        {
+          "type": "italic",
+          "value": "have a good relationship"
+        },
+        {
+          "type": "text",
+          "value": " with each other off stage."
+        }
+      ],
+      "acceptedAnswers": [
+        "get along",
+        "get on"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù họ là bạn diễn trong một tiết mục hài, nghe nói ngoài sân khấu họ không hợp nhau.\nGiải thích: Phrasal verb 'get along/on (with sb)' (hòa hợp, có quan hệ tốt với ai). Sau trợ động từ 'don't' dùng nguyên mẫu 'get'."
+    },
+    {
+      "id": "c22",
+      "number": 22,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Let's "
+        },
+        {
+          "type": "italic",
+          "value": "perform"
+        },
+        {
+          "type": "text",
+          "value": " a play at the end of term!"
+        }
+      ],
+      "acceptedAnswers": [
+        "put on"
+      ],
+      "explanation": "Dịch nghĩa: Cuối học kỳ chúng ta hãy dựng một vở kịch nhé!\nGiải thích: Phrasal verb 'put on (a play/show)' (dựng, trình diễn một vở kịch/chương trình). Sau 'Let's' dùng nguyên mẫu 'put on'."
+    },
+    {
+      "id": "c23",
+      "number": 23,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Fiona "
+        },
+        {
+          "type": "italic",
+          "value": "resembles"
+        },
+        {
+          "type": "text",
+          "value": " her mother; they both love playing board games!"
+        }
+      ],
+      "acceptedAnswers": [
+        "takes after"
+      ],
+      "explanation": "Dịch nghĩa: Fiona giống mẹ cô ấy; cả hai đều mê chơi cờ bàn!\nGiải thích: Phrasal verb 'take after sb' (giống ai trong gia đình, về tính cách hoặc ngoại hình) = resemble. Chủ ngữ số ít, thì hiện tại đơn nên chia 'takes after'."
+    },
+    {
+      "id": "c24",
+      "number": 24,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "I told Marcie that the word 'stupid' didn't appear in the dictionary and she "
+        },
+        {
+          "type": "italic",
+          "value": "believed"
+        },
+        {
+          "type": "text",
+          "value": " it!"
+        }
+      ],
+      "acceptedAnswers": [
+        "fell for"
+      ],
+      "explanation": "Dịch nghĩa: Tôi bảo Marcie là từ 'stupid' không có trong từ điển và cô ấy đã tin sái cổ!\nGiải thích: Phrasal verb 'fall for sth' (bị lừa, tin một lời nói dối/trò đùa). Thì quá khứ: 'fell for'."
+    },
+    {
+      "id": "c25",
+      "number": 25,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Laurel and Hardy will "
+        },
+        {
+          "type": "italic",
+          "value": "be remembered"
+        },
+        {
+          "type": "text",
+          "value": " as one of the greatest double acts in comedy history."
+        }
+      ],
+      "acceptedAnswers": [
+        "go down"
+      ],
+      "explanation": "Dịch nghĩa: Laurel và Hardy sẽ đi vào lịch sử như một trong những cặp đôi hài vĩ đại nhất của làng hài.\nGiải thích: Phrasal verb 'go down (in history) as sth' (được ghi nhớ, đi vào lịch sử như là...). Sau 'will' dùng nguyên mẫu 'go down'."
+    },
+    {
+      "id": "c26",
+      "number": 26,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "You can always "
+        },
+        {
+          "type": "italic",
+          "value": "trust"
+        },
+        {
+          "type": "text",
+          "value": " Uncle Colin to cheer you up when you're feeling miserable."
+        }
+      ],
+      "acceptedAnswers": [
+        "count on",
+        "rely on"
+      ],
+      "explanation": "Dịch nghĩa: Bạn luôn có thể trông cậy vào chú Colin để làm bạn vui lên khi bạn thấy buồn chán.\nGiải thích: Phrasal verb 'count on / rely on sb (to do sth)' (tin cậy, trông cậy vào ai làm gì) = trust. Sau 'can' dùng nguyên mẫu."
+    }
+  ]
+}

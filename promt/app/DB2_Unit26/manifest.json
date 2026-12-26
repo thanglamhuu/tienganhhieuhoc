@@ -1,0 +1,181 @@
+{
+  "lesson": {
+    "title": "Unit 26 Fashion and design",
+    "accessType": "inbox",
+    "description": "Thời trang và thiết kế"
+  },
+  "theory": null,
+  "vocab": [
+    {
+      "section": "1 Topic vocabulary in contrast",
+      "file": "vocab_1.csv"
+    },
+    {
+      "section": "2 Phrasal verbs",
+      "file": "vocab_2.csv"
+    },
+    {
+      "section": "3 Phrases and collocations",
+      "file": "vocab_3.csv"
+    },
+    {
+      "section": "4 Word patterns",
+      "file": "vocab_4.csv"
+    },
+    {
+      "section": "5 Word formation",
+      "file": "vocab_5.csv"
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "file": "A_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "B",
+      "file": "B_inline_choice.json",
+      "card": "inline_choice"
+    },
+    {
+      "letter": "C",
+      "file": "C_one_word_gap_fill.json",
+      "card": "one_word_gap_fill"
+    },
+    {
+      "letter": "D",
+      "file": "D_trac_nghiem.csv",
+      "card": "imported",
+      "title": "D. Choose the correct answer."
+    },
+    {
+      "letter": "E",
+      "file": "E_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "F",
+      "file": "F_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "G",
+      "file": "G_word_formation_capitals.json",
+      "card": "word_formation_capitals"
+    },
+    {
+      "letter": "H",
+      "file": "H_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    }
+  ],
+  "answerKey": {
+    "A": [
+      "appearance",
+      "matches",
+      "modern",
+      "clothing",
+      "glimpse",
+      "current",
+      "new",
+      "fit",
+      "cloth",
+      "suits",
+      "glanced",
+      "look"
+    ],
+    "B": [
+      "average",
+      "suit",
+      "wear",
+      "top",
+      "supplies",
+      "painted",
+      "manufacture",
+      "costume"
+    ],
+    "C": [
+      "did",
+      "into",
+      "off",
+      "down",
+      "up",
+      "out",
+      "up",
+      "up",
+      "on",
+      "out",
+      "over",
+      "up",
+      "show",
+      "on"
+    ],
+    "D": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "D",
+      "B",
+      "A",
+      "D",
+      "D",
+      "C",
+      "A",
+      "C",
+      "A"
+    ],
+    "E": [
+      "about",
+      "to",
+      "at",
+      "to",
+      "of",
+      "on|about",
+      "for",
+      "on",
+      "to",
+      "for"
+    ],
+    "F": [
+      "to see",
+      "to study",
+      "to work",
+      "to do",
+      "becoming",
+      "to be",
+      "to please",
+      "to forget"
+    ],
+    "G": [
+      "enthusiastic",
+      "advertisements|ads|adverts",
+      "fashionable",
+      "stylish",
+      "successful",
+      "attractive",
+      "beautiful",
+      "unexpectedly",
+      "similarity",
+      "stylist"
+    ],
+    "H": [
+      "unlike",
+      "desirable",
+      "indecisive",
+      "production",
+      "useless",
+      "dislike",
+      "beautifully",
+      "undecided"
+    ]
+  },
+  "notes": [
+    "G câu 2: sách chấp nhận advertisements/ads/adverts nhưng thẻ Word Formation chỉ nhận 1 đáp án (answer = advertisements); 'ads', 'adverts' đã ghi trong explanation.",
+    "A dùng thẻ Word Bank (từng câu) với reuseAllowed = true vì đề yêu cầu 'correct form' (matches, suits, glanced không trùng nguyên văn từ trong khung).",
+    "vocab_1: 'suit' xuất hiện 2 dòng (n. bộ com-lê / v. hợp với) như bảng sách — kiểm tra app có gộp trùng english không.",
+    "IPA từ vựng/câu ví dụ soạn thủ công theo phiên âm Anh–Anh (không có công cụ eSpeak trên máy), kiểu chữ khác Unit 22 (dùng æ thay vì a).",
+    "Lớp chữ Otochan PDF 154-160 bị lỗi dấu tiếng Việt; nghĩa đã được viết lại có dấu dựa trên bảng Otochan."
+  ]
+}

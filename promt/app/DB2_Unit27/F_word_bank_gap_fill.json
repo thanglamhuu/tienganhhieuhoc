@@ -1,0 +1,109 @@
+{
+  "title": "F. Complete the responses to these statements.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Hoàn thành câu đáp lại (So/Neither/Nor + trợ động từ + chủ ngữ).",
+  "wordBank": [],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "f1",
+      "sentence": "'I wish I had more money.' 'So [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "do I",
+            "do I."
+          ],
+          "explanation": "Dịch nghĩa: 'Ước gì tôi có nhiều tiền hơn.' 'Tôi cũng vậy.'\nGiải thích: Đồng tình với câu khẳng định dùng So + trợ động từ + S. Động từ chính là wish (hiện tại đơn) nên mượn do → So do I."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "sentence": "'We never seem to spend much time together in my family.' 'Neither [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "do we",
+            "do we."
+          ],
+          "explanation": "Dịch nghĩa: 'Gia đình tôi dường như chẳng bao giờ dành nhiều thời gian bên nhau.' 'Nhà mình cũng vậy.'\nGiải thích: Câu có never → mang nghĩa phủ định, đồng tình dùng Neither + trợ động từ. Động từ seem ở hiện tại đơn → do; người trả lời nói về gia đình mình nên dùng we → Neither do we."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "sentence": "'I'm not going to Jacob's party next Sunday.' 'Nor [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "am I",
+            "am I."
+          ],
+          "explanation": "Dịch nghĩa: 'Chủ nhật tới tôi sẽ không đi dự tiệc của Jacob.' 'Tôi cũng không.'\nGiải thích: Câu phủ định với am → Nor + am + I."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "sentence": "'I didn't do my homework last night.' 'Nor [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "did I",
+            "did I."
+          ],
+          "explanation": "Dịch nghĩa: 'Tối qua tôi không làm bài tập về nhà.' 'Tôi cũng không.'\nGiải thích: Câu phủ định quá khứ đơn (didn't) → Nor did I."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "sentence": "'I'll be on holiday this time next week.' 'So [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "will I",
+            "will I."
+          ],
+          "explanation": "Dịch nghĩa: 'Giờ này tuần sau tôi sẽ đang đi nghỉ.' 'Tôi cũng vậy.'\nGiải thích: Câu khẳng định với will ('ll) → So will I."
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "sentence": "'I had no idea Chris was getting married.' 'Neither [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "had I",
+            "did I",
+            "had I.",
+            "did I."
+          ],
+          "explanation": "Dịch nghĩa: 'Tôi không hề biết Chris sắp cưới.' 'Tôi cũng không.'\nGiải thích: had no idea mang nghĩa phủ định → Neither. Có thể coi had là động từ chính quá khứ đơn (Neither did I) hoặc lặp lại had (Neither had I); sách chấp nhận cả hai."
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "sentence": "'I should really get more exercise.' 'So [gap]'",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "should I",
+            "should I."
+          ],
+          "explanation": "Dịch nghĩa: 'Tôi thực sự nên tập thể dục nhiều hơn.' 'Tôi cũng vậy.'\nGiải thích: Câu khẳng định với động từ khuyết thiếu should → So should I."
+        }
+      ]
+    }
+  ]
+}

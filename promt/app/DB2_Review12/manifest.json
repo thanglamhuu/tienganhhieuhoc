@@ -1,0 +1,100 @@
+{
+  "lesson": {
+    "title": "Review 12 (Unit 23 & 24)",
+    "accessType": "inbox",
+    "description": ""
+  },
+  "theory": null,
+  "vocab": [],
+  "exercises": [
+    {
+      "letter": "A",
+      "file": "A_word_formation_capitals.json",
+      "card": "word_formation_capitals"
+    },
+    {
+      "letter": "B",
+      "file": "B_key_word_transformation.json",
+      "card": "key_word_transformation"
+    },
+    {
+      "letter": "C",
+      "file": "C_phrasal_verb_transformation.json",
+      "card": "phrasal_verb_transformation"
+    },
+    {
+      "letter": "D",
+      "file": "D_choose_correct_answer.csv",
+      "card": "imported",
+      "title": "D. Choose the correct answer."
+    },
+    {
+      "letter": "E",
+      "file": "E_choose_correct_answer.csv",
+      "card": "imported",
+      "title": "E. Choose the correct answer."
+    }
+  ],
+  "answerKey": {
+    "A": [
+      "entertainer",
+      "conversation",
+      "boredom",
+      "performances",
+      "currently",
+      "excitement",
+      "variety|variation",
+      "amusing",
+      "famous",
+      "actively"
+    ],
+    "B": [
+      "instead of having",
+      "just like Sandra to",
+      "is bound to go|are bound to go",
+      "are not supposed to take",
+      "apologised for ruining|apologised to me for ruining",
+      "are happy for you to",
+      "make fun of",
+      "made an impression on"
+    ],
+    "C": [
+      "dropped off",
+      "let down",
+      "get along|get on",
+      "put on",
+      "takes after",
+      "fell for",
+      "go down",
+      "count on|rely on"
+    ],
+    "D": [
+      "D",
+      "B",
+      "A",
+      "A",
+      "C",
+      "C",
+      "B",
+      "D"
+    ],
+    "E": [
+      "C",
+      "A",
+      "B",
+      "A",
+      "D",
+      "B",
+      "A",
+      "A"
+    ]
+  },
+  "notes": [
+    "Đáp án Review 12 nằm ở PDF 251 (trang sách 250), không phải 250.",
+    "A7: sách cho 'variety/variation'; thẻ Word Formation chỉ nhận 1 đáp án nên file chấm 'variety', 'variation' chỉ ghi trong explanation.",
+    "B12: sách in 'just like Sandra to' (thiếu 'is'); file lấy answer chính 'is just like Sandra to', vẫn chấp nhận ''s just like Sandra to' và 'just like Sandra to'.",
+    "B15: sách in lỗi chính tả 'applogised (to me) for ruining'; file dùng 'apologised', chấp nhận có/không 'to me' và cách viết 'apologized'.",
+    "C19: ngoài 'dropped off' của sách, file chấp nhận thêm 'nodded off' (cùng nghĩa ngủ gật).",
+    "C: sách in đậm từ cần thay ở cuối câu trong ngoặc; trong file từ đó được đặt vào đúng vị trí chỗ trống dưới dạng đoạn 'italic' (theo cách thẻ phrasal_verb_transformation hiển thị)."
+  ]
+}

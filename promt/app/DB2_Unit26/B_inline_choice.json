@@ -1,0 +1,247 @@
+{
+  "title": "B. Circle the correct word.",
+  "type": "inline_choice",
+  "instruction": "Chọn từ đúng trong mỗi câu.",
+  "questions": [
+    {
+      "id": "b1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Do you think the "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b1_g1",
+          "options": [
+            {
+              "id": "b1_g1_o1",
+              "text": "average",
+              "isCorrect": true
+            },
+            {
+              "id": "b1_g1_o2",
+              "text": "everyday",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " person is interested in fashion?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bạn có nghĩ người bình thường quan tâm đến thời trang không?\nGiải thích: 'the average person' = người bình thường, người dân trung bình (mức điển hình). 'everyday' = hằng ngày, thông thường, dùng cho sự vật (everyday clothes, everyday life), không dùng cho người."
+    },
+    {
+      "id": "b2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I wish Dad would get a new "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b2_g1",
+          "options": [
+            {
+              "id": "b2_g1_o1",
+              "text": "costume",
+              "isCorrect": false
+            },
+            {
+              "id": "b2_g1_o2",
+              "text": "suit",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " to wear for his job interview."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tôi ước bố sẽ mua một bộ com-lê mới để mặc đi phỏng vấn xin việc.\nGiải thích: 'suit' = bộ com-lê, bộ vest (áo khoác + quần cùng chất liệu), trang phục lịch sự đi phỏng vấn. 'costume' là trang phục hóa trang, đồ diễn."
+    },
+    {
+      "id": "b3",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I've got red hair, so I never "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b3_g1",
+          "options": [
+            {
+              "id": "b3_g1_o1",
+              "text": "put on",
+              "isCorrect": false
+            },
+            {
+              "id": "b3_g1_o2",
+              "text": "wear",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " red clothes or I'd look silly."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tôi có tóc đỏ, nên tôi không bao giờ mặc quần áo màu đỏ nếu không trông sẽ rất ngớ ngẩn.\nGiải thích: 'wear' = mặc, đang có trên người (trạng thái, thói quen). 'put on' là hành động mặc vào. Câu nói về thói quen 'never ...' và vẻ ngoài khi mặc nên dùng 'wear'."
+    },
+    {
+      "id": "b4",
+      "segments": [
+        {
+          "type": "text",
+          "value": "John got a really cool "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b4_g1",
+          "options": [
+            {
+              "id": "b4_g1_o1",
+              "text": "blouse",
+              "isCorrect": false
+            },
+            {
+              "id": "b4_g1_o2",
+              "text": "top",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " in town yesterday with Eminem on it."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Hôm qua John mua được một chiếc áo cực ngầu trên phố có in hình Eminem.\nGiải thích: 'top' = áo (mặc phần trên, dùng cho cả nam và nữ). 'blouse' là áo sơ mi nữ, không hợp với 'John'."
+    },
+    {
+      "id": "b5",
+      "segments": [
+        {
+          "type": "text",
+          "value": "India "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b5_g1",
+          "options": [
+            {
+              "id": "b5_g1_o1",
+              "text": "supplies",
+              "isCorrect": true
+            },
+            {
+              "id": "b5_g1_o2",
+              "text": "produces",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " the world with cheap clothes."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Ấn Độ cung cấp quần áo giá rẻ cho thế giới.\nGiải thích: Cấu trúc 'supply sb/sth with sth' = cung cấp cho ai cái gì. 'produce' (sản xuất) không đi với cấu trúc 'produce sb with sth'."
+    },
+    {
+      "id": "b6",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I'm going to get my nails "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b6_g1",
+          "options": [
+            {
+              "id": "b6_g1_o1",
+              "text": "dyed",
+              "isCorrect": false
+            },
+            {
+              "id": "b6_g1_o2",
+              "text": "painted",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " tomorrow."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Ngày mai tôi sẽ đi sơn móng tay.\nGiải thích: Cấu trúc nhờ vả 'get sth done'. Móng tay thì 'paint' (sơn phủ lên bề mặt). 'dye' là nhuộm cho màu ngấm vào (dye your hair, dye cloth)."
+    },
+    {
+      "id": "b7",
+      "segments": [
+        {
+          "type": "text",
+          "value": "During the "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b7_g1",
+          "options": [
+            {
+              "id": "b7_g1_o1",
+              "text": "design",
+              "isCorrect": false
+            },
+            {
+              "id": "b7_g1_o2",
+              "text": "manufacture",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " of the clothes, lasers are used to cut the material accurately."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Trong quá trình sản xuất quần áo, tia laser được dùng để cắt vải chính xác.\nGiải thích: 'manufacture' = sự sản xuất (bằng máy, số lượng lớn). Cắt vải bằng laser là công đoạn sản xuất, không phải giai đoạn 'design' (thiết kế, lên ý tưởng)."
+    },
+    {
+      "id": "b8",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Which "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "b8_g1",
+          "options": [
+            {
+              "id": "b8_g1_o1",
+              "text": "costume",
+              "isCorrect": true
+            },
+            {
+              "id": "b8_g1_o2",
+              "text": "suit",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " do you think I should wear to the fancy-dress party – the cowboy or the vampire?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bạn nghĩ tôi nên mặc bộ đồ hóa trang nào đến bữa tiệc hóa trang – cao bồi hay ma cà rồng?\nGiải thích: 'costume' = trang phục hóa trang, đồ diễn (cowboy, vampire) cho fancy-dress party. 'suit' là bộ com-lê."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "section_e",
+  "sectionLabel": "E",
+  "type": "sentence_matching",
+  "title": "E. Match to make sentences. There is one extra letter you will not use.",
+  "instruction": "Click vế trái rồi click vế phải tương ứng để ghép thành câu (có một vế thừa không dùng).",
+  "leftItems": [
+    {
+      "id": "e51",
+      "text": "When we can afford it, we're going to do"
+    },
+    {
+      "id": "e52",
+      "text": "Jason's thinking of dropping"
+    },
+    {
+      "id": "e53",
+      "text": "When the factory closed"
+    },
+    {
+      "id": "e54",
+      "text": "They should do away"
+    },
+    {
+      "id": "e55",
+      "text": "Let me take you out to dinner to make"
+    },
+    {
+      "id": "e56",
+      "text": "I never wanted a mortgage but I'm coming"
+    },
+    {
+      "id": "e57",
+      "text": "Cynthia's decided to set"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "round to the idea now.",
+      "matchId": "e56",
+      "explanation": "Dịch nghĩa: Tôi chưa bao giờ muốn vay thế chấp nhưng giờ tôi đang dần chấp nhận ý tưởng đó.\nGiải thích: Phrasal verb 'come (a)round to sth' (dần dần thay đổi ý kiến, chấp nhận điều gì)."
+    },
+    {
+      "id": "B",
+      "text": "up for forgetting your birthday.",
+      "matchId": "e55",
+      "explanation": "Dịch nghĩa: Để anh đưa em đi ăn tối để bù cho việc quên sinh nhật em nhé.\nGiải thích: Phrasal verb 'make up for sth' (bù đắp, đền bù cho điều gì)."
+    },
+    {
+      "id": "C",
+      "text": "with cheque books now that everyone has a credit card.",
+      "matchId": "e54",
+      "explanation": "Dịch nghĩa: Họ nên bỏ sổ séc đi vì giờ ai cũng có thẻ tín dụng.\nGiải thích: Phrasal verb 'do away with sth' (bãi bỏ, loại bỏ cái gì)."
+    },
+    {
+      "id": "D",
+      "text": "up the attic and turn it into a spare bedroom.",
+      "matchId": "e51",
+      "explanation": "Dịch nghĩa: Khi có đủ tiền, chúng tôi sẽ sửa sang lại gác mái và biến nó thành phòng ngủ phụ.\nGiải thích: Phrasal verb 'do up sth' (sửa sang, tân trang nhà cửa)."
+    },
+    {
+      "id": "E",
+      "text": "out of college and getting a job.",
+      "matchId": "e52",
+      "explanation": "Dịch nghĩa: Jason đang nghĩ đến việc bỏ học đại học và đi làm.\nGiải thích: Phrasal verb 'drop out of sth' (bỏ học giữa chừng). Sau 'thinking of' dùng V-ing: dropping ... and getting."
+    },
+    {
+      "id": "F",
+      "text": "out a number of different products in the next few months.",
+      "matchId": "",
+      "explanation": "Dịch nghĩa: Vế thừa: '... (sẽ) tung ra một loạt sản phẩm khác nhau trong vài tháng tới.'\nGiải thích: Vế này hợp với phrasal verb 'bring out' (tung ra sản phẩm), không vế trái nào có động từ phù hợp nên đây là vế thừa."
+    },
+    {
+      "id": "G",
+      "text": "up a small business producing temporary tattoos.",
+      "matchId": "e57",
+      "explanation": "Dịch nghĩa: Cynthia đã quyết định thành lập một doanh nghiệp nhỏ sản xuất hình xăm tạm thời.\nGiải thích: Phrasal verb 'set up sth' (thành lập, mở công ty/doanh nghiệp)."
+    },
+    {
+      "id": "H",
+      "text": "down, hundreds of workers lost their jobs.",
+      "matchId": "e53",
+      "explanation": "Dịch nghĩa: Khi nhà máy đóng cửa, hàng trăm công nhân mất việc.\nGiải thích: Phrasal verb 'close down' (đóng cửa hẳn, ngừng hoạt động)."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "lesson": {"title": "Review 13 (Unit 25 & 26)", "accessType": "inbox", "description": ""},
+  "theory": null,
+  "vocab": [],
+  "exercises": [
+    {"letter": "A", "file": "A_one_word_gap_fill.json", "card": "one_word_gap_fill"},
+    {"letter": "B", "file": "B_verb_form_gap_fill.json", "card": "verb_form_gap_fill"},
+    {"letter": "C", "file": "C_key_word_transformation.json", "card": "key_word_transformation"},
+    {"letter": "D", "file": "D_sentence_matching.json", "card": "sentence_matching"},
+    {"letter": "E", "file": "E_choose_correct_answer.csv", "card": "imported", "title": "E. Choose the correct answer."}
+  ],
+  "answerKey": {
+    "A": ["being","seems","of","on","for","at","for","on","example|instance","to"],
+    "B": ["stylist","similarity","expectations","decision","enthusiasm","production","beautiful","alike"],
+    "C": ["is about time you got","wish you wouldn't|wish you would not","wishes she had not worn|wishes she hadn't worn","despite it being|despite its being|despite the fact that it was|despite the fact it was","only I could|only I was able to","even though I begged her|though I begged her","would rather you didn't|would rather you did not","if I had something","of the fact that she|of the fact she"],
+    "D": ["C","F","A","G","D","B","E"],
+    "E": ["C","A","B","D","C","D","A"]
+  },
+  "notes": [
+    "C22: sách chấp nhận 'despite the fact that it was' (6 từ) dù đề giới hạn 2–5 từ; vẫn đưa vào acceptedAnswers theo sách.",
+    "C19: thêm biến thể 'It's about time you got' ('s about time you got) ngoài đáp án sách."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Bài tập chia động từ (Verb Form Gap Fill)",
+  "type": "verb_form_gap_fill",
+  "instruction": "Complete using the correct form of the verb in brackets.",
+  "questions": [
+    {
+      "id": "vfg1",
+      "beforeGap": "It’s the first time ",
+      "afterGap": " octopus!",
+      "bracketPrompt": "I / ever / eat",
+      "acceptedAnswers": [
+        "I've ever eaten",
+        "I have ever eaten"
+      ],
+      "explanation": "Cấu trúc It's the first time + S + hiện tại hoàn thành."
+    },
+    {
+      "id": "vfg2",
+      "beforeGap": "Sandy ",
+      "afterGap": " his sister since she went to university.",
+      "bracketPrompt": "not / see",
+      "acceptedAnswers": [
+        "hasn't seen",
+        "has not seen"
+      ],
+      "explanation": "Có 'since' nên mệnh đề chính dùng thì hiện tại hoàn thành."
+    }
+  ]
+}

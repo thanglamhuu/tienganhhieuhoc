@@ -1,0 +1,187 @@
+{
+  "lesson": {
+    "title": "Unit 27 Inversions / possessives",
+    "accessType": "inbox",
+    "description": "Đảo ngữ và sở hữu cách"
+  },
+  "theory": "ly_thuyet.md",
+  "vocab": [],
+  "exercises": [
+    {
+      "letter": "A",
+      "file": "A_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "B",
+      "file": "B_trac_nghiem.csv",
+      "card": "imported",
+      "title": "B. Choose the correct answer."
+    },
+    {
+      "letter": "C",
+      "file": "C_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "D",
+      "file": "D_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "E",
+      "file": "E_key_word_transformation.json",
+      "card": "key_word_transformation"
+    },
+    {
+      "letter": "F",
+      "file": "F_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "G",
+      "file": "G_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "H",
+      "file": "H_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "I",
+      "file": "I_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "J",
+      "file": "J_extra_word_find.json",
+      "card": "extra_word_find"
+    }
+  ],
+  "answerKey": {
+    "A": [
+      "when",
+      "than",
+      "than",
+      "when",
+      "than",
+      "when"
+    ],
+    "B": [
+      "C",
+      "B",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "B",
+      "A",
+      "D"
+    ],
+    "C": [
+      "had Tom opened",
+      "✓",
+      "did you pass|have you passed",
+      "I see",
+      "✓",
+      "are members of the public allowed",
+      "is the equipment to be used",
+      "did I think",
+      "was I|have I been",
+      "had I put"
+    ],
+    "D": [
+      "had I started",
+      "have I",
+      "do I like",
+      "it helps",
+      "do they see",
+      "did I realise",
+      "had everyone else left",
+      "is this",
+      "did I get",
+      "had I had",
+      "they showed",
+      "did I realise",
+      "was I fired",
+      "they kept"
+    ],
+    "E": [
+      "no circumstances are photographs permitted.",
+      "before have we faced such a serious problem as this.",
+      "only when Vanessa removed her hat did I realise it was her.",
+      "no point during the show did the audience laugh.",
+      "sooner had Patrick finished the e-mail than he sent it.",
+      "until the last few minutes was it clear who was going to win the match.",
+      "had Dennis passed his driving test when he had an accident.",
+      "when I read the evening paper did I learn the result of the match.",
+      "no circumstances will the president resign",
+      "no time during the trial did the accused show any emotion."
+    ],
+    "F": [
+      "do I.",
+      "do we.",
+      "am I.",
+      "did I.",
+      "will I.",
+      "had I.|did I.",
+      "should I."
+    ],
+    "G": [
+      "was",
+      "do",
+      "are",
+      "was",
+      "are",
+      "was",
+      "are",
+      "has"
+    ],
+    "H": [
+      "Billy's",
+      "my mum's",
+      "our next door neighbours'",
+      "George the Fifth's",
+      "people's",
+      "the Greenes'",
+      "women's",
+      "the boss's",
+      "Jack and Jill's",
+      "students'",
+      "children's",
+      "politicians'"
+    ],
+    "I": [
+      "hers",
+      "mine",
+      "my",
+      "theirs",
+      "her",
+      "it's",
+      "their",
+      "its"
+    ],
+    "J": [
+      "own",
+      "✓",
+      "boss",
+      "did",
+      "✓",
+      "its",
+      "desk",
+      "not",
+      "✓",
+      "have"
+    ]
+  },
+  "notes": [
+    "E3: trang đáp án in 'only when Vanessa removed her hat did I realise it was her.' (lặp chữ Only đã cho sẵn trong đề). File để answer chính là 'when Vanessa removed ...' và thêm biến thể 'only when ...' vào acceptedAnswers để khớp sách.",
+    "H1: trang đáp án không ghi câu 1 vì sách in sẵn mẫu 'Billy's' ở đề; answerKey H1 lấy theo mẫu in trong đề.",
+    "A: dùng word_bank_gap_fill với wordBank ['when','than'] (dùng lại được) vì đề chỉ cho chọn when/than, không có khung từ in trong sách.",
+    "F: đáp án sách có dấu chấm ('do I.'); file chấp nhận cả có và không có dấu chấm. F6 chấp nhận had I / did I.",
+    "E2, E5, E8: ngoài đáp án sách, file chấp nhận thêm biến thể hợp lý (bỏ 'before'; 'email'; 'Only after ...'). Cần giáo viên xem lại nếu muốn chấm chặt.",
+    "D: đoạn văn 'Hacker!' tách thành 14 câu verb_form_gap_fill, beforeGap có số (n) và đủ ngữ cảnh; câu 3–4, 11–12, 13–14 chung một câu gốc trong sách."
+  ]
+}

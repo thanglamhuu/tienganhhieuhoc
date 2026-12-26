@@ -1,0 +1,111 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "sentence_matching",
+  "title": "D. Match to make sentences.",
+  "instruction": "Nối vế trái với vế phải để tạo thành câu hoàn chỉnh.",
+  "leftItems": [
+    {
+      "id": "d1",
+      "text": "I put a lot of effort"
+    },
+    {
+      "id": "d2",
+      "text": "They've made their decision"
+    },
+    {
+      "id": "d3",
+      "text": "It's not in your interest to"
+    },
+    {
+      "id": "d4",
+      "text": "The secretary's kept me"
+    },
+    {
+      "id": "d5",
+      "text": "I don't know why you didn't apply"
+    },
+    {
+      "id": "d6",
+      "text": "I think we're all in agreement"
+    },
+    {
+      "id": "d7",
+      "text": "Dean's been out"
+    },
+    {
+      "id": "d8",
+      "text": "The shop hasn't been in"
+    },
+    {
+      "id": "d9",
+      "text": "I'm glad you're finally taking an interest"
+    },
+    {
+      "id": "d10",
+      "text": "Jason lives fairly near his place of"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "on hold for ages.",
+      "matchId": "d4",
+      "explanation": "Dịch nghĩa: Cô thư ký bắt tôi chờ máy rất lâu.\nGiải thích: keep sb on hold = để ai chờ máy (điện thoại)."
+    },
+    {
+      "id": "B",
+      "text": "about who's going to get promoted.",
+      "matchId": "d2",
+      "explanation": "Dịch nghĩa: Họ đã đưa ra quyết định về việc ai sẽ được thăng chức.\nGiải thích: make a decision about sth = đưa ra quyết định về việc gì."
+    },
+    {
+      "id": "C",
+      "text": "of work for over two months now.",
+      "matchId": "d7",
+      "explanation": "Dịch nghĩa: Dean đã thất nghiệp hơn hai tháng nay rồi.\nGiải thích: out of work = thất nghiệp."
+    },
+    {
+      "id": "D",
+      "text": "into writing this report.",
+      "matchId": "d1",
+      "explanation": "Dịch nghĩa: Tôi đã dồn rất nhiều công sức vào việc viết bản báo cáo này.\nGiải thích: put effort into sth/doing = dồn công sức vào việc gì."
+    },
+    {
+      "id": "E",
+      "text": "business long.",
+      "matchId": "d8",
+      "explanation": "Dịch nghĩa: Cửa hàng này mới kinh doanh chưa được bao lâu.\nGiải thích: in business = đang kinh doanh, đang hoạt động."
+    },
+    {
+      "id": "F",
+      "text": "in your work.",
+      "matchId": "d9",
+      "explanation": "Dịch nghĩa: Tôi mừng là cuối cùng bạn cũng quan tâm đến công việc của mình.\nGiải thích: take an interest in sth = quan tâm đến việc gì."
+    },
+    {
+      "id": "G",
+      "text": "for that position.",
+      "matchId": "d5",
+      "explanation": "Dịch nghĩa: Tôi không hiểu sao bạn lại không nộp đơn vào vị trí đó.\nGiải thích: apply for (a job/position) = nộp đơn xin (việc/vị trí)."
+    },
+    {
+      "id": "H",
+      "text": "accept a pay cut.",
+      "matchId": "d3",
+      "explanation": "Dịch nghĩa: Chấp nhận bị giảm lương không có lợi cho bạn đâu.\nGiải thích: it's (not) in your interest to do sth = (không) có lợi cho bạn khi làm gì; sau 'to' là động từ nguyên mẫu accept."
+    },
+    {
+      "id": "I",
+      "text": "work, doesn't he?",
+      "matchId": "d10",
+      "explanation": "Dịch nghĩa: Jason sống khá gần nơi làm việc của anh ấy, phải không?\nGiải thích: place of work = nơi làm việc."
+    },
+    {
+      "id": "J",
+      "text": "on this, aren't we?",
+      "matchId": "d6",
+      "explanation": "Dịch nghĩa: Tôi nghĩ tất cả chúng ta đều nhất trí về việc này, phải không?\nGiải thích: in agreement on sth = nhất trí về việc gì; câu hỏi đuôi 'aren't we?' khớp với 'we're'."
+    }
+  ]
+}

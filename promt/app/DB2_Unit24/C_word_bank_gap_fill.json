@@ -1,0 +1,112 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "word_bank_gap_fill",
+  "title": "C. Complete using the correct form of the phrasal verbs in the box.",
+  "instruction": "Điền dạng đúng của các cụm động từ trong khung vào chỗ trống.",
+  "wordBank": [
+    "come (a)round",
+    "go down",
+    "grow on",
+    "let down",
+    "name after",
+    "put on",
+    "take off"
+  ],
+  "reuseAllowed": false,
+  "questions": [
+    {
+      "id": "c1",
+      "sentence": "Marlon Brando will [gap] in history as one of the greatest actors of all time.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "go down"
+          ],
+          "explanation": "Dịch nghĩa: Marlon Brando sẽ được lưu danh trong lịch sử như một trong những diễn viên vĩ đại nhất mọi thời đại.\nGiải thích: 'go down (in history) as' = được ghi nhớ/lưu danh là... Sau 'will' dùng động từ nguyên mẫu 'go down'."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "sentence": "Our class is going to [gap] a play at the end of term.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "put on"
+          ],
+          "explanation": "Dịch nghĩa: Lớp chúng tôi sẽ dựng một vở kịch vào cuối học kỳ.\nGiải thích: 'put on a play/show' = tổ chức, dàn dựng một vở kịch/buổi diễn. Sau 'be going to' dùng nguyên mẫu 'put on'."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "sentence": "I didn't really like Madonna's new single when it came out, but it's starting to [gap] me now.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "grow on"
+          ],
+          "explanation": "Dịch nghĩa: Lúc mới ra mắt tôi không thích đĩa đơn mới của Madonna lắm, nhưng giờ tôi bắt đầu thích dần nó rồi.\nGiải thích: 'sth grows on you' = bạn dần dần thích cái gì hơn. Sau 'start to' dùng nguyên mẫu 'grow on'."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "sentence": "Did you know that the sandwich is [gap] the Earl of Sandwich?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "named after"
+          ],
+          "explanation": "Dịch nghĩa: Bạn có biết bánh sandwich được đặt theo tên Bá tước Sandwich không?\nGiải thích: 'name sth after sb' = đặt tên theo ai. Câu bị động 'be named after' nên dùng quá khứ phân từ 'named after'."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "sentence": "The band have really [gap] since appearing on the Video Music Awards show last month.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "taken off"
+          ],
+          "explanation": "Dịch nghĩa: Ban nhạc đã thực sự nổi lên rất nhanh kể từ khi xuất hiện tại lễ trao giải Video Music Awards tháng trước.\nGiải thích: 'take off' = trở nên thành công/nổi tiếng rất nhanh. Thì hiện tại hoàn thành với 'since': have + V3 → 'have taken off'."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "sentence": "The Eurovision Song Contest is [gap] again soon. Shall we organise a Eurovision party?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "coming around",
+            "coming round",
+            "coming (a)round"
+          ],
+          "explanation": "Dịch nghĩa: Cuộc thi Eurovision sắp diễn ra lần nữa rồi. Chúng ta tổ chức một bữa tiệc Eurovision nhé?\nGiải thích: 'come (a)round' = (sự kiện định kỳ) lại đến/diễn ra lần nữa. Thì hiện tại tiếp diễn chỉ tương lai gần: 'is coming (a)round'. Chấp nhận cả 'coming around' và 'coming round'."
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "sentence": "I felt completely [gap] when he refused to give me his autograph. I'm never going to buy another one of his CDs!",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "let down"
+          ],
+          "explanation": "Dịch nghĩa: Tôi thấy hoàn toàn thất vọng khi anh ấy từ chối ký tặng tôi. Tôi sẽ không bao giờ mua thêm đĩa CD nào của anh ấy nữa!\nGiải thích: 'let sb down' = làm ai thất vọng. 'feel let down' = cảm thấy bị làm cho thất vọng (quá khứ phân từ 'let down')."
+        }
+      ]
+    }
+  ]
+}

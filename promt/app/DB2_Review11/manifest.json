@@ -1,0 +1,19 @@
+{
+  "lesson": {"title": "Review 11 (Unit 21 & 22)", "accessType": "inbox", "description": ""},
+  "theory": null,
+  "vocab": [],
+  "exercises": [
+    {"letter": "A", "file": "A_word_formation_capitals.json", "card": "word_formation_capitals"},
+    {"letter": "B", "file": "B_sentence_matching.json", "card": "sentence_matching"},
+    {"letter": "C", "file": "C_key_word_transformation.json", "card": "key_word_transformation"},
+    {"letter": "D", "file": "D_choose_correct_answer.csv", "card": "imported", "title": "D. Choose the correct answer."},
+    {"letter": "E", "file": "E_choose_correct_answer.csv", "card": "imported", "title": "E. Choose the correct answer."}
+  ],
+  "answerKey": {
+    "A": ["poverty","wealthy","daily|everyday","luxuries","acceptable","assistance","economists","investment","valuable|invaluable","reality"],
+    "B": ["D","A","H","F","B","E","C","G"],
+    "C": ["was charged for|got charged for","this credit card belong to","a small amount of","cost a fortune|cost me a fortune","an apology from","saves me having|saves me from having","no notice of","am short of|am a bit short of|am a little short of","I borrow some money from"],
+    "D": ["B","A","D","C","D","C","C"],
+    "E": ["B","A","C","A","D","B","C"]
+  }
+}

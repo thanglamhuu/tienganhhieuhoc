@@ -1,0 +1,113 @@
+{
+  "title": "G. Write one word in each gap.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền MỘT từ vào mỗi chỗ trống.",
+  "wordBank": [],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "g1",
+      "sentence": "Such a long way [gap] it that we decided to go by train.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "was"
+          ],
+          "explanation": "Dịch nghĩa: Đường xa đến mức chúng tôi quyết định đi tàu.\nGiải thích: Đảo ngữ với Such: Such + a/an + (adj) + N + be + S + that ... Câu ở quá khứ (decided) → was."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "sentence": "So badly [gap] I play chess that I almost never agree to have a game.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "do"
+          ],
+          "explanation": "Dịch nghĩa: Tôi chơi cờ tệ đến mức hầu như không bao giờ nhận lời chơi một ván.\nGiải thích: Đảo ngữ với So + adv + trợ động từ + S + V. Động từ play ở hiện tại đơn → do."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "sentence": "Pupils are expected to behave politely, as [gap] members of staff.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "explanation": "Dịch nghĩa: Học sinh phải cư xử lịch sự, các nhân viên cũng vậy.\nGiải thích: as + trợ động từ + S (đảo ngữ) = ... cũng vậy. Lặp lại are (are expected) với chủ ngữ số nhiều members of staff."
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "sentence": "So tired [gap] I that I decided to lie down for a while.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "was"
+          ],
+          "explanation": "Dịch nghĩa: Tôi mệt đến mức quyết định nằm nghỉ một lúc.\nGiải thích: So + adj + be + S + that ... Quá khứ, chủ ngữ I → was."
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "sentence": "Such a threat to society [gap] you that I have no choice but to send you to prison.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "explanation": "Dịch nghĩa: Anh là mối đe dọa cho xã hội đến mức tôi không còn cách nào khác ngoài việc tống anh vào tù.\nGiải thích: Such + N + be + S + that ... Hiện tại, chủ ngữ you → are."
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "sentence": "So cold [gap] it last winter that all our pipes froze.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "was"
+          ],
+          "explanation": "Dịch nghĩa: Mùa đông năm ngoái lạnh đến mức tất cả đường ống nhà chúng tôi đều đóng băng.\nGiải thích: So + adj + be + S + that ... Có last winter → quá khứ → was."
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "sentence": "Calculators are banned from the examining room, as [gap] dictionaries and handheld computers.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "are"
+          ],
+          "explanation": "Dịch nghĩa: Máy tính bỏ túi bị cấm mang vào phòng thi, từ điển và máy tính cầm tay cũng vậy.\nGiải thích: as + be + S: lặp lại are (are banned) với chủ ngữ số nhiều dictionaries and handheld computers."
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "sentence": "I have been having very strange dreams lately, as [gap] my twin sister.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "has"
+          ],
+          "explanation": "Dịch nghĩa: Gần đây tôi hay gặp những giấc mơ rất lạ, chị em sinh đôi của tôi cũng vậy.\nGiải thích: as + trợ động từ + S. Câu đầu ở hiện tại hoàn thành tiếp diễn (have been having), chủ ngữ my twin sister số ít → has."
+        }
+      ]
+    }
+  ]
+}

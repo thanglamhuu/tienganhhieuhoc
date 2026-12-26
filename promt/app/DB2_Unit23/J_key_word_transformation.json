@@ -1,0 +1,97 @@
+{
+  "id": "section_j",
+  "sectionLabel": "J",
+  "type": "key_word_transformation",
+  "title": "J. Tick (✓) the correct sentences. If a sentence is incorrect, rewrite it correctly.",
+  "instruction": "Gõ ✓ nếu câu đúng, nếu sai thì viết lại cả câu cho đúng.",
+  "questions": [
+    {
+      "id": "j1",
+      "number": 1,
+      "firstSentence": "Looking through the window, a plane was passing overhead.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Looking through the window I saw a plane passing overhead.",
+      "acceptedAnswers": [
+        "Looking through the window I saw a plane passing overhead",
+        "Looking through the window I saw a plane pass overhead.",
+        "Looking through the window I saw a plane pass overhead"
+      ],
+      "explanation": "Dịch nghĩa: Nhìn qua cửa sổ, tôi thấy một chiếc máy bay bay ngang trên đầu.\nGiải thích: Lỗi 'dangling participle': câu gốc khiến 'a plane' thành người nhìn qua cửa sổ. Chủ ngữ của mệnh đề phân từ phải trùng với chủ ngữ câu chính → thêm 'I saw'."
+    },
+    {
+      "id": "j2",
+      "number": 2,
+      "firstSentence": "Realising that it was late, I ran all the way home.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "✓",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "Realising that it was late I ran all the way home.",
+        "Realising that it was late I ran all the way home"
+      ],
+      "explanation": "Câu đúng (✓). Dịch nghĩa: Nhận ra đã muộn, tôi chạy một mạch về nhà.\nGiải thích: Người nhận ra và người chạy đều là 'I'."
+    },
+    {
+      "id": "j3",
+      "number": 3,
+      "firstSentence": "Having examined me, I was given a prescription by the doctor.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Having examined me the doctor gave me a prescription.",
+      "acceptedAnswers": [
+        "Having examined me the doctor gave me a prescription"
+      ],
+      "explanation": "Dịch nghĩa: Khám cho tôi xong, bác sĩ kê cho tôi một đơn thuốc.\nGiải thích: Người khám là bác sĩ chứ không phải 'I' → chủ ngữ câu chính phải là 'the doctor' (dùng câu chủ động)."
+    },
+    {
+      "id": "j4",
+      "number": 4,
+      "firstSentence": "Turning on the television, the newsreader said there had been an explosion.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Turning on the television I heard the newsreader say there had been an explosion.",
+      "acceptedAnswers": [
+        "Turning on the television I heard the newsreader say there had been an explosion",
+        "Turning on the television I heard the newsreader saying there had been an explosion.",
+        "Turning on the television I heard the newsreader saying there had been an explosion"
+      ],
+      "explanation": "Dịch nghĩa: Bật TV lên, tôi nghe phát thanh viên nói đã có một vụ nổ.\nGiải thích: Người bật TV là 'I', không phải phát thanh viên → đổi chủ ngữ câu chính: 'I heard the newsreader say…'."
+    },
+    {
+      "id": "j5",
+      "number": 5,
+      "firstSentence": "Dropping the shopping bags on the kitchen floor, Mrs Moorcroft sighed and sat down heavily.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "✓",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "Dropping the shopping bags on the kitchen floor Mrs Moorcroft sighed and sat down heavily.",
+        "Dropping the shopping bags on the kitchen floor Mrs Moorcroft sighed and sat down heavily"
+      ],
+      "explanation": "Câu đúng (✓). Dịch nghĩa: Thả mấy túi đồ xuống sàn bếp, bà Moorcroft thở dài và ngồi phịch xuống.\nGiải thích: Người thả túi và người thở dài đều là Mrs Moorcroft."
+    },
+    {
+      "id": "j6",
+      "number": 6,
+      "firstSentence": "Having practised the piano, I decided to call one of my friends.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "✓",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "Having practised the piano I decided to call one of my friends.",
+        "Having practised the piano I decided to call one of my friends"
+      ],
+      "explanation": "Câu đúng (✓). Dịch nghĩa: Tập đàn piano xong, tôi quyết định gọi điện cho một người bạn.\nGiải thích: Phân từ hoàn thành diễn tả hành động xảy ra trước, cùng chủ ngữ 'I'."
+    }
+  ]
+}

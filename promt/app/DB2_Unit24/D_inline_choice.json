@@ -1,0 +1,245 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "inline_choice",
+  "title": "D. Circle the correct word.",
+  "instruction": "Chọn từ đúng trong mỗi câu.",
+  "questions": [
+    {
+      "id": "d1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I hope you're joking "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d1_g1",
+          "options": [
+            {
+              "id": "d1_g1_o1",
+              "text": "with",
+              "isCorrect": false
+            },
+            {
+              "id": "d1_g1_o2",
+              "text": "about",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " quitting your job!"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tôi hy vọng là bạn đang đùa về chuyện bỏ việc!\nGiải thích: 'joke about sth/doing' = đùa về chuyện gì. 'joke with sb' = đùa với ai (theo sau là người), còn ở đây theo sau là việc 'quitting your job'."
+    },
+    {
+      "id": "d2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Come in! "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d2_g1",
+          "options": [
+            {
+              "id": "d2_g1_o1",
+              "text": "Make",
+              "isCorrect": true
+            },
+            {
+              "id": "d2_g1_o2",
+              "text": "Have",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " yourself at home."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Mời vào! Cứ tự nhiên như ở nhà nhé.\nGiải thích: Thành ngữ cố định: 'Make yourself at home' = cứ tự nhiên như ở nhà. Không dùng 'have'."
+    },
+    {
+      "id": "d3",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Having taken part "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d3_g1",
+          "options": [
+            {
+              "id": "d3_g1_o1",
+              "text": "in",
+              "isCorrect": true
+            },
+            {
+              "id": "d3_g1_o2",
+              "text": "of",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " several amateur karaoke competitions, Daniel was determined to get himself a recording contract."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Sau khi đã tham gia vài cuộc thi karaoke nghiệp dư, Daniel quyết tâm giành cho mình một hợp đồng thu âm.\nGiải thích: 'take part in sth' = tham gia vào việc gì. Giới từ đi kèm là 'in'; 'be a part of sth' mới dùng 'of'."
+    },
+    {
+      "id": "d4",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Have "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d4_g1",
+          "options": [
+            {
+              "id": "d4_g1_o1",
+              "text": "fun",
+              "isCorrect": true
+            },
+            {
+              "id": "d4_g1_o2",
+              "text": "funny",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " at the concert tonight, won't you?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Đi xem hòa nhạc tối nay vui vẻ nhé!\nGiải thích: 'have fun' = vui vẻ, có khoảng thời gian vui. 'fun' là danh từ; 'funny' là tính từ (buồn cười), không đứng sau 'have'."
+    },
+    {
+      "id": "d5",
+      "segments": [
+        {
+          "type": "text",
+          "value": "What's wrong with boys playing "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d5_g1",
+          "options": [
+            {
+              "id": "d5_g1_o1",
+              "text": "with",
+              "isCorrect": true
+            },
+            {
+              "id": "d5_g1_o2",
+              "text": "in",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " dolls?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Con trai chơi búp bê thì có gì sai?\nGiải thích: 'play with sth/sb' = chơi với đồ vật/ai. 'play in' dùng cho nơi chốn hoặc 'play in a band/play' (tham gia diễn)."
+    },
+    {
+      "id": "d6",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The audience "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d6_g1",
+          "options": [
+            {
+              "id": "d6_g1_o1",
+              "text": "gave",
+              "isCorrect": false
+            },
+            {
+              "id": "d6_g1_o2",
+              "text": "showed",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " their appreciation for the cast by giving them a standing ovation."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Khán giả đã thể hiện sự tán thưởng dành cho dàn diễn viên bằng cách đứng dậy vỗ tay.\nGiải thích: Collocation 'show (one's) appreciation (for sb/sth)' = thể hiện sự cảm kích/tán thưởng. Không nói 'give appreciation'."
+    },
+    {
+      "id": "d7",
+      "segments": [
+        {
+          "type": "text",
+          "value": "We're thinking of "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "d7_g1",
+          "options": [
+            {
+              "id": "d7_g1_o1",
+              "text": "having",
+              "isCorrect": false
+            },
+            {
+              "id": "d7_g1_o2",
+              "text": "giving",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " Dad a surprise 40th birthday party."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi đang tính tổ chức một bữa tiệc sinh nhật bất ngờ mừng bố 40 tuổi.\nGiải thích: Cấu trúc 'give sb a party' = tổ chức tiệc cho ai (có tân ngữ chỉ người 'Dad' đứng ngay sau). 'have a party' không có tân ngữ người theo sau (phải nói 'have a party for Dad')."
+    },
+    {
+      "id": "d8",
+      "segments": [
+        {
+          "type": "choice",
+          "choiceGroupId": "d8_g1",
+          "options": [
+            {
+              "id": "d8_g1_o1",
+              "text": "Voicing",
+              "isCorrect": true
+            },
+            {
+              "id": "d8_g1_o2",
+              "text": "Speaking",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " your opinion on a live TV or radio discussion programme is not as easy as it sounds."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bày tỏ ý kiến của mình trên một chương trình thảo luận phát trực tiếp trên truyền hình hay đài phát thanh không dễ như người ta tưởng.\nGiải thích: Collocation 'voice an/one's opinion (about sth)' = nói lên, bày tỏ ý kiến. 'speak' không đi trực tiếp với 'opinion' (phải là 'speak your mind')."
+    }
+  ]
+}

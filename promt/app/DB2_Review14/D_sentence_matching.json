@@ -1,0 +1,81 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "sentence_matching",
+  "title": "D. Match to make sentences.",
+  "instruction": "Click vế trái rồi click vế phải tương ứng để chọn thành câu",
+  "leftItems": [
+    {
+      "id": "d28",
+      "text": "Ironworks Limited has closed"
+    },
+    {
+      "id": "d29",
+      "text": "Henry asked Janet to stand"
+    },
+    {
+      "id": "d30",
+      "text": "Mr Carter asked me to see"
+    },
+    {
+      "id": "d31",
+      "text": "I heard that Bigburger have taken"
+    },
+    {
+      "id": "d32",
+      "text": "Roger says he never set"
+    },
+    {
+      "id": "d33",
+      "text": "Apparently, Fatfoods are bringing"
+    },
+    {
+      "id": "d34",
+      "text": "I'm thinking of setting"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "in for him while he went into town.",
+      "matchId": "d29",
+      "explanation": "Dịch nghĩa: Henry nhờ Janet làm thay cho anh ấy trong lúc anh ấy vào thị trấn.\nGiải thích: Phrasal verb: 'stand in for sb' (làm thay, thế chỗ ai tạm thời)."
+    },
+    {
+      "id": "B",
+      "text": "out a new flavour of ice cream next month.",
+      "matchId": "d33",
+      "explanation": "Dịch nghĩa: Nghe nói tháng sau Fatfoods sẽ tung ra một vị kem mới.\nGiải thích: Phrasal verb: 'bring out sth' (tung ra, cho ra mắt sản phẩm mới)."
+    },
+    {
+      "id": "C",
+      "text": "over Cookright and plan to close some branches.",
+      "matchId": "d31",
+      "explanation": "Dịch nghĩa: Tôi nghe nói Bigburger đã thâu tóm Cookright và dự định đóng cửa một số chi nhánh.\nGiải thích: Phrasal verb: 'take over sth' (tiếp quản, mua lại một công ty)."
+    },
+    {
+      "id": "D",
+      "text": "down and 400 people have lost their jobs.",
+      "matchId": "d28",
+      "explanation": "Dịch nghĩa: Công ty Ironworks Limited đã đóng cửa và 400 người đã mất việc.\nGiải thích: Phrasal verb: 'close down' (đóng cửa hẳn, ngừng hoạt động – nói về doanh nghiệp)."
+    },
+    {
+      "id": "E",
+      "text": "up a business selling my own jewellery.",
+      "matchId": "d34",
+      "explanation": "Dịch nghĩa: Tôi đang tính mở một cơ sở kinh doanh bán đồ trang sức do chính mình làm.\nGiải thích: Phrasal verb: 'set up (a business)' (thành lập, mở công ty). Sau 'thinking of' dùng V-ing 'setting'."
+    },
+    {
+      "id": "F",
+      "text": "to the orders while he spoke to a customer.",
+      "matchId": "d30",
+      "explanation": "Dịch nghĩa: Ông Carter nhờ tôi lo các đơn hàng trong lúc ông ấy nói chuyện với một khách hàng.\nGiải thích: Phrasal verb: 'see to sth' (lo liệu, giải quyết việc gì)."
+    },
+    {
+      "id": "G",
+      "text": "out to become a millionaire – it just happened!",
+      "matchId": "d32",
+      "explanation": "Dịch nghĩa: Roger nói anh ấy chưa bao giờ đặt mục tiêu trở thành triệu phú – chuyện đó cứ thế xảy ra thôi!\nGiải thích: Phrasal verb: 'set out to do sth' (bắt tay vào làm gì với một mục đích rõ ràng, có ý định từ đầu). Phân biệt với 'set up' (thành lập)."
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "id": "section_h",
+  "sectionLabel": "H",
+  "type": "extra_word_find",
+  "title": "H. If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number.",
+  "instruction": "Dòng nào đúng thì đánh dấu ✓; dòng nào có một từ thừa thì chọn từ thừa đó.",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "tokens": [
+        {
+          "id": "h1_t1",
+          "text": "I"
+        },
+        {
+          "id": "h1_t2",
+          "text": "went"
+        },
+        {
+          "id": "h1_t3",
+          "text": "to"
+        },
+        {
+          "id": "h1_t4",
+          "text": "my"
+        },
+        {
+          "id": "h1_t5",
+          "text": "first"
+        },
+        {
+          "id": "h1_t6",
+          "text": "school"
+        },
+        {
+          "id": "h1_t7",
+          "text": "dance"
+        },
+        {
+          "id": "h1_t8",
+          "text": "last"
+        },
+        {
+          "id": "h1_t9",
+          "text": "Saturday"
+        },
+        {
+          "id": "h1_t10",
+          "text": "night"
+        },
+        {
+          "id": "h1_t11",
+          "text": "and"
+        },
+        {
+          "id": "h1_t12",
+          "text": "it"
+        },
+        {
+          "id": "h1_t13",
+          "text": "was"
+        },
+        {
+          "id": "h1_t14",
+          "text": "a"
+        },
+        {
+          "id": "h1_t15",
+          "text": "disaster!"
+        },
+        {
+          "id": "h1_t16",
+          "text": "If"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: Tôi đã đi buổi khiêu vũ đầu tiên ở trường vào tối thứ Bảy tuần trước và đó là một thảm họa! Giá mà\nGiải thích: Câu đúng (✓). Mọi từ đều cần thiết; 'If' mở đầu cụm If only ở dòng sau."
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "tokens": [
+        {
+          "id": "h2_t1",
+          "text": "only"
+        },
+        {
+          "id": "h2_t2",
+          "text": "that",
+          "isExtra": true
+        },
+        {
+          "id": "h2_t3",
+          "text": "I'd"
+        },
+        {
+          "id": "h2_t4",
+          "text": "thought"
+        },
+        {
+          "id": "h2_t5",
+          "text": "about"
+        },
+        {
+          "id": "h2_t6",
+          "text": "what"
+        },
+        {
+          "id": "h2_t7",
+          "text": "I"
+        },
+        {
+          "id": "h2_t8",
+          "text": "was"
+        },
+        {
+          "id": "h2_t9",
+          "text": "going"
+        },
+        {
+          "id": "h2_t10",
+          "text": "to"
+        },
+        {
+          "id": "h2_t11",
+          "text": "wear"
+        },
+        {
+          "id": "h2_t12",
+          "text": "a"
+        },
+        {
+          "id": "h2_t13",
+          "text": "bit"
+        },
+        {
+          "id": "h2_t14",
+          "text": "more"
+        },
+        {
+          "id": "h2_t15",
+          "text": "carefully."
+        },
+        {
+          "id": "h2_t16",
+          "text": "Although"
+        }
+      ],
+      "answer": "that",
+      "explanation": "Dịch nghĩa: tôi đã suy nghĩ kỹ hơn một chút về việc mình sẽ mặc gì. Mặc dù\nGiải thích: If only + S + quá khứ hoàn thành (If only I'd thought ...), không có 'that' sau if only → 'that' thừa."
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "tokens": [
+        {
+          "id": "h3_t1",
+          "text": "being",
+          "isExtra": true
+        },
+        {
+          "id": "h3_t2",
+          "text": "my"
+        },
+        {
+          "id": "h3_t3",
+          "text": "best"
+        },
+        {
+          "id": "h3_t4",
+          "text": "friend"
+        },
+        {
+          "id": "h3_t5",
+          "text": "Jenny"
+        },
+        {
+          "id": "h3_t6",
+          "text": "had"
+        },
+        {
+          "id": "h3_t7",
+          "text": "told"
+        },
+        {
+          "id": "h3_t8",
+          "text": "me"
+        },
+        {
+          "id": "h3_t9",
+          "text": "it"
+        },
+        {
+          "id": "h3_t10",
+          "text": "wasn't"
+        },
+        {
+          "id": "h3_t11",
+          "text": "that"
+        },
+        {
+          "id": "h3_t12",
+          "text": "kind"
+        },
+        {
+          "id": "h3_t13",
+          "text": "of"
+        },
+        {
+          "id": "h3_t14",
+          "text": "event,"
+        },
+        {
+          "id": "h3_t15",
+          "text": "I'd"
+        },
+        {
+          "id": "h3_t16",
+          "text": "decided"
+        }
+      ],
+      "answer": "being",
+      "explanation": "Dịch nghĩa: cô bạn thân Jenny đã bảo tôi rằng đó không phải kiểu sự kiện như vậy, tôi vẫn quyết định\nGiải thích: Although + mệnh đề (my best friend Jenny had told me ...), không đi với V-ing → 'being' thừa."
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "tokens": [
+        {
+          "id": "h4_t1",
+          "text": "to"
+        },
+        {
+          "id": "h4_t2",
+          "text": "look"
+        },
+        {
+          "id": "h4_t3",
+          "text": "really"
+        },
+        {
+          "id": "h4_t4",
+          "text": "grown-up"
+        },
+        {
+          "id": "h4_t5",
+          "text": "and"
+        },
+        {
+          "id": "h4_t6",
+          "text": "wear"
+        },
+        {
+          "id": "h4_t7",
+          "text": "a"
+        },
+        {
+          "id": "h4_t8",
+          "text": "dress"
+        },
+        {
+          "id": "h4_t9",
+          "text": "and"
+        },
+        {
+          "id": "h4_t10",
+          "text": "high-heeled"
+        },
+        {
+          "id": "h4_t11",
+          "text": "shoes."
+        },
+        {
+          "id": "h4_t12",
+          "text": "When"
+        },
+        {
+          "id": "h4_t13",
+          "text": "I"
+        },
+        {
+          "id": "h4_t14",
+          "text": "got"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: trông thật người lớn và mặc váy cùng giày cao gót. Khi tôi đến\nGiải thích: Câu đúng (✓). decide to look ... and (to) wear ... đúng cấu trúc."
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "tokens": [
+        {
+          "id": "h5_t1",
+          "text": "there,"
+        },
+        {
+          "id": "h5_t2",
+          "text": "I"
+        },
+        {
+          "id": "h5_t3",
+          "text": "looked"
+        },
+        {
+          "id": "h5_t4",
+          "text": "totally"
+        },
+        {
+          "id": "h5_t5",
+          "text": "ridiculous"
+        },
+        {
+          "id": "h5_t6",
+          "text": "and"
+        },
+        {
+          "id": "h5_t7",
+          "text": "some"
+        },
+        {
+          "id": "h5_t8",
+          "text": "people"
+        },
+        {
+          "id": "h5_t9",
+          "text": "started"
+        },
+        {
+          "id": "h5_t10",
+          "text": "laughing."
+        },
+        {
+          "id": "h5_t11",
+          "text": "Despite"
+        },
+        {
+          "id": "h5_t12",
+          "text": "of",
+          "isExtra": true
+        }
+      ],
+      "answer": "of",
+      "explanation": "Dịch nghĩa: nơi, trông tôi thật lố bịch và vài người bắt đầu cười. Bất chấp\nGiải thích: Despite không đi với 'of' (chỉ có in spite of) → 'of' thừa."
+    },
+    {
+      "id": "h6",
+      "number": 6,
+      "tokens": [
+        {
+          "id": "h6_t1",
+          "text": "this"
+        },
+        {
+          "id": "h6_t2",
+          "text": "slight"
+        },
+        {
+          "id": "h6_t3",
+          "text": "setback,"
+        },
+        {
+          "id": "h6_t4",
+          "text": "I"
+        },
+        {
+          "id": "h6_t5",
+          "text": "thought"
+        },
+        {
+          "id": "h6_t6",
+          "text": "I'd"
+        },
+        {
+          "id": "h6_t7",
+          "text": "hit"
+        },
+        {
+          "id": "h6_t8",
+          "text": "the"
+        },
+        {
+          "id": "h6_t9",
+          "text": "dance"
+        },
+        {
+          "id": "h6_t10",
+          "text": "floor."
+        },
+        {
+          "id": "h6_t11",
+          "text": "If"
+        },
+        {
+          "id": "h6_t12",
+          "text": "I"
+        },
+        {
+          "id": "h6_t13",
+          "text": "could"
+        },
+        {
+          "id": "h6_t14",
+          "text": "have",
+          "isExtra": true
+        },
+        {
+          "id": "h6_t15",
+          "text": "survive"
+        },
+        {
+          "id": "h6_t16",
+          "text": "that,"
+        }
+      ],
+      "answer": "have",
+      "explanation": "Dịch nghĩa: trục trặc nhỏ này, tôi nghĩ mình sẽ ra sàn nhảy. Nếu tôi vượt qua được chuyện đó,\nGiải thích: Điều kiện loại 2: If I could + V nguyên mẫu (could survive); 'survive' không phải V3 nên 'have' thừa."
+    },
+    {
+      "id": "h7",
+      "number": 7,
+      "tokens": [
+        {
+          "id": "h7_t1",
+          "text": "I"
+        },
+        {
+          "id": "h7_t2",
+          "text": "could"
+        },
+        {
+          "id": "h7_t3",
+          "text": "survive"
+        },
+        {
+          "id": "h7_t4",
+          "text": "anything."
+        },
+        {
+          "id": "h7_t5",
+          "text": "But"
+        },
+        {
+          "id": "h7_t6",
+          "text": "even"
+        },
+        {
+          "id": "h7_t7",
+          "text": "though",
+          "isExtra": true
+        },
+        {
+          "id": "h7_t8",
+          "text": "that"
+        },
+        {
+          "id": "h7_t9",
+          "text": "went"
+        },
+        {
+          "id": "h7_t10",
+          "text": "wrong!"
+        },
+        {
+          "id": "h7_t11",
+          "text": "One"
+        },
+        {
+          "id": "h7_t12",
+          "text": "of"
+        },
+        {
+          "id": "h7_t13",
+          "text": "my"
+        },
+        {
+          "id": "h7_t14",
+          "text": "heels"
+        }
+      ],
+      "answer": "though",
+      "explanation": "Dịch nghĩa: thì tôi có thể vượt qua mọi thứ. Nhưng ngay cả chuyện đó cũng hỏng bét! Một chiếc gót giày của tôi\nGiải thích: 'But even that went wrong!' – even ở đây nghĩa là 'ngay cả', theo sau là danh từ/đại từ 'that', không phải mệnh đề → 'though' thừa."
+    },
+    {
+      "id": "h8",
+      "number": 8,
+      "tokens": [
+        {
+          "id": "h8_t1",
+          "text": "snapped"
+        },
+        {
+          "id": "h8_t2",
+          "text": "–"
+        },
+        {
+          "id": "h8_t3",
+          "text": "even"
+        },
+        {
+          "id": "h8_t4",
+          "text": "if",
+          "isExtra": true
+        },
+        {
+          "id": "h8_t5",
+          "text": "though"
+        },
+        {
+          "id": "h8_t6",
+          "text": "my"
+        },
+        {
+          "id": "h8_t7",
+          "text": "shoes"
+        },
+        {
+          "id": "h8_t8",
+          "text": "were"
+        },
+        {
+          "id": "h8_t9",
+          "text": "brand"
+        },
+        {
+          "id": "h8_t10",
+          "text": "new"
+        },
+        {
+          "id": "h8_t11",
+          "text": "–"
+        },
+        {
+          "id": "h8_t12",
+          "text": "and"
+        },
+        {
+          "id": "h8_t13",
+          "text": "I"
+        },
+        {
+          "id": "h8_t14",
+          "text": "had"
+        },
+        {
+          "id": "h8_t15",
+          "text": "to"
+        },
+        {
+          "id": "h8_t16",
+          "text": "carry"
+        },
+        {
+          "id": "h8_t17",
+          "text": "them"
+        }
+      ],
+      "answer": "if",
+      "explanation": "Dịch nghĩa: bị gãy – dù giày của tôi còn mới tinh – và tôi phải xách chúng\nGiải thích: Chỉ có 'even though' (mặc dù), không nói 'even if though' → 'if' thừa."
+    },
+    {
+      "id": "h9",
+      "number": 9,
+      "tokens": [
+        {
+          "id": "h9_t1",
+          "text": "to"
+        },
+        {
+          "id": "h9_t2",
+          "text": "the"
+        },
+        {
+          "id": "h9_t3",
+          "text": "side"
+        },
+        {
+          "id": "h9_t4",
+          "text": "of"
+        },
+        {
+          "id": "h9_t5",
+          "text": "the"
+        },
+        {
+          "id": "h9_t6",
+          "text": "room."
+        },
+        {
+          "id": "h9_t7",
+          "text": "It"
+        },
+        {
+          "id": "h9_t8",
+          "text": "was"
+        },
+        {
+          "id": "h9_t9",
+          "text": "very"
+        },
+        {
+          "id": "h9_t10",
+          "text": "embarrassing!"
+        },
+        {
+          "id": "h9_t11",
+          "text": "Still,"
+        },
+        {
+          "id": "h9_t12",
+          "text": "despite"
+        },
+        {
+          "id": "h9_t13",
+          "text": "the"
+        },
+        {
+          "id": "h9_t14",
+          "text": "disastrous"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: sang một bên phòng. Thật xấu hổ! Dù vậy, bất chấp\nGiải thích: Câu đúng (✓). despite + cụm danh từ (the disastrous start) đúng cấu trúc."
+    },
+    {
+      "id": "h10",
+      "number": 10,
+      "tokens": [
+        {
+          "id": "h10_t1",
+          "text": "start"
+        },
+        {
+          "id": "h10_t2",
+          "text": "was,",
+          "isExtra": true
+        },
+        {
+          "id": "h10_t3",
+          "text": "Craig"
+        },
+        {
+          "id": "h10_t4",
+          "text": "Fielding"
+        },
+        {
+          "id": "h10_t5",
+          "text": "came"
+        },
+        {
+          "id": "h10_t6",
+          "text": "up"
+        },
+        {
+          "id": "h10_t7",
+          "text": "to"
+        },
+        {
+          "id": "h10_t8",
+          "text": "me"
+        },
+        {
+          "id": "h10_t9",
+          "text": "and"
+        },
+        {
+          "id": "h10_t10",
+          "text": "asked"
+        },
+        {
+          "id": "h10_t11",
+          "text": "me"
+        },
+        {
+          "id": "h10_t12",
+          "text": "if"
+        },
+        {
+          "id": "h10_t13",
+          "text": "I"
+        },
+        {
+          "id": "h10_t14",
+          "text": "wanted"
+        },
+        {
+          "id": "h10_t15",
+          "text": "to"
+        },
+        {
+          "id": "h10_t16",
+          "text": "go"
+        },
+        {
+          "id": "h10_t17",
+          "text": "out"
+        },
+        {
+          "id": "h10_t18",
+          "text": "with"
+        },
+        {
+          "id": "h10_t19",
+          "text": "him"
+        },
+        {
+          "id": "h10_t20",
+          "text": "next"
+        },
+        {
+          "id": "h10_t21",
+          "text": "Saturday."
+        },
+        {
+          "id": "h10_t22",
+          "text": "Of"
+        },
+        {
+          "id": "h10_t23",
+          "text": "course"
+        },
+        {
+          "id": "h10_t24",
+          "text": "I"
+        },
+        {
+          "id": "h10_t25",
+          "text": "said"
+        },
+        {
+          "id": "h10_t26",
+          "text": "no,"
+        },
+        {
+          "id": "h10_t27",
+          "text": "but"
+        },
+        {
+          "id": "h10_t28",
+          "text": "he"
+        },
+        {
+          "id": "h10_t29",
+          "text": "is"
+        },
+        {
+          "id": "h10_t30",
+          "text": "cute!"
+        },
+        {
+          "id": "h10_t31",
+          "text": "We'll"
+        },
+        {
+          "id": "h10_t32",
+          "text": "see"
+        },
+        {
+          "id": "h10_t33",
+          "text": "what"
+        },
+        {
+          "id": "h10_t34",
+          "text": "happens!"
+        }
+      ],
+      "answer": "was",
+      "explanation": "Dịch nghĩa: khởi đầu thảm họa, Craig Fielding đã đến và hỏi tôi có muốn đi chơi với cậu ấy vào thứ Bảy tới không. Tất nhiên tôi nói không, nhưng cậu ấy dễ thương lắm! Để xem chuyện gì sẽ xảy ra!\nGiải thích: despite + cụm danh từ (the disastrous start), không đi với động từ chia → 'was' thừa."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "section_g",
+  "sectionLabel": "G",
+  "type": "grammar_tense_choice",
+  "instruction": "Chọn (bỏ) nếu từ in đậm không cần thiết, giữ nguyên từ nếu bắt buộc phải có.",
+  "title": "G. Circle the words in bold which are not necessary.",
+  "paragraphSegments": [
+    {
+      "type": "text",
+      "value": "The number of options (1) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g1",
+      "options": [
+        {
+          "id": "g1_o1",
+          "text": "that",
+          "isCorrect": true,
+          "explanation": "Đúng: 'that' làm chủ ngữ của 'are available' → bắt buộc phải có."
+        },
+        {
+          "id": "g1_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: 'that' làm chủ ngữ của 'are available' → bắt buộc phải có."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " are available to us with (2) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g2",
+      "options": [
+        {
+          "id": "g2_o1",
+          "text": "which",
+          "isCorrect": true,
+          "explanation": "Đúng: Đứng sau giới từ 'with' (with which to fill…) → không bỏ được."
+        },
+        {
+          "id": "g2_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: Đứng sau giới từ 'with' (with which to fill…) → không bỏ được."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " to fill our leisure time is increasing all the time. While previous generations, (3) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g3",
+      "options": [
+        {
+          "id": "g3_o1",
+          "text": "who",
+          "isCorrect": true,
+          "explanation": "Đúng: Mệnh đề không xác định (có dấu phẩy) và 'who' làm chủ ngữ của 'lived' → không bỏ được."
+        },
+        {
+          "id": "g3_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: Mệnh đề không xác định (có dấu phẩy) và 'who' làm chủ ngữ của 'lived' → không bỏ được."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " lived before the electronic age, had musical instruments and card games (4) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g4",
+      "options": [
+        {
+          "id": "g4_o1",
+          "text": "that",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'that' làm tân ngữ của 'played' (they played [card games]) trong mệnh đề xác định → có thể lược bỏ."
+        },
+        {
+          "id": "g4_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'that' làm tân ngữ của 'played' (they played [card games]) trong mệnh đề xác định → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " they played to pass the time, we have PlayStations, computers, televisions and stereos. Although parents (5) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g5",
+      "options": [
+        {
+          "id": "g5_o1",
+          "text": "whose",
+          "isCorrect": true,
+          "explanation": "Đúng: 'whose' chỉ sở hữu (teenagers của các bậc cha mẹ) → không bao giờ lược bỏ."
+        },
+        {
+          "id": "g5_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: 'whose' chỉ sở hữu (teenagers của các bậc cha mẹ) → không bao giờ lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " teenagers spend a lot of time on these activities might worry about the effect (6) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g6",
+      "options": [
+        {
+          "id": "g6_o1",
+          "text": "which",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'which' làm tân ngữ của 'is having' (it is having [the effect]) trong mệnh đề xác định → có thể lược bỏ."
+        },
+        {
+          "id": "g6_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'which' làm tân ngữ của 'is having' (it is having [the effect]) trong mệnh đề xác định → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " it is having on them, for most of us they provide harmless fun, (7) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g7",
+      "options": [
+        {
+          "id": "g7_o1",
+          "text": "which",
+          "isCorrect": true,
+          "explanation": "Đúng: ', which' thay cho cả mệnh đề trước và làm chủ ngữ của 'is becoming' → không bỏ được."
+        },
+        {
+          "id": "g7_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: ', which' thay cho cả mệnh đề trước và làm chủ ngữ của 'is becoming' → không bỏ được."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " is becoming more important as life becomes more stressful. The television programmes (8) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g8",
+      "options": [
+        {
+          "id": "g8_o1",
+          "text": "which",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'which' làm tân ngữ của 'watch' trong mệnh đề xác định → có thể lược bỏ."
+        },
+        {
+          "id": "g8_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'which' làm tân ngữ của 'watch' trong mệnh đề xác định → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " we watch and the computer games (9) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g9",
+      "options": [
+        {
+          "id": "g9_o1",
+          "text": "that",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'that' làm tân ngữ của 'play' trong mệnh đề xác định → có thể lược bỏ."
+        },
+        {
+          "id": "g9_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'that' làm tân ngữ của 'play' trong mệnh đề xác định → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " we play all entertain us and, although there will always be people to (10) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g10",
+      "options": [
+        {
+          "id": "g10_o1",
+          "text": "whom",
+          "isCorrect": true,
+          "explanation": "Đúng: Đứng sau giới từ 'to' → không bỏ được."
+        },
+        {
+          "id": "g10_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: Đứng sau giới từ 'to' → không bỏ được."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " they seem a complete waste of time, the effect (11) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g11",
+      "options": [
+        {
+          "id": "g11_o1",
+          "text": "that",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'that' làm tân ngữ của 'have' (they have [the effect] on society) → có thể lược bỏ."
+        },
+        {
+          "id": "g11_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'that' làm tân ngữ của 'have' (they have [the effect] on society) → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " they have on society cannot be ignored. Entertainment is something (12) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g12",
+      "options": [
+        {
+          "id": "g12_o1",
+          "text": "which",
+          "isCorrect": false,
+          "explanation": "Sai: từ này không cần thiết. 'which' làm tân ngữ của 'need' (we all need [something]) → có thể lược bỏ."
+        },
+        {
+          "id": "g12_o2",
+          "text": "(bỏ)",
+          "isCorrect": true,
+          "explanation": "Đúng: 'which' làm tân ngữ của 'need' (we all need [something]) → có thể lược bỏ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " we all need and, as long as we're willing to pay, there will always be someone (13) "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "g13",
+      "options": [
+        {
+          "id": "g13_o1",
+          "text": "who",
+          "isCorrect": true,
+          "explanation": "Đúng: 'who' làm chủ ngữ của 'is willing' → bắt buộc phải có."
+        },
+        {
+          "id": "g13_o2",
+          "text": "(bỏ)",
+          "isCorrect": false,
+          "explanation": "Sai: 'who' làm chủ ngữ của 'is willing' → bắt buộc phải có."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " is willing to provide it."
+    }
+  ]
+}

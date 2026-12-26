@@ -1,0 +1,109 @@
+{
+  "title": "B. Complete using the correct form of the words in the box.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền dạng đúng của các từ trong khung vào chỗ trống.",
+  "wordBank": [
+    "commute",
+    "deliver",
+    "earn",
+    "gain",
+    "make",
+    "sack",
+    "win"
+  ],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "b1",
+      "sentence": "No sooner had Denzil [gap] the lottery than he decided to quit his job.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "won"
+          ],
+          "explanation": "Dịch nghĩa: Denzil vừa trúng xổ số là liền quyết định bỏ việc.\nGiải thích: win the lottery = trúng xổ số (giành được nhờ may mắn, không phải nhờ làm việc → không dùng earn). Sau 'No sooner had + S' cần quá khứ phân từ: win → won."
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "sentence": "How long does it take you to [gap] to work every day?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "commute"
+          ],
+          "explanation": "Dịch nghĩa: Mỗi ngày bạn mất bao lâu để đi đến chỗ làm?\nGiải thích: commute to work = đi lại hằng ngày từ nhà đến nơi làm việc. Sau 'take you to' dùng động từ nguyên mẫu: commute."
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "sentence": "How much does a state school teacher [gap] each year?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "earn",
+            "make"
+          ],
+          "explanation": "Dịch nghĩa: Một giáo viên trường công kiếm được bao nhiêu tiền mỗi năm?\nGiải thích: earn = kiếm được tiền nhờ làm việc; make (money) cũng dùng được với nghĩa này (sách chấp nhận earn/make). Sau trợ động từ 'does' dùng nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "sentence": "Over a hundred workers were [gap] redundant when the factory closed.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "made"
+          ],
+          "explanation": "Dịch nghĩa: Hơn một trăm công nhân đã bị cho thôi việc khi nhà máy đóng cửa.\nGiải thích: make sb redundant = cho ai thôi việc vì cắt giảm biên chế. Câu bị động 'were + V3' nên make → made."
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "sentence": "Our next-door neighbour was [gap] for stealing company property.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "sacked"
+          ],
+          "explanation": "Dịch nghĩa: Người hàng xóm sát vách nhà chúng tôi bị sa thải vì ăn cắp tài sản của công ty.\nGiải thích: sack = sa thải (vì phạm lỗi như ăn cắp). Câu bị động 'was + V3' nên sack → sacked."
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "sentence": "Does your local supermarket [gap]?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "deliver"
+          ],
+          "explanation": "Dịch nghĩa: Siêu thị gần nhà bạn có giao hàng tận nơi không?\nGiải thích: deliver = giao hàng (tận nhà). Sau trợ động từ 'Does' dùng động từ nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "sentence": "Rarely have I [gap] so much valuable experience in such a short space of time.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "gained"
+          ],
+          "explanation": "Dịch nghĩa: Hiếm khi tôi tích lũy được nhiều kinh nghiệm quý báu đến thế trong một khoảng thời gian ngắn như vậy.\nGiải thích: gain experience = tích lũy kinh nghiệm. Đảo ngữ 'Rarely have I + V3' (hiện tại hoàn thành) nên gain → gained."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "section_b",
+  "sectionLabel": "B",
+  "type": "sentence_matching",
+  "title": "B. Match to make sentences.",
+  "instruction": "Click vế trái rồi click vế phải tương ứng để chọn thành câu",
+  "leftItems": [
+    {
+      "id": "b11",
+      "text": "Sharon came"
+    },
+    {
+      "id": "b12",
+      "text": "I manage to put"
+    },
+    {
+      "id": "b13",
+      "text": "You can bank"
+    },
+    {
+      "id": "b14",
+      "text": "I don't know how they can get"
+    },
+    {
+      "id": "b15",
+      "text": "If you could make"
+    },
+    {
+      "id": "b16",
+      "text": "The shop's giving"
+    },
+    {
+      "id": "b17",
+      "text": "I'm saving"
+    },
+    {
+      "id": "b18",
+      "text": "I don't know what we're going to live"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "a little money by each month.",
+      "matchId": "b12",
+      "explanation": "Phrasal verb: 'put (money) by' (để dành, tiết kiệm tiền). Dịch: Mỗi tháng tôi cố gắng để dành được một ít tiền."
+    },
+    {
+      "id": "B",
+      "text": "out the cheque to Peardrop Limited, that would be fine.",
+      "matchId": "b15",
+      "explanation": "Phrasal verb: 'make out a cheque to sb' (viết séc, ghi tên người nhận trên séc). Dịch: Nếu anh có thể viết séc cho công ty Peardrop Limited thì tốt quá."
+    },
+    {
+      "id": "C",
+      "text": "up to buy a new DVD player.",
+      "matchId": "b17",
+      "explanation": "Phrasal verb: 'save up (to do sth)' (dành dụm tiền để làm gì). Dịch: Tôi đang dành dụm tiền để mua một đầu DVD mới."
+    },
+    {
+      "id": "D",
+      "text": "into some money when her aunt died.",
+      "matchId": "b11",
+      "explanation": "Phrasal verb: 'come into (money)' (được thừa kế, bỗng có được một khoản tiền). Dịch: Sharon được thừa hưởng một khoản tiền khi dì của cô ấy qua đời."
+    },
+    {
+      "id": "E",
+      "text": "away free software with every computer.",
+      "matchId": "b16",
+      "explanation": "Phrasal verb: 'give away' (tặng miễn phí, cho không). Dịch: Cửa hàng đang tặng kèm phần mềm miễn phí với mỗi chiếc máy tính."
+    },
+    {
+      "id": "F",
+      "text": "by on such a low salary.",
+      "matchId": "b14",
+      "explanation": "Phrasal verb: 'get by (on sth)' (xoay xở để sống được với một khoản tiền ít ỏi). Dịch: Tôi không biết làm sao họ có thể sống nổi với mức lương thấp như vậy."
+    },
+    {
+      "id": "G",
+      "text": "on now I've lost my job.",
+      "matchId": "b18",
+      "explanation": "Phrasal verb: 'live on sth' (sống nhờ vào khoản tiền/thứ gì). Dịch: Tôi không biết bây giờ chúng tôi sẽ sống bằng gì khi tôi đã mất việc."
+    },
+    {
+      "id": "H",
+      "text": "on house prices coming down soon.",
+      "matchId": "b13",
+      "explanation": "Phrasal verb: 'bank on sth/doing sth' (trông chờ, tin chắc vào điều gì). Dịch: Bạn có thể tin chắc là giá nhà sẽ sớm giảm."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Bài tập điền từ đoạn văn (Word Bank Paragraph)",
+  "type": "word_bank_gap_fill",
+  "instruction": "Read the text and complete the gaps using the words in the box.",
+  "isParagraphMode": true,
+  "wordBank": [
+    "languages",
+    "interesting",
+    "difficult",
+    "practice"
+  ],
+  "reuseAllowed": false,
+  "questions": [
+    {
+      "id": "para_q1",
+      "sentence": "Learning new [gap] can be a very ",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "languages"
+          ],
+          "explanation": "learning new languages (học các ngôn ngữ mới)."
+        }
+      ]
+    },
+    {
+      "id": "para_q2",
+      "sentence": "[gap] experience. Although it is sometimes ",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "interesting"
+          ],
+          "explanation": "an interesting experience (trải nghiệm thú vị)."
+        }
+      ]
+    },
+    {
+      "id": "para_q3",
+      "sentence": "[gap], you can improve if you ",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "difficult"
+          ],
+          "explanation": "it is sometimes difficult (đôi khi khó khăn)."
+        }
+      ]
+    },
+    {
+      "id": "para_q4",
+      "sentence": "[gap] every day.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "practice"
+          ],
+          "explanation": "practice every day (luyện tập mỗi ngày)."
+        }
+      ]
+    }
+  ]
+}

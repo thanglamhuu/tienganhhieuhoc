@@ -1,0 +1,41 @@
+{
+  "lesson": {"title": "Unit 28 Work and business", "accessType": "inbox", "description": "Công việc và kinh doanh"},
+  "theory": null,
+  "vocab": [
+    {"section": "1 Topic vocabulary in contrast", "file": "vocab_1.csv"},
+    {"section": "2 Phrasal verbs", "file": "vocab_2.csv"},
+    {"section": "3 Phrases and collocations", "file": "vocab_3.csv"},
+    {"section": "4 Word patterns", "file": "vocab_4.csv"},
+    {"section": "5 Word formation", "file": "vocab_5.csv"}
+  ],
+  "exercises": [
+    {"letter": "A", "file": "A_inline_choice.json", "card": "inline_choice"},
+    {"letter": "B", "file": "B_word_bank_gap_fill.json", "card": "word_bank_gap_fill"},
+    {"letter": "C", "file": "C_one_word_gap_fill.json", "card": "one_word_gap_fill"},
+    {"letter": "D", "file": "D_sentence_matching.json", "card": "sentence_matching"},
+    {"letter": "E", "file": "E_word_bank_gap_fill.json", "card": "word_bank_gap_fill"},
+    {"letter": "F", "file": "F_trac_nghiem.csv", "card": "imported", "title": "F. Choose the correct answer."},
+    {"letter": "G", "file": "G_verb_form_gap_fill.json", "card": "verb_form_gap_fill"},
+    {"letter": "H", "file": "H_verb_form_gap_fill.json", "card": "verb_form_gap_fill"},
+    {"letter": "I", "file": "I_word_formation_capitals.json", "card": "word_formation_capitals"}
+  ],
+  "answerKey": {
+    "A": ["union","company","rise","retire","pension","overtime","job","salary","wage","staff"],
+    "B": ["won","commute","earn|make","made","sacked","deliver","gained"],
+    "C": ["in","over","through","out","down","turned","up","see","to","on","out","out","up","down"],
+    "D": ["D","B","H","A","G","J","C","E","F","I"],
+    "E": ["of","day","on","at","attend","doing|in","does","with|for","of|in"],
+    "F": ["B","C","A","D","B","D"],
+    "G": ["at","as","as","for","in|with|at","in","in","in","to"],
+    "H": ["machinery","works","industrial","supervision","workers","additional","commercial","dedication","unworkable"],
+    "I": ["unemployed","employment","management","effective","professionally","irresponsible","meeting","employer|employers","application","helpful","qualifications"]
+  },
+  "notes": [
+    "Trang đáp án Unit 28 nằm ở PDF 253 (A–C1..6) và tiếp sang PDF 254 (C7–I).",
+    "G (Cross out the incorrect word…) không có thẻ riêng: dùng verb_form_gap_fill, câu sai hiển thị nguyên văn, học sinh gõ từ đúng; bracketPrompt để trống để không lộ từ sai. Câu 5 nhận in/with/at như sách.",
+    "I8: sách cho 'employer(s)'; thẻ Word Formation chỉ nhận 1 đáp án nên dùng 'employer', đã ghi trong explanation.",
+    "C: đoạn văn chép từ ảnh trang 174 (PDF); tiêu đề bài đọc đưa vào instruction.",
+    "IPA từ vựng và câu ví dụ soạn tay theo phiên âm Anh–Anh (dạng dấu nhấn đặt trước nguyên âm như Unit 22), nên được người kiểm tra lướt lại.",
+    "Ví dụ từ vựng lấy từ câu bài tập của Unit 28; một số câu dài trong bài đọc C và I được cắt gọn quanh từ cần minh họa."
+  ]
+}

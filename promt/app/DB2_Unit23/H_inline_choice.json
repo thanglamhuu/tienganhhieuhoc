@@ -1,0 +1,307 @@
+{
+  "title": "H. Circle the correct word or phrase.",
+  "type": "inline_choice",
+  "instruction": "Chọn từ hoặc cụm từ đúng để hoàn thành mỗi câu.",
+  "questions": [
+    {
+      "id": "h1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Before "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h1_g1",
+          "options": [
+            {
+              "id": "h1_g1_o1",
+              "text": "meeting",
+              "isCorrect": true
+            },
+            {
+              "id": "h1_g1_o2",
+              "text": "met",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " Harriet, I never knew what real love was."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Trước khi gặp Harriet, tôi chưa bao giờ biết tình yêu thật sự là gì.\nGiải thích: Sau giới từ/liên từ 'before' dùng phân từ hiện tại V-ing (before meeting)."
+    },
+    {
+      "id": "h2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I'm sure that after "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h2_g1",
+          "options": [
+            {
+              "id": "h2_g1_o1",
+              "text": "passing",
+              "isCorrect": true
+            },
+            {
+              "id": "h2_g1_o2",
+              "text": "passed",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " your exam, you'll feel a lot better."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tôi chắc rằng sau khi thi đỗ, bạn sẽ thấy dễ chịu hơn nhiều.\nGiải thích: Sau 'after' dùng V-ing (hoặc having + V3), không dùng V3 đứng một mình."
+    },
+    {
+      "id": "h3",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Having "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h3_g1",
+          "options": [
+            {
+              "id": "h3_g1_o1",
+              "text": "finishing",
+              "isCorrect": false
+            },
+            {
+              "id": "h3_g1_o2",
+              "text": "finished",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " the letter, Peter printed it out."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Viết xong bức thư, Peter in nó ra.\nGiải thích: Phân từ hoàn thành = having + V3 (having finished), diễn tả hành động xảy ra trước."
+    },
+    {
+      "id": "h4",
+      "segments": [
+        {
+          "type": "text",
+          "value": ""
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h4_g1",
+          "options": [
+            {
+              "id": "h4_g1_o1",
+              "text": "Looking",
+              "isCorrect": true
+            },
+            {
+              "id": "h4_g1_o2",
+              "text": "Looked",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " through the window, I saw a strange man at the door."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Nhìn qua cửa sổ, tôi thấy một người đàn ông lạ ở cửa.\nGiải thích: Chủ ngữ 'I' chủ động nhìn, hai hành động xảy ra cùng lúc → phân từ hiện tại Looking. 'Looked' mang nghĩa bị động, sai."
+    },
+    {
+      "id": "h5",
+      "segments": [
+        {
+          "type": "text",
+          "value": "I cooked dinner and, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h5_g1",
+          "options": [
+            {
+              "id": "h5_g1_o1",
+              "text": "doing",
+              "isCorrect": false
+            },
+            {
+              "id": "h5_g1_o2",
+              "text": "having done",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " that, I sat down to watch TV."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tôi nấu bữa tối và, làm xong việc đó, tôi ngồi xuống xem TV.\nGiải thích: Nấu xong rồi mới xem TV (hai hành động nối tiếp) → phân từ hoàn thành having done."
+    },
+    {
+      "id": "h6",
+      "segments": [
+        {
+          "type": "text",
+          "value": ""
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h6_g1",
+          "options": [
+            {
+              "id": "h6_g1_o1",
+              "text": "Hearing",
+              "isCorrect": true
+            },
+            {
+              "id": "h6_g1_o2",
+              "text": "Heard",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " a noise outside, Janice went to investigate."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Nghe thấy tiếng động bên ngoài, Janice đi xem xét.\nGiải thích: Janice chủ động nghe → V-ing (Hearing). 'Heard' mang nghĩa bị động (được nghe), sai nghĩa."
+    },
+    {
+      "id": "h7",
+      "segments": [
+        {
+          "type": "text",
+          "value": ""
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h7_g1",
+          "options": [
+            {
+              "id": "h7_g1_o1",
+              "text": "Having lost",
+              "isCorrect": true
+            },
+            {
+              "id": "h7_g1_o2",
+              "text": "Losing",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " my notes, I couldn't revise properly for the test."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Vì đã làm mất vở ghi chép nên tôi không thể ôn tập tử tế cho bài kiểm tra.\nGiải thích: Việc mất vở xảy ra trước và là lý do → phân từ hoàn thành Having lost."
+    },
+    {
+      "id": "h8",
+      "segments": [
+        {
+          "type": "text",
+          "value": ""
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h8_g1",
+          "options": [
+            {
+              "id": "h8_g1_o1",
+              "text": "Having been",
+              "isCorrect": false
+            },
+            {
+              "id": "h8_g1_o2",
+              "text": "Being",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " quite intelligent, Matt hopes to get into a good university."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Vì khá thông minh nên Matt hy vọng vào được một trường đại học tốt.\nGiải thích: Giải thích lý do bằng một trạng thái vẫn đang đúng ở hiện tại → Being. 'Having been' ám chỉ trạng thái đã qua."
+    },
+    {
+      "id": "h9",
+      "segments": [
+        {
+          "type": "text",
+          "value": ""
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h9_g1",
+          "options": [
+            {
+              "id": "h9_g1_o1",
+              "text": "Having missed",
+              "isCorrect": true
+            },
+            {
+              "id": "h9_g1_o2",
+              "text": "Missing",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " the start of the film, I decided not to bother watching the rest of it."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Vì đã lỡ mất đoạn đầu bộ phim nên tôi quyết định thôi không xem phần còn lại nữa.\nGiải thích: Lỡ đoạn đầu xảy ra trước quyết định → phân từ hoàn thành Having missed."
+    },
+    {
+      "id": "h10",
+      "segments": [
+        {
+          "type": "text",
+          "value": "After "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "h10_g1",
+          "options": [
+            {
+              "id": "h10_g1_o1",
+              "text": "making",
+              "isCorrect": true
+            },
+            {
+              "id": "h10_g1_o2",
+              "text": "made",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " her bed, Cherie had a shower."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Sau khi dọn giường, Cherie đi tắm.\nGiải thích: Sau 'after' dùng V-ing (after making)."
+    }
+  ]
+}

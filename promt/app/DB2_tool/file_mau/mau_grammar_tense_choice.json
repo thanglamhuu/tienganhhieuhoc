@@ -1,0 +1,337 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "grammar_tense_choice",
+  "instruction": "Circle the correct word or phrase.",
+  "title": "Dear Lisa",
+  "paragraphSegments": [
+    {
+      "type": "text",
+      "value": "Dear Lisa,\nThanks for your letter. I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c1",
+      "options": [
+        {
+          "id": "c1_o1",
+          "text": "just left",
+          "isCorrect": false,
+          "explanation": "Sai, vì hành động xảy ra trước khi nhìn thấy người đưa thư, cần chia thì Quá khứ hoàn thành."
+        },
+        {
+          "id": "c1_o2",
+          "text": "had just left",
+          "isCorrect": true,
+          "explanation": "Đúng, dùng Quá khứ hoàn thành để tả hành động đã xảy ra trước một hành động khác trong quá khứ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " for school when I saw the postman and he "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c2",
+      "options": [
+        {
+          "id": "c2_o1",
+          "text": "gave",
+          "isCorrect": true,
+          "explanation": "Đúng, hành động xen vào hoặc xảy ra nối tiếp trong quá khứ chia Quá khứ đơn."
+        },
+        {
+          "id": "c2_o2",
+          "text": "had given",
+          "isCorrect": false,
+          "explanation": "Sai, không cần dùng thì Quá khứ hoàn thành ở đây vì hành động không xảy ra trước hành động nhìn thấy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " it to me. It was really funny! I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c3",
+      "options": [
+        {
+          "id": "c3_o1",
+          "text": "read",
+          "isCorrect": true
+        },
+        {
+          "id": "c3_o2",
+          "text": "had read",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " it during maths and it "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c4",
+      "options": [
+        {
+          "id": "c4_o1",
+          "text": "made",
+          "isCorrect": true
+        },
+        {
+          "id": "c4_o2",
+          "text": "had made",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " me laugh. I almost "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c5",
+      "options": [
+        {
+          "id": "c5_o1",
+          "text": "got",
+          "isCorrect": true
+        },
+        {
+          "id": "c5_o2",
+          "text": "had got",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " in trouble!\nAnyway, I’m excited because I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c6",
+      "options": [
+        {
+          "id": "c6_o1",
+          "text": "had",
+          "isCorrect": true
+        },
+        {
+          "id": "c6_o2",
+          "text": "had had",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " my first judo lesson yesterday. I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c7",
+      "options": [
+        {
+          "id": "c7_o1",
+          "text": "was",
+          "isCorrect": true
+        },
+        {
+          "id": "c7_o2",
+          "text": "had been",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " late for the lesson because when I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c8",
+      "options": [
+        {
+          "id": "c8_o1",
+          "text": "got",
+          "isCorrect": true
+        },
+        {
+          "id": "c8_o2",
+          "text": "had got",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " there, I suddenly realised I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c9",
+      "options": [
+        {
+          "id": "c9_o1",
+          "text": "left",
+          "isCorrect": false
+        },
+        {
+          "id": "c9_o2",
+          "text": "had left",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " my judo suit at home! So I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c10",
+      "options": [
+        {
+          "id": "c10_o1",
+          "text": "went",
+          "isCorrect": true
+        },
+        {
+          "id": "c10_o2",
+          "text": "had gone",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " all the way home and when I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c11",
+      "options": [
+        {
+          "id": "c11_o1",
+          "text": "got",
+          "isCorrect": true
+        },
+        {
+          "id": "c11_o2",
+          "text": "had got",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " back, the lesson "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c12",
+      "options": [
+        {
+          "id": "c12_o1",
+          "text": "already began",
+          "isCorrect": false
+        },
+        {
+          "id": "c12_o2",
+          "text": "had already begun",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": ".\nThe instructor was really nice, though, and I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c13",
+      "options": [
+        {
+          "id": "c13_o1",
+          "text": "learned",
+          "isCorrect": true
+        },
+        {
+          "id": "c13_o2",
+          "text": "had learned",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " how to do some basic throws. Can't wait till next time!\nWhat about you and your taekwondo? The last time I "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c14",
+      "options": [
+        {
+          "id": "c14_o1",
+          "text": "spoke",
+          "isCorrect": true
+        },
+        {
+          "id": "c14_o2",
+          "text": "had spoken",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " to you, you "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c15",
+      "options": [
+        {
+          "id": "c15_o1",
+          "text": "talked",
+          "isCorrect": true
+        },
+        {
+          "id": "c15_o2",
+          "text": "had talked",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": " about giving it up. What "
+    },
+    {
+      "type": "choice",
+      "choiceGroupId": "c16",
+      "options": [
+        {
+          "id": "c16_o1",
+          "text": "did you decide",
+          "isCorrect": true
+        },
+        {
+          "id": "c16_o2",
+          "text": "had you decided",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "value": "?\nI think that's all for now. My mum and I are going shopping shortly, so I'd better post this.\nSpeak to you soon.\n\nLove,\nCharlotte"
+    }
+  ]
+}

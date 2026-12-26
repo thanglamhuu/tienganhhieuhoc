@@ -1,0 +1,81 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "sentence_matching",
+  "title": "D. Match to make sentences.",
+  "instruction": "Click vế trái rồi click vế phải tương ứng để chọn thành câu",
+  "leftItems": [
+    {
+      "id": "d28",
+      "text": "I'm just going to pop"
+    },
+    {
+      "id": "d29",
+      "text": "I've grown"
+    },
+    {
+      "id": "d30",
+      "text": "I'd like to try"
+    },
+    {
+      "id": "d31",
+      "text": "I never thought that skirts for men would catch"
+    },
+    {
+      "id": "d32",
+      "text": "We all lined"
+    },
+    {
+      "id": "d33",
+      "text": "I'd take"
+    },
+    {
+      "id": "d34",
+      "text": "Let's all dress"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "on that jacket you've got hanging in the window.",
+      "matchId": "d30",
+      "explanation": "Dịch nghĩa: Tôi muốn thử chiếc áo khoác anh đang treo ở cửa sổ trưng bày.\nGiải thích: Phrasal verb 'try on sth' (mặc thử quần áo, giày dép)."
+    },
+    {
+      "id": "B",
+      "text": "off my shoes but I think my feet smell!",
+      "matchId": "d33",
+      "explanation": "Dịch nghĩa: Tôi định cởi giày ra nhưng tôi nghĩ chân tôi bốc mùi!\nGiải thích: Phrasal verb 'take off sth' (cởi quần áo, giày dép). Câu 'I'd take off... but...' = tôi muốn làm vậy nhưng có lý do ngăn lại."
+    },
+    {
+      "id": "C",
+      "text": "into that new boutique for a few minutes.",
+      "matchId": "d28",
+      "explanation": "Dịch nghĩa: Tôi chỉ ghé vào cửa hàng thời trang mới đó vài phút thôi.\nGiải thích: Phrasal verb 'pop into somewhere' (ghé vào đâu một lát)."
+    },
+    {
+      "id": "D",
+      "text": "up and they took our measurements.",
+      "matchId": "d32",
+      "explanation": "Dịch nghĩa: Tất cả chúng tôi xếp hàng và họ đo số đo cho chúng tôi.\nGiải thích: Phrasal verb 'line up' (xếp hàng)."
+    },
+    {
+      "id": "E",
+      "text": "up for the Halloween party!",
+      "matchId": "d34",
+      "explanation": "Dịch nghĩa: Hãy cùng hóa trang cho bữa tiệc Halloween nào!\nGiải thích: Phrasal verb 'dress up (for sth)' (ăn diện; hóa trang). Phân biệt với 'dress' (mặc quần áo) thông thường."
+    },
+    {
+      "id": "F",
+      "text": "out of these shoes so my mum's going to get me some new ones.",
+      "matchId": "d29",
+      "explanation": "Dịch nghĩa: Tôi lớn đến mức không đi vừa đôi giày này nữa nên mẹ sẽ mua cho tôi đôi mới.\nGiải thích: Phrasal verb 'grow out of sth' (lớn quá nên không còn mặc/đi vừa)."
+    },
+    {
+      "id": "G",
+      "text": "on, but they have!",
+      "matchId": "d31",
+      "explanation": "Dịch nghĩa: Tôi chưa bao giờ nghĩ váy cho nam giới lại trở nên thịnh hành, vậy mà chúng đã thịnh hành!\nGiải thích: Phrasal verb 'catch on' (trở nên phổ biến, thịnh hành). 'but they have' = 'but they have caught on'."
+    }
+  ]
+}

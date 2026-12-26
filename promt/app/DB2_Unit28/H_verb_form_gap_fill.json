@@ -1,0 +1,106 @@
+{
+  "title": "H. Complete the sentences by changing the form of the word in capitals when this is necessary.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Điền dạng đúng của từ viết hoa trong ngoặc vào chỗ trống.",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "beforeGap": "All the heavy ",
+      "afterGap": " in the factory has been manufactured on site.",
+      "bracketPrompt": "MACHINE",
+      "acceptedAnswers": [
+        "machinery"
+      ],
+      "explanation": "Dịch nghĩa: Toàn bộ máy móc hạng nặng trong nhà máy đều được chế tạo ngay tại chỗ.\nGiải thích: Sau tính từ heavy cần danh từ; động từ 'has' số ít → danh từ không đếm được machinery (máy móc nói chung). Không dùng machines vì không hợp với 'has'."
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "beforeGap": "Al is a manager at the local water ",
+      "afterGap": ".",
+      "bracketPrompt": "WORK",
+      "acceptedAnswers": [
+        "works"
+      ],
+      "explanation": "Dịch nghĩa: Al là quản lý ở nhà máy nước địa phương.\nGiải thích: water works = nhà máy nước. works (luôn có s) = nhà máy, xưởng."
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "beforeGap": "An ",
+      "afterGap": " dispute is threatening to delay production of the new car.",
+      "bracketPrompt": "INDUSTRY",
+      "acceptedAnswers": [
+        "industrial"
+      ],
+      "explanation": "Dịch nghĩa: Một cuộc tranh chấp lao động (trong ngành công nghiệp) đang đe dọa làm chậm việc sản xuất mẫu xe mới.\nGiải thích: Trước danh từ dispute cần tính từ; 'An' cho thấy từ bắt đầu bằng nguyên âm → industrial (thuộc công nghiệp). industrial dispute = tranh chấp lao động. Industrious nghĩa là cần cù – không hợp."
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "beforeGap": "We work under close ",
+      "afterGap": ", so there's not much opportunity for initiative.",
+      "bracketPrompt": "SUPERVISE",
+      "acceptedAnswers": [
+        "supervision"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi làm việc dưới sự giám sát chặt chẽ nên không có nhiều cơ hội để chủ động.\nGiải thích: Sau tính từ close cần danh từ: under close supervision = dưới sự giám sát chặt chẽ."
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "beforeGap": "Farm ",
+      "afterGap": " in Belgium have accepted a 5% pay increase.",
+      "bracketPrompt": "WORK",
+      "acceptedAnswers": [
+        "workers"
+      ],
+      "explanation": "Dịch nghĩa: Công nhân nông trại ở Bỉ đã chấp nhận mức tăng lương 5%.\nGiải thích: Cần danh từ chỉ người, số nhiều vì động từ 'have accepted' → workers. farm workers = công nhân nông trại."
+    },
+    {
+      "id": "h6",
+      "number": 6,
+      "beforeGap": "There'll be an ",
+      "afterGap": " charge of €30 for delivery.",
+      "bracketPrompt": "ADD",
+      "acceptedAnswers": [
+        "additional"
+      ],
+      "explanation": "Dịch nghĩa: Sẽ có một khoản phụ phí 30 euro cho việc giao hàng.\nGiải thích: Trước danh từ charge cần tính từ; 'an' + nguyên âm → additional (thêm, bổ sung). additional charge = phụ phí."
+    },
+    {
+      "id": "h7",
+      "number": 7,
+      "beforeGap": "Supersonic planes have never been a ",
+      "afterGap": " success.",
+      "bracketPrompt": "COMMERCE",
+      "acceptedAnswers": [
+        "commercial"
+      ],
+      "explanation": "Dịch nghĩa: Máy bay siêu thanh chưa bao giờ thành công về mặt thương mại.\nGiải thích: Trước danh từ success cần tính từ → commercial (thuộc thương mại). a commercial success = thành công về mặt thương mại."
+    },
+    {
+      "id": "h8",
+      "number": 8,
+      "beforeGap": "We couldn't have built this new train without the ",
+      "afterGap": " and expertise of the entire workforce.",
+      "bracketPrompt": "DEDICATE",
+      "acceptedAnswers": [
+        "dedication"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi đã không thể chế tạo đoàn tàu mới này nếu không có sự tận tâm và chuyên môn của toàn bộ lực lượng lao động.\nGiải thích: Sau 'the' và song song với danh từ expertise cần danh từ → dedication (sự tận tâm)."
+    },
+    {
+      "id": "h9",
+      "number": 9,
+      "beforeGap": "The plan is completely ",
+      "afterGap": ". Let's just forget it!",
+      "bracketPrompt": "WORK",
+      "acceptedAnswers": [
+        "unworkable"
+      ],
+      "explanation": "Dịch nghĩa: Kế hoạch này hoàn toàn không khả thi. Cứ quên nó đi!\nGiải thích: Sau 'is completely' cần tính từ; câu sau 'Let's just forget it' cho thấy nghĩa phủ định → unworkable (không khả thi)."
+    }
+  ]
+}

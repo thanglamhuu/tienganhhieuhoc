@@ -1,0 +1,881 @@
+{
+  "id": "section_g",
+  "sectionLabel": "G",
+  "type": "extra_word_find",
+  "title": "G. If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number.",
+  "instruction": "Nếu dòng đúng thì đánh dấu ✓; nếu dòng có một từ thừa thì tìm từ đó.\n\nTHE SECRET OF COMEDY",
+  "questions": [
+    {
+      "id": "g67",
+      "number": 67,
+      "tokens": [
+        {
+          "id": "g67_t1",
+          "text": "It"
+        },
+        {
+          "id": "g67_t2",
+          "text": "is"
+        },
+        {
+          "id": "g67_t3",
+          "text": "often"
+        },
+        {
+          "id": "g67_t4",
+          "text": "been",
+          "isExtra": true
+        },
+        {
+          "id": "g67_t5",
+          "text": "said"
+        },
+        {
+          "id": "g67_t6",
+          "text": "that"
+        },
+        {
+          "id": "g67_t7",
+          "text": "the"
+        },
+        {
+          "id": "g67_t8",
+          "text": "secret"
+        },
+        {
+          "id": "g67_t9",
+          "text": "of"
+        },
+        {
+          "id": "g67_t10",
+          "text": "good"
+        },
+        {
+          "id": "g67_t11",
+          "text": "comedy"
+        },
+        {
+          "id": "g67_t12",
+          "text": "is"
+        },
+        {
+          "id": "g67_t13",
+          "text": "timing."
+        }
+      ],
+      "answer": "been",
+      "explanation": "Dịch nghĩa: Người ta thường nói rằng bí quyết của hài kịch hay là thời điểm (nhịp điệu).\nGiải thích: Câu bị động thì hiện tại đơn: 'It is often said that...' (người ta thường nói rằng...). 'been' là thừa (nếu giữ 'been' thì phải dùng 'has')."
+    },
+    {
+      "id": "g68",
+      "number": 68,
+      "tokens": [
+        {
+          "id": "g68_t1",
+          "text": "As"
+        },
+        {
+          "id": "g68_t2",
+          "text": "a"
+        },
+        {
+          "id": "g68_t3",
+          "text": "comedian"
+        },
+        {
+          "id": "g68_t4",
+          "text": "myself,"
+        },
+        {
+          "id": "g68_t5",
+          "text": "I"
+        },
+        {
+          "id": "g68_t6",
+          "text": "know"
+        },
+        {
+          "id": "g68_t7",
+          "text": "that's"
+        },
+        {
+          "id": "g68_t8",
+          "text": "not"
+        },
+        {
+          "id": "g68_t9",
+          "text": "true."
+        },
+        {
+          "id": "g68_t10",
+          "text": "The"
+        },
+        {
+          "id": "g68_t11",
+          "text": "secret"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: Bản thân là một diễn viên hài, tôi biết điều đó không đúng. Bí quyết\nGiải thích: Câu đúng (✓). Dòng này không có từ thừa."
+    },
+    {
+      "id": "g69",
+      "number": 69,
+      "tokens": [
+        {
+          "id": "g69_t1",
+          "text": "of"
+        },
+        {
+          "id": "g69_t2",
+          "text": "good"
+        },
+        {
+          "id": "g69_t3",
+          "text": "comedy"
+        },
+        {
+          "id": "g69_t4",
+          "text": "is"
+        },
+        {
+          "id": "g69_t5",
+          "text": "to"
+        },
+        {
+          "id": "g69_t6",
+          "text": "be"
+        },
+        {
+          "id": "g69_t7",
+          "text": "funny!"
+        },
+        {
+          "id": "g69_t8",
+          "text": "I"
+        },
+        {
+          "id": "g69_t9",
+          "text": "was"
+        },
+        {
+          "id": "g69_t10",
+          "text": "told"
+        },
+        {
+          "id": "g69_t11",
+          "text": "that",
+          "isExtra": true
+        },
+        {
+          "id": "g69_t12",
+          "text": "a"
+        },
+        {
+          "id": "g69_t13",
+          "text": "joke"
+        },
+        {
+          "id": "g69_t14",
+          "text": "the"
+        },
+        {
+          "id": "g69_t15",
+          "text": "other"
+        }
+      ],
+      "answer": "that",
+      "explanation": "Dịch nghĩa: của hài kịch hay là phải buồn cười! Hôm nọ tôi được nghe kể một câu chuyện cười\nGiải thích: 'tell sb a joke' (kể cho ai một câu chuyện cười) → bị động 'I was told a joke'. 'that' là thừa vì sau đó không phải mệnh đề."
+    },
+    {
+      "id": "g70",
+      "number": 70,
+      "tokens": [
+        {
+          "id": "g70_t1",
+          "text": "day"
+        },
+        {
+          "id": "g70_t2",
+          "text": "about"
+        },
+        {
+          "id": "g70_t3",
+          "text": "a"
+        },
+        {
+          "id": "g70_t4",
+          "text": "man"
+        },
+        {
+          "id": "g70_t5",
+          "text": "whose"
+        },
+        {
+          "id": "g70_t6",
+          "text": "his",
+          "isExtra": true
+        },
+        {
+          "id": "g70_t7",
+          "text": "dog"
+        },
+        {
+          "id": "g70_t8",
+          "text": "has"
+        },
+        {
+          "id": "g70_t9",
+          "text": "no"
+        },
+        {
+          "id": "g70_t10",
+          "text": "nose."
+        },
+        {
+          "id": "g70_t11",
+          "text": "When"
+        },
+        {
+          "id": "g70_t12",
+          "text": "asked"
+        },
+        {
+          "id": "g70_t13",
+          "text": "how"
+        }
+      ],
+      "answer": "his",
+      "explanation": "Dịch nghĩa: về một người đàn ông có con chó không có mũi. Khi được hỏi\nGiải thích: 'whose' đã mang nghĩa sở hữu (của ông ấy) nên không dùng thêm 'his': whose dog."
+    },
+    {
+      "id": "g71",
+      "number": 71,
+      "tokens": [
+        {
+          "id": "g71_t1",
+          "text": "it"
+        },
+        {
+          "id": "g71_t2",
+          "text": "smells,"
+        },
+        {
+          "id": "g71_t3",
+          "text": "the"
+        },
+        {
+          "id": "g71_t4",
+          "text": "man"
+        },
+        {
+          "id": "g71_t5",
+          "text": "replies"
+        },
+        {
+          "id": "g71_t6",
+          "text": "'Terrible!'."
+        },
+        {
+          "id": "g71_t7",
+          "text": "The"
+        },
+        {
+          "id": "g71_t8",
+          "text": "problem"
+        },
+        {
+          "id": "g71_t9",
+          "text": "here"
+        },
+        {
+          "id": "g71_t10",
+          "text": "is"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: nó ngửi thế nào, người đàn ông trả lời 'Kinh khủng!'. Vấn đề ở đây là\nGiải thích: Câu đúng (✓). Dòng này không có từ thừa."
+    },
+    {
+      "id": "g72",
+      "number": 72,
+      "tokens": [
+        {
+          "id": "g72_t1",
+          "text": "that,"
+        },
+        {
+          "id": "g72_t2",
+          "text": "despite"
+        },
+        {
+          "id": "g72_t3",
+          "text": "of",
+          "isExtra": true
+        },
+        {
+          "id": "g72_t4",
+          "text": "the"
+        },
+        {
+          "id": "g72_t5",
+          "text": "joke"
+        },
+        {
+          "id": "g72_t6",
+          "text": "having"
+        },
+        {
+          "id": "g72_t7",
+          "text": "a"
+        },
+        {
+          "id": "g72_t8",
+          "text": "fairly"
+        },
+        {
+          "id": "g72_t9",
+          "text": "clever"
+        },
+        {
+          "id": "g72_t10",
+          "text": "punchline,"
+        }
+      ],
+      "answer": "of",
+      "explanation": "Dịch nghĩa: mặc dù câu chuyện có đoạn kết khá thông minh,\nGiải thích: 'despite' không đi với 'of' (despite sth = in spite of sth). 'of' là thừa."
+    },
+    {
+      "id": "g73",
+      "number": 73,
+      "tokens": [
+        {
+          "id": "g73_t1",
+          "text": "no"
+        },
+        {
+          "id": "g73_t2",
+          "text": "one"
+        },
+        {
+          "id": "g73_t3",
+          "text": "finds"
+        },
+        {
+          "id": "g73_t4",
+          "text": "it"
+        },
+        {
+          "id": "g73_t5",
+          "text": "a",
+          "isExtra": true
+        },
+        {
+          "id": "g73_t6",
+          "text": "funny."
+        },
+        {
+          "id": "g73_t7",
+          "text": "However"
+        },
+        {
+          "id": "g73_t8",
+          "text": "good"
+        },
+        {
+          "id": "g73_t9",
+          "text": "your"
+        },
+        {
+          "id": "g73_t10",
+          "text": "timing"
+        },
+        {
+          "id": "g73_t11",
+          "text": "is,"
+        },
+        {
+          "id": "g73_t12",
+          "text": "you"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dịch nghĩa: không ai thấy nó buồn cười. Dù thời điểm của bạn có tốt đến đâu, bạn\nGiải thích: Cấu trúc 'find sth + tính từ' (thấy cái gì thế nào): find it funny. 'funny' là tính từ nên không có mạo từ 'a'."
+    },
+    {
+      "id": "g74",
+      "number": 74,
+      "tokens": [
+        {
+          "id": "g74_t1",
+          "text": "can't"
+        },
+        {
+          "id": "g74_t2",
+          "text": "make"
+        },
+        {
+          "id": "g74_t3",
+          "text": "out",
+          "isExtra": true
+        },
+        {
+          "id": "g74_t4",
+          "text": "people"
+        },
+        {
+          "id": "g74_t5",
+          "text": "laugh"
+        },
+        {
+          "id": "g74_t6",
+          "text": "at"
+        },
+        {
+          "id": "g74_t7",
+          "text": "that"
+        },
+        {
+          "id": "g74_t8",
+          "text": "joke."
+        },
+        {
+          "id": "g74_t9",
+          "text": "I"
+        },
+        {
+          "id": "g74_t10",
+          "text": "get"
+        },
+        {
+          "id": "g74_t11",
+          "text": "my"
+        },
+        {
+          "id": "g74_t12",
+          "text": "friends"
+        },
+        {
+          "id": "g74_t13",
+          "text": "to"
+        }
+      ],
+      "answer": "out",
+      "explanation": "Dịch nghĩa: cũng không thể khiến mọi người cười vì câu chuyện đó. Tôi nhờ bạn bè\nGiải thích: Cấu trúc 'make sb do sth' (khiến ai làm gì): make people laugh. 'make out' là phrasal verb khác nghĩa (nhìn ra, hiểu được) nên 'out' thừa."
+    },
+    {
+      "id": "g75",
+      "number": 75,
+      "tokens": [
+        {
+          "id": "g75_t1",
+          "text": "tell"
+        },
+        {
+          "id": "g75_t2",
+          "text": "to",
+          "isExtra": true
+        },
+        {
+          "id": "g75_t3",
+          "text": "me"
+        },
+        {
+          "id": "g75_t4",
+          "text": "jokes"
+        },
+        {
+          "id": "g75_t5",
+          "text": "all"
+        },
+        {
+          "id": "g75_t6",
+          "text": "the"
+        },
+        {
+          "id": "g75_t7",
+          "text": "time."
+        },
+        {
+          "id": "g75_t8",
+          "text": "If"
+        },
+        {
+          "id": "g75_t9",
+          "text": "I've"
+        },
+        {
+          "id": "g75_t10",
+          "text": "never"
+        },
+        {
+          "id": "g75_t11",
+          "text": "heard"
+        },
+        {
+          "id": "g75_t12",
+          "text": "them"
+        },
+        {
+          "id": "g75_t13",
+          "text": "before,"
+        }
+      ],
+      "answer": "to",
+      "explanation": "Dịch nghĩa: kể chuyện cười cho tôi suốt. Nếu tôi chưa từng nghe chúng trước đây,\nGiải thích: 'tell sb sth' (kể cho ai cái gì) – tân ngữ người đứng ngay sau 'tell', không có 'to': tell me jokes."
+    },
+    {
+      "id": "g76",
+      "number": 76,
+      "tokens": [
+        {
+          "id": "g76_t1",
+          "text": "and"
+        },
+        {
+          "id": "g76_t2",
+          "text": "if"
+        },
+        {
+          "id": "g76_t3",
+          "text": "they"
+        },
+        {
+          "id": "g76_t4",
+          "text": "make"
+        },
+        {
+          "id": "g76_t5",
+          "text": "me"
+        },
+        {
+          "id": "g76_t6",
+          "text": "laugh"
+        },
+        {
+          "id": "g76_t7",
+          "text": "it",
+          "isExtra": true
+        },
+        {
+          "id": "g76_t8",
+          "text": "out"
+        },
+        {
+          "id": "g76_t9",
+          "text": "loud,"
+        },
+        {
+          "id": "g76_t10",
+          "text": "I"
+        },
+        {
+          "id": "g76_t11",
+          "text": "might"
+        },
+        {
+          "id": "g76_t12",
+          "text": "consider"
+        }
+      ],
+      "answer": "it",
+      "explanation": "Dịch nghĩa: và nếu chúng làm tôi cười thành tiếng, tôi có thể cân nhắc\nGiải thích: Cụm 'laugh out loud' (cười thành tiếng); 'laugh' là nội động từ nên không có tân ngữ 'it'."
+    },
+    {
+      "id": "g77",
+      "number": 77,
+      "tokens": [
+        {
+          "id": "g77_t1",
+          "text": "using"
+        },
+        {
+          "id": "g77_t2",
+          "text": "them"
+        },
+        {
+          "id": "g77_t3",
+          "text": "in"
+        },
+        {
+          "id": "g77_t4",
+          "text": "my"
+        },
+        {
+          "id": "g77_t5",
+          "text": "comedy"
+        },
+        {
+          "id": "g77_t6",
+          "text": "act."
+        },
+        {
+          "id": "g77_t7",
+          "text": "I"
+        },
+        {
+          "id": "g77_t8",
+          "text": "am",
+          "isExtra": true
+        },
+        {
+          "id": "g77_t9",
+          "text": "like"
+        },
+        {
+          "id": "g77_t10",
+          "text": "jokes"
+        },
+        {
+          "id": "g77_t11",
+          "text": "that"
+        },
+        {
+          "id": "g77_t12",
+          "text": "rely"
+        },
+        {
+          "id": "g77_t13",
+          "text": "on"
+        }
+      ],
+      "answer": "am",
+      "explanation": "Dịch nghĩa: dùng chúng trong tiết mục hài của mình. Tôi thích những câu chuyện cười dựa vào\nGiải thích: 'like' ở đây là động từ (thích): I like jokes. 'am' là thừa."
+    },
+    {
+      "id": "g78",
+      "number": 78,
+      "tokens": [
+        {
+          "id": "g78_t1",
+          "text": "word"
+        },
+        {
+          "id": "g78_t2",
+          "text": "play"
+        },
+        {
+          "id": "g78_t3",
+          "text": "(even"
+        },
+        {
+          "id": "g78_t4",
+          "text": "though"
+        },
+        {
+          "id": "g78_t5",
+          "text": "the"
+        },
+        {
+          "id": "g78_t6",
+          "text": "joke"
+        },
+        {
+          "id": "g78_t7",
+          "text": "was",
+          "isExtra": true
+        },
+        {
+          "id": "g78_t8",
+          "text": "about"
+        },
+        {
+          "id": "g78_t9",
+          "text": "the"
+        },
+        {
+          "id": "g78_t10",
+          "text": "noseless"
+        },
+        {
+          "id": "g78_t11",
+          "text": "dog"
+        }
+      ],
+      "answer": "was",
+      "explanation": "Dịch nghĩa: lối chơi chữ (mặc dù câu chuyện về con chó không mũi\nGiải thích: 'the joke about the noseless dog' là cụm danh từ làm chủ ngữ, động từ chính là 'is' ở dòng sau (is rubbish). 'was' là thừa."
+    },
+    {
+      "id": "g79",
+      "number": 79,
+      "tokens": [
+        {
+          "id": "g79_t1",
+          "text": "is"
+        },
+        {
+          "id": "g79_t2",
+          "text": "rubbish!)."
+        },
+        {
+          "id": "g79_t3",
+          "text": "'My"
+        },
+        {
+          "id": "g79_t4",
+          "text": "mum's"
+        },
+        {
+          "id": "g79_t5",
+          "text": "from"
+        },
+        {
+          "id": "g79_t6",
+          "text": "Cuba"
+        },
+        {
+          "id": "g79_t7",
+          "text": "and"
+        },
+        {
+          "id": "g79_t8",
+          "text": "my"
+        },
+        {
+          "id": "g79_t9",
+          "text": "dad's"
+        },
+        {
+          "id": "g79_t10",
+          "text": "from"
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Dịch nghĩa: thì dở tệ!). 'Mẹ tôi đến từ Cuba và bố tôi đến từ\nGiải thích: Câu đúng (✓). Dòng này không có từ thừa."
+    },
+    {
+      "id": "g80",
+      "number": 80,
+      "tokens": [
+        {
+          "id": "g80_t1",
+          "text": "Iceland"
+        },
+        {
+          "id": "g80_t2",
+          "text": "so"
+        },
+        {
+          "id": "g80_t3",
+          "text": "I"
+        },
+        {
+          "id": "g80_t4",
+          "text": "guess"
+        },
+        {
+          "id": "g80_t5",
+          "text": "that"
+        },
+        {
+          "id": "g80_t6",
+          "text": "makes"
+        },
+        {
+          "id": "g80_t7",
+          "text": "me"
+        },
+        {
+          "id": "g80_t8",
+          "text": "up",
+          "isExtra": true
+        },
+        {
+          "id": "g80_t9",
+          "text": "an"
+        },
+        {
+          "id": "g80_t10",
+          "text": "ice"
+        },
+        {
+          "id": "g80_t11",
+          "text": "cube.'"
+        },
+        {
+          "id": "g80_t12",
+          "text": "Now"
+        }
+      ],
+      "answer": "up",
+      "explanation": "Dịch nghĩa: Iceland nên tôi đoán điều đó biến tôi thành một viên đá lạnh (ice cube).' Giờ thì\nGiải thích: Cấu trúc 'make sb + danh từ' (biến ai thành...): makes me an ice cube. 'make up' là phrasal verb khác nghĩa (bịa ra, trang điểm) nên 'up' thừa."
+    },
+    {
+      "id": "g81",
+      "number": 81,
+      "tokens": [
+        {
+          "id": "g81_t1",
+          "text": "that's"
+        },
+        {
+          "id": "g81_t2",
+          "text": "a"
+        },
+        {
+          "id": "g81_t3",
+          "text": "classic"
+        },
+        {
+          "id": "g81_t4",
+          "text": "joke"
+        },
+        {
+          "id": "g81_t5",
+          "text": "however"
+        },
+        {
+          "id": "g81_t6",
+          "text": "you"
+        },
+        {
+          "id": "g81_t7",
+          "text": "tell"
+        },
+        {
+          "id": "g81_t8",
+          "text": "it."
+        },
+        {
+          "id": "g81_t9",
+          "text": "Comedy"
+        },
+        {
+          "id": "g81_t10",
+          "text": "is"
+        },
+        {
+          "id": "g81_t11",
+          "text": "made",
+          "isExtra": true
+        },
+        {
+          "id": "g81_t12",
+          "text": "not"
+        },
+        {
+          "id": "g81_t13",
+          "text": "just"
+        },
+        {
+          "id": "g81_t14",
+          "text": "to"
+        },
+        {
+          "id": "g81_t15",
+          "text": "do"
+        },
+        {
+          "id": "g81_t16",
+          "text": "with"
+        },
+        {
+          "id": "g81_t17",
+          "text": "timing!"
+        }
+      ],
+      "answer": "made",
+      "explanation": "Dịch nghĩa: đó là một câu chuyện cười kinh điển dù bạn kể thế nào. Hài kịch không chỉ liên quan đến thời điểm!\nGiải thích: Cụm 'be to do with sth' (liên quan đến): Comedy is not just to do with timing. 'made' là thừa."
+    }
+  ]
+}

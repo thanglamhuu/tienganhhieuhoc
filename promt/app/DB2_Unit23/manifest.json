@@ -1,0 +1,69 @@
+{
+  "lesson": { "title": "Unit 23 Relative clauses / participles", "accessType": "inbox", "description": "Mệnh đề quan hệ và phân từ" },
+  "theory": "ly_thuyet.md",
+  "vocab": [],
+  "exercises": [
+    { "letter": "A", "file": "A_inline_choice.json", "card": "inline_choice" },
+    { "letter": "B", "file": "B_verb_form_gap_fill.json", "card": "verb_form_gap_fill" },
+    { "letter": "C", "file": "C_key_word_transformation.json", "card": "key_word_transformation" },
+    { "letter": "D", "file": "D_one_word_gap_fill.json", "card": "one_word_gap_fill" },
+    { "letter": "E", "file": "E_trac_nghiem.csv", "card": "imported", "title": "E. Tick (✓) the gaps in Exercise D which could be completed using that. Put a cross (✗) where that could not be used." },
+    { "letter": "F", "file": "F_trac_nghiem.csv", "card": "imported", "title": "F. Choose the correct answer." },
+    { "letter": "G", "file": "G_grammar_tense_choice.json", "card": "grammar_tense_choice" },
+    { "letter": "H", "file": "H_inline_choice.json", "card": "inline_choice" },
+    { "letter": "I", "file": "I_key_word_transformation.json", "card": "key_word_transformation" },
+    { "letter": "J", "file": "J_key_word_transformation.json", "card": "key_word_transformation" },
+    { "letter": "K", "file": "K_extra_word_find.json", "card": "extra_word_find" }
+  ],
+  "answerKey": {
+    "A": ["who", "where", "which", "why", "where", "whose", "which", "whom", "when", "whose", "which", "which"],
+    "B": ["when", "which", "✓", "whose", "why", "which", "who", "✓", "whom", "when", "who", "which"],
+    "C": [
+      "My friend, Simon, who has just released a CD, plays the guitar.",
+      "Prince Charles, whose wife was Princess Diana, is heir to the throne of England.",
+      "Microsoft has a lot of power in the world of computers, which annoys some people.",
+      "The euro, which was introduced in January 2002, replaced a number of national currencies.",
+      "Friends, which is one of my favourite series, ran for ten years.",
+      "Venus, which is much closer to the Sun than the Earth is, is a very hot place.",
+      "Cricket, which is played between two teams of eleven, is popular in many countries of the world.",
+      "Parts of Buckingham Palace, where the queen lives, are open to the public.",
+      "The greyhound, which can reach speeds of over 65 kilometres an hour, is the fastest dog.",
+      "1984 was written by George Orwell, whose real name was Eric Blair."
+    ],
+    "D": ["why", "which", "who", "which", "which", "whose", "whom", "who", "when", "who", "who", "which"],
+    "E": ["A", "A", "A", "A", "A", "B", "B", "A", "A", "A", "B", "A"],
+    "F": ["D", "D", "C", "A", "B", "A", "B", "D"],
+    "G": ["that", "which", "who", "(bỏ)", "whose", "(bỏ)", "which", "(bỏ)", "(bỏ)", "whom", "(bỏ)", "(bỏ)", "who"],
+    "H": ["meeting", "passing", "finished", "Looking", "having done", "Hearing", "Having lost", "Being", "Having missed", "making"],
+    "I": [
+      "for the bus, I suddenly remembered where I'd left my keys.",
+      "to run in the rain, I slipped.",
+      "Tim cry, I felt quite sorry for him.",
+      "that he was going to fail the exam, John was depressed.|he was going to fail the exam, John was depressed.",
+      "quite tall, I'm quite good at basketball.",
+      "knowing any Japanese, Georgia used a phrase book when she was there.",
+      "a lot of money, Ed can afford three holidays abroad every year.",
+      "that she was lost, Maria began to worry.|she was lost, Maria began to worry."
+    ],
+    "J": [
+      "Looking through the window, I saw a plane passing overhead.",
+      "✓",
+      "Having examined me, the doctor gave me a prescription.",
+      "Turning on the television, I heard the newsreader say there had been an explosion.",
+      "✓",
+      "✓"
+    ],
+    "K": ["who", "✓", "been", "it", "her", "✓", "not", "which", "✓", "he"]
+  },
+  "notes": [
+    "E: sách in ✓/✗ cho từng chỗ trống; answerKey ghi A = '✓ Dùng được that', B = '✗ Không dùng được that' (thẻ CSV 2 lựa chọn).",
+    "G: trang đáp án chỉ liệt kê các từ KHÔNG cần thiết (4 that, 6 which, 8 which, 9 that, 11 that, 12 which); answerKey G suy ra cho cả 13 từ in đậm: từ bỏ được = '(bỏ)', các từ còn lại giữ nguyên.",
+    "C7: đề ghi 'around the world' nhưng đáp án sách in 'of the world' — file lấy câu sách làm answer, chấp nhận cả 'around the world'.",
+    "I7: đề ghi 'each year', đáp án sách in 'every year' — chấp nhận cả hai.",
+    "I4, I8: sách để '(that)' trong ngoặc — chấp nhận cả có và không có 'that'.",
+    "Thêm biến thể hợp lý ngoài sách: C8 'in which the queen lives', I3 'Tim crying', J1 'a plane pass overhead', J4 'the newsreader saying'.",
+    "B4: sách in tên 'Copolla' (đúng chính tả là Coppola) — giữ nguyên văn sách trong đề.",
+    "K5: dòng sách là 'Having got her this far', từ thừa 'her' theo đáp án.",
+    "Thẻ CSV (E, F) luôn đặt tên 'Trắc nghiệm từ File CSV' — sau khi upload đổi tên theo title trong manifest."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "section_g",
+  "sectionLabel": "G",
+  "type": "sentence_match",
+  "title": "G. Match to make sentences.",
+  "instruction": "Match to make sentences.",
+  "leftItems": [
+    {
+      "id": "g1",
+      "text": "I think"
+    },
+    {
+      "id": "g2",
+      "text": "I'm thinking"
+    },
+    {
+      "id": "g3",
+      "text": "Phil's looking"
+    },
+    {
+      "id": "g4",
+      "text": "Phil looks"
+    },
+    {
+      "id": "g5",
+      "text": "Claire has"
+    },
+    {
+      "id": "g6",
+      "text": "Claire is having"
+    },
+    {
+      "id": "g7",
+      "text": "Andy is"
+    },
+    {
+      "id": "g8",
+      "text": "Andy is being"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "darker hair than her sister.",
+      "matchId": "g5",
+      "explanation": "'has' represents possession of a feature."
+    },
+    {
+      "id": "B",
+      "text": "I'm going to buy the new Racetrack CD.",
+      "matchId": "g1",
+      "explanation": "Because 'think' is a state verb expressing a sudden opinion/belief."
+    },
+    {
+      "id": "C",
+      "text": "a haircut at the moment.",
+      "matchId": "g6",
+      "explanation": "'is having' represents an action happening now."
+    },
+    {
+      "id": "D",
+      "text": "for his glasses. Have you seen them?",
+      "matchId": "g3",
+      "explanation": "'is looking for' means searching."
+    },
+    {
+      "id": "E",
+      "text": "not old enough to drive a car.",
+      "matchId": "g7",
+      "explanation": "'is' describes a permanent state or age characteristic."
+    },
+    {
+      "id": "F",
+      "text": "of getting Dad a CD for his birthday.",
+      "matchId": "g2",
+      "explanation": "'am thinking of' expresses a mental process/action."
+    },
+    {
+      "id": "G",
+      "text": "very annoying at the moment!",
+      "matchId": "g8",
+      "explanation": "'is being' describes temporary behavior."
+    },
+    {
+      "id": "H",
+      "text": "like he needs a holiday!",
+      "matchId": "g4",
+      "explanation": "'looks' as a linking verb means appears."
+    }
+  ]
+}

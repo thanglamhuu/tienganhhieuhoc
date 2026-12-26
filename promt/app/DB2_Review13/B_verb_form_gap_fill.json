@@ -1,0 +1,97 @@
+{
+  "id": "section_b",
+  "sectionLabel": "B",
+  "type": "verb_form_gap_fill",
+  "title": "B. Complete the sentences by changing the form of the word in capitals when this is necessary.",
+  "instruction": "Đổi dạng của từ in hoa trong ngoặc (nếu cần) để hoàn thành câu.",
+  "questions": [
+    {
+      "id": "b11",
+      "number": 11,
+      "beforeGap": "Tracy works as a ",
+      "afterGap": " for a large modelling agency.",
+      "bracketPrompt": "STYLE",
+      "acceptedAnswers": [
+        "stylist"
+      ],
+      "explanation": "Dịch nghĩa: Tracy làm nhà tạo mẫu cho một công ty người mẫu lớn.\nGiải thích: Sau mạo từ 'a' và 'works as' (làm nghề) cần danh từ chỉ người. 'style' (phong cách) → 'stylist' (nhà tạo mẫu). Không dùng 'styler'."
+    },
+    {
+      "id": "b12",
+      "number": 12,
+      "beforeGap": "There's a ",
+      "afterGap": " between the fashions of the 1980s and the 1960s.",
+      "bracketPrompt": "SIMILAR",
+      "acceptedAnswers": [
+        "similarity"
+      ],
+      "explanation": "Dịch nghĩa: Có một sự tương đồng giữa thời trang thập niên 1980 và 1960.\nGiải thích: Sau 'a' cần danh từ số ít. Tính từ 'similar' → danh từ 'similarity' (sự giống nhau); cụm 'a similarity between A and B'."
+    },
+    {
+      "id": "b13",
+      "number": 13,
+      "beforeGap": "I think you should lower your ",
+      "afterGap": " a little; it's not easy to become a supermodel, you know.",
+      "bracketPrompt": "EXPECT",
+      "acceptedAnswers": [
+        "expectations"
+      ],
+      "explanation": "Dịch nghĩa: Mình nghĩ bạn nên hạ bớt kỳ vọng một chút; trở thành siêu mẫu không dễ đâu.\nGiải thích: Sau tính từ sở hữu 'your' cần danh từ. 'expect' → 'expectation'; cụm quen dùng 'lower your expectations' (hạ thấp kỳ vọng) dùng dạng số nhiều."
+    },
+    {
+      "id": "b14",
+      "number": 14,
+      "beforeGap": "Let me know when you make a ",
+      "afterGap": " about what to wear for the wedding.",
+      "bracketPrompt": "DECIDE",
+      "acceptedAnswers": [
+        "decision"
+      ],
+      "explanation": "Dịch nghĩa: Hãy cho mình biết khi bạn quyết định mặc gì đi đám cưới nhé.\nGiải thích: Collocation 'make a decision (about sth)' (đưa ra quyết định). Động từ 'decide' → danh từ 'decision'."
+    },
+    {
+      "id": "b15",
+      "number": 15,
+      "beforeGap": "Fashion critics have greeted the new clothing line with ",
+      "afterGap": ".",
+      "bracketPrompt": "ENTHUSE",
+      "acceptedAnswers": [
+        "enthusiasm"
+      ],
+      "explanation": "Dịch nghĩa: Các nhà phê bình thời trang đã đón nhận dòng quần áo mới một cách nhiệt tình.\nGiải thích: Sau giới từ 'with' cần danh từ. 'enthuse' → 'enthusiasm' (sự nhiệt tình); cụm 'greet sth with enthusiasm'. Không nhầm với tính từ 'enthusiastic'."
+    },
+    {
+      "id": "b16",
+      "number": 16,
+      "beforeGap": "The factory has increased ",
+      "afterGap": " of its shoes in an attempt to keep up with demand.",
+      "bracketPrompt": "PRODUCE",
+      "acceptedAnswers": [
+        "production"
+      ],
+      "explanation": "Dịch nghĩa: Nhà máy đã tăng sản lượng giày để cố theo kịp nhu cầu.\nGiải thích: Sau động từ 'increased' cần danh từ làm tân ngữ, có 'of its shoes' phía sau. 'produce' → 'production' (việc sản xuất, sản lượng). 'product' là sản phẩm, không hợp nghĩa."
+    },
+    {
+      "id": "b17",
+      "number": 17,
+      "beforeGap": "That necklace is ",
+      "afterGap": "!",
+      "bracketPrompt": "BEAUTY",
+      "acceptedAnswers": [
+        "beautiful"
+      ],
+      "explanation": "Dịch nghĩa: Chiếc vòng cổ đó đẹp quá!\nGiải thích: Sau động từ 'to be' (is) cần tính từ. Danh từ 'beauty' → tính từ 'beautiful'."
+    },
+    {
+      "id": "b18",
+      "number": 18,
+      "beforeGap": "All our clothes are designed for men and women ",
+      "afterGap": ".",
+      "bracketPrompt": "LIKE",
+      "acceptedAnswers": [
+        "alike"
+      ],
+      "explanation": "Dịch nghĩa: Toàn bộ quần áo của chúng tôi được thiết kế cho cả nam lẫn nữ.\nGiải thích: Cụm 'A and B alike' (cả A lẫn B như nhau), 'alike' đứng sau hai danh từ. Không dùng 'like' (giới từ cần tân ngữ phía sau) hay 'likely'."
+    }
+  ]
+}

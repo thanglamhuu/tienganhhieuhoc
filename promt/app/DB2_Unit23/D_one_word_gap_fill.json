@@ -1,0 +1,169 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "one_word_gap_fill",
+  "title": "D. Write one word in each gap. Do not write that and do not leave any gaps blank.",
+  "instruction": "Điền MỘT từ vào mỗi chỗ trống (không dùng 'that', không bỏ trống).",
+  "paragraphSegments": [
+    {
+      "type": "text",
+      "value": "Find me a show that works\nby our TV reviewer, Jeremy Platt\nI'm sure there was a reason (1) "
+    },
+    {
+      "type": "gap",
+      "id": "d1",
+      "answer": "why",
+      "acceptedAnswers": [
+        "why"
+      ],
+      "explanation": "Dịch nghĩa: Tôi chắc chắn đã có một lý do khiến tôi trở thành nhà phê bình truyền hình.\nGiải thích: Sau 'a reason', mệnh đề phía sau đã đầy đủ (I became a TV reviewer) → why."
+    },
+    {
+      "type": "text",
+      "value": " I became a TV reviewer. Maybe it was my love of classic shows (2) "
+    },
+    {
+      "type": "gap",
+      "id": "d2",
+      "answer": "which",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Có lẽ đó là tình yêu của tôi dành cho những chương trình kinh điển đã giúp tôi giải trí hồi nhỏ.\nGiải thích: 'Classic shows' là vật, làm chủ ngữ của 'kept' → which."
+    },
+    {
+      "type": "text",
+      "value": " kept me entertained as a child. Or maybe it was the presenters (3) "
+    },
+    {
+      "type": "gap",
+      "id": "d3",
+      "answer": "who",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: Hoặc có lẽ đó là những người dẫn chương trình dường như hứa hẹn một thế giới hào nhoáng và showbiz đầy hấp dẫn.\nGiải thích: 'The presenters' là người, làm chủ ngữ của 'seemed' → who."
+    },
+    {
+      "type": "text",
+      "value": " seemed to promise an exciting world of glamour and showbiz. To be honest, I've watched so many shows lately (4) "
+    },
+    {
+      "type": "gap",
+      "id": "d4",
+      "answer": "which",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Thành thật mà nói, gần đây tôi đã xem quá nhiều chương trình khiến tôi chán đến phát khóc đến mức tôi quên mất rồi.\nGiải thích: 'Shows' là vật, làm chủ ngữ của 'have bored' → which."
+    },
+    {
+      "type": "text",
+      "value": " have bored me to tears that I've forgotten. Take Kid Swap, for example, the new show (5) "
+    },
+    {
+      "type": "gap",
+      "id": "d5",
+      "answer": "which",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Lấy Kid Swap làm ví dụ, chương trình mới mà Kênh 7 hy vọng sẽ vực dậy lượng người xem của họ.\nGiải thích: 'The new show' là vật, làm tân ngữ (Channel 7 hopes [it] will revive…) → which."
+    },
+    {
+      "type": "text",
+      "value": " Channel 7 hopes will revive their viewing figures. The show takes kids (6) "
+    },
+    {
+      "type": "gap",
+      "id": "d6",
+      "answer": "whose",
+      "acceptedAnswers": [
+        "whose"
+      ],
+      "explanation": "Dịch nghĩa: Chương trình đưa những đứa trẻ mà bố mẹ chúng đã chịu hết nổi, đổi chúng với trẻ của các gia đình khác trong hai tuần.\nGiải thích: Chỉ sở hữu (bố mẹ của những đứa trẻ) → whose + danh từ 'parents'."
+    },
+    {
+      "type": "text",
+      "value": " parents have had enough and swaps them with kids from other families for two weeks. The problem with this show is that I'm just not sure at (7) "
+    },
+    {
+      "type": "gap",
+      "id": "d7",
+      "answer": "whom",
+      "acceptedAnswers": [
+        "whom"
+      ],
+      "explanation": "Dịch nghĩa: Vấn đề của chương trình này là tôi không chắc nó nhắm đến ai – phụ huynh hay thanh thiếu niên.\nGiải thích: Sau giới từ 'at' chỉ người → whom (be aimed at sb)."
+    },
+    {
+      "type": "text",
+      "value": " it's aimed – parents or teenagers. Parents (8) "
+    },
+    {
+      "type": "gap",
+      "id": "d8",
+      "answer": "who",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: Những phụ huynh xem chương trình này sẽ thấy nó trẻ con,\nGiải thích: 'Parents' là người, làm chủ ngữ của 'watch' → who."
+    },
+    {
+      "type": "text",
+      "value": " watch this show will find it childish, particularly at the moment (9) "
+    },
+    {
+      "type": "gap",
+      "id": "d9",
+      "answer": "when",
+      "acceptedAnswers": [
+        "when"
+      ],
+      "explanation": "Dịch nghĩa: …đặc biệt là ở thời điểm một trong các bạn tuổi teen chẳng làm gì ngoài than phiền.\nGiải thích: 'The moment' chỉ thời gian, mệnh đề sau đầy đủ → when."
+    },
+    {
+      "type": "text",
+      "value": " one of the teenagers does nothing but complain. Teenage viewers (10) "
+    },
+    {
+      "type": "gap",
+      "id": "d10",
+      "answer": "who",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: Những khán giả tuổi teen xem quá năm phút đầu sẽ sớm chán các bậc phụ huynh,\nGiải thích: 'Teenage viewers' là người, làm chủ ngữ của 'watch' → who."
+    },
+    {
+      "type": "text",
+      "value": " watch more than the first five minutes will soon get bored of the parents, (11) "
+    },
+    {
+      "type": "gap",
+      "id": "d11",
+      "answer": "who",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: …những người đổ lỗi cho bất kỳ ai trừ chính họ về tình cảnh đó.\nGiải thích: Sau dấu phẩy, bổ sung thông tin cho 'the parents' (người), làm chủ ngữ của 'blame' → who."
+    },
+    {
+      "type": "text",
+      "value": " blame anybody but themselves for the situation. This is definitely one idea (12) "
+    },
+    {
+      "type": "gap",
+      "id": "d12",
+      "answer": "which",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Đây chắc chắn là một ý tưởng nên được vứt đúng vào chỗ của nó – thùng rác!\nGiải thích: 'One idea' là vật, làm chủ ngữ của 'should be put' → which (đề không cho dùng that)."
+    },
+    {
+      "type": "text",
+      "value": " should be put exactly where it belongs – in the bin!"
+    }
+  ]
+}

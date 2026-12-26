@@ -1,0 +1,165 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "phrasal_verb_transformation",
+  "title": "Phrasal Verb Transformation",
+  "instruction": "Write a phrasal verb in the correct form to replace the words in italics. Add any other words you need.",
+  "questions": [
+    {
+      "id": "pv1",
+      "number": 1,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "We can "
+        },
+        {
+          "type": "italic",
+          "value": "start our journey"
+        },
+        {
+          "type": "text",
+          "value": " towards the mountains at dawn."
+        }
+      ],
+      "acceptedAnswers": [
+        "set off",
+        "set out"
+      ],
+      "explanation": "Set off/set out nghĩa là bắt đầu một chuyến đi."
+    },
+    {
+      "id": "pv2",
+      "number": 2,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Dad fetched the luggage while Mum "
+        },
+        {
+          "type": "italic",
+          "value": "registered"
+        },
+        {
+          "type": "text",
+          "value": " at the hotel."
+        }
+      ],
+      "acceptedAnswers": [
+        "checked in"
+      ],
+      "explanation": "Check in nghĩa là làm thủ tục nhận phòng ở khách sạn."
+    },
+    {
+      "id": "pv3",
+      "number": 3,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "I asked the taxi driver to "
+        },
+        {
+          "type": "italic",
+          "value": "let me get out"
+        },
+        {
+          "type": "text",
+          "value": " outside the train station."
+        }
+      ],
+      "acceptedAnswers": [
+        "drop me off"
+      ],
+      "explanation": "Drop someone off nghĩa là chở ai đến một nơi rồi cho họ xuống xe."
+    },
+    {
+      "id": "pv4",
+      "number": 4,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Oh, no! I've forgotten my passport! We'll have to "
+        },
+        {
+          "type": "italic",
+          "value": "go back"
+        },
+        {
+          "type": "text",
+          "value": " and get it!"
+        }
+      ],
+      "acceptedAnswers": [
+        "turn round",
+        "turn around"
+      ],
+      "explanation": "Turn round/turn around nghĩa là quay lại hoặc đổi hướng để trở về."
+    },
+    {
+      "id": "pv5",
+      "number": 5,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "The most exciting moment is when the plane "
+        },
+        {
+          "type": "italic",
+          "value": "leaves the ground"
+        },
+        {
+          "type": "text",
+          "value": "."
+        }
+      ],
+      "acceptedAnswers": [
+        "takes off"
+      ],
+      "explanation": "Take off nghĩa là cất cánh, dùng cho máy bay rời khỏi mặt đất."
+    },
+    {
+      "id": "pv6",
+      "number": 6,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "Stop the car! I think we've "
+        },
+        {
+          "type": "italic",
+          "value": "hit"
+        },
+        {
+          "type": "text",
+          "value": " a dog."
+        }
+      ],
+      "acceptedAnswers": [
+        "run over"
+      ],
+      "explanation": "Run over nghĩa là đâm hoặc cán phải ai/cái gì bằng xe."
+    },
+    {
+      "id": "pv7",
+      "number": 7,
+      "sentenceSegments": [
+        {
+          "type": "text",
+          "value": "I don't think a horse can ever "
+        },
+        {
+          "type": "italic",
+          "value": "stay at the same speed as"
+        },
+        {
+          "type": "text",
+          "value": " a car."
+        }
+      ],
+      "acceptedAnswers": [
+        "keep up with"
+      ],
+      "explanation": "Keep up with nghĩa là theo kịp hoặc giữ cùng tốc độ với ai/cái gì."
+    }
+  ]
+}

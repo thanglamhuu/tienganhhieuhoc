@@ -1,0 +1,37 @@
+{
+  "lesson": { "title": "Unit 24 Entertainment", "accessType": "inbox", "description": "Giải trí" },
+  "theory": null,
+  "vocab": [
+    { "section": "1 Topic vocabulary in contrast", "file": "vocab_1.csv" },
+    { "section": "2 Phrasal verbs", "file": "vocab_2.csv" },
+    { "section": "3 Phrases and collocations", "file": "vocab_3.csv" },
+    { "section": "4 Word patterns", "file": "vocab_4.csv" },
+    { "section": "5 Word formation", "file": "vocab_5.csv" }
+  ],
+  "exercises": [
+    { "letter": "A", "file": "A_trac_nghiem.csv", "card": "imported", "title": "A. Choose the correct answer." },
+    { "letter": "B", "file": "B_one_word_gap_fill.json", "card": "one_word_gap_fill" },
+    { "letter": "C", "file": "C_word_bank_gap_fill.json", "card": "word_bank_gap_fill" },
+    { "letter": "D", "file": "D_inline_choice.json", "card": "inline_choice" },
+    { "letter": "E", "file": "E_extra_word_find.json", "card": "extra_word_find" },
+    { "letter": "F", "file": "F_key_word_transformation.json", "card": "key_word_transformation" },
+    { "letter": "G", "file": "G_word_formation_capitals.json", "card": "word_formation_capitals" }
+  ],
+  "answerKey": {
+    "A": ["C", "A", "B", "C", "D", "B", "C", "B", "A", "D", "C", "D"],
+    "B": ["after", "off", "with", "off", "on", "out", "for"],
+    "C": ["go down", "put on", "grow on", "named after", "taken off", "coming around|coming round", "let down"],
+    "D": ["about", "Make", "in", "fun", "with", "showed", "giving", "Voicing"],
+    "E": ["to", "the", "the", "out", "up", "the", "out", "be", "of"],
+    "F": ["you enjoy yourself at", "is bound to do", "instead of worrying", "avoid queuing by getting|avoid queueing by getting|avoid the queue by getting", "apologised for not inviting|apologised for not having invited", "am happy for you to", "isn't like Doug to", "is talented at playing|is very talented at playing", "are not supposed to go", "promised to meet Kyle", "he deserved to win", "proved to be", "did you say was"],
+    "G": ["suggestion|suggestions", "popularity", "currently", "entertainment", "famous", "involvement", "actors", "excitement", "conversations", "bored", "various", "amusement", "performance", "saying"]
+  },
+  "notes": [
+    "G1: sách cho 'suggestion(s)'; thẻ Word Formation chỉ nhận 1 đáp án nên file để 'suggestion', 'suggestions' ghi trong explanation (validate báo 1 cảnh báo cho câu này).",
+    "C6: sách ghi 'coming (a)round'; file chấp nhận 'coming around', 'coming round', 'coming (a)round'.",
+    "F4: sách ghi 'avoid queu(e)ing/the queue by getting' – đã tách thành 3 biến thể; template 4 ô theo 'avoid queuing by getting' (biến thể 'the queue' là 5 từ). F5 thêm biến thể chính tả 'apologized'. F2/F9 thêm dạng rút gọn 's/'re.",
+    "Từ vựng: lớp chữ Otochan mất dấu, nghĩa tiếng Việt đã được gõ lại có dấu. Vài nghĩa Otochan có vẻ sai đã sửa sát nghĩa: 'do an impression of sb' (Otochan: làm ấn tượng → bắt chước ai), 'get a joke' (có chuyện vui → hiểu được câu đùa), 'put on a show' (giả vờ → dàn dựng buổi diễn; nghĩa bóng giả vờ), 'show sth to sb' (thể hiện → cho ai xem), '(in)famous' (không nổi tiếng → infamous = khét tiếng).",
+    "Từ vựng: các mục Otochan thiếu đã tự thêm theo bảng sách: 'watch/see a play', 'TV/radio/quiz/game show', 'stand/wait in a queue', 'enjoy yourself' tách riêng 'enjoy sth/doing'. Nhóm 5 tách mỗi dạng từ một dòng (60 dòng). IPA, CEFR do người soạn tự ghi, nên rà lại.",
+    "G: đoạn văn chia theo chỗ trống – đoạn chữ giữa hai chỗ trống nằm ở textAfterGap của chỗ trống trước; nên xem hiển thị trên web."
+  ]
+}

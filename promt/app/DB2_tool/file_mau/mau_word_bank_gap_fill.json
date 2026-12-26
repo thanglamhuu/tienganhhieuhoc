@@ -1,0 +1,46 @@
+{
+  "title": "Bài tập điền từ vào hộp (Word Bank)",
+  "type": "word_bank_gap_fill",
+  "instruction": "Complete using the words in the box.",
+  "wordBank": [
+    "already",
+    "before",
+    "ever",
+    "for",
+    "just",
+    "rarely",
+    "since",
+    "so",
+    "still",
+    "yet"
+  ],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "wb1",
+      "sentence": "Have you [gap] dreamed of winning the lottery?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "ever"
+          ],
+          "explanation": "ever dùng trong câu hỏi của thì hiện tại hoàn thành."
+        }
+      ]
+    },
+    {
+      "id": "wb2",
+      "sentence": "I haven't worked out how to set the timer on the video [gap].",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "yet"
+          ],
+          "explanation": "yet thường đứng cuối câu phủ định của thì hiện tại hoàn thành."
+        }
+      ]
+    }
+  ]
+}

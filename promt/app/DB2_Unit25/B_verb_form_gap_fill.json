@@ -1,0 +1,114 @@
+{
+  "title": "B. Each of the words or phrases in bold is incorrect. Rewrite them correctly.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Từ/cụm từ trong ngoặc (in đậm trong sách) bị sai, hãy viết lại cho đúng vào chỗ trống.",
+  "questions": [
+    {
+      "id": "b1",
+      "beforeGap": "I wish I ",
+      "afterGap": " how to set the timer on this video. Where are the instructions?",
+      "bracketPrompt": "know",
+      "acceptedAnswers": [
+        "knew"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì tôi biết cách cài hẹn giờ trên chiếc đầu video này. Sách hướng dẫn đâu rồi?\nGiải thích: Ước về hiện tại: wish + quá khứ đơn → knew (không dùng hiện tại know)."
+    },
+    {
+      "id": "b2",
+      "beforeGap": "'If only I ",
+      "afterGap": " to Hilary,' said Warren sadly. 'Now it's too late.'",
+      "bracketPrompt": "listened",
+      "acceptedAnswers": [
+        "had listened",
+        "'d listened"
+      ],
+      "explanation": "Dịch nghĩa: 'Giá mà tôi đã nghe lời Hilary,' Warren buồn bã nói. 'Giờ thì đã quá muộn.'\nGiải thích: 'Now it's too late' cho thấy việc đã qua → ước về quá khứ: if only + quá khứ hoàn thành (had listened)."
+    },
+    {
+      "id": "b3",
+      "beforeGap": "I wish you ",
+      "afterGap": " shut up for five minutes!",
+      "bracketPrompt": "did",
+      "acceptedAnswers": [
+        "would",
+        "could"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì bạn chịu im lặng năm phút!\nGiải thích: Phàn nàn/chỉ trích hành động của người khác: wish + would + V (would shut up). Sách cũng chấp nhận could."
+    },
+    {
+      "id": "b4",
+      "beforeGap": "If only Charlie ",
+      "afterGap": " get tomorrow off work.",
+      "bracketPrompt": "can",
+      "acceptedAnswers": [
+        "could"
+      ],
+      "explanation": "Dịch nghĩa: Giá mà ngày mai Charlie có thể xin nghỉ làm.\nGiải thích: Ước về khả năng/sự cho phép ở hiện tại – tương lai: if only + could (không dùng can)."
+    },
+    {
+      "id": "b5",
+      "beforeGap": "Do you wish you ",
+      "afterGap": " with Jack to the concert tomorrow night?",
+      "bracketPrompt": "went",
+      "acceptedAnswers": [
+        "were going",
+        "could go"
+      ],
+      "explanation": "Dịch nghĩa: Bạn có ước là tối mai bạn được đi xem hòa nhạc với Jack không?\nGiải thích: Ước về một kế hoạch tương lai (tomorrow night): wish + quá khứ tiếp diễn (were going) hoặc could + V (could go); 'went' không hợp với mốc tương lai."
+    },
+    {
+      "id": "b6",
+      "beforeGap": "Excuse me. I wish ",
+      "afterGap": " with the manager of this establishment immediately.",
+      "bracketPrompt": "speaking",
+      "acceptedAnswers": [
+        "to speak"
+      ],
+      "explanation": "Dịch nghĩa: Xin lỗi. Tôi muốn nói chuyện với người quản lý của cơ sở này ngay lập tức.\nGiải thích: Diễn tả mong muốn một cách trang trọng: wish + to V (wish to speak); không dùng wish + V-ing."
+    },
+    {
+      "id": "b7",
+      "beforeGap": "Albert wishes like anything that he ",
+      "afterGap": " more slowly that night.",
+      "bracketPrompt": "was driving",
+      "acceptedAnswers": [
+        "had driven",
+        "had been driving",
+        "'d driven"
+      ],
+      "explanation": "Dịch nghĩa: Albert vô cùng ước rằng đêm hôm đó anh ấy đã lái xe chậm hơn.\nGiải thích: 'that night' là quá khứ → ước về quá khứ: wish + quá khứ hoàn thành (had driven) hoặc quá khứ hoàn thành tiếp diễn (had been driving)."
+    },
+    {
+      "id": "b8",
+      "beforeGap": "I wish I ",
+      "afterGap": " well enough to eat something.",
+      "bracketPrompt": "would feel",
+      "acceptedAnswers": [
+        "felt",
+        "was feeling"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì tôi thấy đủ khỏe để ăn chút gì đó.\nGiải thích: Không dùng I wish I would (cùng chủ ngữ). Ước về hiện tại: wish + quá khứ đơn (felt) hoặc quá khứ tiếp diễn (was feeling)."
+    },
+    {
+      "id": "b9",
+      "beforeGap": "I ",
+      "afterGap": " I'll get my exam results sooner rather than later.",
+      "bracketPrompt": "wish",
+      "acceptedAnswers": [
+        "hope"
+      ],
+      "explanation": "Dịch nghĩa: Tôi hy vọng sẽ sớm nhận được kết quả thi.\nGiải thích: Mong muốn về tương lai có thể xảy ra dùng hope + will (I hope I'll get); không nói I wish I will."
+    },
+    {
+      "id": "b10",
+      "beforeGap": "If only you ",
+      "afterGap": " to what your teachers tell you!",
+      "bracketPrompt": "to listen",
+      "acceptedAnswers": [
+        "listened",
+        "would listen"
+      ],
+      "explanation": "Dịch nghĩa: Giá mà các em chịu nghe những gì thầy cô dặn!\nGiải thích: If only + quá khứ đơn (listened) để ước về hiện tại, hoặc + would (would listen) để phàn nàn về thói quen của người khác; không dùng to V."
+    }
+  ]
+}

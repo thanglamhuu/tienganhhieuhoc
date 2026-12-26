@@ -1,0 +1,367 @@
+{
+  "title": "A. Circle the correct word.",
+  "type": "inline_choice",
+  "instruction": "Chọn từ đúng để hoàn thành mỗi câu.",
+  "questions": [
+    {
+      "id": "a1",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The minister, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a1_g1",
+          "options": [
+            {
+              "id": "a1_g1_o1",
+              "text": "which",
+              "isCorrect": false
+            },
+            {
+              "id": "a1_g1_o2",
+              "text": "who",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " was appointed just last week, made no comment on the situation."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Vị bộ trưởng, người vừa được bổ nhiệm mới tuần trước, đã không đưa ra bình luận nào về tình hình.\nGiải thích: 'The minister' là người nên dùng who. Which chỉ dùng cho vật và con vật."
+    },
+    {
+      "id": "a2",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Isn't that the spot "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a2_g1",
+          "options": [
+            {
+              "id": "a2_g1_o1",
+              "text": "which",
+              "isCorrect": false
+            },
+            {
+              "id": "a2_g1_o2",
+              "text": "where",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " the accident happened last night?"
+        }
+      ],
+      "explanation": "Dịch nghĩa: Đó chẳng phải là chỗ xảy ra vụ tai nạn tối qua sao?\nGiải thích: 'The spot' là nơi chốn, mệnh đề sau đã đủ chủ ngữ và động từ (the accident happened) → dùng where (= at which). Which phải làm chủ ngữ/tân ngữ trong mệnh đề nên không hợp."
+    },
+    {
+      "id": "a3",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The human brain, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a3_g1",
+          "options": [
+            {
+              "id": "a3_g1_o1",
+              "text": "which",
+              "isCorrect": true
+            },
+            {
+              "id": "a3_g1_o2",
+              "text": "who",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " weighs about 1400 grammes, is ten times the size of a baboon's."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Bộ não người, nặng khoảng 1400 gam, to gấp mười lần bộ não của khỉ đầu chó.\nGiải thích: 'The human brain' là vật nên dùng which; who chỉ dùng cho người."
+    },
+    {
+      "id": "a4",
+      "segments": [
+        {
+          "type": "text",
+          "value": "There are several reasons "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a4_g1",
+          "options": [
+            {
+              "id": "a4_g1_o1",
+              "text": "which",
+              "isCorrect": false
+            },
+            {
+              "id": "a4_g1_o2",
+              "text": "why",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " I don't want to see Michael tonight."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Có vài lý do khiến tôi không muốn gặp Michael tối nay.\nGiải thích: Sau danh từ chỉ lý do (reason) và mệnh đề phía sau đã đầy đủ thành phần → dùng why (= for which)."
+    },
+    {
+      "id": "a5",
+      "segments": [
+        {
+          "type": "text",
+          "value": "This is the office "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a5_g1",
+          "options": [
+            {
+              "id": "a5_g1_o1",
+              "text": "which",
+              "isCorrect": false
+            },
+            {
+              "id": "a5_g1_o2",
+              "text": "where",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " I work."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Đây là văn phòng nơi tôi làm việc.\nGiải thích: 'The office' là nơi chốn, 'I work' đã đủ nghĩa → where (= in which). Muốn dùng which thì phải có giới từ: the office which I work in."
+    },
+    {
+      "id": "a6",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The new girl in our class, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a6_g1",
+          "options": [
+            {
+              "id": "a6_g1_o1",
+              "text": "who's",
+              "isCorrect": false
+            },
+            {
+              "id": "a6_g1_o2",
+              "text": "whose",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " name is Alexandra, seems really nice."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Cô bạn mới trong lớp tôi, tên là Alexandra, có vẻ rất dễ mến.\nGiải thích: Chỉ sở hữu (tên của cô ấy) → whose + danh từ (whose name). Who's = who is, không hợp nghĩa."
+    },
+    {
+      "id": "a7",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The Titanic, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a7_g1",
+          "options": [
+            {
+              "id": "a7_g1_o1",
+              "text": "which",
+              "isCorrect": true
+            },
+            {
+              "id": "a7_g1_o2",
+              "text": "that",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " people said was unsinkable, sank on her maiden voyage."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tàu Titanic, con tàu mà người ta cho là không thể chìm, đã chìm ngay trong chuyến hải trình đầu tiên.\nGiải thích: Có dấu phẩy → mệnh đề quan hệ không xác định, không được dùng that, phải dùng which."
+    },
+    {
+      "id": "a8",
+      "segments": [
+        {
+          "type": "text",
+          "value": "All the people to "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a8_g1",
+          "options": [
+            {
+              "id": "a8_g1_o1",
+              "text": "who",
+              "isCorrect": false
+            },
+            {
+              "id": "a8_g1_o2",
+              "text": "whom",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " the e-mail was sent replied."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tất cả những người được gửi e-mail đều đã trả lời.\nGiải thích: Ngay sau giới từ (to) luôn dùng whom, không dùng who."
+    },
+    {
+      "id": "a9",
+      "segments": [
+        {
+          "type": "text",
+          "value": "April 1st, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a9_g1",
+          "options": [
+            {
+              "id": "a9_g1_o1",
+              "text": "which",
+              "isCorrect": false
+            },
+            {
+              "id": "a9_g1_o2",
+              "text": "when",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " we play tricks on people, is known as April Fools' Day."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Ngày 1 tháng 4, ngày mà chúng ta bày trò trêu chọc người khác, được gọi là Ngày Cá tháng Tư.\nGiải thích: Danh từ chỉ thời gian, mệnh đề sau đã đầy đủ (we play tricks on people) → dùng when (= on which)."
+    },
+    {
+      "id": "a10",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Harry Hill, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a10_g1",
+          "options": [
+            {
+              "id": "a10_g1_o1",
+              "text": "who",
+              "isCorrect": false
+            },
+            {
+              "id": "a10_g1_o2",
+              "text": "whose",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " new series starts next week, is one of my favourite comedians."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Harry Hill, người có loạt chương trình mới bắt đầu vào tuần sau, là một trong những diễn viên hài tôi yêu thích.\nGiải thích: Sau chỗ trống là danh từ 'new series' (loạt chương trình của ông ấy) → whose chỉ sở hữu. Who không đứng trước danh từ như vậy."
+    },
+    {
+      "id": "a11",
+      "segments": [
+        {
+          "type": "text",
+          "value": "A very popular breed of dog is the German Shepherd, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a11_g1",
+          "options": [
+            {
+              "id": "a11_g1_o1",
+              "text": "which",
+              "isCorrect": true
+            },
+            {
+              "id": "a11_g1_o2",
+              "text": "who",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " is often used as a guard dog."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Một giống chó rất được ưa chuộng là chó chăn cừu Đức, giống chó thường được dùng làm chó canh gác.\nGiải thích: Giống chó là con vật (không được nhân cách hóa) → which."
+    },
+    {
+      "id": "a12",
+      "segments": [
+        {
+          "type": "text",
+          "value": "Blackpool Tower, "
+        },
+        {
+          "type": "choice",
+          "choiceGroupId": "a12_g1",
+          "options": [
+            {
+              "id": "a12_g1_o1",
+              "text": "which",
+              "isCorrect": true
+            },
+            {
+              "id": "a12_g1_o2",
+              "text": "that",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "value": " was modelled on the Eiffel Tower, is a very well-known landmark."
+        }
+      ],
+      "explanation": "Dịch nghĩa: Tháp Blackpool, được xây theo mẫu tháp Eiffel, là một địa danh rất nổi tiếng.\nGiải thích: Tên riêng + dấu phẩy → mệnh đề không xác định, không dùng that, chỉ dùng which."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "E. Write one word in each gap.",
+  "type": "word_bank_gap_fill",
+  "instruction": "Điền MỘT từ vào mỗi chỗ trống.",
+  "wordBank": [],
+  "reuseAllowed": true,
+  "questions": [
+    {
+      "id": "e1",
+      "sentence": "Maybe you should write a letter [gap] complaint to the manager.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "of"
+          ],
+          "explanation": "Dịch nghĩa: Có lẽ bạn nên viết thư khiếu nại gửi người quản lý.\nGiải thích: Cụm cố định a letter of complaint = thư khiếu nại."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "sentence": "When was the last time you had a [gap] off?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "day"
+          ],
+          "explanation": "Dịch nghĩa: Lần cuối bạn được nghỉ một ngày là khi nào?\nGiải thích: have a day off = có một ngày nghỉ."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "sentence": "Hardly had the police officer come [gap] duty when he had to respond to an emergency.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "on"
+          ],
+          "explanation": "Dịch nghĩa: Viên cảnh sát vừa vào ca trực thì đã phải xử lý một vụ khẩn cấp.\nGiải thích: come on duty = vào ca trực (on duty: đang làm nhiệm vụ; off duty: hết ca)."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "sentence": "My dad's [gap] work at the moment, I'm afraid. Can you call back later?",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "at"
+          ],
+          "explanation": "Dịch nghĩa: Tôi e là lúc này bố tôi đang ở chỗ làm. Bạn có thể gọi lại sau được không?\nGiải thích: at work = ở chỗ làm, đang làm việc."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "sentence": "I am available to [gap] an interview at your convenience.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "attend"
+          ],
+          "explanation": "Dịch nghĩa: Tôi có thể tham dự phỏng vấn vào thời gian thuận tiện cho quý vị.\nGiải thích: attend an interview = tham dự buổi phỏng vấn (văn phong trang trọng trong thư xin việc). Sau 'available to' dùng nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "sentence": "He's been [gap] this job for over thirty years.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "doing",
+            "in"
+          ],
+          "explanation": "Dịch nghĩa: Ông ấy đã làm công việc này hơn ba mươi năm.\nGiải thích: do a job = làm một công việc → He's been doing this job (hiện tại hoàn thành tiếp diễn). Sách cũng chấp nhận 'in this job' (in a job = đang giữ một công việc)."
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "sentence": "Our company [gap] a lot of business with Altech Industries.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "does"
+          ],
+          "explanation": "Dịch nghĩa: Công ty chúng tôi làm ăn rất nhiều với Altech Industries.\nGiải thích: do business with sb = làm ăn với ai. Chủ ngữ số ít 'Our company' ở hiện tại đơn → does."
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "sentence": "Sol's made an arrangement [gap] the wholesalers to deliver more frequently in future.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "with",
+            "for"
+          ],
+          "explanation": "Dịch nghĩa: Sol đã thỏa thuận với các nhà bán buôn để họ giao hàng thường xuyên hơn trong thời gian tới.\nGiải thích: make an arrangement with/for sb to do sth = sắp xếp, thỏa thuận với/cho ai để làm gì. Sách chấp nhận cả with và for."
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "sentence": "June's got several years' experience [gap] dealing with young children.",
+      "gaps": [
+        {
+          "id": "gap_0",
+          "acceptedAnswers": [
+            "of",
+            "in"
+          ],
+          "explanation": "Dịch nghĩa: June có vài năm kinh nghiệm làm việc với trẻ nhỏ.\nGiải thích: experience of/in sth/doing = kinh nghiệm về việc gì. Sách chấp nhận cả of và in."
+        }
+      ]
+    }
+  ]
+}

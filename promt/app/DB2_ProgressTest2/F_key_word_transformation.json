@@ -1,0 +1,120 @@
+{
+  "id": "section_f",
+  "sectionLabel": "F",
+  "type": "key_word_transformation",
+  "title": "F. Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+  "instruction": "Viết lại câu thứ hai sao cho nghĩa không đổi so với câu đầu, dùng từ khóa cho sẵn, câu trả lời từ 2–5 từ.",
+  "questions": [
+    {
+      "id": "f58",
+      "number": 58,
+      "firstSentence": "I don't think George has the ability to climb right to the top of that mountain!",
+      "keyword": "CAPABLE",
+      "secondSentenceTemplate": "I don't think George ______ ______ ______ ______ right to the top of that mountain!",
+      "answer": "is capable of climbing",
+      "acceptedAnswers": [
+        "is capable of climbing"
+      ],
+      "explanation": "Dịch nghĩa: Tôi không nghĩ George có khả năng leo lên tận đỉnh ngọn núi đó!\nGiải thích: Cấu trúc 'be capable of doing sth' (có khả năng làm gì) = 'have the ability to do sth'. Sau giới từ 'of' dùng V-ing: climbing."
+    },
+    {
+      "id": "f59",
+      "number": 59,
+      "firstSentence": "Joanne, do you know anything about Chaos Theory?",
+      "keyword": "FAMILIAR",
+      "secondSentenceTemplate": "Joanne, ______ ______ ______ ______ Chaos Theory?",
+      "answer": "are you familiar with",
+      "acceptedAnswers": [
+        "are you familiar with"
+      ],
+      "explanation": "Dịch nghĩa: Joanne, bạn có biết về Lý thuyết Hỗn loạn không?\nGiải thích: Cụm 'be familiar with sth' (quen thuộc, hiểu biết về điều gì). Câu hỏi nên đảo 'are' lên trước chủ ngữ: are you familiar with."
+    },
+    {
+      "id": "f60",
+      "number": 60,
+      "firstSentence": "You shouldn't have bought presents for all of us.",
+      "keyword": "EXPENSE",
+      "secondSentenceTemplate": "You shouldn't have ______ ______ ______ ______ ______ buying presents for all of us.",
+      "answer": "gone to the expense of",
+      "acceptedAnswers": [
+        "gone to the expense of"
+      ],
+      "explanation": "Dịch nghĩa: Lẽ ra bạn không nên tốn kém mua quà cho tất cả chúng tôi.\nGiải thích: Thành ngữ 'go to the expense of doing sth' (bỏ tiền ra, chịu tốn kém để làm gì). Sau 'shouldn't have' dùng V3: gone."
+    },
+    {
+      "id": "f61",
+      "number": 61,
+      "firstSentence": "Charles often phones up TV stations to complain about programmes.",
+      "keyword": "TENDENCY",
+      "secondSentenceTemplate": "Charles ______ ______ ______ ______ ______ up TV stations to complain about programmes.",
+      "answer": "has a tendency to phone",
+      "acceptedAnswers": [
+        "has a tendency to phone"
+      ],
+      "explanation": "Dịch nghĩa: Charles có xu hướng hay gọi điện cho các đài truyền hình để phàn nàn về chương trình.\nGiải thích: Cụm 'have a tendency to do sth' (có xu hướng, hay làm gì) diễn đạt thói quen = 'often do sth'. Chủ ngữ số ít nên dùng 'has'."
+    },
+    {
+      "id": "f62",
+      "number": 62,
+      "firstSentence": "Alice seemed tired to me.",
+      "keyword": "IMPRESSION",
+      "secondSentenceTemplate": "Alice ______ ______ ______ ______ ______ she was tired.",
+      "answer": "gave me the impression that",
+      "acceptedAnswers": [
+        "gave me the impression that",
+        "gave me the impression"
+      ],
+      "explanation": "Dịch nghĩa: Alice cho tôi cảm giác là cô ấy mệt.\nGiải thích: Cụm 'give sb the impression (that) + mệnh đề' (khiến ai có cảm giác/ấn tượng rằng...). 'that' có thể lược bỏ. Động từ chia quá khứ: gave."
+    },
+    {
+      "id": "f63",
+      "number": 63,
+      "firstSentence": "Taking out a private pension scheme will benefit you.",
+      "keyword": "INTEREST",
+      "secondSentenceTemplate": "It is ______ ______ ______ ______ ______ out a private pension scheme.",
+      "answer": "in your interest to take",
+      "acceptedAnswers": [
+        "in your interest to take"
+      ],
+      "explanation": "Dịch nghĩa: Việc tham gia một chương trình lương hưu tư nhân là có lợi cho bạn.\nGiải thích: Cụm 'it is in your interest to do sth' (làm gì là có lợi cho bạn) = 'sth will benefit you'. 'take out' (đăng ký, mua bảo hiểm/chương trình)."
+    },
+    {
+      "id": "f64",
+      "number": 64,
+      "firstSentence": "I understand what Gary was saying but I don't agree with him.",
+      "keyword": "POINT",
+      "secondSentenceTemplate": "I can ______ ______ ______ but I don't agree with him.",
+      "answer": "see Gary's point",
+      "acceptedAnswers": [
+        "see Gary's point",
+        "see his point"
+      ],
+      "explanation": "Dịch nghĩa: Tôi hiểu ý của Gary nhưng tôi không đồng ý với anh ấy.\nGiải thích: Cụm 'see sb's point' (hiểu ý/lập luận của ai) = 'understand what sb is saying'. Sau 'can' dùng động từ nguyên mẫu 'see'."
+    },
+    {
+      "id": "f65",
+      "number": 65,
+      "firstSentence": "They won't allow passengers to get off the train at the next station.",
+      "keyword": "PREVENT",
+      "secondSentenceTemplate": "They're going ______ ______ ______ ______ ______ off the train at the next station.",
+      "answer": "to prevent passengers from getting",
+      "acceptedAnswers": [
+        "to prevent passengers from getting"
+      ],
+      "explanation": "Dịch nghĩa: Họ sẽ không cho hành khách xuống tàu ở ga tiếp theo.\nGiải thích: 'be going to + V' (sẽ) → going to prevent. Cấu trúc 'prevent sb from doing sth' (ngăn ai làm gì) = 'not allow sb to do sth'."
+    },
+    {
+      "id": "f66",
+      "number": 66,
+      "firstSentence": "I want you to try really hard to pass this exam!",
+      "keyword": "EFFORT",
+      "secondSentenceTemplate": "I want you to ______ ______ ______ ______ to pass this exam!",
+      "answer": "make a real effort",
+      "acceptedAnswers": [
+        "make a real effort",
+        "really make an effort"
+      ],
+      "explanation": "Dịch nghĩa: Thầy muốn em thật sự nỗ lực để thi đỗ kỳ thi này!\nGiải thích: Collocation 'make an effort (to do sth)' (nỗ lực làm gì) = 'try hard'. 'really' chuyển thành tính từ 'a real effort', hoặc giữ trạng từ: 'really make an effort'."
+    }
+  ]
+}

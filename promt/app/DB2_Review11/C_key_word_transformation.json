@@ -1,0 +1,125 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "key_word_transformation",
+  "title": "C. Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "c19",
+      "number": 19,
+      "firstSentence": "I had to pay to park in the supermarket car park!",
+      "keyword": "CHARGED",
+      "secondSentenceTemplate": "I ______ ______ ______ parking in the supermarket car park!",
+      "answer": "was charged for",
+      "acceptedAnswers": [
+        "was charged for",
+        "got charged for"
+      ],
+      "explanation": "Cấu trúc bị động: 'be/get charged for (doing) sth' (bị tính phí cho việc gì). 'I had to pay to park' = 'I was charged for parking'."
+    },
+    {
+      "id": "c20",
+      "number": 20,
+      "firstSentence": "Is this credit card yours?",
+      "keyword": "BELONG",
+      "secondSentenceTemplate": "Does ______ ______ ______ ______ ______ you?",
+      "answer": "this credit card belong to",
+      "acceptedAnswers": [
+        "this credit card belong to"
+      ],
+      "explanation": "Cấu trúc: 'belong to sb' (thuộc về ai). Câu hỏi với trợ động từ 'Does' nên động từ ở dạng nguyên mẫu: Does this credit card belong to you?"
+    },
+    {
+      "id": "c21",
+      "number": 21,
+      "firstSentence": "I haven't got much money in the bank.",
+      "keyword": "AMOUNT",
+      "secondSentenceTemplate": "I've only got ______ ______ ______ ______ money in the bank.",
+      "answer": "a small amount of",
+      "acceptedAnswers": [
+        "a small amount of"
+      ],
+      "explanation": "Cụm: 'a small amount of + danh từ không đếm được' (một lượng nhỏ). 'not much money' = 'only a small amount of money'."
+    },
+    {
+      "id": "c22",
+      "number": 22,
+      "firstSentence": "Getting the car repaired was so expensive!",
+      "keyword": "FORTUNE",
+      "secondSentenceTemplate": "It ______ ______ ______ to get the car repaired!",
+      "answer": "cost a fortune",
+      "acceptedAnswers": [
+        "cost a fortune",
+        "cost me a fortune"
+      ],
+      "explanation": "Thành ngữ: 'cost (sb) a fortune' (tốn rất nhiều tiền). Cấu trúc 'It cost (me) a fortune to do sth'. 'cost' ở quá khứ giữ nguyên dạng 'cost'."
+    },
+    {
+      "id": "c23",
+      "number": 23,
+      "firstSentence": "Sophie demanded that the shop assistant apologise to her.",
+      "keyword": "APOLOGY",
+      "secondSentenceTemplate": "Sophie demanded ______ ______ ______ the shop assistant.",
+      "answer": "an apology from",
+      "acceptedAnswers": [
+        "an apology from"
+      ],
+      "explanation": "Cấu trúc: 'demand sth from sb' (đòi hỏi điều gì từ ai). Động từ 'apologise' chuyển thành danh từ 'an apology': demand an apology from sb (đòi ai xin lỗi)."
+    },
+    {
+      "id": "c24",
+      "number": 24,
+      "firstSentence": "Buying things online means I don't have to go into town so often.",
+      "keyword": "SAVES",
+      "secondSentenceTemplate": "Buying things online ______ ______ ______ to go into town so often.",
+      "answer": "saves me having",
+      "acceptedAnswers": [
+        "saves me having",
+        "saves me from having"
+      ],
+      "explanation": "Cấu trúc: 'save sb (from) doing sth' (giúp ai khỏi phải làm gì). 'means I don't have to go' = 'saves me (from) having to go'."
+    },
+    {
+      "id": "c25",
+      "number": 25,
+      "firstSentence": "Don't pay attention to what Dan says; your new shoes are lovely!",
+      "keyword": "NOTICE",
+      "secondSentenceTemplate": "Take ______ ______ ______ what Dan says; your new shoes are lovely!",
+      "answer": "no notice of",
+      "acceptedAnswers": [
+        "no notice of"
+      ],
+      "explanation": "Cụm: 'take no notice of sth/sb' (không để ý, phớt lờ). 'Don't pay attention to' = 'Take no notice of'."
+    },
+    {
+      "id": "c26",
+      "number": 26,
+      "firstSentence": "I haven't got much cash at the moment.",
+      "keyword": "SHORT",
+      "secondSentenceTemplate": "I ______ ______ ______ cash at the moment.",
+      "answer": "am short of",
+      "acceptedAnswers": [
+        "am short of",
+        "am a bit short of",
+        "am a little short of",
+        "'m short of",
+        "'m a bit short of",
+        "'m a little short of"
+      ],
+      "explanation": "Cụm: 'be (a bit/a little) short of sth' (thiếu, không có đủ cái gì). 'haven't got much cash' = 'am (a bit) short of cash'."
+    },
+    {
+      "id": "c27",
+      "number": 27,
+      "firstSentence": "Can you lend me some money?",
+      "keyword": "BORROW",
+      "secondSentenceTemplate": "Can ______ ______ ______ ______ ______ you?",
+      "answer": "I borrow some money from",
+      "acceptedAnswers": [
+        "I borrow some money from"
+      ],
+      "explanation": "Phân biệt: 'lend sb sth' (cho ai mượn) và 'borrow sth from sb' (mượn của ai). Đổi chủ ngữ: Can you lend me...? = Can I borrow some money from you?"
+    }
+  ]
+}

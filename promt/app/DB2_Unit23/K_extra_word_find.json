@@ -1,0 +1,774 @@
+{
+  "id": "section_k",
+  "sectionLabel": "K",
+  "type": "extra_word_find",
+  "instruction": "Bấm vào từ thừa trong mỗi dòng; dòng nào đúng thì không chọn từ nào.",
+  "title": "K. If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number.",
+  "questions": [
+    {
+      "id": "k1",
+      "number": 1,
+      "tokens": [
+        {
+          "id": "k1_t1",
+          "text": "'Hello,",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t2",
+          "text": "viewers,",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t3",
+          "text": "and",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t4",
+          "text": "welcome",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t5",
+          "text": "to",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t6",
+          "text": "Easy",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t7",
+          "text": "Money,",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t8",
+          "text": "the",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t9",
+          "text": "game",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t10",
+          "text": "show",
+          "isExtra": false
+        },
+        {
+          "id": "k1_t11",
+          "text": "who",
+          "isExtra": true
+        },
+        {
+          "id": "k1_t12",
+          "text": "you",
+          "isExtra": false
+        }
+      ],
+      "answer": "who",
+      "explanation": "Dịch nghĩa: 'Xin chào quý khán giả, chào mừng đến với Easy Money, chương trình trò chơi mà các bạn\nGiải thích: 'Who' thừa: 'the game show you voted the best' – đại từ quan hệ làm tân ngữ có thể lược bỏ; hơn nữa game show là vật nên không dùng who."
+    },
+    {
+      "id": "k2",
+      "number": 2,
+      "tokens": [
+        {
+          "id": "k2_t1",
+          "text": "voted",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t2",
+          "text": "the",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t3",
+          "text": "best",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t4",
+          "text": "on",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t5",
+          "text": "TV!",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t6",
+          "text": "Now,",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t7",
+          "text": "remember",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t8",
+          "text": "yesterday",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t9",
+          "text": "when",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t10",
+          "text": "our",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t11",
+          "text": "current",
+          "isExtra": false
+        },
+        {
+          "id": "k2_t12",
+          "text": "champion,",
+          "isExtra": false
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓). Dịch nghĩa: đã bình chọn là hay nhất trên TV! Nào, hãy nhớ lại hôm qua khi nhà vô địch hiện tại của chúng ta,\nGiải thích: Dòng này đúng ngữ pháp, không có từ thừa. 'when' đúng sau 'yesterday' (thời gian)."
+    },
+    {
+      "id": "k3",
+      "number": 3,
+      "tokens": [
+        {
+          "id": "k3_t1",
+          "text": "Pat",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t2",
+          "text": "Barber,",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t3",
+          "text": "having",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t4",
+          "text": "been",
+          "isExtra": true
+        },
+        {
+          "id": "k3_t5",
+          "text": "won",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t6",
+          "text": "ten",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t7",
+          "text": "thousand",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t8",
+          "text": "euros,",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t9",
+          "text": "decided",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t10",
+          "text": "to",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t11",
+          "text": "carry",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t12",
+          "text": "on?",
+          "isExtra": false
+        },
+        {
+          "id": "k3_t13",
+          "text": "Well,",
+          "isExtra": false
+        }
+      ],
+      "answer": "been",
+      "explanation": "Dịch nghĩa: Pat Barber, sau khi giành được mười nghìn euro, đã quyết định chơi tiếp chứ? Vâng,\nGiải thích: 'Been' thừa: Pat chủ động thắng tiền → phân từ hoàn thành chủ động 'having won', không phải bị động 'having been won'."
+    },
+    {
+      "id": "k4",
+      "number": 4,
+      "tokens": [
+        {
+          "id": "k4_t1",
+          "text": "she's",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t2",
+          "text": "here",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t3",
+          "text": "tonight",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t4",
+          "text": "and",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t5",
+          "text": "she's",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t6",
+          "text": "going",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t7",
+          "text": "for",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t8",
+          "text": "the",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t9",
+          "text": "star",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t10",
+          "text": "prize,",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t11",
+          "text": "which",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t12",
+          "text": "it",
+          "isExtra": true
+        },
+        {
+          "id": "k4_t13",
+          "text": "is",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t14",
+          "text": "a",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t15",
+          "text": "brand",
+          "isExtra": false
+        },
+        {
+          "id": "k4_t16",
+          "text": "new",
+          "isExtra": false
+        }
+      ],
+      "answer": "it",
+      "explanation": "Dịch nghĩa: cô ấy có mặt ở đây tối nay và đang nhắm tới giải thưởng lớn nhất, đó là một chiếc\nGiải thích: 'It' thừa: 'which' đã làm chủ ngữ của mệnh đề quan hệ, không cần thêm chủ ngữ 'it'."
+    },
+    {
+      "id": "k5",
+      "number": 5,
+      "tokens": [
+        {
+          "id": "k5_t1",
+          "text": "sports",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t2",
+          "text": "car!",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t3",
+          "text": "That's",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t4",
+          "text": "right.",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t5",
+          "text": "Having",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t6",
+          "text": "got",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t7",
+          "text": "her",
+          "isExtra": true
+        },
+        {
+          "id": "k5_t8",
+          "text": "this",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t9",
+          "text": "far,",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t10",
+          "text": "if",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t11",
+          "text": "Pat",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t12",
+          "text": "can",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t13",
+          "text": "answer",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t14",
+          "text": "three",
+          "isExtra": false
+        },
+        {
+          "id": "k5_t15",
+          "text": "more",
+          "isExtra": false
+        }
+      ],
+      "answer": "her",
+      "explanation": "Dịch nghĩa: xe thể thao mới tinh! Đúng vậy. Đã đi được đến đây, nếu Pat trả lời đúng thêm ba\nGiải thích: 'Her' thừa: 'Having got this far' (đã tiến được tới mức này) – chủ ngữ là Pat, 'got' không cần tân ngữ."
+    },
+    {
+      "id": "k6",
+      "number": 6,
+      "tokens": [
+        {
+          "id": "k6_t1",
+          "text": "questions",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t2",
+          "text": "correctly,",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t3",
+          "text": "then",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t4",
+          "text": "she",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t5",
+          "text": "could",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t6",
+          "text": "be",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t7",
+          "text": "driving",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t8",
+          "text": "home",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t9",
+          "text": "in",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t10",
+          "text": "this",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t11",
+          "text": "car,",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t12",
+          "text": "ladies",
+          "isExtra": false
+        },
+        {
+          "id": "k6_t13",
+          "text": "and",
+          "isExtra": false
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓). Dịch nghĩa: câu hỏi nữa, cô ấy có thể lái chiếc xe này về nhà đấy, thưa quý vị\nGiải thích: Dòng này đúng ngữ pháp, không có từ thừa."
+    },
+    {
+      "id": "k7",
+      "number": 7,
+      "tokens": [
+        {
+          "id": "k7_t1",
+          "text": "gentlemen.",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t2",
+          "text": "Having",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t3",
+          "text": "not",
+          "isExtra": true
+        },
+        {
+          "id": "k7_t4",
+          "text": "seen",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t5",
+          "text": "the",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t6",
+          "text": "programme",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t7",
+          "text": "before,",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t8",
+          "text": "you",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t9",
+          "text": "will",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t10",
+          "text": "know",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t11",
+          "text": "just",
+          "isExtra": false
+        },
+        {
+          "id": "k7_t12",
+          "text": "how",
+          "isExtra": false
+        }
+      ],
+      "answer": "not",
+      "explanation": "Dịch nghĩa: và các bạn. Đã từng xem chương trình này trước đây, các bạn sẽ biết\nGiải thích: 'Not' thừa: khán giả đã xem chương trình nên mới 'biết nó khó thế nào' → 'Having seen the programme before'."
+    },
+    {
+      "id": "k8",
+      "number": 8,
+      "tokens": [
+        {
+          "id": "k8_t1",
+          "text": "difficult",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t2",
+          "text": "which",
+          "isExtra": true
+        },
+        {
+          "id": "k8_t3",
+          "text": "it",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t4",
+          "text": "can",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t5",
+          "text": "be.",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t6",
+          "text": "I",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t7",
+          "text": "know",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t8",
+          "text": "Pat's",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t9",
+          "text": "a",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t10",
+          "text": "little",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t11",
+          "text": "nervous,",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t12",
+          "text": "but",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t13",
+          "text": "I'm",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t14",
+          "text": "sure",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t15",
+          "text": "she'll",
+          "isExtra": false
+        },
+        {
+          "id": "k8_t16",
+          "text": "be",
+          "isExtra": false
+        }
+      ],
+      "answer": "which",
+      "explanation": "Dịch nghĩa: nó có thể khó đến mức nào. Tôi biết Pat hơi lo lắng, nhưng tôi chắc cô ấy sẽ\nGiải thích: 'Which' thừa: cấu trúc 'know how difficult it can be' (how + tính từ + S + V), không có đại từ quan hệ."
+    },
+    {
+      "id": "k9",
+      "number": 9,
+      "tokens": [
+        {
+          "id": "k9_t1",
+          "text": "fine",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t2",
+          "text": "and",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t3",
+          "text": "there's",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t4",
+          "text": "one",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t5",
+          "text": "person",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t6",
+          "text": "for",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t7",
+          "text": "whom",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t8",
+          "text": "tonight",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t9",
+          "text": "is",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t10",
+          "text": "very",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t11",
+          "text": "special",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t12",
+          "text": "and",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t13",
+          "text": "that's",
+          "isExtra": false
+        },
+        {
+          "id": "k9_t14",
+          "text": "Pat's",
+          "isExtra": false
+        }
+      ],
+      "answer": "✓",
+      "explanation": "Câu đúng (✓). Dịch nghĩa: ổn thôi và có một người mà tối nay rất đặc biệt với anh ấy, đó là\nGiải thích: Dòng này đúng ngữ pháp, không có từ thừa. 'for whom' đúng: sau giới từ dùng whom."
+    },
+    {
+      "id": "k10",
+      "number": 10,
+      "tokens": [
+        {
+          "id": "k10_t1",
+          "text": "husband,",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t2",
+          "text": "Frank,",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t3",
+          "text": "who",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t4",
+          "text": "he",
+          "isExtra": true
+        },
+        {
+          "id": "k10_t5",
+          "text": "is",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t6",
+          "text": "sitting",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t7",
+          "text": "in",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t8",
+          "text": "the",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t9",
+          "text": "audience.",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t10",
+          "text": "So,",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t11",
+          "text": "let's",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t12",
+          "text": "play",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t13",
+          "text": "Easy",
+          "isExtra": false
+        },
+        {
+          "id": "k10_t14",
+          "text": "Money!",
+          "isExtra": false
+        }
+      ],
+      "answer": "he",
+      "explanation": "Dịch nghĩa: chồng của Pat, Frank, người đang ngồi dưới khán phòng. Nào, chúng ta cùng chơi Easy Money!\nGiải thích: 'He' thừa: 'who' đã làm chủ ngữ của 'is sitting', không thêm chủ ngữ khác."
+    }
+  ]
+}

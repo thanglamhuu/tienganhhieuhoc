@@ -1,0 +1,161 @@
+{
+  "title": "D. Complete using the correct form of the words in brackets. (Hacker!)",
+  "type": "verb_form_gap_fill",
+  "instruction": "Điền dạng đúng của các từ trong ngoặc (chú ý đảo ngữ).",
+  "questions": [
+    {
+      "id": "d1",
+      "number": 1,
+      "beforeGap": "(1) No sooner ",
+      "afterGap": " working at Taylforth Nielsen, the computer company, than I realised it was the perfect opportunity for my hobby: hacking!",
+      "bracketPrompt": "I / start",
+      "acceptedAnswers": [
+        "had I started"
+      ],
+      "explanation": "Dịch nghĩa: Tôi vừa mới bắt đầu làm việc ở Taylforth Nielsen, công ty máy tính, thì đã nhận ra đây là cơ hội hoàn hảo cho sở thích của mình: hack!\nGiải thích: No sooner + had + S + V3 ... than + quá khứ đơn (realised) → had I started."
+    },
+    {
+      "id": "d2",
+      "number": 2,
+      "beforeGap": "(2) Don't get me wrong. At no point ",
+      "afterGap": " ever stolen anything.",
+      "bracketPrompt": "I / have",
+      "acceptedAnswers": [
+        "have I"
+      ],
+      "explanation": "Dịch nghĩa: Đừng hiểu lầm tôi. Chưa lúc nào tôi từng ăn cắp thứ gì.\nGiải thích: At no point + đảo ngữ. Sau chỗ trống là 'ever stolen' (V3) nên dùng hiện tại hoàn thành: have I ever stolen."
+    },
+    {
+      "id": "d3",
+      "number": 3,
+      "beforeGap": "(3) I do it for the challenge. Not only ",
+      "afterGap": " proving I can do it, but sometimes",
+      "bracketPrompt": "I / like",
+      "acceptedAnswers": [
+        "do I like"
+      ],
+      "explanation": "Dịch nghĩa: Tôi làm vì thích thử thách. Tôi không những thích chứng tỏ mình làm được,\nGiải thích: Not only đứng đầu câu → đảo ngữ với trợ động từ do (hiện tại đơn): do I like."
+    },
+    {
+      "id": "d4",
+      "number": 4,
+      "beforeGap": "(4) but sometimes ",
+      "afterGap": " a company to build a better security system.",
+      "bracketPrompt": "it / help",
+      "acceptedAnswers": [
+        "it helps"
+      ],
+      "explanation": "Dịch nghĩa: mà đôi khi việc đó còn giúp một công ty xây dựng hệ thống bảo mật tốt hơn.\nGiải thích: Vế 'but sometimes ...' sau Not only không đảo ngữ, giữ trật tự bình thường S + V; chủ ngữ it số ít, hiện tại đơn → it helps."
+    },
+    {
+      "id": "d5",
+      "number": 5,
+      "beforeGap": "(5) Rarely ",
+      "afterGap": " it like that, of course.",
+      "bracketPrompt": "they / see",
+      "acceptedAnswers": [
+        "do they see"
+      ],
+      "explanation": "Dịch nghĩa: Tất nhiên là họ hiếm khi nhìn nhận chuyện đó như vậy.\nGiải thích: Rarely đứng đầu câu → đảo ngữ: Rarely + do + S + V nguyên mẫu (hiện tại đơn, nói chung chung) → do they see."
+    },
+    {
+      "id": "d6",
+      "number": 6,
+      "beforeGap": "(6) I decided I would see if I could break into the Grand Bank system. Little ",
+      "afterGap": " what was waiting for me.",
+      "bracketPrompt": "I / realise",
+      "acceptedAnswers": [
+        "did I realise"
+      ],
+      "explanation": "Dịch nghĩa: Tôi quyết định thử xem có đột nhập được vào hệ thống của Ngân hàng Grand không. Tôi hoàn toàn không ngờ điều gì đang chờ đợi mình.\nGiải thích: Little + did + S + V nguyên mẫu = hoàn toàn không nhận ra (quá khứ) → did I realise."
+    },
+    {
+      "id": "d7",
+      "number": 7,
+      "beforeGap": "(7) The second day of working there, hardly ",
+      "afterGap": " when I started to try simple passwords.",
+      "bracketPrompt": "everyone else / leave",
+      "acceptedAnswers": [
+        "had everyone else left"
+      ],
+      "explanation": "Dịch nghĩa: Ngày làm việc thứ hai ở đó, mọi người vừa về hết là tôi bắt đầu thử những mật khẩu đơn giản.\nGiải thích: Hardly + had + S + V3 ... when + quá khứ đơn (started) → had everyone else left."
+    },
+    {
+      "id": "d8",
+      "number": 8,
+      "beforeGap": "(8) Seldom ",
+      "afterGap": " enough, though. You usually have to work much harder than that.",
+      "bracketPrompt": "this / is",
+      "acceptedAnswers": [
+        "is this"
+      ],
+      "explanation": "Dịch nghĩa: Tuy nhiên, chừng đó hiếm khi là đủ. Thường thì bạn phải cố gắng hơn nhiều.\nGiải thích: Seldom + đảo ngữ với động từ be: is this enough (nói sự thật chung, hiện tại đơn)."
+    },
+    {
+      "id": "d9",
+      "number": 9,
+      "beforeGap": "(9) Not until midnight ",
+      "afterGap": " access to the Grand Bank system.",
+      "bracketPrompt": "I / get",
+      "acceptedAnswers": [
+        "did I get"
+      ],
+      "explanation": "Dịch nghĩa: Mãi đến nửa đêm tôi mới truy cập được vào hệ thống của Ngân hàng Grand.\nGiải thích: Not until midnight (cụm thời gian, không phải mệnh đề) → đảo ngữ ngay sau đó: did I get."
+    },
+    {
+      "id": "d10",
+      "number": 10,
+      "beforeGap": "(10) Hardly ",
+      "afterGap": " time to look around the system when the door to my office flew open and three men rushed in.",
+      "bracketPrompt": "I / have",
+      "acceptedAnswers": [
+        "had I had"
+      ],
+      "explanation": "Dịch nghĩa: Tôi vừa mới có thời gian xem qua hệ thống thì cửa phòng làm việc bật mở và ba người đàn ông xông vào.\nGiải thích: Hardly + had + S + V3 ... when → had I had (had thứ nhất là trợ động từ, had thứ hai là V3 của have)."
+    },
+    {
+      "id": "d11",
+      "number": 11,
+      "beforeGap": "(11) Only when ",
+      "afterGap": " me their ID",
+      "bracketPrompt": "they / show",
+      "acceptedAnswers": [
+        "they showed"
+      ],
+      "explanation": "Dịch nghĩa: Chỉ khi họ đưa thẻ ra cho tôi xem\nGiải thích: Với Only when, mệnh đề ngay sau Only when giữ trật tự bình thường S + V (quá khứ đơn) → they showed. Đảo ngữ ở mệnh đề chính phía sau."
+    },
+    {
+      "id": "d12",
+      "number": 12,
+      "beforeGap": "(12) Only when they showed me their ID ",
+      "afterGap": " that it was the police.",
+      "bracketPrompt": "I / realise",
+      "acceptedAnswers": [
+        "did I realise"
+      ],
+      "explanation": "Dịch nghĩa: Chỉ khi họ đưa thẻ ra tôi mới nhận ra đó là cảnh sát.\nGiải thích: Mệnh đề chính sau Only when ... phải đảo ngữ: did I realise."
+    },
+    {
+      "id": "d13",
+      "number": 13,
+      "beforeGap": "(13) They had been expecting something like this and had traced my computer! Not only ",
+      "afterGap": ", but",
+      "bracketPrompt": "I / be fired",
+      "acceptedAnswers": [
+        "was I fired"
+      ],
+      "explanation": "Dịch nghĩa: Họ đã chờ đợi chuyện như thế này và đã lần ra máy tính của tôi! Tôi không những bị sa thải,\nGiải thích: Not only + đảo ngữ với bị động quá khứ: I was fired → was I fired."
+    },
+    {
+      "id": "d14",
+      "number": 14,
+      "beforeGap": "(14) but ",
+      "afterGap": " all my computer records, too. Maybe it's time to find another hobby.",
+      "bracketPrompt": "they / keep",
+      "acceptedAnswers": [
+        "they kept"
+      ],
+      "explanation": "Dịch nghĩa: mà họ còn giữ toàn bộ dữ liệu máy tính của tôi nữa. Có lẽ đã đến lúc tìm sở thích khác.\nGiải thích: Vế 'but ... too' sau Not only không đảo ngữ, giữ S + V quá khứ đơn → they kept."
+    }
+  ]
+}

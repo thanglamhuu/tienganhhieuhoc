@@ -1,0 +1,121 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "key_word_transformation",
+  "title": "C. Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "c19",
+      "number": 19,
+      "firstSentence": "Yuri qualified and then immediately found a really good job.",
+      "keyword": "THAN",
+      "secondSentenceTemplate": "No ______ ______ ______ ______ ______ he found a really good job.",
+      "answer": "sooner had Yuri qualified than",
+      "acceptedAnswers": [
+        "sooner had Yuri qualified than"
+      ],
+      "explanation": "Dịch nghĩa: Yuri vừa mới lấy được bằng thì đã tìm được một công việc rất tốt.\nGiải thích: Đảo ngữ 'No sooner + had + S + V3 + than + S + V2' (vừa mới... thì...). Đầu câu là 'No' nên trợ động từ 'had' đứng trước chủ ngữ."
+    },
+    {
+      "id": "c20",
+      "number": 20,
+      "firstSentence": "Women don't often get promoted in some industries.",
+      "keyword": "DO",
+      "secondSentenceTemplate": "Rarely ______ ______ ______ ______ in some industries.",
+      "answer": "do women get promoted",
+      "acceptedAnswers": [
+        "do women get promoted"
+      ],
+      "explanation": "Dịch nghĩa: Ở một số ngành, phụ nữ hiếm khi được thăng chức.\nGiải thích: Đảo ngữ với trạng từ phủ định 'Rarely' (hiếm khi) đứng đầu câu: Rarely + trợ động từ + S + V. Hiện tại đơn nên mượn 'do': Rarely do women get promoted."
+    },
+    {
+      "id": "c21",
+      "number": 21,
+      "firstSentence": "I never realised that Tony was the head of Fizzyco.",
+      "keyword": "REALISE",
+      "secondSentenceTemplate": "Little ______ ______ ______ that Tony was the head of Fizzyco.",
+      "answer": "did I realise",
+      "acceptedAnswers": [
+        "did I realise",
+        "did I realize"
+      ],
+      "explanation": "Dịch nghĩa: Tôi chẳng hề biết rằng Tony là người đứng đầu công ty Fizzyco.\nGiải thích: Đảo ngữ với 'Little' (hầu như không, chẳng hề): Little + did + S + V nguyên mẫu. Quá khứ đơn nên dùng 'did', động từ chính trở về nguyên mẫu 'realise'."
+    },
+    {
+      "id": "c22",
+      "number": 22,
+      "firstSentence": "I didn't know about the meeting until Tracy rang.",
+      "keyword": "DID",
+      "secondSentenceTemplate": "Not until ______ ______ ______ ______ ______ about the meeting.",
+      "answer": "Tracy rang did I know",
+      "acceptedAnswers": [
+        "Tracy rang did I know"
+      ],
+      "explanation": "Dịch nghĩa: Mãi đến khi Tracy gọi điện thì tôi mới biết về cuộc họp.\nGiải thích: Đảo ngữ 'Not until + mệnh đề/thời điểm + trợ động từ + S + V' (mãi đến khi... mới...). Đảo ở mệnh đề chính: did I know; mệnh đề 'Tracy rang' giữ nguyên trật tự."
+    },
+    {
+      "id": "c23",
+      "number": 23,
+      "firstSentence": "I think you will benefit from getting a new job.",
+      "keyword": "GOOD",
+      "secondSentenceTemplate": "I think it will be ______ ______ ______ ______ ______ a new job.",
+      "answer": "good for you to get",
+      "acceptedAnswers": [
+        "good for you to get"
+      ],
+      "explanation": "Dịch nghĩa: Tôi nghĩ việc tìm một công việc mới sẽ tốt cho bạn.\nGiải thích: Cấu trúc 'It is/will be good for sb to do sth' (làm gì thì tốt cho ai). 'benefit from getting' = 'it will be good for you to get'."
+    },
+    {
+      "id": "c24",
+      "number": 24,
+      "firstSentence": "The two companies finally agreed the deal.",
+      "keyword": "REACHED",
+      "secondSentenceTemplate": "The two companies finally ______ ______ ______ ______ the deal.",
+      "answer": "reached an agreement on",
+      "acceptedAnswers": [
+        "reached an agreement on",
+        "reached an agreement about",
+        "reached agreement on",
+        "reached agreement about"
+      ],
+      "explanation": "Dịch nghĩa: Hai công ty cuối cùng đã đạt được thỏa thuận về hợp đồng.\nGiải thích: Collocation: 'reach (an) agreement on/about sth' (đạt được thỏa thuận về việc gì). Động từ 'agree' chuyển thành danh từ 'agreement'. Sách chấp nhận có hoặc không có 'an', giới từ 'on' hoặc 'about'."
+    },
+    {
+      "id": "c25",
+      "number": 25,
+      "firstSentence": "Customers of the bank are never allowed into the basement area.",
+      "keyword": "CIRCUMSTANCES",
+      "secondSentenceTemplate": "Under ______ ______ ______ customers of the bank allowed into the basement area.",
+      "answer": "no circumstances are",
+      "acceptedAnswers": [
+        "no circumstances are"
+      ],
+      "explanation": "Dịch nghĩa: Trong bất kỳ trường hợp nào, khách hàng của ngân hàng cũng không được phép vào khu vực tầng hầm.\nGiải thích: Đảo ngữ với cụm phủ định 'Under no circumstances' (không đời nào, trong bất cứ hoàn cảnh nào cũng không) đứng đầu câu: Under no circumstances + be/trợ động từ + S. Câu bị động nên đảo 'are' lên trước 'customers'."
+    },
+    {
+      "id": "c26",
+      "number": 26,
+      "firstSentence": "I didn't think of a good answer to the interviewer's question until later.",
+      "keyword": "DID",
+      "secondSentenceTemplate": "Only ______ ______ ______ ______ ______ a good answer to the interviewer's question.",
+      "answer": "later did I think of",
+      "acceptedAnswers": [
+        "later did I think of"
+      ],
+      "explanation": "Dịch nghĩa: Mãi về sau tôi mới nghĩ ra câu trả lời hay cho câu hỏi của người phỏng vấn.\nGiải thích: Đảo ngữ 'Only later + trợ động từ + S + V' (chỉ đến sau này mới...). Quá khứ đơn nên dùng 'did I think of'."
+    },
+    {
+      "id": "c27",
+      "number": 27,
+      "firstSentence": "It was such a boring job that no one wanted to do it.",
+      "keyword": "WAS",
+      "secondSentenceTemplate": "Such ______ ______ ______ ______ ______ that no one wanted to do it.",
+      "answer": "a boring job was it",
+      "acceptedAnswers": [
+        "a boring job was it"
+      ],
+      "explanation": "Dịch nghĩa: Công việc đó nhàm chán đến mức không ai muốn làm.\nGiải thích: Đảo ngữ với 'Such': Such + a/an + adj + N + be + S + that... 'It was such a boring job' → 'Such a boring job was it that...'."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "section_d",
+  "sectionLabel": "D",
+  "type": "key_word_transformation",
+  "title": "D. Complete the sentences so that the meaning remains the same.",
+  "instruction": "Viết tiếp câu thứ hai bắt đầu bằng từ cho sẵn sao cho nghĩa không đổi so với câu đầu.",
+  "questions": [
+    {
+      "id": "d1",
+      "number": 1,
+      "firstSentence": "I don't like your criticising me all the time.",
+      "keyword": "",
+      "secondSentenceTemplate": "I wish ______",
+      "answer": "you wouldn't criticise me all the time.",
+      "acceptedAnswers": [
+        "you wouldn't criticise me all the time",
+        "you would not criticise me all the time",
+        "you wouldn't criticize me all the time",
+        "you would not criticize me all the time"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì bạn đừng chỉ trích tôi suốt như thế.\nGiải thích: Phàn nàn về hành động lặp lại của người khác: wish + S + would/wouldn't + V."
+    },
+    {
+      "id": "d2",
+      "number": 2,
+      "firstSentence": "It's awful – Sam doesn't know how I feel about him!",
+      "keyword": "",
+      "secondSentenceTemplate": "If only ______",
+      "answer": "Sam knew how I felt about him.",
+      "acceptedAnswers": [
+        "Sam knew how I felt about him"
+      ],
+      "explanation": "Dịch nghĩa: Giá mà Sam biết tôi cảm thấy thế nào về anh ấy!\nGiải thích: Ước trái với hiện tại: if only + quá khứ đơn (doesn't know → knew); động từ feel cũng lùi thành felt."
+    },
+    {
+      "id": "d3",
+      "number": 3,
+      "firstSentence": "I'd love to be with you in Switzerland right now.",
+      "keyword": "",
+      "secondSentenceTemplate": "I wish ______",
+      "answer": "I was with you in Switzerland right now.",
+      "acceptedAnswers": [
+        "I was with you in Switzerland right now",
+        "I were with you in Switzerland right now"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì lúc này tôi đang ở bên bạn tại Thụy Sĩ.\nGiải thích: Ước về hiện tại (right now): wish + quá khứ đơn của be → was/were."
+    },
+    {
+      "id": "d4",
+      "number": 4,
+      "firstSentence": "Frank regrets not taking the job when he had the chance.",
+      "keyword": "",
+      "secondSentenceTemplate": "Frank wishes ______",
+      "answer": "he had taken the job when he had the chance.",
+      "acceptedAnswers": [
+        "he had taken the job when he had the chance",
+        "he'd taken the job when he had the chance"
+      ],
+      "explanation": "Dịch nghĩa: Frank ước gì anh ấy đã nhận công việc đó khi có cơ hội.\nGiải thích: regret not doing (hối tiếc việc đã không làm trong quá khứ) = wish + quá khứ hoàn thành: he had taken."
+    },
+    {
+      "id": "d5",
+      "number": 5,
+      "firstSentence": "Wouldn't you like us to be standing in the middle of Times Square right now?",
+      "keyword": "",
+      "secondSentenceTemplate": "Don't you wish ______?",
+      "answer": "we were standing in the middle of Times Square right now?",
+      "acceptedAnswers": [
+        "we were standing in the middle of Times Square right now"
+      ],
+      "explanation": "Dịch nghĩa: Bạn không ước là lúc này chúng ta đang đứng giữa Quảng trường Thời đại sao?\nGiải thích: Ước về hành động đang diễn ra ở hiện tại (right now): wish + quá khứ tiếp diễn → we were standing."
+    },
+    {
+      "id": "d6",
+      "number": 6,
+      "firstSentence": "It's a shame I can't play chess as well as Steve.",
+      "keyword": "",
+      "secondSentenceTemplate": "I wish ______",
+      "answer": "I could play chess as well as Steve.",
+      "acceptedAnswers": [
+        "I was able to play chess as well as Steve",
+        "I could play chess as well as Steve",
+        "I were able to play chess as well as Steve"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì tôi có thể chơi cờ vua giỏi như Steve.\nGiải thích: Ước về khả năng ở hiện tại: wish + could + V hoặc wish + was able to + V (can't → could / was able to)."
+    },
+    {
+      "id": "d7",
+      "number": 7,
+      "firstSentence": "What would you do if you had a million euros?",
+      "keyword": "",
+      "secondSentenceTemplate": "Suppose ______?",
+      "answer": "you had a million euros what would you do?",
+      "acceptedAnswers": [
+        "you had a million euros what would you do"
+      ],
+      "explanation": "Dịch nghĩa: Giả sử bạn có một triệu euro, bạn sẽ làm gì?\nGiải thích: Suppose + S + quá khứ đơn = If ... (điều kiện loại 2): Suppose you had ..., what would you do?"
+    },
+    {
+      "id": "d8",
+      "number": 8,
+      "firstSentence": "I don't really want you to smoke in here.",
+      "keyword": "",
+      "secondSentenceTemplate": "I'd rather ______",
+      "answer": "you didn't smoke in here.",
+      "acceptedAnswers": [
+        "you didn't smoke in here",
+        "you did not smoke in here"
+      ],
+      "explanation": "Dịch nghĩa: Tôi muốn bạn đừng hút thuốc ở trong này.\nGiải thích: Would rather + chủ ngữ khác + quá khứ đơn (phủ định didn't + V): I'd rather you didn't smoke."
+    },
+    {
+      "id": "d9",
+      "number": 9,
+      "firstSentence": "It's time for them to go to bed.",
+      "keyword": "",
+      "secondSentenceTemplate": "It's high time ______",
+      "answer": "they went to bed.",
+      "acceptedAnswers": [
+        "they went to bed"
+      ],
+      "explanation": "Dịch nghĩa: Đã đến lúc bọn trẻ phải đi ngủ rồi.\nGiải thích: It's high time + S + quá khứ đơn: It's high time they went to bed."
+    }
+  ]
+}

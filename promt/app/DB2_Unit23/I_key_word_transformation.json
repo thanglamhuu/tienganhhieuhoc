@@ -1,0 +1,115 @@
+{
+  "id": "section_i",
+  "sectionLabel": "I",
+  "type": "key_word_transformation",
+  "title": "I. Complete the sentences so that the meaning remains the same.",
+  "instruction": "Viết tiếp câu bắt đầu bằng từ cho sẵn sao cho nghĩa không đổi.",
+  "questions": [
+    {
+      "id": "i1",
+      "number": 1,
+      "firstSentence": "I suddenly remembered where I'd left my keys when I was waiting for the bus.",
+      "keyword": "",
+      "secondSentenceTemplate": "Waiting ______",
+      "answer": "for the bus I suddenly remembered where I'd left my keys.",
+      "acceptedAnswers": [
+        "for the bus I suddenly remembered where I'd left my keys",
+        "for the bus I suddenly remembered where I’d left my keys."
+      ],
+      "explanation": "Dịch nghĩa: Trong lúc chờ xe buýt, tôi chợt nhớ ra mình đã để chìa khóa ở đâu.\nGiải thích: Hai hành động xảy ra cùng lúc, cùng chủ ngữ 'I' → mệnh đề phân từ hiện tại 'Waiting for the bus', rồi đến mệnh đề chính."
+    },
+    {
+      "id": "i2",
+      "number": 2,
+      "firstSentence": "I slipped because I was trying to run in the rain.",
+      "keyword": "",
+      "secondSentenceTemplate": "Trying ______",
+      "answer": "to run in the rain I slipped.",
+      "acceptedAnswers": [
+        "to run in the rain I slipped"
+      ],
+      "explanation": "Dịch nghĩa: Vì cố chạy dưới mưa nên tôi bị trượt ngã.\nGiải thích: Phân từ hiện tại giải thích lý do/hành động đang diễn ra: 'Trying to run in the rain', chủ ngữ chung là 'I'."
+    },
+    {
+      "id": "i3",
+      "number": 3,
+      "firstSentence": "I felt quite sorry for Tim when I saw him cry.",
+      "keyword": "",
+      "secondSentenceTemplate": "Seeing ______",
+      "answer": "Tim cry I felt quite sorry for him.",
+      "acceptedAnswers": [
+        "Tim cry I felt quite sorry for him",
+        "Tim crying I felt quite sorry for him.",
+        "Tim crying I felt quite sorry for him"
+      ],
+      "explanation": "Dịch nghĩa: Thấy Tim khóc, tôi khá thương cậu ấy.\nGiải thích: 'Seeing Tim cry' thay cho 'when I saw him cry'; ở mệnh đề chính đổi 'Tim' thành 'him' để tránh lặp."
+    },
+    {
+      "id": "i4",
+      "number": 4,
+      "firstSentence": "John was depressed because he knew he was going to fail the exam.",
+      "keyword": "",
+      "secondSentenceTemplate": "Knowing ______",
+      "answer": "he was going to fail the exam John was depressed.",
+      "acceptedAnswers": [
+        "he was going to fail the exam John was depressed",
+        "that he was going to fail the exam John was depressed.",
+        "that he was going to fail the exam John was depressed"
+      ],
+      "explanation": "Dịch nghĩa: Biết mình sắp trượt kỳ thi, John rất chán nản.\nGiải thích: Phân từ hiện tại giải thích lý do: 'Knowing (that) he was going to fail the exam'; chủ ngữ 'John' chuyển xuống mệnh đề chính."
+    },
+    {
+      "id": "i5",
+      "number": 5,
+      "firstSentence": "The reason I'm quite good at basketball is that I'm quite tall.",
+      "keyword": "",
+      "secondSentenceTemplate": "Being ______",
+      "answer": "quite tall I'm quite good at basketball.",
+      "acceptedAnswers": [
+        "quite tall I'm quite good at basketball",
+        "quite tall I’m quite good at basketball."
+      ],
+      "explanation": "Dịch nghĩa: Vì khá cao nên tôi chơi bóng rổ khá giỏi.\nGiải thích: 'Being + tính từ' giải thích lý do: 'Being quite tall'."
+    },
+    {
+      "id": "i6",
+      "number": 6,
+      "firstSentence": "Georgia didn't know any Japanese so she used a phrase book when she was there.",
+      "keyword": "",
+      "secondSentenceTemplate": "Not ______",
+      "answer": "knowing any Japanese Georgia used a phrase book when she was there.",
+      "acceptedAnswers": [
+        "knowing any Japanese Georgia used a phrase book when she was there"
+      ],
+      "explanation": "Dịch nghĩa: Vì không biết chút tiếng Nhật nào nên Georgia dùng sách hội thoại khi ở đó.\nGiải thích: Phủ định của phân từ: 'Not + V-ing' (Not knowing) đứng đầu câu để chỉ lý do."
+    },
+    {
+      "id": "i7",
+      "number": 7,
+      "firstSentence": "Ed can afford three holidays abroad each year because he has a lot of money.",
+      "keyword": "",
+      "secondSentenceTemplate": "Having ______",
+      "answer": "a lot of money Ed can afford three holidays abroad every year.",
+      "acceptedAnswers": [
+        "a lot of money Ed can afford three holidays abroad every year",
+        "a lot of money Ed can afford three holidays abroad each year.",
+        "a lot of money Ed can afford three holidays abroad each year"
+      ],
+      "explanation": "Dịch nghĩa: Vì có nhiều tiền nên mỗi năm Ed có thể đi nghỉ nước ngoài ba lần.\nGiải thích: 'Having' ở đây là phân từ hiện tại của 'have' (sở hữu), giải thích lý do: 'Having a lot of money'."
+    },
+    {
+      "id": "i8",
+      "number": 8,
+      "firstSentence": "Maria began to worry when she realised she was lost.",
+      "keyword": "",
+      "secondSentenceTemplate": "Realising ______",
+      "answer": "she was lost Maria began to worry.",
+      "acceptedAnswers": [
+        "she was lost Maria began to worry",
+        "that she was lost Maria began to worry.",
+        "that she was lost Maria began to worry"
+      ],
+      "explanation": "Dịch nghĩa: Nhận ra mình bị lạc, Maria bắt đầu lo lắng.\nGiải thích: 'Realising (that) she was lost' thay cho mệnh đề 'when she realised…', chủ ngữ 'Maria' chuyển xuống mệnh đề chính."
+    }
+  ]
+}

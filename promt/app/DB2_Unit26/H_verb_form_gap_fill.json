@@ -1,0 +1,95 @@
+{
+  "title": "H. Complete the sentences by changing the form of the word in capitals when this is necessary.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Biến đổi từ in hoa trong ngoặc thành dạng phù hợp với chỗ trống (nếu cần).",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "beforeGap": "This designer's clothes are really quite ",
+      "afterGap": " anything I've ever seen before.",
+      "bracketPrompt": "LIKE",
+      "acceptedAnswers": [
+        "unlike"
+      ],
+      "explanation": "Dịch nghĩa: Quần áo của nhà thiết kế này thực sự khác hẳn mọi thứ tôi từng thấy trước đây.\nGiải thích: Cần giới từ/tính từ đứng trước tân ngữ 'anything' với nghĩa 'không giống': 'unlike sth' = khác với. Nghĩa câu là quần áo rất độc đáo nên dùng dạng phủ định."
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "beforeGap": "His clothes are very ",
+      "afterGap": " and they sell for thousands of dollars.",
+      "bracketPrompt": "DESIRE",
+      "acceptedAnswers": [
+        "desirable"
+      ],
+      "explanation": "Dịch nghĩa: Quần áo của anh ấy rất được săn đón và được bán với giá hàng nghìn đô la.\nGiải thích: Sau 'are very' cần tính từ. DESIRE → desirable = đáng mơ ước, được ưa chuộng. Bán được giá cao nên mang nghĩa khẳng định."
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "beforeGap": "I couldn't decide which hat to get, but then again I've always been quite ",
+      "afterGap": ".",
+      "bracketPrompt": "DECIDE",
+      "acceptedAnswers": [
+        "indecisive"
+      ],
+      "explanation": "Dịch nghĩa: Tôi không quyết định được nên mua chiếc mũ nào, nhưng mà tôi vốn luôn khá thiếu quyết đoán.\nGiải thích: Sau 'been quite' cần tính từ chỉ tính cách. Không quyết định được nên dùng nghĩa phủ định: in- + decisive = indecisive (thiếu quyết đoán). Phân biệt 'undecided' = chưa quyết định (về một việc cụ thể)."
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "beforeGap": "We went on a school trip to a clothes factory and saw some of the ",
+      "afterGap": " process.",
+      "bracketPrompt": "PRODUCE",
+      "acceptedAnswers": [
+        "production"
+      ],
+      "explanation": "Dịch nghĩa: Chúng tôi đi tham quan một nhà máy may mặc cùng trường và được xem một phần quy trình sản xuất.\nGiải thích: Danh từ ghép 'the production process' = quy trình sản xuất. PRODUCE (v) → production (n). 'product' là sản phẩm, không hợp nghĩa."
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "beforeGap": "I'm afraid I'm completely ",
+      "afterGap": " when it comes to making my own clothes.",
+      "bracketPrompt": "USE",
+      "acceptedAnswers": [
+        "useless"
+      ],
+      "explanation": "Dịch nghĩa: Tôi e rằng tôi hoàn toàn vô dụng khi nói đến chuyện tự may quần áo.\nGiải thích: Sau 'I'm completely' cần tính từ. Nghĩa 'I'm afraid' (tiếc là) cho thấy nghĩa tiêu cực: useless = vô dụng, kém cỏi (be useless at/when...)."
+    },
+    {
+      "id": "h6",
+      "number": 6,
+      "beforeGap": "I don't ",
+      "afterGap": " this season's fashion – I just don't think it suits me personally, that's all.",
+      "bracketPrompt": "LIKE",
+      "acceptedAnswers": [
+        "dislike"
+      ],
+      "explanation": "Dịch nghĩa: Không phải tôi ghét thời trang mùa này – chỉ là tôi không nghĩ nó hợp với cá nhân tôi, thế thôi.\nGiải thích: Sau trợ động từ 'don't' cần động từ nguyên mẫu. Vế sau giải thích 'chỉ là không hợp với tôi' nên nghĩa là 'không phải tôi ghét': don't dislike. Nếu điền 'like' thì giữ nguyên từ, mâu thuẫn với ý nhấn mạnh."
+    },
+    {
+      "id": "h7",
+      "number": 7,
+      "beforeGap": "These dresses are ",
+      "afterGap": " made – just feel the quality!",
+      "bracketPrompt": "BEAUTY",
+      "acceptedAnswers": [
+        "beautifully"
+      ],
+      "explanation": "Dịch nghĩa: Những chiếc váy này được may rất đẹp – sờ thử mà xem chất lượng!\nGiải thích: Bổ nghĩa cho phân từ 'made' (được may) cần trạng từ: BEAUTY → beautiful → beautifully."
+    },
+    {
+      "id": "h8",
+      "number": 8,
+      "beforeGap": "I'm still ",
+      "afterGap": " about whether to go to the fashion show next week or not.",
+      "bracketPrompt": "DECIDE",
+      "acceptedAnswers": [
+        "undecided"
+      ],
+      "explanation": "Dịch nghĩa: Tôi vẫn chưa quyết định có đi xem buổi trình diễn thời trang tuần sau hay không.\nGiải thích: Cấu trúc 'be undecided about sth' = chưa quyết định, còn lưỡng lự về việc gì (cụ thể). 'indecisive' là tính cách thiếu quyết đoán."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "key_word_transformation",
+  "title": "C. Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+  "instruction": "Viết lại câu thứ hai mà giữ nguyên nghĩa với câu đầu bằng keyword đã cho, câu trả lời nằm trong giới hạn 2–5 từ",
+  "questions": [
+    {
+      "id": "c19",
+      "number": 19,
+      "firstSentence": "You should get some new sunglasses.",
+      "keyword": "ABOUT",
+      "secondSentenceTemplate": "It ______ ______ ______ ______ ______ some new sunglasses.",
+      "answer": "is about time you got",
+      "acceptedAnswers": [
+        "is about time you got",
+        "'s about time you got"
+      ],
+      "explanation": "Dịch nghĩa: Đã đến lúc bạn nên mua kính râm mới rồi.\nGiải thích: Cấu trúc 'It's (about/high) time + S + V2 (quá khứ đơn)' diễn tả việc lẽ ra nên làm rồi. Dù dùng quá khứ 'got' nhưng nghĩa là hiện tại: 'You should get' = 'It is about time you got'."
+    },
+    {
+      "id": "c20",
+      "number": 20,
+      "firstSentence": "I hate it when you wear that silly tie!",
+      "keyword": "WISH",
+      "secondSentenceTemplate": "I ______ ______ ______ wear that silly tie!",
+      "answer": "wish you wouldn't",
+      "acceptedAnswers": [
+        "wish you wouldn't",
+        "wish you would not"
+      ],
+      "explanation": "Dịch nghĩa: Ước gì bạn đừng đeo cái cà vạt ngớ ngẩn đó nữa!\nGiải thích: Cấu trúc 'wish + S + would/wouldn't + V' diễn tả sự bực mình, mong người khác thay đổi hành vi. 'I hate it when you wear...' = 'I wish you wouldn't wear...'."
+    },
+    {
+      "id": "c21",
+      "number": 21,
+      "firstSentence": "Janice regrets wearing such formal clothes to the party.",
+      "keyword": "HAD",
+      "secondSentenceTemplate": "Janice ______ ______ ______ ______ such formal clothes to the party.",
+      "answer": "wishes she hadn't worn",
+      "acceptedAnswers": [
+        "wishes she hadn't worn",
+        "wishes she had not worn"
+      ],
+      "explanation": "Dịch nghĩa: Janice ước rằng cô ấy đã không mặc đồ trang trọng như vậy đến bữa tiệc.\nGiải thích: Hối tiếc về quá khứ: 'wish + S + had (not) + V3' (quá khứ hoàn thành). Chủ ngữ 'Janice' số ít nên 'wishes'; 'wear' → V3 'worn'."
+    },
+    {
+      "id": "c22",
+      "number": 22,
+      "firstSentence": "I bought the suit although it was second-hand.",
+      "keyword": "DESPITE",
+      "secondSentenceTemplate": "I bought the suit ______ ______ ______ second-hand.",
+      "answer": "despite it being",
+      "acceptedAnswers": [
+        "despite it being",
+        "despite its being",
+        "despite the fact that it was",
+        "despite the fact it was"
+      ],
+      "explanation": "Dịch nghĩa: Tôi đã mua bộ vest dù nó là đồ cũ.\nGiải thích: 'although + mệnh đề' = 'despite + V-ing/danh từ' hoặc 'despite the fact (that) + mệnh đề'. Vì vậy: 'despite it/its being second-hand' hoặc 'despite the fact (that) it was second-hand'. Không viết 'despite it was'."
+    },
+    {
+      "id": "c23",
+      "number": 23,
+      "firstSentence": "It's a shame I can't make it to the sales this weekend!",
+      "keyword": "ONLY",
+      "secondSentenceTemplate": "If ______ ______ ______ make it to the sales this weekend!",
+      "answer": "only I could",
+      "acceptedAnswers": [
+        "only I could",
+        "only I was able to"
+      ],
+      "explanation": "Dịch nghĩa: Giá mà tôi có thể đi đợt giảm giá cuối tuần này!\nGiải thích: 'If only + S + V2/could' diễn tả ước muốn trái với hiện tại. 'I can't' → 'If only I could' (hoặc 'If only I was able to')."
+    },
+    {
+      "id": "c24",
+      "number": 24,
+      "firstSentence": "In spite of my begging her for hours, Carol refused to lend me her new jacket.",
+      "keyword": "THOUGH",
+      "secondSentenceTemplate": "Carol refused to lend me her new jacket ______ ______ ______ ______ for hours.",
+      "answer": "though I begged her",
+      "acceptedAnswers": [
+        "though I begged her",
+        "even though I begged her"
+      ],
+      "explanation": "Dịch nghĩa: Carol từ chối cho tôi mượn áo khoác mới dù tôi đã năn nỉ cô ấy hàng giờ.\nGiải thích: 'In spite of + V-ing' = '(even) though + mệnh đề'. 'my begging her' chuyển thành mệnh đề có chủ ngữ và động từ quá khứ: 'I begged her'."
+    },
+    {
+      "id": "c25",
+      "number": 25,
+      "firstSentence": "I don't want you to buy exactly the same trainers as I've got.",
+      "keyword": "RATHER",
+      "secondSentenceTemplate": "I ______ ______ ______ ______ buy exactly the same trainers as I've got.",
+      "answer": "would rather you didn't",
+      "acceptedAnswers": [
+        "would rather you didn't",
+        "would rather you did not"
+      ],
+      "explanation": "Dịch nghĩa: Tôi không muốn bạn mua đôi giày thể thao giống hệt của tôi.\nGiải thích: Cấu trúc 'would rather + S + V2 (quá khứ đơn)' khi muốn người khác làm/không làm gì ở hiện tại hoặc tương lai. 'I don't want you to buy' = 'I would rather you didn't buy'."
+    },
+    {
+      "id": "c26",
+      "number": 26,
+      "firstSentence": "I can't go to the party as I don't have anything to wear!",
+      "keyword": "SOMETHING",
+      "secondSentenceTemplate": "I'd go to the party ______ ______ ______ ______ to wear!",
+      "answer": "if I had something",
+      "acceptedAnswers": [
+        "if I had something"
+      ],
+      "explanation": "Dịch nghĩa: Tôi sẽ đi dự tiệc nếu tôi có gì đó để mặc!\nGiải thích: Câu điều kiện loại 2 (trái với hiện tại): 'S + would + V, if + S + V2'. 'I don't have anything' → 'if I had something'."
+    },
+    {
+      "id": "c27",
+      "number": 27,
+      "firstSentence": "Despite being a grandmother, Edna still tries to dress fashionably.",
+      "keyword": "FACT",
+      "secondSentenceTemplate": "In spite ______ ______ ______ ______ ______ is a grandmother, Edna still tries to dress fashionably.",
+      "answer": "of the fact that she",
+      "acceptedAnswers": [
+        "of the fact that she",
+        "of the fact she"
+      ],
+      "explanation": "Dịch nghĩa: Mặc dù đã là bà nội/bà ngoại, Edna vẫn cố gắng ăn mặc hợp thời trang.\nGiải thích: 'Despite + V-ing' = 'In spite of the fact (that) + mệnh đề'. Phía sau đã có 'is a grandmother' nên cần thêm chủ ngữ 'she'. Nhớ 'in spite OF', không bỏ 'of'."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "lesson": {
+    "title": "Unit 25 Unreal past, wishes / contrast",
+    "accessType": "inbox",
+    "description": "Quá khứ giả định, câu ước và các cách diễn đạt sự tương phản"
+  },
+  "theory": "ly_thuyet.md",
+  "vocab": [],
+  "exercises": [
+    {
+      "letter": "A",
+      "file": "A_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "B",
+      "file": "B_verb_form_gap_fill.json",
+      "card": "verb_form_gap_fill"
+    },
+    {
+      "letter": "C",
+      "file": "C_trac_nghiem.csv",
+      "card": "imported",
+      "title": "C. Choose the correct answer."
+    },
+    {
+      "letter": "D",
+      "file": "D_key_word_transformation.json",
+      "card": "key_word_transformation"
+    },
+    {
+      "letter": "E",
+      "file": "E_sentence_matching.json",
+      "card": "sentence_matching"
+    },
+    {
+      "letter": "F",
+      "file": "F_word_bank_gap_fill.json",
+      "card": "word_bank_gap_fill"
+    },
+    {
+      "letter": "G",
+      "file": "G_key_word_transformation.json",
+      "card": "key_word_transformation"
+    },
+    {
+      "letter": "H",
+      "file": "H_extra_word_find.json",
+      "card": "extra_word_find"
+    },
+    {
+      "letter": "I",
+      "file": "I_one_word_gap_fill.json",
+      "card": "one_word_gap_fill"
+    }
+  ],
+  "answerKey": {
+    "A": [
+      "told",
+      "rent|rented",
+      "sent",
+      "phoned",
+      "were going to",
+      "go",
+      "had",
+      "didn't have to",
+      "didn't lend",
+      "left|was leaving",
+      "got|get"
+    ],
+    "B": [
+      "knew",
+      "had listened",
+      "would|could",
+      "could",
+      "were going|could go",
+      "to speak",
+      "had driven|had been driving",
+      "felt|was feeling",
+      "hope",
+      "listened|would listen"
+    ],
+    "C": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "D",
+      "A",
+      "C",
+      "B",
+      "C",
+      "D"
+    ],
+    "D": [
+      "you wouldn't criticise me all the time",
+      "Sam knew how I felt about him",
+      "I was with you in Switzerland right now|I were with you in Switzerland right now",
+      "he had taken the job when he had the chance",
+      "we were standing in the middle of Times Square right now",
+      "I was able to play chess as well as Steve|I could play chess as well as Steve",
+      "you had a million euros, what would you do",
+      "you didn't smoke in here",
+      "they went to bed"
+    ],
+    "E": [
+      "F",
+      "D",
+      "H",
+      "I",
+      "C",
+      "A",
+      "G",
+      "B",
+      "E"
+    ],
+    "F": [
+      "despite",
+      "Although",
+      "however",
+      "Despite",
+      "However",
+      "despite",
+      "Although",
+      "however",
+      "despite"
+    ],
+    "G": [
+      "spite of the fact that|spite of the fact",
+      "having been sure that she|having been sure she",
+      "in spite of his having|in spite of having",
+      "whereas planes are still",
+      "even though she had got",
+      "despite having been robbed",
+      "even though the plot is|though the plot is",
+      "although they had looked|although they looked",
+      "spite of being beaten",
+      "having investigated the case thoroughly"
+    ],
+    "H": [
+      "✓",
+      "that",
+      "being",
+      "✓",
+      "of",
+      "have",
+      "though",
+      "if",
+      "✓",
+      "was"
+    ],
+    "I": [
+      "Despite",
+      "could",
+      "However",
+      "although|though|but",
+      "spite",
+      "high|about",
+      "made",
+      "had",
+      "will",
+      "even"
+    ]
+  },
+  "notes": [
+    "A3 có hai chỗ trống (send / phone); trang đáp án ghi '3 sent/phoned' nên answerKey A tách thành 2 phần tử 'sent','phoned' và file A có 2 câu a3, a3b → phần A có 11 mục thay vì 10.",
+    "B: thẻ verb_form_gap_fill, bracketPrompt là từ in đậm sai trong sách; học sinh gõ dạng đúng.",
+    "F7: sách cho Although; While cũng có thể chấp nhận về nghĩa (đối lập hai sự việc) nhưng chưa thêm vào acceptedAnswers.",
+    "G6: thêm biến thể 'in spite of having been robbed' (sách chỉ in 'despite having been robbed'); G10 thêm 'having thoroughly investigated the case'.",
+    "H10: dòng 10 gộp cả dòng chữ cuối 'him next Saturday... what happens!' của đoạn văn; token thừa là 'was,' (có dấu phẩy, answer 'was').",
+    "Otochan (tr.152) có bảng 16 từ vựng của Unit 25 (on the catwalk, establishment, interfere, economic boom...); chưa đưa vào vocab vì quy ước chỉ làm vocab cho bài Vocabulary."
+  ]
+}

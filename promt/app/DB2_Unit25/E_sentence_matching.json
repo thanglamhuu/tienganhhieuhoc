@@ -1,0 +1,101 @@
+{
+  "id": "section_e",
+  "sectionLabel": "E",
+  "type": "sentence_matching",
+  "title": "E. Match to make sentences.",
+  "instruction": "Click vế trái rồi click vế phải tương ứng để ghép thành câu hoàn chỉnh.",
+  "leftItems": [
+    {
+      "id": "e1",
+      "text": "Although"
+    },
+    {
+      "id": "e2",
+      "text": "Despite"
+    },
+    {
+      "id": "e3",
+      "text": "Despite the"
+    },
+    {
+      "id": "e4",
+      "text": "Aesop is a vegetarian,"
+    },
+    {
+      "id": "e5",
+      "text": "Despite his vegetarianism,"
+    },
+    {
+      "id": "e6",
+      "text": "In spite"
+    },
+    {
+      "id": "e7",
+      "text": "Despite having"
+    },
+    {
+      "id": "e8",
+      "text": "Aesop is a vegetarian. However, he"
+    },
+    {
+      "id": "e9",
+      "text": "Aesop is a vegetarian. He does"
+    }
+  ],
+  "rightItems": [
+    {
+      "id": "A",
+      "text": "of being a vegetarian, Aesop does occasionally eat fish.",
+      "matchId": "e6",
+      "explanation": "In spite + of + V-ing: In spite of being a vegetarian, ... (Mặc dù là người ăn chay, Aesop thỉnh thoảng vẫn ăn cá.)"
+    },
+    {
+      "id": "B",
+      "text": "does occasionally eat fish.",
+      "matchId": "e8",
+      "explanation": "However đứng đầu mệnh đề, sau đó là S + V: However, he does occasionally eat fish. (Aesop là người ăn chay. Tuy nhiên, thỉnh thoảng anh ấy vẫn ăn cá.)"
+    },
+    {
+      "id": "C",
+      "text": "Aesop does occasionally eat fish.",
+      "matchId": "e5",
+      "explanation": "Despite + danh từ (his vegetarianism), + mệnh đề: ..., Aesop does occasionally eat fish. (Mặc dù ăn chay, thỉnh thoảng Aesop vẫn ăn cá.)"
+    },
+    {
+      "id": "D",
+      "text": "being a vegetarian, Aesop does occasionally eat fish.",
+      "matchId": "e2",
+      "explanation": "Despite + V-ing (không có 'of'): Despite being a vegetarian, ... (Mặc dù là người ăn chay, Aesop thỉnh thoảng vẫn ăn cá.)"
+    },
+    {
+      "id": "E",
+      "text": "occasionally eat fish, however.",
+      "matchId": "e9",
+      "explanation": "However có thể đứng cuối câu: He does occasionally eat fish, however. (Aesop là người ăn chay. Tuy vậy, thỉnh thoảng anh ấy vẫn ăn cá.)"
+    },
+    {
+      "id": "F",
+      "text": "Aesop's a vegetarian, he does occasionally eat fish.",
+      "matchId": "e1",
+      "explanation": "Although + S + V (mệnh đề), S + V: Although Aesop's a vegetarian, he does ... (Mặc dù Aesop là người ăn chay, thỉnh thoảng anh ấy vẫn ăn cá.)"
+    },
+    {
+      "id": "G",
+      "text": "been a vegetarian for years, Aesop does occasionally eat fish.",
+      "matchId": "e7",
+      "explanation": "Despite having + V3 (dạng hoàn thành): Despite having been a vegetarian for years, ... (Mặc dù đã ăn chay nhiều năm, Aesop thỉnh thoảng vẫn ăn cá.)"
+    },
+    {
+      "id": "H",
+      "text": "fact that Aesop is a vegetarian, he does occasionally eat fish.",
+      "matchId": "e3",
+      "explanation": "Despite the fact that + mệnh đề: Despite the fact that Aesop is a vegetarian, ... (Mặc dù thực tế là Aesop ăn chay, thỉnh thoảng anh ấy vẫn ăn cá.)"
+    },
+    {
+      "id": "I",
+      "text": "although he does occasionally eat fish.",
+      "matchId": "e4",
+      "explanation": "S + V, although + S + V: Aesop is a vegetarian, although he does occasionally eat fish. (Aesop là người ăn chay, mặc dù thỉnh thoảng anh ấy vẫn ăn cá.)"
+    }
+  ]
+}

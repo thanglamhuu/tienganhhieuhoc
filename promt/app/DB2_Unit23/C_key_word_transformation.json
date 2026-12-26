@@ -1,0 +1,133 @@
+{
+  "id": "section_c",
+  "sectionLabel": "C",
+  "type": "key_word_transformation",
+  "title": "C. Rewrite as one sentence using a relative clause.",
+  "instruction": "Nối hai câu thành một câu có mệnh đề quan hệ, viết lại cả câu.",
+  "questions": [
+    {
+      "id": "c1",
+      "number": 1,
+      "firstSentence": "My friend, Simon, plays the guitar. He has just released a CD.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "My friend Simon who has just released a CD plays the guitar.",
+      "acceptedAnswers": [
+        "My friend Simon who has just released a CD plays the guitar"
+      ],
+      "explanation": "Dịch nghĩa: Bạn tôi, Simon, người vừa phát hành một đĩa CD, chơi đàn guitar.\nGiải thích: Simon là tên riêng → mệnh đề quan hệ không xác định với who (thay cho He), đặt ngay sau danh từ và nằm giữa hai dấu phẩy."
+    },
+    {
+      "id": "c2",
+      "number": 2,
+      "firstSentence": "Prince Charles is heir to the throne of England. His wife was Princess Diana.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Prince Charles whose wife was Princess Diana is heir to the throne of England.",
+      "acceptedAnswers": [
+        "Prince Charles whose wife was Princess Diana is heir to the throne of England"
+      ],
+      "explanation": "Dịch nghĩa: Thái tử Charles, người có vợ là Công nương Diana, là người thừa kế ngai vàng nước Anh.\nGiải thích: 'His wife' chỉ sở hữu → whose wife. Mệnh đề không xác định đặt ngay sau 'Prince Charles', giữa hai dấu phẩy."
+    },
+    {
+      "id": "c3",
+      "number": 3,
+      "firstSentence": "Microsoft has a lot of power in the world of computers. That annoys some people.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Microsoft has a lot of power in the world of computers which annoys some people.",
+      "acceptedAnswers": [
+        "Microsoft has a lot of power in the world of computers which annoys some people"
+      ],
+      "explanation": "Dịch nghĩa: Microsoft có rất nhiều quyền lực trong thế giới máy tính, điều này khiến một số người khó chịu.\nGiải thích: 'That' ở câu 2 thay cho cả câu 1 → dùng ', which' đứng sau dấu phẩy để chỉ toàn bộ mệnh đề phía trước."
+    },
+    {
+      "id": "c4",
+      "number": 4,
+      "firstSentence": "The euro replaced a number of national currencies. It was introduced in January 2002.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "The euro which was introduced in January 2002 replaced a number of national currencies.",
+      "acceptedAnswers": [
+        "The euro which was introduced in January 2002 replaced a number of national currencies"
+      ],
+      "explanation": "Dịch nghĩa: Đồng euro, được đưa vào sử dụng từ tháng 1 năm 2002, đã thay thế một số đồng tiền quốc gia.\nGiải thích: 'It' chỉ đồng euro (vật) → which. Mệnh đề không xác định đặt ngay sau 'The euro'."
+    },
+    {
+      "id": "c5",
+      "number": 5,
+      "firstSentence": "Friends ran for ten years. It is one of my favourite series.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Friends which is one of my favourite series ran for ten years.",
+      "acceptedAnswers": [
+        "Friends which is one of my favourite series ran for ten years"
+      ],
+      "explanation": "Dịch nghĩa: Friends, một trong những bộ phim truyền hình tôi thích nhất, đã được chiếu suốt mười năm.\nGiải thích: Tên phim (vật) → which, đặt ngay sau 'Friends', giữa hai dấu phẩy; không dùng that."
+    },
+    {
+      "id": "c6",
+      "number": 6,
+      "firstSentence": "Venus is a very hot place. It is much closer to the Sun than the Earth is.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Venus which is much closer to the Sun than the Earth is is a very hot place.",
+      "acceptedAnswers": [
+        "Venus which is much closer to the Sun than the Earth is is a very hot place"
+      ],
+      "explanation": "Dịch nghĩa: Sao Kim, hành tinh ở gần Mặt Trời hơn Trái Đất rất nhiều, là một nơi rất nóng.\nGiải thích: 'It' chỉ Venus → which. Mệnh đề quan hệ chứa thông tin của câu 2, đặt ngay sau 'Venus'."
+    },
+    {
+      "id": "c7",
+      "number": 7,
+      "firstSentence": "Cricket is popular in many countries around the world. It is played between two teams of eleven.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Cricket which is played between two teams of eleven is popular in many countries of the world.",
+      "acceptedAnswers": [
+        "Cricket which is played between two teams of eleven is popular in many countries of the world",
+        "Cricket which is played between two teams of eleven is popular in many countries around the world.",
+        "Cricket which is played between two teams of eleven is popular in many countries around the world"
+      ],
+      "explanation": "Dịch nghĩa: Môn cricket, được chơi giữa hai đội mười một người, phổ biến ở nhiều nước trên thế giới.\nGiải thích: 'It' chỉ môn cricket (vật) → which, mệnh đề không xác định đặt ngay sau 'Cricket'. (Sách in 'of the world'; giữ 'around the world' như đề cũng đúng.)"
+    },
+    {
+      "id": "c8",
+      "number": 8,
+      "firstSentence": "Parts of Buckingham Palace are open to the public. It is where the queen lives.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "Parts of Buckingham Palace where the queen lives are open to the public.",
+      "acceptedAnswers": [
+        "Parts of Buckingham Palace where the queen lives are open to the public",
+        "Parts of Buckingham Palace in which the queen lives are open to the public.",
+        "Parts of Buckingham Palace in which the queen lives are open to the public"
+      ],
+      "explanation": "Dịch nghĩa: Một số khu vực của Cung điện Buckingham, nơi Nữ hoàng sống, mở cửa cho công chúng tham quan.\nGiải thích: Nơi chốn → where (= in which), đặt ngay sau 'Buckingham Palace'. Động từ chính vẫn là 'are' vì chủ ngữ là 'Parts'."
+    },
+    {
+      "id": "c9",
+      "number": 9,
+      "firstSentence": "The greyhound is the fastest dog. It can reach speeds of over 65 kilometres an hour.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "The greyhound which can reach speeds of over 65 kilometres an hour is the fastest dog.",
+      "acceptedAnswers": [
+        "The greyhound which can reach speeds of over 65 kilometres an hour is the fastest dog"
+      ],
+      "explanation": "Dịch nghĩa: Chó săn greyhound, loài có thể đạt tốc độ hơn 65 km/giờ, là giống chó nhanh nhất.\nGiải thích: 'It' chỉ con vật → which, mệnh đề không xác định đặt sau 'The greyhound'."
+    },
+    {
+      "id": "c10",
+      "number": 10,
+      "firstSentence": "1984 was written by George Orwell. His real name was Eric Blair.",
+      "keyword": "",
+      "secondSentenceTemplate": "______",
+      "answer": "1984 was written by George Orwell whose real name was Eric Blair.",
+      "acceptedAnswers": [
+        "1984 was written by George Orwell whose real name was Eric Blair"
+      ],
+      "explanation": "Dịch nghĩa: Tiểu thuyết 1984 được viết bởi George Orwell, người có tên thật là Eric Blair.\nGiải thích: 'His real name' chỉ sở hữu → whose real name, đặt ngay sau 'George Orwell'."
+    }
+  ]
+}

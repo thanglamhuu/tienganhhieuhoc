@@ -1,0 +1,50 @@
+{
+  "id": "section_h",
+  "sectionLabel": "H",
+  "type": "extra_word_find",
+  "instruction": "Find the extra word in each line.",
+  "title": "International friends",
+  "questions": [
+    {
+      "id": "h1",
+      "number": 1,
+      "tokens": [
+        {
+          "id": "h1_t1",
+          "text": "I've"
+        },
+        {
+          "id": "h1_t2",
+          "text": "been"
+        },
+        {
+          "id": "h1_t3",
+          "text": "to",
+          "isExtra": true
+        },
+        {
+          "id": "h1_t4",
+          "text": "travelling"
+        },
+        {
+          "id": "h1_t5",
+          "text": "round"
+        },
+        {
+          "id": "h1_t6",
+          "text": "Europe"
+        },
+        {
+          "id": "h1_t7",
+          "text": "all"
+        },
+        {
+          "id": "h1_t8",
+          "text": "summer."
+        }
+      ],
+      "answer": "to",
+      "explanation": "In present continuous/perfect continuous we do not use 'to' before travelling. 'travelling' is the verb-ing."
+    }
+  ]
+}

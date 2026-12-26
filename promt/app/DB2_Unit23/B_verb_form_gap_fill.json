@@ -1,0 +1,133 @@
+{
+  "title": "B. If a word in bold is correct, put a tick (✓). If it is incorrect, rewrite it correctly.",
+  "type": "verb_form_gap_fill",
+  "instruction": "Từ trong ngoặc là từ in đậm: gõ ✓ nếu từ đó đúng, nếu sai thì gõ từ đúng.",
+  "questions": [
+    {
+      "id": "b1",
+      "beforeGap": "November 5th was the day ",
+      "afterGap": " Guy Fawkes tried to blow up Parliament.",
+      "bracketPrompt": "which",
+      "acceptedAnswers": [
+        "when"
+      ],
+      "explanation": "Dịch nghĩa: Ngày 5 tháng 11 là ngày Guy Fawkes âm mưu cho nổ tung Tòa nhà Quốc hội.\nGiải thích: 'The day' chỉ thời gian, mệnh đề sau đã đủ thành phần → when (= on which). Which phải làm chủ ngữ/tân ngữ nên sai."
+    },
+    {
+      "id": "b2",
+      "beforeGap": "There were none of my favourite biscuits left when I had a cup of tea, ",
+      "afterGap": " was really annoying.",
+      "bracketPrompt": "that",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Lúc tôi uống trà thì chẳng còn chiếc bánh quy yêu thích nào, điều đó thật bực mình.\nGiải thích: Đại từ thay cho cả mệnh đề phía trước và đứng sau dấu phẩy → phải dùng which; that không dùng trong mệnh đề không xác định."
+    },
+    {
+      "id": "b3",
+      "beforeGap": "I've just got a new webcam ",
+      "afterGap": " takes really clear pictures.",
+      "bracketPrompt": "that",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "that"
+      ],
+      "explanation": "Câu đúng (✓). Dịch nghĩa: Tôi vừa mua một chiếc webcam mới chụp ảnh rất rõ nét.\nGiải thích: Mệnh đề quan hệ xác định, không có dấu phẩy, chủ ngữ là vật → dùng that (hoặc which) đều đúng."
+    },
+    {
+      "id": "b4",
+      "beforeGap": "The Godfather was made by Francis Ford Copolla, ",
+      "afterGap": " daughter is also a film director.",
+      "bracketPrompt": "who's",
+      "acceptedAnswers": [
+        "whose"
+      ],
+      "explanation": "Dịch nghĩa: Phim Bố già do Francis Ford Coppola thực hiện, con gái ông cũng là một đạo diễn điện ảnh.\nGiải thích: Chỉ sở hữu (con gái của ông ấy) → whose + danh từ. Who's = who is nên sai."
+    },
+    {
+      "id": "b5",
+      "beforeGap": "Can you think of any reason ",
+      "afterGap": " Cathy should be angry with me?",
+      "bracketPrompt": "which",
+      "acceptedAnswers": [
+        "why"
+      ],
+      "explanation": "Dịch nghĩa: Bạn có nghĩ ra lý do nào khiến Cathy giận tôi không?\nGiải thích: Sau 'reason' và mệnh đề đầy đủ → dùng why (= for which)."
+    },
+    {
+      "id": "b6",
+      "beforeGap": "Here's a photo of the hotel ",
+      "afterGap": " we stayed in when we were in Beijing.",
+      "bracketPrompt": "where",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Đây là tấm ảnh khách sạn mà chúng tôi đã ở khi đến Bắc Kinh.\nGiải thích: Cuối mệnh đề đã có giới từ 'in' → dùng which (the hotel which we stayed in). Where không đi kèm giới từ."
+    },
+    {
+      "id": "b7",
+      "beforeGap": "How do you think the first man ",
+      "afterGap": " walked on the moon felt?",
+      "bracketPrompt": "whom",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: Bạn nghĩ người đầu tiên đặt chân lên Mặt Trăng đã cảm thấy thế nào?\nGiải thích: Đại từ quan hệ làm chủ ngữ của 'walked' → who. Whom chỉ làm tân ngữ."
+    },
+    {
+      "id": "b8",
+      "beforeGap": "This is the first occasion on ",
+      "afterGap": " the leaders of these two countries have met.",
+      "bracketPrompt": "which",
+      "acceptedAnswers": [
+        "✓",
+        "tick",
+        "correct",
+        "which"
+      ],
+      "explanation": "Câu đúng (✓). Dịch nghĩa: Đây là lần đầu tiên lãnh đạo hai nước này gặp nhau.\nGiải thích: Sau giới từ 'on' dùng which (on which = when)."
+    },
+    {
+      "id": "b9",
+      "beforeGap": "He is a person for ",
+      "afterGap": " very few people feel much sympathy.",
+      "bracketPrompt": "who",
+      "acceptedAnswers": [
+        "whom"
+      ],
+      "explanation": "Dịch nghĩa: Anh ta là người mà rất ít ai cảm thông.\nGiải thích: Ngay sau giới từ (for) luôn dùng whom."
+    },
+    {
+      "id": "b10",
+      "beforeGap": "The moment ",
+      "afterGap": " the hero suddenly appears from behind a tree is the best moment in the whole film.",
+      "bracketPrompt": "which",
+      "acceptedAnswers": [
+        "when"
+      ],
+      "explanation": "Dịch nghĩa: Khoảnh khắc người hùng bất ngờ xuất hiện từ sau gốc cây là khoảnh khắc hay nhất của cả bộ phim.\nGiải thích: 'The moment' chỉ thời gian, mệnh đề sau đã đầy đủ → when."
+    },
+    {
+      "id": "b11",
+      "beforeGap": "I met a man ",
+      "afterGap": " had a dog with only three legs.",
+      "bracketPrompt": "which",
+      "acceptedAnswers": [
+        "who"
+      ],
+      "explanation": "Dịch nghĩa: Tôi gặp một người đàn ông có con chó chỉ có ba chân.\nGiải thích: 'A man' là người, làm chủ ngữ của 'had' → who; which chỉ dùng cho vật."
+    },
+    {
+      "id": "b12",
+      "beforeGap": "My new school, ",
+      "afterGap": " I moved to about a month ago, seems like quite a friendly place.",
+      "bracketPrompt": "who",
+      "acceptedAnswers": [
+        "which"
+      ],
+      "explanation": "Dịch nghĩa: Ngôi trường mới mà tôi chuyển đến khoảng một tháng trước có vẻ là một nơi khá thân thiện.\nGiải thích: Trường học là vật → which (giới từ 'to' ở cuối mệnh đề). Mệnh đề không xác định nên cũng không dùng that."
+    }
+  ]
+}

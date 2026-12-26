@@ -1,0 +1,133 @@
+{
+  "id": "section_i",
+  "sectionLabel": "I",
+  "type": "one_word_gap_fill",
+  "title": "Holiday Blues",
+  "instruction": "Điền MỘT TỪ vào mỗi gap để hoàn thành đoạn văn có nghĩa và đúng ngữ pháp.",
+  "paragraphSegments": [
+    {
+      "type": "text",
+      "value": "‘You’ve (1) "
+    },
+    {
+      "type": "gap",
+      "id": "i1",
+      "answer": "been",
+      "acceptedAnswers": [
+        "been"
+      ],
+      "explanation": "We use been in present perfect continuous tense."
+    },
+    {
+      "type": "text",
+      "value": " looking at that timetable for the last ten minutes. It can’t be that confusing!’ said Sheila angrily.\n‘I (2) "
+    },
+    {
+      "type": "gap",
+      "id": "i2",
+      "answer": "do",
+      "acceptedAnswers": [
+        "do",
+        "only"
+      ],
+      "explanation": "We can use 'do' to emphasize verbs: 'I do wish...'"
+    },
+    {
+      "type": "text",
+      "value": " wish you’d be quiet! I’ve (3) "
+    },
+    {
+      "type": "gap",
+      "id": "i3",
+      "answer": "got",
+      "acceptedAnswers": [
+        "got",
+        "had"
+      ],
+      "explanation": "'have got a headache' or 'have had a headache'."
+    },
+    {
+      "type": "text",
+      "value": " a splitting headache thanks to you!’ replied Matt.\n‘Mum! Dad! Please!’ said Alison. ‘You’re both (4) "
+    },
+    {
+      "type": "gap",
+      "id": "i4",
+      "answer": "being",
+      "acceptedAnswers": [
+        "being"
+      ],
+      "explanation": "'you are being very silly' describes a temporary behavior."
+    },
+    {
+      "type": "text",
+      "value": " very silly. (5) "
+    },
+    {
+      "type": "gap",
+      "id": "i5",
+      "answer": "There",
+      "acceptedAnswers": [
+        "There"
+      ],
+      "explanation": "'There is no point' is a standard idiom."
+    },
+    {
+      "type": "text",
+      "value": " is no point at all in blaming each other. That’s not going to help us find out what time the next train to Budapest is due to leave.’\n‘You (6) "
+    },
+    {
+      "type": "gap",
+      "id": "i6",
+      "answer": "are",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanation": "'You are quite right' is standard."
+    },
+    {
+      "type": "text",
+      "value": " quite right, darling. I (7) "
+    },
+    {
+      "type": "gap",
+      "id": "i7",
+      "answer": "am",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "explanation": "'I am sorry' is standard."
+    },
+    {
+      "type": "text",
+      "value": " sorry,’ said Sheila.\n‘Me too,’ mumbled Matt. ‘Now, let’s have another look at this timetable. Well, it (8) "
+    },
+    {
+      "type": "gap",
+      "id": "i8",
+      "answer": "looks",
+      "acceptedAnswers": [
+        "looks",
+        "seems"
+      ],
+      "explanation": "'looks like' or 'seems like' means appears."
+    },
+    {
+      "type": "text",
+      "value": " like we (9) "
+    },
+    {
+      "type": "gap",
+      "id": "i9",
+      "answer": "have",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanation": "'we have definitely missed' is present perfect."
+    },
+    {
+      "type": "text",
+      "value": " definitely missed the last train today. That was the 18.20 we just missed, wasn’t it?’"
+    }
+  ]
+}
