@@ -1,0 +1,311 @@
+{
+ "title": "BT 1. Sắp xếp theo đúng trật tự tính từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Gõ các tính từ trong ngoặc **theo đúng thứ tự OSASCOMP**, cách nhau bằng dấu cách (không cần dấu phẩy).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "My sister lives in a [gap] house. (new / nice / wooden / black)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "nice new black wooden"
+     ],
+     "explanation": "Theo trật tự tính từ OSASCOMP: nice (Opinion - quan điểm) → new (Age - tuổi tác) → black (Color - màu sắc) → wooden (Material - chất liệu)."
+    }
+   ],
+   "hint": "Áp dụng quy tắc OSASCOMP để sắp xếp các tính từ chỉ quan điểm, tuổi tác, màu sắc và chất liệu.",
+   "translation": "Dịch: Chị gái tôi sống trong một ngôi nhà bằng gỗ màu đen mới và đẹp."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "We are happy today because today is a [gap] day. (memorable / training / long)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "memorable long training"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: memorable (Opinion - quan điểm) → long (Size - kích cỡ/độ dài) → training (Purpose - mục đích)."
+    }
+   ],
+   "hint": "Phân loại các từ theo thứ tự: quan điểm cá nhân, kích cỡ (độ dài thời gian) và mục đích sử dụng.",
+   "translation": "Dịch: Hôm nay chúng tôi rất vui vì hôm nay là một ngày tập luyện dài đáng nhớ."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "My colleague has a [gap] car. (white / Korean / small / old)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "small old white Korean"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: small (Size - kích cỡ) → old (Age - tuổi tác) → white (Color - màu sắc) → Korean (Origin - nguồn gốc)."
+    }
+   ],
+   "hint": "Xác định lần lượt các nhóm: kích cỡ, tuổi tác, màu sắc và nguồn gốc xuất xứ.",
+   "translation": "Dịch: Đồng nghiệp của tôi có một chiếc ô tô Hàn Quốc màu trắng nhỏ và cũ."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "My friend and I often go home on [gap] street. (shopping / new / narrow / crowded)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "crowded narrow new shopping"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: crowded (Opinion - nhận xét/đặc điểm) → narrow (Size/Shape - kích cỡ/hình dáng) → new (Age - tuổi tác) → shopping (Purpose - mục đích)."
+    }
+   ],
+   "hint": "Sắp xếp theo thứ tự: tính từ chỉ quan điểm/đặc điểm chung, hình dáng/kích cỡ, tuổi tác và mục đích.",
+   "translation": "Dịch: Tôi và bạn thường về nhà trên con phố mua sắm mới chật hẹp và đông đúc."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "Mrs. Navy likes wearing a [gap] dress on special occasions. (red / long / lovely / cotton)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "lovely long red cotton"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: lovely (Opinion - quan điểm) → long (Size - kích cỡ) → red (Color - màu sắc) → cotton (Material - chất liệu)."
+    }
+   ],
+   "hint": "Đặt tính từ chỉ quan điểm lên đầu, tiếp theo là kích cỡ, màu sắc và cuối cùng là chất liệu.",
+   "translation": "Dịch: Bà Navy thích mặc một chiếc váy vải bông màu đỏ dài xinh xắn vào những dịp đặc biệt."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "The flower girl wore a [gap] dress at the wedding ceremony last night. (silk / pretty / white)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pretty white silk"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: pretty (Opinion - quan điểm) → white (Color - màu sắc) → silk (Material - chất liệu)."
+    }
+   ],
+   "hint": "Sắp xếp ba tính từ thuộc các nhóm quan điểm, màu sắc và chất liệu theo quy tắc OSASCOMP.",
+   "translation": "Dịch: Cô bé phù dâu mặc một chiếc váy lụa màu trắng xinh xắn tại lễ cưới tối qua."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "She has [gap] eyes, so she is really different from others. (blue / big / glassy)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "glassy big blue",
+      "big glassy blue"
+     ],
+     "explanation": "📝 Sách cho 'glassy big blue' (coi *glassy* là nhận xét). Cũng chấp nhận 'big glassy blue'. Theo trật tự OSASCOMP: glassy (Opinion/Quality - đặc điểm/quan điểm) → big (Size - kích cỡ) → blue (Color - màu sắc); hoặc big đứng trước nếu coi glassy mô tả sắc thái đi gần màu sắc."
+    }
+   ],
+   "hint": "Chú ý vị trí của tính từ chỉ kích cỡ, màu sắc và tính từ miêu tả đặc điểm (long lanh như thủy tinh).",
+   "translation": "Dịch: Cô ấy có đôi mắt xanh to long lanh, vì vậy cô ấy thực sự khác biệt so với những người khác."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "The little boy is wearing a [gap] pullover. (nice / old / blue / big)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "nice big old blue"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: nice (Opinion - quan điểm) → big (Size - kích cỡ) → old (Age - tuổi tác) → blue (Color - màu sắc)."
+    }
+   ],
+   "hint": "Xác định thứ tự của các tính từ chỉ quan điểm, kích cỡ, tuổi tác và màu sắc.",
+   "translation": "Dịch: Cậu bé đang mặc một chiếc áo len chui đầu màu xanh cũ rộng và đẹp."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "My grandparents live in a [gap] house during their lifetime. (magnificent / spacious / old)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "magnificent spacious old"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: magnificent (Opinion - quan điểm) → spacious (Size - kích cỡ/độ rộng) → old (Age - tuổi tác)."
+    }
+   ],
+   "hint": "Xếp tính từ chỉ sự đánh giá/quan điểm trước, sau đó đến kích cỡ và cuối cùng là tuổi tác.",
+   "translation": "Dịch: Ông bà tôi sống trong một ngôi nhà cổ rộng rãi và tráng lệ suốt cuộc đời mình."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "My mother often wears a pair of [gap] gloves when she washes the dishes. (small / comfortable / black / leather / Chinese)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "comfortable small black Chinese leather"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: comfortable (Opinion - quan điểm) → small (Size - kích cỡ) → black (Color - màu sắc) → Chinese (Origin - nguồn gốc) → leather (Material - chất liệu)."
+    }
+   ],
+   "hint": "Sắp xếp cẩn thận 5 tính từ thuộc các nhóm: quan điểm, kích cỡ, màu sắc, nguồn gốc và chất liệu.",
+   "translation": "Dịch: Mẹ tôi thường đeo một đôi găng tay da của Trung Quốc màu đen nhỏ gọn và thoải mái khi rửa bát."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Mike loves watching [gap] films in his free time. (old / American / successful)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "successful old American"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: successful (Opinion - quan điểm) → old (Age - tuổi tác) → American (Origin - nguồn gốc)."
+    }
+   ],
+   "hint": "Áp dụng quy tắc OSASCOMP cho ba nhóm: quan điểm, tuổi tác và nguồn gốc.",
+   "translation": "Dịch: Mike thích xem những bộ phim Mỹ cũ thành công vào thời gian rảnh."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "She has a [gap] face, so she is quite beautiful. (pretty / happy / oval)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pretty happy oval",
+      "happy pretty oval"
+     ],
+     "explanation": "📝 *pretty* và *happy* đều là nhận xét nên thứ tự giữa hai từ linh hoạt. Theo trật tự OSASCOMP: pretty và happy đều thuộc nhóm Opinion (quan điểm/miêu tả cảm nhận chung) nên đứng trước oval (Shape - hình dáng)."
+    }
+   ],
+   "hint": "Đặt các tính từ chỉ quan điểm/cảm xúc trước tính từ chỉ hình dáng khuôn mặt.",
+   "translation": "Dịch: Cô ấy có khuôn mặt trái xoan xinh xắn và rạng rỡ, nên trông rất đẹp."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "In the kitchen is a [gap] table. (round / large / wooden / beautiful)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautiful large round wooden"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: beautiful (Opinion - quan điểm) → large (Size - kích cỡ) → round (Shape - hình dáng) → wooden (Material - chất liệu)."
+    }
+   ],
+   "hint": "Phân loại lần lượt theo thứ tự: quan điểm, kích cỡ, hình dáng và chất liệu.",
+   "translation": "Dịch: Trong bếp có một chiếc bàn gỗ tròn lớn rất đẹp."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "My friend bought a [gap] belt from a shop on Tran Phu street. (brown / nice / leather / Chanel)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "nice brown Chanel leather"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: nice (Opinion - quan điểm) → brown (Color - màu sắc) → Chanel (Origin - nguồn gốc/thương hiệu) → leather (Material - chất liệu)."
+    }
+   ],
+   "hint": "Thương hiệu (Chanel) được xếp vào nhóm nguồn gốc (Origin), đứng trước chất liệu và sau màu sắc.",
+   "translation": "Dịch: Bạn tôi đã mua một chiếc thắt lưng da Chanel màu nâu đẹp từ một cửa hàng trên phố Trần Phú."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "Mrs. Annie looks so graceful because she has [gap] hair. (black / long / beautiful)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautiful long black"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: beautiful (Opinion - quan điểm) → long (Size - kích cỡ) → black (Color - màu sắc)."
+    }
+   ],
+   "hint": "Áp dụng trật tự: quan điểm, kích cỡ (độ dài) và màu sắc.",
+   "translation": "Dịch: Cô Annie trông rất duyên dáng vì cô ấy có mái tóc đen dài óng ả."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "Her father spent money on [gap] paintings. (interesting / Vietnamese / oil / old)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "interesting old Vietnamese oil"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: interesting (Opinion - quan điểm) → old (Age - tuổi tác) → Vietnamese (Origin - nguồn gốc) → oil (Material/Purpose - chất liệu sơn dầu, gắn liền với paintings)."
+    }
+   ],
+   "hint": "Xác định thứ tự các nhóm: quan điểm, tuổi tác, nguồn gốc và chất liệu (hoặc loại tranh).",
+   "translation": "Dịch: Bố cô ấy đã chi tiền mua những bức tranh sơn dầu cũ thú vị của Việt Nam."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "We bought some [gap] glasses. (German / lovely / old)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "lovely old German"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: lovely (Opinion - quan điểm) → old (Age - tuổi tác) → German (Origin - nguồn gốc)."
+    }
+   ],
+   "hint": "Sắp xếp ba tính từ chỉ quan điểm, tuổi tác và nguồn gốc.",
+   "translation": "Dịch: Chúng tôi đã mua một vài chiếc ly cổ xinh xắn của Đức."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "My teacher is a [gap] man, so a lot of students love him. (Japanese / tall / kind / middle-aged)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "kind tall middle-aged Japanese"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: kind (Opinion - quan điểm/tính cách) → tall (Size - kích cỡ/chiều cao) → middle-aged (Age - tuổi tác) → Japanese (Origin - nguồn gốc)."
+    }
+   ],
+   "hint": "Sắp xếp theo thứ tự: quan điểm (tính cách), kích cỡ (chiều cao), tuổi tác và nguồn gốc (quốc tịch).",
+   "translation": "Dịch: Thầy giáo của tôi là một người đàn ông Nhật Bản trung niên cao ráo và tốt bụng, nên rất nhiều học sinh yêu quý thầy."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "We usually throw trash into [gap] bags. (plastic / black / small / convenient)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "convenient small black plastic"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: convenient (Opinion - quan điểm) → small (Size - kích cỡ) → black (Color - màu sắc) → plastic (Material - chất liệu)."
+    }
+   ],
+   "hint": "Đặt tính từ chỉ quan điểm lên đầu, tiếp theo là kích cỡ, màu sắc và chất liệu.",
+   "translation": "Dịch: Chúng tôi thường vứt rác vào những chiếc túi ni-lông màu đen nhỏ gọn và tiện lợi."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "My father wore a [gap] shirt to my cousin's wedding. (cotton / white / new)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "new white cotton"
+     ],
+     "explanation": "Theo trật tự OSASCOMP: new (Age - tuổi tác) → white (Color - màu sắc) → cotton (Material - chất liệu)."
+    }
+   ],
+   "hint": "Sắp xếp lần lượt tính từ chỉ tuổi tác, màu sắc và chất liệu.",
+   "translation": "Dịch: Bố tôi đã mặc một chiếc áo sơ mi vải bông màu trắng mới đến dự đám cưới của anh/chị/em họ tôi."
+  }
+ ]
+}

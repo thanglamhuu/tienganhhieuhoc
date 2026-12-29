@@ -1,0 +1,32 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 19. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 20. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 19. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+People often wonder whether they should choose to play a team sport or an individual sport. It really depends (1) ___ what kind of person you are. In reality, the importance is finding what suits you best.
+
+To begin with, team sports, like football and basketball, can be great fun. You have the (2) ___ to be with the others as you practice and play together as a team. You learn to work with others, which teaches you to be more patient and understanding. In addition, you can share your successes and (3) ___ with your team.
+
+On the other hand, individual sports, such as tennis and athletics, can help you feel proud of yourself and give you great satisfaction (4) ___ you depend mainly on your own effort and determination. Finally, in individual sports, you set (5) ___ goals, which help you become more self-confident and independent.
+Câu hỏi:
+BT19.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. in  B. on  C. with  D. from  → đáp án: B
+BT19.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. change  B. idea  C. opportunity  D. difficulty  → đáp án: C
+BT19.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. failures  B. to fail  C. failed  D. fail  → đáp án: A
+BT19.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. so  B. despite  C. because  D. although  → đáp án: C
+BT19.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. your  B. one's  C. yours  D. one  → đáp án: A
+--- BT 20. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+There is only one ocean. It is (1) ___ into five different parts: the Pacific, Atlantic, Indian, Antarctic and Arctic Oceans. There are also many other smaller seas, gulfs and bays (2) ___ form part of them. Altogether they cover seventy-five percent of the Earth's surface. For centuries, people (3) ___ challenged by the mysteries that lie beneath the ocean. However, today's scientists have overcome many of the challenges of the depth by (4) ___ modern devices. They send submarines to investigate the seabed and bring samples of marine life back to the surface for further study. Satellite photographs provide a wide (5) ___ of information, including water temperature, depth and undersea populations. If modern technology did not exist, we would never have such precious information.
+Câu hỏi:
+BT20.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. cut  B. put  C. taken  D. divided  → đáp án: D
+BT20.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. which  B. who  C. where  D. whose  → đáp án: A
+BT20.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. has been  B. has to be  C. have been  D. have to be  → đáp án: C
+BT20.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. use  B. using  C. used  D. to use  → đáp án: B
+BT20.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. branch  B. volume  C. distance  D. range  → đáp án: D

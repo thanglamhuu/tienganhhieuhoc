@@ -1,0 +1,34 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 1. Đọc đoạn văn và chọn đáp án đúng"; "BT 2. Đọc đoạn văn và chọn đáp án đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 1. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+From the start of his career as a writer, Mark Twain was fascinated with inventions. As a result, he chose to spend much of his available income on various types of inventions, generally without much success. In fact, he lost most of the money he invested. By 1887, the 49-year-old author had invested most of his money in one project, the Paige typesetting machine.
+
+Twain expected the Paige machine to be completed in 1889. Unfortunately, the machine was never completely finished, and by the early 1890s, Twain knew he was in a serious financial situation. He worked hard to take care of his problems by producing a number of books **in a row**. He wrote *A Connecticut Yankee in King Arthur's Court* (1892), *An American Claimant* (1892), *Tom Sawyer Abroad* (1893), and *Pudd'nhead Wilson* (1894). However, all of these works did not solve his financial problems, and he was forced to declare bankruptcy.
+Câu hỏi:
+BT1.1. This passage mainly discusses how an author ___.  A. invested poorly in inventions  B. wrote so many books  C. created his famous works  D. created a successful invention  → đáp án: A
+BT1.2. According to the passage, what interested Mark Twain?  A. giving investment advice  B. work as a typesetter  C. the world of banking  D. new ideas and products  → đáp án: D
+BT1.3. Where was the majority of Twain's money in 1887?  A. in a bank account  B. invested in various inventions  C. invested in one invention  D. invested in his writings  → đáp án: C
+BT1.4. It can be inferred from the passage that the Paige machine was ___.  A. created by Mark Twain  B. ready in the 1890s  C. close to being completed  D. a great success  → đáp án: C
+BT1.5. The expression "in a row" in paragraph 2 could be best replaced by ___.  A. one after another  B. very quickly  C. on time  D. in a straight line  → đáp án: A
+--- BT 2. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+Coca Cola is a popular drink for people all over the world. At first, very few people drank Coca Cola, but now it is sold in more than 160 countries. More than 1.6 billion gallons are sold every year. Coca Cola was invented by Dr John Pemberton in Atlanta on 8 May, 1886. However, the name Coca Cola was given by Frank Robinson, one of Dr Pemberton's partners. Later, in 1888, the business was sold to another man, Asa Candler. He opened his first factory to produce this drink in 1895 in Dallas, Texas. Since then, a great quantity of Coca Cola has been produced there.
+
+Since 1982, a special kind of Coca Cola has been made for overweight people - Diet Coke. They have used many clever advertisements to increase the amount of Coca Cola sold every year.
+
+Besides Coca Cola, there are many other drinks of the same kind sold all over the world such as Pepsi Cola, Sp-Cola and Dr Pepper. However, Coca Cola is the most popular. People drink Coca Cola with their meals, when they are thirsty or when they socialise with friends. It is certain that more and more people will drink Coca Cola all over the world in this century.
+Câu hỏi:
+BT2.1. Coca Cola was first made ___.  A. in the USA  B. in England  C. in Australia  D. in Canada  → đáp án: A
+BT2.2. The name Coca Cola was given to the drink by ___.  A. Dr Pemberton  B. Asa Candler  C. Frank Robinson  D. Dr Pepper  → đáp án: C
+BT2.3. Every year, people all over the world drink about ___ gallons of Coca Cola.  A. 1.6 million  B. 1.6 billion  C. 16 million  D. 16 trillion  → đáp án: B
+BT2.4. Diet Coke is used for ___ people.  A. fat  B. sick  C. thin  D. small  → đáp án: A
+BT2.5. Coca Cola is ___.  A. more popular than other drinks of the same kind  B. less popular than other drinks of the same kind  C. as popular as Sp-Cola  D. not as popular as other drinks of the same kind  → đáp án: A

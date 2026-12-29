@@ -1,0 +1,349 @@
+{
+ "title": "BT 1. Viết lại câu không thay đổi nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Đổi giữa **quá khứ đơn** (ago, last, when) và **hiện tại hoàn thành** (for, since, never…before). Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+ "questions": [
+  {
+   "id": "bt1_1",
+   "number": 1,
+   "firstSentence": "This is the first time he went abroad.",
+   "keyword": "",
+   "secondSentenceTemplate": "He hasn't ______",
+   "answer": "He hasn't gone abroad before.",
+   "acceptedAnswers": [
+    "He hasn't gone abroad before.",
+    "gone abroad before.",
+    "He has not gone abroad before.",
+    "He hasn't been abroad before.",
+    "been abroad before.",
+    "He has not been abroad before."
+   ],
+   "explanation": "Cấu trúc 'This is the first time + S + V(HTHT/QKĐ)' tương đương với 'S + have/has + not + V3/ed + before'.",
+   "hint": "Chú ý chuyển cấu trúc diễn tả lần đầu tiên làm gì sang hiện tại hoàn thành phủ định kèm trạng từ chỉ thời gian trước đây.",
+   "translation": "Dịch: Trước đây anh ấy chưa từng ra nước ngoài."
+  },
+  {
+   "id": "bt1_2",
+   "number": 2,
+   "firstSentence": "This is the first time I had such a delicious meal.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't had such a delicious meal before.",
+   "acceptedAnswers": [
+    "I haven't had such a delicious meal before.",
+    "had such a delicious meal before.",
+    "I have not had such a delicious meal before.",
+    "I haven't had a delicious meal like this before.",
+    "had a delicious meal like this before.",
+    "I have not had a delicious meal like this before."
+   ],
+   "explanation": "Dùng cấu trúc 'This is the first time + S + V' viết lại thành 'S + haven't/hasn't + V3/ed + before' để giữ nguyên nghĩa.",
+   "hint": "Áp dụng công thức chuyển từ câu khẳng định lần đầu tiên sang câu phủ định ở thì hiện tại hoàn thành.",
+   "translation": "Dịch: Trước đây tôi chưa từng ăn một bữa ăn nào ngon như thế này."
+  },
+  {
+   "id": "bt1_3",
+   "number": 3,
+   "firstSentence": "She hasn't played this game well before.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is ______",
+   "answer": "This is the first time she has played this game well.",
+   "acceptedAnswers": [
+    "This is the first time she has played this game well.",
+    "the first time she has played this game well."
+   ],
+   "explanation": "📝 Đáp án sách bỏ chữ *well*; giữ *well* để không đổi nghĩa.\nCấu trúc 'S + haven't/hasn't + V3/ed + before' chuyển thành 'This is the first time + S + have/has + V3/ed'.",
+   "hint": "Nhận diện câu phủ định ở hiện tại hoàn thành có 'before' để chuyển về cấu trúc diễn tả lần đầu tiên và giữ nguyên các thành phần bổ nghĩa.",
+   "translation": "Dịch: Đây là lần đầu tiên cô ấy chơi trò chơi này giỏi như vậy."
+  },
+  {
+   "id": "bt1_4",
+   "number": 4,
+   "firstSentence": "She started driving 1 month ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She has driven for 1 month.",
+   "acceptedAnswers": [
+    "She has driven for 1 month.",
+    "driven for 1 month.",
+    "She has been driving for 1 month.",
+    "been driving for 1 month.",
+    "She has driven for one month.",
+    "driven for one month."
+   ],
+   "explanation": "Cấu trúc 'S + started/began + V-ing/to V + khoảng thời gian + ago' tương đương với 'S + have/has + V3/ed (hoặc been V-ing) + for + khoảng thời gian'.",
+   "hint": "Xác định động từ chính sau 'started' và đổi mốc thời gian có 'ago' sang khoảng thời gian phù hợp với thì hiện tại hoàn thành.",
+   "translation": "Dịch: Cô ấy đã lái xe được một tháng rồi."
+  },
+  {
+   "id": "bt1_5",
+   "number": 5,
+   "firstSentence": "We began eating when it started to rain.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have ______",
+   "answer": "We have eaten since it started to rain.",
+   "acceptedAnswers": [
+    "We have eaten since it started to rain.",
+    "eaten since it started to rain.",
+    "We have been eating since it started to rain.",
+    "been eating since it started to rain."
+   ],
+   "explanation": "Cấu trúc 'S + began/started + V-ing + when + mệnh đề QKĐ' chuyển thành 'S + have/has + V3/ed (hoặc been V-ing) + since + mệnh đề QKĐ'.",
+   "hint": "Đưa động từ chính về thì hiện tại hoàn thành và thay liên từ chỉ thời điểm bắt đầu bằng giới từ phù hợp.",
+   "translation": "Dịch: Chúng tôi đã ăn kể từ khi trời bắt đầu mưa."
+  },
+  {
+   "id": "bt1_6",
+   "number": 6,
+   "firstSentence": "She has taught the children in this remote village for five months.",
+   "keyword": "",
+   "secondSentenceTemplate": "She started ______",
+   "answer": "She started teaching the children in this remote village five months ago.",
+   "acceptedAnswers": [
+    "She started teaching the children in this remote village five months ago.",
+    "teaching the children in this remote village five months ago.",
+    "She started to teach the children in this remote village five months ago.",
+    "to teach the children in this remote village five months ago."
+   ],
+   "explanation": "Cấu trúc 'S + have/has + V3/ed + for + khoảng thời gian' viết lại thành 'S + started + V-ing/to V + khoảng thời gian + ago'.",
+   "hint": "Đổi từ thì hiện tại hoàn thành về quá khứ đơn với 'started' và thay giới từ chỉ khoảng thời gian bằng trạng từ quá khứ tương ứng.",
+   "translation": "Dịch: Cô ấy đã bắt đầu dạy trẻ em ở ngôi làng hẻo lánh này cách đây năm tháng."
+  },
+  {
+   "id": "bt1_7",
+   "number": 7,
+   "firstSentence": "I have lived in Ho Chi Minh City since I was 8.",
+   "keyword": "",
+   "secondSentenceTemplate": "I began ______",
+   "answer": "I began living in Ho Chi Minh City when I was 8.",
+   "acceptedAnswers": [
+    "I began living in Ho Chi Minh City when I was 8.",
+    "living in Ho Chi Minh City when I was 8.",
+    "I began to live in Ho Chi Minh City when I was 8.",
+    "to live in Ho Chi Minh City when I was 8."
+   ],
+   "explanation": "Cấu trúc 'S + have/has + V3/ed + since + mệnh đề QKĐ' tương đương với 'S + began + V-ing/to V + when + mệnh đề QKĐ'.",
+   "hint": "Chuyển động từ chính sau 'began' và thay 'since' bằng liên từ chỉ mốc thời gian trong quá khứ.",
+   "translation": "Dịch: Tôi bắt đầu sống ở Thành phố Hồ Chí Minh từ khi tôi 8 tuổi."
+  },
+  {
+   "id": "bt1_8",
+   "number": 8,
+   "firstSentence": "I last had my hair cut when I left her.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't had my hair cut since I left her.",
+   "acceptedAnswers": [
+    "I haven't had my hair cut since I left her.",
+    "had my hair cut since I left her.",
+    "I have not had my hair cut since I left her."
+   ],
+   "explanation": "Cấu trúc 'S + last + V2/ed + when + mệnh đề QKĐ' chuyển thành 'S + haven't/hasn't + V3/ed + since + mệnh đề QKĐ'.",
+   "hint": "Nhận diện cấu trúc lần cuối cùng làm gì ở quá khứ đơn để chuyển về dạng phủ định ở hiện tại hoàn thành kèm liên từ chỉ mốc thời gian.",
+   "translation": "Dịch: Tôi đã không cắt tóc kể từ khi tôi rời xa cô ấy."
+  },
+  {
+   "id": "bt1_9",
+   "number": 9,
+   "firstSentence": "They last talked to each other two months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "They haven't ______",
+   "answer": "They haven't talked to each other for two months.",
+   "acceptedAnswers": [
+    "They haven't talked to each other for two months.",
+    "talked to each other for two months.",
+    "They have not talked to each other for two months."
+   ],
+   "explanation": "Cấu trúc 'S + last + V2/ed + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+   "hint": "Chuyển câu khẳng định có 'last' sang câu phủ định ở thì hiện tại hoàn thành và đổi 'ago' sang giới từ chỉ khoảng thời gian.",
+   "translation": "Dịch: Họ đã không nói chuyện với nhau được hai tháng rồi."
+  },
+  {
+   "id": "bt1_10",
+   "number": 10,
+   "firstSentence": "She hasn't had a swim for five years.",
+   "keyword": "",
+   "secondSentenceTemplate": "She last ______",
+   "answer": "She last had a swim five years ago.",
+   "acceptedAnswers": [
+    "She last had a swim five years ago.",
+    "had a swim five years ago."
+   ],
+   "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' viết lại thành 'S + last + V2/ed + khoảng thời gian + ago'.",
+   "hint": "Bỏ phủ định, đưa động từ về quá khứ đơn đi kèm 'last' và đổi cụm 'for...' sang cụm có 'ago'.",
+   "translation": "Dịch: Lần cuối cùng cô ấy đi bơi là cách đây năm năm."
+  },
+  {
+   "id": "bt1_11",
+   "number": 11,
+   "firstSentence": "I haven't met Linda for 2 weeks.",
+   "keyword": "",
+   "secondSentenceTemplate": "I last ______",
+   "answer": "I last met Linda 2 weeks ago.",
+   "acceptedAnswers": [
+    "I last met Linda 2 weeks ago.",
+    "met Linda 2 weeks ago.",
+    "I last met Linda two weeks ago.",
+    "met Linda two weeks ago."
+   ],
+   "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' chuyển thành 'S + last + V2/ed + khoảng thời gian + ago'.",
+   "hint": "Đưa động từ chính về quá khứ đơn sau 'last' và thay thế giới từ 'for' bằng trạng từ quá khứ ở cuối câu.",
+   "translation": "Dịch: Lần cuối cùng tôi gặp Linda là cách đây hai tuần."
+  },
+  {
+   "id": "bt1_12",
+   "number": 12,
+   "firstSentence": "The last time she kissed me was 5 months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She hasn't ______",
+   "answer": "She hasn't kissed me for 5 months.",
+   "acceptedAnswers": [
+    "She hasn't kissed me for 5 months.",
+    "kissed me for 5 months.",
+    "She has not kissed me for 5 months.",
+    "She hasn't kissed me for five months.",
+    "kissed me for five months.",
+    "She has not kissed me for five months."
+   ],
+   "explanation": "Cấu trúc 'The last time + S + V2/ed + was + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+   "hint": "Đổi cấu trúc danh từ 'The last time...' về câu phủ định ở thì hiện tại hoàn thành với giới từ chỉ khoảng thời gian.",
+   "translation": "Dịch: Cô ấy đã không hôn tôi được năm tháng rồi."
+  },
+  {
+   "id": "bt1_13",
+   "number": 13,
+   "firstSentence": "The last time she saw her elder sister was in 1999.",
+   "keyword": "",
+   "secondSentenceTemplate": "She hasn't ______",
+   "answer": "She hasn't seen her elder sister since 1999.",
+   "acceptedAnswers": [
+    "She hasn't seen her elder sister since 1999.",
+    "seen her elder sister since 1999.",
+    "She has not seen her elder sister since 1999."
+   ],
+   "explanation": "Cấu trúc 'The last time + S + V2/ed + was + in + năm' chuyển thành 'S + haven't/hasn't + V3/ed + since + năm'.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định và chú ý giữ lại giới từ phù hợp cho năm.",
+   "translation": "Dịch: Cô ấy đã không gặp chị gái mình kể từ năm 1999."
+  },
+  {
+   "id": "bt1_14",
+   "number": 14,
+   "firstSentence": "He hasn't written to me since April.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last time ______",
+   "answer": "The last time he wrote to me was in April.",
+   "acceptedAnswers": [
+    "The last time he wrote to me was in April.",
+    "he wrote to me was in April.",
+    "The last time he wrote to me was April.",
+    "he wrote to me was April."
+   ],
+   "explanation": "💡 *The last time + S + V (quá khứ đơn) + was + thời điểm*: …was **in** April.\nCấu trúc 'S + haven't/hasn't + V3/ed + since + mốc thời gian' viết lại thành 'The last time + S + V2/ed + was + in/on/at + mốc thời gian'.",
+   "hint": "Chuyển câu hiện tại hoàn thành phủ định sang cấu trúc 'The last time' với động từ chia ở quá khứ đơn và chú ý giới từ đi kèm tháng.",
+   "translation": "Dịch: Lần cuối cùng anh ấy viết thư cho tôi là vào tháng Tư."
+  },
+  {
+   "id": "bt1_15",
+   "number": 15,
+   "firstSentence": "I haven't seen him for 8 days.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last time ______",
+   "answer": "The last time I saw him was 8 days ago.",
+   "acceptedAnswers": [
+    "The last time I saw him was 8 days ago.",
+    "I saw him was 8 days ago.",
+    "The last time I saw him was eight days ago.",
+    "I saw him was eight days ago."
+   ],
+   "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' chuyển thành 'The last time + S + V2/ed + was + khoảng thời gian + ago'.",
+   "hint": "Đưa động từ chính về thì quá khứ đơn trong mệnh đề sau 'The last time', nối với động từ 'to be' ở quá khứ và đổi 'for...' sang '...ago'.",
+   "translation": "Dịch: Lần cuối cùng tôi nhìn thấy anh ấy là cách đây tám ngày."
+  },
+  {
+   "id": "bt1_16",
+   "number": 16,
+   "firstSentence": "It is a long time since we last met.",
+   "keyword": "",
+   "secondSentenceTemplate": "We haven't ______",
+   "answer": "We haven't met for a long time.",
+   "acceptedAnswers": [
+    "We haven't met for a long time.",
+    "met for a long time.",
+    "We have not met for a long time."
+   ],
+   "explanation": "Cấu trúc 'It is + khoảng thời gian + since + S + (last) + V2/ed' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+   "hint": "Rút gọn cấu trúc chỉ khoảng thời gian kể từ lần cuối gặp về câu phủ định ở thì hiện tại hoàn thành.",
+   "translation": "Dịch: Chúng tôi đã không gặp nhau một thời gian dài rồi."
+  },
+  {
+   "id": "bt1_17",
+   "number": 17,
+   "firstSentence": "It is 5 years since I last visited my grandparents.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't visited my grandparents for 5 years.",
+   "acceptedAnswers": [
+    "I haven't visited my grandparents for 5 years.",
+    "visited my grandparents for 5 years.",
+    "I have not visited my grandparents for 5 years.",
+    "I haven't visited my grandparents for five years.",
+    "visited my grandparents for five years.",
+    "I have not visited my grandparents for five years."
+   ],
+   "explanation": "Cấu trúc 'It is + khoảng thời gian + since + S + last + V2/ed' viết lại thành 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+   "hint": "Chuyển động từ chính về hiện tại hoàn thành phủ định và dùng giới từ 'for' trước khoảng thời gian.",
+   "translation": "Dịch: Tôi đã không về thăm ông bà được năm năm rồi."
+  },
+  {
+   "id": "bt1_18",
+   "number": 18,
+   "firstSentence": "I haven't taken a bath since Monday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last time ______",
+   "answer": "The last time I took a bath was on Monday.",
+   "acceptedAnswers": [
+    "The last time I took a bath was on Monday.",
+    "I took a bath was on Monday.",
+    "The last time I took a bath was Monday.",
+    "I took a bath was Monday."
+   ],
+   "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed + since + thứ trong tuần' chuyển thành 'The last time + S + V2/ed + was + on + thứ trong tuần'.",
+   "hint": "Áp dụng công thức 'The last time' kết hợp động từ quá khứ đơn và nhớ giới từ đúng đi kèm thứ trong tuần.",
+   "translation": "Dịch: Lần cuối cùng tôi tắm là vào thứ Hai."
+  },
+  {
+   "id": "bt1_19",
+   "number": 19,
+   "firstSentence": "When did you have it?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long ______",
+   "answer": "How long have you had it?",
+   "acceptedAnswers": [
+    "How long have you had it?",
+    "have you had it?"
+   ],
+   "explanation": "Câu hỏi 'When + did + S + V(nguyên thể)?' tương đương với 'How long + have/has + S + V3/ed?'.",
+   "hint": "Đổi câu hỏi thời điểm trong quá khứ đơn sang câu hỏi khoảng thời gian ở thì hiện tại hoàn thành.",
+   "translation": "Dịch: Bạn đã có nó bao lâu rồi?"
+  },
+  {
+   "id": "bt1_20",
+   "number": 20,
+   "firstSentence": "How long have you had that bag?",
+   "keyword": "",
+   "secondSentenceTemplate": "When ______",
+   "answer": "When did you buy that bag?",
+   "acceptedAnswers": [
+    "When did you buy that bag?",
+    "did you buy that bag?",
+    "When did you get that bag?",
+    "did you get that bag?",
+    "When did you have that bag?",
+    "did you have that bag?"
+   ],
+   "explanation": "Câu hỏi 'How long + have/has + S + V3/ed?' viết lại thành 'When + did + S + V(nguyên thể)?' để hỏi về mốc thời gian bắt đầu hành động.",
+   "hint": "Chuyển câu hỏi khoảng thời gian ở hiện tại hoàn thành sang câu hỏi thời điểm ở thì quá khứ đơn.",
+   "translation": "Dịch: Bạn đã mua chiếc túi đó từ khi nào?"
+  }
+ ]
+}

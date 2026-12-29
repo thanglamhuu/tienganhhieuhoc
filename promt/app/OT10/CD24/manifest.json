@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 24: Giới từ (Prepositions)",
+ "description": "Giới từ chỉ thời gian, nơi chốn, chuyển động; giới từ đi sau danh từ, tính từ và động từ",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Điền các giới từ thích hợp vào chỗ trống"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  }
+ ]
+}

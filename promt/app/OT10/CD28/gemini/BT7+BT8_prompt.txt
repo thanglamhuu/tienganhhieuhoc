@@ -1,0 +1,34 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 7. Đọc đoạn văn và chọn đáp án đúng"; "BT 8. Đọc đoạn văn và chọn đáp án đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 7. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+Homelessness is a problem in many big cities in the world. It occurs when a part of the population does not have any fixed place to call home. Hundreds of millions of people in the world spend at least some time of the year homeless. **This** is an issue that the authorities are trying to deal with. However, there are more things that each person can do to help those people. One of the things that you can do to help the homeless is to volunteer your time. If you have a lot of free time, you might go on an extended trip to help set up homes or improve an impoverished area. Even with just a few hours a week, it is possible to make an impact in your own city. You can also **sign up** to help at a local soup kitchen: most cities have a mission of some kind providing food to the homeless and offering temporary shelter.
+Câu hỏi:
+BT7.1. Homelessness occurs when a part of the population doesn't have any ___ to call home.  A. great place  B. convenient place  C. fixed place  D. good place  → đáp án: C
+BT7.2. What does the word "This" refer to?  A. some time  B. homelessness  C. authority  D. each person  → đáp án: B
+BT7.3. If you have a lot of free time, you might ___ to help the homeless.  A. go on an extended trip  B. go on a holiday  C. donate money  D. donate clothes  → đáp án: A
+BT7.4. The phrase "sign up" can best be replaced by ___.  A. list  B. dedicate  C. promise  D. register  → đáp án: D
+BT7.5. Most cities have a mission of offering ___.  A. jobs  B. temporary shelter  C. allowance  D. education  → đáp án: B
+--- BT 8. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+I was born in Newcastle, a city in the North East of England. Newcastle is on the bank of the River Tyne. It is quite big, with a population of about 200,000 people. There is a cathedral and a university. There are five bridges over the River Tyne, which link Newcastle to the next town, Gateshead, where there is one of the biggest shopping centers in the world.
+
+A few years ago, the main industries were shipping and coal mining, but now the chemical and soap industries are more important.
+
+I left Newcastle ten years ago but I often return. I miss the people, who are very friendly, and I miss the beautiful countryside near the city, where there are so many hills and streams.
+
+People who are born near the River Tyne have a special name. They are called "Geordies". I am very pleased to be called a "Geordie".
+Câu hỏi:
+BT8.1. Where is Newcastle?  A. in the North East of England  B. in Scotland  C. in the South of England  D. in America  → đáp án: A
+BT8.2. How many people are there in Newcastle?  A. 200,000  B. over 200,000  C. about 200,000  D. nearly 200,000  → đáp án: C
+BT8.3. What were the main industries in Newcastle a few years ago?  A. chemical  B. chemical and soap  C. shipping  D. shipping and coal mining  → đáp án: D
+BT8.4. What are the people in Newcastle like?  A. beautiful  B. wonderful  C. friendly  D. nice  → đáp án: C
+BT8.5. What are the people who are born near the River Tyne called?  A. Geordy  B. friendly  C. Newcastlers  D. Geordies  → đáp án: D

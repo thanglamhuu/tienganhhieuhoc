@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 19: Câu hỏi đuôi (Tag Questions)", bài tập "BT 2. Chọn đáp án đúng nhất". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. We should call Rita, ___?  A. should we  B. shouldn't we  C. shall we  D. should not we  → đáp án: B
+2. Monkeys can't sing, ___?  A. can they  B. can it  C. can't they  D. can't it  → đáp án: A
+3. These books aren't yours, ___?  A. are these  B. aren't these  C. are they  D. aren't they  → đáp án: C
+4. That's Bob's, ___?  A. is that  B. isn't it  C. isn't that  D. is it  → đáp án: B
+5. No one died in the accident, ___?  A. did they  B. didn't they  C. did he  D. didn't he  → đáp án: A
+6. The air-hostess knows the time she has been here, ___?  A. does she  B. isn't it  C. doesn't she  D. did she  → đáp án: C
+7. This is the second time she's been here, ___?  A. isn't this  B. isn't it  C. has she  D. hasn't she  → đáp án: B
+8. They must do as they are told, ___?  A. mustn't they  B. must they  C. are they  D. aren't they  → đáp án: A
+9. He hardly has anything nowadays, ___?  A. hasn't she  B. has he  C. doesn't he  D. does she  → đáp án: B
+10. You've never been in Italy, ___?  A. have you  B. haven't you  C. been you  D. had you  → đáp án: A
+11. Sally turned in her report, ___?  A. didn't she  B. did she  C. hadn't she  D. hasn't she  → đáp án: A
+12. He arrived late, ___?  A. didn't he  B. did he  C. hadn't he  D. had he  → đáp án: A
+13. Andrew isn't sleeping, ___?  A. is he  B. isn't he  C. was he  D. wasn't he  → đáp án: A
+14. You have a ticket to the game, ___?  A. have you  B. don't you  C. haven't you  D. do you  → đáp án: B
+15. Tom knows Alice, ___?  A. doesn't he  B. is he  C. does he  D. isn't he  → đáp án: A
+16. Come into the kitchen, ___?  A. do you  B. will you  C. won't you  D. B and C  → đáp án: B
+17. Everybody likes beauty, ___?  A. doesn't he  B. do they  C. don't they  D. does he  → đáp án: C
+18. Peter never comes to class late, ___?  A. doesn't he  B. doesn't Peter  C. does he  D. does Peter  → đáp án: C
+19. I'm going to see my grandparents in HCM City next week, ___?  A. aren't I  B. am I not  C. are you  D. A and B  → đáp án: A
+20. Your baby is very lovely, ___?  A. is he  B. isn't he  C. is it  D. isn't it  → đáp án: B

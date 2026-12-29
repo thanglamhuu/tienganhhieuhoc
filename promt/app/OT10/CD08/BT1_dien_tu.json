@@ -1,0 +1,331 @@
+{
+ "title": "BT 1. Chia các động từ dưới đây",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc sau **wish**: hiện tại → QKĐ, quá khứ → QKHT, tương lai → would + V.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "I wish he [gap] here now. (be)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "were",
+      "was"
+     ],
+     "explanation": "Trạng từ 'now' chỉ hiện tại nên dùng câu ước trái với hiện tại: S + wish + S + V2/ed (riêng động từ 'to be' dùng 'were' hoặc 'was')."
+    }
+   ],
+   "hint": "Chú ý trạng từ chỉ thời điểm hiện tại để chia động từ 'to be' theo cấu trúc câu ước trái với hiện tại.",
+   "translation": "Dịch: Tôi ước gì bây giờ anh ấy có mặt ở đây."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "She wishes you [gap] better. (feel)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "felt"
+     ],
+     "explanation": "Đây là điều ước trái với sự thật ở hiện tại, dùng thì quá khứ đơn (V2/ed) cho động từ trong mệnh đề sau 'wish'."
+    }
+   ],
+   "hint": "Câu không có mốc thời gian quá khứ hay tương lai, hãy chia theo dạng câu ước thông thường ở hiện tại.",
+   "translation": "Dịch: Cô ấy ước gì bạn cảm thấy khỏe hơn."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "I wish he [gap] his work tonight. (finish)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would finish",
+      "finished"
+     ],
+     "explanation": "📝 Sách cho 'finished'. Với 'tonight' (tương lai), dạng chuẩn là would finish; cả hai đều được chấp nhận. Trạng từ 'tonight' chỉ thời điểm sắp tới trong tương lai nên dùng 'would + V-inf' (hoặc dùng quá khứ đơn nếu xem là điều ước ở hiện tại)."
+    }
+   ],
+   "hint": "Để ý mốc thời gian 'tonight' hướng về tương lai gần để chọn cấu trúc câu ước phù hợp.",
+   "translation": "Dịch: Tôi ước gì tối nay anh ấy sẽ hoàn thành công việc của mình."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "We wish you [gap] tomorrow. (come)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would come",
+      "could come"
+     ],
+     "explanation": "Trạng từ 'tomorrow' chỉ tương lai nên dùng cấu trúc câu ước ở tương lai: S + wish + S + would + V-inf."
+    }
+   ],
+   "hint": "Quan sát trạng từ chỉ thời gian ở tương lai để dùng đúng trợ động từ khuyết thiếu trong câu ước.",
+   "translation": "Dịch: Chúng tôi ước gì ngày mai bạn sẽ đến."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "She wishes she [gap] the window last night. (open)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had opened"
+     ],
+     "explanation": "Trạng từ 'last night' chỉ quá khứ nên dùng câu ước trái với quá khứ: S + wish + S + had + V3/ed."
+    }
+   ],
+   "hint": "Xác định mốc thời gian đã xảy ra trong quá khứ để lùi thì chính xác cho mệnh đề ước.",
+   "translation": "Dịch: Cô ấy ước gì tối qua cô ấy đã mở cửa sổ."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "We wish they [gap] with us last weekend. (come)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had come",
+      "could have come"
+     ],
+     "explanation": "Cụm từ 'last weekend' chỉ quá khứ nên động từ sau 'wish' phải chia ở thì quá khứ hoàn thành (had + V3/ed)."
+    }
+   ],
+   "hint": "Dựa vào cụm từ chỉ thời gian ở cuối câu để xác định đây là câu ước cho quá khứ.",
+   "translation": "Dịch: Chúng tôi ước gì cuối tuần trước họ đã đi cùng chúng tôi."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "They wish he [gap] with them the next day. (come)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would come",
+      "could come"
+     ],
+     "explanation": "Cụm từ 'the next day' chỉ tương lai nên dùng cấu trúc câu ước ở tương lai: S + wish + S + would + V-inf."
+    }
+   ],
+   "hint": "Cụm từ chỉ thời gian hướng về ngày hôm sau cho thấy đây là mong muốn về một việc chưa xảy ra.",
+   "translation": "Dịch: Họ ước gì ngày hôm sau anh ấy sẽ đi cùng họ."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "They wish we [gap] them some food yesterday. (give)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had given",
+      "could have given"
+     ],
+     "explanation": "Trạng từ 'yesterday' chỉ quá khứ nên dùng câu ước loại 3 (trái với quá khứ): S + wish + S + had + V3/ed."
+    }
+   ],
+   "hint": "Nhận diện trạng từ chỉ thời gian đã qua để dùng thì quá khứ hoàn thành.",
+   "translation": "Dịch: Họ ước gì hôm qua chúng tôi đã cho họ ít thức ăn."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "I wish I [gap] the answers. (not lose)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hadn't lost",
+      "had not lost",
+      "didn't lose",
+      "did not lose"
+     ],
+     "explanation": "📝 Sách cho 'didn't lose'. Nếu nói việc đã xảy ra (đã mất đáp án) thì dùng hadn't lost; cả hai đều được chấp nhận. Thường hành động làm mất đáp án đã xảy ra rồi nên dùng quá khứ hoàn thành phủ định ('hadn't lost'); nếu coi là trạng thái hiện tại có thể dùng 'didn't lose'."
+    }
+   ],
+   "hint": "Chú ý thể phủ định của động từ và cân nhắc xem việc làm mất đã xảy ra trong quá khứ hay chỉ là thực tế hiện tại.",
+   "translation": "Dịch: Tôi ước gì mình đã không làm mất đáp án."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "You wish you [gap] what to do last year. (know)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had known"
+     ],
+     "explanation": "Cụm từ 'last year' chỉ quá khứ nên dùng cấu trúc câu ước quá khứ: S + wish + S + had + V3/ed."
+    }
+   ],
+   "hint": "Mốc thời gian ở cuối câu là dấu hiệu rõ ràng để dùng câu ước trái với quá khứ.",
+   "translation": "Dịch: Bạn ước gì năm ngoái bạn đã biết phải làm gì."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "I wish that he [gap] us next year. (visit)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would visit",
+      "could visit"
+     ],
+     "explanation": "Cụm từ 'next year' chỉ tương lai nên dùng câu ước ở tương lai: S + wish + S + would + V-inf."
+    }
+   ],
+   "hint": "Nhìn cụm từ chỉ thời gian tương lai ở cuối câu để chọn trợ động từ thích hợp.",
+   "translation": "Dịch: Tôi ước rằng năm sau anh ấy sẽ đến thăm chúng tôi."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "I wish I [gap] the subject more interesting. (find)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "found",
+      "could find"
+     ],
+     "explanation": "Không có dấu hiệu quá khứ hay tương lai, câu diễn tả điều ước trái với hiện tại nên dùng thì quá khứ đơn (V2/ed)."
+    }
+   ],
+   "hint": "Câu diễn tả một mong muốn trái với cảm nhận thực tế ở hiện tại, hãy lùi động từ về một thì.",
+   "translation": "Dịch: Tôi ước gì mình thấy môn học này thú vị hơn."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "They wish he [gap] them next week. (telephone)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would telephone",
+      "could telephone"
+     ],
+     "explanation": "Cụm từ 'next week' chỉ tương lai nên dùng cấu trúc câu ước tương lai: S + wish + S + would + V-inf."
+    }
+   ],
+   "hint": "Để ý mốc thời gian 'next week' để áp dụng đúng công thức câu ước ở tương lai.",
+   "translation": "Dịch: Họ ước gì tuần sau anh ấy sẽ gọi điện cho họ."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "He wishes you [gap] him in the future. (help)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would help",
+      "could help"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'would have'. Động từ trong ngoặc là help, ước cho tương lai → would help. Cụm từ 'in the future' chỉ tương lai nên dùng cấu trúc: S + wish + S + would + V-inf."
+    }
+   ],
+   "hint": "Cụm từ chỉ thời gian ở cuối câu khẳng định rõ đây là điều ước hướng về tương lai.",
+   "translation": "Dịch: Anh ấy ước gì trong tương lai bạn sẽ giúp đỡ anh ấy."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "She wishes the mail [gap] soon. (come)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would come"
+     ],
+     "explanation": "Trạng từ 'soon' chỉ sự việc sắp xảy ra trong tương lai nên dùng 'would + V-inf' sau 'wish'."
+    }
+   ],
+   "hint": "Trạng từ 'soon' mang nghĩa sắp tới, hãy chia theo dạng câu ước ở tương lai.",
+   "translation": "Dịch: Cô ấy ước gì thư sẽ sớm đến."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "We wish they [gap] or we will miss the bus. (hurry)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would hurry",
+      "hurried"
+     ],
+     "explanation": "Mệnh đề 'or we will miss the bus' chỉ kết quả ở tương lai nên mong muốn ai đó nhanh lên dùng 'would hurry' (dạng quá khứ đơn 'hurried' ít tự nhiên hơn nhưng vẫn đúng ngữ pháp)."
+    }
+   ],
+   "hint": "Đọc vế sau 'or we will miss the bus' để thấy sự cấp bách hướng tới tương lai gần.",
+   "translation": "Dịch: Chúng tôi ước gì họ nhanh lên nếu không chúng tôi sẽ lỡ xe buýt."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "He wishes he [gap] us the book. (show)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "showed",
+      "would show",
+      "could show",
+      "had shown"
+     ],
+     "explanation": "Không có mốc thời gian cụ thể nên có thể dùng quá khứ đơn 'showed' (ước trái hiện tại) hoặc 'would show' (ước về hành động), tuy nhiên với cùng chủ ngữ 'he' thì 'showed' chuẩn hơn."
+    }
+   ],
+   "hint": "Câu không có trạng từ thời gian, có thể hiểu là điều ước ở hiện tại hoặc mong muốn hành động sắp tới.",
+   "translation": "Dịch: Anh ấy ước gì anh ấy cho chúng tôi xem cuốn sách đó."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "They wish they [gap] the appointment. (not forget)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't forget",
+      "did not forget",
+      "hadn't forgotten",
+      "had not forgotten"
+     ],
+     "explanation": "Tùy ngữ cảnh: dùng quá khứ hoàn thành phủ định ('hadn't forgotten') nếu tiếc nuối việc đã quên trong quá khứ, hoặc quá khứ đơn phủ định ('didn't forget') nếu ước ở hiện tại."
+    }
+   ],
+   "hint": "Xác định thể phủ định và cân nhắc xem việc quên cuộc hẹn là điều đã xảy ra trong quá khứ hay tình trạng hiện tại.",
+   "translation": "Dịch: Họ ước gì họ đã không quên cuộc hẹn."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "We wish it [gap] yesterday. (not snow)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hadn't snowed",
+      "had not snowed"
+     ],
+     "explanation": "Trạng từ 'yesterday' chỉ quá khứ nên dùng câu ước trái với quá khứ ở thể phủ định: had not (hadn't) + V3/ed."
+    }
+   ],
+   "hint": "Chú ý trạng từ chỉ thời gian quá khứ và dạng phủ định của động từ trong ngoặc.",
+   "translation": "Dịch: Chúng tôi ước gì hôm qua trời đã không có tuyết rơi."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "I wish he [gap] here tomorrow. (not leave)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wouldn't leave",
+      "would not leave"
+     ],
+     "explanation": "Trạng từ 'tomorrow' chỉ tương lai nên dùng câu ước ở tương lai thể phủ định: would not (wouldn't) + V-inf."
+    }
+   ],
+   "hint": "Dựa vào trạng từ chỉ tương lai và dạng phủ định trong ngoặc để chia động từ chính xác.",
+   "translation": "Dịch: Tôi ước gì ngày mai anh ấy sẽ không rời khỏi đây."
+  }
+ ]
+}

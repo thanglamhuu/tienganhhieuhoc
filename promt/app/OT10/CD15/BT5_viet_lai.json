@@ -1,0 +1,238 @@
+{
+ "title": "BT 5. Viết lại câu mệnh đề quan hệ rút gọn",
+ "type": "key_word_transformation",
+ "instruction": "Rút gọn: chủ động → **V-ing**; bị động → **V3/ed**; sau *the first / last / only*, so sánh nhất → **to V**.",
+ "questions": [
+  {
+   "id": "bt5_1",
+   "number": 1,
+   "firstSentence": "The man who is standing there is a clown.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man standing there is a clown.",
+   "acceptedAnswers": [
+    "The man standing there is a clown.",
+    "standing there is a clown."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ chủ động (thì hiện tại tiếp diễn) bằng cách bỏ 'who is' và giữ lại hiện tại phân từ 'standing'.",
+   "hint": "Mệnh đề quan hệ ở thể chủ động, hãy lược bỏ đại từ quan hệ và trợ động từ.",
+   "translation": "Dịch: Người đàn ông đang đứng ở đằng kia là một chú hề."
+  },
+  {
+   "id": "bt5_2",
+   "number": 2,
+   "firstSentence": "The envelope which lies on the table has no stamp on it.",
+   "keyword": "",
+   "secondSentenceTemplate": "The envelope ______",
+   "answer": "The envelope lying on the table has no stamp on it.",
+   "acceptedAnswers": [
+    "The envelope lying on the table has no stamp on it.",
+    "lying on the table has no stamp on it."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ chủ động bằng cách bỏ 'which' và chuyển động từ 'lies' thành V-ing ('lying').",
+   "hint": "Mệnh đề quan hệ ở thể chủ động, hãy chuyển động từ chính về dạng V-ing.",
+   "translation": "Dịch: Chiếc phong bì nằm trên bàn không có tem dán trên đó."
+  },
+  {
+   "id": "bt5_3",
+   "number": 3,
+   "firstSentence": "My grandmother, who is old and sick, never goes out of the house.",
+   "keyword": "",
+   "secondSentenceTemplate": "My grandmother, ______",
+   "answer": "My grandmother, old and sick, never goes out of the house.",
+   "acceptedAnswers": [
+    "My grandmother, old and sick, never goes out of the house.",
+    "old and sick, never goes out of the house."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ không xác định bằng cách bỏ 'who is' và giữ lại cụm tính từ 'old and sick' giữa hai dấu phẩy.",
+   "hint": "Mệnh đề quan hệ có dạng 'who is + tính từ', có thể lược bỏ đại từ quan hệ và động từ to be.",
+   "translation": "Dịch: Bà của tôi, già yếu và hay ốm, không bao giờ ra khỏi nhà."
+  },
+  {
+   "id": "bt5_4",
+   "number": 4,
+   "firstSentence": "The students don't know how to do the exercise which was given by the teacher yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The students ______",
+   "answer": "The students don't know how to do the exercise given by the teacher yesterday.",
+   "acceptedAnswers": [
+    "The students don't know how to do the exercise given by the teacher yesterday.",
+    "don't know how to do the exercise given by the teacher yesterday.",
+    "The students do not know how to do the exercise given by the teacher yesterday.",
+    "do not know how to do the exercise given by the teacher yesterday."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ bị động bằng cách bỏ 'which was' và giữ lại quá khứ phân từ (V3/ed) 'given'.",
+   "hint": "Mệnh đề quan hệ ở thể bị động, hãy lược bỏ đại từ quan hệ và động từ to be.",
+   "translation": "Dịch: Học sinh không biết cách làm bài tập được giáo viên giao hôm qua."
+  },
+  {
+   "id": "bt5_5",
+   "number": 5,
+   "firstSentence": "The diagrams which were made by young Faraday were sent to Sir Humphry Davy at the end of 1812.",
+   "keyword": "",
+   "secondSentenceTemplate": "The diagrams ______",
+   "answer": "The diagrams made by young Faraday were sent to Sir Humphry Davy at the end of 1812.",
+   "acceptedAnswers": [
+    "The diagrams made by young Faraday were sent to Sir Humphry Davy at the end of 1812.",
+    "made by young Faraday were sent to Sir Humphry Davy at the end of 1812."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ bị động bằng cách bỏ 'which were' và giữ lại quá khứ phân từ 'made'.",
+   "hint": "Xác định xem mệnh đề quan hệ ở thể chủ động hay bị động để chọn dạng rút gọn thích hợp.",
+   "translation": "Dịch: Những biểu đồ do chàng Faraday trẻ tuổi vẽ đã được gửi cho ngài Humphry Davy vào cuối năm 1812."
+  },
+  {
+   "id": "bt5_6",
+   "number": 6,
+   "firstSentence": "You are the last person who saw her alive.",
+   "keyword": "",
+   "secondSentenceTemplate": "You are ______",
+   "answer": "You are the last person to see her alive.",
+   "acceptedAnswers": [
+    "You are the last person to see her alive.",
+    "the last person to see her alive."
+   ],
+   "explanation": "Sau số thứ tự/từ chỉ thứ tự ('the last'), rút gọn mệnh đề quan hệ chủ động bằng cấu trúc 'to + V nguyên mẫu' ('to see').",
+   "hint": "Chú ý cụm từ chỉ thứ tự 'the last' đứng trước danh từ, mệnh đề quan hệ chủ động sẽ rút gọn bằng dạng nguyên mẫu có 'to'.",
+   "translation": "Dịch: Bạn là người cuối cùng nhìn thấy cô ấy còn sống."
+  },
+  {
+   "id": "bt5_7",
+   "number": 7,
+   "firstSentence": "The pilot was the only one who survived the air crash.",
+   "keyword": "",
+   "secondSentenceTemplate": "The pilot ______",
+   "answer": "The pilot was the only one to survive the air crash.",
+   "acceptedAnswers": [
+    "The pilot was the only one to survive the air crash.",
+    "was the only one to survive the air crash."
+   ],
+   "explanation": "Sau cụm 'the only one', rút gọn mệnh đề quan hệ chủ động bằng cấu trúc 'to + V nguyên mẫu' ('to survive').",
+   "hint": "Chú ý từ 'the only' đứng trước danh từ để áp dụng quy tắc rút gọn bằng to-infinitive.",
+   "translation": "Dịch: Viên phi công là người duy nhất sống sót sau vụ rơi máy bay."
+  },
+  {
+   "id": "bt5_8",
+   "number": 8,
+   "firstSentence": "All students who don't hand in their papers will fail the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "All students ______",
+   "answer": "All students not handing in their papers will fail the exam.",
+   "acceptedAnswers": [
+    "All students not handing in their papers will fail the exam.",
+    "not handing in their papers will fail the exam."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ chủ động ở dạng phủ định bằng cách bỏ 'who don't', thêm 'not' trước V-ing ('not handing in').",
+   "hint": "Mệnh đề quan hệ ở thể chủ động phủ định, hãy đặt 'not' ngay trước dạng V-ing của động từ chính.",
+   "translation": "Dịch: Tất cả học sinh không nộp bài sẽ trượt kỳ thi."
+  },
+  {
+   "id": "bt5_9",
+   "number": 9,
+   "firstSentence": "I saw many houses that were destroyed by the storm.",
+   "keyword": "",
+   "secondSentenceTemplate": "I saw ______",
+   "answer": "I saw many houses destroyed by the storm.",
+   "acceptedAnswers": [
+    "I saw many houses destroyed by the storm.",
+    "many houses destroyed by the storm."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ bị động bằng cách bỏ 'that were' và giữ lại quá khứ phân từ 'destroyed'.",
+   "hint": "Mệnh đề quan hệ ở thể bị động, hãy bỏ đại từ quan hệ và động từ to be.",
+   "translation": "Dịch: Tôi đã nhìn thấy nhiều ngôi nhà bị phá hủy bởi cơn bão."
+  },
+  {
+   "id": "bt5_10",
+   "number": 10,
+   "firstSentence": "He was the second man who was killed in this way.",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was the second man to be killed in this way.",
+   "acceptedAnswers": [
+    "He was the second man to be killed in this way.",
+    "the second man to be killed in this way."
+   ],
+   "explanation": "Sau số thứ tự 'the second', rút gọn mệnh đề quan hệ bị động bằng cấu trúc 'to be + V3/ed' ('to be killed').",
+   "hint": "Chú ý số thứ tự 'the second' và thể bị động của mệnh đề quan hệ.",
+   "translation": "Dịch: Ông ta là người thứ hai bị sát hại theo cách này."
+  },
+  {
+   "id": "bt5_11",
+   "number": 11,
+   "firstSentence": "Neil Armstrong was the first man who walked on the moon.",
+   "keyword": "",
+   "secondSentenceTemplate": "Neil Armstrong ______",
+   "answer": "Neil Armstrong was the first man to walk on the moon.",
+   "acceptedAnswers": [
+    "Neil Armstrong was the first man to walk on the moon.",
+    "was the first man to walk on the moon."
+   ],
+   "explanation": "Sau số thứ tự 'the first', rút gọn mệnh đề quan hệ chủ động bằng 'to + V nguyên mẫu' ('to walk').",
+   "hint": "Chú ý số thứ tự 'the first' đứng trước danh từ và thể chủ động của động từ.",
+   "translation": "Dịch: Neil Armstrong là người đầu tiên đặt chân lên mặt trăng."
+  },
+  {
+   "id": "bt5_12",
+   "number": 12,
+   "firstSentence": "The system which is used here is very successful.",
+   "keyword": "",
+   "secondSentenceTemplate": "The system ______",
+   "answer": "The system used here is very successful.",
+   "acceptedAnswers": [
+    "The system used here is very successful.",
+    "used here is very successful."
+   ],
+   "explanation": "Rút gọn mệnh đề quan hệ bị động bằng cách bỏ 'which is' và giữ lại quá khứ phân từ 'used'.",
+   "hint": "Xác định thể bị động của mệnh đề quan hệ để giữ lại dạng phân từ thích hợp.",
+   "translation": "Dịch: Hệ thống được sử dụng ở đây rất thành công."
+  },
+  {
+   "id": "bt5_13",
+   "number": 13,
+   "firstSentence": "John, who teaches my son, is my neighbor.",
+   "keyword": "",
+   "secondSentenceTemplate": "John, ______",
+   "answer": "John, teaching my son, is my neighbor.",
+   "acceptedAnswers": [
+    "John, teaching my son, is my neighbor.",
+    "teaching my son, is my neighbor."
+   ],
+   "explanation": "📝 Đáp án sách 'John, teaching my son,…'. Câu tự nhiên hơn vẫn là giữ nguyên mệnh đề; ở đây làm theo quy tắc rút gọn chủ động.\nRút gọn mệnh đề quan hệ chủ động không xác định bằng cách bỏ 'who' và chuyển 'teaches' thành V-ing ('teaching'), giữ nguyên dấu phẩy.",
+   "hint": "Mệnh đề quan hệ không xác định ở thể chủ động, hãy chuyển động từ chính về V-ing và giữ nguyên dấu phẩy.",
+   "translation": "Dịch: John, người dạy con trai tôi, là hàng xóm của tôi."
+  },
+  {
+   "id": "bt5_14",
+   "number": 14,
+   "firstSentence": "He simply loves parties. He is always the first who comes and the last who goes.",
+   "keyword": "",
+   "secondSentenceTemplate": "He simply ______",
+   "answer": "He simply loves parties. He is always the first to come and the last to go.",
+   "acceptedAnswers": [
+    "He simply loves parties. He is always the first to come and the last to go.",
+    "loves parties. He is always the first to come and the last to go."
+   ],
+   "explanation": "Sau 'the first' và 'the last', rút gọn hai mệnh đề quan hệ chủ động bằng cấu trúc 'to + V nguyên mẫu' ('to come' và 'to go').",
+   "hint": "Chú ý hai cụm 'the first' và 'the last' đều đi với mệnh đề quan hệ chủ động.",
+   "translation": "Dịch: Anh ấy thực sự thích tiệc tùng. Anh ấy luôn là người đến đầu tiên và về cuối cùng."
+  },
+  {
+   "id": "bt5_15",
+   "number": 15,
+   "firstSentence": "The Queen Elizabeth is the largest ship which has been built on the Clyde.",
+   "keyword": "",
+   "secondSentenceTemplate": "The Queen Elizabeth ______",
+   "answer": "The Queen Elizabeth is the largest ship to have been built on the Clyde.",
+   "acceptedAnswers": [
+    "The Queen Elizabeth is the largest ship to have been built on the Clyde.",
+    "is the largest ship to have been built on the Clyde.",
+    "The Queen Elizabeth is the largest ship ever built on the Clyde.",
+    "is the largest ship ever built on the Clyde.",
+    "The Queen Elizabeth is the largest ship built on the Clyde.",
+    "is the largest ship built on the Clyde."
+   ],
+   "explanation": "Sau so sánh nhất ('the largest'), rút gọn mệnh đề quan hệ bị động xảy ra trước hiện tại bằng 'to have been + V3/ed' ('to have been built'); có thể rút gọn đơn giản thành V3/ed ('built').",
+   "hint": "Chú ý dạng so sánh nhất 'the largest' kết hợp với thể bị động ở thì hiện tại hoàn thành.",
+   "translation": "Dịch: Tàu Queen Elizabeth là con tàu lớn nhất được đóng trên sông Clyde."
+  }
+ ]
+}

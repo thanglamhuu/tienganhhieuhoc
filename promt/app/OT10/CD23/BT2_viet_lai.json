@@ -1,0 +1,245 @@
+{
+ "title": "BT 2. Viết lại câu với từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng **both…and, not only…but also, neither…nor, either…or**. Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+ "questions": [
+  {
+   "id": "bt2_1",
+   "number": 1,
+   "firstSentence": "Jim is on holiday and so is Carol. (BOTH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Both ______",
+   "answer": "Both Jim and Carol are on holiday.",
+   "acceptedAnswers": [
+    "Both Jim and Carol are on holiday.",
+    "Jim and Carol are on holiday."
+   ],
+   "explanation": "Dùng cấu trúc 'Both A and B + V (số nhiều)' để nói cả hai người đều có cùng trạng thái.",
+   "hint": "Gộp hai chủ ngữ thành một chủ ngữ số nhiều và nhớ chia động từ to be cho phù hợp.",
+   "translation": "Dịch: Cả Jim và Carol đều đang đi nghỉ mát."
+  },
+  {
+   "id": "bt2_2",
+   "number": 2,
+   "firstSentence": "I like Tom and I also like Peter. (BOTH)",
+   "keyword": "",
+   "secondSentenceTemplate": "I like both ______",
+   "answer": "I like both Tom and Peter.",
+   "acceptedAnswers": [
+    "I like both Tom and Peter.",
+    "Tom and Peter."
+   ],
+   "explanation": "Dùng cấu trúc 'both A and B' để nối hai tân ngữ cùng chịu tác động của động từ 'like'.",
+   "hint": "Kết hợp hai tân ngữ chỉ người vào sau từ gợi ý và bỏ phần lặp lại ở vế sau.",
+   "translation": "Dịch: Tôi thích cả Tom và Peter."
+  },
+  {
+   "id": "bt2_3",
+   "number": 3,
+   "firstSentence": "His parents as well as his brother are going to Halong Bay next Sunday. (BOTH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Both ______",
+   "answer": "Both his parents and his brother are going to Halong Bay next Sunday.",
+   "acceptedAnswers": [
+    "Both his parents and his brother are going to Halong Bay next Sunday.",
+    "his parents and his brother are going to Halong Bay next Sunday."
+   ],
+   "explanation": "Chuyển từ 'A as well as B' sang 'Both A and B + V (số nhiều)' vì chủ ngữ lúc này luôn là số nhiều.",
+   "hint": "Thay cụm liên từ nối hai chủ ngữ bằng cặp liên từ tương đương và giữ nguyên động từ số nhiều.",
+   "translation": "Dịch: Cả bố mẹ anh ấy và anh trai anh ấy sẽ đi vịnh Hạ Long vào Chủ nhật tới."
+  },
+  {
+   "id": "bt2_4",
+   "number": 4,
+   "firstSentence": "She was really frightened when hearing the noise from the forest and so was I. (BOTH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Both ______",
+   "answer": "Both she and I were really frightened when hearing the noise from the forest.",
+   "acceptedAnswers": [
+    "Both she and I were really frightened when hearing the noise from the forest.",
+    "she and I were really frightened when hearing the noise from the forest."
+   ],
+   "explanation": "Dùng cấu trúc 'Both A and B + V (số nhiều)'. Ở thì quá khứ đơn, động từ to be số nhiều là 'were'.",
+   "hint": "Đưa hai chủ ngữ về đầu câu và chia động từ to be quá khứ ở dạng số nhiều.",
+   "translation": "Dịch: Cả cô ấy và tôi đều thực sự sợ hãi khi nghe thấy tiếng động từ khu rừng."
+  },
+  {
+   "id": "bt2_5",
+   "number": 5,
+   "firstSentence": "It is a very boring film. It is very long too. (NOT ONLY)",
+   "keyword": "",
+   "secondSentenceTemplate": "The film is not only ______",
+   "answer": "The film is not only boring but also long.",
+   "acceptedAnswers": [
+    "The film is not only boring but also long.",
+    "boring but also long.",
+    "The film isn't only boring but also long.",
+    "The film is not only very boring but also very long.",
+    "very boring but also very long.",
+    "The film isn't only very boring but also very long."
+   ],
+   "explanation": "Dùng cấu trúc 'not only + adj 1 + but also + adj 2' để nhấn mạnh cả hai tính chất cùng đúng về một sự vật.",
+   "hint": "Nối hai tính từ chỉ đặc điểm của bộ phim bằng cặp liên từ tương quan mang nghĩa nhấn mạnh.",
+   "translation": "Dịch: Bộ phim không chỉ rất nhàm chán mà còn rất dài."
+  },
+  {
+   "id": "bt2_6",
+   "number": 6,
+   "firstSentence": "Helen lost her passport at the airport. She also lost her wallet there. (NOT ONLY)",
+   "keyword": "",
+   "secondSentenceTemplate": "Helen lost not only ______",
+   "answer": "Helen lost not only her passport but also her wallet at the airport.",
+   "acceptedAnswers": [
+    "Helen lost not only her passport but also her wallet at the airport.",
+    "her passport but also her wallet at the airport."
+   ],
+   "explanation": "Dùng cấu trúc 'not only + N1 + but also + N2' để gộp hai tân ngữ giống nhau của động từ 'lost' và lược bỏ 'there' vì đã có 'at the airport'.",
+   "hint": "Giữ nguyên động từ ở đầu và ghép hai danh từ chỉ đồ vật bị mất vào cặp liên từ tương quan.",
+   "translation": "Dịch: Helen không chỉ làm mất hộ chiếu ở sân bay mà còn làm mất cả ví ở đó."
+  },
+  {
+   "id": "bt2_7",
+   "number": 7,
+   "firstSentence": "It is the cheapest as well as the nicest watch. (NOT ONLY)",
+   "keyword": "",
+   "secondSentenceTemplate": "The watch is not only ______",
+   "answer": "The watch is not only the cheapest but also the nicest.",
+   "acceptedAnswers": [
+    "The watch is not only the cheapest but also the nicest.",
+    "the cheapest but also the nicest.",
+    "The watch isn't only the cheapest but also the nicest."
+   ],
+   "explanation": "Chuyển từ 'A as well as B' sang 'not only A but also B' để nhấn mạnh hai tính từ so sánh nhất.",
+   "hint": "Thay cụm từ nối ở giữa bằng cặp liên từ tương quan mang nghĩa 'không những... mà còn...'.",
+   "translation": "Dịch: Chiếc đồng hồ đó không chỉ rẻ nhất mà còn đẹp nhất."
+  },
+  {
+   "id": "bt2_8",
+   "number": 8,
+   "firstSentence": "George doesn't smoke and he doesn't drink. (NEITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "George neither ______",
+   "answer": "George neither smokes nor drinks.",
+   "acceptedAnswers": [
+    "George neither smokes nor drinks.",
+    "smokes nor drinks."
+   ],
+   "explanation": "Dùng cấu trúc 'neither + V1 + nor + V2' mang nghĩa phủ định kép (không... mà cũng không...). Vì bỏ trợ động từ 'doesn't' nên hai động từ chính phải thêm 's'.",
+   "hint": "Chuyển câu từ thể phủ định sang thể khẳng định và nhớ chia động từ theo chủ ngữ ngôi thứ ba số ít.",
+   "translation": "Dịch: George không hút thuốc cũng không uống rượu."
+  },
+  {
+   "id": "bt2_9",
+   "number": 9,
+   "firstSentence": "Jim hasn't got a car. Carol hasn't got a car, either. (NEITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "Neither ______",
+   "answer": "Neither Jim nor Carol has got a car.",
+   "acceptedAnswers": [
+    "Neither Jim nor Carol has got a car.",
+    "Jim nor Carol has got a car."
+   ],
+   "explanation": "Dùng cấu trúc 'Neither A nor B + V' (động từ chia theo B). Vì 'Carol' là ngôi thứ ba số ít nên chia động từ là 'has got'.",
+   "hint": "Dùng cặp liên từ phủ định để nối hai chủ ngữ và chú ý chia động từ theo chủ ngữ đứng gần nhất.",
+   "translation": "Dịch: Cả Jim và Carol đều không có ô tô."
+  },
+  {
+   "id": "bt2_10",
+   "number": 10,
+   "firstSentence": "I don't like either horror film or action film. (NEITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "I like neither ______",
+   "answer": "I like neither horror film nor action film.",
+   "acceptedAnswers": [
+    "I like neither horror film nor action film.",
+    "horror film nor action film.",
+    "I like neither horror films nor action films.",
+    "horror films nor action films."
+   ],
+   "explanation": "Chuyển từ 'not... either A or B' sang 'neither A nor B' mà không làm thay đổi nghĩa phủ định của câu.",
+   "hint": "Bỏ trợ động từ phủ định phía trước rồi thay cặp liên từ phủ định tương ứng vào sau động từ chính.",
+   "translation": "Dịch: Tôi không thích cả phim kinh dị lẫn phim hành động."
+  },
+  {
+   "id": "bt2_11",
+   "number": 11,
+   "firstSentence": "She didn't write and she didn't phone. (NEITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "She neither ______",
+   "answer": "She neither wrote nor phoned.",
+   "acceptedAnswers": [
+    "She neither wrote nor phoned.",
+    "wrote nor phoned."
+   ],
+   "explanation": "Dùng cấu trúc 'neither + V1 + nor + V2' ở thì quá khứ đơn, do đã bỏ 'didn't' nên 'write' đổi thành 'wrote' và 'phone' đổi thành 'phoned'.",
+   "hint": "Bỏ trợ động từ phủ định ở quá khứ và đưa hai động từ chính về dạng quá khứ đơn.",
+   "translation": "Dịch: Cô ấy đã không viết thư mà cũng không gọi điện."
+  },
+  {
+   "id": "bt2_12",
+   "number": 12,
+   "firstSentence": "On Friday evening, sometimes I go to the cinema, sometimes I stay at home and watch TV. (EITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "On Friday evening, I either ______",
+   "answer": "On Friday evening, I either go to the cinema or stay at home and watch TV.",
+   "acceptedAnswers": [
+    "On Friday evening, I either go to the cinema or stay at home and watch TV.",
+    "go to the cinema or stay at home and watch TV."
+   ],
+   "explanation": "Dùng cấu trúc 'either + V1 + or + V2' để thể hiện một trong hai khả năng xảy ra (hoặc là... hoặc là...).",
+   "hint": "Dùng cặp liên từ diễn tả sự lựa chọn một trong hai hành động lặp lại.",
+   "translation": "Dịch: Vào tối thứ Sáu, tôi hoặc là đi xem phim hoặc là ở nhà xem TV."
+  },
+  {
+   "id": "bt2_13",
+   "number": 13,
+   "firstSentence": "I like neither watching TV nor reading a novel before going to bed. (EITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "I don't like either ______",
+   "answer": "I don't like either watching TV or reading a novel before going to bed.",
+   "acceptedAnswers": [
+    "I don't like either watching TV or reading a novel before going to bed.",
+    "watching TV or reading a novel before going to bed.",
+    "I do not like either watching TV or reading a novel before going to bed."
+   ],
+   "explanation": "Chuyển từ 'neither A nor B' sang 'not... either A or B' để giữ nguyên nghĩa phủ định của câu.",
+   "hint": "Chuyển câu sang thể phủ định và thay cặp liên từ tương quan phù hợp sau trợ động từ.",
+   "translation": "Dịch: Tôi không thích xem TV hay đọc tiểu thuyết trước khi đi ngủ."
+  },
+  {
+   "id": "bt2_14",
+   "number": 14,
+   "firstSentence": "They can't begin working on Monday. They can't begin working on Wednesday. (EITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "They can't begin working either ______",
+   "answer": "They can't begin working either on Monday or on Wednesday.",
+   "acceptedAnswers": [
+    "They can't begin working either on Monday or on Wednesday.",
+    "on Monday or on Wednesday.",
+    "They cannot begin working either on Monday or on Wednesday.",
+    "They can't begin working either on Monday or Wednesday.",
+    "on Monday or Wednesday.",
+    "They cannot begin working either on Monday or Wednesday."
+   ],
+   "explanation": "Dùng cấu trúc 'not... either A or B' để nối hai cụm trạng từ chỉ thời gian có cùng động từ phủ định phía trước.",
+   "hint": "Ghép hai cụm thời gian chỉ thứ trong tuần bằng cặp liên từ đi cùng với câu phủ định.",
+   "translation": "Dịch: Họ không thể bắt đầu làm việc vào thứ Hai hay thứ Tư."
+  },
+  {
+   "id": "bt2_15",
+   "number": 15,
+   "firstSentence": "My sister didn't watch TV last night. She didn't listen to music last night. (EITHER)",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister didn't either ______",
+   "answer": "My sister didn't either watch TV or listen to music last night.",
+   "acceptedAnswers": [
+    "My sister didn't either watch TV or listen to music last night.",
+    "watch TV or listen to music last night.",
+    "My sister did not either watch TV or listen to music last night."
+   ],
+   "explanation": "Dùng cấu trúc 'not... either V1 or V2' để diễn tả hai hành động đều không xảy ra trong quá khứ.",
+   "hint": "Nối hai cụm động từ nguyên mẫu ở sau trợ động từ phủ định bằng cặp liên từ lựa chọn.",
+   "translation": "Dịch: Chị gái tôi tối qua đã không xem TV cũng không nghe nhạc."
+  }
+ ]
+}

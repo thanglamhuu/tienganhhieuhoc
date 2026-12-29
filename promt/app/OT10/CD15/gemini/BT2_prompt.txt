@@ -1,0 +1,33 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 15: Mệnh đề quan hệ (Relative Clauses)", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Mr. Ken, ___ is living next door, is a dentist.  A. that  B. who  C. whom  D. what  → đáp án: B
+2. Her computer ___ was my friend's got broken.  A. which  B. whom  C. who  D. whose  → đáp án: A
+3. The man ___ she wanted to see was her father.  A. which  B. where  C. whom  D. whose  → đáp án: C
+4. Her grandmother, ___ is 70, often takes exercise.  A. what  B. who  C. where  D. which  → đáp án: B
+5. The woman ___ came here two days ago is her professor.  A. who  B. which  C. whom  D. what  → đáp án: A
+6. The really happy people are those ___ enjoy their daily work.  A. what  B. who  C. which  D. where  → đáp án: B
+7. Freedom is something for ___ millions have given their lives.  A. which  B. where  C. whom  D. who  → đáp án: A
+8. My girlfriend loves tokbokki, ___ is Korean food.  A. which  B. where  C. whom  D. who  → đáp án: A
+9. Blair passed the exam last week, ___ is great news.  A. who  B. that  C. which  D. whom  → đáp án: C
+10. The book ___ is in the car is his brother's.  A. who  B. where  C. which  D. whom  → đáp án: C
+11. The man ___ lives behind my house is a doctor.  A. whose  B. who  C. which  D. whom  → đáp án: B
+12. Peter, ___ I played video games with on the weekend, was younger than me.  A. that  B. whose  C. which  D. whom  → đáp án: D
+13. The old building ___ is in front of my house fell down.  A. of which  B. which  C. whose  D. whom  → đáp án: B
+14. We'll come in July ___ the schools are on holiday.  A. that  B. where  C. which  D. when  → đáp án: D
+15. The film about ___ they are talking is fantastic.  A. who  B. which  C. whom  D. that  → đáp án: B
+16. He is the boy ___ is my best friend.  A. that  B. whom  C. who  D. A & C  → đáp án: D
+17. I'll see you near the post office ___ we met the other day.  A. which  B. where  C. when  D. why  → đáp án: B
+18. He is the boy ___ I met at the party.  A. that  B. whom  C. who  D. A & B & C  → đáp án: D
+19. I met a lot of new people at the party ___ names I can't remember.  A. whose  B. which  C. who  D. whom  → đáp án: A
+20. Tell me the reason ___ you were absent yesterday.  A. where  B. when  C. why  D. that  → đáp án: C
+21. February, which is the second month of the year, is the month ___ many of my colleagues take vacation for skiing.  A. which  B. when  C. on which  D. where  → đáp án: B
+22. The dress ___ the movie star is wearing weighs about fifty pounds.  A. whom  B. whose  C. why  D. which  → đáp án: D
+23. Playing fetch, our dogs ran after the tennis ball ___ bounced across the kitchen floor.  A. what  B. whose  C. which  D. who  → đáp án: C
+24. The old words you see on the board, most ___ were becoming obsolete, are now trending again.  A. where  B. of which  C. at which  D. that  → đáp án: B
+25. The family ___ house was decorated the most beautifully for the holidays will receive a trophy.  A. which  B. whose  C. whom  D. why  → đáp án: B

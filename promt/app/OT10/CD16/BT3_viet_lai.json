@@ -1,0 +1,274 @@
+{
+ "title": "BT 3. Chuyển các câu dưới đây sử dụng các từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu với từ trong ngoặc, bắt đầu bằng phần cho sẵn. Gõ phần tiếp theo hoặc cả câu.",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "Even though Sherry had excellent grades, she wasn't admitted to the university. (despite)",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite having excellent grades, Sherry wasn't admitted to the university.",
+   "acceptedAnswers": [
+    "Despite having excellent grades, Sherry wasn't admitted to the university.",
+    "having excellent grades, Sherry wasn't admitted to the university.",
+    "Despite having excellent grades, Sherry was not admitted to the university.",
+    "having excellent grades, Sherry was not admitted to the university.",
+    "Despite her excellent grades, Sherry wasn't admitted to the university.",
+    "her excellent grades, Sherry wasn't admitted to the university.",
+    "Despite her excellent grades, Sherry was not admitted to the university.",
+    "her excellent grades, Sherry was not admitted to the university.",
+    "Despite having excellent grades, she wasn't admitted to the university.",
+    "having excellent grades, she wasn't admitted to the university.",
+    "Despite having excellent grades, she was not admitted to the university.",
+    "having excellent grades, she was not admitted to the university.",
+    "Despite the fact that Sherry had excellent grades, she wasn't admitted to the university.",
+    "the fact that Sherry had excellent grades, she wasn't admitted to the university.",
+    "Despite the fact that Sherry had excellent grades, she was not admitted to the university.",
+    "the fact that Sherry had excellent grades, she was not admitted to the university."
+   ],
+   "explanation": "📝 Đáp án sách giữ 'she' sau Despite; khi đưa vế có tên lên trước bằng cụm V-ing, nên chuyển tên Sherry sang vế chính.\nChuyển từ mệnh đề có liên từ \"Even though\" sang \"Despite + V-ing\" (rút gọn cùng chủ ngữ) hoặc \"Despite + cụm danh từ\" (her excellent grades).",
+   "hint": "Hai mệnh đề cùng chủ ngữ nên có thể rút gọn động từ chính về dạng V-ing hoặc chuyển \"had excellent grades\" thành cụm danh từ.",
+   "translation": "Dịch: Mặc dù đạt điểm xuất sắc, Sherry vẫn không được nhận vào trường đại học."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "The firefighters rescued the dog in the house although it was very dangerous. (despite)",
+   "keyword": "",
+   "secondSentenceTemplate": "The firefighters ______",
+   "answer": "The firefighters rescued the dog in the house despite the danger.",
+   "acceptedAnswers": [
+    "The firefighters rescued the dog in the house despite the danger.",
+    "rescued the dog in the house despite the danger.",
+    "The firefighters rescued the dog in the house despite the great danger.",
+    "rescued the dog in the house despite the great danger.",
+    "The firefighters rescued the dog in the house despite the fact that it was very dangerous.",
+    "rescued the dog in the house despite the fact that it was very dangerous.",
+    "The firefighters rescued the dog in the house despite it being very dangerous.",
+    "rescued the dog in the house despite it being very dangerous."
+   ],
+   "explanation": "Chuyển mệnh đề \"although it was very dangerous\" thành cụm danh từ \"despite the (great) danger\".",
+   "hint": "Chuyển tính từ mô tả mức độ trong mệnh đề \"it was very dangerous\" sang danh từ tương ứng đứng sau giới từ.",
+   "translation": "Dịch: Các lính cứu hỏa đã giải cứu chú chó trong ngôi nhà bất chấp sự nguy hiểm."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "Though the weather was very cold, we went swimming last week. (in spite of)",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of the cold weather, we went swimming last week.",
+   "acceptedAnswers": [
+    "In spite of the cold weather, we went swimming last week.",
+    "the cold weather, we went swimming last week.",
+    "In spite of the very cold weather, we went swimming last week.",
+    "the very cold weather, we went swimming last week.",
+    "In spite of the fact that the weather was very cold, we went swimming last week.",
+    "the fact that the weather was very cold, we went swimming last week."
+   ],
+   "explanation": "Chuyển mệnh đề \"the weather was (very) cold\" sang cụm danh từ \"the (very) cold weather\" đứng sau \"In spite of\".",
+   "hint": "Đưa tính từ trong mệnh đề thời tiết về trước danh từ để tạo thành một cụm danh từ đặt sau \"In spite of\".",
+   "translation": "Dịch: Mặc dù thời tiết rất lạnh, chúng tôi vẫn đi bơi vào tuần trước."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "Even though the work was very hard, we enjoyed doing that job. (in spite of)",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of the hard work, we enjoyed doing that job.",
+   "acceptedAnswers": [
+    "In spite of the hard work, we enjoyed doing that job.",
+    "the hard work, we enjoyed doing that job.",
+    "In spite of the very hard work, we enjoyed doing that job.",
+    "the very hard work, we enjoyed doing that job.",
+    "In spite of the fact that the work was very hard, we enjoyed doing that job.",
+    "the fact that the work was very hard, we enjoyed doing that job."
+   ],
+   "explanation": "Chuyển mệnh đề \"the work was (very) hard\" thành cụm danh từ \"the (very) hard work\" sau \"In spite of\".",
+   "hint": "Ghép tính từ miêu tả độ khó vào trước danh từ chính để tạo thành cụm danh từ dùng với \"In spite of\".",
+   "translation": "Dịch: Mặc dù công việc rất vất vả, chúng tôi vẫn thích làm công việc đó."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "Although Jane has very little money, she is happy. (despite)",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite having very little money, Jane is happy.",
+   "acceptedAnswers": [
+    "Despite having very little money, Jane is happy.",
+    "having very little money, Jane is happy.",
+    "Despite her very little money, Jane is happy.",
+    "her very little money, Jane is happy.",
+    "Despite the fact that Jane has very little money, she is happy.",
+    "the fact that Jane has very little money, she is happy."
+   ],
+   "explanation": "Rút gọn mệnh đề cùng chủ ngữ từ \"Although + S + V\" sang \"Despite + V-ing\" và chuyển tên riêng \"Jane\" sang mệnh đề chính.",
+   "hint": "Vì hai mệnh đề cùng chỉ một người, hãy rút gọn động từ của mệnh đề đầu về dạng V-ing sau \"Despite\".",
+   "translation": "Dịch: Mặc dù có rất ít tiền, Jane vẫn hạnh phúc."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "In spite of her injured foot, she managed to walk to the village. (although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although her foot was injured, she managed to walk to the village.",
+   "acceptedAnswers": [
+    "Although her foot was injured, she managed to walk to the village.",
+    "her foot was injured, she managed to walk to the village.",
+    "Although she had an injured foot, she managed to walk to the village.",
+    "she had an injured foot, she managed to walk to the village."
+   ],
+   "explanation": "Chuyển cụm danh từ \"her injured foot\" sau \"In spite of\" thành mệnh đề hoàn chỉnh \"her foot was injured\" (chia thì quá khứ đơn khớp với \"managed\").",
+   "hint": "Biến đổi cụm danh từ \"her injured foot\" thành một mệnh đề đầy đủ có chủ ngữ và động từ ở thì quá khứ đơn.",
+   "translation": "Dịch: Mặc dù chân cô ấy bị thương, cô ấy vẫn xoay xở đi bộ đến được ngôi làng."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "Despite the low salary, I decided to accept the job. (even though)",
+   "keyword": "",
+   "secondSentenceTemplate": "Even though ______",
+   "answer": "Even though the salary was low, I decided to accept the job.",
+   "acceptedAnswers": [
+    "Even though the salary was low, I decided to accept the job.",
+    "the salary was low, I decided to accept the job."
+   ],
+   "explanation": "Chuyển cụm danh từ \"the low salary\" sau \"Despite\" thành mệnh đề \"the salary was low\" (thì quá khứ đơn khớp với \"decided\").",
+   "hint": "Tách tính từ và danh từ trong cụm \"the low salary\" thành chủ ngữ + động từ to be chia ở quá khứ đơn.",
+   "translation": "Dịch: Mặc dù mức lương thấp, tôi vẫn quyết định nhận công việc đó."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "In spite of being the better team, we lost the match. (though)",
+   "keyword": "",
+   "secondSentenceTemplate": "Though ______",
+   "answer": "Though we were the better team, we lost the match.",
+   "acceptedAnswers": [
+    "Though we were the better team, we lost the match.",
+    "we were the better team, we lost the match."
+   ],
+   "explanation": "Chuyển cụm danh động từ \"In spite of being...\" thành mệnh đề đầy đủ \"Though we were...\" (dựa vào chủ ngữ \"we\" và thì quá khứ của \"lost\").",
+   "hint": "Khôi phục chủ ngữ từ mệnh đề sau và chia động từ \"be\" ở thì quá khứ đơn để tạo mệnh đề đầy đủ sau \"Though\".",
+   "translation": "Dịch: Mặc dù chúng tôi là đội chơi hay hơn, chúng tôi vẫn thua trận đấu."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "Despite not having eaten for 24 hours, I didn't feel hungry. (even though)",
+   "keyword": "",
+   "secondSentenceTemplate": "Even though ______",
+   "answer": "Even though I hadn't eaten for 24 hours, I didn't feel hungry.",
+   "acceptedAnswers": [
+    "Even though I hadn't eaten for 24 hours, I didn't feel hungry.",
+    "I hadn't eaten for 24 hours, I didn't feel hungry.",
+    "Even though I hadn't eaten for 24 hours, I did not feel hungry.",
+    "I hadn't eaten for 24 hours, I did not feel hungry.",
+    "Even though I had not eaten for 24 hours, I didn't feel hungry.",
+    "I had not eaten for 24 hours, I didn't feel hungry.",
+    "Even though I had not eaten for 24 hours, I did not feel hungry.",
+    "I had not eaten for 24 hours, I did not feel hungry."
+   ],
+   "explanation": "Chuyển dạng hoàn thành \"Despite not having eaten\" thành mệnh đề thì quá khứ hoàn thành \"Even though I hadn't eaten\" (xảy ra trước \"didn't feel\").",
+   "hint": "Chuyển cụm phủ định \"not having eaten\" sang mệnh đề chia ở thì quá khứ hoàn thành với chủ ngữ lấy từ mệnh đề chính.",
+   "translation": "Dịch: Mặc dù đã không ăn suốt 24 giờ, tôi vẫn không cảm thấy đói."
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "Despite the bad weather, they went out for a walk. (although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the weather was bad, they went out for a walk.",
+   "acceptedAnswers": [
+    "Although the weather was bad, they went out for a walk.",
+    "the weather was bad, they went out for a walk."
+   ],
+   "explanation": "Chuyển cụm danh từ \"the bad weather\" sau \"Despite\" thành mệnh đề hoàn chỉnh \"the weather was bad\" (quá khứ đơn khớp với \"went\").",
+   "hint": "Đưa danh từ chính lên làm chủ ngữ và thêm động từ to be chia ở quá khứ đơn trước tính từ.",
+   "translation": "Dịch: Mặc dù thời tiết xấu, họ vẫn đi ra ngoài đi dạo."
+  },
+  {
+   "id": "bt3_11",
+   "number": 11,
+   "firstSentence": "Even though his health is poor, he attends office regularly. (despite the fact that)",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite the fact that ______",
+   "answer": "Despite the fact that his health is poor, he attends office regularly.",
+   "acceptedAnswers": [
+    "Despite the fact that his health is poor, he attends office regularly.",
+    "his health is poor, he attends office regularly."
+   ],
+   "explanation": "Vì sau \"Despite the fact that\" cũng là một mệnh đề đầy đủ nên ta chỉ cần giữ nguyên mệnh đề \"his health is poor\".",
+   "hint": "Thay trực tiếp liên từ chỉ sự nhượng bộ bằng cụm từ cho sẵn mà không cần biến đổi mệnh đề phía sau.",
+   "translation": "Dịch: Mặc dù sức khỏe kém, anh ấy vẫn đến văn phòng đều đặn."
+  },
+  {
+   "id": "bt3_12",
+   "number": 12,
+   "firstSentence": "Although Peter practises hard, he can't pass the driving test. (but)",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter ______",
+   "answer": "Peter practises hard, but he can't pass the driving test.",
+   "acceptedAnswers": [
+    "Peter practises hard, but he can't pass the driving test.",
+    "practises hard, but he can't pass the driving test.",
+    "Peter practises hard, but he cannot pass the driving test.",
+    "practises hard, but he cannot pass the driving test."
+   ],
+   "explanation": "Bỏ \"Although\" và đặt liên từ kết hợp \", but\" giữa hai mệnh đề tương phản để nối câu.",
+   "hint": "Lược bỏ liên từ ở đầu câu và dùng từ nối đối lập cho sẵn để ghép hai mệnh đề ở giữa câu.",
+   "translation": "Dịch: Peter luyện tập rất chăm chỉ, nhưng anh ấy không thể vượt qua bài thi lái xe."
+  },
+  {
+   "id": "bt3_13",
+   "number": 13,
+   "firstSentence": "She has plenty of money, but she is very mean. (although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although she has plenty of money, she is very mean.",
+   "acceptedAnswers": [
+    "Although she has plenty of money, she is very mean.",
+    "she has plenty of money, she is very mean."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'Although **he** has…'; đề là *She* → Although she has plenty of money, she is very mean.\nChuyển từ câu ghép dùng \"but\" sang câu phức dùng \"Although\" đứng đầu mệnh đề nhượng bộ (không dùng kèm \"but\").",
+   "hint": "Đặt \"Although\" ở đầu mệnh đề thứ nhất và bỏ liên từ \"but\" ở giữa câu.",
+   "translation": "Dịch: Mặc dù cô ấy có rất nhiều tiền, cô ấy lại rất keo kiệt."
+  },
+  {
+   "id": "bt3_14",
+   "number": 14,
+   "firstSentence": "In spite of the fact that his vision is poor, he reads books. (in spite of)",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of his poor vision, he reads books.",
+   "acceptedAnswers": [
+    "In spite of his poor vision, he reads books.",
+    "his poor vision, he reads books."
+   ],
+   "explanation": "Rút gọn \"In spite of the fact that + S + be + adj\" thành \"In spite of + tính từ sở hữu + adj + N\" (his poor vision).",
+   "hint": "Bỏ \"the fact that\" và chuyển mệnh đề \"his vision is poor\" thành một cụm danh từ ngắn gọn.",
+   "translation": "Dịch: Mặc dù thị lực kém, anh ấy vẫn đọc sách."
+  },
+  {
+   "id": "bt3_15",
+   "number": 15,
+   "firstSentence": "Although Mr John is famous, he's very humble. (as)",
+   "keyword": "",
+   "secondSentenceTemplate": "Famous ______",
+   "answer": "Famous as Mr John is, he's very humble.",
+   "acceptedAnswers": [
+    "Famous as Mr John is, he's very humble.",
+    "as Mr John is, he's very humble."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'As famous Mr John is'. Cấu trúc đúng: **Adj + as + S + be**: Famous as Mr John is, …\nDùng cấu trúc đảo ngữ nhấn mạnh sự nhượng bộ: Adj + as + S + V (Famous as Mr John is).",
+   "hint": "Áp dụng cấu trúc đảo tính từ lên đầu câu chỉ sự nhượng bộ: Adj + ___ + S + V.",
+   "translation": "Dịch: Mặc dù nổi tiếng, ông John vẫn rất khiêm tốn."
+  }
+ ]
+}

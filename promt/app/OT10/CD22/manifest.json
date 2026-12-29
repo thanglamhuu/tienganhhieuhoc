@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 22: Trật tự của tính từ (The Order of Adjectives)",
+ "description": "Quy tắc OSASCOMP: Opinion – Size – Age – Shape – Color – Origin – Material – Purpose",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Sắp xếp theo đúng trật tự tính từ"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn phương án đúng"
+  }
+ ]
+}

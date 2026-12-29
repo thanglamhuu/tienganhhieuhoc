@@ -1,0 +1,239 @@
+{
+ "title": "BT 2. Chia động từ trong câu điều kiện loại 1",
+ "type": "word_bank_gap_fill",
+ "instruction": "Loại 1: **If + HTĐ, will + V**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "If I (study) [gap], I (pass) [gap] the exams.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "study"
+     ],
+     "explanation": "Mệnh đề If trong câu điều kiện loại 1 chia hiện tại đơn; chủ ngữ 'I' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will pass",
+      "'ll pass"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng cấu trúc 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Áp dụng công thức câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will + V (nguyên thể).",
+   "translation": "Dịch: Nếu tôi học bài, tôi sẽ vượt qua các kỳ thi."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "If the sun (shine) [gap], we (walk) [gap] to the town.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "shines"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'the sun' là số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will walk",
+      "'ll walk"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Nhớ chia động từ ở vế If theo chủ ngữ số ít 'the sun', và dùng tương lai đơn ở vế chính.",
+   "translation": "Dịch: Nếu trời nắng, chúng tôi sẽ đi bộ vào thị trấn."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "If he (have) [gap] a temperature, he (see) [gap] the doctor.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'he' số ít nên 'have' biến đổi thành 'has'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will see",
+      "'ll see"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Cẩn thận dạng chia hiện tại đơn bất quy tắc của động từ 'have' khi đi với chủ ngữ 'he'.",
+   "translation": "Dịch: Nếu anh ấy bị sốt, anh ấy sẽ đi khám bác sĩ."
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "If my friends (come) [gap], I (be) [gap] very happy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "come"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'my friends' là số nhiều nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be",
+      "'ll be"
+     ],
+     "explanation": "Mệnh đề chính dùng 'will + V (nguyên thể)', động từ 'be' giữ nguyên sau 'will'."
+    }
+   ],
+   "hint": "Để ý danh từ số nhiều 'my friends' ở vế If và dùng thì tương lai đơn với động từ 'be' ở vế chính.",
+   "translation": "Dịch: Nếu bạn bè tôi đến, tôi sẽ rất vui."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "If she (earn) [gap] a lot of money, she (fly) [gap] to New York.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "earns"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'she' số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will fly",
+      "'ll fly"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Vế If có chủ ngữ 'she' số ít (cần thêm 's'); vế chính áp dụng công thức tương lai đơn của loại 1.",
+   "translation": "Dịch: Nếu cô ấy kiếm được nhiều tiền, cô ấy sẽ bay tới New York."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "If we (travel) [gap] to London, we (visit) [gap] the museums.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "travel"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'we' số nhiều nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will visit",
+      "'ll visit"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Cả hai vế đều theo đúng công thức loại 1 với chủ ngữ số nhiều 'we'.",
+   "translation": "Dịch: Nếu chúng tôi du lịch tới London, chúng tôi sẽ tham quan các bảo tàng."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "If you (wear) [gap] sandals in the mountains, you (slip) [gap] on the rocks.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wear"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'you' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will slip",
+      "'ll slip"
+     ],
+     "explanation": "Mệnh đề chính dùng 'will + V (nguyên thể)' để diễn tả kết quả có thể xảy ra."
+    }
+   ],
+   "hint": "Câu điều kiện loại 1 đưa ra lời cảnh báo có thể xảy ra; chia hiện tại đơn ở vế If và tương lai đơn ở vế chính.",
+   "translation": "Dịch: Nếu bạn mang dép quai hậu leo núi, bạn sẽ bị trượt chân trên đá."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "If Rita (forget) [gap] her homework, the teacher (give) [gap] her a low mark.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "forgets"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'Rita' số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will give",
+      "'ll give"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Tên riêng 'Rita' là chủ ngữ số ít ở vế If; vế chính dùng cấu trúc 'will + V' của câu điều kiện loại 1.",
+   "translation": "Dịch: Nếu Rita quên bài tập về nhà, giáo viên sẽ cho cô ấy điểm thấp."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "If they (go) [gap] to the disco, they (listen) [gap] to loud music.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'they' số nhiều nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will listen",
+      "'ll listen"
+     ],
+     "explanation": "Mệnh đề chính dùng 'will + V (nguyên thể)' theo công thức loại 1."
+    }
+   ],
+   "hint": "Chủ ngữ 'they' là số nhiều nên động từ vế If giữ nguyên; vế chính chia theo cấu trúc câu điều kiện loại 1.",
+   "translation": "Dịch: Nếu họ đến vũ trường, họ sẽ nghe nhạc ầm ĩ."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "If you (wait) [gap] a minute, I (ask) [gap] my parents.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wait"
+     ],
+     "explanation": "Mệnh đề If chia hiện tại đơn; chủ ngữ 'you' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will ask",
+      "'ll ask"
+     ],
+     "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will + V (nguyên thể)'."
+    }
+   ],
+   "hint": "Áp dụng công thức câu điều kiện loại 1: hiện tại đơn ở vế If và tương lai đơn ở vế chính.",
+   "translation": "Dịch: Nếu bạn chờ một chút, tôi sẽ hỏi bố mẹ tôi."
+  }
+ ]
+}

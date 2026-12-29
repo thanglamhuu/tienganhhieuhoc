@@ -1,0 +1,727 @@
+{
+ "lesson": "Chuyên đề 23: Liên từ (Conjunctions)",
+ "description": "so/such…that, too/enough, both…and, not only…but also, either…or, neither…nor và các liên từ thường gặp",
+ "pages": "101-109",
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "rewrite",
+   "title": "BT 1. Viết lại các câu sau với từ gợi ý",
+   "instruction": "Dùng **so/such…that**, **too…to**, **…enough to** theo từ trong ngoặc. Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+   "items": [
+    [
+     "My father has a very good health. He seldom takes any medicines. (SUCH... THAT)",
+     "My father has such",
+     [
+      "My father has such good health that he seldom takes any medicines.",
+      "My father has such a good health that he seldom takes any medicines."
+     ]
+    ],
+    [
+     "This coffee is so strong that I can't drink it. (SUCH... THAT)",
+     "It is such",
+     [
+      "It is such strong coffee that I can't drink it."
+     ]
+    ],
+    [
+     "Mary's voice is so beautiful that we all like to hear her sing. (SUCH... THAT)",
+     "Mary has such",
+     [
+      "Mary has such a beautiful voice that we all like to hear her sing."
+     ]
+    ],
+    [
+     "My friend is very strong. He can lift up the table himself. (SO... THAT)",
+     "My friend is so",
+     [
+      "My friend is so strong that he can lift up the table himself."
+     ]
+    ],
+    [
+     "Bill is such an intelligent boy that he is always at the top of his class. (SO... THAT)",
+     "Bill is so",
+     [
+      "Bill is so intelligent that he is always at the top of his class."
+     ]
+    ],
+    [
+     "The shelf is too high for the boy to reach. (SO... THAT)",
+     "The shelf is so",
+     [
+      "The shelf is so high that the boy can't reach it.",
+      "The shelf is so high that the boy cannot reach it."
+     ]
+    ],
+    [
+     "I have many problems. I can use all the help you can give me. (SO... THAT)",
+     "I have so",
+     [
+      "I have so many problems that I can use all the help you can give me."
+     ]
+    ],
+    [
+     "The house is so expensive that we can't afford to buy it. (TOO)",
+     "The house is too",
+     [
+      "The house is too expensive for us to buy.",
+      "The house is too expensive for us to afford."
+     ]
+    ],
+    [
+     "The map is so old that I can't read it. (TOO)",
+     "The map is too",
+     [
+      "The map is too old for me to read."
+     ]
+    ],
+    [
+     "The film is so good that I can't miss it. (TOO)",
+     "The film is too",
+     [
+      "The film is too good for me to miss."
+     ]
+    ],
+    [
+     "The ladder wasn't long enough to reach the window. (TOO)",
+     "The ladder was too",
+     [
+      "The ladder was too short to reach the window."
+     ]
+    ],
+    [
+     "This room is too small for us to hold the meeting. (ENOUGH)",
+     "This room is not",
+     [
+      "This room is not large enough for us to hold the meeting.",
+      "This room is not big enough for us to hold the meeting."
+     ]
+    ],
+    [
+     "The test was so difficult that we couldn't do it. (ENOUGH)",
+     "The test was not",
+     [
+      "The test was not easy enough for us to do."
+     ]
+    ],
+    [
+     "He spoke so fast that we couldn't hear him well. (ENOUGH)",
+     "He didn't speak",
+     [
+      "He didn't speak slowly enough for us to hear well.",
+      "He didn't speak slowly enough for us to hear him well."
+     ]
+    ],
+    [
+     "It was too late for them to go to the movies. (ENOUGH)",
+     "It was not",
+     [
+      "It was not early enough for them to go to the movies."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "rewrite",
+   "title": "BT 2. Viết lại câu với từ gợi ý",
+   "instruction": "Dùng **both…and, not only…but also, neither…nor, either…or**. Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+   "items": [
+    [
+     "Jim is on holiday and so is Carol. (BOTH)",
+     "Both",
+     [
+      "Both Jim and Carol are on holiday."
+     ]
+    ],
+    [
+     "I like Tom and I also like Peter. (BOTH)",
+     "I like both",
+     [
+      "I like both Tom and Peter."
+     ]
+    ],
+    [
+     "His parents as well as his brother are going to Halong Bay next Sunday. (BOTH)",
+     "Both",
+     [
+      "Both his parents and his brother are going to Halong Bay next Sunday."
+     ]
+    ],
+    [
+     "She was really frightened when hearing the noise from the forest and so was I. (BOTH)",
+     "Both",
+     [
+      "Both she and I were really frightened when hearing the noise from the forest."
+     ]
+    ],
+    [
+     "It is a very boring film. It is very long too. (NOT ONLY)",
+     "The film is not only",
+     [
+      "The film is not only boring but also long.",
+      "The film is not only very boring but also very long."
+     ]
+    ],
+    [
+     "Helen lost her passport at the airport. She also lost her wallet there. (NOT ONLY)",
+     "Helen lost not only",
+     [
+      "Helen lost not only her passport but also her wallet at the airport."
+     ]
+    ],
+    [
+     "It is the cheapest as well as the nicest watch. (NOT ONLY)",
+     "The watch is not only",
+     [
+      "The watch is not only the cheapest but also the nicest."
+     ]
+    ],
+    [
+     "George doesn't smoke and he doesn't drink. (NEITHER)",
+     "George neither",
+     [
+      "George neither smokes nor drinks."
+     ]
+    ],
+    [
+     "Jim hasn't got a car. Carol hasn't got a car, either. (NEITHER)",
+     "Neither",
+     [
+      "Neither Jim nor Carol has got a car."
+     ]
+    ],
+    [
+     "I don't like either horror film or action film. (NEITHER)",
+     "I like neither",
+     [
+      "I like neither horror film nor action film.",
+      "I like neither horror films nor action films."
+     ]
+    ],
+    [
+     "She didn't write and she didn't phone. (NEITHER)",
+     "She neither",
+     [
+      "She neither wrote nor phoned."
+     ]
+    ],
+    [
+     "On Friday evening, sometimes I go to the cinema, sometimes I stay at home and watch TV. (EITHER)",
+     "On Friday evening, I either",
+     [
+      "On Friday evening, I either go to the cinema or stay at home and watch TV."
+     ]
+    ],
+    [
+     "I like neither watching TV nor reading a novel before going to bed. (EITHER)",
+     "I don't like either",
+     [
+      "I don't like either watching TV or reading a novel before going to bed."
+     ]
+    ],
+    [
+     "They can't begin working on Monday. They can't begin working on Wednesday. (EITHER)",
+     "They can't begin working either",
+     [
+      "They can't begin working either on Monday or on Wednesday."
+     ]
+    ],
+    [
+     "My sister didn't watch TV last night. She didn't listen to music last night. (EITHER)",
+     "My sister didn't either",
+     [
+      "My sister didn't either watch TV or listen to music last night."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Chọn đáp án đúng",
+   "items": [
+    [
+     "___ of the committee, I'd like to thank you for your generous donation.",
+     [
+      "Instead",
+      "On behalf",
+      "According",
+      "In spite"
+     ],
+     "B"
+    ],
+    [
+     "There was nothing they could do ___ leave the car at the roadside where it had broken down.",
+     [
+      "but",
+      "instead of",
+      "than",
+      "unless"
+     ],
+     "A"
+    ],
+    [
+     "I think it's ___ to take a few more pictures.",
+     [
+      "enough light",
+      "lightly enough",
+      "light enough",
+      "enough as light"
+     ],
+     "C"
+    ],
+    [
+     "This investigation is not only one that is continuing and worldwide ___ we expect to continue for quite some time.",
+     [
+      "but one also that",
+      "but one that also",
+      "but also one that",
+      "but that also one"
+     ],
+     "C"
+    ],
+    [
+     "A few natural elements exist in ___ that they are rarely seen in their natural environments.",
+     [
+      "such small quantities",
+      "so small quantities",
+      "very small quantities",
+      "small quantity"
+     ],
+     "A"
+    ],
+    [
+     "He always did well at school ___ having his early education disrupted by illness.",
+     [
+      "apart from",
+      "in spite of",
+      "in addition to",
+      "because of"
+     ],
+     "B"
+    ],
+    [
+     "___ of all of us who are here tonight, I would like to thank Mr. Jones for his talk.",
+     [
+      "In person",
+      "Instead",
+      "On account",
+      "On behalf"
+     ],
+     "D"
+    ],
+    [
+     "John swims very well and ___ does his brother.",
+     [
+      "also",
+      "even",
+      "so",
+      "too"
+     ],
+     "C"
+    ],
+    [
+     "When he came to the counter to pay, he found that he had ___ cash ___ his credit card with him.",
+     [
+      "either / or",
+      "neither / nor",
+      "both / and",
+      "not / neither"
+     ],
+     "B"
+    ],
+    [
+     "The firemen did well ___ their preparation for catastrophic gas explosions.",
+     [
+      "although",
+      "because",
+      "despite",
+      "because of"
+     ],
+     "D"
+    ],
+    [
+     "___ there have been many changes in his life, he remains a nice man to everyone.",
+     [
+      "However",
+      "Although",
+      "Because",
+      "Despite"
+     ],
+     "B"
+    ],
+    [
+     "We've had ___ problems with our new computer that we had to send it back to the shop.",
+     [
+      "so",
+      "such",
+      "enough",
+      "too"
+     ],
+     "B"
+    ],
+    [
+     "The doctor decided to give her a thorough examination ___ he could identify the causes of her illness.",
+     [
+      "unless",
+      "after",
+      "so as",
+      "so that"
+     ],
+     "D"
+    ],
+    [
+     "___ hungry I am, I never seem to be able to finish off a whole pizza.",
+     [
+      "Wherever",
+      "Whatever",
+      "Whenever",
+      "However"
+     ],
+     "D"
+    ],
+    [
+     "You should take regular exercise ___ sitting in front of the television all day.",
+     [
+      "in spite of",
+      "instead of",
+      "without",
+      "even"
+     ],
+     "B"
+    ],
+    [
+     "There are ___ that not only governments but also individuals should join hands to tackle.",
+     [
+      "too numerous environmental problems",
+      "such a lot of environmental problems",
+      "so fewer environmental problems",
+      "such many environmental problem"
+     ],
+     "B"
+    ],
+    [
+     "She started to laugh, ___ herself.",
+     [
+      "in spite of",
+      "on account of",
+      "in addition to",
+      "even though"
+     ],
+     "A"
+    ],
+    [
+     "\"You should stop working too hard ___ you'll get sick.\"",
+     [
+      "otherwise",
+      "if",
+      "in case",
+      "whereas"
+     ],
+     "A"
+    ],
+    [
+     "You may get malaria ___ you are bitten by a mosquito.",
+     [
+      "if",
+      "so that",
+      "though",
+      "unless"
+     ],
+     "A"
+    ],
+    [
+     "She got the job ___ the fact that she had very little experience.",
+     [
+      "although",
+      "because of",
+      "despite",
+      "because"
+     ],
+     "C"
+    ],
+    [
+     "I studied English for four years in high school. ___, I had trouble talking with people when I was traveling in the US.",
+     [
+      "Therefore",
+      "Otherwise",
+      "Although",
+      "However"
+     ],
+     "D"
+    ],
+    [
+     "My sister won't go to the party tonight and ___.",
+     [
+      "so will I",
+      "I will too",
+      "neither will I",
+      "I will neither"
+     ],
+     "C"
+    ],
+    [
+     "I will stand here and wait for you ___ you come back.",
+     [
+      "because",
+      "though",
+      "so",
+      "until"
+     ],
+     "D"
+    ],
+    [
+     "Businesses will not survive ___ they satisfy their customers.",
+     [
+      "otherwise",
+      "in case",
+      "unless",
+      "if"
+     ],
+     "C"
+    ],
+    [
+     "In Britain, most shops close at 6 pm, ___ in other countries they often open in the evening, too.",
+     [
+      "despite",
+      "moreover",
+      "nevertheless",
+      "whereas"
+     ],
+     "D"
+    ],
+    [
+     "___ his income of current job is relatively low, he finds it difficult to make ends meet.",
+     [
+      "Although",
+      "As",
+      "Because of",
+      "In spite of"
+     ],
+     "B"
+    ],
+    [
+     "___ Allan's inexperience as a midfielder, he played well and scored a decisive goal in the final match.",
+     [
+      "Since",
+      "Although",
+      "Despite",
+      "Because of"
+     ],
+     "C"
+    ],
+    [
+     "___, he walked to the station.",
+     [
+      "In spite being tired",
+      "Despite of tiredness",
+      "Although to be tired",
+      "Despite being tired"
+     ],
+     "D"
+    ],
+    [
+     "___ busy she is, she manages to pick her children up after school every day.",
+     [
+      "However",
+      "Although",
+      "Despite",
+      "Because"
+     ],
+     "A"
+    ],
+    [
+     "Her eyes are red and puffy ___ she has been crying a lot.",
+     [
+      "although",
+      "since",
+      "because of",
+      "despite"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Chọn câu có nghĩa gần nhất với câu ban đầu",
+   "items": [
+    [
+     "I didn't want to disturb the meeting. I left without saying goodbye.",
+     [
+      "Rather than disturb the meeting, I left without saying goodbye.",
+      "I disturbed the meeting because I said goodbye.",
+      "I would rather disturb the meeting than leaving without saying goodbye.",
+      "The meeting was disturbed as I left saying goodbye."
+     ],
+     "A"
+    ],
+    [
+     "Having spent all his money, Daniel couldn't afford a new watch.",
+     [
+      "As Daniel had bought a new watch, he spent all his money.",
+      "Daniel didn't buy a new watch although he had a lot of money.",
+      "Because he had spent all the money, Daniel couldn't afford a new watch.",
+      "Daniel couldn't get a new watch because he didn't have much money."
+     ],
+     "C"
+    ],
+    [
+     "She doesn't want to go to their party. We don't want to go either.",
+     [
+      "Either we or she wants to go to their party.",
+      "Neither we nor she want to go to their party.",
+      "Neither we nor she wants to go to their party.",
+      "Neither she nor we don't want to go to their party."
+     ],
+     "C"
+    ],
+    [
+     "Noisy as the hotel was, they stayed there.",
+     [
+      "Much as the hotel was noisy, they stayed there.",
+      "In spite of the noisy hotel and they liked it.",
+      "Despite the hotel was noisy, they stayed there.",
+      "Although the noisy hotel, they stayed there."
+     ],
+     "A"
+    ],
+    [
+     "She was so busy that she couldn't answer the phone.",
+     [
+      "She was very busy that she couldn't answer the phone.",
+      "She was too busy to answer the phone.",
+      "She was too busy not to answer the phone.",
+      "She was very busy so that she couldn't answer the phone."
+     ],
+     "B"
+    ],
+    [
+     "Tim graduated with a good degree. He joined the ranks of the unemployed.",
+     [
+      "Tim joined the ranks of the unemployed because he graduated with a good degree.",
+      "If Tim graduated with a good degree, he would join the ranks of the unemployed.",
+      "Though Tim graduated with a good degree, he joined the ranks of the unemployed.",
+      "That Tim graduated with a good degree helped him join the ranks of the unemployed."
+     ],
+     "C"
+    ],
+    [
+     "Smallpox is a dangerous disease. Malaria is a dangerous disease.",
+     [
+      "Smallpox is a dangerous disease, and so is malaria.",
+      "Malaria is a dangerous disease, but smallpox is not.",
+      "Neither smallpox nor malaria is a dangerous disease.",
+      "Either smallpox or malaria is a dangerous disease."
+     ],
+     "A"
+    ],
+    [
+     "The substance is very toxic. Protective clothing must be worn at all times.",
+     [
+      "Since the substance is very toxic, so protective clothing must be worn at all times.",
+      "So toxic is the substance that protective clothing must be worn at all times.",
+      "The substance is such toxic that protective clothing must be worn at all times.",
+      "The substance is too toxic to wear protective clothing at all times."
+     ],
+     "B"
+    ],
+    [
+     "Although she was very old, she looked very graceful.",
+     [
+      "In spite of very old, she looked very graceful.",
+      "Despite she was very old, she looked very graceful.",
+      "Despite her old age, she looked very graceful.",
+      "In spite her being old, she looked very graceful."
+     ],
+     "C"
+    ],
+    [
+     "Though he tried hard, he didn't succeed.",
+     [
+      "However he tried hard, he didn't succeed.",
+      "However hard he tried, he didn't succeed.",
+      "However he didn't succeed hard, he tried hard.",
+      "However he tried hard, but he didn't succeed."
+     ],
+     "B"
+    ],
+    [
+     "Slippery as the roads were, they managed to complete the race.",
+     [
+      "The roads were so slippery that they could hardly complete the race.",
+      "The roads were slippery but they managed to complete the race.",
+      "The roads were slippery so they could hardly complete the race.",
+      "The roads were so slippery; therefore, they could hardly complete the race."
+     ],
+     "B"
+    ],
+    [
+     "Seeing that he was angry, she left the office.",
+     [
+      "She didn't want to make him angry, so she left.",
+      "He wouldn't have been so angry if she hadn't been there.",
+      "He grew very angry when he saw her leaving the office.",
+      "She left the office when she saw how angry he was."
+     ],
+     "D"
+    ],
+    [
+     "He felt very tired. He was determined to continue to climb up the mountain.",
+     [
+      "He felt so tired that he was determined to continue to climb up the mountain.",
+      "Feeling very tired, he was determined to continue to climb up the mountain.",
+      "Tired as he was, he was determined to continue to climb up the mountain.",
+      "As result of his tiredness, he was determined to continue to climb up the mountain."
+     ],
+     "C"
+    ],
+    [
+     "The weather was so dismal. They had to cancel the picnic immediately.",
+     [
+      "The weather was too dismal that the picnic was cancelled immediately.",
+      "The picnic would be cancelled immediately since the weather was dismal.",
+      "So dismal was the weather that they had to cancel the picnic immediately.",
+      "The weather was enough dismal for them to cancel the picnic immediately."
+     ],
+     "C"
+    ],
+    [
+     "The coffee was not strong, so it didn't keep us awake.",
+     [
+      "The coffee was not strong enough to keep us awake.",
+      "The coffee was very strong, but it couldn't keep us awake.",
+      "We are kept awake because the coffee was strong.",
+      "The coffee was so hot that it didn't keep us awake."
+     ],
+     "A"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  "BT1 câu 5 thêm 'is' (he is always at the top)",
+  "BT3 câu 2 'cat' → car; câu 9 'counter of pay' → counter to pay; câu 16 'join hand' → join hands",
+  "BT2 câu 4 sách in 'so did I' → so was I",
+  "BT4 câu 13 phương án C 'Tired as he might' → Tired as he was"
+ ],
+ "item_notes": {
+  "BT3": {
+   "2": "⚠️ Đáp án sách in C (than). Cấu trúc đúng: *There is nothing (S) can do **but** + V nguyên mẫu* → A.",
+   "16": "💡 *such a lot of + N số nhiều*. Không dùng *such many*; *so many* thì được."
+  },
+  "BT1": {
+   "1": "📝 *health* là danh từ không đếm được → *such good health*; đáp án sách in *such a good health*, vẫn chấp nhận."
+  }
+ },
+ "alt_ok": {
+  "BT1": {
+   "*": "all"
+  },
+  "BT2": {
+   "*": "all"
+  }
+ }
+}

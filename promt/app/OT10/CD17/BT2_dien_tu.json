@@ -1,0 +1,362 @@
+{
+ "title": "BT 2. Chia động từ trong ngoặc ở dạng to V hoặc V-ing",
+ "type": "word_bank_gap_fill",
+ "instruction": "Gõ **to V** hoặc **V-ing** (ví dụ: *to speak*, *talking*).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "She kept (talk) [gap] during the film.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "talking"
+     ],
+     "explanation": "Cấu trúc 'keep + V-ing' diễn tả hành động tiếp tục diễn ra liên tục."
+    }
+   ],
+   "hint": "Chú ý động từ 'kept' (quá khứ của 'keep') đứng trước chỗ trống.",
+   "translation": "Dịch: Cô ấy cứ nói chuyện suốt bộ phim."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "I am learning (speak) [gap] English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to speak"
+     ],
+     "explanation": "Cấu trúc 'learn + to V' diễn tả việc học cách làm một việc gì đó."
+    }
+   ],
+   "hint": "Quan sát động từ 'learning' (learn) đứng trước chỗ trống.",
+   "translation": "Dịch: Tôi đang học nói tiếng Anh."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "Do you mind (give) [gap] me a hand?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "giving"
+     ],
+     "explanation": "Sau 'mind' trong cấu trúc 'Do you mind + V-ing?', động từ luôn ở dạng V-ing."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc hỏi nhờ vả lịch sự bắt đầu bằng 'Do you mind'.",
+   "translation": "Dịch: Bạn có phiền giúp tôi một tay không?"
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "I advised you (start) [gap] (look) [gap] for a flat at once.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to start"
+     ],
+     "explanation": "Cấu trúc 'advise + O + to V' mang nghĩa khuyên ai đó làm gì."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "looking",
+      "to look"
+     ],
+     "explanation": "Sau động từ 'start' có thể dùng cả 'V-ing' hoặc 'to V' mà nghĩa không đổi đáng kể."
+    }
+   ],
+   "hint": "Chú ý cấu trúc 'advise + O + ...' ở chỗ trống đầu và quy tắc theo sau 'start' ở chỗ trống sau.",
+   "translation": "Dịch: Tôi khuyên bạn nên bắt đầu tìm một căn hộ ngay lập tức."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "He decided (study) [gap] biology.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to study"
+     ],
+     "explanation": "Cấu trúc 'decide + to V' mang nghĩa quyết định làm gì."
+    }
+   ],
+   "hint": "Quan sát động từ 'decided' (decide) đứng trước chỗ trống.",
+   "translation": "Dịch: Anh ấy đã quyết định học ngành sinh học."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "I dislike (wait) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Cấu trúc 'dislike + V-ing' diễn tả việc không thích làm gì."
+    }
+   ],
+   "hint": "Để ý động từ chỉ sở thích/không thích 'dislike' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Tôi không thích phải chờ đợi."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "An instructor is coming (show) [gap] us how (use) [gap] the aqualung.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to show"
+     ],
+     "explanation": "Dùng động từ nguyên thể có 'to' (to V) để chỉ mục đích của hành động đến (đến để chỉ cho chúng tôi)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to use"
+     ],
+     "explanation": "Sau từ để hỏi 'how' dùng 'to V' (how + to V) để chỉ cách làm việc gì."
+    }
+   ],
+   "hint": "Xác định mục đích của hành động 'is coming' ở vế đầu và từ để hỏi 'how' ở vế sau.",
+   "translation": "Dịch: Một người hướng dẫn đang đến để chỉ cho chúng tôi cách sử dụng bình dưỡng khí lặn."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "Some people seem (have) [gap] a passion for (write) [gap] to the newspaper.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to have"
+     ],
+     "explanation": "Cấu trúc 'seem + to V' mang nghĩa dường như, có vẻ làm gì."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "writing"
+     ],
+     "explanation": "Sau giới từ 'for', động từ luôn chia ở dạng V-ing."
+    }
+   ],
+   "hint": "Chú ý động từ 'seem' ở chỗ trống đầu và giới từ 'for' ở chỗ trống sau.",
+   "translation": "Dịch: Một số người dường như có niềm đam mê viết thư gửi cho báo chí."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "I tried (explain) [gap] to him but he refused (listen) [gap] and went on (grumble) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to explain"
+     ],
+     "explanation": "Cấu trúc 'try + to V' mang nghĩa cố gắng làm việc gì đó."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to listen"
+     ],
+     "explanation": "Cấu trúc 'refuse + to V' mang nghĩa từ chối làm gì."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "grumbling"
+     ],
+     "explanation": "Cấu trúc 'go on + V-ing' mang nghĩa tiếp tục làm cùng một hành động đang dang dở."
+    }
+   ],
+   "hint": "Lần lượt để ý 'tried' (cố gắng làm gì), 'refused', và cụm động từ 'went on' (tiếp tục làm gì).",
+   "translation": "Dịch: Tôi đã cố gắng giải thích với anh ấy nhưng anh ấy từ chối lắng nghe và cứ tiếp tục cằn nhằn."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "By (offer) [gap] enormous wages he is persuading men (leave) [gap] their present jobs and (work) [gap] for him.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "offering"
+     ],
+     "explanation": "Sau giới từ 'By', động từ luôn chia ở dạng V-ing."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to leave"
+     ],
+     "explanation": "Cấu trúc 'persuade + O + to V' mang nghĩa thuyết phục ai làm gì."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "to work",
+      "work"
+     ],
+     "explanation": "Động từ thứ hai nối với 'to leave' bằng 'and' nên chia cùng dạng 'to work' hoặc lược bỏ 'to' thành 'work'."
+    }
+   ],
+   "hint": "Chú ý giới từ 'By' ở đầu câu, cấu trúc 'persuade + O + ...' và liên từ 'and' nối hai động từ song song.",
+   "translation": "Dịch: Bằng cách trả mức lương khổng lồ, ông ấy đang thuyết phục mọi người bỏ công việc hiện tại và làm việc cho mình."
+  },
+  {
+   "id": "bt2_11",
+   "sentence": "She suggested (go) [gap] to the museum.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "Cấu trúc 'suggest + V-ing' mang nghĩa đề nghị cùng làm gì."
+    }
+   ],
+   "hint": "Quan sát động từ chỉ sự đề nghị 'suggested' (suggest) đứng trước chỗ trống.",
+   "translation": "Dịch: Cô ấy đã đề nghị đi tham quan bảo tàng."
+  },
+  {
+   "id": "bt2_12",
+   "sentence": "They plan (start) [gap] college in the autumn.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to start"
+     ],
+     "explanation": "Cấu trúc 'plan + to V' diễn tả việc lên kế hoạch làm gì."
+    }
+   ],
+   "hint": "Để ý động từ chỉ kế hoạch 'plan' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Họ dự định bắt đầu học đại học vào mùa thu."
+  },
+  {
+   "id": "bt2_13",
+   "sentence": "I don't want (leave) [gap] yet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to leave"
+     ],
+     "explanation": "Cấu trúc 'want + to V' diễn tả mong muốn làm gì."
+    }
+   ],
+   "hint": "Chú ý động từ chỉ mong muốn 'want' đứng trước chỗ trống.",
+   "translation": "Dịch: Tôi chưa muốn rời đi đâu."
+  },
+  {
+   "id": "bt2_14",
+   "sentence": "Many young people are fond of (play) [gap] football and other kinds of sports.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "playing"
+     ],
+     "explanation": "Sau giới từ 'of' (trong cụm 'be fond of'), động từ luôn chia ở dạng V-ing."
+    }
+   ],
+   "hint": "Quan sát cụm tính từ đi kèm giới từ 'fond of' đứng trước chỗ trống.",
+   "translation": "Dịch: Nhiều người trẻ thích chơi bóng đá và các môn thể thao khác."
+  },
+  {
+   "id": "bt2_15",
+   "sentence": "Your house needs (decorate) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "decorating",
+      "to be decorated"
+     ],
+     "explanation": "💡 **need + V-ing** = cần được làm (bị động) = need to be decorated. Với chủ ngữ là vật, cấu trúc 'need + V-ing' hoặc 'need + to be V3/ed' mang nghĩa bị động (cần được làm gì)."
+    }
+   ],
+   "hint": "Chủ ngữ 'Your house' là vật nên hành động trang trí mang nghĩa bị động sau động từ 'needs'.",
+   "translation": "Dịch: Ngôi nhà của bạn cần được trang trí lại."
+  },
+  {
+   "id": "bt2_16",
+   "sentence": "I remember (allow) [gap] them to play in my garden.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "allowing",
+      "to allow"
+     ],
+     "explanation": "📝 Sách cho 'to allow'. Theo nghĩa 'nhớ đã cho phép' dùng **allowing**; cả hai được chấp nhận. Cấu trúc 'remember + V-ing' mang nghĩa nhớ lại việc đã làm trong quá khứ."
+    }
+   ],
+   "hint": "Xác định xem hành động 'cho phép chúng chơi trong vườn' đã xảy ra trong quá khứ hay là lời nhắc nhở cho tương lai.",
+   "translation": "Dịch: Tôi nhớ là đã từng cho phép bọn trẻ chơi trong vườn của tôi."
+  },
+  {
+   "id": "bt2_17",
+   "sentence": "We found it very difficult (work) [gap] with Gamma.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to work"
+     ],
+     "explanation": "Cấu trúc 'find it + adj + to V' mang nghĩa thấy việc gì đó như thế nào."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc tân ngữ giả 'find it + tính từ (difficult) + ...'.",
+   "translation": "Dịch: Chúng tôi thấy rất khó để làm việc với Gamma."
+  },
+  {
+   "id": "bt2_18",
+   "sentence": "We regret (inform) [gap] you that we cannot approve your suggestion.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to inform"
+     ],
+     "explanation": "Cấu trúc 'regret + to V' (thường đi với tell, inform, say) dùng để lấy làm tiếc khi phải thông báo một điều không hay."
+    }
+   ],
+   "hint": "Phân biệt nghĩa của 'regret' khi dùng để thông báo một tin xấu trong hiện tại.",
+   "translation": "Dịch: Chúng tôi rất tiếc phải thông báo với bạn rằng chúng tôi không thể phê duyệt đề xuất của bạn."
+  },
+  {
+   "id": "bt2_19",
+   "sentence": "The driver stopped (have) [gap] a coffee because he felt sleepy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to have"
+     ],
+     "explanation": "Cấu trúc 'stop + to V' mang nghĩa dừng việc đang làm lại để thực hiện một hành động khác (dừng xe để uống cà phê)."
+    }
+   ],
+   "hint": "Xác định mục đích của hành động 'stopped' (dừng lại để làm gì hay dừng hẳn việc đó).",
+   "translation": "Dịch: Người tài xế đã dừng lại để uống một ly cà phê vì ông ấy cảm thấy buồn ngủ."
+  },
+  {
+   "id": "bt2_20",
+   "sentence": "Please wait a minute. My boss is busy (write) [gap] something.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "writing"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'to write'. Cấu trúc đúng: **be busy + V-ing** → busy writing. Cấu trúc 'be busy + V-ing' mang nghĩa bận rộn làm việc gì đó."
+    }
+   ],
+   "hint": "Chú ý cụm tính từ 'is busy' (be busy) đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Vui lòng đợi một chút. Sếp của tôi đang bận viết gì đó."
+  }
+ ]
+}

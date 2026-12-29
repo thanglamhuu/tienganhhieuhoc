@@ -1,0 +1,45 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 12: Từ chỉ định lượng (Quantifiers)", bài tập "BT 2. Chọn lượng từ phù hợp cho các câu sau"; "BT 3. Chọn đáp án đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+--- BT 2. Chọn lượng từ phù hợp cho các câu sau
+BT2.1. He doesn't have ___ money.  A. many  B. much  → đáp án: B
+BT2.2. I would like ___ salt on my vegetables.  A. a few  B. a little  → đáp án: B
+BT2.3. There are ___ boys than girls in this class.  A. less  B. fewer  → đáp án: B
+BT2.4. I don't want ___ eggs but I want ___ cheese.  A. any / some  B. some / any  C. some / some  D. any / any  → đáp án: A
+BT2.5. They have given ___ time on training.  A. a large number of  B. a great deal of  → đáp án: B
+BT2.6. They went from one shop to ___.  A. another  B. other  → đáp án: A
+BT2.7. The mixture looks rather dry. Maybe you should add ___ water.  A. a little  B. little  → đáp án: A
+BT2.8. He has two bookstores. One is in Thac Mo. ___ is in Phuoc Binh.  A. The other  B. Another  → đáp án: A
+BT2.9. He bought ___ furniture for her new apartment which she has bought recently.  A. much  B. many  → đáp án: A
+BT2.10. Peter has spent ___ time and money on stamp collecting.  A. a great deal of  B. a large number of  → đáp án: A
+BT2.11. Both men ___ interested in this job in the interview yesterday.  A. was  B. were  → đáp án: B
+BT2.12. There are four books on the table. ___ has a different colour.  A. Each  B. All  → đáp án: A
+BT2.13. ___ restaurant is expensive.  A. Neither  B. None  → đáp án: A
+BT2.14. Did you take ___ photographs when you were on holiday?  A. any  B. some  → đáp án: A
+BT2.15. The news has ___ important information.  A. many  B. plenty of  → đáp án: B
+BT2.16. He drank ___ wine last night and gets sick now.  A. too many  B. too much  → đáp án: B
+BT2.17. ___ my students are familiar with this kind of school activities.  A. Most  B. Most of  → đáp án: B
+BT2.18. The Olympic Games are held ___ four years.  A. every  B. many  → đáp án: A
+BT2.19. He had so ___ things to do.  A. a lot of  B. many  → đáp án: B
+BT2.20. With only ___ hope, Harry didn't know how to keep going another day.  A. a few  B. a little  → đáp án: B
+--- BT 3. Chọn đáp án đúng
+BT3.1. There was hardly ___ money left in the bank account.  A. no more  B. some  C. no  D. any  → đáp án: D
+BT3.2. She spent ___ her free time watching TV.  A. a few  B. most of  C. a lot  D. most  → đáp án: B
+BT3.3. Unfortunately, we've made ___.  A. little progress  B. a few progresses  C. little progresses  D. few progress  → đáp án: A
+BT3.4. ___ students in our class is 45.  A. A large amount of  B. A lot of  C. A number of  D. The number of  → đáp án: D
+BT3.5. The two cars for sale were in poor condition, so I didn't buy ___.  A. neither of them  B. either of them  C. each of them  D. none of them  → đáp án: B
+BT3.6. If you book in advance, you will ___ certainly have a better table at our restaurant.  A. mostly  B. almost  C. most  D. the most  → đáp án: B
+BT3.7. Our village had ___ money available for education that the schools had to close.  A. so little  B. such little  C. so much  D. such much  → đáp án: A
+BT3.8. ___ of transportation has given someone the idea for a new type of toy.  A. Mostly forms  B. Most every form  C. Almost every form  D. Almost forms  → đáp án: C
+BT3.9. Peter has been studying for almost three years and he will have his degree and return to his country in ___ six months.  A. others  B. the other  C. other  D. another  → đáp án: D
+BT3.10. There is too ___ bad news on TV tonight.  A. many  B. much  C. a few  D. a little  → đáp án: B
+BT3.11. They asked me a lot of questions, ___ I couldn't answer.  A. much of which  B. both of them  C. neither of which  D. most of which  → đáp án: D
+BT3.12. All the boys are good at cooking, but ___ is as good as the girls.  A. either  B. neither  C. every  D. none  → đáp án: D
+BT3.13. I had a red pen but I seem to have lost it; I think I'd better buy ___ one.  A. the other  B. another  C. others  D. the  → đáp án: B
+BT3.14. He bought three shirts; one for him and ___ for his children.  A. others  B. the other  C. another  D. the others  → đáp án: D
+BT3.15. In the United States, ___ the states but Hawaii is an island.  A. all of  B. neither of  C. none of  D. no of  → đáp án: C

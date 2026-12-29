@@ -1,0 +1,282 @@
+{
+ "title": "BT 3. Viết lại các câu dưới đây để tạo thành câu có chứa đại từ quan hệ",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu bằng **who / whom / which / that / whose**. Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "The man is her father. You met him last week.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who you met last week is her father.",
+   "acceptedAnswers": [
+    "The man who you met last week is her father.",
+    "who you met last week is her father.",
+    "The man whom you met last week is her father.",
+    "whom you met last week is her father.",
+    "The man that you met last week is her father.",
+    "that you met last week is her father.",
+    "The man you met last week is her father.",
+    "you met last week is her father."
+   ],
+   "explanation": "Thay tân ngữ chỉ người 'him' bằng 'who / whom / that' (hoặc lược bỏ trong mệnh đề xác định), rồi chèn mệnh đề quan hệ ngay sau danh từ 'The man'.",
+   "hint": "Xác định từ lặp lại ở câu thứ hai chỉ người và đóng vai trò tân ngữ để đặt mệnh đề quan hệ ngay sau chủ ngữ câu đầu.",
+   "translation": "Dịch: Người đàn ông mà bạn đã gặp tuần trước là bố của cô ấy."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "Zoe likes the blue T-shirt. My sister is wearing it.",
+   "keyword": "",
+   "secondSentenceTemplate": "Zoe likes ______",
+   "answer": "Zoe likes the blue T-shirt which my sister is wearing.",
+   "acceptedAnswers": [
+    "Zoe likes the blue T-shirt which my sister is wearing.",
+    "the blue T-shirt which my sister is wearing.",
+    "Zoe likes the blue T-shirt that my sister is wearing.",
+    "the blue T-shirt that my sister is wearing.",
+    "Zoe likes the blue T-shirt my sister is wearing.",
+    "the blue T-shirt my sister is wearing."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'it' bằng 'which / that' (hoặc lược bỏ trong mệnh đề xác định) để nối hai câu ngay sau 'the blue T-shirt'.",
+   "hint": "Tìm từ ở câu thứ hai thay thế cho cụm danh từ chỉ vật ở cuối câu đầu.",
+   "translation": "Dịch: Zoe thích chiếc áo phông màu xanh mà chị/em gái tôi đang mặc."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "Show me the new hats. You bought them last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "Show me ______",
+   "answer": "Show me the new hats which you bought last night.",
+   "acceptedAnswers": [
+    "Show me the new hats which you bought last night.",
+    "the new hats which you bought last night.",
+    "Show me the new hats that you bought last night.",
+    "the new hats that you bought last night.",
+    "Show me the new hats you bought last night.",
+    "the new hats you bought last night."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'them' (thay cho 'the new hats') bằng 'which / that' (hoặc lược bỏ trong mệnh đề xác định) ngay sau 'the new hats'.",
+   "hint": "Xác định đại từ chỉ vật số nhiều làm tân ngữ ở câu thứ hai để thay thế và nối câu.",
+   "translation": "Dịch: Hãy cho tôi xem những chiếc mũ mới mà bạn đã mua tối qua."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "That is a company. It produces rings.",
+   "keyword": "",
+   "secondSentenceTemplate": "That is ______",
+   "answer": "That is a company which produces rings.",
+   "acceptedAnswers": [
+    "That is a company which produces rings.",
+    "a company which produces rings.",
+    "That is a company that produces rings.",
+    "a company that produces rings."
+   ],
+   "explanation": "Thay chủ ngữ chỉ vật 'It' bằng 'which' hoặc 'that' để nối hai câu thành mệnh đề quan hệ xác định bổ nghĩa cho 'a company'.",
+   "hint": "Chú ý đại từ ở câu thứ hai chỉ vật và đóng vai trò chủ ngữ.",
+   "translation": "Dịch: Đó là một công ty sản xuất nhẫn."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "The children were attracted by the show. It was performed so many times.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children ______",
+   "answer": "The children were attracted by the show which was performed so many times.",
+   "acceptedAnswers": [
+    "The children were attracted by the show which was performed so many times.",
+    "were attracted by the show which was performed so many times.",
+    "The children were attracted by the show that was performed so many times.",
+    "were attracted by the show that was performed so many times."
+   ],
+   "explanation": "Thay chủ ngữ chỉ vật 'It' (thay cho 'the show') bằng 'which' hoặc 'that' đặt ngay sau 'the show'.",
+   "hint": "Chú ý từ 'It' ở câu thứ hai thay thế cho danh từ chỉ vật nào ở cuối câu đầu.",
+   "translation": "Dịch: Lũ trẻ bị thu hút bởi chương trình đã được biểu diễn rất nhiều lần."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "My best friend can compose songs. Ly sings those songs very well.",
+   "keyword": "",
+   "secondSentenceTemplate": "My best friend ______",
+   "answer": "My best friend can compose songs which Ly sings very well.",
+   "acceptedAnswers": [
+    "My best friend can compose songs which Ly sings very well.",
+    "can compose songs which Ly sings very well.",
+    "My best friend can compose songs that Ly sings very well.",
+    "can compose songs that Ly sings very well.",
+    "My best friend can compose songs Ly sings very well.",
+    "can compose songs Ly sings very well."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'those songs' bằng 'which / that' (hoặc lược bỏ trong mệnh đề xác định) để bổ nghĩa cho 'songs'.",
+   "hint": "Tìm cụm danh từ lặp lại chỉ vật đóng vai trò tân ngữ ở câu thứ hai.",
+   "translation": "Dịch: Bạn thân nhất của tôi có thể sáng tác những bài hát mà Ly hát rất hay."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "Tet is a festival. Tet often happens in late January or early February.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tet, ______",
+   "answer": "Tet, which often happens in late January or early February, is a festival.",
+   "acceptedAnswers": [
+    "Tet, which often happens in late January or early February, is a festival.",
+    "which often happens in late January or early February, is a festival."
+   ],
+   "explanation": "Thay chủ ngữ 'Tet' ở câu hai bằng 'which' (không dùng 'that' vì có dấu phẩy trong mệnh đề không xác định) và đặt giữa hai dấu phẩy ngay sau 'Tet'.",
+   "hint": "Chú ý danh từ riêng 'Tet' có dấu phẩy ngăn cách, vì vậy đây là mệnh đề quan hệ không xác định.",
+   "translation": "Dịch: Tết, lễ hội thường diễn ra vào cuối tháng Một hoặc đầu tháng Hai, là một lễ hội."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "Zoe bought a new phone yesterday. I can use it to send and receive messages.",
+   "keyword": "",
+   "secondSentenceTemplate": "Zoe bought ______",
+   "answer": "Zoe bought a new phone yesterday which I can use to send and receive messages.",
+   "acceptedAnswers": [
+    "Zoe bought a new phone yesterday which I can use to send and receive messages.",
+    "a new phone yesterday which I can use to send and receive messages.",
+    "Zoe bought a new phone yesterday that I can use to send and receive messages.",
+    "a new phone yesterday that I can use to send and receive messages.",
+    "Zoe bought a new phone yesterday I can use to send and receive messages.",
+    "a new phone yesterday I can use to send and receive messages."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'it' bằng 'which / that' (hoặc lược bỏ). Trong tiếng Anh viết chuẩn, nên đưa 'which/that...' sát ngay sau 'a new phone' trước trạng từ 'yesterday'.",
+   "hint": "Xác định đại từ chỉ vật làm tân ngữ ở câu thứ hai để nối ngay sau cụm danh từ 'a new phone'.",
+   "translation": "Dịch: Hôm qua Zoe đã mua một chiếc điện thoại mới mà tôi có thể dùng để gửi và nhận tin nhắn."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "Jack is the boy. He is giving my mom a gift.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack is ______",
+   "answer": "Jack is the boy who is giving my mom a gift.",
+   "acceptedAnswers": [
+    "Jack is the boy who is giving my mom a gift.",
+    "the boy who is giving my mom a gift.",
+    "Jack is the boy that is giving my mom a gift.",
+    "the boy that is giving my mom a gift."
+   ],
+   "explanation": "Thay chủ ngữ chỉ người 'He' bằng 'who' hoặc 'that' ngay sau 'the boy' trong mệnh đề quan hệ xác định.",
+   "hint": "Chú ý chủ ngữ chỉ người 'He' ở câu thứ hai thay thế cho danh từ nào ở câu đầu.",
+   "translation": "Dịch: Jack là cậu bé đang tặng quà cho mẹ tôi."
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "We employed the lawyer. Julie recommended the lawyer.",
+   "keyword": "",
+   "secondSentenceTemplate": "We employed ______",
+   "answer": "We employed the lawyer who Julie recommended.",
+   "acceptedAnswers": [
+    "We employed the lawyer who Julie recommended.",
+    "the lawyer who Julie recommended.",
+    "We employed the lawyer whom Julie recommended.",
+    "the lawyer whom Julie recommended.",
+    "We employed the lawyer that Julie recommended.",
+    "the lawyer that Julie recommended.",
+    "We employed the lawyer Julie recommended.",
+    "the lawyer Julie recommended."
+   ],
+   "explanation": "Thay tân ngữ chỉ người 'the lawyer' ở câu hai bằng 'who / whom / that' (hoặc lược bỏ trong mệnh đề xác định) đặt ngay sau 'the lawyer'.",
+   "hint": "Tìm danh từ chỉ người lặp lại ở vị trí tân ngữ của câu thứ hai.",
+   "translation": "Dịch: Chúng tôi đã thuê luật sư mà Julie giới thiệu."
+  },
+  {
+   "id": "bt3_11",
+   "number": 11,
+   "firstSentence": "Zoe has a sister. Her sister's name is Juma.",
+   "keyword": "",
+   "secondSentenceTemplate": "Zoe has ______",
+   "answer": "Zoe has a sister whose name is Juma.",
+   "acceptedAnswers": [
+    "Zoe has a sister whose name is Juma.",
+    "a sister whose name is Juma."
+   ],
+   "explanation": "Thay cụm sở hữu 'Her sister's' bằng đại từ quan hệ sở hữu 'whose' đứng ngay trước danh từ 'name'.",
+   "hint": "Chú ý tính từ sở hữu ở câu thứ hai thể hiện mối quan hệ giữa 'a sister' và 'name'.",
+   "translation": "Dịch: Zoe có một người chị/em gái tên là Juma."
+  },
+  {
+   "id": "bt3_12",
+   "number": 12,
+   "firstSentence": "The fruit is on the table. I bought the fruit.",
+   "keyword": "",
+   "secondSentenceTemplate": "The fruit ______",
+   "answer": "The fruit which I bought is on the table.",
+   "acceptedAnswers": [
+    "The fruit which I bought is on the table.",
+    "which I bought is on the table.",
+    "The fruit that I bought is on the table.",
+    "that I bought is on the table.",
+    "The fruit I bought is on the table.",
+    "I bought is on the table."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'the fruit' ở câu hai bằng 'which / that' (hoặc lược bỏ), rồi đặt cả mệnh đề đó ngay sau chủ ngữ 'The fruit'.",
+   "hint": "Đặt mệnh đề quan hệ thay thế cho tân ngữ chỉ vật ngay sau chủ ngữ ở câu đầu.",
+   "translation": "Dịch: Hoa quả mà tôi đã mua đang ở trên bàn."
+  },
+  {
+   "id": "bt3_13",
+   "number": 13,
+   "firstSentence": "The wallet belongs to John. Lucy found the wallet in the garden.",
+   "keyword": "",
+   "secondSentenceTemplate": "The wallet ______",
+   "answer": "The wallet which Lucy found in the garden belongs to John.",
+   "acceptedAnswers": [
+    "The wallet which Lucy found in the garden belongs to John.",
+    "which Lucy found in the garden belongs to John.",
+    "The wallet that Lucy found in the garden belongs to John.",
+    "that Lucy found in the garden belongs to John.",
+    "The wallet Lucy found in the garden belongs to John.",
+    "Lucy found in the garden belongs to John."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'the wallet' bằng 'which / that' (hoặc lược bỏ) và đặt ngay sau 'The wallet'.",
+   "hint": "Tìm danh từ chỉ vật lặp lại ở câu thứ hai và chèn mệnh đề quan hệ ngay sau chủ ngữ câu đầu.",
+   "translation": "Dịch: Chiếc ví mà Lucy tìm thấy trong vườn là của John."
+  },
+  {
+   "id": "bt3_14",
+   "number": 14,
+   "firstSentence": "The food was delicious. David cooked the food.",
+   "keyword": "",
+   "secondSentenceTemplate": "The food ______",
+   "answer": "The food which David cooked was delicious.",
+   "acceptedAnswers": [
+    "The food which David cooked was delicious.",
+    "which David cooked was delicious.",
+    "The food that David cooked was delicious.",
+    "that David cooked was delicious.",
+    "The food David cooked was delicious.",
+    "David cooked was delicious."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'the food' bằng 'which / that' (hoặc lược bỏ) và chèn ngay sau chủ ngữ 'The food'.",
+   "hint": "Xác định tân ngữ chỉ vật lặp lại ở câu thứ hai để đưa lên ngay sau chủ ngữ câu đầu.",
+   "translation": "Dịch: Món ăn mà David đã nấu rất ngon."
+  },
+  {
+   "id": "bt3_15",
+   "number": 15,
+   "firstSentence": "The car was stolen. My father gave me the car.",
+   "keyword": "",
+   "secondSentenceTemplate": "The car ______",
+   "answer": "The car which my father gave me was stolen.",
+   "acceptedAnswers": [
+    "The car which my father gave me was stolen.",
+    "which my father gave me was stolen.",
+    "The car that my father gave me was stolen.",
+    "that my father gave me was stolen.",
+    "The car my father gave me was stolen.",
+    "my father gave me was stolen."
+   ],
+   "explanation": "Thay tân ngữ chỉ vật 'the car' bằng 'which / that' (hoặc lược bỏ), sau đó đặt mệnh đề quan hệ ngay sau chủ ngữ 'The car'.",
+   "hint": "Chú ý danh từ chỉ vật lặp lại ở cuối câu thứ hai đóng vai trò tân ngữ.",
+   "translation": "Dịch: Chiếc ô tô mà bố tôi tặng cho tôi đã bị đánh cắp."
+  }
+ ]
+}

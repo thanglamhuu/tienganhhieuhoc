@@ -1,0 +1,29 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 20: Mối liên quan giữa quá khứ đơn và hiện tại hoàn thành", bài tập "BT 1. Viết lại câu không thay đổi nghĩa". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn (1-2 câu) về cấu trúc dùng để viết lại;
+4) viết "alt": mảng các câu viết lại KHÁC cũng đúng, cùng nghĩa và PHẢI bắt đầu bằng đúng phần đầu đã cho (viết đầy đủ cả câu), không có thì [];
+5) viết "vi": bản dịch tiếng Việt của câu viết lại.
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":"...","alt":["..."],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. This is the first time he went abroad.  ⇒ He hasn't …  → đáp án: He hasn't gone abroad before. / He hasn't been abroad before.
+2. This is the first time I had such a delicious meal.  ⇒ I haven't …  → đáp án: I haven't had such a delicious meal before. / I haven't had a delicious meal like this before.
+3. She hasn't played this game well before.  ⇒ This is …  → đáp án: This is the first time she has played this game well. / This is the first time she has played this game.
+4. She started driving 1 month ago.  ⇒ She has …  → đáp án: She has driven for 1 month. / She has been driving for 1 month. / She has driven for one month.
+5. We began eating when it started to rain.  ⇒ We have …  → đáp án: We have eaten since it started to rain. / We have been eating since it started to rain.
+6. She has taught the children in this remote village for five months.  ⇒ She started …  → đáp án: She started teaching the children in this remote village five months ago. / She started to teach the children in this remote village five months ago.
+7. I have lived in Ho Chi Minh City since I was 8.  ⇒ I began …  → đáp án: I began living in Ho Chi Minh City when I was 8. / I began to live in Ho Chi Minh City when I was 8.
+8. I last had my hair cut when I left her.  ⇒ I haven't …  → đáp án: I haven't had my hair cut since I left her.
+9. They last talked to each other two months ago.  ⇒ They haven't …  → đáp án: They haven't talked to each other for two months.
+10. She hasn't had a swim for five years.  ⇒ She last …  → đáp án: She last had a swim five years ago.
+11. I haven't met Linda for 2 weeks.  ⇒ I last …  → đáp án: I last met Linda 2 weeks ago. / I last met Linda two weeks ago.
+12. The last time she kissed me was 5 months ago.  ⇒ She hasn't …  → đáp án: She hasn't kissed me for 5 months. / She hasn't kissed me for five months.
+13. The last time she saw her elder sister was in 1999.  ⇒ She hasn't …  → đáp án: She hasn't seen her elder sister since 1999.
+14. He hasn't written to me since April.  ⇒ The last time …  → đáp án: The last time he wrote to me was in April. / The last time he wrote to me was April.
+15. I haven't seen him for 8 days.  ⇒ The last time …  → đáp án: The last time I saw him was 8 days ago. / The last time I saw him was eight days ago.
+16. It is a long time since we last met.  ⇒ We haven't …  → đáp án: We haven't met for a long time.
+17. It is 5 years since I last visited my grandparents.  ⇒ I haven't …  → đáp án: I haven't visited my grandparents for 5 years. / I haven't visited my grandparents for five years.
+18. I haven't taken a bath since Monday.  ⇒ The last time …  → đáp án: The last time I took a bath was on Monday. / The last time I took a bath was Monday.
+19. When did you have it?  ⇒ How long …  → đáp án: How long have you had it?
+20. How long have you had that bag?  ⇒ When …  → đáp án: When did you buy that bag? / When did you get that bag?

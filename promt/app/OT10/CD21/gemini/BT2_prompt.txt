@@ -1,0 +1,48 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 21: Cấu tạo của từ (Word Form)", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Faraday made many ___ in the field of physics and chemistry.  A. discover  B. discoveries  C. discovered  D. discovering  → đáp án: B
+2. Faraday was an ___ in Davy's laboratory.  A. assistance  B. assist  C. assistant  D. assisted  → đáp án: C
+3. The generator is one of Faraday's most important ___.  A. achievements  B. achievement  C. achieve  D. achieving  → đáp án: A
+4. We will ___ our English vocabulary if we read English books every day.  A. rich  B. richness  C. enrich  D. richly  → đáp án: C
+5. You study very well. It's ___ that you will fail the exam.  A. possible  B. impossible  C. possibility  D. impossibility  → đáp án: B
+6. Lan always shares her ___ with me.  A. sadness  B. sad  C. sadly  D. unsad  → đáp án: A
+7. These children have the ___ to imitate animals' voices.  A. able  B. ability  C. disable  D. disability  → đáp án: B
+8. Money doesn't bring ___ to man.  A. happy  B. happiness  C. happily  D. unhappy  → đáp án: B
+9. Good students aren't ___ intelligent students.  A. necessary  B. necessity  C. necessarily  D. unnecessary  → đáp án: C
+10. I don't believe what he has just said. It is ___.  A. reason  B. unreasonable  C. reasonably  D. reasoning  → đáp án: B
+11. The teacher does everything in order to ___ her students.  A. courage  B. encourage  C. encouragement  D. encouraged  → đáp án: B
+12. Please decide what you want to do. You must make a ___.  A. decide  B. decision  C. decisive  D. decisively  → đáp án: B
+13. As an ___, Mr. Pike is very worried about the increase in juvenile delinquency.  A. educate  B. education  C. educator  D. educative  → đáp án: C
+14. The Minister of Education and Training appeared on TV last night to ___ his new policy.  A. public  B. publicly  C. publicize  D. publicizing  → đáp án: C
+15. He is interested in the ___ of old buildings.  A. preserve  B. preservation  C. preservative  D. preserved  → đáp án: B
+16. He has very high ___ of his only son.  A. expect  B. expectations  C. expected  D. expectedly  → đáp án: B
+17. Farmers need to ___ crops.  A. rotation  B. rotate  C. rotational  D. rotationally  → đáp án: B
+18. He doesn't have a job. He is ___.  A. employed  B. unemployed  C. employer  D. employee  → đáp án: B
+19. We have to ___ the natural resources of our country.  A. conservational  B. conserve  C. conserved  D. conservation  → đáp án: B
+20. The industrial ___ will lead to the country's prosperity.  A. develop  B. development  C. developing  D. developed  → đáp án: B
+21. Forests must be managed ___.  A. careless  B. careful  C. carefully  D. care  → đáp án: C
+22. The little boy felt very ___ because his parents did not let him go with them.  A. disappoint  B. disappointment  C. disappointed  D. disappointing  → đáp án: C
+23. Your new dress makes you more ___.  A. beauty  B. beautiful  C. beautify  D. beautifully  → đáp án: B
+24. There are a lot of ___ differences in England.  A. region  B. regional  C. regionally  D. regions  → đáp án: B
+25. The surgeons tried their best to save his life, but unfortunately the operation was ___.  A. success  B. successful  C. unsuccessful  D. successfully  → đáp án: C
+26. ___ waste is one of the causes of air pollution.  A. Industrialization  B. Industrial  C. Industry  D. Industrious  → đáp án: B
+27. Mount Vesuvius is an ___ volcano.  A. act  B. active  C. action  D. activity  → đáp án: B
+28. He has been very interested in doing research on ___ since he was at high school.  A. biology  B. biological  C. biologist  D. biologically  → đáp án: A
+29. You are old enough to take ___ for what you have done.  A. responsible  B. responsibility  C. responsibly  D. irresponsible  → đáp án: B
+30. The interviews with parents showed that the vast majority were ___ of teachers.  A. support  B. supportive  C. supporter  D. supporting  → đáp án: B
+31. For ___ reasons, passengers are requested not to leave any luggage unattended.  A. secure  B. securely  C. security  D. securing  → đáp án: C
+32. We are impressed by his ___ to help us with the hard mission.  A. will  B. willing  C. willingness  D. willingly  → đáp án: C
+33. The more ___ and positive you look, the better you will feel.  A. confide  B. confident  C. confidently  D. confidence  → đáp án: B
+34. Many Vietnamese people ___ their lives for the revolutionary cause of the nation.  A. sacrifice  B. sacrificed  C. sacrificial  D. sacrificially  → đáp án: B
+35. What could be more ___ than a wedding on a tropical island?  A. romance  B. romantic  C. romanticize  D. romanticism  → đáp án: B
+36. Though their performance was not perfect yet, the students held the audience's ___ until the end.  A. attentive  B. attention  C. attentively  D. attentional  → đáp án: B
+37. Both Asian and Western students seem ___ about how to answer the questionnaire of the survey.  A. confusedly  B. confused  C. confusing  D. confusion  → đáp án: B
+38. She was ___ unaware of the embarrassing situation due to her different cultural background.  A. complete  B. completed  C. completing  D. completely  → đáp án: D
+39. What is more important to you, intelligence or ___?  A. attraction  B. attractiveness  C. attractive  D. attract  → đáp án: B
+40. Children who are isolated and lonely seem to have poor language and ___.  A. communicator  B. communication  C. communicative  D. communicate  → đáp án: B

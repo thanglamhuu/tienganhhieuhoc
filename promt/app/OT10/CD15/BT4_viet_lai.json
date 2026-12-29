@@ -1,0 +1,82 @@
+{
+ "title": "BT 4. Dùng giới từ đặt trước đại từ quan hệ",
+ "type": "key_word_transformation",
+ "instruction": "Đưa **giới từ lên trước whom / which** (không dùng that, who sau giới từ).",
+ "questions": [
+  {
+   "id": "bt4_1",
+   "number": 1,
+   "firstSentence": "She is a woman. I told you about her.",
+   "keyword": "",
+   "secondSentenceTemplate": "She is ______",
+   "answer": "She is a woman about whom I told you.",
+   "acceptedAnswers": [
+    "She is a woman about whom I told you.",
+    "a woman about whom I told you."
+   ],
+   "explanation": "Đưa giới từ 'about' lên trước đại từ quan hệ tân ngữ chỉ người 'whom' để thay thế cho 'about her'.",
+   "hint": "Xác định giới từ đi kèm động từ ở câu hai và danh từ chỉ người mà nó thay thế để đặt giới từ trước đại từ quan hệ thích hợp.",
+   "translation": "Dịch: Cô ấy là người phụ nữ mà tôi đã kể cho bạn nghe."
+  },
+  {
+   "id": "bt4_2",
+   "number": 2,
+   "firstSentence": "I'll give you an address. You should write to it.",
+   "keyword": "",
+   "secondSentenceTemplate": "I'll give ______",
+   "answer": "I'll give you an address to which you should write.",
+   "acceptedAnswers": [
+    "I'll give you an address to which you should write.",
+    "you an address to which you should write."
+   ],
+   "explanation": "Đưa giới từ 'to' lên trước đại từ quan hệ chỉ vật 'which' để thay thế cho 'to it' (bổ nghĩa cho 'an address').",
+   "hint": "Chú ý giới từ ở cuối câu thứ hai và xác định danh từ ở câu đầu chỉ người hay vật.",
+   "translation": "Dịch: Tôi sẽ cho bạn một địa chỉ mà bạn nên viết thư tới."
+  },
+  {
+   "id": "bt4_3",
+   "number": 3,
+   "firstSentence": "The picture is beautiful. She was looking at it.",
+   "keyword": "",
+   "secondSentenceTemplate": "The picture ______",
+   "answer": "The picture at which she was looking is beautiful.",
+   "acceptedAnswers": [
+    "The picture at which she was looking is beautiful.",
+    "at which she was looking is beautiful."
+   ],
+   "explanation": "Đưa giới từ 'at' lên trước đại từ quan hệ chỉ vật 'which' (thay cho 'at it') và đặt cả mệnh đề ngay sau chủ ngữ 'The picture'.",
+   "hint": "Tìm giới từ đi với động từ 'looking' ở câu hai và chèn mệnh đề quan hệ ngay sau chủ ngữ câu đầu.",
+   "translation": "Dịch: Bức tranh mà cô ấy đang ngắm rất đẹp."
+  },
+  {
+   "id": "bt4_4",
+   "number": 4,
+   "firstSentence": "The movie is fantastic. They are talking about it.",
+   "keyword": "",
+   "secondSentenceTemplate": "The movie ______",
+   "answer": "The movie about which they are talking is fantastic.",
+   "acceptedAnswers": [
+    "The movie about which they are talking is fantastic.",
+    "about which they are talking is fantastic."
+   ],
+   "explanation": "Đưa giới từ 'about' lên trước đại từ quan hệ chỉ vật 'which' (thay cho 'about it') rồi chèn ngay sau chủ ngữ 'The movie'.",
+   "hint": "Xác định giới từ đi với 'talking' ở câu thứ hai và đặt mệnh đề quan hệ ngay sau danh từ 'The movie'.",
+   "translation": "Dịch: Bộ phim mà họ đang nói tới thật tuyệt vời."
+  },
+  {
+   "id": "bt4_5",
+   "number": 5,
+   "firstSentence": "The song was interesting. We listened to it last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "The song ______",
+   "answer": "The song to which we listened last night was interesting.",
+   "acceptedAnswers": [
+    "The song to which we listened last night was interesting.",
+    "to which we listened last night was interesting."
+   ],
+   "explanation": "Đưa giới từ 'to' lên trước đại từ quan hệ chỉ vật 'which' (thay cho 'to it') và đặt ngay sau 'The song'.",
+   "hint": "Chú ý cụm 'listened to it' ở câu thứ hai để đưa giới từ lên trước đại từ quan hệ chỉ vật.",
+   "translation": "Dịch: Bài hát mà chúng tôi đã nghe tối qua rất hay."
+  }
+ ]
+}

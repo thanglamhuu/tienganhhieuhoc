@@ -1,0 +1,175 @@
+{
+ "title": "BT 3. Hoàn thành những câu sau với dạng đúng của động từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chọn động từ trong khung và chia cho đúng (V-ing hoặc (should) + V).",
+ "wordBank": [
+  "get",
+  "play",
+  "hold",
+  "visit",
+  "buy",
+  "go",
+  "rewrite",
+  "travel",
+  "pay",
+  "carry"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "My foreign friend suggested [gap] sightseeing in the suburbs this weekend.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "Ta có cụm 'go sightseeing' (đi ngắm cảnh); vì đứng ngay sau 'suggested' không có 'that' nên 'go' chia thành 'going'."
+    }
+   ],
+   "hint": "Tìm cụm từ chỉ hoạt động đi ngắm cảnh và chú ý ngay sau 'suggested' không có 'that'.",
+   "translation": "Dịch: Người bạn nước ngoài của tôi gợi ý đi ngắm cảnh ở vùng ngoại ô vào cuối tuần này."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "Mrs. Brown suggested [gap] the most famous tourist attractions in Vietnam this summer holiday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "visiting"
+     ],
+     "explanation": "Động từ 'visit' hợp nghĩa với 'tourist attractions' (địa điểm du lịch); sau 'suggested' không có 'that' nên dùng V-ing."
+    }
+   ],
+   "hint": "Chọn động từ mang nghĩa 'tham quan' các địa điểm du lịch và chia đúng dạng sau 'suggested'.",
+   "translation": "Dịch: Bà Brown gợi ý tham quan những địa điểm du lịch nổi tiếng nhất ở Việt Nam vào kỳ nghỉ hè này."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "My mom suggested that I [gap] back my energy after studying hard by going shopping.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "should get",
+      "get"
+     ],
+     "explanation": "Ta có cụm 'get back one's energy' (lấy lại năng lượng); sau 'suggested that + S' dùng '(should) + V nguyên thể'."
+    }
+   ],
+   "hint": "Tìm động từ đi với 'back my energy' (lấy lại năng lượng) và chú ý cấu trúc 'suggested that I'.",
+   "translation": "Dịch: Mẹ tôi gợi ý rằng tôi nên lấy lại năng lượng sau khi học tập vất vả bằng cách đi mua sắm."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "Peter suggested that I [gap] my children some bracelets as souvenirs after my business trip to China.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "should buy",
+      "buy"
+     ],
+     "explanation": "Động từ 'buy' hợp nghĩa với 'some bracelets as souvenirs'; sau 'suggested that + S' dùng '(should) + V nguyên thể'."
+    }
+   ],
+   "hint": "Chọn động từ phù hợp với việc mua vòng tay làm quà lưu niệm và chia theo cấu trúc 'suggested that I'.",
+   "translation": "Dịch: Peter gợi ý rằng tôi nên mua cho các con mình vài chiếc vòng tay làm quà lưu niệm sau chuyến công tác Trung Quốc."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "Mary suggested that we [gap] to the South of Vietnam this summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "should travel",
+      "travel"
+     ],
+     "explanation": "Động từ 'travel' hợp nghĩa với 'to the South of Vietnam'; sau 'suggested that + S' dùng '(should) + V nguyên thể'."
+    }
+   ],
+   "hint": "Tìm động từ mang nghĩa 'du lịch/đi đến' miền Nam và chia theo cấu trúc 'suggested that we'.",
+   "translation": "Dịch: Mary gợi ý rằng chúng tôi nên đi du lịch vào miền Nam Việt Nam mùa hè này."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "Did the teacher suggest that we [gap] a project on preserving wonders of Vietnam?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "should carry out",
+      "carry out"
+     ],
+     "explanation": "📝 Khung từ chỉ cho 'carry', cụm đúng là **carry out** a project (thực hiện dự án). Cụm động từ 'carry out a project' nghĩa là tiến hành/thực hiện dự án; sau 'suggest that + S' dùng '(should) + V nguyên thể'."
+    }
+   ],
+   "hint": "Tìm động từ đi với 'out a project' (tiến hành một dự án) và chú ý câu có 'suggest that we'.",
+   "translation": "Dịch: Có phải giáo viên đã gợi ý rằng chúng ta nên thực hiện một dự án về bảo tồn các kỳ quan của Việt Nam không?"
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "Peter suggests [gap] a small party to celebrate his friend's birthday tomorrow.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "holding"
+     ],
+     "explanation": "Ta có cụm 'hold a party' (tổ chức một bữa tiệc); vì đứng ngay sau 'suggests' không có 'that' nên chia thành 'holding'."
+    }
+   ],
+   "hint": "Chọn động từ đi với 'a small party' (tổ chức tiệc) và chú ý ngay sau 'suggests' không có 'that'.",
+   "translation": "Dịch: Peter gợi ý tổ chức một bữa tiệc nhỏ để mừng sinh nhật bạn của anh ấy vào ngày mai."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "My uncle suggested that our family [gap] a visit to Huong Pagoda.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "should pay",
+      "pay"
+     ],
+     "explanation": "Ta có cụm cố định 'pay a visit to + địa điểm' (ghé thăm); sau 'suggested that + S' dùng '(should) + V nguyên thể'."
+    }
+   ],
+   "hint": "Chú ý cụm từ cố định '___ a visit to' (ghé thăm nơi nào) sau cấu trúc 'suggested that our family'.",
+   "translation": "Dịch: Chú tôi gợi ý rằng gia đình chúng tôi nên ghé thăm chùa Hương."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "Peter suggests [gap] badminton every day after school.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "playing"
+     ],
+     "explanation": "Ta dùng 'play' với môn thể thao 'badminton'; sau 'suggests' không có mệnh đề 'that' nên dùng V-ing."
+    }
+   ],
+   "hint": "Tìm động từ đi với môn thể thao 'badminton' và chia đúng dạng ngay sau 'suggests'.",
+   "translation": "Dịch: Peter gợi ý chơi cầu lông mỗi ngày sau giờ học."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "The teacher suggested that I should [gap] my essay and submit it later.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rewrite"
+     ],
+     "explanation": "Động từ 'rewrite' (viết lại) hợp nghĩa với 'my essay'; vì phía trước đã có 'should' nên ta chỉ cần điền động từ nguyên thể."
+    }
+   ],
+   "hint": "Chọn động từ hợp nghĩa với bài luận 'my essay' và chú ý đã có sẵn trợ động từ 'should' trước chỗ trống.",
+   "translation": "Dịch: Giáo viên gợi ý rằng tôi nên viết lại bài luận của mình và nộp sau."
+  }
+ ]
+}

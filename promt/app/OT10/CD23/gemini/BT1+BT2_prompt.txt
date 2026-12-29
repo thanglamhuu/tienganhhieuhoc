@@ -1,0 +1,41 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 23: Liên từ (Conjunctions)", bài tập "BT 1. Viết lại các câu sau với từ gợi ý"; "BT 2. Viết lại câu với từ gợi ý". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn (1-2 câu) về cấu trúc dùng để viết lại;
+4) viết "alt": mảng các câu viết lại KHÁC cũng đúng, cùng nghĩa và PHẢI bắt đầu bằng đúng phần đầu đã cho (viết đầy đủ cả câu), không có thì [];
+5) viết "vi": bản dịch tiếng Việt của câu viết lại.
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":"...","alt":["..."],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+--- BT 1. Viết lại các câu sau với từ gợi ý
+BT1.1. My father has a very good health. He seldom takes any medicines. (SUCH... THAT)  ⇒ My father has such …  → đáp án: My father has such good health that he seldom takes any medicines. / My father has such a good health that he seldom takes any medicines.
+BT1.2. This coffee is so strong that I can't drink it. (SUCH... THAT)  ⇒ It is such …  → đáp án: It is such strong coffee that I can't drink it.
+BT1.3. Mary's voice is so beautiful that we all like to hear her sing. (SUCH... THAT)  ⇒ Mary has such …  → đáp án: Mary has such a beautiful voice that we all like to hear her sing.
+BT1.4. My friend is very strong. He can lift up the table himself. (SO... THAT)  ⇒ My friend is so …  → đáp án: My friend is so strong that he can lift up the table himself.
+BT1.5. Bill is such an intelligent boy that he is always at the top of his class. (SO... THAT)  ⇒ Bill is so …  → đáp án: Bill is so intelligent that he is always at the top of his class.
+BT1.6. The shelf is too high for the boy to reach. (SO... THAT)  ⇒ The shelf is so …  → đáp án: The shelf is so high that the boy can't reach it. / The shelf is so high that the boy cannot reach it.
+BT1.7. I have many problems. I can use all the help you can give me. (SO... THAT)  ⇒ I have so …  → đáp án: I have so many problems that I can use all the help you can give me.
+BT1.8. The house is so expensive that we can't afford to buy it. (TOO)  ⇒ The house is too …  → đáp án: The house is too expensive for us to buy. / The house is too expensive for us to afford.
+BT1.9. The map is so old that I can't read it. (TOO)  ⇒ The map is too …  → đáp án: The map is too old for me to read.
+BT1.10. The film is so good that I can't miss it. (TOO)  ⇒ The film is too …  → đáp án: The film is too good for me to miss.
+BT1.11. The ladder wasn't long enough to reach the window. (TOO)  ⇒ The ladder was too …  → đáp án: The ladder was too short to reach the window.
+BT1.12. This room is too small for us to hold the meeting. (ENOUGH)  ⇒ This room is not …  → đáp án: This room is not large enough for us to hold the meeting. / This room is not big enough for us to hold the meeting.
+BT1.13. The test was so difficult that we couldn't do it. (ENOUGH)  ⇒ The test was not …  → đáp án: The test was not easy enough for us to do.
+BT1.14. He spoke so fast that we couldn't hear him well. (ENOUGH)  ⇒ He didn't speak …  → đáp án: He didn't speak slowly enough for us to hear well. / He didn't speak slowly enough for us to hear him well.
+BT1.15. It was too late for them to go to the movies. (ENOUGH)  ⇒ It was not …  → đáp án: It was not early enough for them to go to the movies.
+--- BT 2. Viết lại câu với từ gợi ý
+BT2.1. Jim is on holiday and so is Carol. (BOTH)  ⇒ Both …  → đáp án: Both Jim and Carol are on holiday.
+BT2.2. I like Tom and I also like Peter. (BOTH)  ⇒ I like both …  → đáp án: I like both Tom and Peter.
+BT2.3. His parents as well as his brother are going to Halong Bay next Sunday. (BOTH)  ⇒ Both …  → đáp án: Both his parents and his brother are going to Halong Bay next Sunday.
+BT2.4. She was really frightened when hearing the noise from the forest and so did I. (BOTH)  ⇒ Both …  → đáp án: Both she and I were really frightened when hearing the noise from the forest.
+BT2.5. It is a very boring film. It is very long too. (NOT ONLY)  ⇒ The film is not only …  → đáp án: The film is not only boring but also long. / The film is not only very boring but also very long.
+BT2.6. Helen lost her passport at the airport. She also lost her wallet there. (NOT ONLY)  ⇒ Helen lost not only …  → đáp án: Helen lost not only her passport but also her wallet at the airport.
+BT2.7. It is the cheapest as well as the nicest watch. (NOT ONLY)  ⇒ The watch is not only …  → đáp án: The watch is not only the cheapest but also the nicest.
+BT2.8. George doesn't smoke and he doesn't drink. (NEITHER)  ⇒ George neither …  → đáp án: George neither smokes nor drinks.
+BT2.9. Jim hasn't got a car. Carol hasn't got a car, either. (NEITHER)  ⇒ Neither …  → đáp án: Neither Jim nor Carol has got a car.
+BT2.10. I don't like either horror film or action film. (NEITHER)  ⇒ I like neither …  → đáp án: I like neither horror film nor action film. / I like neither horror films nor action films.
+BT2.11. She didn't write and she didn't phone. (NEITHER)  ⇒ She neither …  → đáp án: She neither wrote nor phoned.
+BT2.12. On Friday evening, sometimes I go to the cinema, sometimes I stay at home and watch TV. (EITHER)  ⇒ On Friday evening, I either …  → đáp án: On Friday evening, I either go to the cinema or stay at home and watch TV.
+BT2.13. I like neither watching TV nor reading a novel before going to bed. (EITHER)  ⇒ I don't like either …  → đáp án: I don't like either watching TV or reading a novel before going to bed.
+BT2.14. They can't begin working on Monday. They can't begin working on Wednesday. (EITHER)  ⇒ They can't begin working either …  → đáp án: They can't begin working either on Monday or on Wednesday.
+BT2.15. My sister didn't watch TV last night. She didn't listen to music last night. (EITHER)  ⇒ My sister didn't either …  → đáp án: My sister didn't either watch TV or listen to music last night.

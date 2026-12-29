@@ -1,0 +1,36 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 13. Đọc đoạn văn và chọn đáp án đúng"; "BT 14. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 13. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+Almost all our energy comes from oil, coal, and natural gas. We call them fossil fuels. The earth's fossil fuels are running out. What will happen when there is no oil, coal and gas on the earth? Scientists are trying to find and use other alternative sources of energy. We can use energy from the sun, the wind, and the water. Solar energy is **unlimited**. The sun supplies all the energy used to grow plants, to evaporate water for rain, and to maintain the temperature of the planet. All are necessary for human life. If we are able to collect solar energy, we will be sure to have this source of power.
+
+Another source of energy from nature is the wind. Wind power is clean and plentiful. Energy from the wind has been used for centuries to move ships, grind grain, pump water and do other kinds of work. In more recent time, wind power has been used to generate electricity.
+
+Water can also provide power. For a long time, people have used water to power machines. Some early uses of water power were to mill grain, saw wood and power machinery for the textile industry. Today water power is mostly used to generate electricity.
+Câu hỏi:
+BT13.1. The fossil fuels on Earth are ___.  A. unlimited  B. being used up  C. renewable  D. not used now  → đáp án: B
+BT13.2. Solar energy means the power from the ___.  A. fossil fuel  B. temperature  C. electricity  D. sun  → đáp án: D
+BT13.3. The word "unlimited" in the passage is closest in meaning to ___.  A. limited  B. natural  C. plentiful  D. necessary  → đáp án: C
+BT13.4. Centuries ago, people used wind power to ___.  A. get water from underground  B. grow plants  C. maintain the earth's temperature  D. generate electricity  → đáp án: A
+BT13.5. Nowadays water energy is mainly used to ___.  A. power machinery  B. mill grain  C. saw wood  D. generate electricity  → đáp án: D
+--- BT 14. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+The coronavirus is a kind of virus. Viruses are tiny germs that are so small that you can't see them. They are so (1) ___ that they can float through the air in tiny drops of water, and they can sit on your skin without you feeling them. If some of these germs get inside you, they can use your body to make more germs, and that can make you ill.
+
+There are lots of different sorts (2) ___ coronaviruses and some of them infect people. If you have been infected with one of these coronaviruses, all you probably (3) ___ was a snotty nose or a cough.
+
+But when this completely new coronavirus germ gets inside a human body, it causes (4) ___ illness called COVID-19. When people talk about "catching the coronavirus", they are talking about this illness. Because this coronavirus is new, scientists don't know everything about it yet. But they think that there are two main (5) ___ that people can catch it.
+Câu hỏi:
+BT14.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. big  B. small  C. light  D. heavy  → đáp án: C
+BT14.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. about  B. for  C. with  D. of  → đáp án: D
+BT14.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. had  B. made  C. took  D. caught  → đáp án: A
+BT14.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. a  B. an  C. the  D. Ø (no article)  → đáp án: B
+BT14.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. roads  B. ways  C. behaviours  D. habits  → đáp án: B

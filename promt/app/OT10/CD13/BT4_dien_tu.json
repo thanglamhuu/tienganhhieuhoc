@@ -1,0 +1,170 @@
+{
+ "title": "BT 4. Chia động từ trong câu điều kiện loại 3",
+ "type": "word_bank_gap_fill",
+ "instruction": "Loại 3: **If + had V3, would / could + have V3**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "If I had known that you were in hospital, I (visit) [gap] you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have visited"
+     ],
+     "explanation": "Mệnh đề If dùng quá khứ hoàn thành ('had known') nên đây là câu điều kiện loại 3; mệnh đề chính dùng cấu trúc 'would have + V3/ed'."
+    }
+   ],
+   "hint": "Mệnh đề If có 'had known' (quá khứ hoàn thành) chỉ câu điều kiện loại 3; hãy áp dụng công thức mệnh đề chính của loại 3.",
+   "translation": "Dịch: Nếu tôi biết rằng bạn đã ở trong bệnh viện, tôi đã đến thăm bạn rồi."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "You would have seen my garden at its best if you (be) [gap] here last week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had been"
+     ],
+     "explanation": "Mệnh đề chính có 'would have seen' (câu điều kiện loại 3) nên mệnh đề If chia thì quá khứ hoàn thành 'had + V3/ed'; quá khứ phân từ của 'be' là 'been'."
+    }
+   ],
+   "hint": "Dấu hiệu 'would have seen' ở vế chính và trạng từ 'last week' cho thấy câu điều kiện loại 3; hãy chia vế If ở thì quá khứ hoàn thành.",
+   "translation": "Dịch: Bạn đã được thấy khu vườn của tôi lúc đẹp nhất nếu bạn ở đây tuần trước."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "I shouldn't have believed it if I (not see) [gap] it with my own eyes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hadn't seen",
+      "had not seen"
+     ],
+     "explanation": "Câu điều kiện loại 3 (dấu hiệu 'shouldn't have believed' ở mệnh đề chính) nên mệnh đề If chia thì quá khứ hoàn thành thể phủ định: 'hadn't + V3/ed'."
+    }
+   ],
+   "hint": "Vế chính có 'shouldn't have believed' (tương đương wouldn't have believed); chú ý chia phủ định ở thì quá khứ hoàn thành cho vế If.",
+   "translation": "Dịch: Tôi đã không tin điều đó nếu tôi không tự mình chứng kiến tận mắt."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "If he had asked you, [gap] you (accept) [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Câu hỏi trong mệnh đề chính của câu điều kiện loại 3 cần đảo 'would' lên trước chủ ngữ 'you'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "have accepted"
+     ],
+     "explanation": "Theo sau 'would + S' là 'have + V3/ed'; động từ có quy tắc thêm '-ed'."
+    }
+   ],
+   "hint": "Vế If có 'had asked' (loại 3) và cuối câu có dấu hỏi; hãy đảo trợ động từ lên trước chủ ngữ ở mệnh đề chính.",
+   "translation": "Dịch: Nếu anh ấy hỏi bạn, liệu bạn có đồng ý không?"
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "If he had known the whole story, he (not be) [gap] so angry.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wouldn't have been",
+      "would not have been"
+     ],
+     "explanation": "Mệnh đề If có 'had known' (câu điều kiện loại 3) nên mệnh đề chính dùng thể phủ định 'wouldn't have + V3/ed'."
+    }
+   ],
+   "hint": "Mệnh đề If chia quá khứ hoàn thành ('had known') xác định loại 3; chú ý thể phủ định ở mệnh đề chính.",
+   "translation": "Dịch: Nếu anh ấy biết toàn bộ câu chuyện, anh ấy đã không tức giận đến thế."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "I (offer) [gap] to help him if I had realized that he was ill.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have offered"
+     ],
+     "explanation": "Mệnh đề If có 'had realized' (câu điều kiện loại 3) nên mệnh đề chính chia theo cấu trúc 'would have + V3/ed'."
+    }
+   ],
+   "hint": "Mệnh đề If đứng sau có 'had realized' (loại 3); hãy áp dụng công thức mệnh đề chính của câu điều kiện loại 3.",
+   "translation": "Dịch: Tôi đã đề nghị giúp anh ấy nếu tôi nhận ra anh ấy bị ốm."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "If you had left that wasp alone, it (not sting) [gap] you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wouldn't have stung",
+      "would not have stung"
+     ],
+     "explanation": "Mệnh đề If chia quá khứ hoàn thành ('had left') nên mệnh đề chính dùng câu điều kiện loại 3 thể phủ định 'wouldn't have + V3/ed'; quá khứ phân từ của 'sting' là 'stung'."
+    }
+   ],
+   "hint": "Vế If có 'had left' (loại 3); chú ý dạng quá khứ phân từ bất quy tắc của động từ 'sting' ở thể phủ định.",
+   "translation": "Dịch: Nếu bạn để yên con ong bắp cày đó, nó đã không đốt bạn."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "If I (realize) [gap] what a bad driver you were, I wouldn't have come with you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had realized",
+      "had realised"
+     ],
+     "explanation": "Mệnh đề chính có 'wouldn't have come' (câu điều kiện loại 3) nên mệnh đề If chia thì quá khứ hoàn thành 'had + V3/ed'."
+    }
+   ],
+   "hint": "Mệnh đề chính có 'wouldn't have come' (loại 3); hãy chia vế If ở thì quá khứ hoàn thành.",
+   "translation": "Dịch: Nếu tôi nhận ra bạn lái xe tệ đến mức nào, tôi đã không đi cùng bạn."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "If I had realized that the traffic lights were red, I (stop) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have stopped"
+     ],
+     "explanation": "Mệnh đề If có 'had realized' (loại 3) nên mệnh đề chính dùng 'would have + V3/ed'; 'stop' gấp đôi chữ 'p' trước khi thêm '-ed'."
+    }
+   ],
+   "hint": "Vế If có 'had realized' (loại 3); khi thêm '-ed' cho động từ 'stop', nhớ quy tắc gấp đôi phụ âm cuối.",
+   "translation": "Dịch: Nếu tôi nhận ra đèn giao thông màu đỏ, tôi đã dừng lại rồi."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "But for the fog, we (reach) [gap] our destination ages ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have reached"
+     ],
+     "explanation": "Cấu trúc 'But for + danh từ' kết hợp với 'ages ago' diễn tả giả thiết trái ngược quá khứ (câu điều kiện loại 3), nên mệnh đề chính dùng 'would have + V3/ed'."
+    }
+   ],
+   "hint": "Cấu trúc 'But for + N' tương đương mệnh đề If giả định; dấu hiệu 'ages ago' chỉ sự việc đã qua trong quá khứ.",
+   "translation": "Dịch: Nếu không có sương mù, chúng ta đã đến đích từ rất lâu rồi."
+  }
+ ]
+}

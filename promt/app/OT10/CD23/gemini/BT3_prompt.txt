@@ -1,0 +1,38 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 23: Liên từ (Conjunctions)", bài tập "BT 3. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. ___ of the committee, I'd like to thank you for your generous donation.  A. Instead  B. On behalf  C. According  D. In spite  → đáp án: B
+2. There was nothing they could do ___ leave the cat at the roadside where it had broken down.  A. but  B. instead of  C. than  D. unless  → đáp án: A
+3. I think it's ___ to take a few more pictures.  A. enough light  B. lightly enough  C. light enough  D. enough as light  → đáp án: C
+4. This investigation is not only one that is continuing and worldwide ___ we expect to continue for quite some time.  A. but one also that  B. but one that also  C. but also one that  D. but that also one  → đáp án: C
+5. A few natural elements exist in ___ that they are rarely seen in their natural environments.  A. such small quantities  B. so small quantities  C. very small quantities  D. small quantity  → đáp án: A
+6. He always did well at school ___ having his early education disrupted by illness.  A. apart from  B. in spite of  C. in addition to  D. because of  → đáp án: B
+7. ___ of all of us who are here tonight, I would like to thank Mr. Jones for his talk.  A. In person  B. Instead  C. On account  D. On behalf  → đáp án: D
+8. John swims very well and ___ does his brother.  A. also  B. even  C. so  D. too  → đáp án: C
+9. When he came to the counter to pay, he found that he had ___ cash ___ his credit card with him.  A. either / or  B. neither / nor  C. both / and  D. not / neither  → đáp án: B
+10. The firemen did well ___ their preparation for catastrophic gas explosions.  A. although  B. because  C. despite  D. because of  → đáp án: D
+11. ___ there have been many changes in his life, he remains a nice man to everyone.  A. However  B. Although  C. Because  D. Despite  → đáp án: B
+12. We've had ___ problems with our new computer that we had to send it back to the shop.  A. so  B. such  C. enough  D. too  → đáp án: B
+13. The doctor decided to give her a thorough examination ___ he could identify the causes of her illness.  A. unless  B. after  C. so as  D. so that  → đáp án: D
+14. ___ hungry I am, I never seem to be able to finish off a whole pizza.  A. Wherever  B. Whatever  C. Whenever  D. However  → đáp án: D
+15. You should take regular exercise ___ sitting in front of the television all day.  A. in spite of  B. instead of  C. without  D. even  → đáp án: B
+16. There are ___ that not only governments but also individuals should join hands to tackle.  A. too numerous environmental problems  B. such a lot of environmental problems  C. so fewer environmental problems  D. such many environmental problem  → đáp án: B
+17. She started to laugh, ___ herself.  A. in spite of  B. on account of  C. in addition to  D. even though  → đáp án: A
+18. "You should stop working too hard ___ you'll get sick."  A. otherwise  B. if  C. in case  D. whereas  → đáp án: A
+19. You may get malaria ___ you are bitten by a mosquito.  A. if  B. so that  C. though  D. unless  → đáp án: A
+20. She got the job ___ the fact that she had very little experience.  A. although  B. because of  C. despite  D. because  → đáp án: C
+21. I studied English for four years in high school. ___, I had trouble talking with people when I was traveling in the US.  A. Therefore  B. Otherwise  C. Although  D. However  → đáp án: D
+22. My sister won't go to the party tonight and ___.  A. so will I  B. I will too  C. neither will I  D. I will neither  → đáp án: C
+23. I will stand here and wait for you ___ you come back.  A. because  B. though  C. so  D. until  → đáp án: D
+24. Businesses will not survive ___ they satisfy their customers.  A. otherwise  B. in case  C. unless  D. if  → đáp án: C
+25. In Britain, most shops close at 6 pm, ___ in other countries they often open in the evening, too.  A. despite  B. moreover  C. nevertheless  D. whereas  → đáp án: D
+26. ___ his income of current job is relatively low, he finds it difficult to make ends meet.  A. Although  B. As  C. Because of  D. In spite of  → đáp án: B
+27. ___ Allan's inexperience as a midfielder, he played well and scored a decisive goal in the final match.  A. Since  B. Although  C. Despite  D. Because of  → đáp án: C
+28. ___, he walked to the station.  A. In spite being tired  B. Despite of tiredness  C. Although to be tired  D. Despite being tired  → đáp án: D
+29. ___ busy she is, she manages to pick her children up after school every day.  A. However  B. Although  C. Despite  D. Because  → đáp án: A
+30. Her eyes are red and puffy ___ she has been crying a lot.  A. although  B. since  C. because of  D. despite  → đáp án: B

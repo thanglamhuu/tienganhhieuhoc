@@ -1,0 +1,323 @@
+{
+ "title": "BT 3. Chia động từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "**used to + V** hay **be/get used to + V-ing**? Chia động từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "When I was a student, I used to (work) [gap] in a bar.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "work"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('When I was a student')."
+    }
+   ],
+   "hint": "Phân biệt cấu trúc 'used to' (không có be/get phía trước) thì theo sau là động từ nguyên thể hay V-ing?",
+   "translation": "Dịch: Khi còn là sinh viên, tôi từng làm việc ở một quán bar."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "I will never get used to (work) [gap] nights. I prefer working days.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "working"
+     ],
+     "explanation": "Cấu trúc 'get used to + V-ing' diễn tả việc dần quen với một việc gì đó."
+    }
+   ],
+   "hint": "Chú ý cụm 'get used to' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Tôi sẽ không bao giờ quen được với việc làm ca đêm. Tôi thích làm ban ngày hơn."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "She isn't used to (live) [gap] on her own. The house feels quite empty.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "living"
+     ],
+     "explanation": "Cấu trúc 'be used to + V-ing' diễn tả việc đã quen (hoặc chưa quen) với điều gì đó ở hiện tại."
+    }
+   ],
+   "hint": "Chú ý trước chỗ trống có động từ to be 'isn't used to'.",
+   "translation": "Dịch: Cô ấy chưa quen với việc sống một mình. Ngôi nhà cảm giác khá trống trải."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "When I worked in the city, I used to (get up) [gap] really early.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "get up"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('When I worked in the city')."
+    }
+   ],
+   "hint": "Trước chỗ trống chỉ có 'used to' (không có be/get), chú ý dạng động từ theo sau.",
+   "translation": "Dịch: Khi tôi làm việc ở thành phố, tôi từng thức dậy rất sớm."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "Are you getting used to (live) [gap] in your new house yet?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "living"
+     ],
+     "explanation": "Cấu trúc 'get used to + V-ing' diễn tả quá trình đang làm quen với một hoàn cảnh mới."
+    }
+   ],
+   "hint": "Chú ý cụm 'getting used to' trong câu hỏi.",
+   "translation": "Dịch: Bạn đã dần quen với việc sống trong ngôi nhà mới chưa?"
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "We are not used to (live) [gap] in a cold climate. We're used to a warm one.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "living"
+     ],
+     "explanation": "Cấu trúc 'be used to + V-ing' dùng để nói về sự quen thuộc với một điều kiện nào đó."
+    }
+   ],
+   "hint": "Nhìn cụm 'are not used to' đứng trước ngoặc.",
+   "translation": "Dịch: Chúng tôi không quen sống ở vùng khí hậu lạnh. Chúng tôi quen với khí hậu ấm áp."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "I used to (be) [gap] a gardener. I'm not used to (sit) [gap] in an office all day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' chỉ nghề nghiệp trong quá khứ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "sitting"
+     ],
+     "explanation": "Cấu trúc 'be used to + V-ing' chỉ việc không quen với hành động ở hiện tại."
+    }
+   ],
+   "hint": "Chỗ trống 1 đi sau 'used to' không có be/get; chỗ trống 2 đi sau 'I'm not used to'.",
+   "translation": "Dịch: Tôi từng là một người làm vườn. Tôi không quen ngồi trong văn phòng cả ngày."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "Since I retired from my job, I can't get used to (have) [gap] nothing to do all day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "having"
+     ],
+     "explanation": "Sau 'get used to' ta dùng động từ thêm đuôi -ing (V-ing)."
+    }
+   ],
+   "hint": "Chú ý cụm 'get used to' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Kể từ khi nghỉ hưu, tôi không thể quen với việc chẳng có gì để làm cả ngày."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "In my last job, I used to (wear) [gap] a suit and tie. Now I wear jeans.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wear"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('In my last job')."
+    }
+   ],
+   "hint": "Không có be hay get trước 'used to', chỉ nói về thói quen cũ.",
+   "translation": "Dịch: Ở công việc trước đây, tôi từng mặc vest và thắt cà vạt. Bây giờ tôi mặc quần jean."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "I was just getting used to (wear) [gap] glasses.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wearing"
+     ],
+     "explanation": "Cấu trúc 'get used to + V-ing' diễn tả quá trình dần quen với việc gì."
+    }
+   ],
+   "hint": "Chú ý cụm 'getting used to' trước ngoặc.",
+   "translation": "Dịch: Tôi vừa mới bắt đầu quen với việc đeo kính."
+  },
+  {
+   "id": "bt3_11",
+   "sentence": "I was used to (eat) [gap] at noon when I started school.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "eating"
+     ],
+     "explanation": "Cấu trúc 'be used to + V-ing' ở quá khứ diễn tả việc đã quen với điều gì tại thời điểm đó."
+    }
+   ],
+   "hint": "Chú ý có động từ to be 'was' trước 'used to'.",
+   "translation": "Dịch: Tôi đã quen với việc ăn vào buổi trưa khi tôi bắt đầu đi học."
+  },
+  {
+   "id": "bt3_12",
+   "sentence": "He used to (eat) [gap] dinner at five o'clock.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "eat"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    }
+   ],
+   "hint": "Không có be/get trước 'used to', chỉ thói quen trong quá khứ.",
+   "translation": "Dịch: Anh ấy từng ăn tối vào lúc 5 giờ."
+  },
+  {
+   "id": "bt3_13",
+   "sentence": "When I was young, I used to (swim) [gap] every day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "swim"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    }
+   ],
+   "hint": "Mệnh đề 'When I was young' và 'used to' không có be/get phía trước.",
+   "translation": "Dịch: Khi tôi còn trẻ, tôi từng đi bơi mỗi ngày."
+  },
+  {
+   "id": "bt3_14",
+   "sentence": "He used to (like) [gap] her, but he doesn't anymore.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả tình cảm/trạng thái từng có trong quá khứ."
+    }
+   ],
+   "hint": "Chỉ có 'used to' không đi kèm be/get, vế sau có 'but he doesn't anymore'.",
+   "translation": "Dịch: Anh ấy từng thích cô ấy, nhưng bây giờ thì không nữa."
+  },
+  {
+   "id": "bt3_15",
+   "sentence": "Don't worry, some day you will get used to (speak) [gap] English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "speaking"
+     ],
+     "explanation": "Cấu trúc 'get used to + V-ing' diễn tả việc dần quen với điều gì trong tương lai."
+    }
+   ],
+   "hint": "Chú ý cụm 'get used to' đứng trước động từ trong ngoặc.",
+   "translation": "Dịch: Đừng lo lắng, một ngày nào đó bạn sẽ quen với việc nói tiếng Anh."
+  },
+  {
+   "id": "bt3_16",
+   "sentence": "Lan can't get used to (study) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "studying"
+     ],
+     "explanation": "Sau 'get used to' cần chia động từ ở dạng V-ing."
+    }
+   ],
+   "hint": "Nhìn cụm 'get used to' đứng trước ngoặc.",
+   "translation": "Dịch: Lan không thể quen với việc học tập."
+  },
+  {
+   "id": "bt3_17",
+   "sentence": "He used to (dance) [gap] every night, but now he studies.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "dance"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    }
+   ],
+   "hint": "Không có be/get trước 'used to', vế sau đối lập ở hiện tại.",
+   "translation": "Dịch: Anh ấy từng đi nhảy mỗi tối, nhưng bây giờ anh ấy học bài."
+  },
+  {
+   "id": "bt3_18",
+   "sentence": "Adam is used to (sleep) [gap] late on the weekends.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "sleeping"
+     ],
+     "explanation": "Cấu trúc 'be used to + V-ing' diễn tả thói quen đã trở nên quen thuộc ở hiện tại."
+    }
+   ],
+   "hint": "Chú ý có động từ to be 'is' trước 'used to'.",
+   "translation": "Dịch: Adam đã quen với việc ngủ muộn vào cuối tuần."
+  },
+  {
+   "id": "bt3_19",
+   "sentence": "Lots of trains used to (stop) [gap] here, but not many do now.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stop"
+     ],
+     "explanation": "Cấu trúc 'used to + V(nguyên thể)' diễn tả sự việc thường xảy ra trong quá khứ."
+    }
+   ],
+   "hint": "Không có be/get trước 'used to', vế sau nói về hiện tại ('not many do now').",
+   "translation": "Dịch: Rất nhiều chuyến tàu từng dừng ở đây, nhưng bây giờ không còn nhiều nữa."
+  },
+  {
+   "id": "bt3_20",
+   "sentence": "[gap] Nick use to (work) [gap] on a building site?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did"
+     ],
+     "explanation": "Câu nghi vấn của 'used to' cần mượn trợ động từ 'Did' đặt ở đầu câu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "work"
+     ],
+     "explanation": "Sau 'use to' (không có be/get) luôn là động từ nguyên thể."
+    }
+   ],
+   "hint": "Đây là câu hỏi với 'use to' ở quá khứ, chú ý trợ động từ ở đầu câu và dạng của động từ sau 'use to'.",
+   "translation": "Dịch: Nick có từng làm việc ở công trường xây dựng không?"
+  }
+ ]
+}

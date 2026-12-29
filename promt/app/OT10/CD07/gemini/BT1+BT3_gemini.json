@@ -1,0 +1,442 @@
+[
+  {
+    "n": "BT1.1",
+    "check": "Đây là câu hỏi gián tiếp sau 'Do you know what...', đúng ngữ pháp phải giữ trật tự câu khẳng định 'Jim used to do' thay vì đảo trợ động từ 'did Jim use to do'.",
+    "hint": "Chú ý đây là mệnh đề danh ngữ sau 'Do you know what...', cần giữ trật tự chủ ngữ trước động từ.",
+    "explain": [
+      "Mệnh đề sau 'Do you know what' là câu hỏi gián tiếp nên dùng dạng khẳng định của cấu trúc 'used to + V' nói về thói quen trong quá khứ."
+    ],
+    "alt": [
+      [
+        "Jim used to do"
+      ]
+    ],
+    "vi": "Bạn có biết Jim từng làm nghề gì trước khi ông ấy nghỉ hưu không?"
+  },
+  {
+    "n": "BT1.2",
+    "check": "",
+    "hint": "Chú ý dấu chấm hỏi ở cuối câu để chia câu nghi vấn với 'used to' ở thì quá khứ.",
+    "explain": [
+      "Đây là câu hỏi nghi vấn về một trạng thái trong quá khứ ('before she went bankrupt'), nên dùng cấu trúc 'Did + S + use to + V(nguyên thể)?'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Mary đã từng là một nữ doanh nhân thành đạt trước khi cô ấy phá sản phải không?"
+  },
+  {
+    "n": "BT1.3",
+    "check": "",
+    "hint": "Trong ngoặc có 'not' và vế sau có 'but now...', hãy chia câu phủ định của cấu trúc 'used to'.",
+    "explain": [
+      "Dấu hiệu 'but now we really enjoy it' cho thấy sự trái ngược với quá khứ, kết hợp với 'not' nên dùng dạng phủ định 'didn't use to + V(nguyên thể)'."
+    ],
+    "alt": [
+      [
+        "did not use to travel",
+        "used not to travel"
+      ]
+    ],
+    "vi": "Gia đình tôi trước đây không thường đi du lịch vào kỳ nghỉ hè nhưng bây giờ chúng tôi thực sự thích nó."
+  },
+  {
+    "n": "BT1.4",
+    "check": "Tương tự BT1.1, sau 'I wonder what...' là câu hỏi gián tiếp nên cần dùng trật tự câu khẳng định 'people used to do' thay vì 'did people use to do'.",
+    "hint": "Chú ý mệnh đề sau 'I wonder what...' là câu hỏi gián tiếp, không đảo trợ động từ lên trước chủ ngữ.",
+    "explain": [
+      "Sau 'I wonder what' là mệnh đề danh ngữ nói về thói quen trong quá khứ ('in the past'), cần dùng cấu trúc khẳng định 'S + used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      [
+        "people used to do"
+      ]
+    ],
+    "vi": "Tôi tự hỏi người ta từng làm gì để tổ chức Lễ hội Thu hoạch trong quá khứ?"
+  },
+  {
+    "n": "BT1.5",
+    "check": "",
+    "hint": "Cụm 'As a kid' chỉ thời gian trong quá khứ, hãy dùng cấu trúc khẳng định của 'used to'.",
+    "explain": [
+      "Dấu hiệu 'As a kid' chỉ một thói quen đã qua khi còn nhỏ, nên dùng cấu trúc khẳng định 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Khi còn là một đứa trẻ, Josh thường được ông nội đón ở trường tiểu học."
+  },
+  {
+    "n": "BT1.6",
+    "check": "",
+    "hint": "Vế sau 'before they disbanded' là thì quá khứ, hãy chia dạng khẳng định của 'used to'.",
+    "explain": [
+      "Dấu hiệu 'before they disbanded' cho thấy một trạng thái từng tồn tại trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Nhóm nhạc nam này từng rất nổi tiếng trước khi họ tan rã."
+  },
+  {
+    "n": "BT1.7",
+    "check": "",
+    "hint": "Mệnh đề 'When my grandmother was young' chỉ thói quen trong quá khứ, chú ý giữ nguyên cụm động từ sau 'used to'.",
+    "explain": [
+      "Dấu hiệu 'When my grandmother was young' và 'almost every summer' chỉ thói quen lặp lại trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Khi bà tôi còn trẻ, bà thường lên đường đi nước ngoài gần như mỗi mùa hè."
+  },
+  {
+    "n": "BT1.8",
+    "check": "",
+    "hint": "Trong ngoặc có 'not' và cuối câu có '5 years ago', hãy dùng dạng phủ định của 'used to'.",
+    "explain": [
+      "Dấu hiệu '5 years ago' cùng với 'not' trong ngoặc diễn tả việc không từng làm gì trong quá khứ, nên dùng 'didn't use to + V(nguyên thể)'."
+    ],
+    "alt": [
+      [
+        "did not use to cope",
+        "used not to cope"
+      ]
+    ],
+    "vi": "Mẹ tôi nói rằng bà từng không phải đối mặt với nhiều áp lực công việc 5 năm trước."
+  },
+  {
+    "n": "BT1.9",
+    "check": "",
+    "hint": "Cụm 'In the past' là dấu hiệu rõ ràng cho thói quen trong quá khứ, dùng cấu trúc khẳng định.",
+    "explain": [
+      "Dấu hiệu 'In the past' chỉ thói quen trong quá khứ nay không còn hoặc đã thay đổi, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Trong quá khứ, người dân ở làng tôi thường nuôi gia cầm hoặc gia súc để kiếm sống."
+  },
+  {
+    "n": "BT1.10",
+    "check": "",
+    "hint": "Chú ý vế 'before he married my mother' nói về quá khứ, dùng dạng khẳng định của 'used to'.",
+    "explain": [
+      "Dấu hiệu 'before he married my mother' chỉ một nhận định về quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi không thể tin rằng bố tôi từng bị coi là một cậu bé hư trước khi cưới mẹ tôi."
+  },
+  {
+    "n": "BT1.11",
+    "check": "",
+    "hint": "Đây là câu hỏi với 'Who' về quá khứ ('when you were at your teenage'), chú ý đảo trợ động từ.",
+    "explain": [
+      "Câu hỏi có dấu hiệu quá khứ 'when you were at your teenage' nên dùng cấu trúc nghi vấn 'did + S + use to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn đã từng tâm sự với ai khi bạn còn ở tuổi thiếu niên?"
+  },
+  {
+    "n": "BT1.12",
+    "check": "",
+    "hint": "Có 'not' và vế sau ở quá khứ ('when they first moved'), chú ý động từ chính trong ngoặc cũng là 'use'.",
+    "explain": [
+      "Dấu hiệu 'when they first moved to America' và phủ định 'not' nên dùng 'didn't use to + V(nguyên thể)', động từ chính 'use' giữ nguyên sau 'to'."
+    ],
+    "alt": [
+      [
+        "did not use to use",
+        "used not to use"
+      ]
+    ],
+    "vi": "Họ từng không sử dụng nĩa và dao khi mới chuyển đến Mỹ."
+  },
+  {
+    "n": "BT1.13",
+    "check": "",
+    "hint": "Có 'not' và vế sau đối lập ở hiện tại ('but now...'), hãy chia phủ định với 'used to'.",
+    "explain": [
+      "Dấu hiệu 'when we were at school but now...' cho thấy sự thay đổi từ quá khứ đến hiện tại, nên dùng phủ định 'didn't use to + V(nguyên thể)'."
+    ],
+    "alt": [
+      [
+        "did not use to like",
+        "used not to like"
+      ]
+    ],
+    "vi": "Jim từng không thích tôi nhiều khi chúng tôi còn đi học nhưng bây giờ anh ấy là chồng tôi."
+  },
+  {
+    "n": "BT1.14",
+    "check": "",
+    "hint": "Vế 'before he found his current job' chỉ trạng thái trong quá khứ, dùng dạng khẳng định của 'used to'.",
+    "explain": [
+      "Dấu hiệu 'before he found his current job' nói về việc từng xảy ra trước đây nay đã thay đổi, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bố tôi từng làm việc rất xa nhà trước khi ông tìm được công việc hiện tại."
+  },
+  {
+    "n": "BT1.15",
+    "check": "",
+    "hint": "Vế 'before they finally succeeded' ở quá khứ, hãy dùng cấu trúc khẳng định 'used to'.",
+    "explain": [
+      "Dấu hiệu 'before they finally succeeded' chỉ trải nghiệm kéo dài trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Những người đàn ông đó đã từng chịu đựng rất nhiều trước khi cuối cùng họ thành công trong công việc kinh doanh."
+  },
+  {
+    "n": "BT3.1",
+    "check": "",
+    "hint": "Phân biệt cấu trúc 'used to' (không có be/get phía trước) thì theo sau là động từ nguyên thể hay V-ing?",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('When I was a student')."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Khi còn là sinh viên, tôi từng làm việc ở một quán bar."
+  },
+  {
+    "n": "BT3.2",
+    "check": "",
+    "hint": "Chú ý cụm 'get used to' đứng ngay trước chỗ trống.",
+    "explain": [
+      "Cấu trúc 'get used to + V-ing' diễn tả việc dần quen với một việc gì đó."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi sẽ không bao giờ quen được với việc làm ca đêm. Tôi thích làm ban ngày hơn."
+  },
+  {
+    "n": "BT3.3",
+    "check": "",
+    "hint": "Chú ý trước chỗ trống có động từ to be 'isn't used to'.",
+    "explain": [
+      "Cấu trúc 'be used to + V-ing' diễn tả việc đã quen (hoặc chưa quen) với điều gì đó ở hiện tại."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Cô ấy chưa quen với việc sống một mình. Ngôi nhà cảm giác khá trống trải."
+  },
+  {
+    "n": "BT3.4",
+    "check": "",
+    "hint": "Trước chỗ trống chỉ có 'used to' (không có be/get), chú ý dạng động từ theo sau.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('When I worked in the city')."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Khi tôi làm việc ở thành phố, tôi từng thức dậy rất sớm."
+  },
+  {
+    "n": "BT3.5",
+    "check": "",
+    "hint": "Chú ý cụm 'getting used to' trong câu hỏi.",
+    "explain": [
+      "Cấu trúc 'get used to + V-ing' diễn tả quá trình đang làm quen với một hoàn cảnh mới."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn đã dần quen với việc sống trong ngôi nhà mới chưa?"
+  },
+  {
+    "n": "BT3.6",
+    "check": "",
+    "hint": "Nhìn cụm 'are not used to' đứng trước ngoặc.",
+    "explain": [
+      "Cấu trúc 'be used to + V-ing' dùng để nói về sự quen thuộc với một điều kiện nào đó."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Chúng tôi không quen sống ở vùng khí hậu lạnh. Chúng tôi quen với khí hậu ấm áp."
+  },
+  {
+    "n": "BT3.7",
+    "check": "",
+    "hint": "Chỗ trống 1 đi sau 'used to' không có be/get; chỗ trống 2 đi sau 'I'm not used to'.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' chỉ nghề nghiệp trong quá khứ.",
+      "Cấu trúc 'be used to + V-ing' chỉ việc không quen với hành động ở hiện tại."
+    ],
+    "alt": [
+      [],
+      []
+    ],
+    "vi": "Tôi từng là một người làm vườn. Tôi không quen ngồi trong văn phòng cả ngày."
+  },
+  {
+    "n": "BT3.8",
+    "check": "",
+    "hint": "Chú ý cụm 'get used to' đứng ngay trước chỗ trống.",
+    "explain": [
+      "Sau 'get used to' ta dùng động từ thêm đuôi -ing (V-ing)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Kể từ khi nghỉ hưu, tôi không thể quen với việc chẳng có gì để làm cả ngày."
+  },
+  {
+    "n": "BT3.9",
+    "check": "",
+    "hint": "Không có be hay get trước 'used to', chỉ nói về thói quen cũ.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ ('In my last job')."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Ở công việc trước đây, tôi từng mặc vest và thắt cà vạt. Bây giờ tôi mặc quần jean."
+  },
+  {
+    "n": "BT3.10",
+    "check": "",
+    "hint": "Chú ý cụm 'getting used to' trước ngoặc.",
+    "explain": [
+      "Cấu trúc 'get used to + V-ing' diễn tả quá trình dần quen với việc gì."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi vừa mới bắt đầu quen với việc đeo kính."
+  },
+  {
+    "n": "BT3.11",
+    "check": "",
+    "hint": "Chú ý có động từ to be 'was' trước 'used to'.",
+    "explain": [
+      "Cấu trúc 'be used to + V-ing' ở quá khứ diễn tả việc đã quen với điều gì tại thời điểm đó."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi đã quen với việc ăn vào buổi trưa khi tôi bắt đầu đi học."
+  },
+  {
+    "n": "BT3.12",
+    "check": "",
+    "hint": "Không có be/get trước 'used to', chỉ thói quen trong quá khứ.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh ấy từng ăn tối vào lúc 5 giờ."
+  },
+  {
+    "n": "BT3.13",
+    "check": "",
+    "hint": "Mệnh đề 'When I was young' và 'used to' không có be/get phía trước.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Khi tôi còn trẻ, tôi từng đi bơi mỗi ngày."
+  },
+  {
+    "n": "BT3.14",
+    "check": "",
+    "hint": "Chỉ có 'used to' không đi kèm be/get, vế sau có 'but he doesn't anymore'.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả tình cảm/trạng thái từng có trong quá khứ."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh ấy từng thích cô ấy, nhưng bây giờ thì không nữa."
+  },
+  {
+    "n": "BT3.15",
+    "check": "",
+    "hint": "Chú ý cụm 'get used to' đứng trước động từ trong ngoặc.",
+    "explain": [
+      "Cấu trúc 'get used to + V-ing' diễn tả việc dần quen với điều gì trong tương lai."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Đừng lo lắng, một ngày nào đó bạn sẽ quen với việc nói tiếng Anh."
+  },
+  {
+    "n": "BT3.16",
+    "check": "",
+    "hint": "Nhìn cụm 'get used to' đứng trước ngoặc.",
+    "explain": [
+      "Sau 'get used to' cần chia động từ ở dạng V-ing."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Lan không thể quen với việc học tập."
+  },
+  {
+    "n": "BT3.17",
+    "check": "",
+    "hint": "Không có be/get trước 'used to', vế sau đối lập ở hiện tại.",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả thói quen trong quá khứ."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh ấy từng đi nhảy mỗi tối, nhưng bây giờ anh ấy học bài."
+  },
+  {
+    "n": "BT3.18",
+    "check": "",
+    "hint": "Chú ý có động từ to be 'is' trước 'used to'.",
+    "explain": [
+      "Cấu trúc 'be used to + V-ing' diễn tả thói quen đã trở nên quen thuộc ở hiện tại."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Adam đã quen với việc ngủ muộn vào cuối tuần."
+  },
+  {
+    "n": "BT3.19",
+    "check": "",
+    "hint": "Không có be/get trước 'used to', vế sau nói về hiện tại ('not many do now').",
+    "explain": [
+      "Cấu trúc 'used to + V(nguyên thể)' diễn tả sự việc thường xảy ra trong quá khứ."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Rất nhiều chuyến tàu từng dừng ở đây, nhưng bây giờ không còn nhiều nữa."
+  },
+  {
+    "n": "BT3.20",
+    "check": "",
+    "hint": "Đây là câu hỏi với 'use to' ở quá khứ, chú ý trợ động từ ở đầu câu và dạng của động từ sau 'use to'.",
+    "explain": [
+      "Câu nghi vấn của 'used to' cần mượn trợ động từ 'Did' đặt ở đầu câu.",
+      "Sau 'use to' (không có be/get) luôn là động từ nguyên thể."
+    ],
+    "alt": [
+      [],
+      []
+    ],
+    "vi": "Nick có từng làm việc ở công trường xây dựng không?"
+  }
+]

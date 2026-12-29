@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 30: Viết lại câu với các từ cho sẵn (Sentence Building)",
+ "description": "Chọn câu hoàn chỉnh đúng ngữ pháp được tạo từ các từ gợi ý: chia thì, hòa hợp chủ – vị, giới từ, to V / V-ing, mệnh đề quan hệ, bị động, câu ước",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn câu được viết đúng từ các từ cho sẵn (câu 1–25)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn câu được viết đúng từ các từ cho sẵn (câu 26–50)"
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "title": "BT 7. Viết lại các câu sau sử dụng câu điều kiện",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại bằng câu điều kiện, bắt đầu bằng **If / Unless**. Gõ cả câu hoặc phần tiếp theo.",
+ "questions": [
+  {
+   "id": "bt7_1",
+   "number": 1,
+   "firstSentence": "He can't go out because he has to study for his exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If he didn't have to study for his exam, he could go out.",
+   "acceptedAnswers": [
+    "If he didn't have to study for his exam, he could go out.",
+    "he didn't have to study for his exam, he could go out.",
+    "If he did not have to study for his exam, he could go out.",
+    "he did not have to study for his exam, he could go out.",
+    "If he didn't have to study for his exam, he would be able to go out.",
+    "he didn't have to study for his exam, he would be able to go out.",
+    "If he did not have to study for his exam, he would be able to go out.",
+    "he did not have to study for his exam, he would be able to go out."
+   ],
+   "explanation": "Dùng câu điều kiện loại 2 (If + S + V-ed/V2, S + could/would + V) để giả định điều trái ngược với hiện tại. Đưa mệnh đề chỉ nguyên nhân ('because...') vào vế If và đổi thể cả hai vế.",
+   "hint": "Câu gốc ở thì hiện tại đơn nói về lý do thực tế ở hiện tại; dùng câu điều kiện loại 2 và đảo thể (khẳng định ↔ phủ định) ở cả hai vế.",
+   "translation": "Dịch: Nếu anh ấy không phải học cho kỳ thi, anh ấy đã có thể đi chơi."
+  },
+  {
+   "id": "bt7_2",
+   "number": 2,
+   "firstSentence": "I can't play football this afternoon because I felt tired.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I hadn't felt tired, I could play football this afternoon.",
+   "acceptedAnswers": [
+    "If I hadn't felt tired, I could play football this afternoon.",
+    "I hadn't felt tired, I could play football this afternoon.",
+    "If I had not felt tired, I could play football this afternoon.",
+    "I had not felt tired, I could play football this afternoon.",
+    "If I hadn't felt tired, I could have played football this afternoon.",
+    "I hadn't felt tired, I could have played football this afternoon.",
+    "If I had not felt tired, I could have played football this afternoon.",
+    "I had not felt tired, I could have played football this afternoon."
+   ],
+   "explanation": "📝 Câu gốc trộn thì (can't … felt). Chấp nhận cả 'could play' (hỗn hợp) và 'could have played'.\nDùng câu điều kiện hỗn hợp 3-2: vế If chia quá khứ hoàn thành (hadn't + V3) do nguyên nhân 'felt' ở quá khứ, vế chính dùng 'could + V' do kết quả 'can't play... this afternoon' ở hiện tại/tương lai.",
+   "hint": "Chú ý sự lệch thì giữa hai vế trong câu gốc: nguyên nhân ở quá khứ nhưng kết quả ở hiện tại/tương lai gần.",
+   "translation": "Dịch: Nếu tôi không thấy mệt, chiều nay tôi đã có thể đi đá bóng."
+  },
+  {
+   "id": "bt7_3",
+   "number": 3,
+   "firstSentence": "She can't be employed because she doesn't have a college degree.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If she had a college degree, she could be employed.",
+   "acceptedAnswers": [
+    "If she had a college degree, she could be employed.",
+    "she had a college degree, she could be employed.",
+    "If she had a college degree, she would be able to be employed.",
+    "she had a college degree, she would be able to be employed."
+   ],
+   "explanation": "Dùng câu điều kiện loại 2 (If + S + V2/ed, S + could/would + V) để giả định trái ngược hiện tại; chuyển 'doesn't have' thành 'had' và 'can't be employed' thành 'could be employed'.",
+   "hint": "Cả hai vế câu gốc đều ở hiện tại; chuyển sang câu điều kiện loại 2 và đổi thể khẳng định/phủ định.",
+   "translation": "Dịch: Nếu cô ấy có bằng đại học, cô ấy đã có thể được tuyển dụng."
+  },
+  {
+   "id": "bt7_4",
+   "number": 4,
+   "firstSentence": "We put off our trip because the weather was terrible.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If the weather hadn't been terrible, we wouldn't have put off our trip.",
+   "acceptedAnswers": [
+    "If the weather hadn't been terrible, we wouldn't have put off our trip.",
+    "the weather hadn't been terrible, we wouldn't have put off our trip.",
+    "If the weather had not been terrible, we wouldn't have put off our trip.",
+    "the weather had not been terrible, we wouldn't have put off our trip.",
+    "If the weather hadn't been terrible, we would not have put off our trip.",
+    "the weather hadn't been terrible, we would not have put off our trip.",
+    "If the weather had not been terrible, we would not have put off our trip.",
+    "the weather had not been terrible, we would not have put off our trip."
+   ],
+   "explanation": "Dùng câu điều kiện loại 3 (If + S + had + V3/ed, S + would have + V3/ed) cho sự việc trái ngược quá khứ. Chú ý 'put' có cả 3 cột giống nhau (put - put - put).",
+   "hint": "Động từ 'was' cho thấy sự việc đã xảy ra trong quá khứ; áp dụng câu điều kiện loại 3 và đảo thể hai vế.",
+   "translation": "Dịch: Nếu thời tiết không tệ như vậy, chúng tôi đã không hoãn chuyến đi."
+  },
+  {
+   "id": "bt7_5",
+   "number": 5,
+   "firstSentence": "She is lazy so she can't pass the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If she weren't lazy, she could pass the exam.",
+   "acceptedAnswers": [
+    "If she weren't lazy, she could pass the exam.",
+    "she weren't lazy, she could pass the exam.",
+    "If she were not lazy, she could pass the exam.",
+    "she were not lazy, she could pass the exam.",
+    "If she wasn't lazy, she could pass the exam.",
+    "she wasn't lazy, she could pass the exam.",
+    "If she was not lazy, she could pass the exam.",
+    "she was not lazy, she could pass the exam."
+   ],
+   "explanation": "Dùng câu điều kiện loại 2 cho tình huống trái ngược hiện tại: 'If + S + were(n't), S + could/would + V'. Mệnh đề đứng trước 'so' là nguyên nhân nên đưa vào vế If.",
+   "hint": "Câu gốc ở hiện tại với liên từ 'so' chỉ kết quả; dùng câu điều kiện loại 2 và chú ý dạng giả định của động từ 'to be'.",
+   "translation": "Dịch: Nếu cô ấy không lười biếng, cô ấy đã có thể vượt qua kỳ thi."
+  },
+  {
+   "id": "bt7_6",
+   "number": 6,
+   "firstSentence": "He smokes too much; that's why he can't get rid of his cough.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If he didn't smoke too much, he could get rid of his cough.",
+   "acceptedAnswers": [
+    "If he didn't smoke too much, he could get rid of his cough.",
+    "he didn't smoke too much, he could get rid of his cough.",
+    "If he did not smoke too much, he could get rid of his cough.",
+    "he did not smoke too much, he could get rid of his cough."
+   ],
+   "explanation": "Dùng câu điều kiện loại 2 (If + S + didn't + V, S + could + V) để giả định trái ngược thói quen hiện tại. Mệnh đề chỉ nguyên nhân ('He smokes too much') đưa vào vế If.",
+   "hint": "Cụm 'that's why' nối nguyên nhân và kết quả ở hiện tại; chuyển sang câu điều kiện loại 2 và đảo thể cả hai vế.",
+   "translation": "Dịch: Nếu anh ấy không hút thuốc quá nhiều, anh ấy đã có thể hết ho."
+  },
+  {
+   "id": "bt7_7",
+   "number": 7,
+   "firstSentence": "She walked to the meeting. She was late.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If she hadn't walked to the meeting, she wouldn't have been late.",
+   "acceptedAnswers": [
+    "If she hadn't walked to the meeting, she wouldn't have been late.",
+    "she hadn't walked to the meeting, she wouldn't have been late.",
+    "If she had not walked to the meeting, she wouldn't have been late.",
+    "she had not walked to the meeting, she wouldn't have been late.",
+    "If she hadn't walked to the meeting, she would not have been late.",
+    "she hadn't walked to the meeting, she would not have been late.",
+    "If she had not walked to the meeting, she would not have been late.",
+    "she had not walked to the meeting, she would not have been late."
+   ],
+   "explanation": "Sự việc đã xảy ra trong quá khứ nên dùng câu điều kiện loại 3 (If + S + hadn't + V3/ed, S + wouldn't have + V3/ed). Câu nguyên nhân đưa vào vế If, câu kết quả đưa vào vế chính.",
+   "hint": "Hai câu đơn đều ở thì quá khứ đơn; nối lại bằng câu điều kiện loại 3 và đảo ngược thể khẳng định sang phủ định.",
+   "translation": "Dịch: Nếu cô ấy không đi bộ tới cuộc họp, cô ấy đã không bị muộn."
+  },
+  {
+   "id": "bt7_8",
+   "number": 8,
+   "firstSentence": "I didn't eat lunch, I feel hungry now.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I had eaten lunch, I wouldn't feel hungry now.",
+   "acceptedAnswers": [
+    "If I had eaten lunch, I wouldn't feel hungry now.",
+    "I had eaten lunch, I wouldn't feel hungry now.",
+    "If I had eaten lunch, I would not feel hungry now.",
+    "I had eaten lunch, I would not feel hungry now."
+   ],
+   "explanation": "Dùng câu điều kiện hỗn hợp 3-2: vế If chia quá khứ hoàn thành (had eaten) cho nguyên nhân trong quá khứ, vế chính dùng 'wouldn't + V' cho kết quả ở hiện tại ('now').",
+   "hint": "Chú ý sự kết hợp giữa quá khứ ('didn't eat') và hiện tại ('feel hungry now') để chọn đúng dạng câu điều kiện hỗn hợp.",
+   "translation": "Dịch: Nếu tôi đã ăn trưa, bây giờ tôi sẽ không cảm thấy đói."
+  },
+  {
+   "id": "bt7_9",
+   "number": 9,
+   "firstSentence": "Don't tell lies to your boss or you'll be fired at once.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you tell lies to your boss, you'll be fired at once.",
+   "acceptedAnswers": [
+    "If you tell lies to your boss, you'll be fired at once.",
+    "you tell lies to your boss, you'll be fired at once.",
+    "If you don't tell lies to your boss, you won't be fired at once.",
+    "you don't tell lies to your boss, you won't be fired at once.",
+    "If you do not tell lies to your boss, you won't be fired at once.",
+    "you do not tell lies to your boss, you won't be fired at once.",
+    "If you don't tell lies to your boss, you will not be fired at once.",
+    "you don't tell lies to your boss, you will not be fired at once.",
+    "If you tell lies to your boss, you will be fired at once.",
+    "you tell lies to your boss, you will be fired at once.",
+    "If you do not tell lies to your boss, you will not be fired at once.",
+    "you do not tell lies to your boss, you will not be fired at once."
+   ],
+   "explanation": "Câu mệnh lệnh phủ định nối với 'or' có thể viết lại bằng câu điều kiện loại 1: bỏ 'Don't' để giữ nguyên 'If you + V, ...', hoặc giữ thể phủ định ở cả hai vế.",
+   "hint": "Mẫu câu mệnh lệnh 'Don't V... or S + will...' là lời cảnh báo cho hiện tại/tương lai; chuyển sang câu điều kiện loại 1.",
+   "translation": "Dịch: Nếu bạn nói dối sếp, bạn sẽ bị sa thải ngay lập tức."
+  },
+  {
+   "id": "bt7_10",
+   "number": 10,
+   "firstSentence": "Don't be impatient or you will make mistakes.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you are impatient, you will make mistakes.",
+   "acceptedAnswers": [
+    "If you are impatient, you will make mistakes.",
+    "you are impatient, you will make mistakes.",
+    "If you aren't impatient, you won't make mistakes.",
+    "you aren't impatient, you won't make mistakes.",
+    "If you aren't impatient, you will not make mistakes.",
+    "you aren't impatient, you will not make mistakes.",
+    "If you are not impatient, you won't make mistakes.",
+    "you are not impatient, you won't make mistakes.",
+    "If you are not impatient, you will not make mistakes.",
+    "you are not impatient, you will not make mistakes."
+   ],
+   "explanation": "Dùng câu điều kiện loại 1: khi bỏ 'Don't' và 'or', chuyển động từ 'be' theo chủ ngữ 'you' thành 'If you are impatient, you will make mistakes.' (hoặc dùng thể phủ định cả hai vế).",
+   "hint": "Cấu trúc 'Don't be... or...' diễn tả lời khuyên/cảnh báo có thật; viết lại bằng câu điều kiện loại 1.",
+   "translation": "Dịch: Nếu bạn mất kiên nhẫn, bạn sẽ mắc sai lầm."
+  },
+  {
+   "id": "bt7_11",
+   "number": 11,
+   "firstSentence": "Study hard or you won't pass the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you study hard, you will pass the exam.",
+   "acceptedAnswers": [
+    "If you study hard, you will pass the exam.",
+    "you study hard, you will pass the exam.",
+    "If you don't study hard, you won't pass the exam.",
+    "you don't study hard, you won't pass the exam.",
+    "If you do not study hard, you won't pass the exam.",
+    "you do not study hard, you won't pass the exam.",
+    "If you don't study hard, you will not pass the exam.",
+    "you don't study hard, you will not pass the exam.",
+    "If you do not study hard, you will not pass the exam.",
+    "you do not study hard, you will not pass the exam."
+   ],
+   "explanation": "Dùng câu điều kiện loại 1: có thể giữ nguyên 'study hard' và đổi vế sau sang khẳng định ('will pass'), hoặc đổi 'study hard' thành phủ định ('don't study hard') và giữ nguyên 'won't pass'.",
+   "hint": "Câu mệnh lệnh 'V... or S + won't...' là lời khuyên thực tế; chuyển sang câu điều kiện loại 1 và chú ý giữ đúng logic nghĩa.",
+   "translation": "Dịch: Nếu bạn học hành chăm chỉ, bạn sẽ vượt qua kỳ thi."
+  },
+  {
+   "id": "bt7_12",
+   "number": 12,
+   "firstSentence": "You must tell me the whole truth or I won't help you.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you tell me the whole truth, I will help you.",
+   "acceptedAnswers": [
+    "If you tell me the whole truth, I will help you.",
+    "you tell me the whole truth, I will help you.",
+    "If you don't tell me the whole truth, I won't help you.",
+    "you don't tell me the whole truth, I won't help you.",
+    "If you do not tell me the whole truth, I won't help you.",
+    "you do not tell me the whole truth, I won't help you.",
+    "If you don't tell me the whole truth, I will not help you.",
+    "you don't tell me the whole truth, I will not help you.",
+    "If you do not tell me the whole truth, I will not help you.",
+    "you do not tell me the whole truth, I will not help you."
+   ],
+   "explanation": "Dùng câu điều kiện loại 1: bỏ 'must' và 'or', có thể chọn cặp khẳng định - khẳng định ('tell / will help') hoặc phủ định - phủ định ('don't tell / won't help').",
+   "hint": "Cấu trúc 'S + must + V... or...' tương đương một điều kiện thực tế; chuyển sang câu điều kiện loại 1 và bỏ 'must'.",
+   "translation": "Dịch: Nếu bạn nói cho tôi toàn bộ sự thật, tôi sẽ giúp bạn."
+  },
+  {
+   "id": "bt7_13",
+   "number": 13,
+   "firstSentence": "Unless you promise to return it, I won't lend it to you.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you don't promise to return it, I won't lend it to you.",
+   "acceptedAnswers": [
+    "If you don't promise to return it, I won't lend it to you.",
+    "you don't promise to return it, I won't lend it to you.",
+    "If you do not promise to return it, I won't lend it to you.",
+    "you do not promise to return it, I won't lend it to you.",
+    "If you don't promise to return it, I will not lend it to you.",
+    "you don't promise to return it, I will not lend it to you.",
+    "If you do not promise to return it, I will not lend it to you.",
+    "you do not promise to return it, I will not lend it to you."
+   ],
+   "explanation": "Thay 'Unless' bằng 'If... not': mệnh đề điều kiện từ 'Unless you promise' chuyển thành 'If you don't promise', giữ nguyên vế chính.",
+   "hint": "Nhớ quy tắc chuyển đổi tương đương: 'Unless + S + V (khẳng định)' bằng với 'If + S + phủ định'.",
+   "translation": "Dịch: Nếu bạn không hứa trả lại nó, tôi sẽ không cho bạn mượn đâu."
+  },
+  {
+   "id": "bt7_14",
+   "number": 14,
+   "firstSentence": "If you do not like this one, I'll bring you another.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you like this one, I'll bring you another.",
+   "acceptedAnswers": [
+    "Unless you like this one, I'll bring you another.",
+    "you like this one, I'll bring you another.",
+    "Unless you like this one, I will bring you another.",
+    "you like this one, I will bring you another."
+   ],
+   "explanation": "Áp dụng công thức 'If + S + don't/doesn't + V = Unless + S + V (khẳng định)'. Vế chính 'I'll bring you another.' giữ nguyên.",
+   "hint": "Đổi từ 'If... not' sang 'Unless': bỏ phủ định ở vế điều kiện và giữ nguyên mệnh đề chính.",
+   "translation": "Dịch: Trừ khi bạn thích cái này, tôi sẽ mang cho bạn một cái khác."
+  },
+  {
+   "id": "bt7_15",
+   "number": 15,
+   "firstSentence": "I only come if they invite me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless they invite me, I won't come.",
+   "acceptedAnswers": [
+    "Unless they invite me, I won't come.",
+    "they invite me, I won't come.",
+    "Unless they invite me, I will not come.",
+    "they invite me, I will not come.",
+    "Unless they invite me, I don't come.",
+    "they invite me, I don't come.",
+    "Unless they invite me, I do not come.",
+    "they invite me, I do not come."
+   ],
+   "explanation": "'I only come if they invite me' có nghĩa là 'nếu họ không mời thì tôi không đến'. Khi đổi sang 'Unless' (= If not), vế 'they invite me' giữ khẳng định còn vế chính đổi sang phủ định ('I won't come' hoặc 'I don't come').",
+   "hint": "Từ 'only' giới hạn điều kiện duy nhất; khi đưa 'Unless' lên đầu câu thì mệnh đề chính phải chuyển sang thể phủ định.",
+   "translation": "Dịch: Trừ khi họ mời tôi, tôi sẽ không đến."
+  }
+ ]
+}

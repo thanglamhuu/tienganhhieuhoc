@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 9: Câu bị động (Passive Voice)", bài tập "BT 4. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. We can't go along here because the road ___.  A. is repairing  B. is repaired  C. is being repaired  D. repairs  → đáp án: C
+2. The story I've just read ___ Agatha Christie.  A. was written  B. was written by  C. was written from  D. wrote by  → đáp án: B
+3. I'm going to go out and ___.  A. have cut my hair  B. have my hair cut  C. cut my hair  D. my hair be cut  → đáp án: B
+4. Something funny ___ in class yesterday.  A. happened  B. was happened  C. happens  D. is happened  → đáp án: A
+5. Some film stars ___ difficult to work with.  A. are said be  B. are said to be  C. say to be  D. said to be  → đáp án: B
+6. Today, many serious childhood diseases ___ by early immunization.  A. are preventing  B. can prevent  C. can be prevented  D. prevent  → đáp án: C
+7. Do you get your heating ___ every year?  A. checking  B. check  C. be checked  D. checked  → đáp án: D
+8. All bottles ___ before transportation.  A. frozen  B. was frozen  C. were frozen  D. are froze  → đáp án: C
+9. The telephone ___ by Alexander Graham Bell.  A. is invented  B. is inventing  C. invented  D. was invented  → đáp án: D
+10. They've already ___, sir. They're on your desk.  A. typed  B. been being typed  C. being typed  D. been typed  → đáp án: D
+11. Sarah is wearing a blouse. It ___ of cotton.  A. be made  B. are made  C. is made  D. made  → đáp án: C
+12. They had a boy ___ that yesterday.  A. done  B. to do  C. did  D. do  → đáp án: A
+13. We got our mail ___ yesterday.  A. been delivered  B. delivered  C. delivering  D. to deliver  → đáp án: B
+14. Mr. Wilson is ___ as Willie to his friends.  A. known  B. knew  C. is known  D. know  → đáp án: A
+15. Have you ___ by a dog?  A. bite  B. ever been bit  C. ever been bitten  D. bit  → đáp án: C
+16. The room is being ___ at the moment.  A. was cleaned  B. cleaned  C. cleaning  D. clean  → đáp án: B
+17. It ___ that the strike will end soon.  A. is expected  B. was expected  C. are expected  D. expected  → đáp án: A
+18. It is ___ that many people are homeless after the floods.  A. was reported  B. reports  C. reported  D. reporting  → đáp án: C
+19. He was said ___ this building.  A. designing  B. to have designed  C. to design  D. designed  → đáp án: C
+20. Parrots and crows ___ the most intelligent birds.  A. were considering  B. are considered  C. was considered  D. considered  → đáp án: B

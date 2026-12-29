@@ -1,0 +1,40 @@
+import json
+bt1=[("Do you know what (Jim/ do) ___ before he retired?","did Jim use to do"),("___ (Mary/ be) a successful businesswoman before she went bankrupt?","Did Mary use to be"),
+("My family (not travel) ___ during summer vacation but now we really enjoy it.","didn't use to travel"),("I wonder what (people/ do) ___ to celebrate the Harvest Festival in the past?","did people use to do"),
+("As a kid, Josh (have) ___ his grandfather pick him up from primary school.","used to have"),("This boy band (be) ___ popular before they disbanded.","used to be"),
+("When my grandmother was young, she (set off) ___ for a foreign country almost every summer.","used to set off"),("My mother says that she (not cope) ___ with much work stress 5 years ago.","didn't use to cope"),
+("In the past, people in my village (raise) ___ poultry or cattle to earn a living.","used to raise"),("I can't believe my father (be) ___ considered a bad boy before he married my mother.","used to be"),
+("Who (you/ confide) ___ in when you were at your teenage?","did you use to confide"),("They (not use) ___ fork and knife when they first moved to America.","didn't use to use"),
+("Jim (not like) ___ me much when we were at school but now he is my husband.","didn't use to like"),("My father (work) ___ very far from home before he found his current job.","used to work"),
+("Those men (suffer) ___ a lot before they finally succeeded in their business.","used to suffer")]
+bt2=[("Men were the breadwinners of the family and women depended greatly on men.","Men",["Men used to be the breadwinners of the family and women used to depend greatly on men.","Men used to be the breadwinners of the family and women depended greatly on men."]),
+("Who took care of you when you were a toddler?","Who",["Who used to take care of you when you were a toddler?"]),
+("Jim wasn't interested in reading books when he was small but now he's really into it.","Jim",["Jim didn't use to be interested in reading books when he was small."]),
+("My brother had his hair cut short when he joined the army.","My brother",["My brother used to have his hair cut short when he joined the army."]),
+("Dennis gave up smoking three years ago.","Dennis",["Dennis used to smoke."]),
+("My parents lived in the USA when they were young.","My parents",["My parents used to live in the USA when they were young."]),
+("Jim was my best friend, but we aren't friends any more.","Jim",["Jim used to be my best friend."]),
+("When he was younger, my uncle was a national swimming champion.","When he was younger, my uncle",["When he was younger, my uncle used to be a national swimming champion."]),
+("I eat ice-cream now, but I disliked eating it when I was a child.","I",["I used to dislike eating ice-cream when I was a child.","I didn't use to like eating ice-cream when I was a child."]),
+("When Barbara was in Italy, she stayed with an Italian family.","When Barbara was in Italy, she",["When Barbara was in Italy, she used to stay with an Italian family."])]
+bt3=[("When I was a student, I used to (work) ___ in a bar.",["work"]),("I will never get used to (work) ___ nights. I prefer working days.",["working"]),
+("She isn't used to (live) ___ on her own. The house feels quite empty.",["living"]),("When I worked in the city, I used to (get up) ___ really early.",["get up"]),
+("Are you getting used to (live) ___ in your new house yet?",["living"]),("We are not used to (live) ___ in a cold climate. We're used to a warm one.",["living"]),
+("I used to (be) ___ a gardener. I'm not used to (sit) ___ in an office all day.",["be","sitting"]),("Since I retired from my job, I can't get used to (have) ___ nothing to do all day.",["having"]),
+("In my last job, I used to (wear) ___ a suit and tie. Now I wear jeans.",["wear"]),("I was just getting used to (wear) ___ glasses.",["wearing"]),
+("I was used to (eat) ___ at noon when I started school.",["eating"]),("He used to (eat) ___ dinner at five o'clock.",["eat"]),
+("When I was young, I used to (swim) ___ every day.",["swim"]),("He used to (like) ___ her, but he doesn't anymore.",["like"]),
+("Don't worry, some day you will get used to (speak) ___ English.",["speaking"]),("Lan can't get used to (study) ___.",["studying"]),
+("He used to (dance) ___ every night, but now he studies.",["dance"]),("Adam is used to (sleep) ___ late on the weekends.",["sleeping"]),
+("Lots of trains used to (stop) ___ here, but not many do now.",["stop"]),("___ Nick use to (work) ___ on a building site?",["Did","work"])]
+d={"lesson":"Chuyên đề 7: Used to và Be/Get used to","description":"Phân biệt used to + V (thói quen trong quá khứ) và be/get used to + V-ing (quen với việc gì)","pages":"34-36",
+"exercises":[
+{"id":"BT1","kind":"fill","title":"BT 1. Hoàn thành các câu sau với cấu trúc \"used to\" và động từ trong ngoặc","instruction":"Dùng **used to / didn't use to / did … use to** với động từ trong ngoặc (gõ cả chủ ngữ nếu có trong ngoặc).","items":[[s,[a]] for s,a in bt1]},
+{"id":"BT2","kind":"rewrite","title":"BT 2. Viết lại các câu sau bằng cấu trúc \"used to\"","instruction":"Viết lại câu bằng **used to**, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).","items":[list(x) for x in bt2]},
+{"id":"BT3","kind":"fill","title":"BT 3. Chia động từ trong ngoặc","instruction":"**used to + V** hay **be/get used to + V-ing**? Chia động từ trong ngoặc.","items":[list(x) for x in bt3]}],
+"notes":["BT2 câu 1 sách in 'beadwinner' → breadwinners","BT2 câu 10 sách in 'Barbara was Italy' → was in Italy","BT3 câu 20 có 2 chỗ trống: Did … work"],
+"item_notes":{"BT2":{"3":"⚠️ Đáp án sách in 'didn't use to interested' (thiếu be). Đúng: didn't use to **be** interested in…",
+"5":"⚠️ Đáp án sách 'Dennis used to give up smoking' là sai nghĩa. Ông ấy đã bỏ thuốc → trước đây **hút thuốc**: Dennis used to smoke.",
+"7":"📝 Vế sau 'but we aren't friends any more' chính là nghĩa của used to, nên chỉ cần: Jim used to be my best friend.",
+"4":"📝 Câu gốc là sự việc một lần (khi nhập ngũ); sách vẫn chấp nhận used to have… Thực tế used to hợp với thói quen lặp lại."}}}
+json.dump(d,open('de.json','w',encoding='utf8'),ensure_ascii=False,indent=1)

@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 10: Cách dùng Suggest",
+ "description": "suggest + V-ing và suggest (that) + S + (should) + V nguyên mẫu",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Khoanh tròn đáp án đúng"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Cho dạng đúng của động từ trong ngoặc"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Hoàn thành những câu sau với dạng đúng của động từ cho sẵn"
+  },
+  {
+   "file": "BT4_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 4. Viết lại các câu sau với từ \"suggest\""
+  }
+ ]
+}

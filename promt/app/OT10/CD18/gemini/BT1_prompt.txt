@@ -1,0 +1,38 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 18: Sự hòa hợp giữa chủ ngữ và động từ (Subject – Verb Agreement)", bài tập "BT 1. Chọn dạng đúng của động từ trong ngoặc". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A number of books ___ on the table.  A. is  B. are  → đáp án: B
+2. The number of students in this class ___ limited to thirty.  A. is  B. are  → đáp án: A
+3. Each boy in this class ___ his own notebook.  A. has  B. have  → đáp án: A
+4. Everybody ___ a good time.  A. has  B. have  → đáp án: A
+5. No one ___ eager to be examined first.  A. is  B. are  → đáp án: A
+6. Bread and butter ___ all he asked for.  A. is  B. are  → đáp án: A
+7. A fever, a loss of wealth, a loss of friends ___ at the moment untold loss.  A. seems  B. seem  → đáp án: A
+8. The boxes of candy ___ on the table.  A. is  B. are  → đáp án: B
+9. Most of the members ___ happy.  A. is  B. are  → đáp án: B
+10. Neither of the answers ___ correct.  A. is  B. are  → đáp án: A
+11. Half of the students ___ looking out.  A. is  B. are  → đáp án: B
+12. Some of the sugar ___ spilt on the floor.  A. was  B. were  → đáp án: A
+13. The result of Dr. Noll's experiments ___ published in a scientific journal.  A. was  B. were  → đáp án: A
+14. There ___ plenty of time.  A. is  B. are  → đáp án: A
+15. There ___ a lot of lakes.  A. is  B. are  → đáp án: B
+16. Not only John but also his brothers ___ to blame.  A. is  B. are  → đáp án: B
+17. The girl, as well as the boys, ___ learnt to ride.  A. has  B. have  → đáp án: A
+18. The bat together with the ball ___ stolen.  A. was  B. were  → đáp án: A
+19. Either your key or my key ___ missing.  A. is  B. are  → đáp án: A
+20. Here ___ bread and the dictionary.  A. is  B. are  → đáp án: A
+21. Here ___ bread and butter for breakfast.  A. is  B. are  → đáp án: A
+22. Three fourths of the wall ___ painted.  A. is  B. are  → đáp án: A
+23. Two times two ___ four.  A. makes  B. make  → đáp án: A
+24. "The Three Musketeers" ___ written by Alexandre Dumas.  A. is  B. are  → đáp án: A
+25. Washing the dishes ___ the children's job.  A. is  B. are  → đáp án: A
+26. The police ___ coming. I've already called them.  A. is  B. are  → đáp án: B
+27. Japanese ___ very difficult for English speakers to learn.  A. is  B. are  → đáp án: A
+28. The Japanese ___ a long and interesting history.  A. has  B. have  → đáp án: B
+29. The poor ___ helped by government programs.  A. is  B. are  → đáp án: B
+30. Economics ___ my favourite subject.  A. is  B. are  → đáp án: A

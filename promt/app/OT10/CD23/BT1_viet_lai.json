@@ -1,0 +1,257 @@
+{
+ "title": "BT 1. Viết lại các câu sau với từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng **so/such…that**, **too…to**, **…enough to** theo từ trong ngoặc. Bắt đầu bằng phần cho sẵn, gõ phần tiếp theo hoặc cả câu.",
+ "questions": [
+  {
+   "id": "bt1_1",
+   "number": 1,
+   "firstSentence": "My father has a very good health. He seldom takes any medicines. (SUCH... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "My father has such ______",
+   "answer": "My father has such good health that he seldom takes any medicines.",
+   "acceptedAnswers": [
+    "My father has such good health that he seldom takes any medicines.",
+    "good health that he seldom takes any medicines.",
+    "My father has such a good health that he seldom takes any medicines.",
+    "a good health that he seldom takes any medicines."
+   ],
+   "explanation": "📝 *health* là danh từ không đếm được → *such good health*; đáp án sách in *such a good health*, vẫn chấp nhận.\nDùng cấu trúc: S + V + such + (a/an) + adj + N + that + mệnh đề chỉ kết quả. Vì 'health' là danh từ không đếm được nên bỏ mạo từ 'a' và từ 'very'.",
+   "hint": "Chú ý dùng cấu trúc nối hai câu chỉ kết quả với cụm danh từ và kiểm tra xem 'health' có đếm được không để quyết định dùng mạo từ.",
+   "translation": "Dịch: Bố tôi có sức khỏe tốt đến mức ông ấy hiếm khi phải uống thuốc."
+  },
+  {
+   "id": "bt1_2",
+   "number": 2,
+   "firstSentence": "This coffee is so strong that I can't drink it. (SUCH... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "It is such ______",
+   "answer": "It is such strong coffee that I can't drink it.",
+   "acceptedAnswers": [
+    "It is such strong coffee that I can't drink it.",
+    "strong coffee that I can't drink it.",
+    "It is such strong coffee that I cannot drink it.",
+    "strong coffee that I cannot drink it."
+   ],
+   "explanation": "Chuyển từ cấu trúc 'so + adj + that' sang 'such + adj + danh từ không đếm được + that'. Trong câu này không dùng mạo từ 'a/an' trước 'strong coffee'.",
+   "hint": "Chuyển tính từ thành cụm danh từ tương ứng và chú ý 'coffee' là danh từ không đếm được.",
+   "translation": "Dịch: Cà phê này đặc đến mức tôi không thể uống được."
+  },
+  {
+   "id": "bt1_3",
+   "number": 3,
+   "firstSentence": "Mary's voice is so beautiful that we all like to hear her sing. (SUCH... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary has such ______",
+   "answer": "Mary has such a beautiful voice that we all like to hear her sing.",
+   "acceptedAnswers": [
+    "Mary has such a beautiful voice that we all like to hear her sing.",
+    "a beautiful voice that we all like to hear her sing."
+   ],
+   "explanation": "Dùng cấu trúc 'such + a/an + adj + danh từ đếm được số ít + that + mệnh đề'. Đổi chủ ngữ từ 'Mary's voice is' thành 'Mary has' để giữ nguyên nghĩa.",
+   "hint": "Xác định xem 'voice' (giọng hát) là danh từ đếm được số ít hay không đếm được để chọn mạo từ phù hợp sau 'such'.",
+   "translation": "Dịch: Mary có giọng hát hay đến mức tất cả chúng tôi đều thích nghe cô ấy hát."
+  },
+  {
+   "id": "bt1_4",
+   "number": 4,
+   "firstSentence": "My friend is very strong. He can lift up the table himself. (SO... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend is so ______",
+   "answer": "My friend is so strong that he can lift up the table himself.",
+   "acceptedAnswers": [
+    "My friend is so strong that he can lift up the table himself.",
+    "strong that he can lift up the table himself."
+   ],
+   "explanation": "Dùng cấu trúc: S + be + so + adj + that + mệnh đề chỉ kết quả. Từ 'very' được thay thế bằng 'so'.",
+   "hint": "Bỏ trạng từ chỉ mức độ trong câu đầu rồi nối hai câu thành một câu phức chỉ kết quả bằng cấu trúc đã cho.",
+   "translation": "Dịch: Bạn tôi khỏe đến mức cậu ấy có thể tự mình nhấc cái bàn lên."
+  },
+  {
+   "id": "bt1_5",
+   "number": 5,
+   "firstSentence": "Bill is such an intelligent boy that he is always at the top of his class. (SO... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "Bill is so ______",
+   "answer": "Bill is so intelligent that he is always at the top of his class.",
+   "acceptedAnswers": [
+    "Bill is so intelligent that he is always at the top of his class.",
+    "intelligent that he is always at the top of his class.",
+    "Bill is so intelligent a boy that he is always at the top of his class.",
+    "intelligent a boy that he is always at the top of his class."
+   ],
+   "explanation": "Chuyển từ 'such + a/an + adj + N + that' sang 'so + adj + that'. Có thể lược bỏ danh từ 'boy' hoặc đưa vào giữa mệnh đề.",
+   "hint": "Chuyển từ cấu trúc với cụm danh từ sang cấu trúc chỉ đi với tính từ.",
+   "translation": "Dịch: Bill thông minh đến mức cậu ấy luôn đứng đầu lớp."
+  },
+  {
+   "id": "bt1_6",
+   "number": 6,
+   "firstSentence": "The shelf is too high for the boy to reach. (SO... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "The shelf is so ______",
+   "answer": "The shelf is so high that the boy can't reach it.",
+   "acceptedAnswers": [
+    "The shelf is so high that the boy can't reach it.",
+    "high that the boy can't reach it.",
+    "The shelf is so high that the boy cannot reach it.",
+    "high that the boy cannot reach it."
+   ],
+   "explanation": "Chuyển từ 'too + adj + for O + to V' sang 'so + adj + that + S + can't/cannot + V + O'. Vì 'the shelf' là vật đã nhắc đến nên thêm tân ngữ 'it' sau 'reach'.",
+   "hint": "Đổi cụm động từ nguyên mẫu ở cuối sang một mệnh đề mang nghĩa phủ định ở thì hiện tại và nhớ bổ sung tân ngữ thay cho 'the shelf'.",
+   "translation": "Dịch: Cái kệ cao đến mức cậu bé không thể với tới được."
+  },
+  {
+   "id": "bt1_7",
+   "number": 7,
+   "firstSentence": "I have many problems. I can use all the help you can give me. (SO... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "I have so ______",
+   "answer": "I have so many problems that I can use all the help you can give me.",
+   "acceptedAnswers": [
+    "I have so many problems that I can use all the help you can give me.",
+    "many problems that I can use all the help you can give me."
+   ],
+   "explanation": "Dùng cấu trúc: S + V + so + many + danh từ đếm được số nhiều + that + mệnh đề chỉ kết quả.",
+   "hint": "Quan sát cụm từ chỉ số lượng đi với danh từ đếm được số nhiều để nối hai câu thành mệnh đề chỉ kết quả.",
+   "translation": "Dịch: Tôi có nhiều vấn đề đến mức tôi có thể cần đến mọi sự giúp đỡ mà bạn có thể dành cho tôi."
+  },
+  {
+   "id": "bt1_8",
+   "number": 8,
+   "firstSentence": "The house is so expensive that we can't afford to buy it. (TOO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The house is too ______",
+   "answer": "The house is too expensive for us to buy.",
+   "acceptedAnswers": [
+    "The house is too expensive for us to buy.",
+    "expensive for us to buy.",
+    "The house is too expensive for us to afford.",
+    "expensive for us to afford.",
+    "The house is too expensive for us to afford to buy.",
+    "expensive for us to afford to buy."
+   ],
+   "explanation": "Chuyển từ 'so + adj + that + S + can't + V + it' sang 'too + adj + for + O + to V'. Chủ ngữ 'we' đổi thành tân ngữ 'us' và lược bỏ 'it' vì trùng với chủ ngữ 'the house'.",
+   "hint": "Chuyển mệnh đề phủ định phía sau sang cụm 'for + tân ngữ + to V' và nhớ bỏ tân ngữ 'it' ở cuối câu.",
+   "translation": "Dịch: Ngôi nhà đắt đến mức chúng tôi không đủ khả năng mua."
+  },
+  {
+   "id": "bt1_9",
+   "number": 9,
+   "firstSentence": "The map is so old that I can't read it. (TOO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The map is too ______",
+   "answer": "The map is too old for me to read.",
+   "acceptedAnswers": [
+    "The map is too old for me to read.",
+    "old for me to read."
+   ],
+   "explanation": "Chuyển từ 'so + adj + that + S + can't + V + O' sang 'too + adj + for + O + to V'. Chủ ngữ 'I' đổi thành 'me' và bỏ 'it' vì trùng với 'the map'.",
+   "hint": "Đổi chủ ngữ mệnh đề sau thành tân ngữ đứng sau giới từ 'for' và lược bỏ đại từ lặp lại ở cuối câu.",
+   "translation": "Dịch: Tấm bản đồ cũ đến mức tôi không thể đọc được."
+  },
+  {
+   "id": "bt1_10",
+   "number": 10,
+   "firstSentence": "The film is so good that I can't miss it. (TOO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The film is too ______",
+   "answer": "The film is too good for me to miss.",
+   "acceptedAnswers": [
+    "The film is too good for me to miss.",
+    "good for me to miss."
+   ],
+   "explanation": "Chuyển từ 'so + adj + that + S + can't + V + it' sang 'too + adj + for + O + to V'. Trong câu gốc, cấu trúc này mang nghĩa nhấn mạnh bộ phim rất hay.",
+   "hint": "Áp dụng công thức với tính từ mang nghĩa quá mức để không thể làm gì, chú ý đổi chủ ngữ sau 'that' sang dạng tân ngữ.",
+   "translation": "Dịch: Bộ phim hay đến mức tôi không thể bỏ lỡ."
+  },
+  {
+   "id": "bt1_11",
+   "number": 11,
+   "firstSentence": "The ladder wasn't long enough to reach the window. (TOO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The ladder was too ______",
+   "answer": "The ladder was too short to reach the window.",
+   "acceptedAnswers": [
+    "The ladder was too short to reach the window.",
+    "short to reach the window."
+   ],
+   "explanation": "Chuyển từ 'not + adj + enough + to V' sang 'too + adj (trái nghĩa) + to V'. Tính từ trái nghĩa với 'long' là 'short'.",
+   "hint": "Tìm tính từ trái nghĩa với 'long' và chuyển câu từ dạng phủ định sang dạng khẳng định.",
+   "translation": "Dịch: Cái thang quá ngắn để với tới cửa sổ."
+  },
+  {
+   "id": "bt1_12",
+   "number": 12,
+   "firstSentence": "This room is too small for us to hold the meeting. (ENOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "This room is not ______",
+   "answer": "This room is not large enough for us to hold the meeting.",
+   "acceptedAnswers": [
+    "This room is not large enough for us to hold the meeting.",
+    "large enough for us to hold the meeting.",
+    "This room isn't large enough for us to hold the meeting.",
+    "This room is not big enough for us to hold the meeting.",
+    "big enough for us to hold the meeting.",
+    "This room isn't big enough for us to hold the meeting."
+   ],
+   "explanation": "Chuyển từ 'too + adj + for O + to V' sang 'not + adj (trái nghĩa) + enough + for O + to V'. Trái nghĩa với 'small' là 'big' hoặc 'large'.",
+   "hint": "Chuyển câu khẳng định sang phủ định, tìm tính từ trái nghĩa với 'small' và chú ý vị trí của từ gợi ý.",
+   "translation": "Dịch: Căn phòng này không đủ rộng để chúng tôi tổ chức cuộc họp."
+  },
+  {
+   "id": "bt1_13",
+   "number": 13,
+   "firstSentence": "The test was so difficult that we couldn't do it. (ENOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "The test was not ______",
+   "answer": "The test was not easy enough for us to do.",
+   "acceptedAnswers": [
+    "The test was not easy enough for us to do.",
+    "easy enough for us to do.",
+    "The test wasn't easy enough for us to do."
+   ],
+   "explanation": "Chuyển từ 'so + adj + that + S + couldn't + V' sang 'not + adj (trái nghĩa) + enough + (for O) + to V'. Ở đây đáp án đã lược bỏ 'for us', viết đầy đủ có thể thêm vào.",
+   "hint": "Tìm tính từ trái nghĩa với 'difficult', đổi mệnh đề phủ định phía sau sang cụm 'for + tân ngữ + to V' và bỏ tân ngữ 'it'.",
+   "translation": "Dịch: Bài kiểm tra không đủ dễ để chúng tôi làm."
+  },
+  {
+   "id": "bt1_14",
+   "number": 14,
+   "firstSentence": "He spoke so fast that we couldn't hear him well. (ENOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "He didn't speak ______",
+   "answer": "He didn't speak slowly enough for us to hear well.",
+   "acceptedAnswers": [
+    "He didn't speak slowly enough for us to hear well.",
+    "slowly enough for us to hear well.",
+    "He did not speak slowly enough for us to hear well.",
+    "He didn't speak slowly enough for us to hear him well.",
+    "slowly enough for us to hear him well.",
+    "He did not speak slowly enough for us to hear him well.",
+    "He didn't speak slowly enough for us to hear him.",
+    "slowly enough for us to hear him.",
+    "He did not speak slowly enough for us to hear him."
+   ],
+   "explanation": "Chuyển từ 'S + V + so + adv + that + mệnh đề phủ định' sang 'S + didn't + V + adv (trái nghĩa) + enough + for O + to V'. Trái nghĩa với 'fast' là 'slowly'.",
+   "hint": "Chuyển tính từ/trạng từ 'fast' sang trạng từ trái nghĩa và biến đổi mệnh đề sau thành cụm 'for + tân ngữ + to V'.",
+   "translation": "Dịch: Anh ấy nói không đủ chậm để chúng tôi nghe rõ."
+  },
+  {
+   "id": "bt1_15",
+   "number": 15,
+   "firstSentence": "It was too late for them to go to the movies. (ENOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "It was not ______",
+   "answer": "It was not early enough for them to go to the movies.",
+   "acceptedAnswers": [
+    "It was not early enough for them to go to the movies.",
+    "early enough for them to go to the movies.",
+    "It wasn't early enough for them to go to the movies."
+   ],
+   "explanation": "Chuyển từ 'too + adj + for O + to V' sang 'not + adj (trái nghĩa) + enough + for O + to V'. Tính từ trái nghĩa với 'late' là 'early'.",
+   "hint": "Đổi câu sang dạng phủ định và dùng tính từ trái nghĩa với 'late' đứng trước 'enough'.",
+   "translation": "Dịch: Trời không đủ sớm để họ đi xem phim."
+  }
+ ]
+}

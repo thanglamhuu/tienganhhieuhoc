@@ -1,0 +1,33 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 18: Sự hòa hợp giữa chủ ngữ và động từ (Subject – Verb Agreement)", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. The magazines on the table ___ for you.  A. is  B. are  C. was taken  D. has been taken  → đáp án: B
+2. Everybody ___ on time for class.  A. is  B. are  C. were  D. have been  → đáp án: A
+3. There ___ some money on the table.  A. is  B. are  C. were  D. have been  → đáp án: A
+4. This information about taxes ___ helpful.  A. is  B. are  C. were  D. have been  → đáp án: A
+5. Tomatoes ___ lots of sunshine to grow.  A. need  B. needs  C. is needing  D. are needing  → đáp án: A
+6. The people next door ___ hiking every weekend in the summer.  A. have gone  B. are going  C. go  D. goes  → đáp án: C
+7. My father and mother ___ for the same company.  A. work  B. works  C. has worked  D. is going to work  → đáp án: A
+8. Most of the mountain peaks in the Himalayan range ___ with snow the year round.  A. cover  B. covers  C. is covered  D. are covered  → đáp án: D
+9. The United States of America ___ of fifty separate states.  A. consist  B. consists  C. is consisting  D. are consisting  → đáp án: B
+10. Two hours ___ too long to wait, don't you think?  A. is  B. are  C. were  D. have been  → đáp án: A
+11. A lot of Brazilians ___ Spanish.  A. speak and understand  B. speaks and understands  C. speaks and understand  D. speak and understands  → đáp án: A
+12. Why ___ the police standing over there?  A. is  B. are  C. was  D. were  → đáp án: B
+13. Geography ___ fascinating. Mathematics ___ fascinating.  A. is – is  B. is – are  C. are – is  D. are – are  → đáp án: A
+14. The most common name for dogs in the United States ___ "Roger".  A. is  B. are  C. were  D. have been  → đáp án: A
+15. Several theories on this subject ___.  A. are proposed  B. was proposed  C. has been proposed  D. have been proposed  → đáp án: D
+16. Mr. Robbins, accompanied by his wife and children, ___ tonight.  A. arrives  B. arriving  C. is arriving  D. are arriving  → đáp án: A
+17. Writing many letters ___ her happy.  A. make  B. makes  C. have made  D. are making  → đáp án: B
+18. The number of days in a week ___ seven.  A. is  B. are  C. was  D. has been  → đáp án: A
+19. Seventy dollars ___ too much to pay for that shirt.  A. is  B. are  C. were  D. have been  → đáp án: A
+20. A number of students ___ to the class picnic.  A. is going  B. are going  C. has gone  D. was going  → đáp án: B
+21. Either John or his wife ___ breakfast each morning.  A. make  B. makes  C. is making  D. are making  → đáp án: B
+22. The majority of students ___ him to be innocent.  A. believe  B. believes  C. is believing  D. are believing  → đáp án: A
+23. The crowd at the basketball game ___ wild with excitement.  A. is  B. were  C. was  D. has been  → đáp án: B
+24. The young ___ the future in their hands.  A. have  B. has  C. are having  D. is having  → đáp án: A
+25. The picture of the soldiers ___ back many memories.  A. bring  B. brings  C. have brought  D. has brought  → đáp án: B

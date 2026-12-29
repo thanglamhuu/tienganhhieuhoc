@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 12: Từ chỉ định lượng (Quantifiers)",
+ "description": "many/much, few/little, some/any, all/both, none/neither, most/most of, each/every, other/another và lượng từ đồ ăn",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Điền \"a, an, some, any\" vào chỗ trống"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn lượng từ phù hợp cho các câu sau"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Hoàn thành câu với các từ chỉ định lượng đồ ăn"
+  }
+ ]
+}

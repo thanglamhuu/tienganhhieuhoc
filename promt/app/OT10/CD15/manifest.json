@@ -1,0 +1,32 @@
+{
+ "lesson": "Chuyên đề 15: Mệnh đề quan hệ (Relative Clauses)",
+ "description": "who, whom, which, that, whose; where, when, why; giới từ trước đại từ quan hệ; mệnh đề quan hệ rút gọn",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Viết các đại từ quan hệ Who, Whom, Whose, Which, That, Where… vào chỗ trống"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Viết lại các câu dưới đây để tạo thành câu có chứa đại từ quan hệ"
+  },
+  {
+   "file": "BT4_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 4. Dùng giới từ đặt trước đại từ quan hệ"
+  },
+  {
+   "file": "BT5_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 5. Viết lại câu mệnh đề quan hệ rút gọn"
+  }
+ ]
+}

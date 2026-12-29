@@ -16,8 +16,13 @@ if ex['kind']=='mcq':
 4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
 Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
 """
+    if any(e.get('passage') for e in exs):
+        head+="""Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+"""
     for e in exs:
         if multi: lines.append(f"--- {e['title']}")
+        if e.get('passage'): lines.append("Đoạn văn:\n"+e['passage']+"\nCâu hỏi:")
         for i,(q,opts,a) in enumerate(e['items'],1):
             lines.append(f"{(e['id']+'.'+str(i)) if multi else i}. {q}  "+"  ".join(f"{L[j]}. {w}" for j,w in enumerate(opts))+f"  → đáp án: {a}")
 elif ex['kind']=='fill':
@@ -35,6 +40,10 @@ elif ex['kind']=='rewrite':
 4) viết "alt": mảng các câu viết lại KHÁC cũng đúng, cùng nghĩa và PHẢI bắt đầu bằng đúng phần đầu đã cho (viết đầy đủ cả câu), không có thì [];
 5) viết "vi": bản dịch tiếng Việt của câu viết lại.
 Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":"...","alt":["..."],"vi":"..."}. Không viết gì ngoài khối JSON.
+"""
+    if any(e.get('passage') for e in exs):
+        head+="""Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
 """
     for e in exs:
         if multi: lines.append(f"--- {e['title']}")

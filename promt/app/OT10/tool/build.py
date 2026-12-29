@@ -27,12 +27,12 @@ for ex in d['exercises']:
     if ex['kind']=='mcq':
         fn=f"{ex['id']}_trac_nghiem.csv"
         with open(f'{cd}/{fn}','w',encoding='utf8',newline='') as f:
-            w=csv.writer(f); w.writerow(['question','correct','choiceA','choiceB','choiceC','choiceD','explanation','hint','translation'])
+            P=ex.get('passage'); w=csv.writer(f); w.writerow(['question','correct','choiceA','choiceB','choiceC','choiceD','explanation','hint','translation']+(['passage'] if P else []))
             for i,(q,opts,a) in enumerate(ex['items'],1):
                 x=g[i]; assert x.get('answer',a)==a or str(i) in nt,(ex['id'],i,x.get('answer'),a)
                 cor=d.get('corrections',{}).get(ex['id'],{}).get(str(i))
                 expl=(nt.get(str(i),'')+"\n" if str(i) in nt else '')+("Sửa lỗi: "+cor+"\n" if cor else '')+"Giải thích: "+x['explain']
-                w.writerow([q,opts[L.index(a)],*(opts+['']*(4-len(opts))),expl,hf.get(str(i),x['hint']),"Dịch: "+x['vi']])
+                w.writerow([q,opts[L.index(a)],*(opts+['']*(4-len(opts))),expl,hf.get(str(i),x['hint']),"Dịch: "+x['vi']]+([P if i==1 else ''] if P else []))
         man['exercises'].append({"file":fn,"type":"csv","title":ex['title']})
     elif ex['kind']=='fill':
         qs=[]

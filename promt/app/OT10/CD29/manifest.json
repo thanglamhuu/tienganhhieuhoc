@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 29: Câu đồng nghĩa (Sentence Transformation)",
+ "description": "Chọn câu có nghĩa gần nhất với câu cho sẵn: bị động, câu gián tiếp, so sánh, câu điều kiện, câu ước, mệnh đề quan hệ, so/such/too/enough, used to",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn câu có nghĩa gần nhất với câu đã cho (câu 1–25)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn câu có nghĩa gần nhất với câu đã cho (câu 26–50)"
+  }
+ ]
+}

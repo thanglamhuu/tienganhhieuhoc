@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 26: Từ đồng nghĩa, trái nghĩa (Synonyms and Antonyms)",
+ "description": "Tìm từ / cụm từ đồng nghĩa và trái nghĩa với phần in đậm; thành ngữ và cụm động từ thường gặp",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Tìm từ đồng nghĩa với từ in hoa trong câu"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Tìm từ trái nghĩa với từ in hoa trong câu"
+  }
+ ]
+}

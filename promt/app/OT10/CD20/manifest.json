@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 20: Mối liên quan giữa quá khứ đơn và hiện tại hoàn thành",
+ "description": "Viết lại câu giữa quá khứ đơn và hiện tại hoàn thành: the first time / never…before, ago / for, last / since, the last time, It's … since, When / How long",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 1. Viết lại câu không thay đổi nghĩa"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  }
+ ]
+}

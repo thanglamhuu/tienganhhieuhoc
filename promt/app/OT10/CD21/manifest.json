@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 21: Cấu tạo của từ (Word Form)",
+ "description": "Hậu tố tạo danh từ, động từ, tính từ, trạng từ và vị trí của từ loại trong câu",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Xác định dạng của những từ sau"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  }
+ ]
+}

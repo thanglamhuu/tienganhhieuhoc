@@ -1,0 +1,231 @@
+{
+ "title": "BT 4. Viết lại các câu sau với từ \"suggest\"",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại bằng **suggest**, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).",
+ "questions": [
+  {
+   "id": "bt4_1",
+   "number": 1,
+   "firstSentence": "\"Peter should learn English,\" the teacher said.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher suggested ______",
+   "answer": "The teacher suggested that Peter should learn English.",
+   "acceptedAnswers": [
+    "The teacher suggested that Peter should learn English.",
+    "that Peter should learn English.",
+    "The teacher suggested that Peter learn English.",
+    "that Peter learn English.",
+    "The teacher suggested Peter should learn English.",
+    "Peter should learn English.",
+    "The teacher suggested Peter learn English.",
+    "Peter learn English."
+   ],
+   "explanation": "Dùng cấu trúc 'suggest (that) + S + (should) + V nguyên thể' để thuật lại lời khuyên dành cho người khác.",
+   "hint": "Chuyển lời khuyên có 'should' sang cấu trúc gián tiếp với 'suggest' kèm mệnh đề có chủ ngữ 'Peter'.",
+   "translation": "Dịch: Giáo viên gợi ý rằng Peter nên học tiếng Anh."
+  },
+  {
+   "id": "bt4_2",
+   "number": 2,
+   "firstSentence": "\"It's a good idea that you take a rest from work,\" my sister said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister suggested ______",
+   "answer": "My sister suggested that I should take a rest from work.",
+   "acceptedAnswers": [
+    "My sister suggested that I should take a rest from work.",
+    "that I should take a rest from work.",
+    "My sister suggested that I take a rest from work.",
+    "that I take a rest from work.",
+    "My sister suggested I should take a rest from work.",
+    "I should take a rest from work.",
+    "My sister suggested taking a rest from work.",
+    "taking a rest from work.",
+    "My sister suggested I take a rest from work.",
+    "I take a rest from work."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'suggested you'. Câu nói với 'me' → đổi thành I.\nĐổi 'you' thành 'I' theo ngữ cảnh 'said to me', sau đó áp dụng cấu trúc 'suggest (that) + S + (should) + V nguyên thể'.",
+   "hint": "Cụm 'It's a good idea that you...' được chuyển sang cấu trúc đề nghị với 'suggest' và đổi đại từ 'you' theo người nghe.",
+   "translation": "Dịch: Chị gái tôi gợi ý rằng tôi nên nghỉ ngơi một chút sau công việc."
+  },
+  {
+   "id": "bt4_3",
+   "number": 3,
+   "firstSentence": "\"How about going to the sea this weekend?\" Tom asked.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom suggested ______",
+   "answer": "Tom suggested going to the sea this weekend.",
+   "acceptedAnswers": [
+    "Tom suggested going to the sea this weekend.",
+    "going to the sea this weekend.",
+    "Tom suggested that we should go to the sea this weekend.",
+    "that we should go to the sea this weekend.",
+    "Tom suggested that we go to the sea this weekend.",
+    "that we go to the sea this weekend.",
+    "Tom suggested we should go to the sea this weekend.",
+    "we should go to the sea this weekend.",
+    "Tom suggested we go to the sea this weekend.",
+    "we go to the sea this weekend."
+   ],
+   "explanation": "Dùng 'suggest + V-ing' hoặc 'suggest (that) + we + (should) + V nguyên thể' để thuật lại lời rủ rê bằng 'How about'.",
+   "hint": "Câu đề nghị bắt đầu bằng 'How about + V-ing?' có thể chuyển thẳng sang 'suggest + V-ing' hoặc mệnh đề 'that we...'.",
+   "translation": "Dịch: Tom gợi ý đi biển vào cuối tuần này."
+  },
+  {
+   "id": "bt4_4",
+   "number": 4,
+   "firstSentence": "\"Jim, you should never play truant again,\" Jane said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jane suggested ______",
+   "answer": "Jane suggested that Jim should never play truant again.",
+   "acceptedAnswers": [
+    "Jane suggested that Jim should never play truant again.",
+    "that Jim should never play truant again.",
+    "Jane suggested that Jim never play truant again.",
+    "that Jim never play truant again.",
+    "Jane suggested Jim should never play truant again.",
+    "Jim should never play truant again.",
+    "Jane suggested Jim never play truant again.",
+    "Jim never play truant again."
+   ],
+   "explanation": "Dùng cấu trúc 'suggest (that) + S + (should) + never + V nguyên thể' với chủ ngữ 'Jim' để diễn tả lời khuyên không bao giờ làm gì.",
+   "hint": "Giữ nguyên trạng từ phủ định 'never' đặt ngay trước động từ nguyên thể trong cấu trúc giả định với 'suggest'.",
+   "translation": "Dịch: Jane gợi ý rằng Jim không bao giờ nên trốn học nữa."
+  },
+  {
+   "id": "bt4_5",
+   "number": 5,
+   "firstSentence": "\"Why don't we go out and enjoy the weather?\" my mom said.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mom suggested ______",
+   "answer": "My mom suggested going out and enjoying the weather.",
+   "acceptedAnswers": [
+    "My mom suggested going out and enjoying the weather.",
+    "going out and enjoying the weather.",
+    "My mom suggested that we should go out and enjoy the weather.",
+    "that we should go out and enjoy the weather.",
+    "My mom suggested that we go out and enjoy the weather.",
+    "that we go out and enjoy the weather.",
+    "My mom suggested we should go out and enjoy the weather.",
+    "we should go out and enjoy the weather.",
+    "My mom suggested we go out and enjoy the weather.",
+    "we go out and enjoy the weather."
+   ],
+   "explanation": "Áp dụng cấu trúc 'suggest + V-ing' (chia song song hai động từ nối bằng 'and') hoặc 'suggest (that) + we + (should) + V nguyên thể'.",
+   "hint": "Câu rủ rê 'Why don't we + V?' có thể viết lại với danh động từ hoặc mệnh đề 'that we...'.",
+   "translation": "Dịch: Mẹ tôi gợi ý ra ngoài và tận hưởng thời tiết."
+  },
+  {
+   "id": "bt4_6",
+   "number": 6,
+   "firstSentence": "\"If you visit Hanoi, you should go to Hoan Kiem Lake,\" my friend told me.",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend suggested ______",
+   "answer": "My friend suggested that I should go to Hoan Kiem Lake if I visited Hanoi.",
+   "acceptedAnswers": [
+    "My friend suggested that I should go to Hoan Kiem Lake if I visited Hanoi.",
+    "that I should go to Hoan Kiem Lake if I visited Hanoi.",
+    "My friend suggested that I go to Hoan Kiem Lake if I visited Hanoi.",
+    "that I go to Hoan Kiem Lake if I visited Hanoi.",
+    "My friend suggested I should go to Hoan Kiem Lake if I visited Hanoi.",
+    "I should go to Hoan Kiem Lake if I visited Hanoi.",
+    "My friend suggested I go to Hoan Kiem Lake if I visited Hanoi.",
+    "I go to Hoan Kiem Lake if I visited Hanoi."
+   ],
+   "explanation": "Đưa mệnh đề chính vào cấu trúc 'suggest (that) + I + (should) + V nguyên thể' và lùi thì mệnh đề 'if' từ hiện tại đơn ('visit') sang quá khứ đơn ('visited') theo quy tắc câu gián tiếp.",
+   "hint": "Đổi ngôi 'you' thành 'I', chú ý lùi thì ở mệnh đề 'if' khi thuật lại và dùng cấu trúc giả định cho mệnh đề chính.",
+   "translation": "Dịch: Bạn tôi gợi ý rằng tôi nên đến hồ Hoàn Kiếm nếu tôi ra thăm Hà Nội."
+  },
+  {
+   "id": "bt4_7",
+   "number": 7,
+   "firstSentence": "\"Jane, why don't you finish your homework before going out?\" Jane's mother said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jane's mother suggested ______",
+   "answer": "Jane's mother suggested that she should finish her homework before going out.",
+   "acceptedAnswers": [
+    "Jane's mother suggested that she should finish her homework before going out.",
+    "that she should finish her homework before going out.",
+    "Jane's mother suggested that she finish her homework before going out.",
+    "that she finish her homework before going out.",
+    "Jane's mother suggested that Jane should finish her homework before going out.",
+    "that Jane should finish her homework before going out.",
+    "Jane's mother suggested that Jane finish her homework before going out.",
+    "that Jane finish her homework before going out.",
+    "Jane's mother suggested Jane should finish her homework before going out.",
+    "Jane should finish her homework before going out.",
+    "Jane's mother suggested she should finish her homework before going out.",
+    "she should finish her homework before going out."
+   ],
+   "explanation": "⚠️ Đáp án sách in '(should) finished'. Sau should / suggest that dùng V nguyên mẫu: finish.\nĐổi 'you/your' thành 'Jane/she' và 'her', sau đó áp dụng cấu trúc 'suggest (that) + S + (should) + V nguyên thể'.",
+   "hint": "Câu gợi ý 'Why don't you...' nói với 'Jane' cần đổi đại từ 'you/your' sang ngôi thứ ba số ít và dùng cấu trúc giả định.",
+   "translation": "Dịch: Mẹ của Jane gợi ý rằng cô ấy nên làm xong bài tập về nhà trước khi ra ngoài."
+  },
+  {
+   "id": "bt4_8",
+   "number": 8,
+   "firstSentence": "\"Let's work out the solution together!\" Peter says.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter suggests ______",
+   "answer": "Peter suggests working out the solution together.",
+   "acceptedAnswers": [
+    "Peter suggests working out the solution together.",
+    "working out the solution together.",
+    "Peter suggests that we should work out the solution together.",
+    "that we should work out the solution together.",
+    "Peter suggests that we work out the solution together.",
+    "that we work out the solution together.",
+    "Peter suggests we should work out the solution together.",
+    "we should work out the solution together.",
+    "Peter suggests we work out the solution together.",
+    "we work out the solution together."
+   ],
+   "explanation": "Thay 'Let's + V' bằng cấu trúc 'suggest + V-ing' hoặc 'suggest (that) + we + (should) + V nguyên thể'.",
+   "hint": "Chú ý động từ tường thuật 'suggests' đang ở hiện tại đơn và câu gốc bắt đầu bằng lời rủ rê 'Let's + V'.",
+   "translation": "Dịch: Peter gợi ý cùng nhau tìm ra giải pháp."
+  },
+  {
+   "id": "bt4_9",
+   "number": 9,
+   "firstSentence": "\"What about having dinner together?\" my neighbor asked.",
+   "keyword": "",
+   "secondSentenceTemplate": "My neighbor suggested ______",
+   "answer": "My neighbor suggested having dinner together.",
+   "acceptedAnswers": [
+    "My neighbor suggested having dinner together.",
+    "having dinner together.",
+    "My neighbor suggested that we should have dinner together.",
+    "that we should have dinner together.",
+    "My neighbor suggested that we have dinner together.",
+    "that we have dinner together.",
+    "My neighbor suggested we should have dinner together.",
+    "we should have dinner together.",
+    "My neighbor suggested we have dinner together.",
+    "we have dinner together."
+   ],
+   "explanation": "Áp dụng cấu trúc 'suggest + V-ing' hoặc 'suggest (that) + we + (should) + V nguyên thể' để thuật lại lời mời cùng ăn tối.",
+   "hint": "Cấu trúc rủ rê 'What about + V-ing?' chuyển thẳng sang 'suggest + V-ing' hoặc mệnh đề 'that we...'.",
+   "translation": "Dịch: Hàng xóm của tôi gợi ý cùng nhau ăn tối."
+  },
+  {
+   "id": "bt4_10",
+   "number": 10,
+   "firstSentence": "My father advised me to take any opportunities that I had.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father suggested ______",
+   "answer": "My father suggested that I should take any opportunities that I had.",
+   "acceptedAnswers": [
+    "My father suggested that I should take any opportunities that I had.",
+    "that I should take any opportunities that I had.",
+    "My father suggested that I take any opportunities that I had.",
+    "that I take any opportunities that I had.",
+    "My father suggested I should take any opportunities that I had.",
+    "I should take any opportunities that I had.",
+    "My father suggested I take any opportunities that I had.",
+    "I take any opportunities that I had."
+   ],
+   "explanation": "Thay 'advised me to + V' bằng cấu trúc 'suggested (that) + I + (should) + V nguyên thể', giữ nguyên phần mệnh đề quan hệ 'that I had'.",
+   "hint": "Chuyển từ cấu trúc 'advise sb to V' sang mệnh đề đề nghị với 'suggest' và giữ nguyên thì của mệnh đề 'that I had'.",
+   "translation": "Dịch: Bố tôi gợi ý rằng tôi nên nắm bắt bất kỳ cơ hội nào mà tôi có."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 21. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 22. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 21. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Sydney is Australia's most exciting city. The (1) ___ of Australia begins here. In 1788 Captain Arthur Philips arrived in Sydney with 11 ships and 1624 passengers from Britain (including 770 prisoners). Today there are about 3.6 million people (2) ___ Sydney. It is the biggest city in Australia, the busiest port in the South Pacific and one of the most (3) ___ cities in the world. In Sydney, the buildings are higher, the colors are brighter and the nightlife is more exciting. There are over 20 excellent beaches close to Sydney and its warm (4) ___ and cool winter have made it a favorite city for immigrants from overseas. There are two things that make Sydney famous: its beautiful (5) ___, the Sydney Harbour Bridge, which was built in 1932 and the Sydney Opera House, which was opened in 1973.
+Câu hỏi:
+BT21.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. history  B. historicist  C. historical  D. historically  → đáp án: A
+BT21.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. at  B. on  C. in  D. of  → đáp án: C
+BT21.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. beauty  B. beautify  C. beautification  D. beautiful  → đáp án: D
+BT21.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. weather  B. climate  C. air  D. atmosphere  → đáp án: B
+BT21.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. harbour  B. river  C. mountain  D. plateau  → đáp án: A
+--- BT 22. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+CULTURE SHOCK
+
+Many people dream of living in a foreign country. It can be an amazing experience for those (1) ___ are willing to settle down in a new place. (2) ___, there's one potential problem you should be aware of: culture shock. Culture shock is the feeling we get from living in a place that is so different to where we grew up that we are not sure (3) ___ to deal with it. Societies are (4) ___ in many different ways. Customs and traditions can be very different and that can sometimes make it difficult to get on with local people who might not approve of things you do and might object to things you say. You might be banned from doing things in another country that are perfectly legal in your own. For example, in Singapore people can be forced to (5) ___ a large fine just for dropping rubbish. Eventually, though, most people who live abroad fall in love with their adopted country and learn to accept its differences.
+Câu hỏi:
+BT22.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. who  B. which  C. what  D. whose  → đáp án: A
+BT22.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. Therefore  B. However  C. Although  D. Moreover  → đáp án: B
+BT22.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. what  B. when  C. how  D. why  → đáp án: C
+BT22.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. organize  B. organizing  C. organization  D. organized  → đáp án: D
+BT22.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. spend  B. waste  C. pay  D. borrow  → đáp án: C

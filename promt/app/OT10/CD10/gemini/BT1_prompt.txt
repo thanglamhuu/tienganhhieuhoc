@@ -1,0 +1,18 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 10: Cách dùng Suggest", bài tập "BT 1. Khoanh tròn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. My father suggested that I ___ an English course this year.  A. took  B. take  → đáp án: B
+2. My brother suggested ___ cards while waiting for our mother.  A. playing  B. to play  → đáp án: A
+3. The doctor suggests that Jim ___ more exercises to keep fit.  A. do  B. does  → đáp án: A
+4. Mr. Brown suggests that his son ___ his homework before hanging out with friends.  A. doing  B. do  → đáp án: B
+5. Jane suggested ___ a party next week.  A. should hold  B. holding  → đáp án: B
+6. Peter suggested that I ___ my sandals into rain boots because it was raining outside.  A. changed  B. change  → đáp án: B
+7. The mayor suggested that there ___ more trees along the main roads.  A. should be  B. was  → đáp án: A
+8. I suggested ___ part in the competition because of the huge prize.  A. we took  B. taking  → đáp án: B
+9. Does Mr. Brown suggest that Peter ___ to school on his own?  A. goes  B. go  → đáp án: B
+10. My professor suggested that I ___ that course for the next semester.  A. shouldn't choose  B. not choose  → đáp án: A

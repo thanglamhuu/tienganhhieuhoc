@@ -1,0 +1,30 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 15. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 16. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 15. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Nowadays more and more people are moving to live in the cities because of the facilities that they find there. Many people prefer living in cities (1) ___ the opportunities of jobs, market places, big houses and buildings including schools and hospitals. But as the population in the city increases, the (2) ___ of cars, raw materials and others increases too. All this contributes to the pollution of the city and increases the size of the (3) ___ faced by individuals. Our problems in the city contribute to the destruction of the city and the spread of corruption. Also, these problems are (4) ___ an atmosphere of discomfort and the inability of the individual to adapt and live in peace in his home town. However, there are many solutions (5) ___ can be used and applied to contribute to reducing the number of problems, such as increasing the number of police members, providing employment opportunities and spreading awareness among members of the society.
+Câu hỏi:
+BT15.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. because of  B. because  C. in spite of  D. with  → đáp án: A
+BT15.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. selling  B. buying  C. consumption  D. conservation  → đáp án: C
+BT15.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. harms  B. problems  C. troubles  D. damages  → đáp án: B
+BT15.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. making  B. producing  C. generating  D. creating  → đáp án: D
+BT15.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. that  B. what  C. this  D. whether  → đáp án: A
+--- BT 16. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Most people enjoy listening to music but few realise the important and largely positive effects it can have on us. We know that certain (1) ___ of music are used to influence our emotions and our behaviour. For example, airlines use soothing music before a flight to (2) ___ passengers, especially those who may feel nervous about flying. You may have noticed how shops often play fast, rousing music (if you haven't noticed, you probably shop at the more old-fashioned type of store) - this tends to make us feel (3) ___ and more likely to spend money!
+
+Music is also being used now as a psychiatric therapy. It seems to be particularly (4) ___ for eating disorders and addictions, but also for sufferers of post-traumatic stress syndrome. People attending group therapy sessions are invited to bring along their favourite tracks. Not everyone does, but those (5) ___ do so play them for the group. This creates a sense of belonging, as well as a more relaxed atmosphere for the therapy session.
+Câu hỏi:
+BT16.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. shapes  B. types  C. brands  D. manners  → đáp án: B
+BT16.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. relax  B. speed up  C. cheer up  D. irritate  → đáp án: A
+BT16.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. more confident  B. less negative  C. happier  D. funnier  → đáp án: C
+BT16.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. practical  B. convenient  C. caring  D. useful  → đáp án: D
+BT16.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. who  B. whom  C. which  D. what  → đáp án: A

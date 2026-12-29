@@ -1,0 +1,185 @@
+{
+ "title": "BT 1. Dựa vào những từ cho trước, viết câu hoàn chỉnh",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu hoàn chỉnh từ các từ gợi ý, thêm *be, for, to, that, the…* khi cần. Bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt1_1",
+   "number": 1,
+   "firstSentence": "It/ hard/ Jim/ do/ this/ task.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is hard for Jim to do this task.",
+   "acceptedAnswers": [
+    "It is hard for Jim to do this task.",
+    "is hard for Jim to do this task.",
+    "It was hard for Jim to do this task.",
+    "was hard for Jim to do this task."
+   ],
+   "explanation": "Sử dụng cấu trúc: It + be + adj + for + O + to V (Thật... cho ai để làm gì). Vì không có dấu hiệu thời gian rõ ràng nên có thể chia động từ 'be' ở hiện tại đơn (is) hoặc quá khứ đơn (was).",
+   "hint": "Chú ý cấu trúc chủ ngữ giả 'It' kết hợp với tính từ và tân ngữ chỉ người để diễn tả việc gì đó khó khăn đối với ai.",
+   "translation": "Dịch: Thật khó cho Jim để làm nhiệm vụ này."
+  },
+  {
+   "id": "bt1_2",
+   "number": 2,
+   "firstSentence": "It/ not/ easy/ me/ pass/ the/ test.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is not easy for me to pass the test.",
+   "acceptedAnswers": [
+    "It is not easy for me to pass the test.",
+    "is not easy for me to pass the test.",
+    "It isn't easy for me to pass the test.",
+    "isn't easy for me to pass the test.",
+    "It was not easy for me to pass the test.",
+    "was not easy for me to pass the test.",
+    "It wasn't easy for me to pass the test.",
+    "wasn't easy for me to pass the test."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'easy to me'. Cấu trúc đúng: It is (not) easy **for** me to V.\nSử dụng cấu trúc phủ định: It + be + not + adj + for + O + to V (Thật không... cho ai để làm gì). Do không có trạng từ thời gian, có thể dùng thì hiện tại đơn hoặc quá khứ đơn.",
+   "hint": "Chú ý dạng phủ định với chủ ngữ giả 'It', tính từ chỉ mức độ dễ/khó và tân ngữ chỉ người đi kèm động từ nguyên mẫu có 'to'.",
+   "translation": "Dịch: Thật không dễ để tôi vượt qua bài kiểm tra."
+  },
+  {
+   "id": "bt1_3",
+   "number": 3,
+   "firstSentence": "It/ challenging/ you/ change your/ job/ now.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is challenging for you to change your job now.",
+   "acceptedAnswers": [
+    "It is challenging for you to change your job now.",
+    "is challenging for you to change your job now."
+   ],
+   "explanation": "Sử dụng cấu trúc: It + be + adj + for + O + to V. Trạng từ 'now' cho biết hành động ở hiện tại nên chia 'be' là 'is'.",
+   "hint": "Để ý trạng từ thời gian 'now' để chọn thì phù hợp và dùng cấu trúc chủ ngữ giả 'It' với tính từ.",
+   "translation": "Dịch: Thật là thử thách đối với bạn khi thay đổi công việc lúc này."
+  },
+  {
+   "id": "bt1_4",
+   "number": 4,
+   "firstSentence": "Mary/ always/ afraid/ try/ anything/ new.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary ______",
+   "answer": "Mary is always afraid to try anything new.",
+   "acceptedAnswers": [
+    "Mary is always afraid to try anything new.",
+    "is always afraid to try anything new.",
+    "Mary is always afraid of trying anything new.",
+    "is always afraid of trying anything new."
+   ],
+   "explanation": "Sử dụng cấu trúc S + be + adj + to V hoặc S + be + adj + of + V-ing (e ngại/sợ làm gì). Trạng từ tần suất 'always' đứng sau động từ 'to be' và câu diễn tả thói quen nên chia ở thì hiện tại đơn.",
+   "hint": "Chú ý vị trí của trạng từ tần suất 'always' so với động từ 'be' và dạng động từ theo sau tính từ chỉ cảm giác 'afraid'.",
+   "translation": "Dịch: Mary luôn ngại thử bất cứ điều gì mới."
+  },
+  {
+   "id": "bt1_5",
+   "number": 5,
+   "firstSentence": "You/ confident/ win/ the/ competition?",
+   "keyword": "",
+   "secondSentenceTemplate": "Are you ______",
+   "answer": "Are you confident to win the competition?",
+   "acceptedAnswers": [
+    "Are you confident to win the competition?",
+    "confident to win the competition?",
+    "Are you confident of winning the competition?",
+    "confident of winning the competition?"
+   ],
+   "explanation": "Sử dụng cấu trúc câu hỏi: Be + S + confident + to V / of + V-ing? (Ai đó có tự tin sẽ làm gì không?).",
+   "hint": "Đây là câu hỏi Yes/No ở thì hiện tại đơn, hãy chú ý dạng động từ đi kèm sau tính từ 'confident'.",
+   "translation": "Dịch: Bạn có tự tin giành chiến thắng trong cuộc thi không?"
+  },
+  {
+   "id": "bt1_6",
+   "number": 6,
+   "firstSentence": "My mother/ pleased/ see/ me/ at/ home/ now.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother ______",
+   "answer": "My mother is pleased to see me at home now.",
+   "acceptedAnswers": [
+    "My mother is pleased to see me at home now.",
+    "is pleased to see me at home now."
+   ],
+   "explanation": "Sử dụng cấu trúc: S + be + adj + to V (ai đó hài lòng khi làm gì). Trạng từ 'now' cho biết thì hiện tại đơn.",
+   "hint": "Chú ý trạng từ thời gian 'now' để chia thì và dạng động từ theo sau tính từ chỉ cảm xúc 'pleased'.",
+   "translation": "Dịch: Mẹ tôi rất hài lòng khi thấy tôi ở nhà lúc này."
+  },
+  {
+   "id": "bt1_7",
+   "number": 7,
+   "firstSentence": "I/ sorry/ to/ hear/ that/ you/ have/ accident/ last week.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am sorry to hear that you had an accident last week.",
+   "acceptedAnswers": [
+    "I am sorry to hear that you had an accident last week.",
+    "am sorry to hear that you had an accident last week.",
+    "I'm sorry to hear that you had an accident last week.",
+    "'m sorry to hear that you had an accident last week."
+   ],
+   "explanation": "Sử dụng cấu trúc: S + be + sorry + to V + that + S + V. Mệnh đề sau 'that' có trạng từ 'last week' nên động từ 'have' chia ở quá khứ đơn (had), và 'accident' cần mạo từ 'an'.",
+   "hint": "Chú ý cụm thời gian 'last week' để chia động từ trong mệnh đề 'that' và nhớ thêm mạo từ thích hợp trước danh từ đếm được số ít 'accident'.",
+   "translation": "Dịch: Tôi rất tiếc khi nghe tin bạn bị tai nạn vào tuần trước."
+  },
+  {
+   "id": "bt1_8",
+   "number": 8,
+   "firstSentence": "I/ glad/ you/ come/ to/ my/ party.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am glad that you came to my party.",
+   "acceptedAnswers": [
+    "I am glad that you came to my party.",
+    "am glad that you came to my party.",
+    "I am glad that you come to my party.",
+    "am glad that you come to my party.",
+    "I am glad you came to my party.",
+    "am glad you came to my party.",
+    "I'm glad that you came to my party.",
+    "'m glad that you came to my party.",
+    "I'm glad you came to my party.",
+    "'m glad you came to my party."
+   ],
+   "explanation": "Sử dụng cấu trúc: S + be + adj + (that) + S + V (ai đó vui mừng rằng...). Tùy ngữ cảnh buổi tiệc đã diễn ra hay sắp/đang diễn ra mà chia 'come' ở quá khứ đơn (came) hoặc hiện tại đơn (come).",
+   "hint": "Chú ý nối hai mệnh đề bằng cấu trúc tính từ chỉ cảm xúc đi với mệnh đề 'that'.",
+   "translation": "Dịch: Tôi rất vui vì bạn đã đến bữa tiệc của tôi."
+  },
+  {
+   "id": "bt1_9",
+   "number": 9,
+   "firstSentence": "It/ not/ surprising/ Peter/ be/ best/ student/ in/ his/ class.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is not surprising that Peter is the best student in his class.",
+   "acceptedAnswers": [
+    "It is not surprising that Peter is the best student in his class.",
+    "is not surprising that Peter is the best student in his class.",
+    "It isn't surprising that Peter is the best student in his class.",
+    "isn't surprising that Peter is the best student in his class."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'It is now surprising', đề cho 'not' → It is not surprising…\nSử dụng cấu trúc: It + be + (not) + adj + that + S + V. Trước cụm từ so sánh nhất 'best student' bắt buộc phải có mạo từ 'the'.",
+   "hint": "Chú ý cấu trúc chủ ngữ giả 'It' đi với mệnh đề 'that' và nhớ thêm mạo từ cần thiết trước cụm tính từ so sánh nhất.",
+   "translation": "Dịch: Không có gì ngạc nhiên khi Peter là học sinh giỏi nhất lớp."
+  },
+  {
+   "id": "bt1_10",
+   "number": 10,
+   "firstSentence": "I/ convinced/ Peter/ be/ right.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am convinced that Peter is right.",
+   "acceptedAnswers": [
+    "I am convinced that Peter is right.",
+    "am convinced that Peter is right.",
+    "I'm convinced that Peter is right.",
+    "'m convinced that Peter is right.",
+    "I am convinced Peter is right.",
+    "am convinced Peter is right."
+   ],
+   "explanation": "Sử dụng cấu trúc: S + be + convinced + (that) + S + V (ai đó tin chắc rằng...). Từ nối 'that' có thể lược bỏ.",
+   "hint": "Dùng tính từ 'convinced' theo sau bởi một mệnh đề diễn tả sự tin chắc vào điều gì đó.",
+   "translation": "Dịch: Tôi tin chắc rằng Peter đúng."
+  }
+ ]
+}

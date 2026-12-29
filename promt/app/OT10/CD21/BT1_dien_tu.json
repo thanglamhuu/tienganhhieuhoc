@@ -1,0 +1,862 @@
+{
+ "title": "BT 1. Xác định dạng của những từ sau",
+ "type": "word_bank_gap_fill",
+ "instruction": "Gõ **N** (danh từ), **V** (động từ), **ADJ** (tính từ) hoặc **ADV** (trạng từ). Dựa vào **hậu tố** (-tion, -ful, -ly…).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "beauty ([gap]), beautify ([gap]), beautiful ([gap]), beautifully ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ty thường là dấu hiệu của danh từ chỉ sự vật/tính chất (vẻ đẹp)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Hậu tố -ify là dấu hiệu đặc trưng của động từ (làm đẹp)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ful là dấu hiệu của tính từ mang nghĩa đầy đủ/có tính chất gì (xinh đẹp)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ly được thêm vào sau tính từ để tạo thành trạng từ chỉ cách thức (một cách xinh đẹp)."
+    }
+   ],
+   "hint": "Hãy quan sát các hậu tố quen thuộc như -ty, -ify, -ful và -ly để nhận diện từ loại.",
+   "translation": "Dịch: vẻ đẹp (N), làm đẹp (V), xinh đẹp (ADJ), một cách xinh đẹp (ADV)"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "reasonable ([gap]), reason ([gap]), reasonably ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -able là dấu hiệu phổ biến của tính từ (hợp lý, phải chăng)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa lý do/nguyên nhân, đóng vai trò là danh từ (ngoài ra có thể là động từ nhưng đề bài xét nghĩa gốc danh từ)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Từ tính từ có đuôi -able chuyển thành -ably là dấu hiệu của trạng từ (một cách hợp lý)."
+    }
+   ],
+   "hint": "Chú ý từ gốc và các hậu tố -able, -ly đi kèm sau nó.",
+   "translation": "Dịch: hợp lý (ADJ), lý do (N), một cách hợp lý (ADV)"
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "industry ([gap]), industrial ([gap]), industrialize ([gap]), industrious ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -y trong từ này tạo thành danh từ chỉ lĩnh vực (công nghiệp)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -al là dấu hiệu của tính từ (thuộc về công nghiệp)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Hậu tố -ize là dấu hiệu nhận biết động từ (công nghiệp hóa)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ous là dấu hiệu của tính từ chỉ tính cách (chăm chỉ, cần cù)."
+    }
+   ],
+   "hint": "Phân biệt các hậu tố -y, -al, -ize và -ous ở cuối mỗi từ.",
+   "translation": "Dịch: công nghiệp (N), thuộc công nghiệp (ADJ), công nghiệp hóa (V), chăm chỉ (ADJ)"
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "comfort ([gap]), comfortable ([gap]), comfortably ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n",
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc vừa đóng vai trò danh từ (sự thoải mái), vừa là động từ (an ủi, làm thoải mái)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -able biến từ gốc thành tính từ (thoải mái, dễ chịu)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ably (chuyển từ -able) tạo thành trạng từ (một cách thoải mái)."
+    }
+   ],
+   "hint": "Chú ý từ đầu tiên là từ gốc đa chức năng, còn hai từ sau có hậu tố -able và -ably.",
+   "translation": "Dịch: sự thoải mái / an ủi (N/V), thoải mái (ADJ), một cách thoải mái (ADV)"
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "invite ([gap]), invitation ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc chỉ hành động mời ai đó, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -tion là dấu hiệu kinh điển của danh từ (lời mời, thiệp mời)."
+    }
+   ],
+   "hint": "Để ý từ gốc và hậu tố -tion rất phổ biến khi thành lập từ mới.",
+   "translation": "Dịch: mời (V), lời mời (N)"
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "care ([gap]), careful ([gap]), careless ([gap]), carefully ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v",
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "💡 *care* vừa là động từ vừa là danh từ; *will, act, comfort* cũng vậy. Gõ một trong hai đều đúng. Từ gốc vừa là động từ (chăm sóc, quan tâm), vừa là danh từ (sự chăm sóc)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ful tạo tính từ mang nghĩa tích cực (cẩn thận)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -less tạo tính từ mang nghĩa phủ định/thiếu (bất cẩn)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ly thêm vào sau tính từ careful để tạo trạng từ (một cách cẩn thận)."
+    }
+   ],
+   "hint": "Quan sát từ gốc và các cặp hậu tố đối lập nhau như -ful, -less cùng với đuôi -ly.",
+   "translation": "Dịch: chăm sóc / sự chăm sóc (V/N), cẩn thận (ADJ), bất cẩn (ADJ), một cách cẩn thận (ADV)"
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "health ([gap]), healthy ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Từ gốc mang nghĩa sức khỏe, là danh từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Thêm hậu tố -y vào sau danh từ health sẽ tạo thành tính từ (khỏe mạnh)."
+    }
+   ],
+   "hint": "Xem xét hậu tố -y được thêm vào sau từ gốc để thay đổi từ loại.",
+   "translation": "Dịch: sức khỏe (N), khỏe mạnh (ADJ)"
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "disappointment ([gap]), disappoint ([gap]), disappointing ([gap]), disappointed ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ment là dấu hiệu của danh từ chỉ cảm xúc/sự việc (sự thất vọng)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa làm thất vọng, thuộc loại động từ."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đuôi -ing được dùng như tính từ để mô tả bản chất sự vật/sự việc (đáng thất vọng)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đuôi -ed được dùng như tính từ để mô tả cảm xúc của con người (cảm thấy thất vọng)."
+    }
+   ],
+   "hint": "Phân biệt hậu tố -ment, từ gốc và hai dạng phân từ -ing/-ed đứng làm bổ ngữ.",
+   "translation": "Dịch: sự thất vọng (N), làm thất vọng (V), đáng thất vọng (ADJ), bị thất vọng (ADJ)"
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "nation ([gap]), national ([gap]), nationalize ([gap]), nationality ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -tion là dấu hiệu nhận biết danh từ (quốc gia, dân tộc)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Thêm hậu tố -al vào sau danh từ để tạo tính từ (thuộc quốc gia)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Thêm hậu tố -ize để tạo động từ (quốc hữu hóa)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ity là dấu hiệu của danh từ (quốc tịch)."
+    }
+   ],
+   "hint": "Chú ý sự biến đổi qua các hậu tố -tion, -al, -ize và -ity.",
+   "translation": "Dịch: quốc gia (N), thuộc quốc gia (ADJ), quốc hữu hóa (V), quốc tịch (N)"
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "act ([gap]), action ([gap]), activity ([gap]), active ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v",
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Từ gốc vừa là động từ (hành động, diễn xuất), vừa là danh từ (hành động, đạo luật)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ion tạo thành danh từ chỉ hành động/tác động."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ity tạo thành danh từ chỉ hoạt động sinh hoạt."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ive là dấu hiệu của tính từ (năng động, tích cực)."
+    }
+   ],
+   "hint": "Quan sát từ gốc đa nghĩa và các hậu tố -ion, -ity, -ive.",
+   "translation": "Dịch: hành động (V/N), hành động (N), hoạt động (N), năng động (ADJ)"
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "lazy ([gap]), laziness ([gap]), lazily ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đây là tính từ chỉ tính cách (lười biếng)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Chuyển -y thành -i và thêm hậu tố -ness để tạo thành danh từ (sự lười biếng)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Chuyển -y thành -i và thêm hậu tố -ly để tạo thành trạng từ (một cách lười biếng)."
+    }
+   ],
+   "hint": "Chú ý từ gốc có đuôi -y và cách chuyển đổi sang hậu tố -ness, -ly.",
+   "translation": "Dịch: lười biếng (ADJ), sự lười biếng (N), một cách lười biếng (ADV)"
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "education ([gap]), educate ([gap]), educated ([gap]), educative ([gap]), educational ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -tion là dấu hiệu của danh từ (sự giáo dục)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Hậu tố -ate thường là dấu hiệu của động từ (giáo dục, đào tạo)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đuôi -ed biến động từ thành tính từ mô tả người (có học thức, được giáo dục)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ive tạo thành tính từ mang tính chất (mang tính giáo dục)."
+    },
+    {
+     "id": "gap_4",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -al tạo thành tính từ chỉ sự liên quan (thuộc về giáo dục)."
+    }
+   ],
+   "hint": "Nhận diện các hậu tố -tion, -ate, -ed, -ive và -al gắn với cùng một gốc từ.",
+   "translation": "Dịch: sự giáo dục (N), giáo dục (V), có học thức (ADJ), mang tính giáo dục (ADJ), thuộc về giáo dục (ADJ)"
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "success ([gap]), succeed ([gap]), successful ([gap]), successfully ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Từ này là danh từ mang nghĩa sự thành công."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Từ có đuôi -eed này là động từ mang nghĩa thành công/đạt được."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ful tạo thành tính từ (thành công)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ly thêm vào sau tính từ để tạo trạng từ (một cách thành công)."
+    }
+   ],
+   "hint": "Phân biệt hai từ đầu tiên rất dễ nhầm lẫn, sau đó xét hậu tố -ful và -ly.",
+   "translation": "Dịch: sự thành công (N), thành công (V), thành công (ADJ), một cách thành công (ADV)"
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "pollute ([gap]), pollution ([gap]), pollutant ([gap]), polluted ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa gây ô nhiễm, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -tion tạo danh từ chỉ hiện tượng/sự việc (sự ô nhiễm)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ant tạo danh từ chỉ vật/chất gây ra hành động (chất gây ô nhiễm)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đuôi -ed đóng vai trò là tính từ chỉ tình trạng bị tác động (bị ô nhiễm)."
+    }
+   ],
+   "hint": "Chú ý sự khác nhau giữa hậu tố -tion, -ant và dạng phân từ -ed.",
+   "translation": "Dịch: gây ô nhiễm (V), sự ô nhiễm (N), chất gây ô nhiễm (N), bị ô nhiễm (ADJ)"
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "decide ([gap]), decision ([gap]), decisive ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc chỉ hành động quyết định, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -sion là dấu hiệu đặc trưng của danh từ (sự quyết định)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ive là dấu hiệu của tính từ (quyết đoán, mang tính quyết định)."
+    }
+   ],
+   "hint": "Quan sát từ gốc và hai hậu tố quen thuộc là -sion và -ive.",
+   "translation": "Dịch: quyết định (V), sự quyết định (N), quyết đoán (ADJ)"
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "achieve ([gap]), achiever ([gap]), achievement ([gap]), achievable ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa đạt được, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -er tạo danh từ chỉ người thực hiện hành động (người đạt được thành tựu)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ment tạo danh từ chỉ kết quả/sự việc (thành tựu)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -able tạo tính từ mang nghĩa có thể làm được (có thể đạt được)."
+    }
+   ],
+   "hint": "Phân biệt hậu tố chỉ người (-er), chỉ sự vật (-ment) và chỉ tính chất (-able).",
+   "translation": "Dịch: đạt được (V), người thành đạt (N), thành tựu (N), có thể đạt được (ADJ)"
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "destroy ([gap]), destructive ([gap]), destructor ([gap]), destruction ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa phá hủy, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ive là dấu hiệu của tính từ (có tính phá hủy)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -or tạo danh từ chỉ người hoặc vật gây ra hành động (kẻ/vật phá hủy)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -tion tạo danh từ chỉ sự việc/hành động (sự phá hủy)."
+    }
+   ],
+   "hint": "Nhận diện từ gốc và các hậu tố -ive, -or, -tion.",
+   "translation": "Dịch: phá hủy (V), có tính phá hủy (ADJ), kẻ/vật phá hủy (N), sự phá hủy (N)"
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "will ([gap]), willing ([gap]), willingness ([gap]), willingly ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v",
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Từ gốc vừa là động từ khuyết thiếu (sẽ) / ngoại động từ (muốn), vừa là danh từ (ý chí, di chúc)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ing trong cấu trúc 'be willing to' đóng vai trò là tính từ (sẵn lòng)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ness là dấu hiệu của danh từ (sự sẵn lòng)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ly thêm vào sau tính từ để tạo trạng từ (một cách sẵn lòng)."
+    }
+   ],
+   "hint": "Để ý từ gốc đa chức năng và các hậu tố -ing, -ness, -ly.",
+   "translation": "Dịch: sẽ / ý chí (V/N), sẵn lòng (ADJ), sự sẵn lòng (N), một cách sẵn lòng (ADV)"
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "obey ([gap]), obedience ([gap]), obedient ([gap]), obediently ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa vâng lời/tuân theo, thuộc loại động từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ence là dấu hiệu nhận biết danh từ (sự vâng lời)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Hậu tố -ent là dấu hiệu nhận biết tính từ (ngoan ngoãn, biết vâng lời)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "ADV",
+      "adverb",
+      "adv"
+     ],
+     "explanation": "Hậu tố -ly thêm vào sau tính từ để tạo trạng từ (một cách ngoan ngoãn)."
+    }
+   ],
+   "hint": "Quan sát sự biến đổi của từ gốc qua các hậu tố -ence, -ent và -ly.",
+   "translation": "Dịch: vâng lời (V), sự vâng lời (N), ngoan ngoãn (ADJ), một cách ngoan ngoãn (ADV)"
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "able ([gap]), ability ([gap]), disable ([gap]), disability ([gap])",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "ADJ",
+      "adjective",
+      "adj",
+      "a"
+     ],
+     "explanation": "Đây là từ gốc mang nghĩa có thể/có năng lực, thuộc loại tính từ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Hậu tố -ity chuyển tính từ thành danh từ (khả năng, năng lực)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "V",
+      "verb",
+      "v"
+     ],
+     "explanation": "Thêm tiền tố dis- trước từ gốc tạo thành động từ mang nghĩa làm cho mất khả năng/vô hiệu hóa."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "N",
+      "noun",
+      "n"
+     ],
+     "explanation": "Kết hợp tiền tố dis- và hậu tố -ity tạo thành danh từ mang nghĩa sự khuyết tật/mất khả năng."
+    }
+   ],
+   "hint": "Chú ý tiền tố phủ định dis- và hậu tố -ity để phân biệt từ loại.",
+   "translation": "Dịch: có thể (ADJ), khả năng (N), làm mất khả năng (V), sự khuyết tật (N)"
+  }
+ ]
+}

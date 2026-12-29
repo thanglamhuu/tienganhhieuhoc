@@ -1,0 +1,243 @@
+{
+ "title": "BT 1. Điền \"a, an, some, any\" vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **a, an, some** hoặc **any**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "Have you heard [gap] news about the accident on the main road?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Đây là câu hỏi thông thường với danh từ không đếm được \"news\" (tin tức) nên dùng \"any\"."
+    }
+   ],
+   "hint": "Xác định xem đây là câu hỏi thông thường hay lời mời, và \"news\" là danh từ không đếm được.",
+   "translation": "Dịch: Bạn có nghe tin tức gì về vụ tai nạn trên đường chính không?"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "It is a pity that I don't have [gap] camera now.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a",
+      "any"
+     ],
+     "explanation": "📝 Sách cho 'any'. Với danh từ đếm được số ít (camera) dùng **a** tự nhiên hơn; cả hai đều được chấp nhận. \"Camera\" là danh từ đếm được số ít trong câu phủ định, dùng \"a\" (tự nhiên nhất) hoặc \"any\" (nhấn mạnh không có chiếc nào)."
+    }
+   ],
+   "hint": "Chú ý câu phủ định và \"camera\" là danh từ đếm được số ít.",
+   "translation": "Dịch: Thật tiếc là bây giờ tôi không có chiếc máy ảnh nào."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "My brother likes [gap] modern music.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Câu khẳng định với danh từ không đếm được \"modern music\" (nhạc hiện đại) nên dùng \"some\"."
+    }
+   ],
+   "hint": "Chú ý câu khẳng định và \"modern music\" là danh từ không đếm được.",
+   "translation": "Dịch: Anh trai tôi thích một số bản nhạc hiện đại."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "I realized that [gap] strange man was following me.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "\"Strange man\" là danh từ đếm được số ít được nhắc đến lần đầu và bắt đầu bằng phụ âm /s/ nên dùng \"a\"."
+    }
+   ],
+   "hint": "Xem \"strange man\" là danh từ đếm được số ít bắt đầu bằng phụ âm.",
+   "translation": "Dịch: Tôi nhận ra rằng có một người đàn ông lạ đang đi theo tôi."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "Would you like [gap] cup of coffee?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "\"Cup of coffee\" là cụm danh từ đếm được số ít, bắt đầu bằng phụ âm /k/ nên dùng \"a\"."
+    }
+   ],
+   "hint": "Chú ý \"cup of coffee\" là một đơn vị đếm được số ít.",
+   "translation": "Dịch: Bạn có muốn uống một tách cà phê không?"
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "There is [gap] glimmer of hope that Mary will recover from her illness.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Cụm từ cố định \"a glimmer of hope\" mang nghĩa \"một tia hy vọng\", dùng mạo từ \"a\" trước phụ âm /g/."
+    }
+   ],
+   "hint": "Nhớ cụm từ cố định chỉ \"một tia hy vọng\".",
+   "translation": "Dịch: Có một tia hy vọng rằng Mary sẽ bình phục sau cơn bạo bệnh."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "I don't have [gap] pets. I wish I had one.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Trong câu phủ định đi với danh từ đếm được số nhiều \"pets\" (thú cưng), ta dùng \"any\"."
+    }
+   ],
+   "hint": "Đây là câu phủ định và \"pets\" là danh từ đếm được số nhiều.",
+   "translation": "Dịch: Tôi không có thú cưng nào. Tôi ước mình có một con."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "I think [gap] black dress is not suitable for you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "\"Black dress\" là danh từ đếm được số ít bắt đầu bằng phụ âm /b/ nên dùng \"a\"."
+    }
+   ],
+   "hint": "Xác định \"black dress\" là danh từ đếm được số ít bắt đầu bằng phụ âm.",
+   "translation": "Dịch: Tôi nghĩ một chiếc váy đen không hợp với bạn đâu."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "Jim has made [gap] good impression on his new co-workers.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Cụm từ cố định \"make a good impression on someone\" (tạo ấn tượng tốt với ai) cần dùng mạo từ \"a\"."
+    }
+   ],
+   "hint": "Nhớ cụm động từ cố định diễn tả việc \"tạo ấn tượng tốt với ai đó\".",
+   "translation": "Dịch: Jim đã tạo được một ấn tượng tốt với các đồng nghiệp mới của mình."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "It was [gap] great honor to receive the reward.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "\"Great honor\" là danh từ đếm được số ít; vì tính từ \"great\" đứng trước và bắt đầu bằng phụ âm /g/ nên ta dùng \"a\" (khác với \"an honor\")."
+    }
+   ],
+   "hint": "Chú ý từ đứng ngay sau chỗ trống bắt đầu bằng phụ âm /g/ (không phải \"honor\").",
+   "translation": "Dịch: Đó là một vinh dự lớn khi nhận được phần thưởng."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Mary claimed that she didn't have [gap] unique talents.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Trong mệnh đề phủ định đi với danh từ đếm được số nhiều \"unique talents\", ta dùng \"any\"."
+    }
+   ],
+   "hint": "Chú ý động từ ở dạng phủ định \"didn't have\" và danh từ số nhiều \"talents\".",
+   "translation": "Dịch: Mary khẳng định rằng cô ấy không có bất kỳ tài năng đặc biệt nào."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "I don't want [gap] more vegetables.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Trong câu phủ định, \"any\" được dùng trước \"more + danh từ số nhiều\" (any more vegetables) để diễn tả không muốn thêm nữa."
+    }
+   ],
+   "hint": "Đây là câu phủ định đi với danh từ số nhiều \"more vegetables\".",
+   "translation": "Dịch: Tôi không muốn thêm rau nữa."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "[gap] people find it difficult to learn a foreign language.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "some",
+      "Some"
+     ],
+     "explanation": "Trong câu khẳng định, dùng \"Some\" (viết hoa vì đứng đầu câu) trước danh từ số nhiều \"people\" để chỉ \"một số người\"."
+    }
+   ],
+   "hint": "Chỗ trống đứng đầu câu khẳng định và theo sau là danh từ đếm được số nhiều \"people\".",
+   "translation": "Dịch: Một số người thấy khó khăn khi học một ngoại ngữ."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "There aren't [gap] oranges left in the fridge so we decided to go shopping for [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Vế đầu là câu phủ định với danh từ số nhiều \"oranges\" nên dùng \"any\"."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Vế sau là câu khẳng định, \"some\" đứng một mình thay thế cho \"some oranges\"."
+    }
+   ],
+   "hint": "Vế đầu là câu phủ định (\"aren't\"), vế sau là câu khẳng định (đi mua một ít).",
+   "translation": "Dịch: Không còn quả cam nào trong tủ lạnh nên chúng tôi quyết định đi mua một ít."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "David doesn't have [gap] expectations of his future career.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Trong câu phủ định đi với danh từ đếm được số nhiều \"expectations\" (sự kỳ vọng), ta dùng \"any\"."
+    }
+   ],
+   "hint": "Chú ý động từ ở dạng phủ định \"doesn't have\" và danh từ số nhiều \"expectations\".",
+   "translation": "Dịch: David không có bất kỳ kỳ vọng nào về sự nghiệp tương lai của mình."
+  }
+ ]
+}

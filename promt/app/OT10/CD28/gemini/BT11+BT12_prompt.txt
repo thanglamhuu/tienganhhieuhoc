@@ -1,0 +1,36 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 11. Đọc đoạn văn và chọn đáp án đúng"; "BT 12. Đọc đoạn văn và chọn đáp án đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 11. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+In order to stay healthy it is important to have a balanced diet. We should eat enough of three main groups of food. These groups are protein, carbohydrate and fat.
+
+Proteins are very important for building our body. They help us to build new cells as old ones die. Meat and milk products are major sources of protein. We can also get protein from fish, eggs and beans.
+
+Carbohydrate and fat are important to enable us to store energy. Carbohydrates are found in sugar and in cereals. Fat can be found in vegetable oil, in butter and in nuts.
+
+Our body also needs minerals, such as iron and calcium, and vitamins. Fish, vegetables and milk contain most of the minerals we need. Vitamins are found in fresh vegetables and fruit.
+Câu hỏi:
+BT11.1. According to the passage, a balanced diet ___.  A. contains lots of fruit and vegetables  B. is high in protein  C. is needed for good health  D. is rich in minerals and vitamins  → đáp án: C
+BT11.2. Proteins ___.  A. can be gotten from rice  B. produce meat and milk  C. can only be found in meat  D. help our body build new cells  → đáp án: D
+BT11.3. We can get fat from ___.  A. sugar  B. vegetables  C. butter  D. cereals  → đáp án: C
+BT11.4. Carbohydrates ___.  A. are not found in rice and cornmeal  B. allow the body to store energy  C. are the most important of three groups of food  D. supply a lot of protein  → đáp án: B
+BT11.5. Which of the following is NOT true?  A. Vitamins are not necessary for our body.  B. Iron and calcium are also essential for good health.  C. Fish contains both protein and minerals.  D. It's important to eat a balanced diet.  → đáp án: A
+--- BT 12. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+In the USA, people celebrate Mother's Day and Father's Day. Mother's Day is celebrated on the second Sunday in May. On this occasion, mother usually receives greeting cards and gifts from her husband and children. The best gift of all for American Moms is a day of leisure. The majority of American mothers have outside jobs as well as housework, so their working days are often very hard. Flowers are an important part of Mother's Day. Mothers are often given a carnation for the occasion, particularly if they are elderly.
+
+Father's Day is celebrated throughout the USA and Canada on the third Sunday in June. The holiday customs are similar to Mother's Day. Dad also receives greeting cards and gifts from his family and enjoys a day of leisure.
+Câu hỏi:
+BT12.1. Where do people celebrate Father's Day and Mother's Day?  A. In Viet Nam.  B. In the world.  C. In many countries.  D. In the USA.  → đáp án: D
+BT12.2. When is Mother's Day celebrated?  A. On the second Sunday in May.  B. On the third Sunday in June.  C. On October 2nd.  D. On March 8th.  → đáp án: A
+BT12.3. Do the majority of American mothers have to work hard every day?  A. No, they only do the housework.  B. No, they don't have a job.  C. Yes, they do.  D. No, they don't.  → đáp án: C
+BT12.4. What is an important part of Mother's Day?  A. gifts  B. presents  C. flowers  D. greeting cards  → đáp án: C
+BT12.5. Where is Father's Day celebrated?  A. In the USA and Canada.  B. No information.  C. In the world.  D. In many countries.  → đáp án: A

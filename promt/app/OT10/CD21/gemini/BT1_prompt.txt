@@ -1,0 +1,29 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 21: Cấu tạo của từ (Word Form)", bài tập "BT 1. Xác định dạng của những từ sau". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "alt": mảng, mỗi chỗ trống một mảng các đáp án KHÁC cũng đúng ngữ pháp và hợp nghĩa (chưa có trong đáp án đã cho), không có thì [];
+5) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"alt":[[...],...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. beauty (___), beautify (___), beautiful (___), beautifully (___)  → đáp án: N/noun/n | V/verb/v | ADJ/adjective/adj/a | ADV/adverb/adv
+2. reasonable (___), reason (___), reasonably (___)  → đáp án: ADJ/adjective/adj/a | N/noun/n | ADV/adverb/adv
+3. industry (___), industrial (___), industrialize (___), industrious (___)  → đáp án: N/noun/n | ADJ/adjective/adj/a | V/verb/v | ADJ/adjective/adj/a
+4. comfort (___), comfortable (___), comfortably (___)  → đáp án: N/noun/n/V/verb/v | ADJ/adjective/adj/a | ADV/adverb/adv
+5. invite (___), invitation (___)  → đáp án: V/verb/v | N/noun/n
+6. care (___), careful (___), careless (___), carefully (___)  → đáp án: V/verb/v/N/noun/n | ADJ/adjective/adj/a | ADJ/adjective/adj/a | ADV/adverb/adv
+7. health (___), healthy (___)  → đáp án: N/noun/n | ADJ/adjective/adj/a
+8. disappointment (___), disappoint (___), disappointing (___), disappointed (___)  → đáp án: N/noun/n | V/verb/v | ADJ/adjective/adj/a | ADJ/adjective/adj/a
+9. nation (___), national (___), nationalize (___), nationality (___)  → đáp án: N/noun/n | ADJ/adjective/adj/a | V/verb/v | N/noun/n
+10. act (___), action (___), activity (___), active (___)  → đáp án: V/verb/v/N/noun/n | N/noun/n | N/noun/n | ADJ/adjective/adj/a
+11. lazy (___), laziness (___), lazily (___)  → đáp án: ADJ/adjective/adj/a | N/noun/n | ADV/adverb/adv
+12. education (___), educate (___), educated (___), educative (___), educational (___)  → đáp án: N/noun/n | V/verb/v | ADJ/adjective/adj/a | ADJ/adjective/adj/a | ADJ/adjective/adj/a
+13. success (___), succeed (___), successful (___), successfully (___)  → đáp án: N/noun/n | V/verb/v | ADJ/adjective/adj/a | ADV/adverb/adv
+14. pollute (___), pollution (___), pollutant (___), polluted (___)  → đáp án: V/verb/v | N/noun/n | N/noun/n | ADJ/adjective/adj/a
+15. decide (___), decision (___), decisive (___)  → đáp án: V/verb/v | N/noun/n | ADJ/adjective/adj/a
+16. achieve (___), achiever (___), achievement (___), achievable (___)  → đáp án: V/verb/v | N/noun/n | N/noun/n | ADJ/adjective/adj/a
+17. destroy (___), destructive (___), destructor (___), destruction (___)  → đáp án: V/verb/v | ADJ/adjective/adj/a | N/noun/n | N/noun/n
+18. will (___), willing (___), willingness (___), willingly (___)  → đáp án: V/verb/v/N/noun/n | ADJ/adjective/adj/a | N/noun/n | ADV/adverb/adv
+19. obey (___), obedience (___), obedient (___), obediently (___)  → đáp án: V/verb/v | N/noun/n | ADJ/adjective/adj/a | ADV/adverb/adv
+20. able (___), ability (___), disable (___), disability (___)  → đáp án: ADJ/adjective/adj/a | N/noun/n | V/verb/v | N/noun/n

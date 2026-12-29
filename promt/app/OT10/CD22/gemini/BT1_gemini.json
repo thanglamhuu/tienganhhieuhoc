@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "check": "",
+    "hint": "Áp dụng quy tắc OSASCOMP để sắp xếp các tính từ chỉ quan điểm, tuổi tác, màu sắc và chất liệu.",
+    "explain": [
+      "Theo trật tự tính từ OSASCOMP: nice (Opinion - quan điểm) → new (Age - tuổi tác) → black (Color - màu sắc) → wooden (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Chị gái tôi sống trong một ngôi nhà bằng gỗ màu đen mới và đẹp."
+  },
+  {
+    "n": 2,
+    "check": "",
+    "hint": "Phân loại các từ theo thứ tự: quan điểm cá nhân, kích cỡ (độ dài thời gian) và mục đích sử dụng.",
+    "explain": [
+      "Theo trật tự OSASCOMP: memorable (Opinion - quan điểm) → long (Size - kích cỡ/độ dài) → training (Purpose - mục đích)."
+    ],
+    "alt": [[]],
+    "vi": "Hôm nay chúng tôi rất vui vì hôm nay là một ngày tập luyện dài đáng nhớ."
+  },
+  {
+    "n": 3,
+    "check": "",
+    "hint": "Xác định lần lượt các nhóm: kích cỡ, tuổi tác, màu sắc và nguồn gốc xuất xứ.",
+    "explain": [
+      "Theo trật tự OSASCOMP: small (Size - kích cỡ) → old (Age - tuổi tác) → white (Color - màu sắc) → Korean (Origin - nguồn gốc)."
+    ],
+    "alt": [[]],
+    "vi": "Đồng nghiệp của tôi có một chiếc ô tô Hàn Quốc màu trắng nhỏ và cũ."
+  },
+  {
+    "n": 4,
+    "check": "",
+    "hint": "Sắp xếp theo thứ tự: tính từ chỉ quan điểm/đặc điểm chung, hình dáng/kích cỡ, tuổi tác và mục đích.",
+    "explain": [
+      "Theo trật tự OSASCOMP: crowded (Opinion - nhận xét/đặc điểm) → narrow (Size/Shape - kích cỡ/hình dáng) → new (Age - tuổi tác) → shopping (Purpose - mục đích)."
+    ],
+    "alt": [[]],
+    "vi": "Tôi và bạn thường về nhà trên con phố mua sắm mới chật hẹp và đông đúc."
+  },
+  {
+    "n": 5,
+    "check": "",
+    "hint": "Đặt tính từ chỉ quan điểm lên đầu, tiếp theo là kích cỡ, màu sắc và cuối cùng là chất liệu.",
+    "explain": [
+      "Theo trật tự OSASCOMP: lovely (Opinion - quan điểm) → long (Size - kích cỡ) → red (Color - màu sắc) → cotton (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Bà Navy thích mặc một chiếc váy vải bông màu đỏ dài xinh xắn vào những dịp đặc biệt."
+  },
+  {
+    "n": 6,
+    "check": "",
+    "hint": "Sắp xếp ba tính từ thuộc các nhóm quan điểm, màu sắc và chất liệu theo quy tắc OSASCOMP.",
+    "explain": [
+      "Theo trật tự OSASCOMP: pretty (Opinion - quan điểm) → white (Color - màu sắc) → silk (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Cô bé phù dâu mặc một chiếc váy lụa màu trắng xinh xắn tại lễ cưới tối qua."
+  },
+  {
+    "n": 7,
+    "check": "Chấp nhận cả hai cách: glassy big blue (Opinion → Size → Color) và big glassy blue (nếu coi glassy là tính từ mô tả trạng thái/chất lượng mắt).",
+    "hint": "Chú ý vị trí của tính từ chỉ kích cỡ, màu sắc và tính từ miêu tả đặc điểm (long lanh như thủy tinh).",
+    "explain": [
+      "Theo trật tự OSASCOMP: glassy (Opinion/Quality - đặc điểm/quan điểm) → big (Size - kích cỡ) → blue (Color - màu sắc); hoặc big đứng trước nếu coi glassy mô tả sắc thái đi gần màu sắc."
+    ],
+    "alt": [[]],
+    "vi": "Cô ấy có đôi mắt xanh to long lanh, vì vậy cô ấy thực sự khác biệt so với những người khác."
+  },
+  {
+    "n": 8,
+    "check": "",
+    "hint": "Xác định thứ tự của các tính từ chỉ quan điểm, kích cỡ, tuổi tác và màu sắc.",
+    "explain": [
+      "Theo trật tự OSASCOMP: nice (Opinion - quan điểm) → big (Size - kích cỡ) → old (Age - tuổi tác) → blue (Color - màu sắc)."
+    ],
+    "alt": [[]],
+    "vi": "Cậu bé đang mặc một chiếc áo len chui đầu màu xanh cũ rộng và đẹp."
+  },
+  {
+    "n": 9,
+    "check": "",
+    "hint": "Xếp tính từ chỉ sự đánh giá/quan điểm trước, sau đó đến kích cỡ và cuối cùng là tuổi tác.",
+    "explain": [
+      "Theo trật tự OSASCOMP: magnificent (Opinion - quan điểm) → spacious (Size - kích cỡ/độ rộng) → old (Age - tuổi tác)."
+    ],
+    "alt": [[]],
+    "vi": "Ông bà tôi sống trong một ngôi nhà cổ rộng rãi và tráng lệ suốt cuộc đời mình."
+  },
+  {
+    "n": 10,
+    "check": "",
+    "hint": "Sắp xếp cẩn thận 5 tính từ thuộc các nhóm: quan điểm, kích cỡ, màu sắc, nguồn gốc và chất liệu.",
+    "explain": [
+      "Theo trật tự OSASCOMP: comfortable (Opinion - quan điểm) → small (Size - kích cỡ) → black (Color - màu sắc) → Chinese (Origin - nguồn gốc) → leather (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Mẹ tôi thường đeo một đôi găng tay da của Trung Quốc màu đen nhỏ gọn và thoải mái khi rửa bát."
+  },
+  {
+    "n": 11,
+    "check": "",
+    "hint": "Áp dụng quy tắc OSASCOMP cho ba nhóm: quan điểm, tuổi tác và nguồn gốc.",
+    "explain": [
+      "Theo trật tự OSASCOMP: successful (Opinion - quan điểm) → old (Age - tuổi tác) → American (Origin - nguồn gốc)."
+    ],
+    "alt": [[]],
+    "vi": "Mike thích xem những bộ phim Mỹ cũ thành công vào thời gian rảnh."
+  },
+  {
+    "n": 12,
+    "check": "Hai tính từ cùng chỉ quan điểm/cảm xúc (pretty và happy) đều đứng trước tính từ chỉ hình dáng (oval) nên có thể đổi chỗ cho nhau.",
+    "hint": "Đặt các tính từ chỉ quan điểm/cảm xúc trước tính từ chỉ hình dáng khuôn mặt.",
+    "explain": [
+      "Theo trật tự OSASCOMP: pretty và happy đều thuộc nhóm Opinion (quan điểm/miêu tả cảm nhận chung) nên đứng trước oval (Shape - hình dáng)."
+    ],
+    "alt": [[]],
+    "vi": "Cô ấy có khuôn mặt trái xoan xinh xắn và rạng rỡ, nên trông rất đẹp."
+  },
+  {
+    "n": 13,
+    "check": "",
+    "hint": "Phân loại lần lượt theo thứ tự: quan điểm, kích cỡ, hình dáng và chất liệu.",
+    "explain": [
+      "Theo trật tự OSASCOMP: beautiful (Opinion - quan điểm) → large (Size - kích cỡ) → round (Shape - hình dáng) → wooden (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Trong bếp có một chiếc bàn gỗ tròn lớn rất đẹp."
+  },
+  {
+    "n": 14,
+    "check": "",
+    "hint": "Thương hiệu (Chanel) được xếp vào nhóm nguồn gốc (Origin), đứng trước chất liệu và sau màu sắc.",
+    "explain": [
+      "Theo trật tự OSASCOMP: nice (Opinion - quan điểm) → brown (Color - màu sắc) → Chanel (Origin - nguồn gốc/thương hiệu) → leather (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Bạn tôi đã mua một chiếc thắt lưng da Chanel màu nâu đẹp từ một cửa hàng trên phố Trần Phú."
+  },
+  {
+    "n": 15,
+    "check": "",
+    "hint": "Áp dụng trật tự: quan điểm, kích cỡ (độ dài) và màu sắc.",
+    "explain": [
+      "Theo trật tự OSASCOMP: beautiful (Opinion - quan điểm) → long (Size - kích cỡ) → black (Color - màu sắc)."
+    ],
+    "alt": [[]],
+    "vi": "Cô Annie trông rất duyên dáng vì cô ấy có mái tóc đen dài óng ả."
+  },
+  {
+    "n": 16,
+    "check": "",
+    "hint": "Xác định thứ tự các nhóm: quan điểm, tuổi tác, nguồn gốc và chất liệu (hoặc loại tranh).",
+    "explain": [
+      "Theo trật tự OSASCOMP: interesting (Opinion - quan điểm) → old (Age - tuổi tác) → Vietnamese (Origin - nguồn gốc) → oil (Material/Purpose - chất liệu sơn dầu, gắn liền với paintings)."
+    ],
+    "alt": [[]],
+    "vi": "Bố cô ấy đã chi tiền mua những bức tranh sơn dầu cũ thú vị của Việt Nam."
+  },
+  {
+    "n": 17,
+    "check": "",
+    "hint": "Sắp xếp ba tính từ chỉ quan điểm, tuổi tác và nguồn gốc.",
+    "explain": [
+      "Theo trật tự OSASCOMP: lovely (Opinion - quan điểm) → old (Age - tuổi tác) → German (Origin - nguồn gốc)."
+    ],
+    "alt": [[]],
+    "vi": "Chúng tôi đã mua một vài chiếc ly cổ xinh xắn của Đức."
+  },
+  {
+    "n": 18,
+    "check": "",
+    "hint": "Sắp xếp theo thứ tự: quan điểm (tính cách), kích cỡ (chiều cao), tuổi tác và nguồn gốc (quốc tịch).",
+    "explain": [
+      "Theo trật tự OSASCOMP: kind (Opinion - quan điểm/tính cách) → tall (Size - kích cỡ/chiều cao) → middle-aged (Age - tuổi tác) → Japanese (Origin - nguồn gốc)."
+    ],
+    "alt": [[]],
+    "vi": "Thầy giáo của tôi là một người đàn ông Nhật Bản trung niên cao ráo và tốt bụng, nên rất nhiều học sinh yêu quý thầy."
+  },
+  {
+    "n": 19,
+    "check": "",
+    "hint": "Đặt tính từ chỉ quan điểm lên đầu, tiếp theo là kích cỡ, màu sắc và chất liệu.",
+    "explain": [
+      "Theo trật tự OSASCOMP: convenient (Opinion - quan điểm) → small (Size - kích cỡ) → black (Color - màu sắc) → plastic (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Chúng tôi thường vứt rác vào những chiếc túi ni-lông màu đen nhỏ gọn và tiện lợi."
+  },
+  {
+    "n": 20,
+    "check": "",
+    "hint": "Sắp xếp lần lượt tính từ chỉ tuổi tác, màu sắc và chất liệu.",
+    "explain": [
+      "Theo trật tự OSASCOMP: new (Age - tuổi tác) → white (Color - màu sắc) → cotton (Material - chất liệu)."
+    ],
+    "alt": [[]],
+    "vi": "Bố tôi đã mặc một chiếc áo sơ mi vải bông màu trắng mới đến dự đám cưới của anh/chị/em họ tôi."
+  }
+]

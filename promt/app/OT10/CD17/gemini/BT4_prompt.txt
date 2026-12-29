@@ -1,0 +1,38 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 17: Dạng của động từ (Forms of Verb)", bài tập "BT 4. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. It's possible ___ a train across Canada.  A. take  B. to take  C. taking  D. taken  → đáp án: B
+2. Before we leave, let's have Shally ___ a map for us so we won't get lost.  A. draw  B. to draw  C. drawing  D. drawn  → đáp án: A
+3. I can hear a cat ___ at the window.  A. scratches  B. to scratch  C. scratching  D. was scratching  → đáp án: C
+4. I think your mother should let you ___ your own mind.  A. make up  B. to make up  C. making up  D. made up  → đáp án: A
+5. They couldn't help ___ when they heard the little boy singing a love song.  A. laughing  B. to laugh  C. laugh  D. laughed  → đáp án: A
+6. ___ bread, you usually need flour, salt, and yeast.  A. Make  B. To make  C. Making  D. For make  → đáp án: B
+7. I was delighted ___ my old friends again.  A. to see  B. seeing  C. seen  D. to be seen  → đáp án: A
+8. ___ to friends is nice but ___ alone is also enjoyable.  A. Talk / to be  B. To talk / be  C. Talk / be  D. Talking / being  → đáp án: D
+9. I'd rather ___ to Elvis than the Beatles.  A. listen  B. to listen  C. listening  D. listened  → đáp án: A
+10. The aim of the culture festival is ___ friendship between the two countries.  A. promote  B. promoting  C. to promote  D. being promoted  → đáp án: C
+11. It has become necessary ___ water in the metropolitan area because of the severe drought.  A. rationing  B. ration  C. to ration  D. to have rationed  → đáp án: C
+12. All the passengers were made ___ their seat belts during the turbulence.  A. buckle  B. to buckle  C. buckling  D. for buckling  → đáp án: B
+13. ___ good ice cream, you need to use a lot of cream.  A. Make  B. Making  C. To make  D. For make  → đáp án: C
+14. I got my good friend ___ her car for the weekend.  A. to let me to borrow  B. to let me borrow  C. let me borrow  D. let me to borrow  → đáp án: B
+15. Last night we saw a meteor ___ through the sky.  A. streaked  B. to streak  C. streak  D. to have streak  → đáp án: C
+16. The skiers would rather ___ through the mountains than go by bus.  A. to travel on train  B. traveled by train  C. travel by train  D. traveling by train  → đáp án: C
+17. If we leave now for our trip, we can drive half the distance before we stop ___ lunch.  A. having  B. to have  C. having had  D. for having  → đáp án: A
+18. Try ___ so many mistakes.  A. not to make  B. not make  C. to make not  D. make not  → đáp án: A
+19. You had better ___ home and have a rest.  A. going  B. goes  C. to go  D. go  → đáp án: D
+20. I hope ___ to university next year.  A. to go  B. go  C. going  D. went  → đáp án: A
+21. I expected ___ to the party, but I was not.  A. to invite  B. inviting  C. to be invited  D. being invited  → đáp án: C
+22. The manager insisted ___ me a position in the company.  A. for offering  B. on offering  C. in offer  D. on offer  → đáp án: B
+23. They invited me ___ the weekend with them.  A. spends  B. spend  C. to spend  D. spending  → đáp án: C
+24. He reminded me ___ the letter.  A. post  B. to post  C. posting  D. to posting  → đáp án: B
+25. Mary apologized for ___ him earlier.  A. not phoning  B. not phone  C. not to phone  D. not to phoning  → đáp án: A
+26. She advised him ___ harder.  A. to study  B. to studying  C. study  D. studying  → đáp án: A
+27. My mother asked me ___ the window.  A. open  B. opening  C. to opening  D. to open  → đáp án: D
+28. Susan insisted on ___ Mary to the beach.  A. drive  B. driving  C. to drive  D. to driving  → đáp án: B
+29. Mary refused ___ me any more money.  A. to lend  B. to lending  C. lend  D. lending  → đáp án: A
+30. The teacher told his students ___ all the homework before they ___ to class.  A. do / come  B. to do / come  C. to do / came  D. do / came  → đáp án: C

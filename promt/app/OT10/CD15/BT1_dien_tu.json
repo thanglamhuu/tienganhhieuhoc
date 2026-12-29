@@ -1,0 +1,400 @@
+{
+ "title": "BT 1. Viết các đại từ quan hệ Who, Whom, Whose, Which, That, Where… vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **who / whom / whose / which / that / where**. Chỗ nào dùng được nhiều từ, gõ một từ đúng là đủ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "The men [gap] live next-door are English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'the men' chỉ người và phía sau là động từ 'live' (chỗ trống làm chủ ngữ), mệnh đề không có dấu phẩy nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ người và chỗ trống đóng vai trò chủ ngữ trong mệnh đề xác định.",
+   "translation": "Dịch: Những người đàn ông sống bên cạnh là người Anh."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "Do you know the girls [gap] are standing outside the church?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'the girls' chỉ người, chỗ trống làm chủ ngữ cho động từ 'are standing' trong mệnh đề quan hệ xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Chú ý danh từ 'the girls' chỉ người và động từ đứng ngay sau chỗ trống.",
+   "translation": "Dịch: Bạn có biết những cô gái đang đứng ngoài nhà thờ không?"
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "The chocolate [gap] you like comes from the United States.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanation": "Danh từ 'the chocolate' chỉ vật và chỗ trống làm tân ngữ trong mệnh đề quan hệ xác định nên dùng which hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ vật và phía sau là một mệnh đề hoàn chỉnh thiếu tân ngữ.",
+   "translation": "Dịch: Loại sô-cô-la bạn thích đến từ Hoa Kỳ."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "A burglar is someone [gap] breaks into a house and steals things.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Đại từ 'someone' chỉ người và chỗ trống làm chủ ngữ cho động từ 'breaks' trong mệnh đề xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Xác định xem 'someone' chỉ người hay vật và chỗ trống có đứng trước động từ không.",
+   "translation": "Dịch: Kẻ trộm là người đột nhập vào nhà và ăn cắp đồ đạc."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "I can't find the key [gap] opens this door.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanation": "Danh từ 'the key' chỉ vật và chỗ trống làm chủ ngữ cho động từ 'opens' trong mệnh đề xác định nên dùng which hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ vật và đứng ngay sau chỗ trống là động từ.",
+   "translation": "Dịch: Tôi không thể tìm thấy chiếc chìa khóa mở cánh cửa này."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "I don't like the boy [gap] Sue is going out with.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "whom",
+      "that"
+     ],
+     "explanation": "📝 Sách cho 'who/whom/that'. Giới từ 'with' ở cuối câu nên dùng được who/whom/that (hoặc bỏ). Danh từ 'the boy' chỉ người, chỗ trống làm tân ngữ cho giới từ 'with' (đứng cuối mệnh đề xác định) nên dùng who, whom hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ người và chỗ trống đóng vai trò tân ngữ của giới từ đứng cuối câu.",
+   "translation": "Dịch: Tôi không thích chàng trai mà Sue đang hẹn hò cùng."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "The man [gap] she is going to marry is very rich.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "whom",
+      "that"
+     ],
+     "explanation": "Danh từ 'the man' chỉ người, chỗ trống làm tân ngữ cho động từ 'marry' trong mệnh đề quan hệ xác định nên dùng who, whom hoặc that."
+    }
+   ],
+   "hint": "Danh từ 'the man' chỉ người và phía sau là chủ ngữ cùng động từ thiếu tân ngữ.",
+   "translation": "Dịch: Người đàn ông mà cô ấy sắp kết hôn rất giàu có."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "He wore a mask [gap] made him look like Mickey Mouse.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanation": "Danh từ 'a mask' chỉ vật và chỗ trống làm chủ ngữ cho động từ 'made' trong mệnh đề xác định nên dùng which hoặc that."
+    }
+   ],
+   "hint": "Chú ý danh từ chỉ vật 'a mask' và động từ ngay sau chỗ trống.",
+   "translation": "Dịch: Anh ấy đeo một chiếc mặt nạ khiến anh ấy trông giống chuột Mickey."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "The man [gap] mobile was ringing did not know what to do.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Chỗ trống đứng trước danh từ 'mobile' để chỉ điện thoại thuộc về 'the man' (sở hữu) nên dùng whose."
+    }
+   ],
+   "hint": "Xét mối quan hệ sở hữu giữa 'the man' và danh từ 'mobile' ngay sau chỗ trống.",
+   "translation": "Dịch: Người đàn ông có điện thoại đang reo không biết phải làm gì."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "The woman [gap] daughter was crying tried to calm her down.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Chỗ trống đứng trước danh từ 'daughter' để thể hiện sự sở hữu (con gái của người phụ nữ) nên dùng whose."
+    }
+   ],
+   "hint": "Chú ý mối quan hệ giữa người phụ nữ và danh từ 'daughter' đứng ngay sau chỗ trống.",
+   "translation": "Dịch: Người phụ nữ có con gái đang khóc đã cố gắng dỗ dành cô bé."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "The family [gap] car was stolen last week is the Smiths.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Chỗ trống đứng trước danh từ 'car' để chỉ chiếc xe thuộc sở hữu của 'the family' nên dùng whose."
+    }
+   ],
+   "hint": "Danh từ 'car' ngay sau chỗ trống thuộc về ai?",
+   "translation": "Dịch: Gia đình có chiếc xe bị đánh cắp tuần trước là gia đình Smiths."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "A bus is a big car [gap] carries lots of people.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanation": "Danh từ 'a big car' chỉ vật và chỗ trống làm chủ ngữ cho động từ 'carries' trong mệnh đề xác định nên dùng which hoặc that."
+    }
+   ],
+   "hint": "Danh từ 'a big car' chỉ vật và chỗ trống đóng vai trò chủ ngữ.",
+   "translation": "Dịch: Xe buýt là một chiếc xe lớn chở rất nhiều người."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "Children [gap] like music are often good at mathematics.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'children' chỉ người và chỗ trống làm chủ ngữ cho động từ 'like' trong mệnh đề xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Danh từ 'children' chỉ người và phía sau là động từ 'like'.",
+   "translation": "Dịch: Trẻ em thích âm nhạc thường giỏi toán học."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "The girl [gap] recited the poem is my niece.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'the girl' chỉ người và chỗ trống làm chủ ngữ cho động từ 'recited' trong mệnh đề xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ người và đứng sau chỗ trống là động từ.",
+   "translation": "Dịch: Cô bé đã ngâm bài thơ là cháu gái của tôi."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "The Pacific Ocean, [gap] might have been crossed by raft during the Stone Age, is the world's largest ocean.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Danh từ 'The Pacific Ocean' chỉ vật và mệnh đề nằm giữa hai dấu phẩy (không xác định) nên chỉ dùng which, không dùng that."
+    }
+   ],
+   "hint": "Danh từ chỉ vật/địa danh riêng và có dấu phẩy ngăn cách mệnh đề quan hệ.",
+   "translation": "Dịch: Thái Bình Dương, nơi có thể đã được vượt qua bằng bè trong Thời kỳ Đồ đá, là đại dương lớn nhất thế giới."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "The parents thanked the woman [gap] had saved their son.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'the woman' chỉ người và chỗ trống làm chủ ngữ cho động từ 'had saved' trong mệnh đề xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Xác định 'the woman' chỉ người hay vật và vai trò ngữ pháp của chỗ trống.",
+   "translation": "Dịch: Bố mẹ đã cảm ơn người phụ nữ đã cứu con trai họ."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "Two men, neither of [gap] I had seen before, came into my office.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "💡 Sau giới từ (neither **of**) chỉ dùng **whom** (người) / **which** (vật). Danh từ 'two men' chỉ người và chỗ trống đứng ngay sau giới từ 'of' (cụm từ chỉ số lượng + of + đại từ quan hệ) nên bắt buộc dùng whom."
+    }
+   ],
+   "hint": "Danh từ chỉ người và chỗ trống đứng ngay sau giới từ 'of'.",
+   "translation": "Dịch: Hai người đàn ông, không ai trong số họ tôi từng gặp trước đây, đã bước vào văn phòng của tôi."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "He ate the food [gap] no one else wanted.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanation": "Danh từ 'the food' chỉ vật và chỗ trống làm tân ngữ cho động từ 'wanted' trong mệnh đề xác định nên dùng which hoặc that."
+    }
+   ],
+   "hint": "Danh từ phía trước chỉ vật và chỗ trống làm tân ngữ trong mệnh đề xác định.",
+   "translation": "Dịch: Anh ấy đã ăn món ăn mà không ai khác muốn."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "The village [gap] I ran out of petrol didn't have a petrol station.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "where"
+     ],
+     "explanation": "Danh từ 'the village' chỉ nơi chốn và sự việc 'I ran out of petrol' diễn ra tại đó nên dùng trạng từ quan hệ where (= in which)."
+    }
+   ],
+   "hint": "Danh từ chỉ nơi chốn và mệnh đề phía sau đã đầy đủ chủ ngữ, động từ.",
+   "translation": "Dịch: Ngôi làng nơi tôi bị hết xăng không có trạm xăng nào."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "John sold his computer, [gap] he no longer needed, to his cousin.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Danh từ 'his computer' chỉ vật và mệnh đề nằm giữa hai dấu phẩy (mệnh đề không xác định) nên chỉ dùng which, không dùng that."
+    }
+   ],
+   "hint": "Danh từ chỉ vật và chú ý dấu phẩy ngăn cách mệnh đề quan hệ.",
+   "translation": "Dịch: John đã bán chiếc máy tính mà anh ấy không còn cần nữa cho anh họ của mình."
+  },
+  {
+   "id": "bt1_21",
+   "sentence": "The cowboy [gap] is wearing a red shirt looks very funny.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Danh từ 'the cowboy' chỉ người và chỗ trống làm chủ ngữ cho động từ 'is wearing' trong mệnh đề xác định nên dùng who hoặc that."
+    }
+   ],
+   "hint": "Danh từ 'the cowboy' chỉ người và chỗ trống làm chủ ngữ.",
+   "translation": "Dịch: Chàng cao bồi đang mặc chiếc áo sơ mi đỏ trông rất buồn cười."
+  },
+  {
+   "id": "bt1_22",
+   "sentence": "The volunteers, [gap] enthusiasm was obvious, finished the work quickly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Chỗ trống đứng trước danh từ 'enthusiasm' để chỉ sự nhiệt tình của 'the volunteers' (sở hữu) nên dùng whose (dùng được cả trong mệnh đề không xác định)."
+    }
+   ],
+   "hint": "Chú ý mối quan hệ sở hữu giữa 'the volunteers' và danh từ 'enthusiasm' phía sau.",
+   "translation": "Dịch: Các tình nguyện viên, những người có sự nhiệt tình rõ rệt, đã hoàn thành công việc một cách nhanh chóng."
+  },
+  {
+   "id": "bt1_23",
+   "sentence": "The newspaper to [gap] we subscribe is delivered regularly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Danh từ 'the newspaper' chỉ vật và chỗ trống đứng sau giới từ 'to' (cấu trúc giới từ + đại từ quan hệ) nên chỉ dùng which, không dùng that."
+    }
+   ],
+   "hint": "Danh từ chỉ vật và chỗ trống đứng ngay sau giới từ 'to'.",
+   "translation": "Dịch: Tờ báo mà chúng tôi đặt mua định kỳ được giao đều đặn."
+  },
+  {
+   "id": "bt1_24",
+   "sentence": "The job for [gap] she has applied is in London.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Danh từ 'the job' chỉ vật và chỗ trống đứng sau giới từ 'for' (apply for sth) nên chỉ dùng which, không dùng that."
+    }
+   ],
+   "hint": "Danh từ chỉ vật và chỗ trống đứng ngay sau giới từ 'for'.",
+   "translation": "Dịch: Công việc mà cô ấy đã ứng tuyển ở London."
+  },
+  {
+   "id": "bt1_25",
+   "sentence": "Teddy has two cars, one of [gap] is very expensive.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Danh từ 'two cars' chỉ vật và chỗ trống đứng sau cụm từ chỉ số lượng kèm giới từ 'one of' trong mệnh đề không xác định nên bắt buộc dùng which."
+    }
+   ],
+   "hint": "Danh từ 'two cars' chỉ vật và chỗ trống đứng sau 'one of'.",
+   "translation": "Dịch: Teddy có hai chiếc ô tô, một trong số đó rất đắt tiền."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 17. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 18. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 17. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+There can't be many people who are unaware of e-mail, even if they have never actually sent one. (1) ___ there are some similarities between e-mail and letters, there are also many differences. The first is that e-mail is delivered instantly, so it can be a very effective means of (2) ___ when speed is important. This speed means that e-mail is more practical for communicating over large distances. Another difference is that e-mail tends to be relatively informal. People are much more (3) ___ to use language which they would consider unsuitable for a formal letter. Words spelled incorrectly in an e-mail are less likely to be checked than in a letter. One explanation for this is that (4) ___ e-mail seems to be less permanent than something written on paper. We can be sure that the future development of e-mail will have all kinds of (5) ___ effects on the way we communicate.
+Câu hỏi:
+BT17.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. Besides  B. Since  C. Although  D. Even  → đáp án: C
+BT17.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. communication  B. transport  C. travelling  D. entertainment  → đáp án: A
+BT17.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. possible  B. probable  C. capable  D. likely  → đáp án: D
+BT17.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. a  B. an  C. the  D. Ø (no article)  → đáp án: D
+BT17.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. expected  B. unexpected  C. expecting  D. unexpectedly  → đáp án: B
+--- BT 18. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+SARS (Severe Acute Respiratory Syndrome) is a deadly disease. Scientists haven't found the (1) ___ of this disease. SARS is dangerous because it develops quickly. Patients normally (2) ___ a high fever, a sore throat, and a cough. Their body temperature is (3) ___ 38°C. Antibiotics cannot cure SARS, and scientists are looking for a (4) ___ to prevent the disease. Before they can find one, it is important to have a (5) ___ lifestyle. You should keep fit, have plenty of fresh air, and eat lots of foods with vitamin C.
+Câu hỏi:
+BT18.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. reason  B. cause  C. source  D. ground  → đáp án: B
+BT18.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. make  B. take  C. have  D. receive  → đáp án: C
+BT18.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. above  B. below  C. more  D. on  → đáp án: A
+BT18.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. treatment  B. cure  C. tablet  D. vaccine  → đáp án: D
+BT18.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. healthy  B. rich  C. wealthy  D. strong  → đáp án: A

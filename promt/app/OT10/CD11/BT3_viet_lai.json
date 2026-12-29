@@ -1,0 +1,140 @@
+{
+ "title": "BT 3. Viết lại câu sao cho nghĩa không đổi",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại bằng cấu trúc tính từ, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "Learning English is not difficult for me.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is not difficult for me to learn English.",
+   "acceptedAnswers": [
+    "It is not difficult for me to learn English.",
+    "not difficult for me to learn English.",
+    "It isn't difficult for me to learn English.",
+    "n't difficult for me to learn English."
+   ],
+   "explanation": "Biến đổi từ cấu trúc V-ing + be + (not) + adj + for O thành It + be + (not) + adj + for O + to V mà không làm thay đổi nghĩa.",
+   "hint": "Chuyển chủ ngữ là danh động từ (V-ing) sang cấu trúc chủ ngữ giả 'It' với tính từ và 'for + O + to V'.",
+   "translation": "Dịch: Học tiếng Anh không khó đối với tôi."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "Jim was very confident when he said that he was the best.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jim was very confident to ______",
+   "answer": "Jim was very confident to say that he was the best.",
+   "acceptedAnswers": [
+    "Jim was very confident to say that he was the best.",
+    "say that he was the best."
+   ],
+   "explanation": "Sử dụng cấu trúc S + be + adj + to V để thay thế cho S + be + adj + when + S + V khi hai mệnh đề có cùng chủ ngữ.",
+   "hint": "Rút gọn mệnh đề thời gian 'when he said...' thành cụm động từ nguyên mẫu có 'to' sau tính từ 'confident'.",
+   "translation": "Dịch: Jim rất tự tin khi nói rằng cậu ấy là người giỏi nhất."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "Peter received a letter from his foreign friend yesterday. He was very happy about it.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter was very happy to ______",
+   "answer": "Peter was very happy to receive a letter from his foreign friend yesterday.",
+   "acceptedAnswers": [
+    "Peter was very happy to receive a letter from his foreign friend yesterday.",
+    "receive a letter from his foreign friend yesterday."
+   ],
+   "explanation": "Sử dụng cấu trúc S + be + adj + to V để diễn tả nguyên nhân gây ra cảm xúc (hạnh phúc vì đã làm gì), động từ 'received' được đưa về nguyên mẫu 'to receive'.",
+   "hint": "Kết hợp hai câu đơn bằng cách đưa hành động ở câu trước về dạng 'to V' theo sau tính từ chỉ cảm xúc 'happy'.",
+   "translation": "Dịch: Peter rất vui khi nhận được thư từ người bạn nước ngoài của mình ngày hôm qua."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "I can't come to your party this weekend, I'm afraid.",
+   "keyword": "",
+   "secondSentenceTemplate": "I am afraid ______",
+   "answer": "I am afraid that I cannot come to your party this weekend.",
+   "acceptedAnswers": [
+    "I am afraid that I cannot come to your party this weekend.",
+    "that I cannot come to your party this weekend.",
+    "I am afraid that I can't come to your party this weekend.",
+    "that I can't come to your party this weekend.",
+    "I am afraid I can't come to your party this weekend.",
+    "I can't come to your party this weekend.",
+    "I am afraid I cannot come to your party this weekend.",
+    "I cannot come to your party this weekend."
+   ],
+   "explanation": "Sử dụng cấu trúc: I am afraid + (that) + S + V để diễn tả sự e ngại hoặc lời xin lỗi lịch sự về một điều không thể làm được.",
+   "hint": "Đưa cụm 'I'm afraid' lên đầu câu và nối với mệnh đề còn lại bằng từ nối 'that' (có thể lược bỏ).",
+   "translation": "Dịch: Tôi e rằng mình không thể đến bữa tiệc của bạn vào cuối tuần này."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "Doing gardening is not as easy as it looks.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is not ______",
+   "answer": "It is not as easy to do gardening as it looks.",
+   "acceptedAnswers": [
+    "It is not as easy to do gardening as it looks.",
+    "as easy to do gardening as it looks.",
+    "It isn't as easy to do gardening as it looks.",
+    "It is not as easy as it looks to do gardening.",
+    "as easy as it looks to do gardening.",
+    "It isn't as easy as it looks to do gardening."
+   ],
+   "explanation": "Biến đổi từ V-ing + be + not as + adj + as + clause sang It + be + not as + adj + to V + as + clause (hoặc đưa 'to V' ra cuối câu).",
+   "hint": "Đổi chủ ngữ giả 'It' kết hợp với so sánh bằng (not as + adj + as) và cụm động từ nguyên mẫu 'to do gardening'.",
+   "translation": "Dịch: Làm vườn không dễ như vẻ bề ngoài của nó."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "I had no difficulty in making the last decision.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was not ______",
+   "answer": "It was not difficult for me to make the last decision.",
+   "acceptedAnswers": [
+    "It was not difficult for me to make the last decision.",
+    "difficult for me to make the last decision.",
+    "It wasn't difficult for me to make the last decision."
+   ],
+   "explanation": "Sử dụng cấu trúc tương đương: S + have no difficulty (in) + V-ing = It + be + not + difficult + for O + to V. Động từ 'had' ở quá khứ nên dùng 'was not'.",
+   "hint": "Chuyển cụm 'had no difficulty in V-ing' ở quá khứ sang cấu trúc chủ ngữ giả 'It was not + adj + for O + to V'.",
+   "translation": "Dịch: Tôi không gặp khó khăn gì trong việc đưa ra quyết định cuối cùng."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "I think Peter is very happy. He has won a lottery.",
+   "keyword": "",
+   "secondSentenceTemplate": "I think Peter is very happy that ______",
+   "answer": "I think Peter is very happy that he has won a lottery.",
+   "acceptedAnswers": [
+    "I think Peter is very happy that he has won a lottery.",
+    "he has won a lottery."
+   ],
+   "explanation": "Sử dụng cấu trúc S + be + adj + that + S + V để nối câu nguyên nhân của cảm xúc. Thay 'Peter' bằng đại từ 'he' (viết thường) ở mệnh đề sau 'that'.",
+   "hint": "Nối hai câu bằng liên từ 'that' sau tính từ chỉ cảm xúc 'happy' và dùng đại từ nhân xưng thay cho 'Peter' ở mệnh đề sau.",
+   "translation": "Dịch: Tôi nghĩ Peter rất vui vì anh ấy đã trúng số."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "You were so lucky. You ran into a famous singer.",
+   "keyword": "",
+   "secondSentenceTemplate": "You were so lucky to ______",
+   "answer": "You were so lucky to run into a famous singer.",
+   "acceptedAnswers": [
+    "You were so lucky to run into a famous singer.",
+    "run into a famous singer."
+   ],
+   "explanation": "Sử dụng cấu trúc S + be + adj + to V để gộp hai câu chỉ cảm xúc/đánh giá và hành động nguyên nhân. Động từ 'ran' đổi về nguyên mẫu 'to run'.",
+   "hint": "Kết hợp hai câu có cùng chủ ngữ bằng cách chuyển động từ quá khứ 'ran into' về dạng nguyên mẫu có 'to' sau tính từ 'lucky'.",
+   "translation": "Dịch: Bạn thật may mắn khi tình cờ gặp một ca sĩ nổi tiếng."
+  }
+ ]
+}

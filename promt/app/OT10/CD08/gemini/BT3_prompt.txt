@@ -1,0 +1,19 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 8: Câu ước (Wishes)", bài tập "BT 3. Viết lại câu sao cho nghĩa không đổi". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn (1-2 câu) về cấu trúc dùng để viết lại;
+4) viết "alt": mảng các câu viết lại KHÁC cũng đúng, cùng nghĩa và PHẢI bắt đầu bằng đúng phần đầu đã cho (viết đầy đủ cả câu), không có thì [];
+5) viết "vi": bản dịch tiếng Việt của câu viết lại.
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":"...","alt":["..."],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. I have to learn English hard.  ⇒ I wish …  → đáp án: I wish I didn't have to learn English hard.
+2. They had a lot of homework last Monday.  ⇒ They wish …  → đáp án: They wish they hadn't had a lot of homework last Monday.
+3. Cuc wishes she were a famous singer.  ⇒ If only …  → đáp án: If only she were a famous singer. / If only Cuc were a famous singer. / If only she was a famous singer.
+4. He doesn't like playing sports.  ⇒ He wishes …  → đáp án: He wishes he liked playing sports.
+5. It was so hot last Sunday.  ⇒ I wish …  → đáp án: I wish it hadn't been so hot last Sunday.
+6. Minh doesn't take part in playing tennis with us.  ⇒ I wish …  → đáp án: I wish Minh took part in playing tennis with us.
+7. My grandfather wishes he could live in Danang with us.  ⇒ If only …  → đáp án: If only he could live in Danang with us. / If only my grandfather could live in Danang with us.
+8. I didn't buy a new phone last evening.  ⇒ I wish …  → đáp án: I wish I had bought a new phone last evening.
+9. My team and I didn't go to the cinema yesterday because it rained.  ⇒ I wish …  → đáp án: I wish my team and I had gone to the cinema yesterday. / I wish we had gone to the cinema yesterday. / I wish it hadn't rained yesterday.
+10. Lan wants to go shopping with her sister now.  ⇒ Lan wishes …  → đáp án: Lan wishes she could go shopping with her sister now.

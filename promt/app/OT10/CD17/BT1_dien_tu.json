@@ -1,0 +1,389 @@
+{
+ "title": "BT 1. Chia động từ trong ngoặc ở dạng V hoặc to V",
+ "type": "word_bank_gap_fill",
+ "instruction": "Sau **động từ khuyết thiếu, make, let, had better, would rather** → **V**; sau *want, refuse, ought, be able…* → **to V**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "He made me (do) [gap] it all over again.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Cấu trúc chủ động với 'make': make + O + V (nguyên thể không 'to'), mang nghĩa bắt ai đó làm gì."
+    }
+   ],
+   "hint": "Chú ý động từ chỉ sự bắt buộc 'made' (make + O + ...).",
+   "translation": "Dịch: Anh ấy bắt tôi làm lại toàn bộ việc đó."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "She can (sing) [gap] quite well.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "sing"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'can', động từ luôn ở dạng nguyên thể không 'to' (can + V)."
+    }
+   ],
+   "hint": "Quan sát động từ khuyết thiếu 'can' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Cô ấy có thể hát khá hay."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "He will be able (swim) [gap] very soon.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to swim"
+     ],
+     "explanation": "Cấu trúc 'be able + to V' được dùng để diễn tả khả năng làm gì (tương đương với 'can' ở các thì khác)."
+    }
+   ],
+   "hint": "Để ý cụm từ chỉ khả năng 'be able' đứng trước chỗ trống.",
+   "translation": "Dịch: Cậu ấy sẽ có thể biết bơi rất sớm thôi."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "I used (live) [gap] in a caravan.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to live"
+     ],
+     "explanation": "Cấu trúc 'S + used + to V' diễn tả một thói quen hoặc trạng thái đã từng tồn tại trong quá khứ nhưng nay không còn."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc nói về thói quen trong quá khứ với 'used' (chủ ngữ là 'I', không có 'be' hay 'get' phía trước).",
+   "translation": "Dịch: Tôi đã từng sống trong một chiếc xe nhà lưu động."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "You ought (go) [gap] today. It may (rain) [gap] tomorrow.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "Cấu trúc 'ought + to V' mang nghĩa 'nên làm gì' (tương đương 'should')."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "rain"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'may' luôn là động từ nguyên thể không 'to' (may + V)."
+    }
+   ],
+   "hint": "Phân biệt quy tắc theo sau động từ khuyết thiếu đặc biệt 'ought' và động từ khuyết thiếu thông thường 'may'.",
+   "translation": "Dịch: Bạn nên đi hôm nay. Ngày mai trời có thể mưa đấy."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "I want (see) [gap] the house where our president was born.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to see"
+     ],
+     "explanation": "Cấu trúc 'want + to V' diễn tả sự mong muốn làm việc gì đó."
+    }
+   ],
+   "hint": "Chú ý động từ chỉ mong muốn 'want' đứng ngay trước chỗ trống.",
+   "translation": "Dịch: Tôi muốn đến thăm ngôi nhà nơi vị chủ tịch của chúng ta đã sinh ra."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "He made her (repeat) [gap] the message.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "repeat"
+     ],
+     "explanation": "Cấu trúc chủ động 'make + O + V (nguyên thể không to)' mang nghĩa bắt ai đó làm gì."
+    }
+   ],
+   "hint": "Xác định cấu trúc với động từ 'made' (quá khứ của 'make') ở thể chủ động.",
+   "translation": "Dịch: Anh ấy bắt cô ấy lặp lại lời nhắn."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "May I (use) [gap] your phone?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "use"
+     ],
+     "explanation": "Trong câu hỏi với động từ khuyết thiếu 'May + S + V', động từ chính luôn ở dạng nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Đây là câu hỏi xin phép bắt đầu bằng động từ khuyết thiếu 'May'.",
+   "translation": "Dịch: Tôi có thể dùng điện thoại của bạn được không?"
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "They won't let us (leave) [gap] the Customs shed till our luggage has been examined.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "leave"
+     ],
+     "explanation": "Cấu trúc 'let + O + V (nguyên thể không to)' mang nghĩa cho phép ai đó làm gì."
+    }
+   ],
+   "hint": "Để ý động từ chỉ sự cho phép 'let' (let + O + ...).",
+   "translation": "Dịch: Họ sẽ không cho chúng tôi rời khỏi nhà kho hải quan cho đến khi hành lý của chúng tôi được kiểm tra xong."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "He wouldn't let my baby (play) [gap] with his gold watch.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "play"
+     ],
+     "explanation": "Cấu trúc 'let + O + V (nguyên thể không to)' diễn tả việc cho phép ai đó làm gì."
+    }
+   ],
+   "hint": "Quan sát động từ 'let' theo sau bởi tân ngữ 'my baby'.",
+   "translation": "Dịch: Ông ấy sẽ không để em bé của tôi chơi với chiếc đồng hồ vàng của ông ấy đâu."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "They refused (accept) [gap] the bribe. Please let me (know) [gap] your decision as soon as possible.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to accept"
+     ],
+     "explanation": "Cấu trúc 'refuse + to V' mang nghĩa từ chối làm gì."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "Cấu trúc 'let + O + V (nguyên thể không to)' mang nghĩa cho phép ai biết điều gì."
+    }
+   ],
+   "hint": "Chú ý quy tắc động từ theo sau 'refused' ở câu đầu và 'let + O' ở câu sau.",
+   "translation": "Dịch: Họ đã từ chối nhận hối lộ. Vui lòng cho tôi biết quyết định của bạn càng sớm càng tốt."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "Could you (tell) [gap] me the time, please?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "tell"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'Could' trong câu hỏi 'Could + S + V', động từ chính luôn ở dạng nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Đây là câu yêu cầu lịch sự bắt đầu bằng động từ khuyết thiếu 'Could'.",
+   "translation": "Dịch: Bạn có thể cho tôi biết mấy giờ rồi không?"
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "We must (send) [gap] a telegram.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "send"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'must', động từ luôn chia ở dạng nguyên thể không 'to' (must + V)."
+    }
+   ],
+   "hint": "Quan sát động từ khuyết thiếu 'must' đứng trước chỗ trống.",
+   "translation": "Dịch: Chúng ta phải gửi một bức điện tín."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "You can (leave) [gap] your dog with us if you don't (want) [gap] (take) [gap] him with you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "leave"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'can' dùng động từ nguyên thể không 'to' (can + V)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "want"
+     ],
+     "explanation": "Sau trợ động từ phủ định 'don't' dùng động từ nguyên thể không 'to' (don't + V)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "to take"
+     ],
+     "explanation": "Cấu trúc 'want + to V' diễn tả sự mong muốn làm gì."
+    }
+   ],
+   "hint": "Lần lượt để ý các dấu hiệu trước 3 chỗ trống: động từ khuyết thiếu 'can', trợ động từ 'don't', và động từ 'want'.",
+   "translation": "Dịch: Bạn có thể gửi con chó của bạn ở chỗ chúng tôi nếu bạn không muốn mang nó theo."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "I'd like him (go) [gap] to a university but I can't (make) [gap] him (go) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "Cấu trúc 'would like ('d like) + O + to V' mang nghĩa muốn ai đó làm gì."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "make"
+     ],
+     "explanation": "Sau động từ khuyết thiếu phủ định 'can't' dùng động từ nguyên thể không 'to' (can't + V)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Cấu trúc chủ động 'make + O + V (nguyên thể không to)' mang nghĩa bắt ai đó làm gì."
+    }
+   ],
+   "hint": "Nhận diện 3 cấu trúc lần lượt là: 'would like + O + ...', 'can't + ...', và 'make + O + ...'.",
+   "translation": "Dịch: Tôi muốn nó học đại học nhưng tôi không thể bắt nó đi học được."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "We could (go) [gap] to a concert, unless you'd prefer (visit) [gap] a museum.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'could' dùng động từ nguyên thể không 'to' (could + V)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to visit",
+      "visiting"
+     ],
+     "explanation": "Cấu trúc 'would prefer + to V' diễn tả sự thích làm việc gì hơn trong một tình huống cụ thể."
+    }
+   ],
+   "hint": "Chú ý động từ khuyết thiếu 'could' ở vế đầu và cấu trúc 'would prefer' ('d prefer) ở vế sau.",
+   "translation": "Dịch: Chúng ta có thể đi nghe hòa nhạc, trừ khi bạn thích đi tham quan bảo tàng hơn."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "It is easy (be) [gap] wise after the event.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to be"
+     ],
+     "explanation": "Cấu trúc 'It + be + adj + to V' được dùng để diễn tả việc làm gì đó thì như thế nào."
+    }
+   ],
+   "hint": "Quan sát cấu trúc chủ ngữ giả 'It is + tính từ (easy) + ...'.",
+   "translation": "Dịch: Thật dễ dàng để tỏ ra khôn ngoan khi sự việc đã rồi."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "If you can't (remember) [gap] his number, you'd better (look) [gap] it up.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "remember"
+     ],
+     "explanation": "Sau động từ khuyết thiếu phủ định 'can't' dùng động từ nguyên thể không 'to' (can't + V)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "look"
+     ],
+     "explanation": "Cấu trúc 'had better ('d better) + V (nguyên thể không to)' mang nghĩa khuyên ai nên làm gì."
+    }
+   ],
+   "hint": "Để ý động từ khuyết thiếu 'can't' ở vế đầu và cụm từ khuyên bảo 'you'd better' (had better) ở vế sau.",
+   "translation": "Dịch: Nếu bạn không thể nhớ số của anh ấy, bạn nên tra cứu nó đi."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "He should (know) [gap] how (use) [gap] the film projector, but if he doesn't, you had better (show) [gap] him.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'should' dùng động từ nguyên thể không 'to' (should + V)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to use"
+     ],
+     "explanation": "Sau từ để hỏi 'how' (như 'know how') dùng động từ nguyên thể có 'to' (how + to V) để chỉ cách làm gì."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "show"
+     ],
+     "explanation": "Cấu trúc 'had better + V (nguyên thể không to)' dùng để đưa ra lời khuyên nên làm gì."
+    }
+   ],
+   "hint": "Chú ý 3 dấu hiệu: động từ khuyết thiếu 'should', từ để hỏi 'how', và cụm từ 'had better'.",
+   "translation": "Dịch: Anh ấy lẽ ra phải biết cách sử dụng máy chiếu phim, nhưng nếu không biết, bạn nên chỉ cho anh ấy."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "I saw the driver (open) [gap] his window and (throw) [gap] a box into the bushes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "open",
+      "opening"
+     ],
+     "explanation": "💡 *see + O + V* (thấy cả hành động) hoặc *V-ing* (thấy đang diễn ra). Cấu trúc giác quan 'see + O + V (nguyên thể không to)' dùng khi chứng kiến toàn bộ hành động mở cửa sổ từ đầu đến cuối."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "throw",
+      "throwing"
+     ],
+     "explanation": "Động từ thứ hai được nối với động từ thứ nhất bằng liên từ 'and' nên chia cùng dạng nguyên thể không 'to' (hoặc cùng dạng V-ing nếu nhấn mạnh hành động đang diễn ra)."
+    }
+   ],
+   "hint": "Quan sát động từ chỉ giác quan 'saw' (quá khứ của 'see') theo sau là tân ngữ 'the driver' và hai động từ nối nhau bằng 'and'.",
+   "translation": "Dịch: Tôi đã thấy người tài xế mở cửa sổ và ném một chiếc hộp vào bụi cây."
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "lesson": "Chuyên đề 21: Cấu tạo của từ (Word Form)",
+ "description": "Hậu tố tạo danh từ, động từ, tính từ, trạng từ và vị trí của từ loại trong câu",
+ "pages": "92-97",
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "fill",
+   "title": "BT 1. Xác định dạng của những từ sau",
+   "instruction": "Gõ **N** (danh từ), **V** (động từ), **ADJ** (tính từ) hoặc **ADV** (trạng từ). Dựa vào **hậu tố** (-tion, -ful, -ly…).",
+   "items": [
+    [
+     "beauty (___), beautify (___), beautiful (___), beautifully (___)",
+     [
+      "N/noun/n",
+      "V/verb/v",
+      "ADJ/adjective/adj/a",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "reasonable (___), reason (___), reasonably (___)",
+     [
+      "ADJ/adjective/adj/a",
+      "N/noun/n",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "industry (___), industrial (___), industrialize (___), industrious (___)",
+     [
+      "N/noun/n",
+      "ADJ/adjective/adj/a",
+      "V/verb/v",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "comfort (___), comfortable (___), comfortably (___)",
+     [
+      "N/noun/n/V/verb/v",
+      "ADJ/adjective/adj/a",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "invite (___), invitation (___)",
+     [
+      "V/verb/v",
+      "N/noun/n"
+     ]
+    ],
+    [
+     "care (___), careful (___), careless (___), carefully (___)",
+     [
+      "V/verb/v/N/noun/n",
+      "ADJ/adjective/adj/a",
+      "ADJ/adjective/adj/a",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "health (___), healthy (___)",
+     [
+      "N/noun/n",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "disappointment (___), disappoint (___), disappointing (___), disappointed (___)",
+     [
+      "N/noun/n",
+      "V/verb/v",
+      "ADJ/adjective/adj/a",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "nation (___), national (___), nationalize (___), nationality (___)",
+     [
+      "N/noun/n",
+      "ADJ/adjective/adj/a",
+      "V/verb/v",
+      "N/noun/n"
+     ]
+    ],
+    [
+     "act (___), action (___), activity (___), active (___)",
+     [
+      "V/verb/v/N/noun/n",
+      "N/noun/n",
+      "N/noun/n",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "lazy (___), laziness (___), lazily (___)",
+     [
+      "ADJ/adjective/adj/a",
+      "N/noun/n",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "education (___), educate (___), educated (___), educative (___), educational (___)",
+     [
+      "N/noun/n",
+      "V/verb/v",
+      "ADJ/adjective/adj/a",
+      "ADJ/adjective/adj/a",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "success (___), succeed (___), successful (___), successfully (___)",
+     [
+      "N/noun/n",
+      "V/verb/v",
+      "ADJ/adjective/adj/a",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "pollute (___), pollution (___), pollutant (___), polluted (___)",
+     [
+      "V/verb/v",
+      "N/noun/n",
+      "N/noun/n",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "decide (___), decision (___), decisive (___)",
+     [
+      "V/verb/v",
+      "N/noun/n",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "achieve (___), achiever (___), achievement (___), achievable (___)",
+     [
+      "V/verb/v",
+      "N/noun/n",
+      "N/noun/n",
+      "ADJ/adjective/adj/a"
+     ]
+    ],
+    [
+     "destroy (___), destructive (___), destructor (___), destruction (___)",
+     [
+      "V/verb/v",
+      "ADJ/adjective/adj/a",
+      "N/noun/n",
+      "N/noun/n"
+     ]
+    ],
+    [
+     "will (___), willing (___), willingness (___), willingly (___)",
+     [
+      "V/verb/v/N/noun/n",
+      "ADJ/adjective/adj/a",
+      "N/noun/n",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "obey (___), obedience (___), obedient (___), obediently (___)",
+     [
+      "V/verb/v",
+      "N/noun/n",
+      "ADJ/adjective/adj/a",
+      "ADV/adverb/adv"
+     ]
+    ],
+    [
+     "able (___), ability (___), disable (___), disability (___)",
+     [
+      "ADJ/adjective/adj/a",
+      "N/noun/n",
+      "V/verb/v",
+      "N/noun/n"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Chọn đáp án đúng",
+   "instruction": "Xác định chỗ trống cần **danh từ, động từ, tính từ hay trạng từ** (xem bảng vị trí từ loại) rồi chọn từ có hậu tố phù hợp.",
+   "items": [
+    [
+     "Faraday made many ___ in the field of physics and chemistry.",
+     [
+      "discover",
+      "discoveries",
+      "discovered",
+      "discovering"
+     ],
+     "B"
+    ],
+    [
+     "Faraday was an ___ in Davy's laboratory.",
+     [
+      "assistance",
+      "assist",
+      "assistant",
+      "assisted"
+     ],
+     "C"
+    ],
+    [
+     "The generator is one of Faraday's most important ___.",
+     [
+      "achievements",
+      "achievement",
+      "achieve",
+      "achieving"
+     ],
+     "A"
+    ],
+    [
+     "We will ___ our English vocabulary if we read English books every day.",
+     [
+      "rich",
+      "richness",
+      "enrich",
+      "richly"
+     ],
+     "C"
+    ],
+    [
+     "You study very well. It's ___ that you will fail the exam.",
+     [
+      "possible",
+      "impossible",
+      "possibility",
+      "impossibility"
+     ],
+     "B"
+    ],
+    [
+     "Lan always shares her ___ with me.",
+     [
+      "sadness",
+      "sad",
+      "sadly",
+      "unsad"
+     ],
+     "A"
+    ],
+    [
+     "These children have the ___ to imitate animals' voices.",
+     [
+      "able",
+      "ability",
+      "disable",
+      "disability"
+     ],
+     "B"
+    ],
+    [
+     "Money doesn't bring ___ to man.",
+     [
+      "happy",
+      "happiness",
+      "happily",
+      "unhappy"
+     ],
+     "B"
+    ],
+    [
+     "Good students aren't ___ intelligent students.",
+     [
+      "necessary",
+      "necessity",
+      "necessarily",
+      "unnecessary"
+     ],
+     "C"
+    ],
+    [
+     "I don't believe what he has just said. It is ___.",
+     [
+      "reason",
+      "unreasonable",
+      "reasonably",
+      "reasoning"
+     ],
+     "B"
+    ],
+    [
+     "The teacher does everything in order to ___ her students.",
+     [
+      "courage",
+      "encourage",
+      "encouragement",
+      "encouraged"
+     ],
+     "B"
+    ],
+    [
+     "Please decide what you want to do. You must make a ___.",
+     [
+      "decide",
+      "decision",
+      "decisive",
+      "decisively"
+     ],
+     "B"
+    ],
+    [
+     "As an ___, Mr. Pike is very worried about the increase in juvenile delinquency.",
+     [
+      "educate",
+      "education",
+      "educator",
+      "educative"
+     ],
+     "C"
+    ],
+    [
+     "The Minister of Education and Training appeared on TV last night to ___ his new policy.",
+     [
+      "public",
+      "publicly",
+      "publicize",
+      "publicizing"
+     ],
+     "C"
+    ],
+    [
+     "He is interested in the ___ of old buildings.",
+     [
+      "preserve",
+      "preservation",
+      "preservative",
+      "preserved"
+     ],
+     "B"
+    ],
+    [
+     "He has very high ___ of his only son.",
+     [
+      "expect",
+      "expectations",
+      "expected",
+      "expectedly"
+     ],
+     "B"
+    ],
+    [
+     "Farmers need to ___ crops.",
+     [
+      "rotation",
+      "rotate",
+      "rotational",
+      "rotationally"
+     ],
+     "B"
+    ],
+    [
+     "He doesn't have a job. He is ___.",
+     [
+      "employed",
+      "unemployed",
+      "employer",
+      "employee"
+     ],
+     "B"
+    ],
+    [
+     "We have to ___ the natural resources of our country.",
+     [
+      "conservational",
+      "conserve",
+      "conserved",
+      "conservation"
+     ],
+     "B"
+    ],
+    [
+     "The industrial ___ will lead to the country's prosperity.",
+     [
+      "develop",
+      "development",
+      "developing",
+      "developed"
+     ],
+     "B"
+    ],
+    [
+     "Forests must be managed ___.",
+     [
+      "careless",
+      "careful",
+      "carefully",
+      "care"
+     ],
+     "C"
+    ],
+    [
+     "The little boy felt very ___ because his parents did not let him go with them.",
+     [
+      "disappoint",
+      "disappointment",
+      "disappointed",
+      "disappointing"
+     ],
+     "C"
+    ],
+    [
+     "Your new dress makes you more ___.",
+     [
+      "beauty",
+      "beautiful",
+      "beautify",
+      "beautifully"
+     ],
+     "B"
+    ],
+    [
+     "There are a lot of ___ differences in England.",
+     [
+      "region",
+      "regional",
+      "regionally",
+      "regions"
+     ],
+     "B"
+    ],
+    [
+     "The surgeons tried their best to save his life, but unfortunately the operation was ___.",
+     [
+      "success",
+      "successful",
+      "unsuccessful",
+      "successfully"
+     ],
+     "C"
+    ],
+    [
+     "___ waste is one of the causes of air pollution.",
+     [
+      "Industrialization",
+      "Industrial",
+      "Industry",
+      "Industrious"
+     ],
+     "B"
+    ],
+    [
+     "Mount Vesuvius is an ___ volcano.",
+     [
+      "act",
+      "active",
+      "action",
+      "activity"
+     ],
+     "B"
+    ],
+    [
+     "He has been very interested in doing research on ___ since he was at high school.",
+     [
+      "biology",
+      "biological",
+      "biologist",
+      "biologically"
+     ],
+     "A"
+    ],
+    [
+     "You are old enough to take ___ for what you have done.",
+     [
+      "responsible",
+      "responsibility",
+      "responsibly",
+      "irresponsible"
+     ],
+     "B"
+    ],
+    [
+     "The interviews with parents showed that the vast majority were ___ of teachers.",
+     [
+      "support",
+      "supportive",
+      "supporter",
+      "supporting"
+     ],
+     "B"
+    ],
+    [
+     "For ___ reasons, passengers are requested not to leave any luggage unattended.",
+     [
+      "secure",
+      "securely",
+      "security",
+      "securing"
+     ],
+     "C"
+    ],
+    [
+     "We are impressed by his ___ to help us with the hard mission.",
+     [
+      "will",
+      "willing",
+      "willingness",
+      "willingly"
+     ],
+     "C"
+    ],
+    [
+     "The more ___ and positive you look, the better you will feel.",
+     [
+      "confide",
+      "confident",
+      "confidently",
+      "confidence"
+     ],
+     "B"
+    ],
+    [
+     "Many Vietnamese people ___ their lives for the revolutionary cause of the nation.",
+     [
+      "sacrifice",
+      "sacrificed",
+      "sacrificial",
+      "sacrificially"
+     ],
+     "B"
+    ],
+    [
+     "What could be more ___ than a wedding on a tropical island?",
+     [
+      "romance",
+      "romantic",
+      "romanticize",
+      "romanticism"
+     ],
+     "B"
+    ],
+    [
+     "Though their performance was not perfect yet, the students held the audience's ___ until the end.",
+     [
+      "attentive",
+      "attention",
+      "attentively",
+      "attentional"
+     ],
+     "B"
+    ],
+    [
+     "Both Asian and Western students seem ___ about how to answer the questionnaire of the survey.",
+     [
+      "confusedly",
+      "confused",
+      "confusing",
+      "confusion"
+     ],
+     "B"
+    ],
+    [
+     "She was ___ unaware of the embarrassing situation due to her different cultural background.",
+     [
+      "complete",
+      "completed",
+      "completing",
+      "completely"
+     ],
+     "D"
+    ],
+    [
+     "What is more important to you, intelligence or ___?",
+     [
+      "attraction",
+      "attractiveness",
+      "attractive",
+      "attract"
+     ],
+     "B"
+    ],
+    [
+     "Children who are isolated and lonely seem to have poor language and ___.",
+     [
+      "communicator",
+      "communication",
+      "communicative",
+      "communicate"
+     ],
+     "B"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  "BT2 câu 7 voice → voices; câu 13 'increasing of' → increase in; câu 14 'Minister of the Education' → Minister of Education; câu 16 expectation → expectations (hợp với 'very high'); câu 25 D 'sucsessfully' → successfully; câu 27 Vesurius → Vesuvius"
+ ],
+ "item_notes": {
+  "BT2": {
+   "31": "⚠️ Đáp án sách in A (secure). Cụm cố định: **for security reasons** (vì lí do an ninh) → C."
+  },
+  "BT1": {
+   "6": "💡 *care* vừa là động từ vừa là danh từ; *will, act, comfort* cũng vậy. Gõ một trong hai đều đúng."
+  }
+ },
+ "alt_ok": {}
+}

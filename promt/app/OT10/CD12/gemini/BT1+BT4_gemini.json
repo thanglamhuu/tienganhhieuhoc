@@ -1,0 +1,304 @@
+[
+  {
+    "n": "BT1.1",
+    "check": "",
+    "hint": "Xác định xem đây là câu hỏi thông thường hay lời mời, và \"news\" là danh từ không đếm được.",
+    "explain": [
+      "Đây là câu hỏi thông thường với danh từ không đếm được \"news\" (tin tức) nên dùng \"any\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có nghe tin tức gì về vụ tai nạn trên đường chính không?"
+  },
+  {
+    "n": "BT1.2",
+    "check": "Cả \"a\" và \"any\" đều chấp nhận được; \"a\" tự nhiên hơn với danh từ đếm được số ít \"camera\" (không có một chiếc nào).",
+    "hint": "Chú ý câu phủ định và \"camera\" là danh từ đếm được số ít.",
+    "explain": [
+      "\"Camera\" là danh từ đếm được số ít trong câu phủ định, dùng \"a\" (tự nhiên nhất) hoặc \"any\" (nhấn mạnh không có chiếc nào)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Thật tiếc là bây giờ tôi không có chiếc máy ảnh nào."
+  },
+  {
+    "n": "BT1.3",
+    "check": "",
+    "hint": "Chú ý câu khẳng định và \"modern music\" là danh từ không đếm được.",
+    "explain": [
+      "Câu khẳng định với danh từ không đếm được \"modern music\" (nhạc hiện đại) nên dùng \"some\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh trai tôi thích một số bản nhạc hiện đại."
+  },
+  {
+    "n": "BT1.4",
+    "check": "",
+    "hint": "Xem \"strange man\" là danh từ đếm được số ít bắt đầu bằng phụ âm.",
+    "explain": [
+      "\"Strange man\" là danh từ đếm được số ít được nhắc đến lần đầu và bắt đầu bằng phụ âm /s/ nên dùng \"a\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi nhận ra rằng có một người đàn ông lạ đang đi theo tôi."
+  },
+  {
+    "n": "BT1.5",
+    "check": "",
+    "hint": "Chú ý \"cup of coffee\" là một đơn vị đếm được số ít.",
+    "explain": [
+      "\"Cup of coffee\" là cụm danh từ đếm được số ít, bắt đầu bằng phụ âm /k/ nên dùng \"a\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có muốn uống một tách cà phê không?"
+  },
+  {
+    "n": "BT1.6",
+    "check": "",
+    "hint": "Nhớ cụm từ cố định chỉ \"một tia hy vọng\".",
+    "explain": [
+      "Cụm từ cố định \"a glimmer of hope\" mang nghĩa \"một tia hy vọng\", dùng mạo từ \"a\" trước phụ âm /g/."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Có một tia hy vọng rằng Mary sẽ bình phục sau cơn bạo bệnh."
+  },
+  {
+    "n": "BT1.7",
+    "check": "",
+    "hint": "Đây là câu phủ định và \"pets\" là danh từ đếm được số nhiều.",
+    "explain": [
+      "Trong câu phủ định đi với danh từ đếm được số nhiều \"pets\" (thú cưng), ta dùng \"any\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi không có thú cưng nào. Tôi ước mình có một con."
+  },
+  {
+    "n": "BT1.8",
+    "check": "",
+    "hint": "Xác định \"black dress\" là danh từ đếm được số ít bắt đầu bằng phụ âm.",
+    "explain": [
+      "\"Black dress\" là danh từ đếm được số ít bắt đầu bằng phụ âm /b/ nên dùng \"a\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi nghĩ một chiếc váy đen không hợp với bạn đâu."
+  },
+  {
+    "n": "BT1.9",
+    "check": "",
+    "hint": "Nhớ cụm động từ cố định diễn tả việc \"tạo ấn tượng tốt với ai đó\".",
+    "explain": [
+      "Cụm từ cố định \"make a good impression on someone\" (tạo ấn tượng tốt với ai) cần dùng mạo từ \"a\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Jim đã tạo được một ấn tượng tốt với các đồng nghiệp mới của mình."
+  },
+  {
+    "n": "BT1.10",
+    "check": "",
+    "hint": "Chú ý từ đứng ngay sau chỗ trống bắt đầu bằng phụ âm /g/ (không phải \"honor\").",
+    "explain": [
+      "\"Great honor\" là danh từ đếm được số ít; vì tính từ \"great\" đứng trước và bắt đầu bằng phụ âm /g/ nên ta dùng \"a\" (khác với \"an honor\")."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Đó là một vinh dự lớn khi nhận được phần thưởng."
+  },
+  {
+    "n": "BT1.11",
+    "check": "",
+    "hint": "Chú ý động từ ở dạng phủ định \"didn't have\" và danh từ số nhiều \"talents\".",
+    "explain": [
+      "Trong mệnh đề phủ định đi với danh từ đếm được số nhiều \"unique talents\", ta dùng \"any\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Mary khẳng định rằng cô ấy không có bất kỳ tài năng đặc biệt nào."
+  },
+  {
+    "n": "BT1.12",
+    "check": "",
+    "hint": "Đây là câu phủ định đi với danh từ số nhiều \"more vegetables\".",
+    "explain": [
+      "Trong câu phủ định, \"any\" được dùng trước \"more + danh từ số nhiều\" (any more vegetables) để diễn tả không muốn thêm nữa."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi không muốn thêm rau nữa."
+  },
+  {
+    "n": "BT1.13",
+    "check": "Đứng đầu câu nên cần viết hoa \"Some\".",
+    "hint": "Chỗ trống đứng đầu câu khẳng định và theo sau là danh từ đếm được số nhiều \"people\".",
+    "explain": [
+      "Trong câu khẳng định, dùng \"Some\" (viết hoa vì đứng đầu câu) trước danh từ số nhiều \"people\" để chỉ \"một số người\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Một số người thấy khó khăn khi học một ngoại ngữ."
+  },
+  {
+    "n": "BT1.14",
+    "check": "",
+    "hint": "Vế đầu là câu phủ định (\"aren't\"), vế sau là câu khẳng định (đi mua một ít).",
+    "explain": [
+      "Vế đầu là câu phủ định với danh từ số nhiều \"oranges\" nên dùng \"any\".",
+      "Vế sau là câu khẳng định, \"some\" đứng một mình thay thế cho \"some oranges\"."
+    ],
+    "alt": [
+      [],
+      []
+    ],
+    "vi": "Không còn quả cam nào trong tủ lạnh nên chúng tôi quyết định đi mua một ít."
+  },
+  {
+    "n": "BT1.15",
+    "check": "",
+    "hint": "Chú ý động từ ở dạng phủ định \"doesn't have\" và danh từ số nhiều \"expectations\".",
+    "explain": [
+      "Trong câu phủ định đi với danh từ đếm được số nhiều \"expectations\" (sự kỳ vọng), ta dùng \"any\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "David không có bất kỳ kỳ vọng nào về sự nghiệp tương lai của mình."
+  },
+  {
+    "n": "BT4.1",
+    "check": "",
+    "hint": "Chọn từ chỉ đơn vị dùng cho \"bread\" (bánh mì) ở dạng số ít.",
+    "explain": [
+      "Trước chỗ trống có mạo từ \"a\" và danh từ \"bread\" (bánh mì) nên chọn \"slice\" (một lát bánh mì)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bố tôi hiếm khi ăn một lát bánh mì cho bữa sáng."
+  },
+  {
+    "n": "BT4.2",
+    "check": "",
+    "hint": "Chọn vật chứa thông thường để uống một phần bia (dạng số ít).",
+    "explain": [
+      "Trước chỗ trống là \"a\" và đồ uống là \"beer\" (bia) nên dùng \"glass\" (một ly/cốc bia)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có muốn uống một ly bia không?"
+  },
+  {
+    "n": "BT4.3",
+    "check": "",
+    "hint": "Chú ý từ \"some\" đòi hỏi từ chỉ đơn vị đếm được ở dạng số nhiều dùng để cân \"rice\" (gạo).",
+    "explain": [
+      "Sau \"some\" cần danh từ số nhiều chỉ đơn vị đo lường của \"rice\" (gạo) nên chọn \"kilos\" (vài cân/ký gạo)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Chúng ta cần mua vài cân gạo."
+  },
+  {
+    "n": "BT4.4",
+    "check": "",
+    "hint": "Cần một danh từ số nhiều chỉ vật chứa lớn đựng nước chanh cho cả bữa tiệc.",
+    "explain": [
+      "Sau \"some\" cần danh từ số nhiều chỉ vật đựng \"lemonade\" (nước chanh) cho bữa tiệc nên chọn \"pitchers\" (vài bình nước chanh)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Jane đang pha vài bình nước chanh cho bữa tiệc."
+  },
+  {
+    "n": "BT4.5",
+    "check": "",
+    "hint": "Cần một danh từ số ít chỉ vật chứa để ăn súp/canh.",
+    "explain": [
+      "Sau \"another\" cần danh từ đếm được số ít chỉ vật đựng \"soup\" (súp/canh) nên chọn \"bowl\" (một bát/chén súp)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi xin mẹ thêm một bát súp nữa."
+  },
+  {
+    "n": "BT4.6",
+    "check": "",
+    "hint": "Chọn từ chỉ hộp đựng bánh quy tự làm còn lại trong hộp từ (dạng số ít).",
+    "explain": [
+      "Sau \"a\" cần danh từ số ít chỉ hộp đựng \"home-made cookies\" (bánh quy tự làm) nên dùng \"carton\" (một hộp bánh)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bà tôi thường cho tôi một hộp bánh quy tự làm mỗi tuần."
+  },
+  {
+    "n": "BT4.7",
+    "check": "",
+    "hint": "Chọn từ chỉ đơn vị cấu tạo nên củ tỏi ở dạng số nhiều.",
+    "explain": [
+      "Sau \"some\" cần danh từ số nhiều chỉ đơn vị của \"garlic\" (tỏi) nên dùng \"cloves\" (vài tép tỏi)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có thể giúp tôi giã vài tép tỏi được không?"
+  },
+  {
+    "n": "BT4.8",
+    "check": "",
+    "hint": "Chọn từ chỉ lượng cà chua bi cầm vừa trong lòng bàn tay (dạng số ít).",
+    "explain": [
+      "Sau \"a\" cần danh từ số ít chỉ lượng \"cherry tomatoes\" (cà chua bi) vừa một nắm tay nên chọn \"handful\" (một nắm)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có thể cần hơn một nắm cà chua bi để làm salad."
+  },
+  {
+    "n": "BT4.9",
+    "check": "",
+    "hint": "Chọn từ chỉ đơn vị của bắp cải (cabbage) ở dạng số nhiều.",
+    "explain": [
+      "Sau \"some\" cần danh từ số nhiều chỉ đơn vị của \"cabbage\" (bắp cải) nên chọn \"heads\" (vài cái/cây bắp cải)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn có thể ra siêu thị và mua vài cái bắp cải được không?"
+  },
+  {
+    "n": "BT4.10",
+    "check": "",
+    "hint": "Chọn từ chỉ một lượng muối rất nhỏ kẹp bằng hai ngón tay.",
+    "explain": [
+      "Dựa vào ngữ cảnh nếu cho thêm súp sẽ quá mặn, ta chọn \"pinch\" (một nhúm muối)."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Một nhúm muối là đủ rồi. Nếu bạn cho thêm, món súp sẽ quá mặn."
+  }
+]

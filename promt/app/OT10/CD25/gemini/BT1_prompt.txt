@@ -1,0 +1,33 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 25: Tìm lỗi sai (Identify Mistakes)", bài tập "BT 1. Tìm lỗi sai (câu 1–25)". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu): vì sao phần đó sai, sửa lại thế nào (nêu cách sửa) và quy tắc ngữ pháp liên quan;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (câu ĐÃ SỬA lỗi).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Tìm phần SAI: Nam asked Mai what can he do to help her.  A. asked Mai  B. can he  C. to help  D. her  → đáp án: B (sửa thành: he can)
+2. Tìm phần SAI: Your friends went to your native village last weekend, weren't they?  A. Your friends  B. your native  C. last weekend  D. weren't  → đáp án: D (sửa thành: didn't)
+3. Tìm phần SAI: I'd like to go out for dinner, but I don't feel like to eat out tonight.  A. I'd like  B. for  C. don't  D. to eat  → đáp án: D (sửa thành: eating)
+4. Tìm phần SAI: Summer in England is the better season of all.  A. Summer  B. the better  C. season  D. all  → đáp án: B (sửa thành: the best)
+5. Tìm phần SAI: If we would have a large garden, we would plant a lot of flowers in it.  A. If  B. would have  C. a lot of  D. in  → đáp án: B (sửa thành: had)
+6. Tìm phần SAI: I have so much money that I don't know what do with it.  A. so much  B. that  C. what do  D. with it  → đáp án: C (sửa thành: what to do)
+7. Tìm phần SAI: In spite the danger, they managed to cross the river during the night.  A. In spite  B. managed  C. the river  D. the  → đáp án: A (sửa thành: In spite of)
+8. Tìm phần SAI: Don't speak English with him, he hardly not know any English.  A. Don't  B. with him  C. hardly not know  D. English  → đáp án: C (sửa thành: hardly knows)
+9. Tìm phần SAI: This is the best place which I can think of for our holiday.  A. is  B. best place  C. which  D. for our holiday  → đáp án: C (sửa thành: where / that)
+10. Tìm phần SAI: Because of An's English was poor, she couldn't pass the final exam.  A. Because of  B. was  C. couldn't  D. exam  → đáp án: A (sửa thành: Because)
+11. Tìm phần SAI: Jom asked me did I liked his new motorbike.  A. asked  B. did I liked  C. new  D. motorbike  → đáp án: B (sửa thành: if I liked)
+12. Tìm phần SAI: He has learned a lot in the last couple of years, didn't he?  A. has learned  B. in the last  C. years  D. didn't  → đáp án: D (sửa thành: hasn't)
+13. Tìm phần SAI: Learn English is necessary for my job.  A. Learn  B. is  C. necessary  D. my job  → đáp án: A (sửa thành: Learning)
+14. Tìm phần SAI: Kangaroos, that can be seen everywhere in Australia, have long tails.  A. that  B. be seen  C. where  D. have  → đáp án: A (sửa thành: which)
+15. Tìm phần SAI: Please don't make so much noise. I study.  A. don't  B. make  C. much  D. study  → đáp án: D (sửa thành: am studying)
+16. Tìm phần SAI: 90 percent of earthquakes occur around the Pacific Rim.  A. 90 percent  B. occur  C. around  D. Pacific Rim  → đáp án: B (sửa thành: occurs)
+17. Tìm phần SAI: We usually go to our home village at least once a week on summer.  A. usually  B. at  C. once  D. on  → đáp án: D (sửa thành: in)
+18. Tìm phần SAI: Mr Van wishes that he has a radio to listen to the news.  A. wishes  B. has  C. to listen  D. the  → đáp án: B (sửa thành: had)
+19. Tìm phần SAI: My mom never lets me to go out at night.  A. mom  B. lets  C. to go out  D. night  → đáp án: C (sửa thành: go out)
+20. Tìm phần SAI: The teacher which taught us English last year is Mr Smith.  A. teacher  B. which  C. last year  D. is  → đáp án: B (sửa thành: who)
+21. Tìm phần SAI: Nam suggested practice English in class as much as possible.  A. suggested  B. practice  C. in class  D. possible  → đáp án: B (sửa thành: practicing)
+22. Tìm phần SAI: Children are very exciting about the trip to Ha Long Bay.  A. Children  B. exciting  C. the trip  D. to  → đáp án: B (sửa thành: excited)
+23. Tìm phần SAI: I look forward to hear from my mother in Singapore.  A. look forward  B. hear  C. my mother  D. Singapore  → đáp án: B (sửa thành: hearing)
+24. Tìm phần SAI: They gave us a lot of information, most of that was useless.  A. gave  B. a lot of  C. most of that  D. useless  → đáp án: C (sửa thành: most of which)
+25. Tìm phần SAI: Either my mother nor my father wants me to be an engineer.  A. Either  B. my father  C. wants  D. an engineer  → đáp án: A (sửa thành: Neither)

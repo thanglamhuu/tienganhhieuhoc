@@ -1,0 +1,238 @@
+{
+ "title": "BT 8. Viết lại các câu điều kiện sau ở dạng đảo ngữ",
+ "type": "key_word_transformation",
+ "instruction": "Đảo ngữ: loại 1 **Should + S + V**, loại 2 **Were + S (+ to V)**, loại 3 **Had + S + V3**.",
+ "questions": [
+  {
+   "id": "bt8_1",
+   "number": 1,
+   "firstSentence": "If you need some more money, take an extra 200.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should you need some more money, take an extra 200.",
+   "acceptedAnswers": [
+    "Should you need some more money, take an extra 200.",
+    "you need some more money, take an extra 200."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 1: 'Should + S + V (nguyên thể), mệnh đề chính' (tương đương 'If + S + V (hiện tại đơn), mệnh đề chính'). Mệnh đề chính là câu mệnh lệnh nên giữ nguyên.",
+   "hint": "Đây là đảo ngữ câu điều kiện loại 1; bỏ 'If', đưa 'Should' lên đầu câu và giữ động từ ở dạng nguyên thể.",
+   "translation": "Dịch: Nếu bạn cần thêm tiền, hãy lấy thêm 200 nhé."
+  },
+  {
+   "id": "bt8_2",
+   "number": 2,
+   "firstSentence": "If I were your father, I would insist you practice harder.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were I your father, I would insist you practice harder.",
+   "acceptedAnswers": [
+    "Were I your father, I would insist you practice harder.",
+    "I your father, I would insist you practice harder."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 2 với 'to be': 'Were + S + ..., S + would + V'. Mệnh đề chính phía sau giữ nguyên hoàn toàn.",
+   "hint": "Đây là đảo ngữ câu điều kiện loại 2 với động từ 'to be'; bỏ 'If' và đảo 'Were' lên trước chủ ngữ.",
+   "translation": "Dịch: Nếu tôi là bố của bạn, tôi sẽ yêu cầu bạn luyện tập chăm chỉ hơn."
+  },
+  {
+   "id": "bt8_3",
+   "number": 3,
+   "firstSentence": "If my girlfriend calls, please let me know right away.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should my girlfriend call, please let me know right away.",
+   "acceptedAnswers": [
+    "Should my girlfriend call, please let me know right away.",
+    "my girlfriend call, please let me know right away."
+   ],
+   "explanation": "Áp dụng đảo ngữ loại 1: 'Should + S + V (nguyên thể), mệnh đề chính'. Động từ 'calls' phải bỏ 's' đưa về nguyên thể 'call' vì đứng trong cấu trúc có 'Should'.",
+   "hint": "Đảo ngữ câu điều kiện loại 1: khi đã đưa 'Should' lên đầu, chú ý dạng của động từ theo sau chủ ngữ ngôi thứ 3 số ít.",
+   "translation": "Dịch: Nếu bạn gái tôi gọi đến, làm ơn báo cho tôi biết ngay nhé."
+  },
+  {
+   "id": "bt8_4",
+   "number": 4,
+   "firstSentence": "If I had thought of the right words, I would have told them what I was thinking!",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had I thought of the right words, I would have told them what I was thinking!",
+   "acceptedAnswers": [
+    "Had I thought of the right words, I would have told them what I was thinking!",
+    "I thought of the right words, I would have told them what I was thinking!"
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S + V3/ed, S + would have + V3/ed'. Đưa 'had' lên đầu câu thay cho 'If', mệnh đề chính giữ nguyên.",
+   "hint": "Câu gốc là câu điều kiện loại 3; bỏ 'If' và đảo trợ động từ quá khứ hoàn thành lên trước chủ ngữ.",
+   "translation": "Dịch: Nếu lúc đó tôi nghĩ ra những từ ngữ phù hợp, tôi đã nói cho họ biết những gì tôi đang nghĩ rồi!"
+  },
+  {
+   "id": "bt8_5",
+   "number": 5,
+   "firstSentence": "If I were a rich kid, I would not have to worry about anything.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were I a rich kid, I would not have to worry about anything.",
+   "acceptedAnswers": [
+    "Were I a rich kid, I would not have to worry about anything.",
+    "I a rich kid, I would not have to worry about anything.",
+    "Were I a rich kid, I wouldn't have to worry about anything.",
+    "I a rich kid, I wouldn't have to worry about anything."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 2: 'Were + S + ..., S + would (not) + V'. Mệnh đề chính có thể viết đầy đủ 'would not' hoặc viết tắt 'wouldn't'.",
+   "hint": "Đảo ngữ câu điều kiện loại 2 với động từ 'to be': bỏ 'If' và đưa 'Were' lên trước chủ ngữ, giữ nguyên mệnh đề chính.",
+   "translation": "Dịch: Nếu tôi là một cậu bé giàu có, tôi sẽ không phải lo lắng về bất cứ điều gì."
+  },
+  {
+   "id": "bt8_6",
+   "number": 6,
+   "firstSentence": "If they run out of tickets, we will have to go to another theater.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should they run out of tickets, we will have to go to another theater.",
+   "acceptedAnswers": [
+    "Should they run out of tickets, we will have to go to another theater.",
+    "they run out of tickets, we will have to go to another theater.",
+    "Should they run out of tickets, we'll have to go to another theater.",
+    "they run out of tickets, we'll have to go to another theater."
+   ],
+   "explanation": "Áp dụng công thức đảo ngữ loại 1: 'Should + S + V (nguyên thể), S + will + V'. Mệnh đề chính 'we will have to go to another theater.' giữ nguyên.",
+   "hint": "Đảo ngữ câu điều kiện loại 1: thay 'If' bằng 'Should' ở đầu câu và giữ nguyên thể động từ sau chủ ngữ.",
+   "translation": "Dịch: Nếu họ bán hết vé, chúng ta sẽ phải đi tới một rạp chiếu phim khác."
+  },
+  {
+   "id": "bt8_7",
+   "number": 7,
+   "firstSentence": "If you change your mind, let us know.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should you change your mind, let us know.",
+   "acceptedAnswers": [
+    "Should you change your mind, let us know.",
+    "you change your mind, let us know."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ loại 1: 'Should + S + V (nguyên thể), mệnh đề chính'. Vế mệnh lệnh 'let us know.' giữ nguyên.",
+   "hint": "Đảo ngữ câu điều kiện loại 1 với mệnh đề chính là câu mệnh lệnh; đưa 'Should' lên đầu câu thay cho 'If'.",
+   "translation": "Dịch: Nếu bạn đổi ý, hãy cho chúng tôi biết nhé."
+  },
+  {
+   "id": "bt8_8",
+   "number": 8,
+   "firstSentence": "If you had known my mom, you would have thought she was crazy too.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had you known my mom, you would have thought she was crazy too.",
+   "acceptedAnswers": [
+    "Had you known my mom, you would have thought she was crazy too.",
+    "you known my mom, you would have thought she was crazy too."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S + V3/ed, S + would have + V3/ed'. Mệnh đề chính phía sau giữ nguyên.",
+   "hint": "Đây là câu điều kiện loại 3; bỏ 'If' và đảo trợ động từ 'Had' lên trước chủ ngữ 'you'.",
+   "translation": "Dịch: Nếu bạn từng biết mẹ tôi, bạn cũng sẽ nghĩ bà ấy thật kỳ quặc/điên rồ."
+  },
+  {
+   "id": "bt8_9",
+   "number": 9,
+   "firstSentence": "If you had heard her singing, you would have laughed too.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had you heard her singing, you would have laughed too.",
+   "acceptedAnswers": [
+    "Had you heard her singing, you would have laughed too.",
+    "you heard her singing, you would have laughed too."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'your singing', đề là 'her singing'.\nÁp dụng cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S + V3/ed, S + would have + V3/ed'. Đưa 'had' lên trước chủ ngữ 'you' và bỏ 'If'.",
+   "hint": "Câu gốc là câu điều kiện loại 3; áp dụng công thức đảo ngữ bằng cách đưa 'Had' lên đầu câu.",
+   "translation": "Dịch: Nếu bạn nghe thấy cô ấy hát, bạn cũng sẽ bật cười thôi."
+  },
+  {
+   "id": "bt8_10",
+   "number": 10,
+   "firstSentence": "If I were a celebrity, I could buy any bag I want.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were I a celebrity, I could buy any bag I want.",
+   "acceptedAnswers": [
+    "Were I a celebrity, I could buy any bag I want.",
+    "I a celebrity, I could buy any bag I want."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 2 với 'to be': 'Were + S + ..., S + could + V'. Mệnh đề chính phía sau giữ nguyên.",
+   "hint": "Đảo ngữ câu điều kiện loại 2 với 'to be'; bỏ 'If' và đảo 'Were' lên đầu câu.",
+   "translation": "Dịch: Nếu tôi là người nổi tiếng, tôi có thể mua bất kỳ chiếc túi nào tôi muốn."
+  },
+  {
+   "id": "bt8_11",
+   "number": 11,
+   "firstSentence": "If you were to change your mind, I would be most grateful.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were you to change your mind, I would be most grateful.",
+   "acceptedAnswers": [
+    "Were you to change your mind, I would be most grateful.",
+    "you to change your mind, I would be most grateful."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 2 với động từ thường: 'Were + S + to + V, S + would + V'. Mệnh đề chính giữ nguyên.",
+   "hint": "Câu điều kiện loại 2 có cấu trúc 'were to + V'; bỏ 'If' và đảo 'Were' lên trước chủ ngữ, giữ nguyên 'to + V'.",
+   "translation": "Dịch: Nếu bạn có ý định thay đổi quyết định, tôi sẽ vô cùng biết ơn."
+  },
+  {
+   "id": "bt8_12",
+   "number": 12,
+   "firstSentence": "If she decides to come, please telephone.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should she decide to come, please telephone.",
+   "acceptedAnswers": [
+    "Should she decide to come, please telephone.",
+    "she decide to come, please telephone."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ loại 1: 'Should + S + V (nguyên thể), mệnh đề chính'. Động từ 'decides' phải chuyển về nguyên thể 'decide' sau 'Should she'.",
+   "hint": "Đảo ngữ câu điều kiện loại 1: cẩn thận bỏ đuôi '-s' ở động từ khi đã có 'Should' đứng đầu câu.",
+   "translation": "Dịch: Nếu cô ấy quyết định đến, làm ơn hãy gọi điện thoại nhé."
+  },
+  {
+   "id": "bt8_13",
+   "number": 13,
+   "firstSentence": "If he had understood the problem, he wouldn't have committed those mistakes.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had he understood the problem, he wouldn't have committed those mistakes.",
+   "acceptedAnswers": [
+    "Had he understood the problem, he wouldn't have committed those mistakes.",
+    "he understood the problem, he wouldn't have committed those mistakes.",
+    "Had he understood the problem, he would not have committed those mistakes.",
+    "he understood the problem, he would not have committed those mistakes."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S + V3/ed, S + wouldn't have + V3/ed'. Mệnh đề chính giữ nguyên.",
+   "hint": "Câu điều kiện loại 3; bỏ 'If' và đảo trợ động từ 'Had' lên trước chủ ngữ 'he'.",
+   "translation": "Dịch: Nếu anh ấy hiểu vấn đề, anh ấy đã không mắc phải những sai lầm đó."
+  },
+  {
+   "id": "bt8_14",
+   "number": 14,
+   "firstSentence": "If I had known about those problems, I would never have moved here.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had I known about those problems, I would never have moved here.",
+   "acceptedAnswers": [
+    "Had I known about those problems, I would never have moved here.",
+    "I known about those problems, I would never have moved here."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 3: 'Had + S + V3/ed, S + would never have + V3/ed'. Đưa 'had' lên trước chủ ngữ 'I' và giữ nguyên vế chính.",
+   "hint": "Câu điều kiện loại 3; đưa trợ động từ 'Had' lên đầu câu thay thế cho 'If'.",
+   "translation": "Dịch: Nếu tôi biết trước về những vấn đề đó, tôi sẽ không bao giờ chuyển đến đây."
+  },
+  {
+   "id": "bt8_15",
+   "number": 15,
+   "firstSentence": "If he had not resigned, we would have been obliged to give him the sack.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had he not resigned, we would have been obliged to give him the sack.",
+   "acceptedAnswers": [
+    "Had he not resigned, we would have been obliged to give him the sack.",
+    "he not resigned, we would have been obliged to give him the sack."
+   ],
+   "explanation": "Áp dụng cấu trúc đảo ngữ câu điều kiện loại 3 thể phủ định: 'Had + S + not + V3/ed, S + would have + V3/ed'. Lưu ý không viết tắt 'Hadn't' đứng đầu câu trong văn phong chuẩn.",
+   "hint": "Đảo ngữ câu điều kiện loại 3 thể phủ định: đưa 'Had' lên trước chủ ngữ và giữ 'not' đứng ngay sau chủ ngữ.",
+   "translation": "Dịch: Nếu anh ấy không từ chức, chúng tôi đã buộc phải sa thải anh ấy rồi."
+  }
+ ]
+}

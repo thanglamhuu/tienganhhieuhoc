@@ -1,0 +1,43 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 23. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 24. Chọn từ / cụm từ đúng điền vào chỗ trống"; "BT 25. Chọn từ / cụm từ đúng điền vào chỗ trống". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 23. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Doing regular exercise or playing sports can be dangerous, (1) ___ if you are over 40. This is why it is a very good idea to see your doctor (2) ___ starting if you think you are not very fit. Some people try to do exercise or play sports too vigorously too soon, and (3) ___ they cause themselves injuries which can take a long time to heal.
+
+However, it is not only older people who should take care. Doctors report many injuries such as backaches, sprained ankles and pulled muscles, which can all be (4) ___ if a little care is taken. If you do injure yourself, rest for a while to allow your body to recover naturally. Above all, don't push yourself because you think it is doing you good. (5) ___, you could do yourself permanent damage.
+Câu hỏi:
+BT23.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. mainly  B. even  C. only  D. especially  → đáp án: D
+BT23.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. after  B. before  C. until  D. while  → đáp án: B
+BT23.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. as a result  B. despite  C. in order that  D. otherwise  → đáp án: A
+BT23.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. doubled  B. avoided  C. increasing  D. landing  → đáp án: B
+BT23.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. In addition  B. On the contrary  C. By the way  D. As usual  → đáp án: B
+--- BT 24. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Drought is a condition that occurs when average rainfall for a fertile area drops far below the normal (1) ___ for a long period of time. In areas (2) ___ are not irrigated, the lack of rain causes farm crops to wither and die. Higher than normal temperatures usually accompany periods of drought. They add to the crop damage. Forest (3) ___ start easily during drought. The soil of a drought area becomes dry and crumbles. Often the rich topsoil is (4) ___ away by the hot, dry winds. Streams, ponds, and wells often dry up during a drought, and animals suffer and may even die (5) ___ the lack of water.
+Câu hỏi:
+BT24.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. average  B. number  C. amount  D. rainfall  → đáp án: C
+BT24.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. who  B. what  C. which  D. where  → đáp án: C
+BT24.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. fires  B. fogs  C. streams  D. boils  → đáp án: A
+BT24.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. to blow  B. blew  C. blowing  D. blown  → đáp án: D
+BT24.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. because  B. because of  C. for  D. as  → đáp án: B
+--- BT 25. Chọn từ / cụm từ đúng điền vào chỗ trống
+Đoạn văn:
+Newspapers, magazines, and books are the written media. Newspapers are one of the main sources for spreading news and events (1) ___ the world.
+
+Radio and television supply information and (2) ___ to the public. Motion pictures are one of the most (3) ___ forms of entertainment. Movies can also teach people many other subjects.
+
+The multimedia computer helps students learn about a particular topic in a (4) ___ of ways. When we use the Internet, we can give and get a lot of information very (5) ___.
+Câu hỏi:
+BT25.1. Chọn từ / cụm từ đúng cho chỗ trống (1)  A. all  B. throughout  C. out  D. on  → đáp án: B
+BT25.2. Chọn từ / cụm từ đúng cho chỗ trống (2)  A. entertain  B. entertaining  C. entertained  D. entertainment  → đáp án: D
+BT25.3. Chọn từ / cụm từ đúng cho chỗ trống (3)  A. right  B. interested  C. expensive  D. popular  → đáp án: D
+BT25.4. Chọn từ / cụm từ đúng cho chỗ trống (4)  A. variety  B. difference  C. change  D. kind  → đáp án: A
+BT25.5. Chọn từ / cụm từ đúng cho chỗ trống (5)  A. exactly  B. correctly  C. secretly  D. quickly  → đáp án: D

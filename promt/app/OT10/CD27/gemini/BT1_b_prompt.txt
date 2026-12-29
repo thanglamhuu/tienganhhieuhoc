@@ -1,0 +1,33 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 27: Câu có chức năng giao tiếp", bài tập "BT. Chọn đáp án đúng cho mỗi cuộc hội thoại ngắn". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+26. "___." - "Oh, but it's boring!"  A. Don't you like the news?  B. Would you prefer news to films?  C. I think you should watch the news.  D. You often watch the news, don't you?  → đáp án: C
+27. "I think the new resort will ruin the environment." - "___."  A. I'm afraid so.  B. Don't you think so?  C. I agree. It sounds nice.  D. Let's go there.  → đáp án: A
+28. "I've got two tickets for the show." - "___."  A. Oh, anything else? Thanks.  B. I can afford the tickets.  C. That's great. When is it?  D. Oh, let's go and get the tickets.  → đáp án: C
+29. "I think golf is really great." - "___."  A. Do you? I think it's boring.  B. Don't you believe so?  C. Neither do I.  D. Almost every day.  → đáp án: A
+30. "I don't think we should exercise late at night." - "___."  A. Neither do I.  B. So do I.  C. I think so, too.  D. I don't neither.  → đáp án: A
+31. "I hear The Golden Bride is a very good film." - "___."  A. Yes, it's very exciting.  B. No, I don't hear that.  C. Yes, it's boring.  D. No, I hear it, too.  → đáp án: A
+32. "What's the matter with your son?" - "___."  A. He went to London two weeks ago.  B. He's just graduated from university.  C. He's got a headache.  D. He did an experiment on a cure for the headache.  → đáp án: C
+33. "Would you like to meet Mrs. Gale?" - "___."  A. I don't know where she is living.  B. I'd love to.  C. I find it very interesting.  D. I can make an appointment with her.  → đáp án: B
+34. "Would you like another cup of coffee?" - "___."  A. Me, too.  B. It's a pleasure.  C. Very kind of your part.  D. I'd love one.  → đáp án: D
+35. "How does this machine work exactly?" - "___."  A. What have you done to it?  B. It's my pleasure.  C. Certainly.  D. It's very simple. I'll show you.  → đáp án: D
+36. "You won the first prize, Jane." - "___."  A. You are very welcome.  B. Congratulations!  C. You are kidding!  D. Well done.  → đáp án: C
+37. "Didn't you go to the cinema last night?" - "___."  A. Yes, I lost the ticket.  B. Yes, I stayed at home.  C. No, it was too cold to go out.  D. OK. That's a good idea.  → đáp án: C
+38. "How long will it take to finish that report?" - "___."  A. It's about 10 pages long.  B. I agree. It's very long.  C. I'll report it to the manager.  D. I'll have it finished by next week.  → đáp án: D
+39. "What's Mary's new boyfriend like?" - "___."  A. He's from the next town.  B. He's intelligent and humorous.  C. She likes him a lot.  D. He likes tennis and baseball.  → đáp án: B
+40. "It is very kind of you to invite us to your party." - "___."  A. No, thanks.  B. Good idea, thanks.  C. OK. That's great.  D. It's my pleasure.  → đáp án: D
+41. "What's the weather like in Vietnam now?" - "___."  A. It's sunny and hot.  B. It's summer now.  C. We have dry season and rainy season.  D. It often rains in spring.  → đáp án: A
+42. Customer: "___?" - Salesman: "It's over there, next to the tea and coffee."  A. I'm sorry. I didn't buy the tea and coffee.  B. Can you help me? I can't carry the tea and coffee.  C. How much is a kilo of tea and coffee?  D. Excuse me, where's the sugar?  → đáp án: D
+43. "Would you like some beer?" - "Yes, just ___."  A. a little  B. little  C. few  D. a few  → đáp án: A
+44. Nam: "Congratulations!" - Mai: "___."  A. Thank you.  B. I'm sorry.  C. Cheer up!  D. You're welcome.  → đáp án: A
+45. "I'm taking my driving test tomorrow." - "___."  A. Good day.  B. Good luck!  C. Good time.  D. Good chance.  → đáp án: B
+46. "I'm sorry, we don't have your size." - "___."  A. I'll take it.  B. I hope so.  C. What a pity!  D. I don't like it.  → đáp án: C
+47. "Would you like a glass of wine?" - "___."  A. Cheers. For our health.  B. No, thanks, I don't drink alcohol.  C. Thanks. Here you are.  D. Never mind. It doesn't matter.  → đáp án: B
+48. "Excuse me, is anybody sitting here?" - "___."  A. Yes, I am so good.  B. No, thanks.  C. Sorry, the seat is taken.  D. Yes. You can sit here.  → đáp án: C
+49. "Can I try these clothes on?" - "___."  A. Of course. The fitting room is over there.  B. Never mind. Here you are.  C. Certainly you can. Take it at ease.  D. Thanks. I just have a look.  → đáp án: A
+50. "Oh, no. I can't find my credit card!" - "___."  A. Thank you for letting me know.  B. Don't worry. They will be back very soon.  C. It's a nice surprise. You should be glad about it!  D. Chill out. Try to remember when you last used it.  → đáp án: D

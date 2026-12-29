@@ -1,0 +1,364 @@
+[
+  {
+    "n": 1,
+    "check": "Trong câu hỏi đuôi chuẩn không dùng dạng đầy đủ \"did not you\", chỉ nên dùng dạng rút gọn \"didn't you\".",
+    "hint": "Xác định thì của động từ chính \"broke\" và thể khẳng định của mệnh đề trước để chọn trợ động từ phủ định tương ứng.",
+    "explain": [
+      "Mệnh đề chính ở thể khẳng định thì quá khứ đơn với động từ thường \"broke\", nên câu hỏi đuôi dùng trợ động từ quá khứ ở dạng phủ định rút gọn là \"didn't you\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn đã làm vỡ cửa sổ, phải không?"
+  },
+  {
+    "n": 2,
+    "check": "",
+    "hint": "Chú ý quy tắc đặc biệt của câu hỏi đuôi đối với cấu trúc câu ước bắt đầu bằng \"I wish\".",
+    "explain": [
+      "Theo quy tắc đặc biệt, câu có mệnh đề chính bắt đầu bằng \"I wish\" sẽ sử dụng câu hỏi đuôi cố định là \"may I\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi ước mình đã đi bơi, được không?"
+  },
+  {
+    "n": 3,
+    "check": "",
+    "hint": "Xem xét thì hiện tại đơn với chủ ngữ ngôi thứ ba số ít \"he\" ở thể khẳng định.",
+    "explain": [
+      "Mệnh đề chính ở thể khẳng định thì hiện tại đơn với động từ thường \"plays\" và chủ ngữ \"he\", nên câu hỏi đuôi dùng trợ động từ phủ định \"doesn't he\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh ấy chơi ghi-ta dở, phải không?"
+  },
+  {
+    "n": 4,
+    "check": "",
+    "hint": "Chú ý thể phủ định của động từ \"to be\" đi với chủ ngữ \"I\" trong câu hỏi đuôi.",
+    "explain": [
+      "Mệnh đề chính ở thể phủ định \"I am not\", do đó câu hỏi đuôi chuyển về thể khẳng định thông thường là \"am I\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi không ngốc, đúng không?"
+  },
+  {
+    "n": 5,
+    "check": "",
+    "hint": "Với cấu trúc \"There + to be\", giữ nguyên từ \"there\" làm chủ ngữ ở câu hỏi đuôi.",
+    "explain": [
+      "Mệnh đề chính dùng cấu trúc \"There is\" ở thể khẳng định nên câu hỏi đuôi dùng \"isn't there\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Có một con mèo đang ngồi trên ghế, phải không?"
+  },
+  {
+    "n": 6,
+    "check": "",
+    "hint": "Mệnh đề trước đang ở thể phủ định với trợ động từ \"doesn't\".",
+    "explain": [
+      "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"doesn't come\" với chủ ngữ \"she\", nên câu hỏi đuôi ở thể khẳng định là \"does she\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Cô ấy không đến đây, đúng không?"
+  },
+  {
+    "n": 7,
+    "check": "",
+    "hint": "Lưu ý động từ khuyết thiếu \"can\" và đại từ thay thế cho tên riêng nam \"Tom\".",
+    "explain": [
+      "Mệnh đề chính dùng động từ khuyết thiếu \"can\" ở thể khẳng định và chủ ngữ \"Tom\" (thay bằng \"he\"), nên câu hỏi đuôi là \"can't he\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tom có thể giúp cô ấy, phải không?"
+  },
+  {
+    "n": 8,
+    "check": "",
+    "hint": "Chú ý cấu trúc \"There are\" ở thể khẳng định.",
+    "explain": [
+      "Mệnh đề chính dùng cấu trúc \"There are\" ở thể khẳng định nên câu hỏi đuôi đảo \"are\" sang phủ định và giữ nguyên \"there\" thành \"aren't there\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Có 4 người trong gia đình tôi, phải không?"
+  },
+  {
+    "n": 9,
+    "check": "Với cấu trúc \"It seems that + mệnh đề\", câu hỏi đuôi có thể lấy theo mệnh đề chính (doesn't it) hoặc mệnh đề phụ (isn't it); đáp án \"isn't it\" là hợp lý.",
+    "hint": "Chú ý mệnh đề phụ sau \"It seems that\" để xác định động từ \"to be\" và đại từ thay thế cho \"this river\".",
+    "explain": [
+      "Với cấu trúc \"It seems that + S + V\", câu hỏi đuôi thường lấy theo mệnh đề phụ \"this river is polluted\" (thay \"this river\" bằng \"it\"), nên dùng \"isn't it\"."
+    ],
+    "alt": [
+      [
+        "doesn't it"
+      ]
+    ],
+    "vi": "Có vẻ như con sông này bị ô nhiễm, phải không?"
+  },
+  {
+    "n": 10,
+    "check": "",
+    "hint": "Quan sát trợ động từ phủ định \"don't\" ở mệnh đề đầu.",
+    "explain": [
+      "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"don't know\" với chủ ngữ \"you\", nên câu hỏi đuôi ở thể khẳng định là \"do you\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bạn không biết Jack Smith, đúng không?"
+  },
+  {
+    "n": 11,
+    "check": "",
+    "hint": "Xác định động từ khuyết thiếu \"can\" và đại từ thay thế cho tên riêng \"Hai\".",
+    "explain": [
+      "Mệnh đề chính dùng động từ khuyết thiếu \"can\" ở thể khẳng định và chủ ngữ \"Hai\" (nam, thay bằng \"he\"), nên câu hỏi đuôi là \"can't he\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Hải có thể chơi đàn piano, phải không?"
+  },
+  {
+    "n": 12,
+    "check": "",
+    "hint": "Nhớ quy tắc bất quy tắc của câu hỏi đuôi đối với \"I am\" ở thể khẳng định.",
+    "explain": [
+      "Theo quy tắc đặc biệt, câu hỏi đuôi của mệnh đề khẳng định \"I am\" (\"I'm\") luôn là \"aren't I\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tôi là bạn của bạn, phải không?"
+  },
+  {
+    "n": 13,
+    "check": "",
+    "hint": "Chủ ngữ mệnh đề chính không phải ngôi thứ nhất \"I\", nên câu hỏi đuôi chia theo mệnh đề chính \"She thought\".",
+    "explain": [
+      "Mệnh đề chính \"She thought\" ở thể khẳng định thì quá khứ đơn (chủ ngữ là \"She\", không phải \"I\"), nên câu hỏi đuôi lấy theo mệnh đề chính là \"didn't she\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Cô ấy nghĩ rằng Jim yêu cô ấy, phải không?"
+  },
+  {
+    "n": 14,
+    "check": "",
+    "hint": "Nhớ đại từ thay thế cho đại từ bất định chỉ vật \"Everything\" ở câu hỏi đuôi.",
+    "explain": [
+      "Đại từ bất định chỉ vật \"Everything\" được thay bằng \"it\" ở câu hỏi đuôi, kết hợp với động từ \"is\" ở thể khẳng định nên ta dùng \"isn't it\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Mọi thứ đều ổn, phải không?"
+  },
+  {
+    "n": 15,
+    "check": "",
+    "hint": "Chú ý nghĩa phủ định của đại từ \"Nobody\" và đại từ số nhiều dùng để thay thế nó ở câu hỏi đuôi.",
+    "explain": [
+      "\"Nobody\" mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; đại từ thay thế cho \"Nobody\" là \"they\" và động từ \"called\" ở quá khứ đơn nên dùng \"did they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Không có ai gọi điện thoại cả, đúng không?"
+  },
+  {
+    "n": 16,
+    "check": "",
+    "hint": "Quan sát động từ khuyết thiếu ở thể phủ định \"couldn't\".",
+    "explain": [
+      "Mệnh đề chính dùng \"couldn't\" ở thể phủ định với chủ ngữ \"they\", nên câu hỏi đuôi ở thể khẳng định là \"could they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Họ không thể hiểu anh ấy, đúng không?"
+  },
+  {
+    "n": 17,
+    "check": "",
+    "hint": "Xác định thì hiện tại đơn của động từ thường \"go\" với chủ ngữ \"you\".",
+    "explain": [
+      "Mệnh đề chính ở thể khẳng định thì hiện tại đơn với động từ thường \"go\" và chủ ngữ \"you\", nên câu hỏi đuôi dùng \"don't you\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Hôm nay bạn đi học, phải không?"
+  },
+  {
+    "n": 18,
+    "check": "",
+    "hint": "Chú ý mệnh đề đầu đang ở thể phủ định với trợ động từ \"doesn't\".",
+    "explain": [
+      "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"doesn't eat\" với chủ ngữ \"she\", nên câu hỏi đuôi ở thể khẳng định là \"does she\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Cô ấy không ăn thịt, đúng không?"
+  },
+  {
+    "n": 19,
+    "check": "",
+    "hint": "Giữ nguyên \"there\" và đổi \"wasn't\" sang thể khẳng định.",
+    "explain": [
+      "Mệnh đề chính dùng cấu trúc \"There wasn't\" ở thể phủ định nên câu hỏi đuôi chuyển về thể khẳng định là \"was there\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Đã không có đủ thời gian, đúng không?"
+  },
+  {
+    "n": 20,
+    "check": "",
+    "hint": "Từ \"No\" ở đầu câu mang nghĩa phủ định và \"salt\" là danh từ không đếm được.",
+    "explain": [
+      "Mệnh đề chính có \"No\" mang nghĩa phủ định nên câu hỏi đuôi ở thể khẳng định; danh từ không đếm được \"salt\" được thay bằng \"it\", dùng với \"is\" thành \"is it\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Không được phép dùng muối, đúng không?"
+  },
+  {
+    "n": 21,
+    "check": "",
+    "hint": "Chú ý nghĩa phủ định của \"Neither of them\" và thì quá khứ đơn của động từ \"complained\".",
+    "explain": [
+      "\"Neither of them\" mang nghĩa phủ định và được thay bằng đại từ \"they\", kết hợp với động từ quá khứ đơn \"complained\" nên câu hỏi đuôi ở thể khẳng định là \"did they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Không ai trong số họ phàn nàn cả, đúng không?"
+  },
+  {
+    "n": 22,
+    "check": "",
+    "hint": "Nhớ câu hỏi đuôi cố định dành cho lời rủ rê bắt đầu bằng \"Let's\".",
+    "explain": [
+      "Theo quy tắc đặc biệt, câu đề nghị/rủ rê bắt đầu bằng \"Let's\" luôn có câu hỏi đuôi là \"shall we\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Chúng ta hãy hát karaoke đi, được không?"
+  },
+  {
+    "n": 23,
+    "check": "",
+    "hint": "Đây là câu mệnh lệnh yêu cầu lịch sự, nhớ các trợ động từ đặc trưng dùng cho câu mệnh lệnh.",
+    "explain": [
+      "Với câu mệnh lệnh khẳng định \"Turn on the light\", câu hỏi đuôi thường dùng \"will you\" (hoặc các biến thể lịch sự/thân mật như \"won't you\", \"would you\", \"can you\", \"could you\")."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bật đèn lên đi, được không?"
+  },
+  {
+    "n": 24,
+    "check": "",
+    "hint": "Từ \"nobody\" làm cho cả mệnh đề trước mang nghĩa phủ định, chú ý thì hiện tại hoàn thành.",
+    "explain": [
+      "Vì có \"nobody\" mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; mệnh đề chính dùng thì hiện tại hoàn thành \"has helped\" với chủ ngữ \"he\" nên dùng \"has he\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Anh ấy chưa giúp ai cả, đúng không?"
+  },
+  {
+    "n": 25,
+    "check": "",
+    "hint": "Chú ý trợ động từ phủ định \"won't\" và đại từ số nhiều thay thế cho \"The children\".",
+    "explain": [
+      "Mệnh đề chính ở thể phủ định thì tương lai đơn \"won't want\" và danh từ số nhiều \"The children\" được thay bằng \"they\", nên câu hỏi đuôi là \"will they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bọn trẻ sẽ không muốn đi ngủ sớm, đúng không?"
+  },
+  {
+    "n": 26,
+    "check": "",
+    "hint": "Xác định thì quá khứ đơn của động từ \"received\" và đại từ thay thế cho danh từ số ít chỉ vật \"The movie\".",
+    "explain": [
+      "Mệnh đề chính ở thể khẳng định thì quá khứ đơn với \"received\" và chủ ngữ \"The movie\" (thay bằng \"it\"), nên câu hỏi đuôi là \"didn't it\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Bộ phim đã nhận được nhiều giải Oscar, phải không?"
+  },
+  {
+    "n": 27,
+    "check": "",
+    "hint": "Lưu ý trạng từ tần suất mang nghĩa phủ định \"seldom\" trong câu.",
+    "explain": [
+      "\"Seldom\" (hiếm khi) mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; động từ \"wears\" ở hiện tại đơn với chủ ngữ \"Mary\" (thay bằng \"she\") nên dùng \"does she\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Mary hiếm khi mặc váy của cô ấy, đúng không?"
+  },
+  {
+    "n": 28,
+    "check": "",
+    "hint": "Chú ý động từ khuyết thiếu phủ định \"can't\" và chủ ngữ số nhiều \"Tom and Jerry\".",
+    "explain": [
+      "Mệnh đề chính dùng \"can't\" ở thể phủ định và chủ ngữ \"Tom and Jerry\" (thay bằng \"they\"), nên câu hỏi đuôi ở thể khẳng định là \"can they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Tom và Jerry không thể sống hòa bình, đúng không?"
+  },
+  {
+    "n": 29,
+    "check": "",
+    "hint": "Với cấu trúc \"used to\" diễn tả thói quen quá khứ, nhớ trợ động từ quá khứ đơn và đại từ chỉ tập thể gia đình.",
+    "explain": [
+      "Cấu trúc \"used to\" ở thể khẳng định dùng trợ động từ quá khứ đơn \"didn't\" ở câu hỏi đuôi; \"The John family\" chỉ các thành viên trong gia đình nên thay bằng \"they\", tạo thành \"didn't they\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Gia đình John từng sống ở Liverpool, phải không?"
+  },
+  {
+    "n": 30,
+    "check": "",
+    "hint": "Lấy câu hỏi đuôi theo mệnh đề chính \"Mr Bao said\" ở thì quá khứ đơn.",
+    "explain": [
+      "Mệnh đề chính \"Mr Bao said\" ở thể khẳng định thì quá khứ đơn (chủ ngữ \"Mr Bao\" thay bằng \"he\"), nên câu hỏi đuôi là \"didn't he\"."
+    ],
+    "alt": [
+      []
+    ],
+    "vi": "Ông Bảo nói rằng chúng ta nên sử dụng năng lượng mặt trời, phải không?"
+  }
+]

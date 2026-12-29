@@ -1,0 +1,242 @@
+{
+ "title": "BT 1. Hoàn thành các câu sau với cấu trúc \"used to\" và động từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Dùng **used to / didn't use to / did … use to** với động từ trong ngoặc (gõ cả chủ ngữ nếu có trong ngoặc).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "Do you know what (Jim/ do) [gap] before he retired?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Jim used to do"
+     ],
+     "explanation": "⚠️ Sách in 'did Jim use to do'. Sau 'Do you know what…' là câu hỏi gián tiếp nên giữ trật tự câu kể: what **Jim used to do**. Mệnh đề sau 'Do you know what' là câu hỏi gián tiếp nên dùng dạng khẳng định của cấu trúc 'used to + V' nói về thói quen trong quá khứ."
+    }
+   ],
+   "hint": "Chú ý đây là mệnh đề danh ngữ sau 'Do you know what...', cần giữ trật tự chủ ngữ trước động từ.",
+   "translation": "Dịch: Bạn có biết Jim từng làm nghề gì trước khi ông ấy nghỉ hưu không?"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "[gap] (Mary/ be) a successful businesswoman before she went bankrupt?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did Mary use to be"
+     ],
+     "explanation": "Đây là câu hỏi nghi vấn về một trạng thái trong quá khứ ('before she went bankrupt'), nên dùng cấu trúc 'Did + S + use to + V(nguyên thể)?'."
+    }
+   ],
+   "hint": "Chú ý dấu chấm hỏi ở cuối câu để chia câu nghi vấn với 'used to' ở thì quá khứ.",
+   "translation": "Dịch: Mary đã từng là một nữ doanh nhân thành đạt trước khi cô ấy phá sản phải không?"
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "My family (not travel) [gap] during summer vacation but now we really enjoy it.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't use to travel",
+      "did not use to travel",
+      "used not to travel"
+     ],
+     "explanation": "Dấu hiệu 'but now we really enjoy it' cho thấy sự trái ngược với quá khứ, kết hợp với 'not' nên dùng dạng phủ định 'didn't use to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Trong ngoặc có 'not' và vế sau có 'but now...', hãy chia câu phủ định của cấu trúc 'used to'.",
+   "translation": "Dịch: Gia đình tôi trước đây không thường đi du lịch vào kỳ nghỉ hè nhưng bây giờ chúng tôi thực sự thích nó."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "I wonder what (people/ do) [gap] to celebrate the Harvest Festival in the past?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "people used to do"
+     ],
+     "explanation": "⚠️ Sách in 'did people use to do'. Sau 'I wonder what…' là câu hỏi gián tiếp nên giữ trật tự câu kể: what **people used to do**. Sau 'I wonder what' là mệnh đề danh ngữ nói về thói quen trong quá khứ ('in the past'), cần dùng cấu trúc khẳng định 'S + used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Chú ý mệnh đề sau 'I wonder what...' là câu hỏi gián tiếp, không đảo trợ động từ lên trước chủ ngữ.",
+   "translation": "Dịch: Tôi tự hỏi người ta từng làm gì để tổ chức Lễ hội Thu hoạch trong quá khứ?"
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "As a kid, Josh (have) [gap] his grandfather pick him up from primary school.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to have"
+     ],
+     "explanation": "Dấu hiệu 'As a kid' chỉ một thói quen đã qua khi còn nhỏ, nên dùng cấu trúc khẳng định 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Cụm 'As a kid' chỉ thời gian trong quá khứ, hãy dùng cấu trúc khẳng định của 'used to'.",
+   "translation": "Dịch: Khi còn là một đứa trẻ, Josh thường được ông nội đón ở trường tiểu học."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "This boy band (be) [gap] popular before they disbanded.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to be"
+     ],
+     "explanation": "Dấu hiệu 'before they disbanded' cho thấy một trạng thái từng tồn tại trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Vế sau 'before they disbanded' là thì quá khứ, hãy chia dạng khẳng định của 'used to'.",
+   "translation": "Dịch: Nhóm nhạc nam này từng rất nổi tiếng trước khi họ tan rã."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "When my grandmother was young, she (set off) [gap] for a foreign country almost every summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to set off"
+     ],
+     "explanation": "Dấu hiệu 'When my grandmother was young' và 'almost every summer' chỉ thói quen lặp lại trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Mệnh đề 'When my grandmother was young' chỉ thói quen trong quá khứ, chú ý giữ nguyên cụm động từ sau 'used to'.",
+   "translation": "Dịch: Khi bà tôi còn trẻ, bà thường lên đường đi nước ngoài gần như mỗi mùa hè."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "My mother says that she (not cope) [gap] with much work stress 5 years ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't use to cope",
+      "did not use to cope",
+      "used not to cope"
+     ],
+     "explanation": "Dấu hiệu '5 years ago' cùng với 'not' trong ngoặc diễn tả việc không từng làm gì trong quá khứ, nên dùng 'didn't use to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Trong ngoặc có 'not' và cuối câu có '5 years ago', hãy dùng dạng phủ định của 'used to'.",
+   "translation": "Dịch: Mẹ tôi nói rằng bà từng không phải đối mặt với nhiều áp lực công việc 5 năm trước."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "In the past, people in my village (raise) [gap] poultry or cattle to earn a living.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to raise"
+     ],
+     "explanation": "Dấu hiệu 'In the past' chỉ thói quen trong quá khứ nay không còn hoặc đã thay đổi, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Cụm 'In the past' là dấu hiệu rõ ràng cho thói quen trong quá khứ, dùng cấu trúc khẳng định.",
+   "translation": "Dịch: Trong quá khứ, người dân ở làng tôi thường nuôi gia cầm hoặc gia súc để kiếm sống."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "I can't believe my father (be) [gap] considered a bad boy before he married my mother.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to be"
+     ],
+     "explanation": "Dấu hiệu 'before he married my mother' chỉ một nhận định về quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Chú ý vế 'before he married my mother' nói về quá khứ, dùng dạng khẳng định của 'used to'.",
+   "translation": "Dịch: Tôi không thể tin rằng bố tôi từng bị coi là một cậu bé hư trước khi cưới mẹ tôi."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Who (you/ confide) [gap] in when you were at your teenage?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "did you use to confide"
+     ],
+     "explanation": "Câu hỏi có dấu hiệu quá khứ 'when you were at your teenage' nên dùng cấu trúc nghi vấn 'did + S + use to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Đây là câu hỏi với 'Who' về quá khứ ('when you were at your teenage'), chú ý đảo trợ động từ.",
+   "translation": "Dịch: Bạn đã từng tâm sự với ai khi bạn còn ở tuổi thiếu niên?"
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "They (not use) [gap] fork and knife when they first moved to America.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't use to use",
+      "did not use to use",
+      "used not to use"
+     ],
+     "explanation": "Dấu hiệu 'when they first moved to America' và phủ định 'not' nên dùng 'didn't use to + V(nguyên thể)', động từ chính 'use' giữ nguyên sau 'to'."
+    }
+   ],
+   "hint": "Có 'not' và vế sau ở quá khứ ('when they first moved'), chú ý động từ chính trong ngoặc cũng là 'use'.",
+   "translation": "Dịch: Họ từng không sử dụng nĩa và dao khi mới chuyển đến Mỹ."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "Jim (not like) [gap] me much when we were at school but now he is my husband.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't use to like",
+      "did not use to like",
+      "used not to like"
+     ],
+     "explanation": "Dấu hiệu 'when we were at school but now...' cho thấy sự thay đổi từ quá khứ đến hiện tại, nên dùng phủ định 'didn't use to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Có 'not' và vế sau đối lập ở hiện tại ('but now...'), hãy chia phủ định với 'used to'.",
+   "translation": "Dịch: Jim từng không thích tôi nhiều khi chúng tôi còn đi học nhưng bây giờ anh ấy là chồng tôi."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "My father (work) [gap] very far from home before he found his current job.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to work"
+     ],
+     "explanation": "Dấu hiệu 'before he found his current job' nói về việc từng xảy ra trước đây nay đã thay đổi, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Vế 'before he found his current job' chỉ trạng thái trong quá khứ, dùng dạng khẳng định của 'used to'.",
+   "translation": "Dịch: Bố tôi từng làm việc rất xa nhà trước khi ông tìm được công việc hiện tại."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "Those men (suffer) [gap] a lot before they finally succeeded in their business.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "used to suffer"
+     ],
+     "explanation": "Dấu hiệu 'before they finally succeeded' chỉ trải nghiệm kéo dài trong quá khứ, nên dùng 'used to + V(nguyên thể)'."
+    }
+   ],
+   "hint": "Vế 'before they finally succeeded' ở quá khứ, hãy dùng cấu trúc khẳng định 'used to'.",
+   "translation": "Dịch: Những người đàn ông đó đã từng chịu đựng rất nhiều trước khi cuối cùng họ thành công trong công việc kinh doanh."
+  }
+ ]
+}

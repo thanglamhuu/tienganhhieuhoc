@@ -1,0 +1,22 @@
+{
+ "lesson": "Chuyên đề 8: Câu ước (Wishes)",
+ "description": "Câu ước ở hiện tại, quá khứ, tương lai với wish / if only",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Chia các động từ dưới đây"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Viết lại câu sao cho nghĩa không đổi"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 20: Mối liên quan giữa quá khứ đơn và hiện tại hoàn thành", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Jack has stopped writing letters to Jill.  A. Jack has no longer stopped writing letters to Jill.  B. Jack used to write letters to Jill.  C. Jack has never written letters to Jill.  D. Jack stopped writing letters to Jill when Jill came.  → đáp án: B
+2. Mary has been working in this company for five years.  A. Mary began to work in this company for five years.  B. Mary began working in this company for five years ago.  C. Mary began to work in this company five years ago.  D. Mary has begun to work in this company five years ago.  → đáp án: C
+3. I have never eaten this kind of food before.  A. I used to eat this kind of food before.  B. Before I came here I had ever eaten this kind of food.  C. This is the first time I have ever eaten this kind of food.  D. This is the most delicious food I have ever eaten.  → đáp án: C
+4. She last saw him years ago.  A. She hasn't seen him years ago.  B. She hasn't seen him for years ago.  C. She didn't see him for years.  D. It's years since she last saw him.  → đáp án: D
+5. It's ages since I last saw a Hollywood film.  A. It's ages because I last saw a Hollywood film.  B. I haven't seen any Hollywood film before.  C. I saw a last Hollywood film since ages ago.  D. I haven't seen a Hollywood film for a long time.  → đáp án: D
+6. He hasn't smoked a cigarette for a week.  A. It is for a week that he hasn't smoked a cigarette.  B. It is a week since he last smoked a cigarette.  C. It is a cigarette that he smoked a week ago.  D. It is a week ago that he smoked a cigarette.  → đáp án: B
+7. How long have you learnt English?  A. When did you learnt English?  B. When did you learn English?  C. How long is it since you learnt English?  D. B & C are correct.  → đáp án: D
+8. John began playing the piano 10 years ago.  A. John played the piano 10 years ago.  B. John has played the piano for 10 years.  C. John used to play the piano 10 years ago.  D. John doesn't play the piano anymore.  → đáp án: B
+9. She bought this book two weeks ago.  A. She has had this book for two weeks.  B. She has had this book since two weeks.  C. She had this book for two weeks.  D. She has this book for two weeks.  → đáp án: A
+10. We last went to the cinema two months ago.  A. We haven't gone to the cinema for two months.  B. We didn't go to the cinema for two months.  C. We didn't want to go to the cinema any more.  D. We stopped going to the cinema.  → đáp án: A
+11. It's the coldest winter they've ever had.  A. They've ever had such a cold winter.  B. They've ever had such cold winter.  C. They've never had such a cold winter.  D. They have had such a cold winter for the first time.  → đáp án: C
+12. It's over ten years since we got married.  A. We got married for over ten years.  B. We have been married for over ten years.  C. We were married for over ten years.  D. We have been married since over ten years.  → đáp án: B
+13. She began to play the piano three years ago.  A. She has played the piano since three years.  B. She has played the piano for three years.  C. She doesn't play the piano now.  D. She stops playing the piano now.  → đáp án: B
+14. It's two years since he last went home.  A. He hasn't gone home for two years.  B. The last time he went home was two years ago.  C. He didn't go home two years ago.  D. Both A & B are correct.  → đáp án: D
+15. We started to write to each other three years ago.  A. We used to write to each other for three years.  B. We used to write to each other in three years.  C. We have written to each other for three years.  D. We have written to each other since three years.  → đáp án: C
+16. The last time I saw Jim was in 2004.  A. I have seen Jim since 2004.  B. I haven't seen Jim since 2004.  C. I have seen Jim for 2004.  D. Jim has been seen since 2004.  → đáp án: B
+17. They have lived here for 6 years now.  A. They moved here for 6 years.  B. They moved here 6 years ago.  C. They are living here for 6 years now.  D. They were living here since 6 years ago.  → đáp án: B
+18. Ken began working for that company 2 years ago.  A. Ken has been working for that company for two years.  B. Ken has been working for that company since two years.  C. Ken worked for that company for two years.  D. Ken was working for that company for two years.  → đáp án: A
+19. I have never seen such an interesting film before.  A. This is the first time I have seen such an interesting film.  B. This film is the best I have ever seen.  C. This is the first time I saw such an interesting film.  D. This is the best film that I saw.  → đáp án: A
+20. She hasn't drunk Coca-Cola before.  A. It's the first time she has drunk Coca-Cola.  B. It's time for her to drink Coca-Cola.  C. It's the first time since she drank Coca-Cola.  D. It is time she drank Coca-Cola.  → đáp án: A

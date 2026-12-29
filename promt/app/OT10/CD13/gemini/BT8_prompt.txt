@@ -1,0 +1,24 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 13: Câu điều kiện (Conditional Sentences)", bài tập "BT 8. Viết lại các câu điều kiện sau ở dạng đảo ngữ". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn (1-2 câu) về cấu trúc dùng để viết lại;
+4) viết "alt": mảng các câu viết lại KHÁC cũng đúng, cùng nghĩa và PHẢI bắt đầu bằng đúng phần đầu đã cho (viết đầy đủ cả câu), không có thì [];
+5) viết "vi": bản dịch tiếng Việt của câu viết lại.
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":"...","alt":["..."],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. If you need some more money, take an extra 200.  ⇒ Should …  → đáp án: Should you need some more money, take an extra 200.
+2. If I were your father, I would insist you practice harder.  ⇒ Were …  → đáp án: Were I your father, I would insist you practice harder.
+3. If my girlfriend calls, please let me know right away.  ⇒ Should …  → đáp án: Should my girlfriend call, please let me know right away.
+4. If I had thought of the right words, I would have told them what I was thinking!  ⇒ Had …  → đáp án: Had I thought of the right words, I would have told them what I was thinking!
+5. If I were a rich kid, I would not have to worry about anything.  ⇒ Were …  → đáp án: Were I a rich kid, I would not have to worry about anything. / Were I a rich kid, I wouldn't have to worry about anything.
+6. If they run out of tickets, we will have to go to another theater.  ⇒ Should …  → đáp án: Should they run out of tickets, we will have to go to another theater.
+7. If you change your mind, let us know.  ⇒ Should …  → đáp án: Should you change your mind, let us know.
+8. If you had known my mom, you would have thought she was crazy too.  ⇒ Had …  → đáp án: Had you known my mom, you would have thought she was crazy too.
+9. If you had heard her singing, you would have laughed too.  ⇒ Had …  → đáp án: Had you heard her singing, you would have laughed too.
+10. If I were a celebrity, I could buy any bag I want.  ⇒ Were …  → đáp án: Were I a celebrity, I could buy any bag I want.
+11. If you were to change your mind, I would be most grateful.  ⇒ Were …  → đáp án: Were you to change your mind, I would be most grateful.
+12. If she decides to come, please telephone.  ⇒ Should …  → đáp án: Should she decide to come, please telephone.
+13. If he had understood the problem, he wouldn't have committed those mistakes.  ⇒ Had …  → đáp án: Had he understood the problem, he wouldn't have committed those mistakes.
+14. If I had known about those problems, I would never have moved here.  ⇒ Had …  → đáp án: Had I known about those problems, I would never have moved here.
+15. If he had not resigned, we would have been obliged to give him the sack.  ⇒ Had …  → đáp án: Had he not resigned, we would have been obliged to give him the sack.

@@ -1,0 +1,190 @@
+[
+  {
+    "n": 1,
+    "check": "Câu gốc dùng quá khứ đơn ('went') nhưng chuẩn ngữ pháp của cấu trúc 'This is the first time' phải là hiện tại hoàn thành ('has gone'). Hai đáp án đưa ra đều đúng.",
+    "hint": "Chú ý chuyển cấu trúc diễn tả lần đầu tiên làm gì sang hiện tại hoàn thành phủ định kèm trạng từ chỉ thời gian trước đây.",
+    "explain": "Cấu trúc 'This is the first time + S + V(HTHT/QKĐ)' tương đương với 'S + have/has + not + V3/ed + before'.",
+    "alt": [
+      "He hasn't been abroad before."
+    ],
+    "vi": "Trước đây anh ấy chưa từng ra nước ngoài."
+  },
+  {
+    "n": 2,
+    "check": "Câu gốc dùng 'had' (QKĐ) nhưng chuẩn ngữ pháp với 'This is the first time' thường là 'have had' (HTHT). Có nhiều cách diễn đạt tương đương đều hợp lý.",
+    "hint": "Áp dụng công thức chuyển từ câu khẳng định lần đầu tiên sang câu phủ định ở thì hiện tại hoàn thành.",
+    "explain": "Dùng cấu trúc 'This is the first time + S + V' viết lại thành 'S + haven't/hasn't + V3/ed + before' để giữ nguyên nghĩa.",
+    "alt": [
+      "I haven't had a delicious meal like this before."
+    ],
+    "vi": "Trước đây tôi chưa từng ăn một bữa ăn nào ngon như thế này."
+  },
+  {
+    "n": 3,
+    "check": "Đáp án thứ hai ('This is the first time she has played this game.') lược bỏ mất trạng từ 'well' nên bị thay đổi nghĩa so với câu gốc.",
+    "hint": "Nhận diện câu phủ định ở hiện tại hoàn thành có 'before' để chuyển về cấu trúc diễn tả lần đầu tiên và giữ nguyên các thành phần bổ nghĩa.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + before' chuyển thành 'This is the first time + S + have/has + V3/ed'.",
+    "alt": [],
+    "vi": "Đây là lần đầu tiên cô ấy chơi trò chơi này giỏi như vậy."
+  },
+  {
+    "n": 4,
+    "check": "",
+    "hint": "Xác định động từ chính sau 'started' và đổi mốc thời gian có 'ago' sang khoảng thời gian phù hợp với thì hiện tại hoàn thành.",
+    "explain": "Cấu trúc 'S + started/began + V-ing/to V + khoảng thời gian + ago' tương đương với 'S + have/has + V3/ed (hoặc been V-ing) + for + khoảng thời gian'.",
+    "alt": [
+      "She has been driving for 1 month.",
+      "She has driven for one month."
+    ],
+    "vi": "Cô ấy đã lái xe được một tháng rồi."
+  },
+  {
+    "n": 5,
+    "check": "",
+    "hint": "Đưa động từ chính về thì hiện tại hoàn thành và thay liên từ chỉ thời điểm bắt đầu bằng giới từ phù hợp.",
+    "explain": "Cấu trúc 'S + began/started + V-ing + when + mệnh đề QKĐ' chuyển thành 'S + have/has + V3/ed (hoặc been V-ing) + since + mệnh đề QKĐ'.",
+    "alt": [
+      "We have been eating since it started to rain."
+    ],
+    "vi": "Chúng tôi đã ăn kể từ khi trời bắt đầu mưa."
+  },
+  {
+    "n": 6,
+    "check": "",
+    "hint": "Đổi từ thì hiện tại hoàn thành về quá khứ đơn với 'started' và thay giới từ chỉ khoảng thời gian bằng trạng từ quá khứ tương ứng.",
+    "explain": "Cấu trúc 'S + have/has + V3/ed + for + khoảng thời gian' viết lại thành 'S + started + V-ing/to V + khoảng thời gian + ago'.",
+    "alt": [
+      "She started to teach the children in this remote village five months ago."
+    ],
+    "vi": "Cô ấy đã bắt đầu dạy trẻ em ở ngôi làng hẻo lánh này cách đây năm tháng."
+  },
+  {
+    "n": 7,
+    "check": "",
+    "hint": "Chuyển động từ chính sau 'began' và thay 'since' bằng liên từ chỉ mốc thời gian trong quá khứ.",
+    "explain": "Cấu trúc 'S + have/has + V3/ed + since + mệnh đề QKĐ' tương đương với 'S + began + V-ing/to V + when + mệnh đề QKĐ'.",
+    "alt": [
+      "I began to live in Ho Chi Minh City when I was 8."
+    ],
+    "vi": "Tôi bắt đầu sống ở Thành phố Hồ Chí Minh từ khi tôi 8 tuổi."
+  },
+  {
+    "n": 8,
+    "check": "",
+    "hint": "Nhận diện cấu trúc lần cuối cùng làm gì ở quá khứ đơn để chuyển về dạng phủ định ở hiện tại hoàn thành kèm liên từ chỉ mốc thời gian.",
+    "explain": "Cấu trúc 'S + last + V2/ed + when + mệnh đề QKĐ' chuyển thành 'S + haven't/hasn't + V3/ed + since + mệnh đề QKĐ'.",
+    "alt": [],
+    "vi": "Tôi đã không cắt tóc kể từ khi tôi rời xa cô ấy."
+  },
+  {
+    "n": 9,
+    "check": "",
+    "hint": "Chuyển câu khẳng định có 'last' sang câu phủ định ở thì hiện tại hoàn thành và đổi 'ago' sang giới từ chỉ khoảng thời gian.",
+    "explain": "Cấu trúc 'S + last + V2/ed + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+    "alt": [],
+    "vi": "Họ đã không nói chuyện với nhau được hai tháng rồi."
+  },
+  {
+    "n": 10,
+    "check": "",
+    "hint": "Bỏ phủ định, đưa động từ về quá khứ đơn đi kèm 'last' và đổi cụm 'for...' sang cụm có 'ago'.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' viết lại thành 'S + last + V2/ed + khoảng thời gian + ago'.",
+    "alt": [],
+    "vi": "Lần cuối cùng cô ấy đi bơi là cách đây năm năm."
+  },
+  {
+    "n": 11,
+    "check": "",
+    "hint": "Đưa động từ chính về quá khứ đơn sau 'last' và thay thế giới từ 'for' bằng trạng từ quá khứ ở cuối câu.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' chuyển thành 'S + last + V2/ed + khoảng thời gian + ago'.",
+    "alt": [
+      "I last met Linda two weeks ago."
+    ],
+    "vi": "Lần cuối cùng tôi gặp Linda là cách đây hai tuần."
+  },
+  {
+    "n": 12,
+    "check": "",
+    "hint": "Đổi cấu trúc danh từ 'The last time...' về câu phủ định ở thì hiện tại hoàn thành với giới từ chỉ khoảng thời gian.",
+    "explain": "Cấu trúc 'The last time + S + V2/ed + was + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+    "alt": [
+      "She hasn't kissed me for five months."
+    ],
+    "vi": "Cô ấy đã không hôn tôi được năm tháng rồi."
+  },
+  {
+    "n": 13,
+    "check": "",
+    "hint": "Dùng thì hiện tại hoàn thành phủ định và chú ý giữ lại giới từ phù hợp cho năm.",
+    "explain": "Cấu trúc 'The last time + S + V2/ed + was + in + năm' chuyển thành 'S + haven't/hasn't + V3/ed + since + năm'.",
+    "alt": [],
+    "vi": "Cô ấy đã không gặp chị gái mình kể từ năm 1999."
+  },
+  {
+    "n": 14,
+    "check": "Cả hai đáp án đều đúng, nhưng dùng 'was in April' sẽ chuẩn ngữ pháp hơn khi đi với tháng.",
+    "hint": "Chuyển câu hiện tại hoàn thành phủ định sang cấu trúc 'The last time' với động từ chia ở quá khứ đơn và chú ý giới từ đi kèm tháng.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + since + mốc thời gian' viết lại thành 'The last time + S + V2/ed + was + in/on/at + mốc thời gian'.",
+    "alt": [
+      "The last time he wrote to me was April."
+    ],
+    "vi": "Lần cuối cùng anh ấy viết thư cho tôi là vào tháng Tư."
+  },
+  {
+    "n": 15,
+    "check": "",
+    "hint": "Đưa động từ chính về thì quá khứ đơn trong mệnh đề sau 'The last time', nối với động từ 'to be' ở quá khứ và đổi 'for...' sang '...ago'.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' chuyển thành 'The last time + S + V2/ed + was + khoảng thời gian + ago'.",
+    "alt": [
+      "The last time I saw him was eight days ago."
+    ],
+    "vi": "Lần cuối cùng tôi nhìn thấy anh ấy là cách đây tám ngày."
+  },
+  {
+    "n": 16,
+    "check": "",
+    "hint": "Rút gọn cấu trúc chỉ khoảng thời gian kể từ lần cuối gặp về câu phủ định ở thì hiện tại hoàn thành.",
+    "explain": "Cấu trúc 'It is + khoảng thời gian + since + S + (last) + V2/ed' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+    "alt": [],
+    "vi": "Chúng tôi đã không gặp nhau một thời gian dài rồi."
+  },
+  {
+    "n": 17,
+    "check": "",
+    "hint": "Chuyển động từ chính về hiện tại hoàn thành phủ định và dùng giới từ 'for' trước khoảng thời gian.",
+    "explain": "Cấu trúc 'It is + khoảng thời gian + since + S + last + V2/ed' viết lại thành 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'.",
+    "alt": [
+      "I haven't visited my grandparents for five years."
+    ],
+    "vi": "Tôi đã không về thăm ông bà được năm năm rồi."
+  },
+  {
+    "n": 18,
+    "check": "Đáp án dùng 'was on Monday' chuẩn ngữ pháp hơn khi đi kèm thứ trong tuần, tuy nhiên 'was Monday' vẫn có thể chấp nhận được trong văn nói.",
+    "hint": "Áp dụng công thức 'The last time' kết hợp động từ quá khứ đơn và nhớ giới từ đúng đi kèm thứ trong tuần.",
+    "explain": "Cấu trúc 'S + haven't/hasn't + V3/ed + since + thứ trong tuần' chuyển thành 'The last time + S + V2/ed + was + on + thứ trong tuần'.",
+    "alt": [
+      "The last time I took a bath was Monday."
+    ],
+    "vi": "Lần cuối cùng tôi tắm là vào thứ Hai."
+  },
+  {
+    "n": 19,
+    "check": "",
+    "hint": "Đổi câu hỏi thời điểm trong quá khứ đơn sang câu hỏi khoảng thời gian ở thì hiện tại hoàn thành.",
+    "explain": "Câu hỏi 'When + did + S + V(nguyên thể)?' tương đương với 'How long + have/has + S + V3/ed?'.",
+    "alt": [],
+    "vi": "Bạn đã có nó bao lâu rồi?"
+  },
+  {
+    "n": 20,
+    "check": "Có thể giữ nguyên động từ 'have' ('When did you have that bag?'), tuy nhiên trong tiếng Anh thực tế với đồ vật thường dùng 'buy' hoặc 'get' tự nhiên hơn.",
+    "hint": "Chuyển câu hỏi khoảng thời gian ở hiện tại hoàn thành sang câu hỏi thời điểm ở thì quá khứ đơn.",
+    "explain": "Câu hỏi 'How long + have/has + S + V3/ed?' viết lại thành 'When + did + S + V(nguyên thể)?' để hỏi về mốc thời gian bắt đầu hành động.",
+    "alt": [
+      "When did you get that bag?",
+      "When did you have that bag?"
+    ],
+    "vi": "Bạn đã mua chiếc túi đó từ khi nào?"
+  }
+]

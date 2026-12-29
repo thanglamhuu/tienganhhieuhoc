@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 23: Liên từ (Conjunctions)",
+ "description": "so/such…that, too/enough, both…and, not only…but also, either…or, neither…nor và các liên từ thường gặp",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 1. Viết lại các câu sau với từ gợi ý"
+  },
+  {
+   "file": "BT2_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 2. Viết lại câu với từ gợi ý"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn câu có nghĩa gần nhất với câu ban đầu"
+  }
+ ]
+}

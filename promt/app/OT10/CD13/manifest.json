@@ -1,0 +1,47 @@
+{
+ "lesson": "Chuyên đề 13: Câu điều kiện (Conditional Sentences)",
+ "description": "Câu điều kiện loại 0, 1, 2, 3, hỗn hợp; Unless; viết lại câu và đảo ngữ câu điều kiện",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Chia động từ trong câu điều kiện loại 0"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Chia động từ trong câu điều kiện loại 1"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Chia động từ trong câu điều kiện loại 2"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Chia động từ trong câu điều kiện loại 3"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Chia động từ trong câu điều kiện hỗn hợp"
+  },
+  {
+   "file": "BT6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 6. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT7_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 7. Viết lại các câu sau sử dụng câu điều kiện"
+  },
+  {
+   "file": "BT8_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 8. Viết lại các câu điều kiện sau ở dạng đảo ngữ"
+  }
+ ]
+}

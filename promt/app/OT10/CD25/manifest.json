@@ -1,0 +1,17 @@
+{
+ "lesson": "Chuyên đề 25: Tìm lỗi sai (Identify Mistakes)",
+ "description": "Nhận diện lỗi sai thường gặp: thì, hòa hợp chủ – vị, dạng động từ, đại từ quan hệ, câu hỏi đuôi, so sánh, từ loại, giới từ",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Tìm lỗi sai (câu 1–25)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Tìm lỗi sai (câu 26–49)"
+  }
+ ]
+}

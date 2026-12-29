@@ -1,0 +1,21 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 29: Câu đồng nghĩa (Sentence Transformation)", bài tập "BT 2. Chọn câu có nghĩa gần nhất với câu đã cho (câu 26–50)". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+13. Câu gốc: It took him two hours to do his homework.  A. He did his homework two hours ago.  B. He finished his homework two hours ago.  C. He did his homework two hours later.  D. He spent two hours doing his homework.  → đáp án: D
+14. Câu gốc: The exam lasted three hours.  A. We finished the exam at three o'clock.  B. It was a three-hours exam.  C. It was a three-hour exam.  D. It takes us three hours to take the exam.  → đáp án: C
+15. Câu gốc: If it hadn't been so late, I would have called you.  A. It was not late when I called you.  B. It was late, so I did not call you.  C. It was late, but I called you.  D. It was not late but I did not call you.  → đáp án: B
+16. Câu gốc: No one but the seven-year-old boy saw the accident.  A. Only the seven-year-old boy saw the accident.  B. No one at all saw the seven-year-old boy's accident.  C. The seven-year-old boy saw no one in the accident.  D. No one in the accident saw the seven-year-old boy.  → đáp án: A
+17. Câu gốc: They are watering the flowers.  A. The flowers are being watered by them.  B. They need some water and flowers.  C. There is some water on the flowers.  D. They are putting the flowers in water.  → đáp án: A
+18. Câu gốc: Unlike her friends, Jane prefers an independent life.  A. Jane doesn't like her friends because she prefers an independent life.  B. Her friends live an independent life and Jane doesn't like it.  C. Jane doesn't like her friends to live a dependent life.  D. Jane prefers an independent life but her friends do not.  → đáp án: D
+19. Câu gốc: My sister speaks little German.  A. My sister can speak German rather well.  B. My sister doesn't speak much German.  C. My sister speaks German softly.  D. My sister speaks German badly.  → đáp án: B
+20. Câu gốc: Her father fell ill because he had worked so hard.  A. Her father was too ill to work hard.  B. Her father was ill and he could not work hard.  C. Her father didn't work hard because he fell ill.  D. Her father fell ill because of working so hard.  → đáp án: D
+21. Câu gốc: After he gets up, he enjoys having a bath.  A. He likes having a bath after he gets up.  B. He likes having a bath before he gets up.  C. He likes having a bath while he gets up.  D. He likes having a bath during he gets up.  → đáp án: A
+22. Câu gốc: He couldn't afford the flat.  A. He didn't have enough money for the flat.  B. He had never afforded for the flat.  C. He couldn't stay in the flat.  D. He wouldn't buy the flat.  → đáp án: A
+23. Câu gốc: This flat is too small for my family.  A. This flat is not enough big for my family.  B. This flat is not big enough for my family.  C. This flat is not very big for my family.  D. This flat is not rather big for my family.  → đáp án: B
+24. Câu gốc: They didn't meet again until the war was over.  A. Because the war was over, they couldn't meet again.  B. They met again when the war happened.  C. They met again after the war had stopped.  D. They couldn't meet again although the war finished.  → đáp án: C
+25. Câu gốc: I'm looking for a job as a secretary.  A. I'm looking for someone who works as a secretary.  B. I'm trying to find a job as a secretary.  C. A secretary is looking for a job as my job.  D. I was offered a job as a secretary.  → đáp án: B

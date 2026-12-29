@@ -1,0 +1,806 @@
+{
+ "title": "BT 2. Điền các mạo từ a, an, the hoặc Ø vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **a, an, the**. Nếu **không cần mạo từ**, gõ **x** (hoặc Ø).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "My sister often goes to [gap] church by [gap] bus.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Go to church' là cụm chỉ việc đi nhà thờ làm lễ (đúng mục đích chính) nên không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước danh từ chỉ phương tiện giao thông sau giới từ 'by' (by bus) không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ việc đi lễ đúng mục đích chính và cấu trúc nói về phương tiện giao thông với giới từ 'by'.",
+   "translation": "Dịch: Chị gái tôi thường đi nhà thờ bằng xe buýt."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "Mel's mother is in [gap] hospital, so we went to visit her last night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-",
+      "the"
+     ],
+     "explanation": "📝 'In hospital' (đang nằm viện, Anh-Anh) không cần mạo từ; Anh-Mỹ hay dùng 'in the hospital'. 'In hospital' (không mạo từ) dùng trong tiếng Anh-Anh để chỉ việc nằm viện điều trị (mục đích chính); trong tiếng Anh-Mỹ có thể dùng 'in the hospital'."
+    }
+   ],
+   "hint": "Xác định xem mẹ của Mel đang ở bệnh viện để điều trị (mục đích chính) hay chỉ ghé thăm.",
+   "translation": "Dịch: Mẹ của Mel đang nằm viện, vì vậy tối qua chúng tôi đã đến thăm bà."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "Rita is studying [gap] English and [gap] Maths this semester.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên môn học (English) không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên môn học (Maths) không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Xem xét loại danh từ chỉ môn học có cần mạo từ đi kèm hay không.",
+   "translation": "Dịch: Học kỳ này Rita đang học môn Tiếng Anh và Toán."
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "Do you know [gap] man who is waiting for the bus over there?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Man' đã được xác định cụ thể bởi mệnh đề quan hệ 'who is waiting for the bus over there' nên dùng 'the'."
+    }
+   ],
+   "hint": "Để ý mệnh đề quan hệ phía sau giúp xác định rõ người đàn ông đang được nhắc đến.",
+   "translation": "Dịch: Bạn có biết người đàn ông đang đợi xe buýt ở đằng kia không?"
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "Please give me [gap] cup of [gap] coffee with [gap] cream and [gap] sugar.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "'Cup' là danh từ đếm được số ít được nhắc lần đầu và bắt đầu bằng phụ âm /k/ nên dùng 'a' (a cup of...)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Coffee' là danh từ không đếm được, ở đây nói chung chung nên không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Cream' là danh từ không đếm được, nói chung chung nên không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_3",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Sugar' là danh từ không đếm được, nói chung chung nên không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Chỗ trống đầu đứng trước danh từ đếm được số ít chỉ đơn vị đo lường; ba chỗ trống sau là các danh từ không đếm được nói chung chung.",
+   "translation": "Dịch: Làm ơn cho tôi một tách cà phê với kem và đường."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "[gap] big books which are on [gap] table are for my history class.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Big books' đã được xác định bởi mệnh đề quan hệ 'which are on the table' nên dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Table' là chiếc bàn cụ thể mà cả người nói và người nghe đều hiểu nên dùng 'the'."
+    }
+   ],
+   "hint": "Cả hai danh từ đều là những vật cụ thể đã được xác định rõ trong ngữ cảnh câu.",
+   "translation": "Dịch: Những cuốn sách lớn ở trên bàn là dành cho lớp học lịch sử của tôi."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "My [gap] car is four years old, and it still runs well.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước 'car' đã có tính từ sở hữu 'My' nên không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Khi đã có tính từ sở hữu đứng trước danh từ, ta có dùng thêm mạo từ nữa không?",
+   "translation": "Dịch: Chiếc xe ô tô của tôi đã dùng được bốn năm rồi và nó vẫn chạy tốt."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "There are only [gap] few seats for tonight's musical.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Cụm từ cố định 'a few' + danh từ đếm được số nhiều mang nghĩa 'một vài' (còn lại một ít vé/chỗ ngồi)."
+    }
+   ],
+   "hint": "Nhớ lại cụm từ định lượng đi với danh từ đếm được số nhiều mang nghĩa 'một vài, còn đủ một ít'.",
+   "translation": "Dịch: Chỉ còn lại một vài chỗ ngồi cho buổi nhạc kịch tối nay."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "[gap] chair that you are sitting in is broken.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Chair' đã được xác định cụ thể bởi mệnh đề quan hệ 'that you are sitting in' nên dùng 'the'."
+    }
+   ],
+   "hint": "Danh từ đứng đầu câu đã được xác định rõ nhờ mệnh đề quan hệ theo sau.",
+   "translation": "Dịch: Chiếc ghế mà bạn đang ngồi bị hỏng rồi."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "The Civil War was fought in [gap] United States between 1861 and 1865.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Trước tên quốc gia ở dạng số nhiều/liên bang như 'United States' luôn dùng 'the'."
+    }
+   ],
+   "hint": "Chú ý quy tắc dùng mạo từ trước tên quốc gia có chứa từ 'States' (chỉ số nhiều/liên bang).",
+   "translation": "Dịch: Nội chiến đã nổ ra ở Hoa Kỳ từ năm 1861 đến năm 1865."
+  },
+  {
+   "id": "bt2_11",
+   "sentence": "We went by [gap] train to the west of England.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Cấu trúc 'by + phương tiện giao thông' (by train) không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Xem lại cấu trúc chỉ phương tiện đi lại đi kèm với giới từ 'by'.",
+   "translation": "Dịch: Chúng tôi đã đi tàu hỏa đến miền Tây nước Anh."
+  },
+  {
+   "id": "bt2_12",
+   "sentence": "[gap] people who live in [gap] Scotland are called the Scots.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'People' đã được xác định bởi mệnh đề quan hệ 'who live in Scotland' nên dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên quốc gia số ít thông thường như 'Scotland' không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Chỗ trống đầu là danh từ đã được xác định bởi mệnh đề quan hệ; chỗ trống sau là tên một quốc gia số ít.",
+   "translation": "Dịch: Những người sống ở Scotland được gọi là người Scotland."
+  },
+  {
+   "id": "bt2_13",
+   "sentence": "This house is very nice. Has it got [gap] garden?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "'Garden' là danh từ đếm được số ít, chưa xác định và bắt đầu bằng phụ âm /ɡ/ nên dùng 'a'."
+    }
+   ],
+   "hint": "Danh từ đếm được số ít được nhắc đến lần đầu, hãy chú ý âm đầu tiên của từ đó.",
+   "translation": "Dịch: Ngôi nhà này rất đẹp. Nó có khu vườn nào không?"
+  },
+  {
+   "id": "bt2_14",
+   "sentence": "There isn't [gap] airport near where I live. [gap] nearest airport is 70 miles away.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "'Airport' là danh từ đếm được số ít chưa xác định và bắt đầu bằng âm nguyên âm /eə/ nên dùng 'an'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Trước tính từ so sánh nhất 'nearest' luôn dùng mạo từ 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu nhắc đến một danh từ bắt đầu bằng âm nguyên âm lần đầu; chỗ trống sau đứng trước dạng so sánh nhất.",
+   "translation": "Dịch: Không có sân bay nào gần nơi tôi sống. Sân bay gần nhất cách đây 70 dặm."
+  },
+  {
+   "id": "bt2_15",
+   "sentence": "[gap] deaf are unable to hear anything.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'the + tính từ' dùng để chỉ một nhóm người có chung đặc điểm: 'the deaf' (những người khiếm thính)."
+    }
+   ],
+   "hint": "Nhớ lại cấu trúc dùng mạo từ + tính từ để chỉ một nhóm người trong xã hội.",
+   "translation": "Dịch: Những người khiếm thính không thể nghe thấy bất cứ thứ gì."
+  },
+  {
+   "id": "bt2_16",
+   "sentence": "[gap] tea is produced in Thai Nguyen.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Tea' là danh từ không đếm được đang được nói đến một cách chung chung nên không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Đây là danh từ không đếm được chỉ một loại đồ uống/nông sản nói chung chung.",
+   "translation": "Dịch: Chè được sản xuất ở Thái Nguyên."
+  },
+  {
+   "id": "bt2_17",
+   "sentence": "I wish today were on [gap] Sunday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-",
+      "a"
+     ],
+     "explanation": "📝 Sách cho Ø. Trước thứ trong tuần không dùng mạo từ (on Sunday); *a Sunday* = một ngày Chủ nhật nào đó. Trước thứ trong tuần 'Sunday' thường không dùng mạo từ (Ø); đôi khi có thể dùng 'a' để mang nghĩa 'một ngày Chủ nhật'."
+    }
+   ],
+   "hint": "Chú ý quy tắc dùng mạo từ trước tên các thứ trong tuần.",
+   "translation": "Dịch: Tôi ước gì hôm nay là Chủ nhật."
+  },
+  {
+   "id": "bt2_18",
+   "sentence": "I often have [gap] breakfast at 6:00 am and [gap] lunch at 11:00 am.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên bữa ăn 'breakfast' (khi không có tính từ mô tả đứng trước và không xác định cụ thể) không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên bữa ăn 'lunch' không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Nhớ lại quy tắc dùng mạo từ trước tên các bữa ăn trong ngày khi nói chung chung.",
+   "translation": "Dịch: Tôi thường ăn sáng lúc 6:00 sáng và ăn trưa lúc 11:00 trưa."
+  },
+  {
+   "id": "bt2_19",
+   "sentence": "[gap] Smiths are going to Halong Bay next summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'the + họ (dạng số nhiều)' dùng để chỉ cả gia đình đó: 'The Smiths' (gia đình nhà Smith)."
+    }
+   ],
+   "hint": "Để ý họ của một gia đình ở dạng số nhiều đứng đầu câu.",
+   "translation": "Dịch: Gia đình nhà Smith sẽ đi Vịnh Hạ Long vào mùa hè tới."
+  },
+  {
+   "id": "bt2_20",
+   "sentence": "If I won the lottery, first I would buy [gap] piece of land in the country.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "'Piece' là danh từ đếm được số ít chưa xác định và bắt đầu bằng phụ âm /p/ nên dùng 'a' (a piece of land)."
+    }
+   ],
+   "hint": "Cụm từ chỉ số lượng/đơn vị 'piece of...' đứng trước danh từ không đếm được.",
+   "translation": "Dịch: Nếu tôi trúng xổ số, trước tiên tôi sẽ mua một mảnh đất ở vùng quê."
+  },
+  {
+   "id": "bt2_21",
+   "sentence": "This morning I bought a newspaper and [gap] magazine. [gap] newspaper is in my bag but I don't know where I put [gap] magazine.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "'Magazine' là danh từ đếm được số ít được nhắc lần đầu và bắt đầu bằng phụ âm /m/ nên dùng 'a'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Newspaper' đã được nhắc đến ở câu trước nên dùng 'the'."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Magazine' đã được nhắc đến ở câu trước nên dùng 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu nhắc đến một vật lần đầu tiên; hai chỗ trống sau nhắc lại những vật đã được đề cập ở câu trước.",
+   "translation": "Dịch: Sáng nay tôi đã mua một tờ báo và một cuốn tạp chí. Tờ báo ở trong túi tôi nhưng tôi không biết mình đã để cuốn tạp chí ở đâu."
+  },
+  {
+   "id": "bt2_22",
+   "sentence": "Maria comes from [gap] United States. She is [gap] American girl.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'the – a'. American bắt đầu bằng nguyên âm → **an** American girl. Trước tên quốc gia ở dạng số nhiều/liên bang 'United States' luôn dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "'American girl' là danh từ đếm được số ít chỉ quốc tịch/người nói chung và 'American' bắt đầu bằng âm nguyên âm /ə/ nên dùng 'an'."
+    }
+   ],
+   "hint": "Chỗ trống đầu là tên quốc gia có từ 'States'; chỗ trống sau là danh từ đếm được số ít bắt đầu bằng âm nguyên âm.",
+   "translation": "Dịch: Maria đến từ Hoa Kỳ. Cô ấy là một cô gái người Mỹ."
+  },
+  {
+   "id": "bt2_23",
+   "sentence": "The boy said: \"[gap] Moon is bigger than [gap] Earth.\"",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Moon' (Mặt trăng) là vật thể duy nhất nên dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Earth' (Trái đất) là vật thể duy nhất nên dùng 'the'."
+    }
+   ],
+   "hint": "Cả hai danh từ đều là những thiên thể duy nhất trong hệ mặt trời của chúng ta.",
+   "translation": "Dịch: Cậu bé nói: \"Mặt trăng lớn hơn Trái đất.\""
+  },
+  {
+   "id": "bt2_24",
+   "sentence": "On our trip to [gap] Spain, we crossed [gap] Atlantic Ocean.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên quốc gia số ít thông thường như 'Spain' không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Trước tên đại dương như 'Atlantic Ocean' luôn dùng 'the'."
+    }
+   ],
+   "hint": "Phân biệt quy tắc dùng mạo từ trước tên một quốc gia số ít và tên một đại dương.",
+   "translation": "Dịch: Trong chuyến đi tới Tây Ban Nha, chúng tôi đã băng qua Đại Tây Dương."
+  },
+  {
+   "id": "bt2_25",
+   "sentence": "Rita plays [gap] violin and her sister plays [gap] guitar.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'play the + tên nhạc cụ' (play the violin) nên dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'play the + tên nhạc cụ' (play the guitar) nên dùng 'the'."
+    }
+   ],
+   "hint": "Nhớ lại quy tắc dùng mạo từ khi nói về việc chơi một loại nhạc cụ.",
+   "translation": "Dịch: Rita chơi đàn vĩ cầm và chị gái cô ấy chơi đàn ghi-ta."
+  },
+  {
+   "id": "bt2_26",
+   "sentence": "[gap] farmers who are working hard on their land almost get nothing for their lifetime.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Farmers' đã được xác định bởi mệnh đề quan hệ 'who are working hard on their land' nên dùng 'the'."
+    }
+   ],
+   "hint": "Chú ý mệnh đề quan hệ phía sau giúp xác định nhóm nông dân đang được nói tới.",
+   "translation": "Dịch: Những người nông dân làm việc chăm chỉ trên mảnh đất của họ hầu như chẳng có được gì cho cả cuộc đời."
+  },
+  {
+   "id": "bt2_27",
+   "sentence": "When do you hope to go to [gap] university?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "'Go to university' là cụm từ chỉ việc đi học đại học (đúng mục đích chính) nên không dùng mạo từ (Ø)."
+    }
+   ],
+   "hint": "Xác định xem 'go to university' mang nghĩa đi học đại học (mục đích chính) hay chỉ đến thăm tòa nhà.",
+   "translation": "Dịch: Khi nào bạn hy vọng sẽ vào đại học?"
+  },
+  {
+   "id": "bt2_28",
+   "sentence": "He is [gap] one-eyed man.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Dù bắt đầu bằng chữ 'o' nhưng 'one-eyed' được phát âm bắt đầu bằng âm phụ âm /w/ (/wʌn/), nên dùng 'a'."
+    }
+   ],
+   "hint": "Cẩn thận với cách phát âm của từ 'one', đừng chỉ nhìn vào chữ cái đầu tiên.",
+   "translation": "Dịch: Ông ấy là một người đàn ông chột mắt."
+  },
+  {
+   "id": "bt2_29",
+   "sentence": "There is [gap] useful method of learning English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Dù bắt đầu bằng chữ 'u' nhưng 'useful' được phát âm bắt đầu bằng âm phụ âm /j/ (/ˈjuːsfəl/), nên dùng 'a'."
+    }
+   ],
+   "hint": "Chú ý cách phát âm âm đầu tiên của tính từ 'useful' thay vì chỉ nhìn mặt chữ.",
+   "translation": "Dịch: Có một phương pháp học tiếng Anh rất hữu ích."
+  },
+  {
+   "id": "bt2_30",
+   "sentence": "She is [gap] nurse, so her work is to take care of [gap] sick.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Trước danh từ chỉ nghề nghiệp số ít 'nurse' (bắt đầu bằng phụ âm /n/) dùng 'a'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'the + tính từ' chỉ một nhóm người có chung đặc điểm: 'the sick' (những người ốm)."
+    }
+   ],
+   "hint": "Chỗ trống đầu đứng trước danh từ chỉ nghề nghiệp; chỗ trống sau là cấu trúc chỉ một nhóm người trong xã hội.",
+   "translation": "Dịch: Cô ấy là y tá, vì vậy công việc của cô ấy là chăm sóc người bệnh."
+  },
+  {
+   "id": "bt2_31",
+   "sentence": "Summer is [gap] warmest season but [gap] summer of 1971 was unusually cool.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Trước tính từ so sánh nhất 'warmest' luôn dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Summer' đã được xác định cụ thể bởi cụm 'of 1971' nên dùng 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu đứng trước dạng so sánh nhất; chỗ trống sau là một mùa đã được xác định cụ thể năm.",
+   "translation": "Dịch: Mùa hè là mùa ấm nhất nhưng mùa hè năm 1971 lại lạnh một cách bất thường."
+  },
+  {
+   "id": "bt2_32",
+   "sentence": "[gap] blind are [gap] people who can't see anything.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'the + tính từ' chỉ một nhóm người: 'the blind' (những người mù)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'People' đã được xác định cụ thể bởi mệnh đề quan hệ 'who can't see anything' nên dùng 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu là cấu trúc chỉ nhóm người; chỗ trống sau là danh từ đã được xác định bởi mệnh đề quan hệ.",
+   "translation": "Dịch: Người mù là những người không thể nhìn thấy gì."
+  },
+  {
+   "id": "bt2_33",
+   "sentence": "There is [gap] onion left in the fridge.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "'Onion' là danh từ đếm được số ít, chưa xác định và bắt đầu bằng âm nguyên âm /ʌ/ nên dùng 'an'."
+    }
+   ],
+   "hint": "Danh từ đếm được số ít được nhắc lần đầu, chú ý âm đầu tiên của từ đó.",
+   "translation": "Dịch: Còn lại một củ hành tây trong tủ lạnh."
+  },
+  {
+   "id": "bt2_34",
+   "sentence": "My hometown is on the bank of [gap] Hong river.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Trước tên các con sông (Hong river - sông Hồng) luôn dùng 'the'."
+    }
+   ],
+   "hint": "Nhớ lại quy tắc dùng mạo từ trước tên các con sông.",
+   "translation": "Dịch: Quê hương tôi nằm bên bờ sông Hồng."
+  },
+  {
+   "id": "bt2_35",
+   "sentence": "There are billions of stars in [gap] space.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-",
+      "the"
+     ],
+     "explanation": "📝 Sách cho 'the'. 'In space' (vũ trụ) thường không có mạo từ; cả hai được chấp nhận. Khi 'space' mang nghĩa là 'không gian vũ trụ' nói chung, ta dùng cụm 'in space' không có mạo từ (Ø)."
+    }
+   ],
+   "hint": "Xác định xem 'space' ở đây mang nghĩa 'ngoài không gian vũ trụ' hay 'một khoảng không gian cụ thể'.",
+   "translation": "Dịch: Có hàng tỷ ngôi sao ngoài vũ trụ."
+  },
+  {
+   "id": "bt2_36",
+   "sentence": "Did you watch \"Titanic\" on [gap] television or at [gap] cinema?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'the – the'. Thành ngữ: **on television** (không mạo từ), **at the cinema**. Cụm từ cố định 'on television' (trên truyền hình) không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cụm từ cố định 'at the cinema' (ở rạp chiếu phim) luôn dùng 'the'."
+    }
+   ],
+   "hint": "Nhớ lại hai cụm từ cố định với phương tiện giải trí: xem trên truyền hình và xem ở rạp chiếu phim.",
+   "translation": "Dịch: Bạn đã xem phim \"Titanic\" trên tivi hay ở rạp chiếu phim?"
+  },
+  {
+   "id": "bt2_37",
+   "sentence": "After [gap] lunch, we went for a walk by [gap] sea.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "x",
+      "Ø",
+      "-"
+     ],
+     "explanation": "Trước tên bữa ăn 'lunch' không dùng mạo từ (Ø)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cụm từ cố định 'by the sea' (bên bờ biển) dùng mạo từ 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu là tên một bữa ăn trong ngày; chỗ trống sau là cụm từ chỉ địa điểm tự nhiên cố định.",
+   "translation": "Dịch: Sau bữa trưa, chúng tôi đã đi dạo bên bờ biển."
+  },
+  {
+   "id": "bt2_38",
+   "sentence": "Peru is [gap] country in South America. [gap] capital is Lima.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "'Country' là danh từ đếm được số ít chưa xác định và bắt đầu bằng phụ âm /k/ nên dùng 'a'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Capital' đã được xác định (thủ đô duy nhất của Peru) nên dùng 'the'."
+    }
+   ],
+   "hint": "Chỗ trống đầu giới thiệu một quốc gia nói chung; chỗ trống sau chỉ thủ đô duy nhất của chính quốc gia vừa nhắc.",
+   "translation": "Dịch: Peru là một quốc gia ở Nam Mỹ. Thủ đô là Lima."
+  },
+  {
+   "id": "bt2_39",
+   "sentence": "Life is not so easy for [gap] unemployed.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Cấu trúc 'the + tính từ' dùng để chỉ một nhóm người: 'the unemployed' (những người thất nghiệp)."
+    }
+   ],
+   "hint": "Áp dụng cấu trúc mạo từ + tính từ để chỉ một nhóm người có chung tình trạng trong xã hội.",
+   "translation": "Dịch: Cuộc sống không hề dễ dàng cho những người thất nghiệp."
+  },
+  {
+   "id": "bt2_40",
+   "sentence": "A man and a woman were standing outside my house. [gap] man looked English but I think [gap] woman was foreign.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Man' đã được nhắc đến ở câu trước ('A man') nên dùng 'the'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "'Woman' đã được nhắc đến ở câu trước ('a woman') nên dùng 'the'."
+    }
+   ],
+   "hint": "Cả hai người này đều đã được giới thiệu ở câu ngay trước đó.",
+   "translation": "Dịch: Một người đàn ông và một người phụ nữ đang đứng bên ngoài nhà tôi. Người đàn ông trông có vẻ là người Anh nhưng tôi nghĩ người phụ nữ là người nước ngoài."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 26: Từ đồng nghĩa, trái nghĩa (Synonyms and Antonyms)", bài tập "BT 1. Tìm từ đồng nghĩa với từ in hoa trong câu". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. He was asked to ACCOUNT FOR his presence at the scene of crime.  A. complain  B. exchange  C. explain  D. arrange  → đáp án: C
+2. The teacher gave some SUGGESTIONS on what could come out for the examination.  A. effects  B. symptoms  C. hints  D. demonstrations  → đáp án: C
+3. I'll take the new job whose salary is FANTASTIC.  A. reasonable  B. acceptable  C. pretty high  D. wonderful  → đáp án: D
+4. She was like A CAT ON HOT BRICKS before her big exam.  A. nervous  B. comfortable  C. depressed  D. relaxed  → đáp án: A
+5. Heavy rain makes driving on the road very DIFFICULT.  A. easy  B. hard  C. simple  D. interesting  → đáp án: B
+6. Few businesses are FLOURISHING in the present economic climate.  A. growing well  B. setting up  C. closing down  D. taking off  → đáp án: A
+7. Around 150 B.C. the Greek astronomer Hipparchus developed a system to CLASSIFY stars according to brightness.  A. record  B. shine  C. categorize  D. diversify  → đáp án: C
+8. She is always DIPLOMATIC when she deals with angry students.  A. strict  B. outspoken  C. firm  D. tactful  → đáp án: D
+9. Roget's Thesaurus, a collection of English words and phrases, was originally arranged by the ideas they express RATHER THAN by alphabetical order.  A. restricted  B. as well as  C. unless  D. instead of  → đáp án: D
+10. As tourism is more developed, people worry about the damage to THE FLORA AND FAUNA of the island.  A. fruits and vegetables  B. flowers and trees  C. plants and animals  D. mountains and forests  → đáp án: C
+11. This tapestry has a very COMPLICATED pattern.  A. obsolete  B. intricate  C. ultimate  D. appropriate  → đáp án: B
+12. We decided to pay for the furniture on the INSTALLMENT plan.  A. monthly payment  B. cash and carry  C. credit card  D. piece by piece  → đáp án: A
+13. When their rent increased from 200 to 400 a month, they protested against such a TREMENDOUS increase.  A. light  B. huge  C. tiring  D. difficult  → đáp án: B
+14. If we had taken his SAGE advice, we wouldn't be in so much trouble now.  A. willing  B. sturdy  C. wise  D. eager  → đáp án: C
+15. He had never experienced such DISCOURTESY towards the president as it occurred at the annual meeting in May.  A. politeness  B. rudeness  C. encouragement  D. measurement  → đáp án: B
+16. He DIDN'T BAT AN EYE when he realized he failed the exam again.  A. didn't show surprise  B. didn't want to see  C. didn't care  D. wasn't happy  → đáp án: A
+17. I think we have solved this problem ONCE AND FOR ALL.  A. forever  B. for goods  C. temporarily  D. in the end  → đáp án: A
+18. The film is not worth seeing. The plot is too DULL.  A. simple  B. complicated  C. boring  D. slow  → đáp án: C
+19. If the headmaster were here, he would sign your papers IMMEDIATELY.  A. right ahead  B. currently  C. formerly  D. right away  → đáp án: D
+20. Thirty minutes after the accident, the captain still refused to ABANDON the burning ship.  A. sail  B. get on  C. leave  D. come to  → đáp án: C
+21. It will be fine tomorrow. But if it should rain tomorrow, the match will be POSTPONED.  A. taken off  B. sold off  C. put off  D. turned off  → đáp án: C
+22. Many scientists agree that global warming poses great THREATS to all species on Earth.  A. annoyance  B. risks  C. irritations  D. fears  → đáp án: B
+23. Those girls are totally unaware that they are being MADE USE OF by this organization.  A. taken for granted  B. spoken ill of  C. made fun of  D. taken advantage of  → đáp án: D
+24. In life, Ray always GIVES ME A HAND with repairing the broken things in my house.  A. assists me  B. asks me to help  C. pleases me  D. serves me  → đáp án: A
+25. I just want to stay at home and watch TV and TAKE IT EASY.  A. sleep  B. sit down  C. eat  D. relax  → đáp án: D
+26. The rains of 1993 causing the Missouri river to overflow RESULTED IN one of the worst floods of the 20th century.  A. stopped  B. lessened  C. caused  D. overcame  → đáp án: C
+27. I'm becoming increasingly ABSENT-MINDED. Last week, I locked myself out of my house twice.  A. being considerate of things  B. remembering to do right things  C. forgetful of one's past  D. often forgetting things  → đáp án: D
+28. For calculating a calendar, it is CONVENIENT to use the tropical solar year.  A. practical  B. critical  C. necessary  D. appropriate  → đáp án: A
+29. The 1923 earthquake in Japan killed about 200,000 people and left countless WOUNDED and homeless.  A. poor  B. imprisoned  C. suffered  D. injured  → đáp án: D
+30. The bomb EXPLODED in the garage; fortunately no one was hurt.  A. put on  B. went off  C. got out  D. kept up  → đáp án: B
+31. The organization was ESTABLISHED in 1950 in the USA.  A. come around  B. set up  C. made out  D. put on  → đáp án: B
+32. Helen Keller, blind and deaf from an early age, developed her sense of smell so finely that she could IDENTIFY friends by their personal odors.  A. classify  B. communicate with  C. describe  D. recognize  → đáp án: D
+33. BE CAREFUL! The tree is going to fall.  A. Look out  B. Look up  C. Look on  D. Look after  → đáp án: A
+34. The repeated COMMERCIALS on TV distract many viewers from watching their favourite films.  A. advertisements  B. contests  C. businesses  D. economics  → đáp án: A
+35. Becoming a SUPER STAR performing on stage was my burning desire when I was a teenager.  A. well-known painter  B. famous singer  C. good writer  D. famous composer  → đáp án: B

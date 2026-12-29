@@ -1,0 +1,43 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 26: Từ đồng nghĩa, trái nghĩa (Synonyms and Antonyms)", bài tập "BT 2. Tìm từ trái nghĩa với từ in hoa trong câu". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Because Jack DEFAULTED on his loan, the bank took him to court.  A. failed to pay  B. paid in full  C. had a bad personality  D. was paid much money  → đáp án: B
+2. The government is not prepared to TOLERATE this situation any longer.  A. look down on  B. put up with  C. take away from  D. give on to  → đáp án: B
+3. I clearly remember talking to him in A CHANCE meeting last summer.  A. unplanned  B. deliberate  C. accidental  D. unintentional  → đáp án: B
+4. I could see the finish line and thought I was HOME AND DRY.  A. hopeless  B. hopeful  C. successful  D. unsuccessful  → đáp án: D
+5. The International Organizations are going to be in a TEMPORARY way in the country.  A. soak  B. permanent  C. complicated  D. guess  → đáp án: B
+6. The US troops are using much more SOPHISTICATED weapons in the Far East.  A. expensive  B. complicated  C. simple and easy to use  D. difficult to operate  → đáp án: C
+7. She had a COZY little apartment in Boston.  A. uncomfortable  B. warm  C. lazy  D. dirty  → đáp án: A
+8. Global warming is one of the MAJOR problems facing our planet.  A. common  B. minor  C. important  D. serious  → đáp án: B
+9. She was given a prize for her ACHIEVEMENT in classical and traditional music.  A. success  B. accomplishment  C. failure  D. feat  → đáp án: C
+10. Fruit and vegetables grew in ABUNDANCE on the island. The islanders even exported the surplus.  A. large quantity  B. small quantity  C. excess  D. sufficiency  → đáp án: B
+11. They need to CUT BACK ON eating a lot of salt and sugary food. They're not good for their health.  A. begin  B. reduce  C. increase  D. carry out  → đáp án: C
+12. Population growth rates VARY among regions and even among countries within the same region.  A. restrain  B. remain unchanged  C. remain unstable  D. fluctuate  → đáp án: B
+13. I love going to this place as it has the most BEAUTIFUL scenery in the city.  A. light  B. huge  C. dark  D. unattractive  → đáp án: D
+14. He decided not to buy the FAKE watch and wait until he had more money.  A. artificial  B. forged  C. faulty  D. original  → đáp án: D
+15. Her father likes the head cabbage RARE.  A. over-boiled  B. precious  C. scarce  D. scare  → đáp án: A
+16. Certain courses are compulsory; others are OPTIONAL.  A. voluntary  B. free  C. pressure  D. mandatory  → đáp án: D
+17. We ought to keep these proposals SECRET from the chairman for the time being.  A. lively  B. frequented  C. accessible  D. revealed  → đáp án: D
+18. I'm very much interested in learning more about ecotourism and its BENEFITS.  A. disadvantages  B. advantages  C. dangers  D. problem  → đáp án: A
+19. There has been INSUFFICIENT rainfall over the past two years, and farmers are having trouble.  A. inadequate  B. unsatisfactory  C. abundant  D. dominant  → đáp án: C
+20. Now, when so many frogs were killed, there were MORE AND MORE insects.  A. lesser and lesser  B. fewer and fewer  C. lesser and fewer  D. less and less  → đáp án: B
+21. Certain courses are COMPULSORY; others are optional.  A. voluntary  B. free  C. pressure  D. mandatory  → đáp án: A
+22. We offer a speedy and SECURE service of transferring money in less than 24 hours.  A. uninterested  B. unsafe  C. slow  D. open  → đáp án: B
+23. The Red Cross is an international humanitarian agency dedicated to reducing the SUFFERINGS of wounded soldiers, civilians and prisoners of war.  A. worry and sadness  B. pain and sorrow  C. loss  D. happiness  → đáp án: D
+24. After five days on trial, the court found him INNOCENT of the crime and he was released.  A. innovative  B. naïve  C. guilty  D. benevolent  → đáp án: C
+25. Mr. Brown is a very GENEROUS old man. He has given most of his wealth to a charity organization.  A. hospitable  B. honest  C. kind  D. mean  → đáp án: D
+26. In the first two decades of its existence, the cinema developed RAPIDLY.  A. quickly  B. sluggishly  C. weakly  D. shortly  → đáp án: B
+27. The earth is being THREATENED and the future looks bad.  A. done  B. made  C. defended  D. varied  → đáp án: C
+28. Thousands are going STARVING because of the failure of this year's harvest.  A. hungry  B. poor  C. rich  D. full  → đáp án: D
+29. I'd like to PAY SOME MONEY INTO my bank account.  A. withdraw some money from  B. put some money into  C. give some money out  D. leave some money aside  → đáp án: A
+30. His policies were BENEFICIAL to the economy as a whole.  A. harmless  B. crude  C. detrimental  D. innocent  → đáp án: C
+31. The doctor advised Peter to GIVE UP smoking.  A. stop  B. continue  C. finish  D. consider  → đáp án: B
+32. ADVANCED students need to be aware of the importance of collocation.  A. of high level  B. of great importance  C. of low level  D. of steady progress  → đáp án: C
+33. AFFLUENT families find it easier to support their children financially.  A. Wealthy  B. Well-off  C. Privileged  D. Poor  → đáp án: D
+34. A frightening number of ILLITERATE students are graduating from college.  A. able to read and write  B. able to join intramural sport  C. inflexible  D. unable to pass an examination in reading and writing  → đáp án: A
+35. There should be new measures to DISCOURAGE car use in favor of public transport.  A. prevent  B. encourage  C. disapprove  D. disconnect  → đáp án: B

@@ -1,0 +1,480 @@
+{
+ "title": "BT 1. Viết các câu hỏi đuôi sau",
+ "type": "word_bank_gap_fill",
+ "instruction": "Gõ **trợ động từ (+ n't) + đại từ**, ví dụ: *didn't you*, *is it*. Viết tắt phủ định (*isn't, can't*).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "You broke the window, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't you",
+      "did not you"
+     ],
+     "explanation": "Mệnh đề chính ở thể khẳng định thì quá khứ đơn với động từ thường \"broke\", nên câu hỏi đuôi dùng trợ động từ quá khứ ở dạng phủ định rút gọn là \"didn't you\"."
+    }
+   ],
+   "hint": "Xác định thì của động từ chính \"broke\" và thể khẳng định của mệnh đề trước để chọn trợ động từ phủ định tương ứng.",
+   "translation": "Dịch: Bạn đã làm vỡ cửa sổ, phải không?"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "I wish I went swimming, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "may I"
+     ],
+     "explanation": "Theo quy tắc đặc biệt, câu có mệnh đề chính bắt đầu bằng \"I wish\" sẽ sử dụng câu hỏi đuôi cố định là \"may I\"."
+    }
+   ],
+   "hint": "Chú ý quy tắc đặc biệt của câu hỏi đuôi đối với cấu trúc câu ước bắt đầu bằng \"I wish\".",
+   "translation": "Dịch: Tôi ước mình đã đi bơi, được không?"
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "He plays the guitar badly, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "doesn't he",
+      "does not he"
+     ],
+     "explanation": "Mệnh đề chính ở thể khẳng định thì hiện tại đơn với động từ thường \"plays\" và chủ ngữ \"he\", nên câu hỏi đuôi dùng trợ động từ phủ định \"doesn't he\"."
+    }
+   ],
+   "hint": "Xem xét thì hiện tại đơn với chủ ngữ ngôi thứ ba số ít \"he\" ở thể khẳng định.",
+   "translation": "Dịch: Anh ấy chơi ghi-ta dở, phải không?"
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "I am not stupid, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "am I"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'are I'. *I am not…* → đuôi **am I**; chỉ *I am…* (khẳng định) mới dùng **aren't I**. Mệnh đề chính ở thể phủ định \"I am not\", do đó câu hỏi đuôi chuyển về thể khẳng định thông thường là \"am I\"."
+    }
+   ],
+   "hint": "Chú ý thể phủ định của động từ \"to be\" đi với chủ ngữ \"I\" trong câu hỏi đuôi.",
+   "translation": "Dịch: Tôi không ngốc, đúng không?"
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "There is a cat sitting on the chair, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "isn't there",
+      "is not there"
+     ],
+     "explanation": "Mệnh đề chính dùng cấu trúc \"There is\" ở thể khẳng định nên câu hỏi đuôi dùng \"isn't there\"."
+    }
+   ],
+   "hint": "Với cấu trúc \"There + to be\", giữ nguyên từ \"there\" làm chủ ngữ ở câu hỏi đuôi.",
+   "translation": "Dịch: Có một con mèo đang ngồi trên ghế, phải không?"
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "She doesn't come here, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "does she"
+     ],
+     "explanation": "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"doesn't come\" với chủ ngữ \"she\", nên câu hỏi đuôi ở thể khẳng định là \"does she\"."
+    }
+   ],
+   "hint": "Mệnh đề trước đang ở thể phủ định với trợ động từ \"doesn't\".",
+   "translation": "Dịch: Cô ấy không đến đây, đúng không?"
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "Tom can help her, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "can't he",
+      "cannot he"
+     ],
+     "explanation": "📝 Sách in 'cannot he'; câu hỏi đuôi phủ định luôn viết tắt: **can't he**. Mệnh đề chính dùng động từ khuyết thiếu \"can\" ở thể khẳng định và chủ ngữ \"Tom\" (thay bằng \"he\"), nên câu hỏi đuôi là \"can't he\"."
+    }
+   ],
+   "hint": "Lưu ý động từ khuyết thiếu \"can\" và đại từ thay thế cho tên riêng nam \"Tom\".",
+   "translation": "Dịch: Tom có thể giúp cô ấy, phải không?"
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "There are 4 people in my family, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "aren't there",
+      "are not there"
+     ],
+     "explanation": "Mệnh đề chính dùng cấu trúc \"There are\" ở thể khẳng định nên câu hỏi đuôi đảo \"are\" sang phủ định và giữ nguyên \"there\" thành \"aren't there\"."
+    }
+   ],
+   "hint": "Chú ý cấu trúc \"There are\" ở thể khẳng định.",
+   "translation": "Dịch: Có 4 người trong gia đình tôi, phải không?"
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "It seems that this river is polluted, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "isn't it",
+      "is not it",
+      "doesn't it",
+      "does not it"
+     ],
+     "explanation": "Với cấu trúc \"It seems that + S + V\", câu hỏi đuôi thường lấy theo mệnh đề phụ \"this river is polluted\" (thay \"this river\" bằng \"it\"), nên dùng \"isn't it\"."
+    }
+   ],
+   "hint": "Chú ý mệnh đề phụ sau \"It seems that\" để xác định động từ \"to be\" và đại từ thay thế cho \"this river\".",
+   "translation": "Dịch: Có vẻ như con sông này bị ô nhiễm, phải không?"
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "You don't know Jack Smith, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do you"
+     ],
+     "explanation": "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"don't know\" với chủ ngữ \"you\", nên câu hỏi đuôi ở thể khẳng định là \"do you\"."
+    }
+   ],
+   "hint": "Quan sát trợ động từ phủ định \"don't\" ở mệnh đề đầu.",
+   "translation": "Dịch: Bạn không biết Jack Smith, đúng không?"
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Hai can play the piano, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "can't he",
+      "cannot he"
+     ],
+     "explanation": "Mệnh đề chính dùng động từ khuyết thiếu \"can\" ở thể khẳng định và chủ ngữ \"Hai\" (nam, thay bằng \"he\"), nên câu hỏi đuôi là \"can't he\"."
+    }
+   ],
+   "hint": "Xác định động từ khuyết thiếu \"can\" và đại từ thay thế cho tên riêng \"Hai\".",
+   "translation": "Dịch: Hải có thể chơi đàn piano, phải không?"
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "I'm your friend, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "aren't I",
+      "are not I"
+     ],
+     "explanation": "Theo quy tắc đặc biệt, câu hỏi đuôi của mệnh đề khẳng định \"I am\" (\"I'm\") luôn là \"aren't I\"."
+    }
+   ],
+   "hint": "Nhớ quy tắc bất quy tắc của câu hỏi đuôi đối với \"I am\" ở thể khẳng định.",
+   "translation": "Dịch: Tôi là bạn của bạn, phải không?"
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "She thought that Jim loved her, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't she",
+      "did not she"
+     ],
+     "explanation": "Mệnh đề chính \"She thought\" ở thể khẳng định thì quá khứ đơn (chủ ngữ là \"She\", không phải \"I\"), nên câu hỏi đuôi lấy theo mệnh đề chính là \"didn't she\"."
+    }
+   ],
+   "hint": "Chủ ngữ mệnh đề chính không phải ngôi thứ nhất \"I\", nên câu hỏi đuôi chia theo mệnh đề chính \"She thought\".",
+   "translation": "Dịch: Cô ấy nghĩ rằng Jim yêu cô ấy, phải không?"
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "Everything is OK, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "isn't it",
+      "is not it"
+     ],
+     "explanation": "Đại từ bất định chỉ vật \"Everything\" được thay bằng \"it\" ở câu hỏi đuôi, kết hợp với động từ \"is\" ở thể khẳng định nên ta dùng \"isn't it\"."
+    }
+   ],
+   "hint": "Nhớ đại từ thay thế cho đại từ bất định chỉ vật \"Everything\" ở câu hỏi đuôi.",
+   "translation": "Dịch: Mọi thứ đều ổn, phải không?"
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "Nobody called on the phone, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "did they"
+     ],
+     "explanation": "\"Nobody\" mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; đại từ thay thế cho \"Nobody\" là \"they\" và động từ \"called\" ở quá khứ đơn nên dùng \"did they\"."
+    }
+   ],
+   "hint": "Chú ý nghĩa phủ định của đại từ \"Nobody\" và đại từ số nhiều dùng để thay thế nó ở câu hỏi đuôi.",
+   "translation": "Dịch: Không có ai gọi điện thoại cả, đúng không?"
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "They couldn't understand him, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "could they"
+     ],
+     "explanation": "Mệnh đề chính dùng \"couldn't\" ở thể phủ định với chủ ngữ \"they\", nên câu hỏi đuôi ở thể khẳng định là \"could they\"."
+    }
+   ],
+   "hint": "Quan sát động từ khuyết thiếu ở thể phủ định \"couldn't\".",
+   "translation": "Dịch: Họ không thể hiểu anh ấy, đúng không?"
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "You go to school today, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "don't you",
+      "do not you"
+     ],
+     "explanation": "Mệnh đề chính ở thể khẳng định thì hiện tại đơn với động từ thường \"go\" và chủ ngữ \"you\", nên câu hỏi đuôi dùng \"don't you\"."
+    }
+   ],
+   "hint": "Xác định thì hiện tại đơn của động từ thường \"go\" với chủ ngữ \"you\".",
+   "translation": "Dịch: Hôm nay bạn đi học, phải không?"
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "She doesn't eat meat, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "does she"
+     ],
+     "explanation": "Mệnh đề chính ở thể phủ định thì hiện tại đơn \"doesn't eat\" với chủ ngữ \"she\", nên câu hỏi đuôi ở thể khẳng định là \"does she\"."
+    }
+   ],
+   "hint": "Chú ý mệnh đề đầu đang ở thể phủ định với trợ động từ \"doesn't\".",
+   "translation": "Dịch: Cô ấy không ăn thịt, đúng không?"
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "There wasn't enough time, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "was there"
+     ],
+     "explanation": "Mệnh đề chính dùng cấu trúc \"There wasn't\" ở thể phủ định nên câu hỏi đuôi chuyển về thể khẳng định là \"was there\"."
+    }
+   ],
+   "hint": "Giữ nguyên \"there\" và đổi \"wasn't\" sang thể khẳng định.",
+   "translation": "Dịch: Đã không có đủ thời gian, đúng không?"
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "No salt is allowed, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is it"
+     ],
+     "explanation": "Mệnh đề chính có \"No\" mang nghĩa phủ định nên câu hỏi đuôi ở thể khẳng định; danh từ không đếm được \"salt\" được thay bằng \"it\", dùng với \"is\" thành \"is it\"."
+    }
+   ],
+   "hint": "Từ \"No\" ở đầu câu mang nghĩa phủ định và \"salt\" là danh từ không đếm được.",
+   "translation": "Dịch: Không được phép dùng muối, đúng không?"
+  },
+  {
+   "id": "bt1_21",
+   "sentence": "Neither of them complained, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "did they"
+     ],
+     "explanation": "\"Neither of them\" mang nghĩa phủ định và được thay bằng đại từ \"they\", kết hợp với động từ quá khứ đơn \"complained\" nên câu hỏi đuôi ở thể khẳng định là \"did they\"."
+    }
+   ],
+   "hint": "Chú ý nghĩa phủ định của \"Neither of them\" và thì quá khứ đơn của động từ \"complained\".",
+   "translation": "Dịch: Không ai trong số họ phàn nàn cả, đúng không?"
+  },
+  {
+   "id": "bt1_22",
+   "sentence": "Let's sing karaoke, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "shall we"
+     ],
+     "explanation": "Theo quy tắc đặc biệt, câu đề nghị/rủ rê bắt đầu bằng \"Let's\" luôn có câu hỏi đuôi là \"shall we\"."
+    }
+   ],
+   "hint": "Nhớ câu hỏi đuôi cố định dành cho lời rủ rê bắt đầu bằng \"Let's\".",
+   "translation": "Dịch: Chúng ta hãy hát karaoke đi, được không?"
+  },
+  {
+   "id": "bt1_23",
+   "sentence": "Turn on the light, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "will you",
+      "won't you",
+      "will not you",
+      "would you",
+      "can you",
+      "could you"
+     ],
+     "explanation": "💡 Câu mệnh lệnh → *will you* (cũng dùng *won't you, would you, can you, could you*). Với câu mệnh lệnh khẳng định \"Turn on the light\", câu hỏi đuôi thường dùng \"will you\" (hoặc các biến thể lịch sự/thân mật như \"won't you\", \"would you\", \"can you\", \"could you\")."
+    }
+   ],
+   "hint": "Đây là câu mệnh lệnh yêu cầu lịch sự, nhớ các trợ động từ đặc trưng dùng cho câu mệnh lệnh.",
+   "translation": "Dịch: Bật đèn lên đi, được không?"
+  },
+  {
+   "id": "bt1_24",
+   "sentence": "He has helped nobody, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has he"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'hasn't he'. *nobody* mang nghĩa phủ định → đuôi **khẳng định**: has he. Vì có \"nobody\" mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; mệnh đề chính dùng thì hiện tại hoàn thành \"has helped\" với chủ ngữ \"he\" nên dùng \"has he\"."
+    }
+   ],
+   "hint": "Từ \"nobody\" làm cho cả mệnh đề trước mang nghĩa phủ định, chú ý thì hiện tại hoàn thành.",
+   "translation": "Dịch: Anh ấy chưa giúp ai cả, đúng không?"
+  },
+  {
+   "id": "bt1_25",
+   "sentence": "The children won't want to go to bed early, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "will they"
+     ],
+     "explanation": "Mệnh đề chính ở thể phủ định thì tương lai đơn \"won't want\" và danh từ số nhiều \"The children\" được thay bằng \"they\", nên câu hỏi đuôi là \"will they\"."
+    }
+   ],
+   "hint": "Chú ý trợ động từ phủ định \"won't\" và đại từ số nhiều thay thế cho \"The children\".",
+   "translation": "Dịch: Bọn trẻ sẽ không muốn đi ngủ sớm, đúng không?"
+  },
+  {
+   "id": "bt1_26",
+   "sentence": "The movie received several Oscars, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't it",
+      "did not it"
+     ],
+     "explanation": "Mệnh đề chính ở thể khẳng định thì quá khứ đơn với \"received\" và chủ ngữ \"The movie\" (thay bằng \"it\"), nên câu hỏi đuôi là \"didn't it\"."
+    }
+   ],
+   "hint": "Xác định thì quá khứ đơn của động từ \"received\" và đại từ thay thế cho danh từ số ít chỉ vật \"The movie\".",
+   "translation": "Dịch: Bộ phim đã nhận được nhiều giải Oscar, phải không?"
+  },
+  {
+   "id": "bt1_27",
+   "sentence": "Mary seldom wears her dress, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "does she"
+     ],
+     "explanation": "\"Seldom\" (hiếm khi) mang nghĩa phủ định nên câu hỏi đuôi phải ở thể khẳng định; động từ \"wears\" ở hiện tại đơn với chủ ngữ \"Mary\" (thay bằng \"she\") nên dùng \"does she\"."
+    }
+   ],
+   "hint": "Lưu ý trạng từ tần suất mang nghĩa phủ định \"seldom\" trong câu.",
+   "translation": "Dịch: Mary hiếm khi mặc váy của cô ấy, đúng không?"
+  },
+  {
+   "id": "bt1_28",
+   "sentence": "Tom and Jerry can't live in peace, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "can they"
+     ],
+     "explanation": "Mệnh đề chính dùng \"can't\" ở thể phủ định và chủ ngữ \"Tom and Jerry\" (thay bằng \"they\"), nên câu hỏi đuôi ở thể khẳng định là \"can they\"."
+    }
+   ],
+   "hint": "Chú ý động từ khuyết thiếu phủ định \"can't\" và chủ ngữ số nhiều \"Tom and Jerry\".",
+   "translation": "Dịch: Tom và Jerry không thể sống hòa bình, đúng không?"
+  },
+  {
+   "id": "bt1_29",
+   "sentence": "The John family used to live in Liverpool, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't they",
+      "did not they"
+     ],
+     "explanation": "Cấu trúc \"used to\" ở thể khẳng định dùng trợ động từ quá khứ đơn \"didn't\" ở câu hỏi đuôi; \"The John family\" chỉ các thành viên trong gia đình nên thay bằng \"they\", tạo thành \"didn't they\"."
+    }
+   ],
+   "hint": "Với cấu trúc \"used to\" diễn tả thói quen quá khứ, nhớ trợ động từ quá khứ đơn và đại từ chỉ tập thể gia đình.",
+   "translation": "Dịch: Gia đình John từng sống ở Liverpool, phải không?"
+  },
+  {
+   "id": "bt1_30",
+   "sentence": "Mr Bao said that we should use solar energy, [gap]?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't he",
+      "did not he"
+     ],
+     "explanation": "Mệnh đề chính \"Mr Bao said\" ở thể khẳng định thì quá khứ đơn (chủ ngữ \"Mr Bao\" thay bằng \"he\"), nên câu hỏi đuôi là \"didn't he\"."
+    }
+   ],
+   "hint": "Lấy câu hỏi đuôi theo mệnh đề chính \"Mr Bao said\" ở thì quá khứ đơn.",
+   "translation": "Dịch: Ông Bảo nói rằng chúng ta nên sử dụng năng lượng mặt trời, phải không?"
+  }
+ ]
+}

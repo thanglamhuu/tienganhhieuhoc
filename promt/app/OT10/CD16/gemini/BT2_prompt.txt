@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 16: Cách sử dụng Despite và Although", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. ___ he likes chocolate, he tries not to eat it.  A. As  B. Though  C. Since  D. Despite  → đáp án: B
+2. ___ he had enough money, he refused to buy a new car.  A. In spite  B. In spite of  C. Despite  D. Although  → đáp án: D
+3. ___, he walked to the station.  A. Despite being tired  B. Although to be tired  C. In spite being tired  D. Despite tired  → đáp án: A
+4. ___ her lack of hard work, she was promoted.  A. Because  B. Even though  C. In spite of  D. Despite of  → đáp án: C
+5. She loved him, ___ she left him.  A. even if  B. even though  C. in spite of  D. but  → đáp án: D
+6. I could not eat ___ I was very hungry.  A. even though  B. in spite  C. in spite the fact that  D. despite  → đáp án: A
+7. In spite ___, the baseball game was not cancelled.  A. of the rain  B. it was raining  C. there was a rain  D. the rain  → đáp án: A
+8. ___ he had enough money, he refused to buy a new car.  A. In spite  B. In spite of  C. Despite  D. Although  → đáp án: D
+9. ___, he walked to the station.  A. Despite being tired  B. Although to be tired  C. In spite being tired  D. Despite tired  → đáp án: A
+10. The children slept well, despite ___.  A. it was noise  B. the noise  C. of the noise  D. noisy  → đáp án: B
+11. She left him ___ she still loved him.  A. even if  B. even though  C. in spite of  D. despite  → đáp án: B
+12. ___ her lack of hard work, she was promoted.  A. In spite  B. Even though  C. In spite of  D. Despite of  → đáp án: C
+13. ___ they are brothers, they do not look alike.  A. Although  B. Even  C. Despite  D. In spite of  → đáp án: A
+14. We managed to do it ___ the fact that he was not there.  A. as  B. despite  C. even though  D. however  → đáp án: B
+15. Cold ___ it was, she wasn't wearing a coat.  A. despite  B. even though  C. as  D. but  → đáp án: C
+16. Mr. Ba was late for the meeting though he took a taxi.  A. Even though taking a taxi, Mr. Ba was late for the meeting.  B. In spite of taking a taxi, but Mr. Ba was late for the meeting.  C. Mr. Ba was late for the meeting despite the fact he took a taxi.  D. Mr. Ba was late for the meeting although having taken a taxi.  → đáp án: C
+17. We came to the meeting on time though the traffic was heavy.  A. Despite the traffic was heavy; we came to the meeting on time.  B. In spite of the heavy traffic, we came to the meeting on time.  C. Even though the heavy traffic, we came to the meeting on time.  D. Although the traffic was heavy, but we came to the meeting on time.  → đáp án: B
+18. Although he took a taxi, Bill still arrived late for the concert.  A. Bill arrived late for the concert whether he took a taxi or not.  B. Bill arrived late for the concert because of the taxi.  C. In spite of taking a taxi, Bill arrived late for the concert.  D. Bill took a taxi to the concert, but he couldn't catch it.  → đáp án: C
+19. Although she is rich, she can't afford to buy the car.  A. She doesn't have enough money to buy the car she likes.  B. Rich as she is, she can't afford to buy the car.  C. The car is too expensive for her to buy.  D. She wants to buy the car but it costs a lot.  → đáp án: B
+20. Although Sue felt tired, she stayed up late talking to Jill.  A. Despite feeling tired, Sue stayed up late talking to Jill.  B. In spite feeling tired, Sue stayed up late talking to Jill.  C. Sue wouldn't feel tired despite staying up late talking to Jill.  D. Sue stayed up late talking to Jill. As a result, she was tired.  → đáp án: A

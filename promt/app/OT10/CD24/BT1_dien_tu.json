@@ -1,0 +1,484 @@
+{
+ "title": "BT 1. Điền các giới từ thích hợp vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Gõ **giới từ** phù hợp vào mỗi chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "The price of electricity is going up [gap] August.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Trước danh từ chỉ tháng ('August') ta dùng giới từ 'in'."
+    }
+   ],
+   "hint": "Chú ý danh từ chỉ tháng trong năm để chọn giới từ chỉ thời gian phù hợp.",
+   "translation": "Dịch: Giá điện sẽ tăng vào tháng Tám."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "They came to visit us [gap] my birthday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Trước một ngày cụ thể hoặc ngày đặc biệt như sinh nhật ('my birthday'), ta dùng giới từ 'on'."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ một ngày cụ thể để chọn giới từ thời gian đúng.",
+   "translation": "Dịch: Họ đã đến thăm chúng tôi vào ngày sinh nhật của tôi."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "Did you have a good time [gap] Christmas?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Trước dịp lễ nói chung ('Christmas', không có 'day' đi kèm), ta dùng giới từ 'at'."
+    }
+   ],
+   "hint": "Chú ý dịp lễ không kèm từ 'day' phía sau để chọn giới từ phù hợp.",
+   "translation": "Dịch: Bạn có khoảng thời gian vui vẻ vào dịp Giáng sinh không?"
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "The children are really excited [gap] their summer vacation.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Cấu trúc cố định 'be excited about something': hào hứng, phấn khích về điều gì."
+    }
+   ],
+   "hint": "Để ý tính từ 'excited' để chọn giới từ đi kèm theo cấu trúc cố định.",
+   "translation": "Dịch: Lũ trẻ thực sự hào hứng về kỳ nghỉ hè của chúng."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "We were very disappointed [gap] the organization of the festival.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at",
+      "with",
+      "in"
+     ],
+     "explanation": "💡 *disappointed at / with / in sth* đều dùng được. Cấu trúc 'be disappointed at/with/in something': thất vọng về điều gì (đều đúng ngữ pháp với danh từ chỉ sự việc)."
+    }
+   ],
+   "hint": "Chú ý tính từ 'disappointed' khi đi với danh từ chỉ sự việc.",
+   "translation": "Dịch: Chúng tôi rất thất vọng về khâu tổ chức lễ hội."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "John missed a lot of lessons. He was ill [gap] January to March.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Cấu trúc 'from ... to ...': từ (mốc thời gian/tháng này) đến (mốc thời gian/tháng kia)."
+    }
+   ],
+   "hint": "Nhìn từ 'to' ở phía sau để nhận diện cặp giới từ chỉ khoảng thời gian bắt đầu – kết thúc.",
+   "translation": "Dịch: John đã bỏ lỡ rất nhiều buổi học. Cậu ấy bị ốm từ tháng Một đến tháng Ba."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "Helen had said goodbye to everybody in the class [gap] she left for the hometown.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "before"
+     ],
+     "explanation": "⚠️ Đáp án sách in *since*. Quá khứ hoàn thành (*had said*) xảy ra **trước** *she left* → **before**. Mệnh đề đầu chia thì quá khứ hoàn thành ('had said goodbye') diễn tả hành động xảy ra trước hành động ở quá khứ đơn ('left'), nên dùng 'before' (trước khi)."
+    }
+   ],
+   "hint": "So sánh thì của hai mệnh đề (quá khứ hoàn thành và quá khứ đơn) để chọn từ chỉ mối quan hệ thời gian.",
+   "translation": "Dịch: Helen đã nói lời tạm biệt với mọi người trong lớp trước khi cô ấy lên đường về quê."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "My cat is very fond [gap] fish.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cấu trúc cố định 'be fond of something/doing something': thích, yêu thích cái gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'fond' để nhớ giới từ đi kèm mang nghĩa thích thú.",
+   "translation": "Dịch: Con mèo của tôi rất thích cá."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "I waited [gap] 10 o'clock and then went home.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "until",
+      "till"
+     ],
+     "explanation": "Dùng 'until' hoặc 'till' (cho đến khi) để chỉ hành động chờ đợi kéo dài đến mốc 10 giờ."
+    }
+   ],
+   "hint": "Chú ý động từ 'waited' và mốc thời gian kết thúc việc chờ đợi.",
+   "translation": "Dịch: Tôi đã đợi cho đến 10 giờ rồi mới về nhà."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "We can see many stars [gap] the sky at night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Cụm từ cố định 'in the sky': trên bầu trời."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ không gian 'the sky' để chọn giới từ đúng.",
+   "translation": "Dịch: Chúng ta có thể thấy nhiều ngôi sao trên bầu trời vào ban đêm."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Children like to go to the circus [gap] Sunday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Trước các thứ trong tuần ('Sunday'), ta dùng giới từ 'on'."
+    }
+   ],
+   "hint": "Chú ý danh từ chỉ thứ trong tuần để chọn giới từ thời gian.",
+   "translation": "Dịch: Trẻ em thích đi xem xiếc vào Chủ nhật."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "My wife has been [gap] Ho Chi Minh City several times.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Cấu trúc 'have/has been to + nơi chốn': đã từng đi đến đâu (và đã quay về)."
+    }
+   ],
+   "hint": "Chú ý cấu trúc thì hiện tại hoàn thành diễn tả trải nghiệm đã từng đi đến đâu.",
+   "translation": "Dịch: Vợ tôi đã từng đến Thành phố Hồ Chí Minh vài lần."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "He is very interested [gap] football.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Cấu trúc cố định 'be interested in something': quan tâm, hứng thú với cái gì."
+    }
+   ],
+   "hint": "Để ý tính từ 'interested' để chọn giới từ đi kèm quen thuộc.",
+   "translation": "Dịch: Anh ấy rất thích bóng đá."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "The river Rhine flows [gap] the North Sea.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "⚠️ Đáp án sách in *in*. *flow* (chảy) là động từ chuyển động → **into** the North Sea. Cụm động từ 'flow into + nơi chốn': đổ vào, chảy vào (dòng sông chảy ra biển)."
+    }
+   ],
+   "hint": "Chú ý động từ 'flows' (chảy) để chọn giới từ chỉ sự chuyển động hướng vào bên trong.",
+   "translation": "Dịch: Sông Rhine đổ vào Biển Bắc."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "I shall meet you [gap] the corner [gap] the street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at",
+      "on"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'on – the'. Đúng: *at / on the corner **of** the street*. Với vị trí góc đường, ta dùng 'at the corner' hoặc 'on the corner' đều hợp lý."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cụm từ 'the corner of the street' dùng giới từ 'of' để chỉ sự sở hữu/thuộc về."
+    }
+   ],
+   "hint": "Chú ý cụm từ cố định chỉ vị trí ở góc đường.",
+   "translation": "Dịch: Tôi sẽ gặp bạn ở góc phố."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "I always come [gap] school [gap] foot.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'to – by'. Đi bộ là **on foot** (không dùng *by foot*). Cụm 'come to school': đến trường."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Cụm từ cố định 'on foot': đi bộ."
+    }
+   ],
+   "hint": "Chú ý động từ chỉ sự di chuyển đến trường và cụm từ cố định chỉ việc đi bộ.",
+   "translation": "Dịch: Tôi luôn đi bộ đến trường."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "He had learned the whole poem [gap] heart.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Thành ngữ cố định 'learn something by heart': học thuộc lòng điều gì."
+    }
+   ],
+   "hint": "Chú ý thành ngữ cố định mang nghĩa học thuộc lòng.",
+   "translation": "Dịch: Cậu ấy đã học thuộc lòng cả bài thơ."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "He has waited [gap] her for a long time.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Cấu trúc 'wait for somebody': chờ đợi ai đó."
+    }
+   ],
+   "hint": "Chú ý động từ 'waited' đi kèm tân ngữ chỉ người.",
+   "translation": "Dịch: Anh ấy đã đợi cô ấy rất lâu rồi."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "He's not very keen [gap] watching football, but his wife is.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Cấu trúc cố định 'be keen on + V-ing/N': thích thú, say mê làm gì/cái gì."
+    }
+   ],
+   "hint": "Để ý tính từ 'keen' để chọn giới từ đi kèm mang nghĩa thích thú.",
+   "translation": "Dịch: Anh ấy không thích xem bóng đá lắm, nhưng vợ anh ấy thì có."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "Are you worried [gap] the final examination?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Cấu trúc cố định 'be worried about something': lo lắng về điều gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'worried' để chọn giới từ đi kèm mang nghĩa lo lắng về điều gì.",
+   "translation": "Dịch: Bạn có lo lắng về kỳ thi cuối kỳ không?"
+  },
+  {
+   "id": "bt1_21",
+   "sentence": "They are very proud [gap] their new house.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cấu trúc cố định 'be proud of something': tự hào về điều gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'proud' để nhớ giới từ đi kèm mang nghĩa tự hào.",
+   "translation": "Dịch: Họ rất tự hào về ngôi nhà mới của mình."
+  },
+  {
+   "id": "bt1_22",
+   "sentence": "That's very kind [gap] you to help me [gap] this math problem.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "📝 Sách in 'of – for'. *help sb **with** sth*: giúp ai việc gì. Cấu trúc 'It's very kind of + O + to V': ai đó thật tốt bụng khi làm gì."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Cấu trúc 'help somebody with something': giúp ai đó với việc gì/bài tập gì."
+    }
+   ],
+   "hint": "Chú ý cấu trúc đánh giá tính cách ai đó và cấu trúc giúp ai làm việc gì.",
+   "translation": "Dịch: Bạn thật tốt bụng khi giúp tôi bài toán này."
+  },
+  {
+   "id": "bt1_23",
+   "sentence": "It has rained [gap] two o'clock.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "Trong thì hiện tại hoàn thành, trước mốc thời gian cụ thể ('two o'clock') ta dùng giới từ 'since' (kể từ khi)."
+    }
+   ],
+   "hint": "Nhận diện thì hiện tại hoàn thành và 'two o'clock' là mốc thời gian cụ thể.",
+   "translation": "Dịch: Trời đã mưa kể từ lúc hai giờ."
+  },
+  {
+   "id": "bt1_24",
+   "sentence": "This restaurant is famous [gap] Chinese dishes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Cấu trúc cố định 'be famous for something': nổi tiếng về cái gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'famous' để nhớ giới từ đi kèm mang nghĩa nổi tiếng về.",
+   "translation": "Dịch: Nhà hàng này nổi tiếng với các món ăn Trung Hoa."
+  },
+  {
+   "id": "bt1_25",
+   "sentence": "She enjoys participating [gap] raising funds for the poor.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Cấu trúc cố định 'participate in + N/V-ing': tham gia vào việc gì."
+    }
+   ],
+   "hint": "Chú ý động từ 'participating' để chọn giới từ mang nghĩa tham gia vào.",
+   "translation": "Dịch: Cô ấy thích tham gia gây quỹ cho người nghèo."
+  },
+  {
+   "id": "bt1_26",
+   "sentence": "My grandmother prefers living in the countryside [gap] living in the city.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Cấu trúc cố định 'prefer V-ing to V-ing': thích làm việc này hơn làm việc kia."
+    }
+   ],
+   "hint": "Chú ý động từ 'prefers' khi so sánh thích hai việc với nhau.",
+   "translation": "Dịch: Bà tôi thích sống ở vùng quê hơn sống ở thành phố."
+  },
+  {
+   "id": "bt1_27",
+   "sentence": "My parents are tired [gap] living in the city.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cấu trúc 'be tired of + V-ing/N': chán ngán, mệt mỏi vì việc gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'tired' khi mang nghĩa chán ngấy việc gì đó.",
+   "translation": "Dịch: Bố mẹ tôi đã chán sống ở thành phố rồi."
+  },
+  {
+   "id": "bt1_28",
+   "sentence": "She's looking forward [gap] seeing her sister.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Cấu trúc cố định 'look forward to + V-ing': mong đợi, háo hức làm điều gì."
+    }
+   ],
+   "hint": "Chú ý cụm động từ 'looking forward' đi kèm V-ing.",
+   "translation": "Dịch: Cô ấy đang rất mong chờ được gặp chị gái mình."
+  },
+  {
+   "id": "bt1_29",
+   "sentence": "Thank you [gap] advising me not to smoke.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Cấu trúc cố định 'thank somebody for + V-ing/N': cảm ơn ai vì điều gì."
+    }
+   ],
+   "hint": "Chú ý cấu trúc cảm ơn ai đó vì đã làm gì.",
+   "translation": "Dịch: Cảm ơn bạn đã khuyên tôi không hút thuốc."
+  },
+  {
+   "id": "bt1_30",
+   "sentence": "Are you jealous [gap] his success?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cấu trúc cố định 'be jealous of somebody/something': ghen tị với ai/điều gì."
+    }
+   ],
+   "hint": "Chú ý tính từ 'jealous' để nhớ giới từ đi kèm mang nghĩa ghen tị.",
+   "translation": "Dịch: Bạn có ghen tị với thành công của anh ấy không?"
+  }
+ ]
+}

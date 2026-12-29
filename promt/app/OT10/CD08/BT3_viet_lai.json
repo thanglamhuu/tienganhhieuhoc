@@ -1,0 +1,179 @@
+{
+ "title": "BT 3. Viết lại câu sao cho nghĩa không đổi",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại bằng câu ước, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "I have to learn English hard.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I didn't have to learn English hard.",
+   "acceptedAnswers": [
+    "I wish I didn't have to learn English hard.",
+    "I didn't have to learn English hard.",
+    "I wish I did not have to learn English hard.",
+    "I did not have to learn English hard."
+   ],
+   "explanation": "Câu ước trái với sự thật ở hiện tại: S + wish + S + V2/ed (phủ định dùng didn't + V-inf).",
+   "hint": "Câu gốc đang ở thì hiện tại đơn thể khẳng định, hãy lùi thì và chuyển sang thể phủ định.",
+   "translation": "Dịch: Tôi ước gì mình không phải học tiếng Anh vất vả."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "They had a lot of homework last Monday.",
+   "keyword": "",
+   "secondSentenceTemplate": "They wish ______",
+   "answer": "They wish they hadn't had a lot of homework last Monday.",
+   "acceptedAnswers": [
+    "They wish they hadn't had a lot of homework last Monday.",
+    "they hadn't had a lot of homework last Monday.",
+    "They wish they had not had a lot of homework last Monday.",
+    "they had not had a lot of homework last Monday."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'last Sunday', đề là 'last Monday'.\nCâu ước trái với sự thật trong quá khứ: S + wish + S + had (not) + V3/ed.",
+   "hint": "Chú ý thì quá khứ đơn và trạng từ thời gian đã qua để lùi thì và đổi thể câu cho đúng.",
+   "translation": "Dịch: Họ ước gì thứ Hai tuần trước họ đã không có nhiều bài tập về nhà."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "Cuc wishes she were a famous singer.",
+   "keyword": "",
+   "secondSentenceTemplate": "If only ______",
+   "answer": "If only she were a famous singer.",
+   "acceptedAnswers": [
+    "If only she were a famous singer.",
+    "she were a famous singer.",
+    "If only Cuc were a famous singer.",
+    "Cuc were a famous singer.",
+    "If only she was a famous singer.",
+    "she was a famous singer.",
+    "If only Cuc was a famous singer.",
+    "Cuc was a famous singer."
+   ],
+   "explanation": "Chuyển đổi tương đương giữa 'S + wish(es) + clause' và 'If only + clause' (động từ 'to be' giữ nguyên ở dạng giả định).",
+   "hint": "Thay thế cụm 'Cuc wishes' bằng cấu trúc cảm thán mang nghĩa 'giá như' và giữ nguyên vế ước.",
+   "translation": "Dịch: Giá như Cúc (cô ấy) là một ca sĩ nổi tiếng."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "He doesn't like playing sports.",
+   "keyword": "",
+   "secondSentenceTemplate": "He wishes ______",
+   "answer": "He wishes he liked playing sports.",
+   "acceptedAnswers": [
+    "He wishes he liked playing sports.",
+    "he liked playing sports."
+   ],
+   "explanation": "Câu ước trái với hiện tại: S + wish + S + V2/ed (đổi từ phủ định sang khẳng định).",
+   "hint": "Câu gốc ở hiện tại đơn phủ định, cần bỏ trợ động từ phủ định và lùi động từ chính về quá khứ đơn.",
+   "translation": "Dịch: Anh ấy ước gì mình thích chơi thể thao."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "It was so hot last Sunday.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish it hadn't been so hot last Sunday.",
+   "acceptedAnswers": [
+    "I wish it hadn't been so hot last Sunday.",
+    "it hadn't been so hot last Sunday.",
+    "I wish it had not been so hot last Sunday.",
+    "it had not been so hot last Sunday."
+   ],
+   "explanation": "Câu ước trái với quá khứ: S + wish + S + had (not) + V3/ed (với 'be' chuyển thành 'hadn't been').",
+   "hint": "Nhận diện động từ 'to be' ở quá khứ đơn và mốc thời gian đã qua để dùng câu ước loại 3.",
+   "translation": "Dịch: Tôi ước gì Chủ nhật tuần trước trời đã không nóng đến thế."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "Minh doesn't take part in playing tennis with us.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish Minh took part in playing tennis with us.",
+   "acceptedAnswers": [
+    "I wish Minh took part in playing tennis with us.",
+    "Minh took part in playing tennis with us."
+   ],
+   "explanation": "Câu ước trái với hiện tại: S + wish + S + V2/ed ('take' lùi về 'took').",
+   "hint": "Câu gốc ở hiện tại đơn phủ định, khi viết lại cần chuyển sang khẳng định và lùi về quá khứ đơn.",
+   "translation": "Dịch: Tôi ước gì Minh tham gia chơi quần vợt cùng chúng tôi."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "My grandfather wishes he could live in Danang with us.",
+   "keyword": "",
+   "secondSentenceTemplate": "If only ______",
+   "answer": "If only he could live in Danang with us.",
+   "acceptedAnswers": [
+    "If only he could live in Danang with us.",
+    "he could live in Danang with us.",
+    "If only my grandfather could live in Danang with us.",
+    "my grandfather could live in Danang with us."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'leave' (rời đi), đúng là live (sống).\nCấu trúc 'If only + S + could + V-inf' tương đương với 'S + wish(es) + S + could + V-inf'.",
+   "hint": "Sử dụng cấu trúc 'If only' để diễn tả lại chính điều ước đó với nghĩa 'giá như'.",
+   "translation": "Dịch: Giá như ông tôi (ông ấy) có thể sống ở Đà Nẵng cùng chúng tôi."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "I didn't buy a new phone last evening.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had bought a new phone last evening.",
+   "acceptedAnswers": [
+    "I wish I had bought a new phone last evening.",
+    "I had bought a new phone last evening."
+   ],
+   "explanation": "Câu ước trái với quá khứ: S + wish + S + had + V3/ed ('buy' chuyển thành 'had bought').",
+   "hint": "Câu gốc ở quá khứ đơn phủ định, cần lùi về quá khứ hoàn thành và chuyển sang khẳng định.",
+   "translation": "Dịch: Tôi ước gì tối qua tôi đã mua một chiếc điện thoại mới."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "My team and I didn't go to the cinema yesterday because it rained.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish my team and I had gone to the cinema yesterday.",
+   "acceptedAnswers": [
+    "I wish my team and I had gone to the cinema yesterday.",
+    "my team and I had gone to the cinema yesterday.",
+    "I wish we had gone to the cinema yesterday.",
+    "we had gone to the cinema yesterday.",
+    "I wish it hadn't rained yesterday.",
+    "it hadn't rained yesterday.",
+    "I wish it had not rained yesterday.",
+    "it had not rained yesterday."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'they had gone', chủ ngữ phải là my team and I / we.\nCâu ước trái với quá khứ: S + wish + S + had (not) + V3/ed.",
+   "hint": "Có thể chọn một trong hai mệnh đề (nguyên nhân hoặc kết quả) ở quá khứ đơn để lùi về quá khứ hoàn thành và đổi thể.",
+   "translation": "Dịch: Tôi ước gì hôm qua tôi và đội của mình đã đi xem phim. / Tôi ước gì hôm qua trời đã không mưa."
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "Lan wants to go shopping with her sister now.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan wishes ______",
+   "answer": "Lan wishes she could go shopping with her sister now.",
+   "acceptedAnswers": [
+    "Lan wishes she could go shopping with her sister now.",
+    "she could go shopping with her sister now.",
+    "Lan wishes she were going shopping with her sister now.",
+    "she were going shopping with her sister now."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'he could go to the shopping' → she could go shopping.\nCâu ước về khả năng hoặc mong muốn ở hiện tại: S + wish + S + could + V-inf.",
+   "hint": "Chuyển mong muốn ở hiện tại ('wants to...') sang câu ước về khả năng/mong muốn ở hiện tại.",
+   "translation": "Dịch: Lan ước gì bây giờ cô ấy có thể đi mua sắm cùng chị gái mình."
+  }
+ ]
+}

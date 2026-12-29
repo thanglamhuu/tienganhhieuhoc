@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 9: Câu bị động (Passive Voice)",
+ "description": "Công thức bị động theo thì, bị động với động từ chỉ ý kiến (It is said…), bị động nhờ vả (have/get sth done)",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 1. Chuyển các câu sau thành câu bị động"
+  },
+  {
+   "file": "BT2_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 2. Chuyển các câu với động từ tường thuật sang câu bị động (2 cách)"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Chuyển các câu sau thành câu bị động chỉ sự nhờ vả"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn đáp án đúng"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 8: Câu ước (Wishes)", bài tập "BT 2. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. I wish I ___ speak Spanish.  A. should  B. could  C. can  D. will  → đáp án: B
+2. My sister wishes she ___ to play the piano when she was young.  A. learnt  B. would learn  C. had learnt  D. would have learnt  → đáp án: C
+3. I wish someone ___ to help me with that word tomorrow.  A. offer  B. offered  C. would offer  D. had offered  → đáp án: C
+4. I wish I ___ there for my holiday this year. I didn't enjoy it.  A. didn't go  B. hadn't gone  C. wouldn't go  D. would rather go  → đáp án: B
+5. He wishes he ___ the examination last month.  A. didn't fail  B. hadn't failed  C. weren't failing  D. couldn't have failed  → đáp án: B
+6. I wish he ___ to me more often.  A. writes  B. wrote  C. have written  D. is writing  → đáp án: B
+7. I wish he ___ more time now to help you with your lesson.  A. have  B. had  C. would have  D. had had  → đáp án: B
+8. I wish I ___ psychology when I was a college student.  A. had studied  B. would study  C. studied  D. study  → đáp án: A
+9. If only I ___ play the guitar as well as you.  A. would  B. should  C. could  D. might  → đáp án: C
+10. I wish I ___ my letter of application earlier.  A. wrote  B. had written  C. could write  D. should write  → đáp án: B
+11. He spent only three years in college. He wishes he ___.  A. had finished  B. finished  C. will finish  D. will have finished  → đáp án: A
+12. He won't apologize for breaking it. I wish ___.  A. he would  B. he did  C. he didn't  D. he will  → đáp án: A
+13. My friend won't lend me his car. I wish ___.  A. he lent me his car  B. he didn't lend me his car  C. he would lend me his car  D. he will lend me his car  → đáp án: C
+14. My mother isn't free today. I wish ___.  A. my mother is free today  B. my mother won't be busy today  C. my mother would be free today  D. my mother were free today  → đáp án: D
+15. I'm afraid our team will lose the game today. I wish ___.  A. our team won the game today  B. our team would win the game today  C. our team had won the game today  D. our team didn't lose the game today  → đáp án: B
+16. It wasn't fine yesterday. I wish ___.  A. it was fine yesterday  B. it would be fine yesterday  C. it will be fine yesterday  D. it had been fine yesterday  → đáp án: D
+17. My friends didn't take part in the game. I wish ___.  A. my friends took part in the game  B. my friends had taken part in the game  C. my friends would take part in the game  D. my friends did take part in the game  → đáp án: B
+18. My sister can't speak Vietnamese.  A. I wish my sister to speak Vietnamese.  B. I wish my sister could speak Vietnamese.  C. Speaking Vietnamese is a wish.  D. My sister wishes to be spoken Vietnamese.  → đáp án: B
+19. It's a pity. I can't play chess.  A. I wish I can play chess.  B. I wish I could played chess.  C. I wish I play chess.  D. I wish I could play chess.  → đáp án: D
+20. Lan didn't apply for the job in the library and regrets it now.  A. Lan wishes she had applied for the job in the library.  B. Lan wishes she have applied for the job in the library.  C. Lan wishes she has applied for the job in the library.  D. Lan wishes she applies for the job in the library.  → đáp án: A

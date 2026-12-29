@@ -1,0 +1,174 @@
+{
+ "title": "BT 5. Chia động từ trong câu điều kiện hỗn hợp",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hỗn hợp: **If + had V3, would + V (now)** hoặc **If + QKĐ, would have V3**. Nhìn mốc thời gian của từng vế.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt5_1",
+   "sentence": "She (get) [gap] angry if you had told her.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have got",
+      "would have gotten",
+      "would get"
+     ],
+     "explanation": "📝 Sách cho 'would get'. Vế if ở quá khứ (had told) nên loại 3 'would have got' tự nhiên hơn; cả hai được chấp nhận. Mệnh đề If có 'had told'; nếu kết quả xảy ra trong quá khứ dùng 'would have got/gotten' (loại 3), còn nếu kết quả kéo dài đến hiện tại dùng 'would get' (hỗn hợp 3-2)."
+    }
+   ],
+   "hint": "Mệnh đề If ở quá khứ hoàn thành ('had told'), vế chính không có trạng từ thời gian rõ ràng nên cần xét ngữ cảnh quá khứ hay hiện tại.",
+   "translation": "Dịch: Cô ấy sẽ tức giận (hoặc đã tức giận) nếu bạn nói với cô ấy."
+  },
+  {
+   "id": "bt5_2",
+   "sentence": "If they (support) [gap] our product when we asked them, they would get a discount now.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had supported"
+     ],
+     "explanation": "Mệnh đề chính có 'would get ... now' (kết quả hiện tại) còn vế If có 'when we asked them' (giả thiết quá khứ), nên đây là câu điều kiện hỗn hợp 3-2; vế If chia quá khứ hoàn thành 'had + V3/ed'."
+    }
+   ],
+   "hint": "Đây là câu điều kiện hỗn hợp 3-2: kết quả có 'now' ở hiện tại, nhưng vế If có 'when we asked them' trong quá khứ.",
+   "translation": "Dịch: Nếu họ ủng hộ sản phẩm của chúng ta khi chúng ta nhờ, thì bây giờ họ đã được giảm giá."
+  },
+  {
+   "id": "bt5_3",
+   "sentence": "If you (have) [gap] something to eat in the morning, you wouldn't feel sick now.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had had"
+     ],
+     "explanation": "Câu điều kiện hỗn hợp 3-2 (giả thiết ở quá khứ 'in the morning', kết quả ở hiện tại 'now') nên mệnh đề If chia quá khứ hoàn thành: trợ động từ 'had' + quá khứ phân từ 'had'."
+    }
+   ],
+   "hint": "Vế chính có 'wouldn't feel sick now' (hiện tại), còn vế If có 'in the morning' (quá khứ); chú ý dùng đúng hai chữ 'had' khi động từ chính là 'have'.",
+   "translation": "Dịch: Nếu sáng nay bạn ăn gì đó, thì bây giờ bạn đã không thấy mệt/buồn nôn."
+  },
+  {
+   "id": "bt5_4",
+   "sentence": "I wouldn't risk it if I (be) [gap] you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "were",
+      "was",
+      "had been"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'had been'. Lời khuyên 'nếu tôi là bạn' dùng loại 2: if I **were** you. Câu điều kiện loại 2 diễn tả lời khuyên với mẫu câu cố định 'If I were you' (trong văn nói thân mật cũng có thể dùng 'was')."
+    }
+   ],
+   "hint": "Mệnh đề chính dùng 'wouldn't risk' (loại 2), kết hợp cấu trúc giả định quen thuộc 'Nếu tôi là bạn'.",
+   "translation": "Dịch: Tôi sẽ không mạo hiểm làm điều đó nếu tôi là bạn."
+  },
+  {
+   "id": "bt5_5",
+   "sentence": "The chicken isn't very good. It (taste) [gap] better if you had put some spices on it.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would taste"
+     ],
+     "explanation": "Giả thiết nằm ở quá khứ ('had put some spices') nhưng kết quả ở hiện tại ('The chicken isn't very good') nên dùng câu điều kiện hỗn hợp 3-2; mệnh đề chính dùng 'would + V nguyên thể'."
+    }
+   ],
+   "hint": "Câu trước có 'isn't very good' (hiện tại) và vế If có 'had put' (quá khứ); đây là câu điều kiện hỗn hợp 3-2.",
+   "translation": "Dịch: Món gà không ngon lắm. Nó sẽ ngon hơn nếu bạn cho thêm ít gia vị."
+  },
+  {
+   "id": "bt5_6",
+   "sentence": "If the hotel in Paris had been full, we (stay) [gap] somewhere else.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would have stayed",
+      "would stay"
+     ],
+     "explanation": "📝 Sách cho 'would stay'. Theo ngữ cảnh quá khứ, 'would have stayed' (loại 3) chuẩn hơn; cả hai được chấp nhận. Mệnh đề If có 'had been full' (quá khứ hoàn thành); mệnh đề chính dùng 'would have + V3/ed' (loại 3) cho hành động đã qua, hoặc 'would + V' (hỗn hợp 3-2) nếu nói về tình trạng hiện tại."
+    }
+   ],
+   "hint": "Vế If có 'had been full' (quá khứ hoàn thành); chú ý xác định xem kết quả ở đây thuộc quá khứ hay hiện tại.",
+   "translation": "Dịch: Nếu khách sạn ở Paris đã hết phòng, chúng tôi đã ở một nơi khác (hoặc sẽ ở nơi khác)."
+  },
+  {
+   "id": "bt5_7",
+   "sentence": "How would you explain the meaning of this word if you (not know) [gap] it?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't know",
+      "did not know",
+      "hadn't known",
+      "had not known"
+     ],
+     "explanation": "📝 Sách cho 'hadn't known'; 'didn't know' (loại 2) cũng đúng. Mệnh đề chính có 'would you explain' (loại 2) nên mệnh đề If chia quá khứ đơn thể phủ định 'didn't know' (cũng có thể dùng quá khứ hoàn thành 'hadn't known' theo hướng hỗn hợp 3-2)."
+    }
+   ],
+   "hint": "Mệnh đề chính hỏi 'How would you explain' (loại 2); hãy chia vế If ở thể phủ định cho phù hợp.",
+   "translation": "Dịch: Bạn sẽ giải thích nghĩa của từ này như thế nào nếu bạn không biết nó?"
+  },
+  {
+   "id": "bt5_8",
+   "sentence": "We (not be) [gap] angry if you had refused the dinner.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wouldn't have been",
+      "would not have been",
+      "wouldn't be",
+      "would not be"
+     ],
+     "explanation": "📝 Sách cho 'wouldn't be'; 'wouldn't have been' (loại 3) chuẩn hơn. Mệnh đề If chia quá khứ hoàn thành ('had refused'); mệnh đề chính có thể dùng 'wouldn't have been' (kết quả trong quá khứ) hoặc 'wouldn't be' (kết quả ở hiện tại)."
+    }
+   ],
+   "hint": "Vế If có 'had refused' (quá khứ hoàn thành); hãy chia thể phủ định ở mệnh đề chính theo loại 3 hoặc hỗn hợp 3-2.",
+   "translation": "Dịch: Chúng tôi đã không giận (hoặc sẽ không giận) nếu bạn từ chối bữa tối."
+  },
+  {
+   "id": "bt5_9",
+   "sentence": "If I (not be) [gap] in a hurry when I got up, I wouldn't catch the train.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hadn't been",
+      "had not been"
+     ],
+     "explanation": "📝 Câu gốc hơi ngược nghĩa (không vội thì lẽ ra bắt kịp tàu); chỉ cần chia theo đề: hadn't been. Mệnh đề If có dấu hiệu quá khứ 'when I got up' nên chia thì quá khứ hoàn thành thể phủ định: 'hadn't been' (had not been)."
+    }
+   ],
+   "hint": "Cụm 'when I got up' chỉ thời điểm trong quá khứ; hãy chia động từ 'be' ở thể phủ định thì quá khứ hoàn thành.",
+   "translation": "Dịch: Nếu lúc thức dậy tôi không vội vàng, tôi đã không bắt kịp/lỡ chuyến tàu (theo nguyên văn đề bài)."
+  },
+  {
+   "id": "bt5_10",
+   "sentence": "She would get fat if she (not stop) [gap] eating.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't stop",
+      "did not stop",
+      "hadn't stopped",
+      "had not stopped"
+     ],
+     "explanation": "📝 Sách cho 'hadn't stopped'; với 'would get fat' (loại 2) dùng 'didn't stop' tự nhiên hơn. Mệnh đề chính có 'would get fat' (loại 2) nên mệnh đề If chia quá khứ đơn thể phủ định 'didn't stop' (câu điều kiện loại 2 giả định thói quen hiện tại)."
+    }
+   ],
+   "hint": "Mệnh đề chính dùng 'would get fat' (loại 2); hãy chia động từ phủ định ở vế If theo đúng cấu trúc.",
+   "translation": "Dịch: Cô ấy sẽ béo lên nếu cô ấy không ngừng ăn."
+  }
+ ]
+}

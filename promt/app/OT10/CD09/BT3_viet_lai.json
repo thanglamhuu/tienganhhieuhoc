@@ -1,0 +1,169 @@
+{
+ "title": "BT 3. Chuyển các câu sau thành câu bị động chỉ sự nhờ vả",
+ "type": "key_word_transformation",
+ "instruction": "Dùng **have / get + sth + V3 (+ by sb)**. Bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "They have her tell the story again.",
+   "keyword": "",
+   "secondSentenceTemplate": "They have ______",
+   "answer": "They have the story told again by her.",
+   "acceptedAnswers": [
+    "They have the story told again by her.",
+    "the story told again by her.",
+    "They have the story told again.",
+    "the story told again."
+   ],
+   "explanation": "Cấu trúc bị động nhờ vả: S + have + O (vật) + V3/ed + (by O người). Trong câu này ta đổi 'the story' lên trước 'told'.",
+   "hint": "Áp dụng cấu trúc nhờ vả bị động với động từ 'have': đưa tân ngữ chỉ vật lên trước V3/ed.",
+   "translation": "Dịch: Họ nhờ cô ấy kể lại câu chuyện một lần nữa."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "John gets his sister to clean his shirt.",
+   "keyword": "",
+   "secondSentenceTemplate": "John gets ______",
+   "answer": "John gets his shirt cleaned by his sister.",
+   "acceptedAnswers": [
+    "John gets his shirt cleaned by his sister.",
+    "his shirt cleaned by his sister.",
+    "John gets his shirt cleaned.",
+    "his shirt cleaned."
+   ],
+   "explanation": "Cấu trúc bị động nhờ vả với 'get' cũng giống 'have': S + get + O (vật) + V3/ed + (by O người).",
+   "hint": "Chú ý chuyển từ cấu trúc chủ động với 'get' sang cấu trúc bị động với 'get'.",
+   "translation": "Dịch: John nhờ em/chị gái giặt áo sơ mi của mình."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "Anne had had a friend type her composition.",
+   "keyword": "",
+   "secondSentenceTemplate": "Anne had had ______",
+   "answer": "Anne had had her composition typed by a friend.",
+   "acceptedAnswers": [
+    "Anne had had her composition typed by a friend.",
+    "her composition typed by a friend."
+   ],
+   "explanation": "Dùng cấu trúc S + had had + O (vật) + V3/ed + by O (người). Ở đây 'her composition' được đưa lên trước 'typed'.",
+   "hint": "Giữ nguyên thì quá khứ hoàn thành 'had had' và đảo vị trí tân ngữ chỉ vật.",
+   "translation": "Dịch: Anne đã nhờ một người bạn đánh máy bài luận của cô ấy."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "Rick will have a barber cut his hair.",
+   "keyword": "",
+   "secondSentenceTemplate": "Rick will have ______",
+   "answer": "Rick will have his hair cut by a barber.",
+   "acceptedAnswers": [
+    "Rick will have his hair cut by a barber.",
+    "his hair cut by a barber.",
+    "Rick will have his hair cut.",
+    "his hair cut."
+   ],
+   "explanation": "Áp dụng cấu trúc S + will have + O (vật) + V3/ed + (by O người). 'by a barber' có thể lược bỏ vì nghề cắt tóc là hiển nhiên.",
+   "hint": "Chú ý động từ bất quy tắc 'cut' có dạng V3 giống hệt nguyên mẫu.",
+   "translation": "Dịch: Rick sẽ đi cắt tóc (nhờ thợ cắt tóc)."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "I will get the dressmaker to make a new dress.",
+   "keyword": "",
+   "secondSentenceTemplate": "I will get ______",
+   "answer": "I will get a new dress made by the dressmaker.",
+   "acceptedAnswers": [
+    "I will get a new dress made by the dressmaker.",
+    "a new dress made by the dressmaker."
+   ],
+   "explanation": "Thì tương lai đơn kết hợp bị động nhờ vả: S + will get + O (vật) + V3/ed + by O (người).",
+   "hint": "Đổi cấu trúc chủ động 'get sb to do sth' sang bị động 'get sth done'.",
+   "translation": "Dịch: Tôi sẽ nhờ thợ may may một chiếc váy mới."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "He had a mechanic repair his car.",
+   "keyword": "",
+   "secondSentenceTemplate": "He had ______",
+   "answer": "He had his car repaired by a mechanic.",
+   "acceptedAnswers": [
+    "He had his car repaired by a mechanic.",
+    "his car repaired by a mechanic.",
+    "He had his car repaired.",
+    "his car repaired."
+   ],
+   "explanation": "Dùng cấu trúc S + had + O (vật) + V3/ed + (by O người). Cụm 'by a mechanic' có thể lược bỏ nếu ngữ cảnh đã rõ.",
+   "hint": "Chú ý động từ chính 'had' ở thì quá khứ đơn và dạng V3 của động từ 'repair'.",
+   "translation": "Dịch: Anh ấy đã nhờ thợ sửa xe sửa chiếc ô tô của mình."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "She often gets the technician to maintain the heater.",
+   "keyword": "",
+   "secondSentenceTemplate": "She often gets ______",
+   "answer": "She often gets the heater maintained by the technician.",
+   "acceptedAnswers": [
+    "She often gets the heater maintained by the technician.",
+    "the heater maintained by the technician."
+   ],
+   "explanation": "Áp dụng cấu trúc S + often gets + O (vật) + V3/ed + by O (người).",
+   "hint": "Giữ nguyên trạng từ tần suất 'often' và chuyển phần sau 'gets' sang thể bị động nhờ vả.",
+   "translation": "Dịch: Cô ấy thường nhờ kỹ thuật viên bảo trì máy sưởi."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "They had the police arrest the shoplifter.",
+   "keyword": "",
+   "secondSentenceTemplate": "They had ______",
+   "answer": "They had the shoplifter arrested by the police.",
+   "acceptedAnswers": [
+    "They had the shoplifter arrested by the police.",
+    "the shoplifter arrested by the police."
+   ],
+   "explanation": "Dùng cấu trúc S + had + O (người bị tác động) + V3/ed + by O (người thực hiện).",
+   "hint": "Nhận diện đâu là tân ngữ chịu tác động (kẻ trộm vặt) để đưa lên trước V3/ed.",
+   "translation": "Dịch: Họ đã nhờ cảnh sát bắt giữ kẻ trộm vặt."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "Are you going to have the shoemaker repair your shoes?",
+   "keyword": "",
+   "secondSentenceTemplate": "Are you going to have ______",
+   "answer": "Are you going to have your shoes repaired by the shoemaker?",
+   "acceptedAnswers": [
+    "Are you going to have your shoes repaired by the shoemaker?",
+    "your shoes repaired by the shoemaker?",
+    "Are you going to have your shoes repaired?",
+    "your shoes repaired?"
+   ],
+   "explanation": "Áp dụng bị động nhờ vả trong câu hỏi: Are you going to have + O (vật) + V3/ed + by O (người)?.",
+   "hint": "Giữ nguyên cấu trúc câu hỏi thì tương lai gần và chỉ biến đổi cụm sau 'have'.",
+   "translation": "Dịch: Bạn có định đi nhờ thợ đóng giày sửa đôi giày của mình không?"
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "I must have the dentist check my teeth.",
+   "keyword": "",
+   "secondSentenceTemplate": "I must have ______",
+   "answer": "I must have my teeth checked by the dentist.",
+   "acceptedAnswers": [
+    "I must have my teeth checked by the dentist.",
+    "my teeth checked by the dentist.",
+    "I must have my teeth checked.",
+    "my teeth checked."
+   ],
+   "explanation": "Dùng cấu trúc S + must have + O (vật) + V3/ed + (by O người). 'by the dentist' có thể lược bỏ vì ai cũng hiểu nha sĩ là người khám răng.",
+   "hint": "Giữ nguyên động từ khuyết thiếu 'must have' và chuyển phần sau sang dạng nhờ vả bị động.",
+   "translation": "Dịch: Tôi phải đi nhờ nha sĩ kiểm tra răng của mình."
+  }
+ ]
+}

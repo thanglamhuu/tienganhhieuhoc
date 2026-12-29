@@ -1,0 +1,49 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 14: Mạo từ (Articles)", bài tập "BT 2. Điền các mạo từ a, an, the hoặc Ø vào chỗ trống". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "alt": mảng, mỗi chỗ trống một mảng các đáp án KHÁC cũng đúng ngữ pháp và hợp nghĩa (chưa có trong đáp án đã cho), không có thì [];
+5) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"alt":[[...],...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. My sister often goes to ___ church by ___ bus.  → đáp án: x/Ø/- | x/Ø/-
+2. Mel's mother is in ___ hospital, so we went to visit her last night.  → đáp án: x/Ø/-/the
+3. Rita is studying ___ English and ___ Maths this semester.  → đáp án: x/Ø/- | x/Ø/-
+4. Do you know ___ man who is waiting for the bus over there?  → đáp án: the
+5. Please give me ___ cup of ___ coffee with ___ cream and ___ sugar.  → đáp án: a | x/Ø/- | x/Ø/- | x/Ø/-
+6. ___ big books which are on ___ table are for my history class.  → đáp án: the | the
+7. My ___ car is four years old, and it still runs well.  → đáp án: x/Ø/-
+8. There are only ___ few seats for tonight's musical.  → đáp án: a
+9. ___ chair that you are sitting in is broken.  → đáp án: the
+10. The Civil War was fought in ___ United States between 1861 and 1865.  → đáp án: the
+11. We went by ___ train to the west of England.  → đáp án: x/Ø/-
+12. ___ people who live in ___ Scotland are called the Scots.  → đáp án: the | x/Ø/-
+13. This house is very nice. Has it got ___ garden?  → đáp án: a
+14. There isn't ___ airport near where I live. ___ nearest airport is 70 miles away.  → đáp án: an | the
+15. ___ deaf are unable to hear anything.  → đáp án: the
+16. ___ tea is produced in Thai Nguyen.  → đáp án: x/Ø/-
+17. I wish today were on ___ Sunday.  → đáp án: x/Ø/-/a
+18. I often have ___ breakfast at 6:00 am and ___ lunch at 11:00 am.  → đáp án: x/Ø/- | x/Ø/-
+19. ___ Smiths are going to Halong Bay next summer.  → đáp án: the
+20. If I won the lottery, first I would buy ___ piece of land in the country.  → đáp án: a
+21. This morning I bought a newspaper and ___ magazine. ___ newspaper is in my bag but I don't know where I put ___ magazine.  → đáp án: a | the | the
+22. Maria comes from ___ United States. She is ___ American girl.  → đáp án: the | an
+23. The boy said: "___ Moon is bigger than ___ Earth."  → đáp án: the | the
+24. On our trip to ___ Spain, we crossed ___ Atlantic Ocean.  → đáp án: x/Ø/- | the
+25. Rita plays ___ violin and her sister plays ___ guitar.  → đáp án: the | the
+26. ___ farmers who are working hard on their land almost get nothing for their lifetime.  → đáp án: the
+27. When do you hope to go to ___ university?  → đáp án: x/Ø/-
+28. He is ___ one-eyed man.  → đáp án: a
+29. There is ___ useful method of learning English.  → đáp án: a
+30. She is ___ nurse, so her work is to take care of ___ sick.  → đáp án: a | the
+31. Summer is ___ warmest season but ___ summer of 1971 was unusually cool.  → đáp án: the | the
+32. ___ blind are ___ people who can't see anything.  → đáp án: the | the
+33. There is ___ onion left in the fridge.  → đáp án: an
+34. My hometown is on the bank of ___ Hong river.  → đáp án: the
+35. There are billions of stars in ___ space.  → đáp án: x/Ø/-/the
+36. Did you watch "Titanic" on ___ television or at ___ cinema?  → đáp án: x/Ø/-/the | the
+37. After ___ lunch, we went for a walk by ___ sea.  → đáp án: x/Ø/- | the
+38. Peru is ___ country in South America. ___ capital is Lima.  → đáp án: a | the
+39. Life is not so easy for ___ unemployed.  → đáp án: the
+40. A man and a woman were standing outside my house. ___ man looked English but I think ___ woman was foreign.  → đáp án: the | the

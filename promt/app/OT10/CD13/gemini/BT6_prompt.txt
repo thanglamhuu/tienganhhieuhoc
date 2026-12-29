@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 13: Câu điều kiện (Conditional Sentences)", bài tập "BT 6. Chọn đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. I would have visited you before if there ___ quite a lot of people in your house.  A. hadn't  B. hadn't been  C. wouldn't be  D. wasn't  → đáp án: B
+2. If you had caught the bus, you ___ late for work.  A. wouldn't have been  B. would have been  C. wouldn't be  D. would be  → đáp án: A
+3. If I ___, I would express my feelings.  A. were asked  B. would ask  C. had been asked  D. asked  → đáp án: D
+4. If ___ as I told her, she would have succeeded.  A. she has done  B. she had done  C. she does  D. she did  → đáp án: B
+5. Will you be angry if I ___ your pocket dictionary?  A. stole  B. have stolen  C. were to steal  D. steal  → đáp án: D
+6. You made a mistake by telling her a lie. It ___ better if you ___ to her.  A. would have been / hadn't lied  B. would be / didn't lie  C. will be / don't lie  D. would be / hadn't lied  → đáp án: A
+7. John would be taking a great risk if he ___ his money in that business.  A. would invest  B. invested  C. had invested  D. invests  → đáp án: B
+8. She wouldn't have given them all that money if we ___ her to.  A. wouldn't advise  B. won't advise  C. hadn't advised  D. didn't advise  → đáp án: C
+9. If the tree hadn't been so high, he ___ it up to take his kite down.  A. could have climbed  B. climb  C. is climbing  D. climbed  → đáp án: A
+10. If the wall weren't so high, he ___ it up to take his ball down.  A. climbed  B. could climb  C. is climbing  D. climb  → đáp án: B
+11. If I ___ her phone number, I ___ her last night.  A. had known / could have phoned  B. knew / would have phoned  C. know / can phone  D. knew / could phone  → đáp án: A
+12. If he ___ the truth, the police wouldn't arrest him.  A. tells  B. told  C. had told  D. would tell  → đáp án: B
+13. If you press that button, what ___?  A. would happen  B. would have happened  C. will happen  D. happen  → đáp án: C
+14. She says if she had realized that the traffic lights were red, she ___.  A. would have stopped  B. could stop  C. stopped  D. would stop  → đáp án: A
+15. I am very thin. I think, if I ___ smoking, I might get fat.  A. stop  B. had stopped  C. will stop  D. stopped  → đáp án: D
+16. If I ___ that yesterday, I ___ them.  A. had discovered / would inform  B. had discovered / would have informed  C. had discovered / could inform  D. discovered / can inform  → đáp án: B
+17. If you ___ to the course regularly, they ___ a certificate last year.  A. go / gave  B. had gone / would have given  C. go / give  D. went / would give  → đáp án: B
+18. If he ___ the lesson yesterday, he could do the test better today.  A. has reviewed  B. had reviewed  C. will review  D. reviewed  → đáp án: B
+19. If I ___ in London now, I could visit the British Museum.  A. were  B. had been  C. have been  D. would be  → đáp án: A
+20. If it had not rained last night, the roads in the city ___ so slippery now.  A. would not be  B. must not be  C. could not have been  D. would not have been  → đáp án: A

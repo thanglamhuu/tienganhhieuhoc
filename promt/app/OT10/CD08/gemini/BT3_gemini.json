@@ -1,0 +1,88 @@
+[
+  {
+    "n": 1,
+    "check": "",
+    "hint": "Câu gốc đang ở thì hiện tại đơn thể khẳng định, hãy lùi thì và chuyển sang thể phủ định.",
+    "explain": "Câu ước trái với sự thật ở hiện tại: S + wish + S + V2/ed (phủ định dùng didn't + V-inf).",
+    "alt": [],
+    "vi": "Tôi ước gì mình không phải học tiếng Anh vất vả."
+  },
+  {
+    "n": 2,
+    "check": "",
+    "hint": "Chú ý thì quá khứ đơn và trạng từ thời gian đã qua để lùi thì và đổi thể câu cho đúng.",
+    "explain": "Câu ước trái với sự thật trong quá khứ: S + wish + S + had (not) + V3/ed.",
+    "alt": [],
+    "vi": "Họ ước gì thứ Hai tuần trước họ đã không có nhiều bài tập về nhà."
+  },
+  {
+    "n": 3,
+    "check": "Đáp án đúng. Cấu trúc 'If only' tương đương với 'wish'; trong văn viết trang trọng và đề thi vào 10 thường ưu tiên 'were' hơn 'was'.",
+    "hint": "Thay thế cụm 'Cuc wishes' bằng cấu trúc cảm thán mang nghĩa 'giá như' và giữ nguyên vế ước.",
+    "explain": "Chuyển đổi tương đương giữa 'S + wish(es) + clause' và 'If only + clause' (động từ 'to be' giữ nguyên ở dạng giả định).",
+    "alt": [
+      "If only Cuc was a famous singer."
+    ],
+    "vi": "Giá như Cúc (cô ấy) là một ca sĩ nổi tiếng."
+  },
+  {
+    "n": 4,
+    "check": "",
+    "hint": "Câu gốc ở hiện tại đơn phủ định, cần bỏ trợ động từ phủ định và lùi động từ chính về quá khứ đơn.",
+    "explain": "Câu ước trái với hiện tại: S + wish + S + V2/ed (đổi từ phủ định sang khẳng định).",
+    "alt": [],
+    "vi": "Anh ấy ước gì mình thích chơi thể thao."
+  },
+  {
+    "n": 5,
+    "check": "",
+    "hint": "Nhận diện động từ 'to be' ở quá khứ đơn và mốc thời gian đã qua để dùng câu ước loại 3.",
+    "explain": "Câu ước trái với quá khứ: S + wish + S + had (not) + V3/ed (với 'be' chuyển thành 'hadn't been').",
+    "alt": [],
+    "vi": "Tôi ước gì Chủ nhật tuần trước trời đã không nóng đến thế."
+  },
+  {
+    "n": 6,
+    "check": "",
+    "hint": "Câu gốc ở hiện tại đơn phủ định, khi viết lại cần chuyển sang khẳng định và lùi về quá khứ đơn.",
+    "explain": "Câu ước trái với hiện tại: S + wish + S + V2/ed ('take' lùi về 'took').",
+    "alt": [],
+    "vi": "Tôi ước gì Minh tham gia chơi quần vợt cùng chúng tôi."
+  },
+  {
+    "n": 7,
+    "check": "",
+    "hint": "Sử dụng cấu trúc 'If only' để diễn tả lại chính điều ước đó với nghĩa 'giá như'.",
+    "explain": "Cấu trúc 'If only + S + could + V-inf' tương đương với 'S + wish(es) + S + could + V-inf'.",
+    "alt": [],
+    "vi": "Giá như ông tôi (ông ấy) có thể sống ở Đà Nẵng cùng chúng tôi."
+  },
+  {
+    "n": 8,
+    "check": "",
+    "hint": "Câu gốc ở quá khứ đơn phủ định, cần lùi về quá khứ hoàn thành và chuyển sang khẳng định.",
+    "explain": "Câu ước trái với quá khứ: S + wish + S + had + V3/ed ('buy' chuyển thành 'had bought').",
+    "alt": [],
+    "vi": "Tôi ước gì tối qua tôi đã mua một chiếc điện thoại mới."
+  },
+  {
+    "n": 9,
+    "check": "Đáp án đúng. Có thể ước trái với kết quả ('didn't go' → 'had gone') hoặc ước trái với nguyên nhân ('rained' → 'hadn't rained').",
+    "hint": "Có thể chọn một trong hai mệnh đề (nguyên nhân hoặc kết quả) ở quá khứ đơn để lùi về quá khứ hoàn thành và đổi thể.",
+    "explain": "Câu ước trái với quá khứ: S + wish + S + had (not) + V3/ed.",
+    "alt": [
+      "I wish my team and I had gone to the cinema yesterday because it hadn't rained."
+    ],
+    "vi": "Tôi ước gì hôm qua tôi và đội của mình đã đi xem phim. / Tôi ước gì hôm qua trời đã không mưa."
+  },
+  {
+    "n": 10,
+    "check": "",
+    "hint": "Chuyển mong muốn ở hiện tại ('wants to...') sang câu ước về khả năng/mong muốn ở hiện tại.",
+    "explain": "Câu ước về khả năng hoặc mong muốn ở hiện tại: S + wish + S + could + V-inf.",
+    "alt": [
+      "Lan wishes she were going shopping with her sister now."
+    ],
+    "vi": "Lan ước gì bây giờ cô ấy có thể đi mua sắm cùng chị gái mình."
+  }
+]

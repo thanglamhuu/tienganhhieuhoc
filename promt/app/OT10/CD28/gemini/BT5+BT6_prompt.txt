@@ -1,0 +1,36 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 28: Kĩ năng đọc hiểu (Reading Comprehension)", bài tập "BT 5. Đọc đoạn văn và chọn đáp án đúng"; "BT 6. Đọc đoạn văn và chọn đáp án đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
+Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
+
+--- BT 5. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+Modern life is impossible without travelling. The fastest way of travelling is by air. With a modern airliner you can travel in one day to places which it took a month or more to get to a hundred years ago.
+
+Travelling by train is slower than by air, but it has its advantages. You can see the country you are travelling through. Modern trains have comfortable seats and dining cars. **They** make even the longest journey enjoyable.
+
+Some people prefer to travel by sea when it is possible. There are large liners and river boats. You can visit many other countries and different places. Travelling by sea is a very pleasant way to spend a holiday.
+
+Many people like to travel by car. You can make your own timetable. You can travel three or four hundred miles or only fifty or one hundred miles a day, just as you like. You can stop wherever you wish - where there is something interesting to see, at a good restaurant where you can enjoy a good meal, or at a hotel to spend the night. That is why travelling by car is popular for pleasure trips, while people usually take a train or a plane when they are travelling on business.
+Câu hỏi:
+BT5.1. From the passage we know the fastest way of travelling is ___.  A. by car  B. by train  C. by air  D. by sea  → đáp án: C
+BT5.2. If we travel by car, we can ___.  A. make the longest journey enjoyable  B. make our own timetable  C. travel to a very far place in several minutes  D. travel only fifty or one hundred miles a day  → đáp án: B
+BT5.3. The underlined word "They" in the passage refers to ___.  A. modern trains in the country  B. the travellers on the modern trains  C. the slower ways of travelling  D. comfortable seats and dining cars  → đáp án: A
+BT5.4. When people travel on business, they usually take ___.  A. a train or a plane  B. a boat or a train  C. a plane or a car  D. a car or a boat  → đáp án: A
+BT5.5. How many ways of travelling are mentioned in the passage?  A. three  B. four  C. five  D. six  → đáp án: B
+--- BT 6. Đọc đoạn văn và chọn đáp án đúng
+Đoạn văn:
+Moscow, the capital of Russia, is located in the far western part of the country. Since it was first mentioned in the chronicles of 1147, Moscow has played a **vital** role in Russian history. It became the capital of Muscovy (the Grand Principality of Moscow) in the late 13th century; hence, the people of Moscow are known as Muscovites. Today Moscow is not only the political centre of Russia but also the country's most **populous** city and its industrial, cultural, scientific, and educational capital. For more than 600 years Moscow also has been the spiritual centre of the Russian Orthodox Church.
+
+The capital of the Union of Soviet Socialist Republics (U.S.S.R.) until the Union dissolved in 1991, Moscow attracted world attention as a centre of Communist power; indeed, the name of the seat of the former Soviet government and the successor Russian government, the Kremlin, was a synonym for Soviet authority. The dissolution of the U.S.S.R. brought tremendous economic and political change, along with a significant concentration of Russia's wealth, into Moscow.
+Câu hỏi:
+BT6.1. Where is Moscow located?  A. far western part  B. far eastern part  C. southern part  D. northern part  → đáp án: A
+BT6.2. The word "vital" can best be replaced by ___.  A. artificial  B. high  C. essential  D. big  → đáp án: C
+BT6.3. What does the word "populous" mean?  A. charming  B. crowded  C. huge  D. magnificent  → đáp án: B
+BT6.4. Moscow also has been the spiritual centre of the Russian Orthodox Church for ___.  A. unlimited time  B. 600 years  C. less than 600 years  D. more than 600 years  → đáp án: D
+BT6.5. What was the Kremlin a synonym for?  A. the name of the seat  B. Russian government  C. Soviet authority  D. dissolution of the U.S.S.R.  → đáp án: C

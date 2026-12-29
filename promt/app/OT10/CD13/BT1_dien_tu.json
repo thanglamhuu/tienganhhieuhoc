@@ -1,0 +1,230 @@
+{
+ "title": "BT 1. Chia động từ trong câu điều kiện loại 0",
+ "type": "word_bank_gap_fill",
+ "instruction": "Loại 0: **If + HTĐ, HTĐ** (sự thật, thói quen).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "If you [gap] (expose) phosphorus to air, it [gap] (burn).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "expose"
+     ],
+     "explanation": "Mệnh đề If trong câu điều kiện loại 0 dùng thì hiện tại đơn; chủ ngữ 'you' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "burns"
+     ],
+     "explanation": "Mệnh đề chính diễn tả sự thật khoa học dùng thì hiện tại đơn; chủ ngữ 'it' số ít nên thêm 's' vào sau động từ."
+    }
+   ],
+   "hint": "Đây là câu điều kiện loại 0 diễn tả một sự thật hiển nhiên trong khoa học; chú ý chia cả hai vế ở thì hiện tại đơn.",
+   "translation": "Dịch: Nếu bạn để phốt pho tiếp xúc với không khí, nó sẽ bốc cháy."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "If you [gap] (heat) ice, it [gap] (turn) to water.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heat"
+     ],
+     "explanation": "Mệnh đề If của câu điều kiện loại 0 dùng thì hiện tại đơn; đi với chủ ngữ 'you' nên động từ không chia."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "turns"
+     ],
+     "explanation": "Mệnh đề chính dùng thì hiện tại đơn; chủ ngữ 'it' ngôi thứ 3 số ít nên động từ thêm 's'."
+    }
+   ],
+   "hint": "Câu diễn tả hiện tượng vật lý luôn đúng (loại 0); hãy xác định chủ ngữ mỗi vế để chia thì hiện tại đơn cho chuẩn.",
+   "translation": "Dịch: Nếu bạn làm nóng băng, nó sẽ tan thành nước."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "If metal [gap] (get) hot, it [gap] (expand).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "gets"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; danh từ không đếm được 'metal' coi như ngôi thứ 3 số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "expands"
+     ],
+     "explanation": "Mệnh đề chính dùng thì hiện tại đơn; chủ ngữ 'it' số ít nên động từ thêm 's'."
+    }
+   ],
+   "hint": "Sự thật khoa học dùng câu điều kiện loại 0; chú ý cả 'metal' và 'it' đều là chủ ngữ số ít.",
+   "translation": "Dịch: Nếu kim loại nóng lên, nó sẽ giãn nở."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "If you [gap] (stand) in the rain, you [gap] (get) wet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stand"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; với chủ ngữ 'you' thì động từ giữ ở dạng nguyên thể."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Mệnh đề chính dùng thì hiện tại đơn; với chủ ngữ 'you' thì động từ giữ ở dạng nguyên thể."
+    }
+   ],
+   "hint": "Một quy luật tất yếu trong đời sống (loại 0); cả hai vế đều có chủ ngữ là 'you'.",
+   "translation": "Dịch: Nếu bạn đứng dưới mưa, bạn sẽ bị ướt."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "If anyone [gap] (ring) the bell, don't [gap] (open) the door.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rings"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; đại từ bất định 'anyone' được chia như ngôi thứ 3 số ít nên thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "open"
+     ],
+     "explanation": "Mệnh đề chính là câu mệnh lệnh có trợ động từ 'don't' đứng trước, nên theo sau phải là động từ nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Chú ý đại từ bất định 'anyone' luôn đi với động từ số ít, còn vế sau là câu mệnh lệnh phủ định.",
+   "translation": "Dịch: Nếu ai đó bấm chuông, đừng mở cửa."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "If you [gap] (multiply) 6 by 8, you [gap] (get) 48.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "multiply"
+     ],
+     "explanation": "Mệnh đề If của câu điều kiện loại 0 dùng hiện tại đơn; chủ ngữ 'you' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Mệnh đề chính diễn tả kết quả toán học luôn đúng dùng hiện tại đơn; chủ ngữ 'you' nên động từ giữ nguyên."
+    }
+   ],
+   "hint": "Phép toán là một sự thật hiển nhiên (câu điều kiện loại 0), hai vế đều chia hiện tại đơn với chủ ngữ 'you'.",
+   "translation": "Dịch: Nếu bạn nhân 6 với 8, bạn sẽ được 48."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "If anyone [gap] (call), say that I [gap] (be not) at home.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "calls"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; 'anyone' là đại từ bất định số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "am not",
+      "'m not"
+     ],
+     "explanation": "Động từ 'be' chia ở thì hiện tại đơn thể phủ định đi với chủ ngữ 'I'."
+    }
+   ],
+   "hint": "Đại từ bất định 'anyone' chia số ít ở vế If; vế sau là mệnh đề danh từ chỉ trạng thái hiện tại với chủ ngữ 'I'.",
+   "translation": "Dịch: Nếu ai đó gọi, hãy nói rằng tôi không có nhà."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "If you [gap] (go) to the post office, [gap] (mail) this letter for me.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; đi với chủ ngữ 'you' nên động từ giữ nguyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "mail"
+     ],
+     "explanation": "Mệnh đề chính là câu mệnh lệnh khẳng định (ẩn chủ ngữ 'you') nên bắt đầu bằng động từ nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Vế If chia hiện tại đơn bình thường, còn vế chính là một câu mệnh lệnh nhờ vả trực tiếp.",
+   "translation": "Dịch: Nếu bạn đi ra bưu điện, hãy gửi bức thư này giúp tôi nhé."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "David [gap] (be) sick if he [gap] (drink) milk.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Mệnh đề chính (đứng trước) dùng thì hiện tại đơn diễn tả sự thật về thói quen/cơ địa; chủ ngữ 'David' số ít nên 'be' chia thành 'is'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "drinks"
+     ],
+     "explanation": "Mệnh đề If (đứng sau) dùng thì hiện tại đơn; chủ ngữ 'he' số ít nên động từ thêm 's'."
+    }
+   ],
+   "hint": "Lưu ý vị trí mệnh đề If bị đảo ra sau; cả hai chủ ngữ 'David' và 'he' đều là ngôi thứ 3 số ít.",
+   "translation": "Dịch: David bị ốm nếu cậu ấy uống sữa."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "The river [gap] (freeze) if it [gap] (be) very cold.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "freezes"
+     ],
+     "explanation": "Mệnh đề chính dùng thì hiện tại đơn cho hiện tượng tự nhiên; chủ ngữ 'the river' số ít nên động từ thêm 's'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Mệnh đề If dùng thì hiện tại đơn; chủ ngữ 'it' số ít nên động từ 'be' chia thành 'is'."
+    }
+   ],
+   "hint": "Mệnh đề chính đứng trước, mệnh đề If đứng sau; hai chủ ngữ 'the river' và 'it' đều ở dạng số ít.",
+   "translation": "Dịch: Dòng sông sẽ đóng băng nếu trời rất lạnh."
+  }
+ ]
+}

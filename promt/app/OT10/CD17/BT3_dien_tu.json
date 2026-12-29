@@ -1,0 +1,168 @@
+{
+ "title": "BT 3. Chia động từ trong ngoặc ở dạng V-ing hoặc to V có ý nghĩa khác nhau",
+ "type": "word_bank_gap_fill",
+ "instruction": "*stop, remember, forget, regret, try, mean*: **to V** và **V-ing** khác nghĩa. Xem bảng lí thuyết mục 5.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "My brother stopped (go) [gap] to the youth club because he is very busy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "Cấu trúc 'stop + V-ing' mang nghĩa dừng hẳn một hành động/thói quen đang làm."
+    }
+   ],
+   "hint": "Xét nghĩa của câu: anh trai dừng hẳn việc tham gia câu lạc bộ hay dừng lại giữa đường để đi vào?",
+   "translation": "Dịch: Anh trai tôi đã ngừng tham gia câu lạc bộ thanh niên vì anh ấy rất bận."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "She was late because she stopped (help) [gap] some children cross the street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to help"
+     ],
+     "explanation": "Cấu trúc 'stop + to V' mang nghĩa dừng việc đang làm lại để làm một việc khác (dừng lại để giúp bọn trẻ)."
+    }
+   ],
+   "hint": "Chú ý nguyên nhân khiến cô ấy bị trễ: cô ấy dừng lại dọc đường để làm một việc khác.",
+   "translation": "Dịch: Cô ấy bị trễ vì dừng lại để giúp vài đứa trẻ băng qua đường."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "Where are the keys? I remember (lay) [gap] them on this table this morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "laying"
+     ],
+     "explanation": "Cấu trúc 'remember + V-ing' mang nghĩa nhớ lại một việc đã xảy ra trong quá khứ."
+    }
+   ],
+   "hint": "Xét thời điểm 'this morning' (đã xảy ra trong quá khứ) để chọn dạng đúng sau 'remember'.",
+   "translation": "Dịch: Chìa khóa ở đâu rồi nhỉ? Tôi nhớ là đã đặt chúng trên cái bàn này sáng nay mà."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "Remember (visit) [gap] me when you come here.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to visit"
+     ],
+     "explanation": "Cấu trúc 'remember + to V' mang nghĩa nhớ phải làm một nhiệm vụ hay việc gì đó (chưa xảy ra)."
+    }
+   ],
+   "hint": "Đây là câu mệnh lệnh nhắc nhở một việc cần làm trong tương lai.",
+   "translation": "Dịch: Hãy nhớ đến thăm tôi khi bạn đến đây nhé."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "I am sorry I have forgotten (do) [gap] what you said to me this morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to do"
+     ],
+     "explanation": "Cấu trúc 'forget + to V' mang nghĩa quên không làm một việc cần làm."
+    }
+   ],
+   "hint": "Người nói xin lỗi vì đã không làm việc được dặn — chọn dạng đúng sau 'forgotten'.",
+   "translation": "Dịch: Tôi xin lỗi vì đã quên làm những gì bạn dặn tôi sáng nay."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "I will never forget (work) [gap] with you. You have helped me a lot.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "working"
+     ],
+     "explanation": "Cấu trúc 'forget + V-ing' mang nghĩa quên một trải nghiệm hoặc sự việc đã xảy ra trong quá khứ."
+    }
+   ],
+   "hint": "Để ý vế sau 'You have helped me a lot' để biết hành động làm việc cùng nhau là kỷ niệm trong quá khứ.",
+   "translation": "Dịch: Tôi sẽ không bao giờ quên quãng thời gian làm việc cùng bạn. Bạn đã giúp đỡ tôi rất nhiều."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "I regret (go) [gap] out last night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "Cấu trúc 'regret + V-ing' diễn tả sự hối tiếc về một việc đã làm trong quá khứ."
+    }
+   ],
+   "hint": "Quan sát mốc thời gian 'last night' (tối qua) để chọn dạng đúng sau 'regret'.",
+   "translation": "Dịch: Tôi hối hận vì đã đi chơi tối qua."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "I regret (inform) [gap] you that your application hasn't been accepted.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to inform"
+     ],
+     "explanation": "Cấu trúc 'regret + to V' dùng để diễn tả sự lấy làm tiếc khi phải thông báo một tin không vui."
+    }
+   ],
+   "hint": "Chú ý động từ 'inform' (thông báo tin xấu) đi sau 'regret'.",
+   "translation": "Dịch: Tôi rất tiếc phải thông báo với bạn rằng đơn ứng tuyển của bạn không được chấp nhận."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "When I arrived, he was trying (start) [gap] his new car; there was something wrong with the machine. He even tried (push) [gap] it downhill twice, but that didn't work either.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to start",
+      "starting"
+     ],
+     "explanation": "📝 Sách cho 'starting – to work'. Theo nghĩa: *trying to start* (cố khởi động) và *tried pushing* (thử đẩy). Chấp nhận cả hai dạng. Cấu trúc 'try + to V' mang nghĩa cố gắng làm một việc khó khăn (cố gắng khởi động xe)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "pushing",
+      "to push"
+     ],
+     "explanation": "Cấu trúc 'try + V-ing' mang nghĩa thử làm một cách nào đó xem có mang lại kết quả không (thử đẩy xe xuống dốc)."
+    }
+   ],
+   "hint": "Phân biệt hai nghĩa của 'try': cố gắng làm một việc khó ở chỗ trống đầu và thử một cách/giải pháp xem có hiệu quả không ở chỗ trống sau.",
+   "translation": "Dịch: Khi tôi đến, anh ấy đang cố gắng khởi động chiếc xe mới của mình; máy móc có vấn đề gì đó. Anh ấy thậm chí còn thử đẩy nó xuống dốc hai lần, nhưng cách đó cũng không ăn thua."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "I didn't mean (eat) [gap] anything but the cakes looked so good that I couldn't resist trying one.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to eat"
+     ],
+     "explanation": "Cấu trúc 'mean + to V' mang nghĩa có ý định, dự định làm gì."
+    }
+   ],
+   "hint": "Phân biệt hai nghĩa của 'mean': 'có ý định làm gì' và 'đồng nghĩa với / dẫn đến việc gì'.",
+   "translation": "Dịch: Tôi không có ý định ăn gì đâu nhưng mấy chiếc bánh trông ngon quá nên tôi không cưỡng lại được việc thử một cái."
+  }
+ ]
+}

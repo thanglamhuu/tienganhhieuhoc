@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 22: Trật tự của tính từ (The Order of Adjectives)", bài tập "BT 2. Chọn phương án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. They take their ___ children to the park every day.  A. lovely African small young  B. African small young lovely  C. small young lovely African  D. lovely small young African  → đáp án: D
+2. At first sight I met her. I was impressed with her ___.  A. big beautiful round black eyes  B. beautiful black big round eyes  C. beautiful big round black eyes  D. beautiful round big black eyes  → đáp án: C
+3. This is a picture of a ___ bus.  A. red bright London  B. bright red London  C. London bright red  D. London red bright  → đáp án: B
+4. Lara goes to a ___ temple every week.  A. great big ancient Buddhist  B. Buddhist great big ancient  C. ancient great big Buddhist  D. big great ancient Buddhist  → đáp án: A
+5. There are some ___ pictures in this newspaper.  A. white interesting computer-generated new  B. computer-generated white interesting new  C. interesting new white computer-generated  D. new interesting computer-generated white  → đáp án: C
+6. She is doing extremely well in her ___ graduate course.  A. intensive one-year English  B. one-year English intensive  C. intensive English one-year  D. English intensive one-year  → đáp án: A
+7. During the winter I like having a ___ house.  A. pretty small red wooden  B. wooden pretty small red  C. small pretty red wooden  D. red wooden pretty small  → đáp án: A
+8. I would like to have ___ sports shoes to run in the park.  A. grey medium leather comfortable  B. comfortable medium grey leather  C. comfortable leather grey medium  D. medium leather comfortable grey  → đáp án: B
+9. They say he's a ___ student for his age.  A. tall mature brilliant  B. mature brilliant tall  C. brilliant tall mature  D. tall brilliant mature  → đáp án: C
+10. The speaker is a ___ professor.  A. old short Spanish kind  B. kind short old Spanish  C. Spanish kind old short  D. kind Spanish short old  → đáp án: B
+11. My sister lives in a ___ apartment.  A. nice wooden new  B. new nice wooden  C. nice new wooden  D. wooden nice new  → đáp án: C
+12. My cousin bought a ___ bowl.  A. blue ancient lovely small  B. lovely blue small ancient  C. small blue ancient lovely  D. lovely small ancient blue  → đáp án: D
+13. They cook a ___ meal for their children.  A. delicious big traditional Vietnamese  B. Vietnamese delicious big traditional  C. traditional delicious big Vietnamese  D. big delicious traditional Vietnamese  → đáp án: A
+14. They are trying to build a ___ house.  A. four-bedroom elegant modern Italian  B. modern elegant four-bedroom Italian  C. Italian elegant four-bedroom modern  D. elegant four-bedroom modern Italian  → đáp án: D
+15. His brother presented her a ___ clock.  A. oval nice Japanese digital  B. nice oval digital Japanese  C. digital oval Japanese nice  D. digital Japanese oval nice  → đáp án: B
+16. The old man owns a ___ coffee table.  A. French beautiful round old  B. beautiful French old round  C. old round beautiful French  D. beautiful old round French  → đáp án: D
+17. My father has a ___ box.  A. old small black Turkish  B. small old Turkish black  C. small old black Turkish  D. small Turkish old black  → đáp án: C
+18. Jack's father bought him a(n) ___ bike as a birthday gift.  A. blue Japanese expensive  B. expensive Japanese blue  C. Japanese expensive blue  D. expensive blue Japanese  → đáp án: D
+19. She is good at creating ___ paintings.  A. interesting Vietnamese new square  B. square Vietnamese new interesting  C. Vietnamese interesting square new  D. interesting new square Vietnamese  → đáp án: D
+20. My mother would like to buy a ___ bag.  A. big plastic blue Russian  B. big Russian blue plastic  C. big blue Russian plastic  D. Russian plastic big blue  → đáp án: C

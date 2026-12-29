@@ -1,0 +1,319 @@
+{
+ "title": "BT 1. Chuyển các câu sau thành câu bị động",
+ "type": "key_word_transformation",
+ "instruction": "Chuyển sang câu bị động, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu). Có thể bỏ *by + người* nếu chủ ngữ là they, people, someone…",
+ "questions": [
+  {
+   "id": "bt1_1",
+   "number": 1,
+   "firstSentence": "Mary types letters in the office.",
+   "keyword": "",
+   "secondSentenceTemplate": "Letters ______",
+   "answer": "Letters are typed in the office by Mary.",
+   "acceptedAnswers": [
+    "Letters are typed in the office by Mary.",
+    "are typed in the office by Mary.",
+    "Letters are typed by Mary in the office.",
+    "are typed by Mary in the office."
+   ],
+   "explanation": "Câu chủ động ở thì hiện tại đơn (types) nên chuyển sang bị động dùng S + am/is/are + V3/ed. Với trạng từ chỉ nơi chốn 'in the office', ta thường đặt trước cụm 'by + O'.",
+   "hint": "Xác định thì hiện tại đơn, chủ ngữ số nhiều và vị trí của trạng từ chỉ nơi chốn.",
+   "translation": "Dịch: Những lá thư được Mary đánh máy ở văn phòng."
+  },
+  {
+   "id": "bt1_2",
+   "number": 2,
+   "firstSentence": "His father will help you tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "You ______",
+   "answer": "You will be helped by his father tomorrow.",
+   "acceptedAnswers": [
+    "You will be helped by his father tomorrow.",
+    "will be helped by his father tomorrow."
+   ],
+   "explanation": "Cấu trúc bị động thì tương lai đơn là S + will + be + V3/ed. Trạng từ chỉ thời gian 'tomorrow' luôn đứng sau cụm 'by his father'.",
+   "hint": "Chú ý thì tương lai đơn và vị trí của trạng từ chỉ thời gian khi đặt 'by + O'.",
+   "translation": "Dịch: Bạn sẽ được bố của anh ấy giúp đỡ vào ngày mai."
+  },
+  {
+   "id": "bt1_3",
+   "number": 3,
+   "firstSentence": "Peter broke this bottle.",
+   "keyword": "",
+   "secondSentenceTemplate": "This bottle ______",
+   "answer": "This bottle was broken by Peter.",
+   "acceptedAnswers": [
+    "This bottle was broken by Peter.",
+    "was broken by Peter."
+   ],
+   "explanation": "Động từ chính ở thì quá khứ đơn (broke), chủ ngữ mới 'This bottle' là số ít nên dùng cấu trúc S + was + V3/ed.",
+   "hint": "Nhận diện thì quá khứ đơn và kiểm tra dạng quá khứ phân từ (V3) của động từ bất quy tắc.",
+   "translation": "Dịch: Cái chai này đã bị Peter làm vỡ."
+  },
+  {
+   "id": "bt1_4",
+   "number": 4,
+   "firstSentence": "They are learning English in the room.",
+   "keyword": "",
+   "secondSentenceTemplate": "English ______",
+   "answer": "English is being learnt in the room.",
+   "acceptedAnswers": [
+    "English is being learnt in the room.",
+    "is being learnt in the room.",
+    "English is being learned in the room.",
+    "is being learned in the room."
+   ],
+   "explanation": "Cấu trúc bị động thì hiện tại tiếp diễn là S + am/is/are + being + V3/ed. Chủ ngữ 'They' không rõ danh tính nên được lược bỏ.",
+   "hint": "Xác định thì hiện tại tiếp diễn và lưu ý lược bỏ chủ ngữ không xác định khi chuyển sang bị động.",
+   "translation": "Dịch: Tiếng Anh đang được học ở trong phòng."
+  },
+  {
+   "id": "bt1_5",
+   "number": 5,
+   "firstSentence": "No one had told me about it.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I had not been told about it.",
+   "acceptedAnswers": [
+    "I had not been told about it.",
+    "had not been told about it.",
+    "I hadn't been told about it.",
+    "hadn't been told about it."
+   ],
+   "explanation": "Cấu trúc bị động thì quá khứ hoàn thành là S + had + been + V3/ed. Vì chủ ngữ gốc là 'No one' mang nghĩa phủ định nên động từ bị động phải thêm 'not'.",
+   "hint": "Chú ý thì quá khứ hoàn thành và nghĩa phủ định của chủ ngữ ban đầu.",
+   "translation": "Dịch: Tôi đã không được kể về điều đó."
+  },
+  {
+   "id": "bt1_6",
+   "number": 6,
+   "firstSentence": "The chief engineer was instructing all the workers of the plan.",
+   "keyword": "",
+   "secondSentenceTemplate": "All the workers of the plan ______",
+   "answer": "All the workers of the plan were being instructed by the chief engineer.",
+   "acceptedAnswers": [
+    "All the workers of the plan were being instructed by the chief engineer.",
+    "were being instructed by the chief engineer."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'were been instructed'. Câu gốc ở quá khứ tiếp diễn → were **being** instructed.\nCâu ở thì quá khứ tiếp diễn nên bị động dùng S + was/were + being + V3/ed. Chủ ngữ 'All the workers of the plan' là số nhiều nên đi với 'were'.",
+   "hint": "Nhận diện thì quá khứ tiếp diễn và sự hòa hợp giữa chủ ngữ số nhiều mới với động từ to be.",
+   "translation": "Dịch: Tất cả các công nhân của kế hoạch đã đang được kỹ sư trưởng hướng dẫn."
+  },
+  {
+   "id": "bt1_7",
+   "number": 7,
+   "firstSentence": "Somebody has taken some of my books away.",
+   "keyword": "",
+   "secondSentenceTemplate": "Some of my books ______",
+   "answer": "Some of my books have been taken away.",
+   "acceptedAnswers": [
+    "Some of my books have been taken away.",
+    "have been taken away."
+   ],
+   "explanation": "Bị động thì hiện tại hoàn thành có dạng S + have/has + been + V3/ed. Đại từ bất định 'Somebody' được lược bỏ và tiểu từ 'away' giữ nguyên sau phân từ hai.",
+   "hint": "Xác định thì hiện tại hoàn thành, chủ ngữ mới số nhiều và xử lý cụm động từ đi kèm.",
+   "translation": "Dịch: Một vài quyển sách của tôi đã bị lấy đi."
+  },
+  {
+   "id": "bt1_8",
+   "number": 8,
+   "firstSentence": "They have provided the victims with food and clothing.",
+   "keyword": "",
+   "secondSentenceTemplate": "The victims ______",
+   "answer": "The victims have been provided with food and clothing.",
+   "acceptedAnswers": [
+    "The victims have been provided with food and clothing.",
+    "have been provided with food and clothing."
+   ],
+   "explanation": "Dùng cấu trúc bị động hiện tại hoàn thành S + have/has + been + V3/ed. Cụm 'with food and clothing' được giữ nguyên ngay sau động từ chính 'provided'.",
+   "hint": "Chú ý thì hiện tại hoàn thành và cách giữ nguyên cụm giới từ đi sau tân ngữ.",
+   "translation": "Dịch: Các nạn nhân đã được cung cấp thức ăn và quần áo."
+  },
+  {
+   "id": "bt1_9",
+   "number": 9,
+   "firstSentence": "People speak English in almost every corner of the world.",
+   "keyword": "",
+   "secondSentenceTemplate": "English ______",
+   "answer": "English is spoken in almost every corner of the world.",
+   "acceptedAnswers": [
+    "English is spoken in almost every corner of the world.",
+    "is spoken in almost every corner of the world."
+   ],
+   "explanation": "Dùng cấu trúc bị động thì hiện tại đơn S + is/am/are + V3/ed. Chủ ngữ 'People' mang nghĩa chung chung nên được lược bỏ trong câu bị động.",
+   "hint": "Nhận diện thì hiện tại đơn và nhớ bỏ chủ ngữ chung chung 'People'.",
+   "translation": "Dịch: Tiếng Anh được nói ở hầu hết mọi nơi trên thế giới."
+  },
+  {
+   "id": "bt1_10",
+   "number": 10,
+   "firstSentence": "You mustn't use this machine after 5:30 p.m.",
+   "keyword": "",
+   "secondSentenceTemplate": "This machine ______",
+   "answer": "This machine mustn't be used after 5:30 p.m.",
+   "acceptedAnswers": [
+    "This machine mustn't be used after 5:30 p.m.",
+    "mustn't be used after 5:30 p.m.",
+    "This machine must not be used after 5:30 p.m.",
+    "must not be used after 5:30 p.m."
+   ],
+   "explanation": "Cấu trúc bị động với động từ khuyết thiếu ở thể phủ định là S + mustn't/must not + be + V3/ed.",
+   "hint": "Đây là câu có động từ khuyết thiếu ở thể phủ định.",
+   "translation": "Dịch: Bạn không được phép sử dụng chiếc máy này sau 5 giờ 30 chiều."
+  },
+  {
+   "id": "bt1_11",
+   "number": 11,
+   "firstSentence": "Will you invite her to your wedding party?",
+   "keyword": "",
+   "secondSentenceTemplate": "Will she ______",
+   "answer": "Will she be invited to your wedding party?",
+   "acceptedAnswers": [
+    "Will she be invited to your wedding party?",
+    "be invited to your wedding party?",
+    "Will she be invited to your wedding party by you?",
+    "be invited to your wedding party by you?"
+   ],
+   "explanation": "Cấu trúc câu hỏi Yes/No bị động thì tương lai đơn là Will + S + be + V3/ed?. Chủ ngữ 'you' thường được lược bỏ để câu tự nhiên hơn.",
+   "hint": "Chú ý trật tự câu nghi vấn ở thì tương lai đơn.",
+   "translation": "Dịch: Cô ấy có được mời tới bữa tiệc cưới của bạn không?"
+  },
+  {
+   "id": "bt1_12",
+   "number": 12,
+   "firstSentence": "Did the teacher give some exercises?",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were some exercises given by the teacher?",
+   "acceptedAnswers": [
+    "Were some exercises given by the teacher?",
+    "some exercises given by the teacher?"
+   ],
+   "explanation": "Cấu trúc câu hỏi Yes/No bị động thì quá khứ đơn là Was/Were + S + V3/ed?. 'Some exercises' là số nhiều nên dùng 'Were'.",
+   "hint": "Chuyển câu hỏi Yes/No thì quá khứ đơn sang bị động với chủ ngữ số nhiều.",
+   "translation": "Dịch: Một vài bài tập có phải đã được giáo viên giao cho không?"
+  },
+  {
+   "id": "bt1_13",
+   "number": 13,
+   "firstSentence": "Is she making big cakes for the party?",
+   "keyword": "",
+   "secondSentenceTemplate": "Are ______",
+   "answer": "Are big cakes being made for the party?",
+   "acceptedAnswers": [
+    "Are big cakes being made for the party?",
+    "big cakes being made for the party?",
+    "Are big cakes being made for the party by her?",
+    "big cakes being made for the party by her?"
+   ],
+   "explanation": "Câu hỏi bị động thì hiện tại tiếp diễn có công thức Am/Is/Are + S + being + V3/ed?. Đại từ nhân xưng 'she' thường được lược bỏ.",
+   "hint": "Đây là câu hỏi Yes/No ở thì hiện tại tiếp diễn, chú ý thành phần đặc trưng của dạng bị động tiếp diễn.",
+   "translation": "Dịch: Những chiếc bánh lớn có đang được làm cho bữa tiệc không?"
+  },
+  {
+   "id": "bt1_14",
+   "number": 14,
+   "firstSentence": "Must we finish the test before ten?",
+   "keyword": "",
+   "secondSentenceTemplate": "Must ______",
+   "answer": "Must the test be finished before ten?",
+   "acceptedAnswers": [
+    "Must the test be finished before ten?",
+    "the test be finished before ten?"
+   ],
+   "explanation": "Cấu trúc câu hỏi bị động với động từ khuyết thiếu là Must + S + be + V3/ed?. Chủ ngữ chung 'we' thường được lược bỏ.",
+   "hint": "Giữ nguyên vị trí đảo ngữ của động từ khuyết thiếu ở đầu câu hỏi.",
+   "translation": "Dịch: Bài kiểm tra có bắt buộc phải được hoàn thành trước 10 giờ không?"
+  },
+  {
+   "id": "bt1_15",
+   "number": 15,
+   "firstSentence": "Have you finished your homework?",
+   "keyword": "",
+   "secondSentenceTemplate": "Has ______",
+   "answer": "Has your homework been finished?",
+   "acceptedAnswers": [
+    "Has your homework been finished?",
+    "your homework been finished?"
+   ],
+   "explanation": "Cấu trúc câu hỏi bị động thì hiện tại hoàn thành là Have/Has + S + been + V3/ed?. 'Your homework' là danh từ không đếm được nên dùng 'Has'.",
+   "hint": "Chú ý câu hỏi Yes/No thì hiện tại hoàn thành với chủ ngữ số ít không đếm được.",
+   "translation": "Dịch: Bài tập về nhà của bạn đã được làm xong chưa?"
+  },
+  {
+   "id": "bt1_16",
+   "number": 16,
+   "firstSentence": "Where do people speak English?",
+   "keyword": "",
+   "secondSentenceTemplate": "Where ______",
+   "answer": "Where is English spoken?",
+   "acceptedAnswers": [
+    "Where is English spoken?",
+    "is English spoken?"
+   ],
+   "explanation": "Cấu trúc câu hỏi có từ để hỏi ở thì hiện tại đơn là Wh-word + am/is/are + S + V3/ed?. Chủ ngữ 'people' được lược bỏ.",
+   "hint": "Giữ nguyên từ để hỏi ở đầu câu và đảo động từ to be theo thì hiện tại đơn.",
+   "translation": "Dịch: Tiếng Anh được nói ở đâu?"
+  },
+  {
+   "id": "bt1_17",
+   "number": 17,
+   "firstSentence": "Who are they keeping in the kitchen?",
+   "keyword": "",
+   "secondSentenceTemplate": "Who ______",
+   "answer": "Who is being kept in the kitchen?",
+   "acceptedAnswers": [
+    "Who is being kept in the kitchen?",
+    "is being kept in the kitchen?"
+   ],
+   "explanation": "Dùng cấu trúc Wh-word + is/are + being + V3/ed? cho thì hiện tại tiếp diễn. Vì không rõ số lượng người nên ta mặc định chia động từ 'is' theo số ít.",
+   "hint": "Từ để hỏi 'Who' ở đây đóng vai trò làm tân ngữ được đưa lên đầu câu, chú ý chia thì hiện tại tiếp diễn.",
+   "translation": "Dịch: Ai đang bị giữ ở trong bếp vậy?"
+  },
+  {
+   "id": "bt1_18",
+   "number": 18,
+   "firstSentence": "What time will Tom finish this English test?",
+   "keyword": "",
+   "secondSentenceTemplate": "What time ______",
+   "answer": "What time will this English test be finished by Tom?",
+   "acceptedAnswers": [
+    "What time will this English test be finished by Tom?",
+    "will this English test be finished by Tom?"
+   ],
+   "explanation": "Cấu trúc câu hỏi bị động thì tương lai đơn là Wh-word + will + S + be + V3/ed?.",
+   "hint": "Giữ nguyên cụm từ để hỏi 'What time' và áp dụng đảo ngữ thì tương lai đơn.",
+   "translation": "Dịch: Bài kiểm tra tiếng Anh này sẽ được Tom hoàn thành vào lúc mấy giờ?"
+  },
+  {
+   "id": "bt1_19",
+   "number": 19,
+   "firstSentence": "How can they open this safe?",
+   "keyword": "",
+   "secondSentenceTemplate": "How ______",
+   "answer": "How can this safe be opened?",
+   "acceptedAnswers": [
+    "How can this safe be opened?",
+    "can this safe be opened?"
+   ],
+   "explanation": "Cấu trúc câu hỏi bị động với động từ khuyết thiếu là Wh-word + can + S + be + V3/ed?. Chủ ngữ 'they' được lược bỏ.",
+   "hint": "Chú ý vị trí của động từ khuyết thiếu 'can' sau từ để hỏi 'How'.",
+   "translation": "Dịch: Chiếc két sắt này có thể được mở bằng cách nào?"
+  },
+  {
+   "id": "bt1_20",
+   "number": 20,
+   "firstSentence": "How did the police find the lost man?",
+   "keyword": "",
+   "secondSentenceTemplate": "How ______",
+   "answer": "How was the lost man found by the police?",
+   "acceptedAnswers": [
+    "How was the lost man found by the police?",
+    "was the lost man found by the police?"
+   ],
+   "explanation": "Cấu trúc câu hỏi bị động thì quá khứ đơn là Wh-word + was/were + S + V3/ed?.",
+   "hint": "Nhận diện câu hỏi thì quá khứ đơn và dạng phân từ hai của động từ 'find'.",
+   "translation": "Dịch: Người đàn ông bị lạc đã được cảnh sát tìm thấy như thế nào?"
+  }
+ ]
+}

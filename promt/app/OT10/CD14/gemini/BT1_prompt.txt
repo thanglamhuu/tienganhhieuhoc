@@ -1,0 +1,23 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 14: Mạo từ (Articles)", bài tập "BT 1. Khoanh vào đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. Please turn off ___ air-conditioner when you leave ___ room.  A. the – the  B. a – the  C. a – a  D. the – a  → đáp án: A
+2. Jim hasn't found ___ place to stay ___ night.  A. the – the  B. a – the  C. a – a  D. the – a  → đáp án: B
+3. Can you show me ___ way to ___ post office, please?  A. the – the  B. a – the  C. a – a  D. the – a  → đáp án: A
+4. Mr. Smith is ___ old customer of my store and he is also ___ man.  A. the – the  B. a – an  C. an – a  D. the – a  → đáp án: C
+5. My brother has bought me ___ beautiful dress as a birthday present.  A. the  B. a  C. an  D. Ø  → đáp án: B
+6. Jim is ___ youngest boy of the family and this year he will go to ___ school.  A. the – Ø  B. a – a  C. a – the  D. the – a  → đáp án: A
+7. There is a huge gap between ___ rich and ___ poor in this country.  A. the – the  B. a – an  C. a – the  D. the – a  → đáp án: A
+8. Peter was in ___ hospital and yesterday we went to ___ hospital to visit him.  A. the – Ø  B. the – the  C. Ø – the  D. the – a  → đáp án: C
+9. My sister told me that she had met her old teacher ___ day before.  A. the  B. a  C. an  D. Ø  → đáp án: A
+10. Have you ever gone to ___ prison to visit him?  A. the  B. a  C. an  D. Ø  → đáp án: A
+11. I didn't think it was ___ expensive restaurant until I checked the menu.  A. the  B. a  C. an  D. Ø  → đáp án: C
+12. Yesterday my teacher told us ___ story about ___ English writer.  A. the – the  B. a – an  C. a – the  D. the – a  → đáp án: B
+13. Unlike other girls, Mary doesn't like ___ parties and ___ cosmetics.  A. the – the  B. the – Ø  C. Ø – the  D. Ø – Ø  → đáp án: D
+14. Last year I visited ___ village in the Northern part of Vietnam. ___ locals were very friendly.  A. the – the  B. a – an  C. a – the  D. the – Ø  → đáp án: C
+15. Job hunters always seek for people with ___ experience.  A. the  B. a  C. an  D. Ø  → đáp án: D

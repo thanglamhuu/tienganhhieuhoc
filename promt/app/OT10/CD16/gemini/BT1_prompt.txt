@@ -1,0 +1,24 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 16: Cách sử dụng Despite và Although", bài tập "BT 1. Điền vào chỗ trống Although / Despite / In spite of sao cho thích hợp". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "alt": mảng, mỗi chỗ trống một mảng các đáp án KHÁC cũng đúng ngữ pháp và hợp nghĩa (chưa có trong đáp án đã cho), không có thì [];
+5) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"alt":[[...],...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. ___ we are a small company, we sell almost a hundred machines a month.  → đáp án: although/even though/though
+2. ___ all the difficulties, the project started on time and was a success.  → đáp án: despite/in spite of
+3. ___ we were warned against doing so, we went ahead with the project.  → đáp án: although/even though/though
+4. ___ his lack of experience, he became a successful businessman.  → đáp án: despite/in spite of
+5. ___ being by far the oldest player, he scored three goals.  → đáp án: despite/in spite of
+6. ___ he's a millionaire, he drives a second-hand car.  → đáp án: although/even though/though
+7. ___ it rained a lot, I enjoyed the holiday.  → đáp án: although/even though/though
+8. ___ working for the company for six months now, he never seems to know what to do.  → đáp án: despite/in spite of
+9. ___ my warnings, he went to Colombia.  → đáp án: despite/in spite of
+10. ___ she didn't want to see The Lord of the Rings, she enjoyed it in the end.  → đáp án: although/even though/though
+11. ___ being bad at pool, she beat him three times in a row.  → đáp án: despite/in spite of
+12. She decided to go abroad for a year ___ loving her boyfriend very much.  → đáp án: despite/in spite of
+13. He went on holiday to Thailand ___ the expensive airfare.  → đáp án: despite/in spite of
+14. I phone my brother in Thailand using Skype nearly every day ___ the time difference.  → đáp án: despite/in spite of
+15. The best things in life are free, ___ love is often very expensive.  → đáp án: although/even though/though

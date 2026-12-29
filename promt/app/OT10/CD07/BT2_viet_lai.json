@@ -1,0 +1,179 @@
+{
+ "title": "BT 2. Viết lại các câu sau bằng cấu trúc \"used to\"",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu bằng **used to**, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).",
+ "questions": [
+  {
+   "id": "bt2_1",
+   "number": 1,
+   "firstSentence": "Men were the breadwinners of the family and women depended greatly on men.",
+   "keyword": "",
+   "secondSentenceTemplate": "Men ______",
+   "answer": "Men used to be the breadwinners of the family and women used to depend greatly on men.",
+   "acceptedAnswers": [
+    "Men used to be the breadwinners of the family and women used to depend greatly on men.",
+    "used to be the breadwinners of the family and women used to depend greatly on men.",
+    "Men used to be the breadwinners of the family and women depended greatly on men.",
+    "used to be the breadwinners of the family and women depended greatly on men.",
+    "Men used to be the breadwinners of the family and women used to depend on men greatly.",
+    "used to be the breadwinners of the family and women used to depend on men greatly."
+   ],
+   "explanation": "Dùng cấu trúc 'S + used to + V(nguyên thể)' để diễn tả trạng thái/thói quen phổ biến trong quá khứ.",
+   "hint": "Cả hai vế đều mô tả thực tế trong quá khứ, hãy chuyển động từ chính về dạng nguyên thể sau 'used to'.",
+   "translation": "Dịch: Đàn ông từng là trụ cột trong gia đình và phụ nữ từng phụ thuộc rất nhiều vào đàn ông."
+  },
+  {
+   "id": "bt2_2",
+   "number": 2,
+   "firstSentence": "Who took care of you when you were a toddler?",
+   "keyword": "",
+   "secondSentenceTemplate": "Who ______",
+   "answer": "Who used to take care of you when you were a toddler?",
+   "acceptedAnswers": [
+    "Who used to take care of you when you were a toddler?",
+    "used to take care of you when you were a toddler?"
+   ],
+   "explanation": "Với câu hỏi tìm chủ ngữ 'Who', dùng trực tiếp 'Who + used to + V(nguyên thể)?' mà không cần mượn trợ động từ 'did'.",
+   "hint": "Đây là câu hỏi chủ ngữ với 'Who', chỉ cần thay động từ quá khứ đơn bằng cấu trúc 'used to' + V nguyên thể.",
+   "translation": "Dịch: Ai đã từng chăm sóc bạn khi bạn còn là một đứa trẻ mới biết đi?"
+  },
+  {
+   "id": "bt2_3",
+   "number": 3,
+   "firstSentence": "Jim wasn't interested in reading books when he was small but now he's really into it.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jim ______",
+   "answer": "Jim didn't use to be interested in reading books when he was small.",
+   "acceptedAnswers": [
+    "Jim didn't use to be interested in reading books when he was small.",
+    "didn't use to be interested in reading books when he was small.",
+    "Jim did not use to be interested in reading books when he was small.",
+    "did not use to be interested in reading books when he was small.",
+    "Jim didn't use to be interested in reading books when he was small but now he's really into it.",
+    "didn't use to be interested in reading books when he was small but now he's really into it.",
+    "Jim did not use to be interested in reading books when he was small but now he's really into it.",
+    "did not use to be interested in reading books when he was small but now he's really into it.",
+    "Jim used not to be interested in reading books when he was small.",
+    "used not to be interested in reading books when he was small."
+   ],
+   "explanation": "⚠️ Đáp án sách in 'didn't use to interested' (thiếu be). Đúng: didn't use to **be** interested in…\nDùng cấu trúc phủ định 'S + didn't use to + V(nguyên thể)' để diễn tả việc không từng thích/làm gì trong quá khứ.",
+   "hint": "Câu gốc ở dạng phủ định trong quá khứ ('wasn't'), hãy dùng dạng phủ định của 'used to' kết hợp động từ nguyên thể của 'to be'.",
+   "translation": "Dịch: Jim từng không hứng thú với việc đọc sách khi cậu ấy còn nhỏ."
+  },
+  {
+   "id": "bt2_4",
+   "number": 4,
+   "firstSentence": "My brother had his hair cut short when he joined the army.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother ______",
+   "answer": "My brother used to have his hair cut short when he joined the army.",
+   "acceptedAnswers": [
+    "My brother used to have his hair cut short when he joined the army.",
+    "used to have his hair cut short when he joined the army."
+   ],
+   "explanation": "📝 Câu gốc là sự việc một lần (khi nhập ngũ); sách vẫn chấp nhận used to have… Thực tế used to hợp với thói quen lặp lại.\nDùng 'S + used to + V(nguyên thể)' để diễn tả thói quen/quy định trong quá khứ ('when he joined the army').",
+   "hint": "Xác định động từ chính ở vế đầu ('had') và đưa về dạng nguyên thể sau 'used to'.",
+   "translation": "Dịch: Anh trai tôi từng phải cắt tóc ngắn khi anh ấy nhập ngũ."
+  },
+  {
+   "id": "bt2_5",
+   "number": 5,
+   "firstSentence": "Dennis gave up smoking three years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Dennis ______",
+   "answer": "Dennis used to smoke.",
+   "acceptedAnswers": [
+    "Dennis used to smoke.",
+    "used to smoke."
+   ],
+   "explanation": "⚠️ Đáp án sách 'Dennis used to give up smoking' là sai nghĩa. Ông ấy đã bỏ thuốc → trước đây **hút thuốc**: Dennis used to smoke.\nCấu trúc 'give up + V-ing' (từ bỏ làm gì) được viết lại tương đương bằng 'used to + V(nguyên thể)' (đã từng làm gì).",
+   "hint": "Cụm 'gave up' mang nghĩa đã từ bỏ việc từng làm trước đây, hãy chuyển về cấu trúc khẳng định với động từ chỉ hành động đó.",
+   "translation": "Dịch: Dennis đã từng hút thuốc."
+  },
+  {
+   "id": "bt2_6",
+   "number": 6,
+   "firstSentence": "My parents lived in the USA when they were young.",
+   "keyword": "",
+   "secondSentenceTemplate": "My parents ______",
+   "answer": "My parents used to live in the USA when they were young.",
+   "acceptedAnswers": [
+    "My parents used to live in the USA when they were young.",
+    "used to live in the USA when they were young."
+   ],
+   "explanation": "Dùng 'S + used to + V(nguyên thể)' để diễn tả một nơi chốn/trạng thái từng sống trong quá khứ.",
+   "hint": "Thay động từ thì quá khứ đơn ở vế đầu bằng cấu trúc 'used to' cộng động từ nguyên thể.",
+   "translation": "Dịch: Bố mẹ tôi từng sống ở Mỹ khi họ còn trẻ."
+  },
+  {
+   "id": "bt2_7",
+   "number": 7,
+   "firstSentence": "Jim was my best friend, but we aren't friends any more.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jim ______",
+   "answer": "Jim used to be my best friend.",
+   "acceptedAnswers": [
+    "Jim used to be my best friend.",
+    "used to be my best friend.",
+    "Jim used to be my best friend, but we aren't friends any more.",
+    "used to be my best friend, but we aren't friends any more.",
+    "Jim used to be my best friend, but we are not friends any more.",
+    "used to be my best friend, but we are not friends any more."
+   ],
+   "explanation": "📝 Vế sau 'but we aren't friends any more' chính là nghĩa của used to, nên chỉ cần: Jim used to be my best friend.\nDùng 'S + used to + be + ...' để diễn tả một mối quan hệ từng tồn tại trong quá khứ nay không còn nữa.",
+   "hint": "Vế sau 'but we aren't friends any more' đã được hàm ý trong cấu trúc 'used to', chỉ cần viết lại vế đầu với động từ nguyên thể của 'was'.",
+   "translation": "Dịch: Jim từng là bạn thân nhất của tôi."
+  },
+  {
+   "id": "bt2_8",
+   "number": 8,
+   "firstSentence": "When he was younger, my uncle was a national swimming champion.",
+   "keyword": "",
+   "secondSentenceTemplate": "When he was younger, my uncle ______",
+   "answer": "When he was younger, my uncle used to be a national swimming champion.",
+   "acceptedAnswers": [
+    "When he was younger, my uncle used to be a national swimming champion.",
+    "used to be a national swimming champion."
+   ],
+   "explanation": "Dùng 'S + used to + be + ...' để diễn tả danh hiệu/trạng thái trong quá khứ.",
+   "hint": "Giữ nguyên vế trạng ngữ thời gian ở đầu và chuyển động từ 'was' về dạng nguyên thể sau 'used to'.",
+   "translation": "Dịch: Khi còn trẻ, chú tôi từng là nhà vô địch bơi lội quốc gia."
+  },
+  {
+   "id": "bt2_9",
+   "number": 9,
+   "firstSentence": "I eat ice-cream now, but I disliked eating it when I was a child.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I used to dislike eating ice-cream when I was a child.",
+   "acceptedAnswers": [
+    "I used to dislike eating ice-cream when I was a child.",
+    "used to dislike eating ice-cream when I was a child.",
+    "I didn't use to like eating ice-cream when I was a child.",
+    "didn't use to like eating ice-cream when I was a child.",
+    "I did not use to like eating ice-cream when I was a child.",
+    "did not use to like eating ice-cream when I was a child.",
+    "I used not to like eating ice-cream when I was a child.",
+    "used not to like eating ice-cream when I was a child."
+   ],
+   "explanation": "Dùng 'S + used to + dislike' hoặc phủ định 'S + didn't use to + like' để diễn tả sở thích đối lập giữa quá khứ và hiện tại.",
+   "hint": "Có thể dùng 'used to' với động từ gốc mang nghĩa tiêu cực, hoặc dùng dạng phủ định của 'used to' với động từ trái nghĩa.",
+   "translation": "Dịch: Tôi từng không thích ăn kem khi còn nhỏ."
+  },
+  {
+   "id": "bt2_10",
+   "number": 10,
+   "firstSentence": "When Barbara was in Italy, she stayed with an Italian family.",
+   "keyword": "",
+   "secondSentenceTemplate": "When Barbara was in Italy, she ______",
+   "answer": "When Barbara was in Italy, she used to stay with an Italian family.",
+   "acceptedAnswers": [
+    "When Barbara was in Italy, she used to stay with an Italian family.",
+    "used to stay with an Italian family."
+   ],
+   "explanation": "Dùng 'S + used to + V(nguyên thể)' để diễn tả sự việc/thói quen kéo dài trong một giai đoạn ở quá khứ.",
+   "hint": "Giữ nguyên mệnh đề đầu, chuyển động từ chính 'stayed' về dạng nguyên thể đi sau 'used to'.",
+   "translation": "Dịch: Khi Barbara ở Ý, cô ấy từng ở cùng một gia đình người Ý."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "lesson": "Chuyên đề 11: Cấu trúc tính từ (Structures of Adjective)",
+ "description": "It + be + adj + (for O) + to V; S + be + adj + to V; S + be + adj + that + mệnh đề",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 1. Dựa vào những từ cho trước, viết câu hoàn chỉnh"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Khoanh vào lỗi sai trong câu và sửa lại cho đúng"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Viết lại câu sao cho nghĩa không đổi"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "title": "BT 3. Chia động từ trong câu điều kiện loại 2",
+ "type": "word_bank_gap_fill",
+ "instruction": "Loại 2: **If + QKĐ (were), would / could + V**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "If you (play) [gap] for lower stakes, you wouldn't lose so much.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "played"
+     ],
+     "explanation": "Mệnh đề chính có 'wouldn't lose' (câu điều kiện loại 2), nên mệnh đề If phải chia thì quá khứ đơn; động từ có quy tắc thêm '-ed'."
+    }
+   ],
+   "hint": "Dấu hiệu 'wouldn't lose' ở vế chính cho biết đây là câu điều kiện loại 2; hãy chia vế If ở thì quá khứ đơn.",
+   "translation": "Dịch: Nếu bạn đặt cược thấp hơn, bạn đã không thua nhiều đến vậy."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "If you drove your car into the river, [gap] you (be) [gap] able to get out?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would",
+      "could"
+     ],
+     "explanation": "Câu hỏi trong mệnh đề chính của câu điều kiện loại 2 (dấu hiệu 'drove' ở vế If) cần đảo 'would' lên trước chủ ngữ 'you'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Sau cấu trúc 'would + S' là động từ nguyên thể không 'to', nên 'be' giữ nguyên."
+    }
+   ],
+   "hint": "Mệnh đề If có 'drove' (quá khứ đơn) và cuối câu có dấu hỏi; hãy đảo trợ động từ loại 2 lên trước chủ ngữ.",
+   "translation": "Dịch: Nếu bạn lái xe lao xuống sông, liệu bạn có thể thoát ra được không?"
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "If you (not belong) [gap] to a union, you couldn't get a job.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't belong",
+      "did not belong"
+     ],
+     "explanation": "Mệnh đề chính có 'couldn't get' (loại 2) nên mệnh đề If chia quá khứ đơn thể phủ định, dùng trợ động từ 'didn't' (did not) + V nguyên thể."
+    }
+   ],
+   "hint": "Dựa vào 'couldn't get' ở mệnh đề chính, đây là câu điều kiện loại 2; chú ý thể phủ định ở thì quá khứ đơn.",
+   "translation": "Dịch: Nếu bạn không thuộc công đoàn, bạn sẽ không thể xin được việc."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "If I (win) [gap] a big prize in a lottery, I'd give up my job.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "won"
+     ],
+     "explanation": "Mệnh đề chính dùng 'would + V' (I'd give up) nên đây là câu điều kiện loại 2; mệnh đề If chia quá khứ đơn, 'win' đổi thành 'won'."
+    }
+   ],
+   "hint": "Dấu hiệu 'I'd give up' (I would give up) cho thấy câu điều kiện loại 2; chú ý dạng quá khứ bất quy tắc của 'win'.",
+   "translation": "Dịch: Nếu tôi trúng giải lớn xổ số, tôi sẽ bỏ việc."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "What [gap] you (do) [gap] if you found a burglar in your house?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Câu điều kiện loại 2 (dấu hiệu 'found' ở vế If) ở dạng câu hỏi Wh- cần đảo 'would' lên trước chủ ngữ 'you'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Theo sau 'would + S' là động từ nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Vế If có 'found' (quá khứ đơn) và đây là câu hỏi What; hãy đặt trợ động từ loại 2 đúng vị trí.",
+   "translation": "Dịch: Bạn sẽ làm gì nếu phát hiện có kẻ trộm trong nhà?"
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "I could tell you what this means if I (know) [gap] Greek.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Mệnh đề chính có 'could tell' (dấu hiệu loại 2) nên mệnh đề If phía sau chia thì quá khứ đơn; dạng quá khứ của 'know' là 'knew'."
+    }
+   ],
+   "hint": "Mệnh đề chính đứng trước có 'could tell' (loại 2); hãy chia động từ bất quy tắc 'know' ở thì quá khứ đơn.",
+   "translation": "Dịch: Tôi có thể cho bạn biết điều này nghĩa là gì nếu tôi biết tiếng Hy Lạp."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "If everybody (give) [gap] £1, we would have enough.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "gave"
+     ],
+     "explanation": "Mệnh đề chính có 'would have' (loại 2) nên mệnh đề If phải chia thì quá khứ đơn; 'give' là động từ bất quy tắc, đổi thành 'gave'."
+    }
+   ],
+   "hint": "Dấu hiệu 'would have' ở vế chính chỉ câu điều kiện loại 2; chuyển động từ 'give' sang cột 2.",
+   "translation": "Dịch: Nếu mọi người đều góp 1 bảng Anh, chúng ta sẽ có đủ tiền."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "He might get fat if he (stop) [gap] smoking.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stopped"
+     ],
+     "explanation": "Mệnh đề chính có 'might get' (dấu hiệu loại 2) nên vế If chia quá khứ đơn; 'stop' có cấu trúc phụ âm - nguyên âm - phụ âm nên gấp đôi chữ 'p' trước khi thêm '-ed'."
+    }
+   ],
+   "hint": "Mệnh đề chính có 'might get' (loại 2); khi thêm '-ed' cho động từ 'stop', nhớ quy tắc gấp đôi phụ âm cuối.",
+   "translation": "Dịch: Anh ấy có thể sẽ béo lên nếu bỏ thuốc lá."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "If he knew that it was dangerous, he (not come) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wouldn't come",
+      "would not come"
+     ],
+     "explanation": "Mệnh đề If có 'knew' (quá khứ đơn) nên đây là câu điều kiện loại 2; mệnh đề chính ở thể phủ định dùng 'wouldn't' (would not) + V nguyên thể."
+    }
+   ],
+   "hint": "Vế If có 'knew' (quá khứ đơn) xác định loại 2; chú ý chia thể phủ định ở mệnh đề chính.",
+   "translation": "Dịch: Nếu anh ấy biết điều đó nguy hiểm, anh ấy đã không đến."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "If you (see) [gap] someone drowning, what would you do?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "saw"
+     ],
+     "explanation": "Mệnh đề chính có 'would you do' (loại 2) nên mệnh đề If chia thì quá khứ đơn; dạng quá khứ của 'see' là 'saw'."
+    }
+   ],
+   "hint": "Mệnh đề chính có 'would you do' (loại 2); hãy chuyển động từ bất quy tắc 'see' về quá khứ đơn.",
+   "translation": "Dịch: Nếu bạn thấy ai đó đang chết đuối, bạn sẽ làm gì?"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "title": "BT 4. Hoàn thành câu với các từ chỉ định lượng đồ ăn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chọn từ trong khung để điền.",
+ "wordBank": [
+  "heads",
+  "bowl",
+  "glass",
+  "kilos",
+  "handful",
+  "cloves",
+  "slice",
+  "pitchers",
+  "carton",
+  "pinch"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "My father rarely has a [gap] of bread for breakfast.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "slice"
+     ],
+     "explanation": "Trước chỗ trống có mạo từ \"a\" và danh từ \"bread\" (bánh mì) nên chọn \"slice\" (một lát bánh mì)."
+    }
+   ],
+   "hint": "Chọn từ chỉ đơn vị dùng cho \"bread\" (bánh mì) ở dạng số ít.",
+   "translation": "Dịch: Bố tôi hiếm khi ăn một lát bánh mì cho bữa sáng."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "Would you like a [gap] of beer?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "glass"
+     ],
+     "explanation": "Trước chỗ trống là \"a\" và đồ uống là \"beer\" (bia) nên dùng \"glass\" (một ly/cốc bia)."
+    }
+   ],
+   "hint": "Chọn vật chứa thông thường để uống một phần bia (dạng số ít).",
+   "translation": "Dịch: Bạn có muốn uống một ly bia không?"
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "We need to buy some [gap] of rice.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "kilos"
+     ],
+     "explanation": "Sau \"some\" cần danh từ số nhiều chỉ đơn vị đo lường của \"rice\" (gạo) nên chọn \"kilos\" (vài cân/ký gạo)."
+    }
+   ],
+   "hint": "Chú ý từ \"some\" đòi hỏi từ chỉ đơn vị đếm được ở dạng số nhiều dùng để cân \"rice\" (gạo).",
+   "translation": "Dịch: Chúng ta cần mua vài cân gạo."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "Jane is making some [gap] of lemonade for the party.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pitchers"
+     ],
+     "explanation": "Sau \"some\" cần danh từ số nhiều chỉ vật đựng \"lemonade\" (nước chanh) cho bữa tiệc nên chọn \"pitchers\" (vài bình nước chanh)."
+    }
+   ],
+   "hint": "Cần một danh từ số nhiều chỉ vật chứa lớn đựng nước chanh cho cả bữa tiệc.",
+   "translation": "Dịch: Jane đang pha vài bình nước chanh cho bữa tiệc."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "I asked my mother for another [gap] of soup.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bowl"
+     ],
+     "explanation": "Sau \"another\" cần danh từ đếm được số ít chỉ vật đựng \"soup\" (súp/canh) nên chọn \"bowl\" (một bát/chén súp)."
+    }
+   ],
+   "hint": "Cần một danh từ số ít chỉ vật chứa để ăn súp/canh.",
+   "translation": "Dịch: Tôi xin mẹ thêm một bát súp nữa."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "My grandmother often gives me a [gap] of home-made cookies every week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "carton"
+     ],
+     "explanation": "Sau \"a\" cần danh từ số ít chỉ hộp đựng \"home-made cookies\" (bánh quy tự làm) nên dùng \"carton\" (một hộp bánh)."
+    }
+   ],
+   "hint": "Chọn từ chỉ hộp đựng bánh quy tự làm còn lại trong hộp từ (dạng số ít).",
+   "translation": "Dịch: Bà tôi thường cho tôi một hộp bánh quy tự làm mỗi tuần."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "Can you help me crush some [gap] of garlic?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cloves"
+     ],
+     "explanation": "Sau \"some\" cần danh từ số nhiều chỉ đơn vị của \"garlic\" (tỏi) nên dùng \"cloves\" (vài tép tỏi)."
+    }
+   ],
+   "hint": "Chọn từ chỉ đơn vị cấu tạo nên củ tỏi ở dạng số nhiều.",
+   "translation": "Dịch: Bạn có thể giúp tôi giã vài tép tỏi được không?"
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "You might need more than a [gap] of cherry tomatoes to make salad.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "handful"
+     ],
+     "explanation": "Sau \"a\" cần danh từ số ít chỉ lượng \"cherry tomatoes\" (cà chua bi) vừa một nắm tay nên chọn \"handful\" (một nắm)."
+    }
+   ],
+   "hint": "Chọn từ chỉ lượng cà chua bi cầm vừa trong lòng bàn tay (dạng số ít).",
+   "translation": "Dịch: Bạn có thể cần hơn một nắm cà chua bi để làm salad."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "Can you go to the supermarket and buy some [gap] of cabbage?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heads"
+     ],
+     "explanation": "Sau \"some\" cần danh từ số nhiều chỉ đơn vị của \"cabbage\" (bắp cải) nên chọn \"heads\" (vài cái/cây bắp cải)."
+    }
+   ],
+   "hint": "Chọn từ chỉ đơn vị của bắp cải (cabbage) ở dạng số nhiều.",
+   "translation": "Dịch: Bạn có thể ra siêu thị và mua vài cái bắp cải được không?"
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "A [gap] of salt is enough. If you put more, the soup will be too salty.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pinch"
+     ],
+     "explanation": "Dựa vào ngữ cảnh nếu cho thêm súp sẽ quá mặn, ta chọn \"pinch\" (một nhúm muối)."
+    }
+   ],
+   "hint": "Chọn từ chỉ một lượng muối rất nhỏ kẹp bằng hai ngón tay.",
+   "translation": "Dịch: Một nhúm muối là đủ rồi. Nếu bạn cho thêm, món súp sẽ quá mặn."
+  }
+ ]
+}
