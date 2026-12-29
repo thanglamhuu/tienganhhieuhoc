@@ -1,0 +1,37 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T01.1. (Câu 22) _______ the summer, we usually go to our home village to swim in the river.  A. In  B. To  C. At  D. On
+--- T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T02.1. (Câu 5) Minh won the first prize in the English Speaking competition, so his parents are very _______ of him.  A. fond  B. proud  C. keen  D. interested
+T02.2. (Câu 6) Are you interested _______ joining our school’s green club this weekend?  A. in  B. at  C. with  D. on
+--- T03: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T03.1. (Câu 8) The English summer course will start _______ May 29th.  A. on  B. in  C. at  D. for
+--- T04: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T04.1. (Câu 22) Elizabeth and her family often go skiing _______ winter.  A. at  B. up  C. of  D. in
+--- T05: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+T05.1. (Câu 12) The new school year usually starts _______ September 5th.  A. in  B. for  C. on  D. at
+--- T06: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+T06.1. (Câu 3) We have English lessons _______ Tuesday and Friday.  A. on  B. up  C. at  D. in
+--- T07: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T07.1. (Câu 10) Our family members like to explore different places _______ summer when the weather is nice and warm.  A. about  B. at  C. for  D. in
+--- T08: Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027
+T08.1. (Câu 18) Mr. Brown was born _______ England on January 12, 1979.  A. at  B. on  C. for  D. in
+--- T10: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+T10.1. (Câu 9) His father is really keen _______ watching football on TV.  A. at  B. on  C. about  D. of
+--- T11: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+T11.1. (Câu 6) The train to Hanoi departs __________ 6 o’clock every day.  A. in  B. at  C. on  D. to
+--- T12: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+T12.1. (Câu 1) Many people plan to spend quality time with their families _______ Christmas Day.  A. for  B. to  C. on  D. in
+--- T13: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+T13.1. (Câu 3) The local restaurant is often _______ of people at the weekends.  A. busy  B. crowded  C. strong  D. full
+T13.2. (Câu 6) - Alice: What did you leave the party early _______? - Zac: I didn’t feel very well.  A. like  B. away  C. for  D. as
+--- T15: Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027
+T15.1. (Câu 5) Son: Where should I put the vegetables you bought from the supermarket? Mom: You’d better put them _____ the fridge.  A. in  B. with  C. at  D. to
+--- T16: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+T16.1. (Câu 9) _______ Sunday, Sarah cleaned her messy room.  A. At  B. In  C. On  D. Of
+--- T17: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+T17.1. (Câu 8) A cup of coffee helps us stay awake _______ the morning.  A. in  B. at  C. on  D. with

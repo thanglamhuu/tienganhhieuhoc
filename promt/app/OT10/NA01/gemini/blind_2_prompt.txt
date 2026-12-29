@@ -1,0 +1,137 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT3: BT 3. Sắp xếp câu thành đoạn văn
+BT3.1. a. Therefore, we should spend at least thirty minutes reading every day.
+b. First, it widens our knowledge about the world.
+c. Moreover, reading helps us relax after a long, tiring day.
+d. Second, it improves our vocabulary and writing skills.
+e. Reading books brings us many benefits.  A. b – d – c – a – e  B. a – c – d – b – e  C. a – e – b – d – c  D. e – b – d – c – a
+BT3.2. a. Plastic waste is becoming a serious problem in many cities.
+b. As a result, it pollutes the soil and harms sea animals.
+c. Every day, people throw away millions of plastic bags and bottles.
+d. To solve this problem, everyone should reduce the use of plastic products.
+e. This waste takes hundreds of years to break down.  A. d – a – c – e – b  B. c – e – b – d – a  C. d – b – e – c – a  D. a – c – e – b – d
+BT3.3. a. On the first day of the new year, children receive lucky money from adults.
+b. They also buy flowers and prepare special food such as banh chung.
+c. Tet is the most important festival in Viet Nam.
+d. Before Tet, people clean and decorate their houses.
+e. All in all, Tet is a time of joy and family reunion.  A. c – d – b – a – e  B. e – a – b – d – c  C. d – b – a – e – c  D. e – c – d – b – a
+BT3.4. a. I hope I can return there during my next summer holiday.
+b. I was born in a small village near the Lam River.
+c. On that river bank, children often fly kites in the afternoon.
+d. The village is surrounded by green rice fields and a long river bank.
+e. Although I now live in the city, I still miss my village very much.  A. a – e – c – d – b  B. d – c – e – a – b  C. b – d – c – e – a  D. a – b – d – c – e
+BT3.5. a. Although the work was tiring, it was the most meaningful summer of my life.
+b. The second one was to help the villagers repair their old school.
+c. The first task was to teach English to the children there.
+d. Last summer, my class joined a volunteer project in a mountain village.
+e. On the first day, we were given two tasks.  A. a – b – c – e – d  B. d – e – c – b – a  C. e – c – b – a – d  D. a – d – e – c – b
+BT3.6. a. On the one hand, students can study anywhere and at any time.
+b. They can also watch the lessons again if they don't understand them.
+c. In conclusion, online learning should be combined with classroom learning.
+d. Online learning has both advantages and disadvantages.
+e. On the other hand, they may feel lonely because they don't meet their friends.  A. c – d – a – b – e  B. a – b – e – c – d  C. d – a – b – e – c  D. c – e – b – a – d
+BT3.7. a. Planting a tree is easy if you follow these steps.
+b. Finally, check it every day until it grows strong.
+c. First, dig a hole about twice as wide as the roots.
+d. Next, put the young tree into the hole and fill it with soil.
+e. Then, water the tree carefully.  A. b – a – c – d – e  B. c – d – e – b – a  C. b – e – d – c – a  D. a – c – d – e – b
+BT3.8. a. It also makes them pay less attention to their studies.
+b. Parents, therefore, should help their children use smartphones wisely.
+c. Many teenagers today spend too much time on their smartphones.
+d. This habit can cause serious health problems, such as poor eyesight and lack of sleep.
+e. They use them to chat, play games and watch videos for hours.  A. c – e – d – a – b  B. e – d – a – b – c  C. b – a – d – e – c  D. b – c – e – d – a
+BT3.9. a. If every family does these things, we will save a large amount of water.
+b. One way is to turn off the tap while brushing your teeth.
+c. There are several simple ways to save water at home.
+d. In addition, you can reuse the water from washing vegetables to water plants.
+e. Another way is to take short showers instead of baths.  A. b – e – d – a – c  B. c – b – e – d – a  C. a – d – e – b – c  D. a – c – b – e – d
+BT3.10. a. She is tall and has long black hair.
+b. For example, she often helps weaker classmates with their homework.
+c. My best friend is Ngoc, and we have known each other since grade 6.
+d. Not only is she beautiful, but she is also very kind.
+e. That is why everyone in our class likes her.  A. e – c – a – d – b  B. a – d – b – e – c  C. c – a – d – b – e  D. e – b – d – a – c
+--- BT4: BT 4. Sắp xếp câu thành lá thư / email
+BT4.1. Dear Nam,
+a. Please write back soon and tell me about your summer plans.
+b. Thank you for your letter. I'm glad to hear you passed your exams.
+c. I'm writing to tell you about my new school.
+d. It is much bigger than my old one and has a modern library.
+e. My classmates are friendly, and they help me a lot.
+Best wishes,
+Lan  A. c – d – e – a – b  B. a – b – c – d – e  C. a – e – d – c – b  D. b – c – d – e – a
+BT4.2. Dear Mr Brown,
+a. I look forward to hearing from you.
+b. I am available at weekends and during the summer holiday.
+c. I am writing to apply for the part-time job as a tour guide that I saw in yesterday's newspaper.
+d. I am 18 years old and I can speak English fluently.
+e. Last summer, I worked as a volunteer guide at the city museum, so I have some experience.
+Yours sincerely,
+Tran Minh Duc  A. c – d – e – b – a  B. a – c – d – e – b  C. d – e – b – a – c  D. a – b – e – d – c
+BT4.3. Hi Tom,
+a. I'm having a birthday party next Saturday, and I'd like to invite you.
+b. How are you? I hope you're well.
+c. There will be lots of food, music and games.
+d. The party will start at 6 p.m. at my house.
+e. Can you come? Let me know by Thursday.
+Love,
+Mai  A. a – d – c – e – b  B. e – b – a – d – c  C. e – c – d – a – b  D. b – a – d – c – e
+BT4.4. Dear Sir or Madam,
+a. I hope you will deal with this matter quickly.
+b. I tried them with two different phones, but the problem was the same.
+c. I am writing to complain about the headphones I bought from your online shop last week.
+d. When they arrived, I found that the left side did not work.
+e. Therefore, I would like you to replace them or give me a refund.
+Yours faithfully,
+Le Thu Ha  A. a – e – b – d – c  B. c – d – b – e – a  C. a – c – d – b – e  D. d – b – e – a – c
+BT4.5. Hi Jack,
+a. After that, families sit together, eat mooncakes and watch the full moon.
+b. I'll send you some photos of my lantern next week.
+c. You asked me how Vietnamese people celebrate the Mid-Autumn Festival.
+d. On that night, children carry colourful lanterns and walk around the neighbourhood.
+e. Thanks for your email. It was great to hear from you.
+Bye for now,
+Phuong  A. b – e – c – d – a  B. e – c – d – a – b  C. b – a – d – c – e  D. c – d – a – b – e
+BT4.6. Dear Linh,
+a. My grandmother was ill, so my family had to visit her in the countryside.
+b. I've bought you a small present to say sorry.
+c. I'm sorry I couldn't come to your party last Sunday.
+d. I'll give it to you when we meet at school on Monday.
+e. She is much better now, so don't worry.
+Your friend,
+Hoa  A. c – a – e – b – d  B. a – e – b – d – c  C. d – b – e – a – c  D. d – c – a – e – b
+BT4.7. Dear Ms Smith,
+a. First, could you tell me when the course starts and how long it lasts?
+b. Second, I would like to know how many students there are in each class.
+c. Finally, please let me know the course fee.
+d. Thank you for your help, and I look forward to your reply.
+e. I am writing to ask for some information about the summer English course at your centre.
+Yours sincerely,
+Nguyen Van Tam  A. a – b – c – d – e  B. d – e – a – b – c  C. d – c – b – a – e  D. e – a – b – c – d
+BT4.8. Hi Daniel,
+a. Have you ever been to Hue? Write and tell me.
+b. Unfortunately, it rained on the last day, so we couldn't take a boat trip on the Perfume River.
+c. We stayed there for three days and visited many old palaces and tombs.
+d. The most interesting place was the Imperial City.
+e. I've just come back from a trip to Hue with my family.
+Cheers,
+Khoa  A. a – e – c – d – b  B. c – d – b – a – e  C. a – b – d – c – e  D. e – c – d – b – a
+BT4.9. Dear Grandma,
+a. Thank you so much for the lovely sweater you sent me for my birthday.
+b. I miss you a lot and hope to visit you in the summer.
+c. I wore it to school yesterday, and all my friends said it looked great.
+d. It's my favourite colour, and it fits me perfectly.
+e. Please take care of yourself.
+Lots of love,
+An  A. e – b – c – d – a  B. a – d – c – b – e  C. d – c – b – e – a  D. e – a – d – c – b
+BT4.10. Dear Editor,
+a. I am writing about the traffic problem near Le Loi Secondary School.
+b. I suggest that the police check this area more often during rush hours.
+c. Every morning, many cars and motorbikes park on the pavement in front of the school gate.
+d. I hope the local authorities will take action soon.
+e. As a result, students have to walk on the road, which is very dangerous.
+Yours faithfully,
+Pham Thi Mai  A. d – a – c – e – b  B. d – b – e – c – a  C. a – c – e – b – d  D. c – e – b – d – a

@@ -1,0 +1,43 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027
+T01.1. (Câu 33) “Don’t forget to bring your student card to the library,” I said to Nana.  A. I remind Nana of bringing her student card to the library.  B. I tell Nana not to forget to bring her student card to the library.  C. I asked Nana not to forget bringing her student card to the library.  D. I reminded Nana to bring her student card to the library.
+--- T02: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T02.1. (Câu 6) Miss Lien asked him where he _______ the volunteer work the following summer.  A. would do  B. does  C. will do  D. did
+T02.2. (Câu 39) “I can come to your birthday party this Saturday,” Jeny said.  A. Jeny said to me she could come to my birthday party this Saturday.  B. Jeny said to me she could come to my birthday party that Saturday.  C. Jeny said to me she can come to my birthday party this Saturday.  D. Jeny said to me she can come to my birthday party that Saturday.
+--- T03: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T03.1. (Câu 16) The teacher told us that we _______ use calculators during the math test.  A. can't  B. couldn't  C. won't  D. don't
+--- T04: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T04.1. (Câu 17) They said that they _______ the mountain peak to watch the sunrise the next day.  A. will climb  B. climbed  C. would climb  D. climb
+T04.2. (Câu 29) “Are you going to the church this Sunday?” he asked me.  A. He asked if I was going to the church that Sunday.  B. He asked whether I went to the church that Sunday.  C. He asked whether was I going to the church that Sunday.  D. He asked if I am going to the church that Sunday.
+--- T05: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T05.1. (Câu 34) “Do you want to go swimming this weekend?” she asked him.  A. She promised him if you want to go swimming that weekend.  B. She told him if you wanted to go swimming this weekend.  C. She advised him if he wanted to go swimming this weekend.  D. She asked him if he wanted to go swimming that weekend.
+--- T07: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+T07.1. (Câu 38) ‘Will you visit some natural wonders next year?’ she asked me.  A. She asked me if would I visit some natural wonders the next year.  B. She asked me whether I would visit some natural wonders next year.  C. She asked me if I would visit some natural wonders the following year.  D. She asked me whether I will visit some natural wonders the following year.
+--- T08: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+T08.1. (Câu 38) “Where will you stay during your vacation to London next week, Nam?” she asked.  A. She asked where Nam would stay during his vacation to London next week.  B. She asked Nam where he would stay during his vacation to London the following week.  C. She asked Nam where he stayed during his vacation to London the following week.  D. She asked where would Nam stay during his vacation to London the next week.
+--- T09: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T09.1. (Câu 39) “I am learning how to recycle plastic bottles at home,” Lan said.  A. Lan said that she is learning how to recycle plastic bottles at home.  B. Lan said that she has been learning how to recycle plastic bottles at home.  C. Lan said that she was learning how to recycle plastic bottles at home.  D. Lan said that she learns how to recycle plastic bottles at home.
+--- T10: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+T10.1. (Câu 1) “We will visit you this week,” her parents said.  A. Her parents told her that we would visit you that week.  B. Her parents told her that they would visit her that week.  C. Her parents told her that they would visit her this week.  D. Her parents told her that they will visit her that week.
+--- T13: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+T13.1. (Câu 30) “Do you like traditional music?” she asked me.  A. She asked me whether did I like traditional music.  B. She asked me if I like traditional music.  C. She asked me do I like traditional music.  D. She asked me if I liked traditional music.
+--- T16: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+T16.1. (Câu 21) Tim told me that he _______ an email to his friend in America then.  A. was writing  B. would write  C. writes  D. is writing
+T16.2. (Câu 22) They asked their teacher _______ wear uniform to join the trip to the farm the next weekend.  A. if they have to  B. if they had to  C. whether they may  D. whether they must
+T16.3. (Câu 38) “Why don’t we buy a new bike tomorrow?” said Jim.  A. Jim promised to buy a new bike the next day.  B. Jim denied buying a new bike the following day.  C. Jim suggested buying a new bike the next day.  D. Jim refused to buy a new bike the following day.
+T16.4. (Câu 39) “How can I decorate my house for the important party tonight?” said Jenny.  A. Jenny wondered how could she decorate her house for the important party that night.  B. Jenny asked how she can decorate her house for the important party tonight.  C. Jenny wondered how to decorate her house for the important party that night.  D. Jenny asked her friends how to decorate her house for the important party tonight.
+--- T20: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+T20.1. (Câu 8) Sophie asked Stan _______ to check out the latest brochure for new products.  A. if he wanted  B. does he want  C. did he want  D. whether he wants
+--- T21: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+T21.1. (Câu 30) “I will go to the festival with you tonight,” the mother said to her son.  A. The mother told her son that he will go to the festival with him tonight.  B. The mother told her son that she would go to the festival with him that night.  C. The mother told her son that he would go to the festival with him that night.  D. The mother told her son that she would go to the festival with her that night.
+--- T23: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+T23.1. (Câu 7) They said to her, “Can you swim?” They asked her if _______.  A. I am swimming  B. she swims  C. I have swum  D. she could swim
+--- T24: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+T24.1. (Câu 28) Tìm phần SAI: She said she <u>will</u> visit Ha Long Bay <u>with</u> <u>her</u> friends the <u>following</u> week.  A. will  B. with  C. her  D. following
+T24.2. (Câu 32) “Are you planning to get formal training for your new career?” he asked me.  A. He asked me if I am planning to get formal training for your new career.  B. He asked me if I was planning to get formal training for my new career.  C. He asked me whether was I planning to get formal training for my new career.  D. He asked me that I was planning to get formal training for my new career.
+--- T25: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+T25.1. (Câu 16) “Why don't we cook a big meal for our family?” their parents suggested.  A. Their parents suggested not cooking a big meal for their family.  B. Their parents suggested cooking a big meal for our family.  C. Their parents suggested not cooking a big meal for our family.  D. Their parents suggested cooking a big meal for their family.

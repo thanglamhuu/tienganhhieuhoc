@@ -1,0 +1,17 @@
+{
+ "lesson": "NA - Đại từ và tính từ sở hữu",
+ "description": "Đại từ chủ ngữ / tân ngữ, tính từ và đại từ sở hữu, đại từ phản thân, hòa hợp đại từ – danh từ, đại từ quy chiếu trong bài đọc (câu 12, 33 đề Nghệ An)",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn đại từ, tính từ sở hữu, đại từ phản thân đúng"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Tìm lỗi sai về đại từ (dạng câu 33)"
+  }
+ ]
+}

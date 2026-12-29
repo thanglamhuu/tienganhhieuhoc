@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t08_1",
+   "number": 1,
+   "firstSentence": "(Câu 36) She is speaking to a foreign man. He is fluent in Vietnamese. (→ … in Vietnamese.)",
+   "keyword": "",
+   "secondSentenceTemplate": "She is speaking to a foreign man ______",
+   "answer": "She is speaking to a foreign man who is fluent in Vietnamese.",
+   "acceptedAnswers": [
+    "She is speaking to a foreign man who is fluent in Vietnamese.",
+    "who is fluent in Vietnamese.",
+    "She is speaking to a foreign man that is fluent in Vietnamese.",
+    "that is fluent in Vietnamese."
+   ],
+   "explanation": "📌 Ninh Bình 2026–2027, câu 36 (tự luận)\n“He” thay cho “a foreign man” và làm chủ ngữ → dùng “who/that” nối hai câu, bỏ “He”.",
+   "hint": "Dùng đại từ quan hệ chỉ người làm chủ ngữ để nối hai câu.",
+   "translation": "Dịch: Cô ấy đang nói chuyện với một người đàn ông nước ngoài nói tiếng Việt trôi chảy."
+  }
+ ]
+}

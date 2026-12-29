@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t22_1",
+   "number": 1,
+   "firstSentence": "(Câu 33) “We will visit Bu Gia Map National Park tomorrow,” said the students.",
+   "keyword": "",
+   "secondSentenceTemplate": "The students said that ______",
+   "answer": "The students said that they would visit Bu Gia Map National Park the following day.",
+   "acceptedAnswers": [
+    "The students said that they would visit Bu Gia Map National Park the following day.",
+    "they would visit Bu Gia Map National Park the following day.",
+    "The students said that they would visit Bu Gia Map National Park the next day.",
+    "they would visit Bu Gia Map National Park the next day."
+   ],
+   "explanation": "📌 Đồng Nai 2026–2027, câu 33 (tự luận)\nWe → they, will → would, tomorrow → the following/next day.",
+   "hint": "Lùi thì, đổi ngôi và đổi trạng từ thời gian.",
+   "translation": "Dịch: Các học sinh nói rằng họ sẽ đến thăm Vườn quốc gia Bù Gia Mập vào ngày hôm sau."
+  }
+ ]
+}

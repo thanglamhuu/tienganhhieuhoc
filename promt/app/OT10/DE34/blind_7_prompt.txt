@@ -1,0 +1,65 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "CDxx/Tyy.n". Với mỗi câu trả về: {"n":"CDxx/Tyy.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- CD17/T01: Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027
+CD17/T01.1. (Câu 26) _______ a healthy lifestyle helps teenagers reduce stress and study more effectively.  A. Maintaining  B. Maintain  C. With maintaining  D. Have maintained
+--- CD17/T02: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD17/T02.1. (Câu 9) My grandmother advises me _______ money for my future.  A. saves  B. save  C. saving  D. to save
+CD17/T02.2. (Câu 18) I want to travel because I enjoy _______ people in new places.  A. meet  B. meeting  C. to meet  D. meets
+--- CD17/T03: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD17/T03.1. (Câu 12) My grandfather used to _______ up very early in the morning when he was young.  A. get  B. getting  C. got  D. gets
+CD17/T03.2. (Câu 18) My parents don't mind _______ us to the amusement park at weekends.  A. take  B. to taking  C. taking  D. to take
+--- CD17/T04: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD17/T04.1. (Câu 6) We decided _______ our former teacher in the countryside next weekend.  A. to visit  B. to visiting  C. visiting  D. visit
+CD17/T04.2. (Câu 9) She avoids _______ too much time on her phone.  A. to spending  B. spend  C. spending  D. to spend
+CD17/T04.3. (Câu 32) Tìm phần SAI: My cousin <u>enjoys</u> reading novels, <u>watch</u> comedies, and <u>playing</u> badminton <u>in</u> his free time.  A. enjoys  B. in  C. playing  D. watch
+--- CD17/T05: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD17/T05.1. (Câu 10) Tìm phần SAI: They planned <u>visiting</u> Hue <u>that</u> summer, <u>but later</u> they changed <u>their mind</u>.  A. but later  B. visiting  C. their mind  D. that
+CD17/T05.2. (Câu 18) We have decided _______ to Nha Trang for our holiday.  A. be going  B. go  C. to go  D. going
+CD17/T05.3. (Câu 35) Controlling smart devices remotely is convenient.  A. It is convenient to control smart devices remotely.  B. It isn’t convenient controlling smart devices remotely.  C. It isn’t convenient to control smart devices remotely.  D. It is convenient controlling smart devices remotely.
+--- CD17/T06: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+CD17/T06.1. (Câu 13) She decided _______ her summer vacation in the countryside last year.  A. to spend  B. spending  C. spend  D. spent
+--- CD17/T07: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+CD17/T07.1. (Câu 15) I don’t mind _______ music at the park. I think it’s nice.  A. to play  B. play  C. playing  D. to playing
+CD17/T07.2. (Câu 39) They didn’t know _______.  A. how could they go to Bat Trang pottery village  B. how going to Bat Trang pottery village  C. how did they go to Bat Trang pottery village  D. how to go to Bat Trang pottery village
+--- CD17/T08: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+CD17/T08.1. (Câu 5) My grandmother asked me _______ to use a smart phone and I was happy to show her.  A. what  B. which  C. who  D. how
+CD17/T08.2. (Câu 8) My sister enjoys _______ in the park every afternoon.  A. jog  B. to jog  C. to jogging  D. jogging
+--- CD17/T09: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD17/T09.1. (Câu 9) My close friend has promised _______ me with my presentation on “World Englishes”.  A. to help  B. help  C. helps  D. helping
+--- CD17/T10: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+CD17/T10.1. (Câu 2) It often takes me two hours to complete all my homework every evening.  A. I often spend two hours to complete all my homework every evening.  B. I often spend two hours completing all my homework every evening.  C. I often take two hours to completing all my homework every evening.  D. I often take two hours completing all my homework every evening.
+CD17/T10.2. (Câu 13) He should avoid _______ too much time surfing the social networks.  A. spend  B. to spending  C. to spend  D. spending
+--- CD17/T11: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+CD17/T11.1. (Câu 4) Could you tell me how _______ this computer?  A. to use  B. use  C. using  D. used
+--- CD17/T14: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD17/T14.1. (Câu 3) She suggested _______ the homeless in the neighborhood.  A. helping  B. help  C. helped  D. to help
+CD17/T14.2. (Câu 22) Tìm phần SAI: Students should spend <u>less</u> time <u>to play</u> computer games and <u>more time</u> doing outdoor <u>activities</u>.  A. less  B. to play  C. more time  D. activities
+--- CD17/T15: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+CD17/T15.1. (Câu 16) My children don’t mind _______ me with the gardening.  A. help  B. helped  C. to help  D. helping
+--- CD17/T17: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+CD17/T17.1. (Câu 16) He left home early to avoid _______ stuck in traffic jams during rush hours.  A. to get  B. got  C. to getting  D. getting
+CD17/T17.2. (Câu 20) Many scientists recommended that the government _______ strict laws to control deforestation.  A. to apply  B. applying  C. apply  D. applies
+--- CD17/T19: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+CD17/T19.1. (Câu 12) We suggest __________ Hoi An Ancient Town next summer.  A. visit  B. visiting  C. visits  D. to visit
+--- CD17/T21: Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027
+CD17/T21.1. (Câu 1) We decided _______ this whole week learning to cook traditional foods.  A. spend  B. spending  C. to spend  D. spent
+CD17/T21.2. (Câu 4) The students are looking forward _______ the results of the final examination.  A. receive  B. to receive  C. receiving  D. to receiving
+--- CD17/T24: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+CD17/T24.1. (Câu 3) The travel agent recommended _______ the beach during the summer for a relaxing vacation.  A. visit  B. visiting  C. to visiting  D. to visit
+CD17/T24.2. (Câu 14) Tìm phần SAI: They advised that we <u>turned off</u> <u>our</u> smartphones <u>while</u> they are charging to <u>protect</u> the battery.  A. turned off  B. while  C. protect  D. our
+--- CD17/T26: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+CD17/T26.1. (Câu 14) Minh and his brother enjoy _______ fishing in the summer.  A. go  B. went  C. to go  D. going
+CD17/T26.2. (Câu 22) Teacher/ suggest/ all/ us/ come/ waiting room/ time.  A. The teacher suggested that all of us came to the waiting room on time.  B. The teacher suggested that all of us come to the waiting room on time.  C. The teacher suggested that all of us coming to the waiting room on time.  D. The teacher suggested that all of us are coming to the waiting room on time.
+--- CD17/T27: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+CD17/T27.1. (Câu 4) Stacey suggested _______ for a walk, but no one else wanted to.  A. going  B. goes  C. go  D. went
+--- CD17/T31: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+CD17/T31.1. (Câu 8) The sales assistant suggested that my Dad _______ a new laptop.  A. buys  B. buying  C. buy  D. to buy
+CD17/T31.2. (Câu 11) I want _______ you about my trip to Paris.  A. tell  B. telling  C. told  D. to tell
+CD17/T31.3. (Câu 12) He enjoys _______ in a big city.  A. lived  B. live  C. living  D. to live
+CD17/T31.4. (Câu 32) Tìm phần SAI: After <u>doing</u> my <u>homework</u> <u>for a long time</u>, I still don’t know how <u>solving</u> this problem.  A. homework  B. for a long time  C. doing  D. solving
+CD17/T31.5. (Câu 39) My Dad suggested that _______ the art gallery.  A. we shall visit  B. we are visiting  C. we should visit  D. us visiting
+--- CD17/T32: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+CD17/T32.1. (Câu 26) Tìm phần SAI: I enjoy <u>to walk</u> on the <u>clean</u> streets of <u>our</u> new neighbourhood <u>every</u> morning.  A. to walk  B. clean  C. our  D. every

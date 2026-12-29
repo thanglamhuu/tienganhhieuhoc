@@ -20,6 +20,7 @@ Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số c�
         head+="""Với bài ĐỌC HIỂU: "hint" chỉ ra nên tìm thông tin ở đoạn / câu nào trong bài (không nêu đáp án); "explain" trích ngắn câu trong bài làm căn cứ; "vi" là bản dịch câu hỏi kèm đáp án đúng.
 Với bài ĐIỀN TỪ (chỗ trống (1)…(5)): "vi" là bản dịch CÂU trong đoạn văn chứa chỗ trống đó (đã điền đáp án đúng).
 """
+    if ex.get('prompt_note'): head+=ex['prompt_note']+"\n"
     for e in exs:
         if multi: lines.append(f"--- {e['title']}")
         if e.get('passage'): lines.append("Đoạn văn:\n"+e['passage']+"\nCâu hỏi:")

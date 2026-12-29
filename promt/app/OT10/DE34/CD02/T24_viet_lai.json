@@ -1,0 +1,37 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t24_1",
+   "number": 1,
+   "firstSentence": "(Câu 9) Her best friend / move / to another city / two years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her best friend ______",
+   "answer": "Her best friend moved to another city two years ago.",
+   "acceptedAnswers": [
+    "Her best friend moved to another city two years ago.",
+    "moved to another city two years ago."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 9 (tự luận)\nTwo years ago chỉ thời điểm xác định trong quá khứ nên chia quá khứ đơn moved.",
+   "hint": "Chú ý trạng từ thời gian ở cuối câu.",
+   "translation": "Dịch: Bạn thân của cô ấy đã chuyển đến thành phố khác cách đây hai năm."
+  },
+  {
+   "id": "t24_2",
+   "number": 2,
+   "firstSentence": "(Câu 10) Minh / play tennis / his friends / at 7 p.m. last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "Minh ______",
+   "answer": "Minh was playing tennis with his friends at 7 p.m. last night.",
+   "acceptedAnswers": [
+    "Minh was playing tennis with his friends at 7 p.m. last night.",
+    "was playing tennis with his friends at 7 p.m. last night."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 10 (tự luận)\nAt 7 p.m. last night là một thời điểm cụ thể trong quá khứ, hành động đang diễn ra nên dùng quá khứ tiếp diễn; thêm giới từ with.",
+   "hint": "Giờ cụ thể trong quá khứ cho thấy hành động đang diễn ra lúc đó.",
+   "translation": "Dịch: Minh đang chơi quần vợt với bạn bè lúc 7 giờ tối qua."
+  }
+ ]
+}

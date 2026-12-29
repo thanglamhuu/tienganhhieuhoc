@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t06_1",
+   "number": 1,
+   "firstSentence": "(Câu 47) “I like playing this game very much”, Miss Hoa said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Miss Hoa ______",
+   "answer": "Miss Hoa said that she liked playing that game very much.",
+   "acceptedAnswers": [
+    "Miss Hoa said that she liked playing that game very much.",
+    "said that she liked playing that game very much.",
+    "Miss Hoa said she liked playing that game very much.",
+    "said she liked playing that game very much."
+   ],
+   "explanation": "📌 Quảng Ninh 2026–2027, câu 47 (tự luận)\nCâu trần thuật tường thuật bằng \"said (that)\": đổi \"I\" thành \"she\", lùi \"like\" thành \"liked\", đổi \"this\" thành \"that\".",
+   "hint": "Nhớ đổi ngôi, lùi thì và đổi từ chỉ định.",
+   "translation": "Dịch: Cô Hoa nói rằng cô rất thích chơi trò chơi đó."
+  }
+ ]
+}

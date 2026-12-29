@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t06_1",
+   "number": 1,
+   "firstSentence": "(Câu 50) The university established a research centre on renewable energy last year.",
+   "keyword": "",
+   "secondSentenceTemplate": "The university set ______",
+   "answer": "The university set up a research centre on renewable energy last year.",
+   "acceptedAnswers": [
+    "The university set up a research centre on renewable energy last year.",
+    "up a research centre on renewable energy last year."
+   ],
+   "explanation": "📌 Quảng Ninh 2026–2027, câu 50 (tự luận)\n\"establish\" (thành lập) tương đương cụm động từ \"set up\"; \"set\" là động từ bất quy tắc, quá khứ vẫn là \"set\".",
+   "hint": "Tìm cụm động từ với \"set\" mang nghĩa thành lập.",
+   "translation": "Dịch: Năm ngoái, trường đại học đã thành lập một trung tâm nghiên cứu về năng lượng tái tạo."
+  }
+ ]
+}

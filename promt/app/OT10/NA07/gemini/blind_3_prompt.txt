@@ -1,0 +1,59 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT6: BT 6. Đọc hiểu – Học qua dự án
+Đoạn văn:
+**Learning Beyond the Classroom**
+
+For a long time, learning at school meant sitting at a desk, listening to the teacher and copying notes from the board. Today, many schools are trying a different approach called project-based learning. Instead of only studying facts from textbooks, students work in small groups on a real problem for several weeks and then present what they have found.
+
+At one secondary school, for example, a class of ninth graders noticed that a lot of plastic bottles were thrown away in the school canteen every day. They decided to investigate the problem. The students counted the bottles, interviewed the canteen staff and searched the internet for solutions used in other countries. Finally, they suggested setting up water refill stations and selling cheap reusable bottles. The head teacher liked the idea so much that the school put it into practice the following term.
+
+Supporters say that projects like this make lessons more **meaningful**. Students can see how their knowledge of maths, science and English is used in real life. **They** also develop skills that are hard to learn from a textbook, such as teamwork, planning and speaking in public. Many teachers report that shy students become more confident after presenting their work.
+
+Of course, project-based learning has some challenges. Projects take a lot of time, and teachers have to prepare carefully to make sure that every group member does a fair share of the work. Still, most experts agree that this approach should not replace traditional lessons completely but should be combined with them.
+Câu hỏi:
+BT6.1. What is the passage mainly about?  A. the history of textbooks in Vietnamese schools  B. the problem of plastic waste in school canteens  C. the reasons why students should study abroad  D. a way of learning in which students work on real problems
+BT6.2. According to paragraph 2, what was the result of the students' project?  A. The canteen stopped selling drinks.  B. The students won a national prize.  C. The school carried out the students' suggestion.  D. The students moved to another school.
+BT6.3. Which of the following did the students NOT do during their project?  A. visit schools in other countries  B. count the plastic bottles  C. interview the canteen staff  D. search the internet for solutions
+BT6.4. The word **meaningful** in paragraph 3 mostly means ___.  A. boring and difficult  B. short and simple  C. useful and important  D. noisy and crowded
+BT6.5. The word **They** in paragraph 3 refers to ___.  A. students  B. lessons  C. teachers  D. supporters
+BT6.6. Which of the following is best supported by the passage?  A. Project-based learning should completely replace traditional lessons.  B. Working on projects can help shy students become more confident.  C. Teachers need little preparation for project-based learning.  D. Only the best students are allowed to take part in projects.
+--- BT7: BT 7. Đọc hiểu – Nông nghiệp thông minh
+Đoạn văn:
+**Farming with Smart Technology**
+
+Farming has always been hard work. For centuries, farmers have depended on their own experience and on the weather to decide when to plant, water and harvest their crops. Today, however, new technology is changing the way food is grown, even on small family farms.
+
+One of the most useful tools is the drone. A drone is a small flying machine that can be controlled from the ground. In some rice-growing areas of Vietnam, farmers now use drones to spray fertiliser over their fields. A job that once took a whole day of walking through mud can be finished in less than an hour. Because the drone sprays exactly the right amount, farmers also save money and reduce the chemicals that run into rivers.
+
+Other farmers use sensors and smartphone apps. Sensors placed in the soil measure how wet **it** is and send the information to the farmer's phone. If the soil is too dry, the farmer can switch on the water pump with a single touch, even when he or she is far away. Some apps can also warn farmers about storms or insect attacks a few days **in advance**.
+
+Despite these advantages, smart farming is not yet available to everyone. The equipment is expensive, and many older farmers find it difficult to learn how to use it. For this reason, some local governments and companies offer training courses and allow farmers to rent drones instead of buying them.
+Câu hỏi:
+BT7.1. What is the passage mainly about?  A. the history of rice farming in Vietnam  B. the reasons why young people are leaving farms  C. the ways new technology is helping farmers  D. the steps to build a drone at home
+BT7.2. According to paragraph 2, drones help farmers to ___.  A. plant rice seeds by hand  B. sell rice to other countries  C. walk through muddy fields  D. spray fertiliser much more quickly
+BT7.3. The word **it** in paragraph 3 refers to ___.  A. the soil  B. the sensor  C. the phone  D. the water pump
+BT7.4. The phrase **in advance** in paragraph 3 mostly means ___.  A. at the same time  B. before something happens  C. after a long delay  D. very loudly
+BT7.5. Which of the following is NOT mentioned as a benefit of using drones?  A. They save farmers a lot of time.  B. They help farmers save money.  C. They reduce the chemicals that run into rivers.  D. They make rice plants grow taller.
+BT7.6. Why does the writer mention training courses and renting drones in paragraph 4?  A. To show how some problems of smart farming can be reduced.  B. To advertise the products of a drone company.  C. To explain how drones are made and repaired.  D. To prove that older farmers dislike all technology.
+--- BT8: BT 8. Đọc hiểu – Người trẻ và người già cùng học
+Đoạn văn:
+**When Young and Old Learn Together**
+
+In many families today, grandparents and grandchildren spend less time together than in the past. Young people are busy with school and after-school activities, while many older people live alone or far from their relatives. As a result, the two generations sometimes feel that they have little in common.
+
+To solve this problem, some communities have started programmes that bring teenagers and elderly people together. In one popular project, secondary school students visit a local community centre every Saturday morning to teach older residents how to use smartphones. They show **them** how to make video calls, read the news online and avoid online scams. For many elderly learners, being able to see their grandchildren's faces on a screen is a great joy.
+
+The learning **goes both ways**. In return, the older people share their own knowledge and experience. Some teach the students traditional crafts such as weaving baskets or making paper lanterns, while others tell stories about life in the village before there were televisions or motorbikes. Many students say these stories make their history lessons feel much more real.
+
+Programmes like these benefit everyone involved. Older people feel less lonely and more confident with technology, and teenagers become more patient and respectful. Some schools have even made the programme part of their community service activities, and the list of older people waiting to join grows longer every year. Perhaps most importantly, both groups discover that people of different ages have a lot to offer each other.
+Câu hỏi:
+BT8.1. What is the passage mainly about?  A. why teenagers prefer smartphones to books  B. how to make traditional paper lanterns  C. programmes in which young and old people learn from each other  D. the dangers of online scams for elderly people
+BT8.2. According to paragraph 1, why do the two generations sometimes feel that they have little in common?  A. Older people dislike modern technology.  B. They do not spend much time together.  C. Teenagers do not respect older people.  D. Grandparents prefer living in big cities.
+BT8.3. The word **them** in paragraph 2 refers to ___.  A. secondary school students  B. smartphones  C. video calls  D. older residents
+BT8.4. Which of the following is NOT mentioned as something the students teach older people?  A. weaving baskets  B. making video calls  C. reading the news online  D. avoiding online scams
+BT8.5. The phrase **goes both ways** in paragraph 3 mostly means ___.  A. people travel in two directions  B. the lessons happen twice a week  C. the students often change their minds  D. both groups learn something from each other
+BT8.6. Which of the following can be inferred from the passage?  A. Older people are unable to learn new technology.  B. Teenagers join the programme only to get better marks.  C. Spending time with older people can help teenagers understand the past better.  D. The community centre is open only on Saturday mornings.

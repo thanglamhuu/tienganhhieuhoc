@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t12_1",
+   "number": 1,
+   "firstSentence": "(Câu 2) The man is an experienced English teacher. He helped me with my pronunciation. (who) (→ The man … English teacher.)",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who helped me with my pronunciation is an experienced English teacher.",
+   "acceptedAnswers": [
+    "The man who helped me with my pronunciation is an experienced English teacher.",
+    "who helped me with my pronunciation is an experienced English teacher."
+   ],
+   "explanation": "📌 Đà Nẵng 2026–2027, Part 4-II câu 2 (tự luận)\n“He” thay cho “The man” làm chủ ngữ → dùng “who” đặt ngay sau “The man”, bỏ “He”.",
+   "hint": "Mệnh đề quan hệ đặt ngay sau danh từ nó bổ nghĩa.",
+   "translation": "Dịch: Người đàn ông đã giúp tôi phát âm là một giáo viên tiếng Anh giàu kinh nghiệm."
+  }
+ ]
+}

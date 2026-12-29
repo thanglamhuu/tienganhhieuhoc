@@ -1,0 +1,37 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T01.1. (Câu 21) Our flight from Amsterdam to London was delayed _______ the foggy weather.  A. although  B. because  C. in spite of  D. because of
+T01.2. (Câu 36) Bill took a taxi. He still arrived late for the concert.  A. Bill arrived late for the concert whether he took a taxi or not.  B. In spite of taking a taxi, Bill arrived late for the concert.  C. Bill arrived late for the concert because of the taxi.  D. Bill took a taxi to the concert, but he couldn’t catch it.
+--- T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T02.1. (Câu 37) It rained very heavily after school. The students still walked home together happily.  A. Because it rained very heavily after school, the students walked home together happily.  B. Although it rained very heavily after school, the students walked home together happily.  C. Although it rained very heavily after school, but the students walked home together happily.  D. The students walked home together happily despite it rained very heavily after school.
+--- T03: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T03.1. (Câu 10) _______ Minh was very tired, he decided to stop working and went to bed.  A. However  B. Although  C. Because  D. Therefore
+T03.2. (Câu 24) The dress is fashionable. She wants to buy it.  A. Although the dress is fashionable, she wants to buy it.  B. The dress is fashionable although she wants to buy it.  C. She wants to buy the dress, so it is fashionable.  D. Because the dress is fashionable, she wants to buy it.
+--- T04: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T04.1. (Câu 20) The restaurant was full, _______ we couldn’t get a table.  A. but  B. so  C. because  D. despite
+--- T05: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+T05.1. (Câu 28) Tìm phần SAI: Although it <u>rained</u> heavily, <u>but</u> the explorers <u>managed</u> to walk to <u>the village</u>.  A. rained  B. but  C. managed  D. the village
+--- T07: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+T07.1. (Câu 36) Despite the heavy snow, the Christmas celebration took place last weekend.  A. Though it snowing heavily, the Christmas celebration took place last weekend.  B. Although it snowed heavy, the Christmas celebration took place last weekend.  C. Although the snow was heavy, the Christmas celebration took place last weekend.  D. In spite of it snowed heavily, the Christmas celebration took place last weekend.
+--- T08: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T08.1. (Câu 36) Mr Ba is very busy; however, he spends time playing chess every evening.  A. If Mr Ba is very busy, he will spend time playing chess every evening.  B. Mr Ba spends time playing chess every evening, so he is very busy.  C. Although Mr Ba is very busy, he spends time playing chess every evening.  D. Mr Ba is very busy because he spends time playing chess every evening.
+--- T09: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+T09.1. (Câu 12) _______ he missed the bus this morning, he went to work on time.  A. Because  B. Although  C. However  D. Despite
+--- T10: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+T10.1. (Câu 5) _______ Nam was sick, he still joined the “Green Saturday” campaign.  A. Because  B. Although  C. Because of  D. In spite of
+--- T12: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+T12.1. (Câu 21) Tìm phần SAI: <u>Despite</u> it was <u>raining</u> hard, we still <u>went</u> to <u>school</u>.  A. Despite  B. raining  C. went  D. school
+T12.2. (Câu 27) The test was very difficult. Many students got high scores.  A. Although the test was very difficult, many students got high scores.  B. The test was very difficult, so many students got high scores.  C. Because the test was very difficult, many students got high scores.  D. Despite the test was very difficult, many students got high scores.
+--- T13: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+T13.1. (Câu 15) They still enjoyed their trip _______ the weather was bad.  A. because of  B. because  C. although  D. despite
+--- T15: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+T15.1. (Câu 5) _______ smartphones are very useful, they can distract students from studying.  A. Though  B. As  C. Since  D. Because
+--- T16: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+T16.1. (Câu 11) _______ she is busy, she tries to spend time with her children.  A. Although  B. In spite of  C. Because  D. Despite
+T16.2. (Câu 31) The flood was heavy. However, the rescue team was able to save the victims.  A. Because of the heavy flood, the rescue team was able to save the flood victims.  B. Because the heavy flood, the rescue team was able to save the victims.  C. The rescue team was able to save the victims in spite of the heavy flood.  D. The rescue team was able to save the victims if the flood was heavy.
+--- T17: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+T17.1. (Câu 1) Polar bears need ice to find food and live. _______, the ice is disappearing.  A. Although  B. However  C. So  D. Because

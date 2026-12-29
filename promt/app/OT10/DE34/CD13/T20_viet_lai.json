@@ -1,0 +1,26 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t20_1",
+   "number": 1,
+   "firstSentence": "(Câu 31) Unless it stops raining today, we may be faced with a serious flood.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If it doesn’t stop raining today, we may be faced with a serious flood.",
+   "acceptedAnswers": [
+    "If it doesn’t stop raining today, we may be faced with a serious flood.",
+    "it doesn’t stop raining today, we may be faced with a serious flood.",
+    "If it doesn't stop raining today, we may be faced with a serious flood.",
+    "it doesn't stop raining today, we may be faced with a serious flood.",
+    "If it does not stop raining today, we may be faced with a serious flood.",
+    "it does not stop raining today, we may be faced with a serious flood."
+   ],
+   "explanation": "📌 Quảng Ngãi 2026–2027, câu 31 (tự luận)\nUnless = If … not. Chuyển sang if thì động từ mệnh đề điều kiện thành phủ định: doesn’t stop.",
+   "hint": "Unless mang nghĩa phủ định của if.",
+   "translation": "Dịch: Nếu hôm nay trời không tạnh mưa, chúng ta có thể phải đối mặt với một trận lũ nghiêm trọng."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- D1A: Đề 1 – Câu 1–9. Từ gần nghĩa và hoàn thành câu (Đề chính thức tuyển sinh 10 Nghệ An 2026–2027, mã đề 0108)
+D1A.1. Câu 1. Chọn từ / cụm từ GẦN NGHĨA nhất với phần gạch chân:
+Eating plenty of fresh fruit and vegetables is <u>essential</u> for maintaining a healthy body.  A. necessary  B. ordinary  C. expensive  D. pleasant
+D1A.2. Câu 2. Please make sure your seatbelt is fastened securely and your tray table is stored before the plane _______.  A. turns up  B. goes off  C. takes off  D. gets on
+D1A.3. Câu 3. She suggested _______ the homeless in the neighborhood.  A. helping  B. help  C. helped  D. to help
+D1A.4. Câu 4. Joining English clubs helps students _______ confidence when speaking in public.  A. make  B. take  C. do  D. gain
+D1A.5. Câu 5. While we _______ the historical site, it started to rain heavily.  A. visited  B. were visiting  C. are visiting  D. have visited
+D1A.6. Câu 6. The local government has decided to _______ the ancient castle because several parts of it have been damaged.  A. discover  B. restore  C. replace  D. decorate
+D1A.7. Câu 7. _______ you revise your lessons carefully, you won't pass the entrance exam.  A. Unless  B. When  C. If  D. Because
+D1A.8. Câu 8. The student _______ painting won the first prize in the art competition is my cousin.  A. whose  B. who  C. whom  D. that
+D1A.9. Câu 9. Foreign visitors were deeply impressed by the _______ of the Vietnamese people.  A. friend  B. unfriendly  C. friendliness  D. friendly
+--- D1B: Đề 1 – Câu 10–15. Đọc hiểu: Teenagers and Screen Time
+Đoạn văn:
+**Teenagers and Screen Time**
+
+In today's digital age, screen time has become an unavoidable part of teenagers' daily lives. Students use smartphones, tablets, and computers for various purposes, such as to study, communicate with friends, watch videos, and play interactive games. These activities can certainly be useful when they help students find educational information quickly or practise English through songs, films, and learning apps. The internet also allows young people to easily explore the world from the comfort of their own homes.
+
+However, too much screen time may cause serious problems. Students who spend many hours online may have less time for homework, physical exercise, and face-to-face communication with their family members and friends. Furthermore, staring at screens for a long time can lead to physical issues like eye strain or headaches. Most importantly, using digital devices late at night can also make it harder for them to sleep well because the artificial light from screens keeps the brain awake. As a result, **they** may feel tired and find it difficult to concentrate at school the next day.
+
+To use technology in a healthier way, teenagers should set clear limits on their screen time. For instance, they can take short breaks every hour to rest their eyes, strictly avoid using phones before bedtime, and spend more time on outdoor activities like playing sports or walking in the park. Parents can also help by establishing screen-free rules during family meals. Ultimately, technology is undeniably helpful, but it should be used **wisely** and in balance with other important parts of life.
+
+*(Adapted from Raising Children Network – "Teenage screen time tips for balance")*
+Câu hỏi:
+D1B.1. Câu 10. What is the main idea of the passage?  A. The main reasons why teenagers should stop studying online.  B. The history and development of modern digital learning devices.  C. The benefits and problems of screen time for teenagers.  D. The strategies to design effective educational apps for students.
+D1B.2. Câu 11. According to paragraph 1, teenagers can use digital devices to _______.  A. replace their teachers  B. communicate with friends  C. avoid all school subjects  D. sleep better at night
+D1B.3. Câu 12. The word <u>they</u> in paragraph 2 refers to _______.  A. digital devices  B. many hours  C. students  D. problems
+D1B.4. Câu 13. What may happen if students use digital devices late at night?  A. They may concentrate better at school.  B. They may sleep less well.  C. They may exercise more often.  D. They may finish homework earlier.
+D1B.5. Câu 14. The word <u>wisely</u> in paragraph 3 mostly means _______.  A. suddenly and strangely  B. cheaply and easily  C. carefully and sensibly  D. quickly and loudly
+D1B.6. Câu 15. Which of the following is best supported by the passage?  A. Smartphones are useful only for playing games.  B. Teenagers should use technology in a balanced way.  C. All online activities are harmful to students.  D. Students should never use computers for learning.
+--- D1C: Đề 1 – Câu 16–18. Sắp xếp hội thoại
+D1C.1. Câu 16.
+a. Assistant: Yes, of course. The fitting room is over there.
+b. Customer: Excuse me, can I try this traditional dress on?
+c. Assistant: Sorry, it's the largest one we've got.
+d. Customer: It's a bit too tight. Do you have a larger size?  A. b – c – a – d  B. b – a – d – c  C. b – a – c – d  D. a – b – c – d
+D1C.2. Câu 17.
+a. Mary: You should see a doctor immediately.
+b. Tom: No, I haven't. What should I do?
+c. Mary: You don't look very well. What's the matter?
+d. Tom: I have a terrible headache and a high fever.
+e. Mary: You may have the flu. Have you taken any medicine?  A. c – d – a – e – b  B. c – d – e – b – a  C. d – c – e – b – a  D. c – d – e – a – b
+D1C.3. Câu 18.
+a. Nam: That sounds great! What time shall we meet?
+b. Lan: How about visiting the museum this Saturday?
+c. Lan: Let's meet at 8 a.m. at the school gate.  A. b – a – c  B. b – c – a  C. c – b – a  D. a – b – c
+--- D1D: Đề 1 – Câu 19–25. Trọng âm, tìm lỗi sai, phát âm
+D1D.1. Câu 19. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. depend  B. gather  C. divide  D. complain
+D1D.2. Câu 20. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. museum  B. national  C. chemical  D. gallery
+D1D.3. Câu 21. Tìm phần SAI cần sửa:
+<u>Despite</u> (A) it was <u>raining</u> (B) hard, we still <u>went</u> (C) to <u>school</u> (D).  A. Despite  B. raining  C. went  D. school
+D1D.4. Câu 22. Tìm phần SAI cần sửa:
+Students should spend <u>less</u> (A) time <u>to play</u> (B) computer games and <u>more time</u> (C) doing outdoor <u>activities</u> (D).  A. less  B. to play  C. more time  D. activities
+D1D.5. Câu 23. Tìm phần SAI cần sửa:
+One of the <u>most</u> (A) effective ways <u>to improve</u> (B) your English <u>are</u> (C) practising it <u>every day</u> (D).  A. most  B. to improve  C. are  D. every day
+D1D.6. Câu 24. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. br<u>ea</u>d  B. h<u>ea</u>d  C. b<u>ea</u>ch  D. h<u>ea</u>vy
+D1D.7. Câu 25. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. map<u>s</u>  B. book<u>s</u>  C. can<u>s</u>  D. ticket<u>s</u>

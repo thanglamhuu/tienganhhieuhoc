@@ -400,7 +400,7 @@ export default function MultipleChoiceExercise({
                 <p className="text-slate-500 text-xs font-bold uppercase tracking-wider mb-1">
                   Đề bài
                 </p>
-                <p className="font-bold text-slate-800 text-base leading-relaxed">
+                <p className="font-bold text-slate-800 text-base leading-relaxed whitespace-pre-line">
                   <RichInline text={currentWrongItem.question.question} />
                 </p>
               </div>
@@ -526,7 +526,7 @@ export default function MultipleChoiceExercise({
             return (
               <div key={question.id} className="space-y-1.5">
                 <div className="flex justify-between items-start">
-                  <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base">
+                  <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base whitespace-pre-line">
                     Câu {qIdx + 1}{question.question ? ": " : ""}
                     {question.question ? <RichInline text={question.question} /> : null}
                   </p>

@@ -1,0 +1,69 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t22_1",
+   "sentence": "(Câu 1) This boy wants to be a software [gap]. (DESIGN)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "designer"
+     ],
+     "explanation": "📌 Cần Thơ 2026–2027, câu 1 (tự luận) Sau a software cần danh từ chỉ người: design → designer (nhà thiết kế)."
+    }
+   ],
+   "hint": "Cần danh từ chỉ người làm nghề.",
+   "translation": "Dịch: Cậu bé này muốn trở thành một nhà thiết kế phần mềm."
+  },
+  {
+   "id": "t22_2",
+   "sentence": "(Câu 2) The doctor acted [gap] to save her life. (QUICK)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "quickly"
+     ],
+     "explanation": "📌 Cần Thơ 2026–2027, câu 2 (tự luận) Bổ nghĩa cho động từ acted cần trạng từ: quick → quickly."
+    }
+   ],
+   "hint": "Từ cần điền bổ nghĩa cho động từ.",
+   "translation": "Dịch: Bác sĩ đã hành động nhanh chóng để cứu sống cô ấy."
+  },
+  {
+   "id": "t22_3",
+   "sentence": "(Câu 3) Ha Long Bay is a [gap] wonder in Vietnam. (NATURE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "📌 Cần Thơ 2026–2027, câu 3 (tự luận) Trước danh từ wonder cần tính từ: nature → natural (thiên nhiên)."
+    }
+   ],
+   "hint": "Từ cần điền bổ nghĩa cho danh từ đứng sau.",
+   "translation": "Dịch: Vịnh Hạ Long là một kỳ quan thiên nhiên ở Việt Nam."
+  },
+  {
+   "id": "t22_4",
+   "sentence": "(Câu 4) My sister can [gap] well with foreign visitors. (COMMUNICATION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "communicate"
+     ],
+     "explanation": "📌 Cần Thơ 2026–2027, câu 4 (tự luận) Sau động từ khuyết thiếu can cần động từ nguyên mẫu: communication → communicate."
+    }
+   ],
+   "hint": "Sau can cần một động từ nguyên mẫu.",
+   "translation": "Dịch: Chị tôi có thể giao tiếp tốt với khách nước ngoài."
+  }
+ ]
+}

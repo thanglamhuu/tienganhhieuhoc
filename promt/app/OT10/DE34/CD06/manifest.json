@@ -1,0 +1,137 @@
+{
+ "lesson": "CD06",
+ "description": "Câu trong đề thi vào 10 các tỉnh 2026–2027",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "T01_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027"
+  },
+  {
+   "file": "T02_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027"
+  },
+  {
+   "file": "T03_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027"
+  },
+  {
+   "file": "T04_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027"
+  },
+  {
+   "file": "T05_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027"
+  },
+  {
+   "file": "T06_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027"
+  },
+  {
+   "file": "T07_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027"
+  },
+  {
+   "file": "T08_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027"
+  },
+  {
+   "file": "T09_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027"
+  },
+  {
+   "file": "T10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027"
+  },
+  {
+   "file": "T11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027"
+  },
+  {
+   "file": "T12_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027"
+  },
+  {
+   "file": "T13_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027"
+  },
+  {
+   "file": "T14_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027"
+  },
+  {
+   "file": "T15_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Quảng Trị 2026–2027"
+  },
+  {
+   "file": "T16_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Huế 2026–2027"
+  },
+  {
+   "file": "T17_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027"
+  },
+  {
+   "file": "T18_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027"
+  },
+  {
+   "file": "T19_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027"
+  },
+  {
+   "file": "T20_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027"
+  },
+  {
+   "file": "T21_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027"
+  },
+  {
+   "file": "T22_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027"
+  },
+  {
+   "file": "T23_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027"
+  },
+  {
+   "file": "T24_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh An Giang 2026–2027"
+  },
+  {
+   "file": "T25_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027"
+  },
+  {
+   "file": "T26_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027 – viết lại câu"
+  }
+ ]
+}

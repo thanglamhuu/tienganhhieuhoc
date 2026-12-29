@@ -1,0 +1,52 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t13_1",
+   "number": 1,
+   "firstSentence": "(Câu 41) He often washed his own clothes when he was a student.",
+   "keyword": "",
+   "secondSentenceTemplate": "He used ______",
+   "answer": "He used to wash his own clothes when he was a student.",
+   "acceptedAnswers": [
+    "He used to wash his own clothes when he was a student.",
+    "to wash his own clothes when he was a student."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 41 (tự luận)\nThói quen trong quá khứ (often + quá khứ đơn) → used to + V nguyên mẫu.",
+   "hint": "Diễn tả thói quen trong quá khứ nay không còn.",
+   "translation": "Dịch: Hồi còn là sinh viên, anh ấy thường tự giặt quần áo của mình."
+  },
+  {
+   "id": "t13_2",
+   "number": 2,
+   "firstSentence": "(Câu 42) It took her a year to learn how to play the guitar well.",
+   "keyword": "",
+   "secondSentenceTemplate": "She spent ______",
+   "answer": "She spent a year learning how to play the guitar well.",
+   "acceptedAnswers": [
+    "She spent a year learning how to play the guitar well.",
+    "a year learning how to play the guitar well."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 42 (tự luận)\nIt took sb + thời gian + to V = S + spent + thời gian + V-ing.",
+   "hint": "Sau “spend + thời gian” động từ có dạng đặc biệt.",
+   "translation": "Dịch: Cô ấy đã mất một năm để học chơi guitar giỏi."
+  },
+  {
+   "id": "t13_3",
+   "number": 3,
+   "firstSentence": "(Câu 44) Preventing school violence is necessary.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is necessary to prevent school violence.",
+   "acceptedAnswers": [
+    "It is necessary to prevent school violence.",
+    "necessary to prevent school violence."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 44 (tự luận)\nChủ ngữ là V-ing → chuyển thành “It is + tính từ + to V”.",
+   "hint": "Dùng chủ ngữ giả “It” rồi đưa hành động ra sau tính từ.",
+   "translation": "Dịch: Ngăn chặn bạo lực học đường là cần thiết."
+  }
+ ]
+}

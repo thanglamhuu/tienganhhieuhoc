@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t24_1",
+   "number": 1,
+   "firstSentence": "(Câu 39) There are no roses left in the shop.",
+   "keyword": "",
+   "secondSentenceTemplate": "The shop has run ______",
+   "answer": "The shop has run out of roses.",
+   "acceptedAnswers": [
+    "The shop has run out of roses.",
+    "out of roses."
+   ],
+   "explanation": "📌 TP. Hồ Chí Minh 2026–2027, câu 39 (tự luận)\nRun out of = hết, cạn kiệt; không còn hoa hồng = cửa hàng đã hết hoa hồng.",
+   "hint": "Dùng cụm động từ với run mang nghĩa “hết”.",
+   "translation": "Dịch: Cửa hàng đã hết hoa hồng."
+  }
+ ]
+}

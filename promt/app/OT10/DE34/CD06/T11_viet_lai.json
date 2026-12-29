@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t11_1",
+   "number": 1,
+   "firstSentence": "(Câu 35) “Is the weather good in London today?” He asked his friend. (→ … in London that day.)",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked his friend ______",
+   "answer": "He asked his friend if the weather was good in London that day.",
+   "acceptedAnswers": [
+    "He asked his friend if the weather was good in London that day.",
+    "if the weather was good in London that day.",
+    "He asked his friend whether the weather was good in London that day.",
+    "whether the weather was good in London that day."
+   ],
+   "explanation": "📌 Ninh Bình 2026–2027, câu 35 (tự luận)\nCâu hỏi Yes/No tường thuật bằng “if/whether”, đưa về trật tự câu kể (S + V) và lùi thì “is” → “was”; “today” → “that day”.",
+   "hint": "Câu hỏi Yes/No khi tường thuật cần liên từ, trật tự câu kể và lùi thì.",
+   "translation": "Dịch: Anh ấy hỏi bạn mình liệu hôm đó thời tiết ở London có đẹp không."
+  }
+ ]
+}

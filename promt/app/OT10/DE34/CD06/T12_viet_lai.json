@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t12_1",
+   "number": 1,
+   "firstSentence": "(Câu 43) “Liz goes to school by bike every day.” she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said that ______",
+   "answer": "She said that Liz went to school by bike every day.",
+   "acceptedAnswers": [
+    "She said that Liz went to school by bike every day.",
+    "Liz went to school by bike every day.",
+    "She said that Liz goes to school by bike every day.",
+    "Liz goes to school by bike every day."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 43 (tự luận) — ⚠️ Vì đây là sự thật/thói quen còn đúng, giữ “goes” cũng có thể chấp nhận; đáp án bộ đề là “went”.\nĐộng từ tường thuật ở quá khứ → lùi thì hiện tại đơn “goes” thành quá khứ đơn “went”; các phần khác giữ nguyên.",
+   "hint": "Lùi một thì cho động từ trong lời nói trực tiếp.",
+   "translation": "Dịch: Cô ấy nói rằng Liz đi học bằng xe đạp mỗi ngày."
+  }
+ ]
+}

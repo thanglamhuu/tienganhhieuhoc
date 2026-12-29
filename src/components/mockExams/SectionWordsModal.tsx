@@ -767,7 +767,7 @@ export default function SectionWordsModal({
                         key={question.id}
                         className="space-y-2 pt-3 first:pt-0"
                       >
-                        <p className="font-bold text-slate-800 leading-relaxed text-sm sm:text-base">
+                        <p className="font-bold text-slate-800 leading-relaxed text-sm sm:text-base whitespace-pre-line">
                           Câu {qIdx + 1}: {question.question}
                         </p>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-2">

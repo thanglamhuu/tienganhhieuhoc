@@ -1,0 +1,169 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Cuộc thi nói tiếng Anh (thông báo)
+Đoạn văn:
+ENGLISH SPEAKING COMPETITION
+
+Are you good at English? (1) ___ don't you join our school's annual English Speaking Contest? The competition is open to all 9th graders. Each contestant will give a three-minute talk (2) ___ a topic related to the environment. The winner will receive a valuable prize and a (3) ___ of achievement. Register by October 15th!
+Câu hỏi:
+BT1.1. Chọn đáp án đúng cho chỗ trống (1)  A. Why  B. Where  C. What  D. When
+BT1.2. Chọn đáp án đúng cho chỗ trống (2)  A. in  B. at  C. about  D. to
+BT1.3. Chọn đáp án đúng cho chỗ trống (3)  A. ticket  B. card  C. paper  D. certificate
+--- BT2: BT 2. Ngày hội thể thao (thông báo)
+Đoạn văn:
+ANNUAL SCHOOL SPORTS DAY ANNOUNCEMENT
+
+All students (1) ___ by the school to participate in the Sports Day event scheduled for June 15. Each class should prepare a cheerleading routine. Each routine must not be longer than 3 minutes. Each class will (2) ___ two representatives for the relay race. (3) ___ you have any questions, please contact your sports teacher.
+Câu hỏi:
+BT2.1. Chọn đáp án đúng cho chỗ trống (1)  A. are expected  B. have expected  C. expected  D. expect
+BT2.2. Chọn đáp án đúng cho chỗ trống (2)  A. select  B. motivate  C. attend  D. participate
+BT2.3. Chọn đáp án đúng cho chỗ trống (3)  A. Ought  B. Should  C. Would  D. Could
+--- BT3: BT 3. Tuần lễ trường xanh (hướng dẫn)
+Đoạn văn:
+GREEN SCHOOL WEEK
+
+To help protect the environment, all students (1) ___ to join Green School Week. Please follow these instructions:
+
+• Sign up for the activity (2) ___ the school website before Friday.
+
+• Remember to (3) ___ a clear goal for your group before you start.
+
+• Bring a reusable water bottle instead of buying plastic ones.
+
+• Try to cut down on plastic waste by reusing bags and boxes.
+Câu hỏi:
+BT3.1. Chọn đáp án đúng cho chỗ trống (1)  A. invite  B. are invited  C. have invited  D. are inviting
+BT3.2. Chọn đáp án đúng cho chỗ trống (2)  A. above  B. to  C. on  D. by
+BT3.3. Chọn đáp án đúng cho chỗ trống (3)  A. take  B. send  C. set  D. do
+--- BT4: BT 4. Hội sách 2026 (quảng cáo)
+Đoạn văn:
+BOOK FAIR 2026
+
+Welcome to the International Book Fair 2026. This is the biggest (1) ___ event of the year for book lovers. Hundreds of famous publishers offer a wide variety (2) ___ books, from literature to science, with discounts of up to 50%. You will also have the chance to meet your favourite authors. The event (3) ___ at the city exhibition centre from June 25th to June 30th. We hope to see you there!
+Câu hỏi:
+BT4.1. Chọn đáp án đúng cho chỗ trống (1)  A. sporting  B. cultural  C. musical  D. historic
+BT4.2. Chọn đáp án đúng cho chỗ trống (2)  A. at  B. on  C. for  D. of
+BT4.3. Chọn đáp án đúng cho chỗ trống (3)  A. will hold  B. holds  C. will be held  D. has held
+--- BT5: BT 5. Vì sao chọn chúng tôi? (quảng cáo)
+Đoạn văn:
+WHY TRAVEL WITH US?
+
+There are many good reasons to choose Asia Top Travel.
+
+• Various kinds (1) ___ tours with the support of devoted and passionate experts.
+
+• Professional, reliable staff who respond promptly and (2) ___ in touch with you during the whole tour.
+
+• A flexible, individualized service that meets your (3) ___.
+
+• Competitive prices.
+
+Call us today and plan your next unforgettable holiday!
+Câu hỏi:
+BT5.1. Chọn đáp án đúng cho chỗ trống (1)  A. at  B. for  C. of  D. to
+BT5.2. Chọn đáp án đúng cho chỗ trống (2)  A. bring  B. keep  C. lack  D. lose
+BT5.3. Chọn đáp án đúng cho chỗ trống (3)  A. requirements  B. requiring  C. require  D. required
+--- BT6: BT 6. Chương trình tiếng Anh cho thiếu niên xanh (thông báo)
+Đoạn văn:
+ENGLISH PROGRAM FOR GREEN TEENS
+
+The English Program for Green Teens is designed for secondary school students who want to improve their English while learning about environmental protection. The program (1) ___ place every Saturday morning at the City Youth Center, including speaking, reading and project-based activities. Students are encouraged to join the program to become confident and effective English (2) ___. All activities are carefully planned to ensure that learning is both effective and (3) ___.
+Câu hỏi:
+BT6.1. Chọn đáp án đúng cho chỗ trống (1)  A. took  B. has taken  C. is taking  D. takes
+BT6.2. Chọn đáp án đúng cho chỗ trống (2)  A. users  B. use  C. useful  D. usefully
+BT6.3. Chọn đáp án đúng cho chỗ trống (3)  A. embarrassing  B. engaging  C. bustling  D. damaging
+--- BT7: BT 7. Khoá học kĩ năng số (thông báo)
+Đoạn văn:
+DIGITAL SKILLS COURSE
+
+A short Digital Skills Course will be held at the Youth Center from August 10th to 15th, 2026.
+
+• The course aims to help participants use modern technology more (1) ___ in daily life.
+
+• Trainers will support them in choosing suitable activities and setting (2) ___ learning goals.
+
+• In addition, they will learn how to apply new knowledge to practical tasks.
+
+For more information, please (3) ___ us at: digitalskills@center.org.
+Câu hỏi:
+BT7.1. Chọn đáp án đúng cho chỗ trống (1)  A. confidently  B. confidence  C. confide  D. confident
+BT7.2. Chọn đáp án đúng cho chỗ trống (2)  A. theirs  B. their  C. them  D. they
+BT7.3. Chọn đáp án đúng cho chỗ trống (3)  A. come  B. provide  C. contact  D. bring
+--- BT8: BT 8. Khám phá thành phố (quảng cáo)
+Đoạn văn:
+CITY SIGHTSEEING ADVENTURE
+
+Looking for an exciting way to spend your weekend? Join our City Sightseeing Adventure for teenagers! We will visit famous historical (1) ___, enjoy street food and take photos at the museum. This trip is ideal for students (2) ___ want to experience the fast-paced urban lifestyle. The journey begins at 7.30 a.m. this Sunday at the main square. Note that there are not (3) ___ tickets remaining. Grab yours now!
+Câu hỏi:
+BT8.1. Chọn đáp án đúng cho chỗ trống (1)  A. landmarks  B. suburbs  C. mountains  D. villages
+BT8.2. Chọn đáp án đúng cho chỗ trống (2)  A. which  B. who  C. whom  D. where
+BT8.3. Chọn đáp án đúng cho chỗ trống (3)  A. much  B. each  C. little  D. many
+--- BT9: BT 9. Câu lạc bộ giao tiếp tiếng Anh (tờ rơi)
+Đoạn văn:
+ENGLISH CONVERSATION CLUB
+
+(1) ___ not come and practise speaking English with us?
+
+Day: the first Wednesday of each month
+
+Time: 1.30 p.m. – 3 p.m.
+
+Venue: the Old Library on Muller Road
+
+This is a free group for people (2) ___ do not speak English as their first language and want to improve their communication skills. Please (3) ___ us via bristol@learningcity.com.
+Câu hỏi:
+BT9.1. Chọn đáp án đúng cho chỗ trống (1)  A. What  B. How  C. Why  D. When
+BT9.2. Chọn đáp án đúng cho chỗ trống (2)  A. whom  B. whose  C. which  D. who
+BT9.3. Chọn đáp án đúng cho chỗ trống (3)  A. pursue  B. contact  C. purchase  D. accomplish
+--- BT10: BT 10. Ngày tình nguyện dọn vệ sinh (quảng cáo)
+Đoạn văn:
+VOLUNTEER CLEAN-UP DAY
+
+Clean neighbourhood streets – Fresh air – Good people
+
+• Gloves and bags (1) ___ – just come with a positive attitude!
+
+• Take part (2) ___ our clean-up event and do something meaningful.
+
+• Collect rubbish and help improve our neighbourhood's appearance together.
+
+• It's a great way to strengthen neighbourhood bonds, learn teamwork and care for (3) ___.
+Câu hỏi:
+BT10.1. Chọn đáp án đúng cho chỗ trống (1)  A. will provide  B. will be provided  C. provide  D. are providing
+BT10.2. Chọn đáp án đúng cho chỗ trống (2)  A. of  B. on  C. in  D. to
+BT10.3. Chọn đáp án đúng cho chỗ trống (3)  A. naturally  B. natural  C. unnatural  D. nature
+--- BT11: BT 11. Giảm rác thải nhựa ở trường (thông báo)
+Đoạn văn:
+REDUCING PLASTIC WASTE AT SCHOOL
+
+Join us in a school project to keep our place clean. Let's (1) ___ our school better together!
+
+Program highlights:
+
+• Learn why plastic is bad for the environment.
+
+• Bring your own water bottles, paper bags and lunch boxes.
+
+• Collect plastic products and (2) ___ them to the recycling bin.
+
+Details:
+
+• Participants: Students who want to do (3) ___ activities for nature.
+
+• Registration: Sign up by September 5. For more information, visit the school office.
+Câu hỏi:
+BT11.1. Chọn đáp án đúng cho chỗ trống (1)  A. make  B. do  C. play  D. get
+BT11.2. Chọn đáp án đúng cho chỗ trống (2)  A. taking  B. takes  C. take  D. to take
+BT11.3. Chọn đáp án đúng cho chỗ trống (3)  A. use  B. useful  C. usefully  D. usefulness
+--- BT12: BT 12. Nội quy thư viện (nội quy)
+Đoạn văn:
+SCHOOL LIBRARY RULES
+
+The library is open from 7 a.m. to 5 p.m., Monday to Friday. Students (1) ___ to show their student cards when they borrow books. Each student can borrow up to three books for two weeks. Please keep (2) ___ in the reading room and switch your phone to silent mode. Food and drinks are not allowed. (3) ___ you need help finding a book, please ask the librarian at the front desk.
+Câu hỏi:
+BT12.1. Chọn đáp án đúng cho chỗ trống (1)  A. require  B. are required  C. have required  D. requiring
+BT12.2. Chọn đáp án đúng cho chỗ trống (2)  A. quietly  B. quietness  C. quiet  D. quieten
+BT12.3. Chọn đáp án đúng cho chỗ trống (3)  A. Unless  B. Would  C. Had  D. Should

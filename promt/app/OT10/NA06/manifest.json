@@ -1,0 +1,17 @@
+{
+ "lesson": "NA - Kết hợp hai câu thành một",
+ "description": "Dạng câu 39–40 đề Nghệ An: chọn câu kết hợp đúng nghĩa và đúng cấu trúc từ hai câu đơn",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Nhượng bộ, nguyên nhân, kết quả"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Mệnh đề quan hệ, mục đích, điều kiện, so…that / too…to, not only…but also"
+  }
+ ]
+}

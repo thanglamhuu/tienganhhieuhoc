@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t15_1",
+   "number": 1,
+   "firstSentence": "(Câu 36) It’s a pity that I don’t have time to take some extra courses.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had time to take some extra courses.",
+   "acceptedAnswers": [
+    "I wish I had time to take some extra courses.",
+    "I had time to take some extra courses."
+   ],
+   "explanation": "📌 Hà Tĩnh 2026–2027, câu 36 (tự luận)\nIt’s a pity + hiện tại = I wish + quá khứ đơn với nghĩa ngược lại: don’t have → had.",
+   "hint": "Câu ước trái với hiện tại: lùi thì và đổi phủ định thành khẳng định.",
+   "translation": "Dịch: Tôi ước mình có thời gian để học thêm vài khóa học."
+  }
+ ]
+}

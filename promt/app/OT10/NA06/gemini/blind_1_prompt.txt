@@ -1,0 +1,46 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Nhượng bộ, nguyên nhân, kết quả
+BT1.1. The test was very difficult.
+Many students got high scores.  A. Although the test was very difficult, many students got high scores.  B. The test was very difficult, so many students got high scores.  C. Because the test was very difficult, many students got high scores.  D. Despite the test was very difficult, many students got high scores.
+BT1.2. The job interview was difficult.
+She managed to pass it.  A. Although the job interview was difficult, she passed it.  B. She passed the job interview because it wasn't difficult.  C. The job interview was difficult, so she didn't pass it.  D. Despite the job interview being difficult, she failed it.
+BT1.3. Lan was ill.
+She still went to school.  A. Because Lan was ill, she went to school.  B. Despite her illness, Lan went to school.  C. Despite Lan was ill, she went to school.  D. Lan was ill, so she went to school.
+BT1.4. Bill took a taxi.
+He still arrived late for the concert.  A. Bill arrived late for the concert whether he took a taxi or not.  B. In spite of taking a taxi, Bill arrived late for the concert.  C. Bill arrived late for the concert because of the taxi.  D. Bill took a taxi to the concert, but he couldn't catch it.
+BT1.5. It rained very heavily after school.
+The students still walked home together happily.  A. Because it rained very heavily after school, the students walked home together happily.  B. Although it rained very heavily after school, the students walked home together happily.  C. Although it rained very heavily after school, but the students walked home together happily.  D. The students walked home together happily despite it rained very heavily after school.
+BT1.6. The traffic was heavy.
+We arrived on time.  A. Because of the heavy traffic, we arrived on time.  B. The traffic was heavy, so we arrived on time.  C. In spite of the heavy traffic, we arrived on time.  D. In spite the traffic was heavy, we arrived on time.
+BT1.7. Mai is very rich.
+She lives in a small house.  A. Mai lives in a small house because she is very rich.  B. Mai is very rich; therefore, she lives in a small house.  C. Although Mai is very rich, but she lives in a small house.  D. Even though Mai is very rich, she lives in a small house.
+BT1.8. My father is over 70.
+He still goes jogging every morning.  A. Because my father is over 70, he goes jogging every morning.  B. Despite being over 70, my father still goes jogging every morning.  C. Despite of being over 70, my father still goes jogging every morning.  D. My father is over 70, so he still goes jogging every morning.
+BT1.9. She has lived in London for years.
+She can't speak English well.  A. She has lived in London for years; therefore, she can't speak English well.  B. Because she has lived in London for years, she can't speak English well.  C. She has lived in London for years; however, she can speak English well.  D. She has lived in London for years; however, she can't speak English well.
+BT1.10. The coffee was too hot.
+He waited before taking a sip.  A. He waited to sip the coffee because it was too hot.  B. Although the coffee was too hot, he drank it immediately.  C. He drank the coffee immediately despite it being too hot.  D. The coffee was so hot that he didn't wait to sip it.
+BT1.11. The dress is fashionable.
+She wants to buy it.  A. Although the dress is fashionable, she wants to buy it.  B. The dress is fashionable although she wants to buy it.  C. She wants to buy the dress, so it is fashionable.  D. Because the dress is fashionable, she wants to buy it.
+BT1.12. Ann studies hard.
+She gets high scores in exams.  A. Because Ann gets high scores in exams, she studies hard.  B. Ann studies hard getting high scores in exams.  C. Because Ann studies hard, she gets high scores in exams.  D. Unless Ann studies hard, she will get high scores in exams.
+BT1.13. Nam missed the bus.
+He got up late.  A. Nam got up late because he missed the bus.  B. Nam missed the bus although he got up late.  C. Nam missed the bus because of he got up late.  D. Nam missed the bus because he got up late.
+BT1.14. The weather was bad.
+The plane couldn't leave the ground.  A. Because of the bad weather, the plane couldn't leave the ground.  B. As the weather was bad, the plane managed to leave the ground.  C. Since the weather was bad, the plane had to leave the ground immediately.  D. Due to the bad weather, the plane could leave the ground.
+BT1.15. The road was icy.
+Many accidents happened.  A. Despite the icy road, many accidents happened.  B. Many accidents happened because of the icy road.  C. Many accidents happened because the icy road.  D. The road was icy although many accidents happened.
+BT1.16. There was a power cut.
+We couldn't finish the project on time.  A. Although there was a power cut, we couldn't finish the project on time.  B. There was a power cut; however, we couldn't finish the project on time.  C. Because of the power cut, we couldn't finish the project on time.  D. Because of there was a power cut, we couldn't finish the project on time.
+BT1.17. The film was boring.
+We left the cinema early.  A. Although the film was boring, we left the cinema early.  B. The film was boring because we left the cinema early.  C. We left the cinema early in spite of the boring film.  D. As the film was boring, we left the cinema early.
+BT1.18. Don't smoke here.
+It's harmful to the children.  A. You mustn't smoke here since it does harm to the children.  B. The children shouldn't smoke because of its harmful effects.  C. As smoking is harmful, the children aren't allowed to smoke.  D. You can smoke here with the children although it's harmful.
+BT1.19. It was raining heavily.
+The match was cancelled.  A. Although it was raining heavily, the match was cancelled.  B. It was raining heavily, but the match was cancelled.  C. It was raining heavily; therefore, the match was cancelled.  D. The match was cancelled, so it was raining heavily.
+BT1.20. He didn't study for the test.
+He failed it.  A. He didn't study for the test, but he failed it.  B. Although he didn't study for the test, he failed it.  C. He didn't study for the test, so he failed it.  D. He failed the test, so he didn't study for it.

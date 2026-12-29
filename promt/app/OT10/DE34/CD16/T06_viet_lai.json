@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t06_1",
+   "number": 1,
+   "firstSentence": "(Câu 48) Despite the difficult task, I completed it on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the task was difficult, I completed it on time.",
+   "acceptedAnswers": [
+    "Although the task was difficult, I completed it on time.",
+    "the task was difficult, I completed it on time.",
+    "Although the task was difficult, I still completed it on time.",
+    "the task was difficult, I still completed it on time."
+   ],
+   "explanation": "📌 Quảng Ninh 2026–2027, câu 48 (tự luận)\n\"Despite + cụm danh từ\" chuyển thành \"Although + mệnh đề\": \"the difficult task\" thành \"the task was difficult\" (chia quá khứ theo \"completed\").",
+   "hint": "Although phải đi với một mệnh đề có chủ ngữ và động từ.",
+   "translation": "Dịch: Mặc dù nhiệm vụ khó, tôi đã hoàn thành nó đúng hạn."
+  }
+ ]
+}

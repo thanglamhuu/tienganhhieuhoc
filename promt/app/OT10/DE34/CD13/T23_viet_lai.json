@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t23_1",
+   "number": 1,
+   "firstSentence": "(Câu 38) It’s a pity I don’t have a map of the city.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had a map of the city.",
+   "acceptedAnswers": [
+    "I wish I had a map of the city.",
+    "I had a map of the city."
+   ],
+   "explanation": "📌 Khánh Hòa 2026–2027 (mã đề 01), câu 38 (tự luận)\nTiếc điều ở hiện tại chuyển sang câu ước trái hiện tại: wish + S + V quá khứ, don’t have → had (khẳng định).",
+   "hint": "Câu ước ngược với thực tế hiện tại: đổi phủ định thành khẳng định và lùi thì.",
+   "translation": "Dịch: Tôi ước tôi có một tấm bản đồ thành phố."
+  }
+ ]
+}

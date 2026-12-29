@@ -1,0 +1,55 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Đọc hiểu – Chuẩn bị cho thế giới việc làm
+Đoạn văn:
+**Preparing for the World of Work**
+
+For young people, planning a career now means more than choosing a job they like. They also need to understand how work is changing. In the past, a person might learn one set of skills and use it for many years. Today, however, technology and new customer needs are changing the way people work.
+
+Automation is one clear example. When a machine can do a task faster, more accurately and at a lower cost, that task may become **obsolete**. This has happened to some simple jobs in ticket offices, factories and service counters. However, technology does not only take work away. **It** also creates new opportunities in fields such as online business, video editing, digital services and software development.
+
+Because of these changes, workers need more than technical knowledge. They often have to **collaborate** with other people, share information, and solve problems together. A doctor may work with nurses and technicians to manage digital records, and a hairdresser may use an online booking app to arrange visits and communicate with customers before they arrive. Even jobs that seem practical or traditional may now require basic digital skills.
+
+There is no single career path that suits every student. University may be the right choice for some, while vocational courses may help others prepare for skilled work sooner. To build a successful future, teenagers should develop useful skills, stay curious, and be prepared for further changes in the job market.
+Câu hỏi:
+BT1.1. The word **obsolete** in paragraph 2 is OPPOSITE in meaning to ___.  A. useful and up-to-date  B. useless and outdated  C. simple and repeated  D. cheap and common
+BT1.2. The word **It** in paragraph 2 refers to ___.  A. work  B. technology  C. business  D. machine
+BT1.3. The word **collaborate** in paragraph 3 is CLOSEST in meaning to ___.  A. work harder  B. work together  C. work longer  D. work alone
+BT1.4. Which of the following is TRUE according to the passage?  A. Students should believe that one career path is suitable for everyone.  B. Workers in practical jobs never need to use digital tools at work.  C. Hairdressers use online booking apps to avoid meeting customers.  D. Automation can change some jobs, but technology can also create new roles.
+BT1.5. According to the passage, why might a hairdresser use an online booking app?  A. To work without speaking to any other people.  B. To replace all practical skills needed in hairdressing.  C. To stop customers from visiting the salon in person.  D. To make appointments with customers before their arrivals.
+BT1.6. What is the main idea of the passage?  A. Students should choose one job and never change their career plans.  B. Technology has made all practical jobs disappear from the future job market.  C. Teenagers should build skills to adapt to changes in the job market.  D. Vocational courses are always better than university courses for teenagers.
+--- BT2: BT 2. Đọc hiểu – Vườn rau cộng đồng
+Đoạn văn:
+**Community Gardens: Growing More Than Food**
+
+In many crowded cities, people live in tall apartment buildings and rarely have a garden of their own. In recent years, however, a growing number of neighbourhoods have turned empty pieces of land into community gardens. These are shared spaces where local residents grow vegetables, fruit, herbs and flowers together. Some gardens are found on rooftops or next to schools, while others replace old car parks that nobody used.
+
+The most obvious benefit of a community garden is fresh food. Families can pick tomatoes, lettuce or beans just a few minutes from home, so they eat more vegetables and spend less money at the market. The gardens are also good for the environment. Plants provide homes for bees and butterflies, cool the air on hot summer days, and **absorb** rainwater that might otherwise flood the streets.
+
+However, many gardeners say that the greatest reward is not the harvest but the people **they** meet. Neighbours who once passed each other in the lift without a word now share tools, seeds and advice. Retired people teach children how to plant seeds, and in return the children help them carry heavy watering cans. In this way, the garden brings different generations closer together.
+
+Starting a community garden is not always easy. Volunteers need permission to use the land, a supply of clean water, and enough people to look after the plants during the holidays. Yet for many neighbourhoods, the effort is clearly worth it, because a garden can turn a group of strangers into a real community.
+Câu hỏi:
+BT2.1. What is the passage mainly about?  A. how to grow vegetables on the roofs of buildings  B. why cities have very little free land  C. community gardens and the benefits they bring to neighbourhoods  D. the problems that retired people face in big cities
+BT2.2. According to paragraph 2, community gardens are good for the environment because the plants ___.  A. provide homes for bees and butterflies  B. reduce the number of cars in the city  C. produce electricity from sunlight  D. clean the water in rivers and lakes
+BT2.3. Which of the following is NOT mentioned as a place where community gardens can be found?  A. on rooftops  B. next to schools  C. on the site of old car parks  D. inside shopping centres
+BT2.4. The word **absorb** in paragraph 2 mostly means ___.  A. take in  B. throw away  C. keep out  D. pour out
+BT2.5. The word **they** in paragraph 3 refers to ___.  A. neighbours  B. gardeners  C. children  D. tools
+BT2.6. Which of the following is best supported by the passage?  A. Community gardens are only useful for families with children.  B. Most people join community gardens mainly to save money.  C. A community garden can help neighbours build closer relationships.  D. A community garden can be started without any volunteers.
+--- BT3: BT 3. Đọc hiểu – Giấc ngủ và sức khỏe
+Đoạn văn:
+Sleep occupies one-third of our lives and is essential for our health. Most adults need at least seven hours of rest nightly to stay strong. Your immune system acts as a 'natural shield' for your body. It protects you against common illnesses, such as a cold or the flu. While you are sleeping, your body produces antibodies. **These** are special proteins that identify and destroy harmful germs and viruses. If you fail to get enough rest, your immune system will become weak and inefficient. As a result, you are more likely to **develop** infections and it may take longer for your body to recover from illnesses. Adequate sleep is, therefore, required to keep your body's defense strong.
+
+Skipping sleep for a long time can lead to serious health problems. For instance, your heart has to work much harder to function properly. It is also more difficult to concentrate on your studies or remember important information when you are exhausted. To enhance your sleep quality, it's necessary to follow some simple habits. You should avoid using digital devices before bedtime. In addition, keeping your bedroom dark and cool can help you sleep better. Going to bed at a regular time each day is also recommended. In conclusion, getting enough sleep is one of the best ways to protect your overall health and well-being.
+
+*(Adapted from https://www.uclahealth.org)*
+Câu hỏi:
+BT3.1. Which of the following is the best title for the passage?  A. Tips for Better Sleep Quality  B. Solutions to Sleeplessness  C. Causes of Sleep Loss  D. Sleep and Our Health
+BT3.2. The word **develop** in paragraph 1 can be replaced by ___.  A. catch  B. cause  C. fight  D. avoid
+BT3.3. The word **These** in paragraph 1 refers to ___.  A. harmful germs  B. common illnesses  C. antibodies  D. seven hours
+BT3.4. In paragraph 1, the production of antibodies is mentioned as ___.  A. a benefit of sleep  B. a dangerous disease  C. a cause of illnesses  D. a result of sleep loss
+BT3.5. According to paragraph 2, which of the following helps improve sleep quality?  A. Studying until you feel exhausted  B. Going to bed at the same time each day  C. Using your phone before going to bed  D. Keeping your bedroom bright and warm
+BT3.6. Which of the following is TRUE according to the passage?  A. A strong immune system ensures good sleep.  B. Sleep has no impact on academic performance.  C. Harmful germs are produced during sleep.  D. Skipping sleep puts pressure on the heart.

@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t25_1",
+   "number": 1,
+   "firstSentence": "(Câu 37) Brenda doesn’t have her own locker at school, and she really wants to have one.",
+   "keyword": "",
+   "secondSentenceTemplate": "Brenda wishes she ______",
+   "answer": "Brenda wishes she had her own locker at school.",
+   "acceptedAnswers": [
+    "Brenda wishes she had her own locker at school.",
+    "had her own locker at school.",
+    "Brenda wishes she could have her own locker at school.",
+    "could have her own locker at school."
+   ],
+   "explanation": "📌 TP. Hồ Chí Minh 2026–2027, câu 37 (tự luận)\nCâu ước trái hiện tại: wish + S + V quá khứ, doesn’t have → had (khẳng định).",
+   "hint": "Mong muốn ngược với thực tế hiện tại thì lùi thì.",
+   "translation": "Dịch: Brenda ước cô ấy có tủ đồ riêng ở trường."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T01.1. (Câu 5) I haven’t met any of my relatives since I _______ to Ho Chi Minh City two years ago.  A. don’t move  B. didn’t move  C. moved  D. haven’t moved
+T01.2. (Câu 38) The last time they traveled with each other was two years ago.  A. They traveled with each other for two years.  B. They didn’t travel with each other for two years.  C. They haven’t traveled with each other for two years.  D. They haven’t traveled with each other since two years.
+--- T02: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+T02.1. (Câu 3) Laura started working on this project seven years ago.  A. Laura has worked on this project for seven years.  B. Laura last worked on this project seven years ago.  C. Laura had worked on this project since seven years.  D. Laura has worked on this project for seven years ago.
+--- T05: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+T05.1. (Câu 31) The last time I played a computer game was two months ago.  A. I played a computer game during two months.  B. I haven’t played a computer game since two months.  C. I haven’t played a computer game for two months.  D. I have played a computer game for two months.

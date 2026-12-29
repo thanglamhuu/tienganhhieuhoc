@@ -1,0 +1,39 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Trị 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t16_1",
+   "number": 1,
+   "firstSentence": "(Câu 25) I don't have enough time to finish the project.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had enough time to finish the project.",
+   "acceptedAnswers": [
+    "I wish I had enough time to finish the project.",
+    "I had enough time to finish the project."
+   ],
+   "explanation": "📌 Quảng Trị 2026–2027, câu 25 (tự luận)\nƯớc trái với hiện tại: wish + quá khứ đơn, đổi phủ định “don’t have” thành khẳng định “had”.",
+   "hint": "Câu ước cho hiện tại lùi về quá khứ và đổi nghĩa phủ định.",
+   "translation": "Dịch: Tôi ước mình có đủ thời gian để hoàn thành dự án."
+  },
+  {
+   "id": "t16_2",
+   "number": 2,
+   "firstSentence": "(Câu 27) If you don’t listen to the teacher, you won’t understand the lesson.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you listen to the teacher, you won’t understand the lesson.",
+   "acceptedAnswers": [
+    "Unless you listen to the teacher, you won’t understand the lesson.",
+    "you listen to the teacher, you won’t understand the lesson.",
+    "Unless you listen to the teacher, you won't understand the lesson.",
+    "you listen to the teacher, you won't understand the lesson."
+   ],
+   "explanation": "📌 Quảng Trị 2026–2027, câu 27 (tự luận)\nIf … not = Unless; bỏ “don’t” trong mệnh đề điều kiện, giữ nguyên mệnh đề chính.",
+   "hint": "“Unless” đã mang nghĩa phủ định.",
+   "translation": "Dịch: Nếu bạn không nghe giáo viên giảng, bạn sẽ không hiểu bài."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t14_1",
+   "sentence": "(Câu 1) Helen usually [gap] a shower after she has breakfast. (take)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "takes"
+     ],
+     "explanation": "📌 Đà Nẵng 2026–2027, Part 1-III câu 1 (tự luận) “usually” chỉ thói quen → hiện tại đơn; chủ ngữ số ít “Helen” → takes."
+    }
+   ],
+   "hint": "Trạng từ tần suất chỉ thói quen, chủ ngữ ngôi thứ ba số ít.",
+   "translation": "Dịch: Helen thường tắm sau khi ăn sáng."
+  },
+  {
+   "id": "t14_2",
+   "sentence": "(Câu 3) At 5 o'clock yesterday, my grandfather [gap] his old bike. (repair)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "was repairing"
+     ],
+     "explanation": "📌 Đà Nẵng 2026–2027, Part 1-III câu 3 (tự luận) Mốc giờ cụ thể trong quá khứ (At 5 o'clock yesterday) → quá khứ tiếp diễn: was repairing."
+    }
+   ],
+   "hint": "Hành động đang diễn ra tại một thời điểm xác định trong quá khứ.",
+   "translation": "Dịch: Lúc 5 giờ chiều hôm qua, ông tôi đang sửa chiếc xe đạp cũ."
+  }
+ ]
+}

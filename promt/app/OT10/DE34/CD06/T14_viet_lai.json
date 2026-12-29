@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t14_1",
+   "number": 1,
+   "firstSentence": "(Câu 39) “The cleaners are working on the ground floor now,” said the boy.",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy said that ______",
+   "answer": "The boy said that the cleaners were working on the ground floor then.",
+   "acceptedAnswers": [
+    "The boy said that the cleaners were working on the ground floor then.",
+    "the cleaners were working on the ground floor then.",
+    "The boy said that the cleaners were working on the ground floor at that time.",
+    "the cleaners were working on the ground floor at that time."
+   ],
+   "explanation": "📌 Hà Tĩnh 2026–2027, câu 39 (tự luận)\nLùi thì “are working” → “were working”; đổi trạng từ “now” → “then/at that time”.",
+   "hint": "Lùi một thì và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Cậu bé nói rằng lúc đó những người dọn dẹp đang làm việc ở tầng trệt."
+  }
+ ]
+}

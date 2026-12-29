@@ -1,0 +1,455 @@
+{
+ "lesson": "NA - Kết hợp hai câu thành một",
+ "description": "Dạng câu 39–40 đề Nghệ An: chọn câu kết hợp đúng nghĩa và đúng cấu trúc từ hai câu đơn",
+ "pages": "đề vào 10 các tỉnh 2026–2027, đề tham khảo Nghệ An 2025–2026; còn lại soạn mới",
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "mcq",
+   "title": "BT 1. Nhượng bộ, nguyên nhân, kết quả",
+   "instruction": "Chọn câu (A, B, C hoặc D) kết hợp đúng nhất hai câu đã cho. Xác định trước quan hệ giữa hai câu: **trái ngược** (although, despite, however), **nguyên nhân** (because, because of, as, since) hay **kết quả** (so, therefore).",
+   "items": [
+    [
+     "The test was very difficult.\nMany students got high scores.",
+     [
+      "Although the test was very difficult, many students got high scores.",
+      "The test was very difficult, so many students got high scores.",
+      "Because the test was very difficult, many students got high scores.",
+      "Despite the test was very difficult, many students got high scores."
+     ],
+     "A"
+    ],
+    [
+     "The job interview was difficult.\nShe managed to pass it.",
+     [
+      "Although the job interview was difficult, she passed it.",
+      "She passed the job interview because it wasn't difficult.",
+      "The job interview was difficult, so she didn't pass it.",
+      "Despite the job interview being difficult, she failed it."
+     ],
+     "A"
+    ],
+    [
+     "Lan was ill.\nShe still went to school.",
+     [
+      "Because Lan was ill, she went to school.",
+      "Despite her illness, Lan went to school.",
+      "Despite Lan was ill, she went to school.",
+      "Lan was ill, so she went to school."
+     ],
+     "B"
+    ],
+    [
+     "Bill took a taxi.\nHe still arrived late for the concert.",
+     [
+      "Bill arrived late for the concert whether he took a taxi or not.",
+      "In spite of taking a taxi, Bill arrived late for the concert.",
+      "Bill arrived late for the concert because of the taxi.",
+      "Bill took a taxi to the concert, but he couldn't catch it."
+     ],
+     "B"
+    ],
+    [
+     "It rained very heavily after school.\nThe students still walked home together happily.",
+     [
+      "Because it rained very heavily after school, the students walked home together happily.",
+      "Although it rained very heavily after school, the students walked home together happily.",
+      "Although it rained very heavily after school, but the students walked home together happily.",
+      "The students walked home together happily despite it rained very heavily after school."
+     ],
+     "B"
+    ],
+    [
+     "The traffic was heavy.\nWe arrived on time.",
+     [
+      "Because of the heavy traffic, we arrived on time.",
+      "The traffic was heavy, so we arrived on time.",
+      "In spite of the heavy traffic, we arrived on time.",
+      "In spite the traffic was heavy, we arrived on time."
+     ],
+     "C"
+    ],
+    [
+     "Mai is very rich.\nShe lives in a small house.",
+     [
+      "Mai lives in a small house because she is very rich.",
+      "Mai is very rich; therefore, she lives in a small house.",
+      "Although Mai is very rich, but she lives in a small house.",
+      "Even though Mai is very rich, she lives in a small house."
+     ],
+     "D"
+    ],
+    [
+     "My father is over 70.\nHe still goes jogging every morning.",
+     [
+      "Because my father is over 70, he goes jogging every morning.",
+      "Despite being over 70, my father still goes jogging every morning.",
+      "Despite of being over 70, my father still goes jogging every morning.",
+      "My father is over 70, so he still goes jogging every morning."
+     ],
+     "B"
+    ],
+    [
+     "She has lived in London for years.\nShe can't speak English well.",
+     [
+      "She has lived in London for years; therefore, she can't speak English well.",
+      "Because she has lived in London for years, she can't speak English well.",
+      "She has lived in London for years; however, she can speak English well.",
+      "She has lived in London for years; however, she can't speak English well."
+     ],
+     "D"
+    ],
+    [
+     "The coffee was too hot.\nHe waited before taking a sip.",
+     [
+      "He waited to sip the coffee because it was too hot.",
+      "Although the coffee was too hot, he drank it immediately.",
+      "He drank the coffee immediately despite it being too hot.",
+      "The coffee was so hot that he didn't wait to sip it."
+     ],
+     "A"
+    ],
+    [
+     "The dress is fashionable.\nShe wants to buy it.",
+     [
+      "Although the dress is fashionable, she wants to buy it.",
+      "The dress is fashionable although she wants to buy it.",
+      "She wants to buy the dress, so it is fashionable.",
+      "Because the dress is fashionable, she wants to buy it."
+     ],
+     "D"
+    ],
+    [
+     "Ann studies hard.\nShe gets high scores in exams.",
+     [
+      "Because Ann gets high scores in exams, she studies hard.",
+      "Ann studies hard getting high scores in exams.",
+      "Because Ann studies hard, she gets high scores in exams.",
+      "Unless Ann studies hard, she will get high scores in exams."
+     ],
+     "C"
+    ],
+    [
+     "Nam missed the bus.\nHe got up late.",
+     [
+      "Nam got up late because he missed the bus.",
+      "Nam missed the bus although he got up late.",
+      "Nam missed the bus because of he got up late.",
+      "Nam missed the bus because he got up late."
+     ],
+     "D"
+    ],
+    [
+     "The weather was bad.\nThe plane couldn't leave the ground.",
+     [
+      "Because of the bad weather, the plane couldn't leave the ground.",
+      "As the weather was bad, the plane managed to leave the ground.",
+      "Since the weather was bad, the plane had to leave the ground immediately.",
+      "Due to the bad weather, the plane could leave the ground."
+     ],
+     "A"
+    ],
+    [
+     "The road was icy.\nMany accidents happened.",
+     [
+      "Despite the icy road, many accidents happened.",
+      "Many accidents happened because of the icy road.",
+      "Many accidents happened because the icy road.",
+      "The road was icy although many accidents happened."
+     ],
+     "B"
+    ],
+    [
+     "There was a power cut.\nWe couldn't finish the project on time.",
+     [
+      "Although there was a power cut, we couldn't finish the project on time.",
+      "There was a power cut; however, we couldn't finish the project on time.",
+      "Because of the power cut, we couldn't finish the project on time.",
+      "Because of there was a power cut, we couldn't finish the project on time."
+     ],
+     "C"
+    ],
+    [
+     "The film was boring.\nWe left the cinema early.",
+     [
+      "Although the film was boring, we left the cinema early.",
+      "The film was boring because we left the cinema early.",
+      "We left the cinema early in spite of the boring film.",
+      "As the film was boring, we left the cinema early."
+     ],
+     "D"
+    ],
+    [
+     "Don't smoke here.\nIt's harmful to the children.",
+     [
+      "You mustn't smoke here since it does harm to the children.",
+      "The children shouldn't smoke because of its harmful effects.",
+      "As smoking is harmful, the children aren't allowed to smoke.",
+      "You can smoke here with the children although it's harmful."
+     ],
+     "A"
+    ],
+    [
+     "It was raining heavily.\nThe match was cancelled.",
+     [
+      "Although it was raining heavily, the match was cancelled.",
+      "It was raining heavily, but the match was cancelled.",
+      "It was raining heavily; therefore, the match was cancelled.",
+      "The match was cancelled, so it was raining heavily."
+     ],
+     "C"
+    ],
+    [
+     "He didn't study for the test.\nHe failed it.",
+     [
+      "He didn't study for the test, but he failed it.",
+      "Although he didn't study for the test, he failed it.",
+      "He didn't study for the test, so he failed it.",
+      "He failed the test, so he didn't study for it."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Mệnh đề quan hệ, mục đích, điều kiện, so…that / too…to, not only…but also",
+   "instruction": "Chọn câu (A, B, C hoặc D) kết hợp đúng nhất hai câu đã cho. Loại phương án sai nghĩa trước, sau đó loại phương án sai cấu trúc (đại từ quan hệ, *too…that*, *such* + tính từ, *unless* + phủ định…).",
+   "items": [
+    [
+     "I don't forget the man.\nHe was at the canteen with his wife last week.",
+     [
+      "I don't forget the man who was at the canteen with his wife last week.",
+      "I don't forget the man whom was at the canteen with his wife last week.",
+      "I don't forget the man which was at the canteen with his wife last week.",
+      "I don't forget the man who he was at the canteen with his wife last week."
+     ],
+     "A"
+    ],
+    [
+     "The boy is standing in front of the building.\nHe is my classmate.",
+     [
+      "The boy whose is standing in front of the building is my classmate.",
+      "The boy which is standing in front of the building is my classmate.",
+      "The boy who is standing in front of the building is my classmate.",
+      "The boy whom is standing in front of the building is my classmate."
+     ],
+     "C"
+    ],
+    [
+     "The lady is very kind.\nShe often provides food and clothes for street children.",
+     [
+      "The lady who she often provides food and clothes for street children is very kind.",
+      "The lady she often provides food and clothes for street children is very kind.",
+      "The lady often provides food and clothes for street children is very kind.",
+      "The lady who often provides food and clothes for street children is very kind."
+     ],
+     "D"
+    ],
+    [
+     "My close friend Hoa wrote this bestseller.\nShe has received the title \"the author of the year\".",
+     [
+      "My close friend Hoa has received the title \"the author of the year\" who wrote this bestseller.",
+      "My close friend Hoa, whom wrote this bestseller, has received the title \"the author of the year\".",
+      "My close friend Hoa, who wrote this bestseller, has received the title \"the author of the year\".",
+      "My close friend Hoa, whose wrote this bestseller, has received the title \"the author of the year\"."
+     ],
+     "C"
+    ],
+    [
+     "Mrs. Alice is a dedicated teacher.\nI admire her very much.",
+     [
+      "Mrs. Alice, that I admire very much, is a dedicated teacher.",
+      "Mrs. Alice, who I admire her very much, is a dedicated teacher.",
+      "Mrs. Alice, whom I admire very much, is a dedicated teacher.",
+      "Mrs. Alice is a dedicated teacher, which I admire her very much."
+     ],
+     "C"
+    ],
+    [
+     "We all like talking to Jim.\nHis sense of humour is amazing.",
+     [
+      "We all like talking to Jim, whose sense of humour is amazing.",
+      "Jim, who likes talking about his sense of humour, is amazing.",
+      "We are talking about Jim, whose sense of humour, is amazing.",
+      "Jim, who has an amazing sense of humour, always likes talking to us."
+     ],
+     "A"
+    ],
+    [
+     "This is the village.\nMy grandparents live there.",
+     [
+      "This is the village which my grandparents live.",
+      "This is the village where my grandparents live there.",
+      "This is the village who my grandparents live in.",
+      "This is the village where my grandparents live."
+     ],
+     "D"
+    ],
+    [
+     "Lan saves money.\nShe wants to buy a new bike.",
+     [
+      "Lan saves money so that she can buy a new bike.",
+      "Lan saves money, so she wants to buy a new bike.",
+      "Lan wants to buy a new bike so that she saves money.",
+      "Lan saves money in order that buying a new bike."
+     ],
+     "A"
+    ],
+    [
+     "He got up early.\nHe wanted to catch the first bus.",
+     [
+      "He got up early so that catching the first bus.",
+      "He got up early in order to catch the first bus.",
+      "He got up early, although he wanted to catch the first bus.",
+      "He wanted to catch the first bus in order to get up early."
+     ],
+     "B"
+    ],
+    [
+     "You must study hard.\nOtherwise, you will fail the entrance exam.",
+     [
+      "Unless you study hard, you will fail the entrance exam.",
+      "If you study hard, you will fail the entrance exam.",
+      "If you don't study hard, you won't fail the entrance exam.",
+      "Unless you study hard, you won't fail the entrance exam."
+     ],
+     "A"
+    ],
+    [
+     "You want to stay healthy.\nYou should play sports.",
+     [
+      "Unless you play sports, you will stay healthy.",
+      "You will stay healthy if you play sports.",
+      "If you don't play sports, you may stay healthy.",
+      "You may play sports if you stay healthy."
+     ],
+     "B"
+    ],
+    [
+     "Water these plants regularly.\nOtherwise, they will die.",
+     [
+      "Unless you water these plants regularly, they won't die.",
+      "Unless you water these plants regularly, they will die.",
+      "If you water these plants regularly, they will die.",
+      "Unless you don't water these plants regularly, they will die."
+     ],
+     "B"
+    ],
+    [
+     "The storm was very terrible.\nWe couldn't go out.",
+     [
+      "The storm was too terrible that we couldn't go out.",
+      "The storm was terrible enough for us to go out.",
+      "It was such terrible storm that we couldn't go out.",
+      "The storm was so terrible that we couldn't go out."
+     ],
+     "D"
+    ],
+    [
+     "The noise was extremely loud.\nWe couldn't hear the announcement clearly.",
+     [
+      "The noise was loud enough for us to hear the announcement clearly.",
+      "The noise was such loud that we couldn't hear the announcement clearly.",
+      "The noise was too loud that we couldn't hear the announcement clearly.",
+      "The noise was so loud that we couldn't hear the announcement clearly."
+     ],
+     "D"
+    ],
+    [
+     "The new electronic device was very complicated.\nWe couldn't operate it successfully.",
+     [
+      "The new electronic device was so complicated that we couldn't operate it successfully.",
+      "The new electronic device was very complicated; however, we couldn't operate it successfully.",
+      "Although the new electronic device was very complicated, we couldn't operate it successfully.",
+      "The new electronic device was such complicated that we couldn't operate it successfully."
+     ],
+     "A"
+    ],
+    [
+     "The mountain is very high.\nNo one can climb up to the top.",
+     [
+      "The mountain is so high that climbing up to the top is easy.",
+      "It is such a high mountain that no one can climb up to the top.",
+      "The mountain is very high since no one can climb up to the top.",
+      "The mountain is high enough for everyone to climb up to the top."
+     ],
+     "B"
+    ],
+    [
+     "The box is very heavy.\nI can't lift it.",
+     [
+      "The box is too heavy for me to lift it.",
+      "The box is heavy enough for me to lift.",
+      "The box is too heavy for me to lift.",
+      "The box is so heavy that I can lift it."
+     ],
+     "C"
+    ],
+    [
+     "Minh is 18 now.\nHe can get a driving licence.",
+     [
+      "Minh is too old to get a driving licence.",
+      "Minh is enough old to get a driving licence.",
+      "Minh is so old that he can't get a driving licence.",
+      "Minh is old enough to get a driving licence."
+     ],
+     "D"
+    ],
+    [
+     "Hoa sings beautifully.\nShe plays the piano well.",
+     [
+      "Hoa sings beautifully although she plays the piano well.",
+      "Hoa not only sings beautifully but also plays the piano well.",
+      "Hoa either sings beautifully or plays the piano well.",
+      "Hoa neither sings beautifully nor plays the piano well."
+     ],
+     "B"
+    ],
+    [
+     "My brother likes football.\nMy sister likes football, too.",
+     [
+      "Neither my brother nor my sister likes football.",
+      "Either my brother or my sister likes football.",
+      "Both my brother and my sister like football.",
+      "Both my brother and my sister likes football."
+     ],
+     "C"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  "Câu lấy từ đề thật giữ nguyên phương án và thứ tự; đáp án đối chiếu với bảng đáp án của bộ đề (trừ đề tham khảo 2025–2026, tự giải)."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 Đề vào 10 Nghệ An 2026–2027, câu 27",
+   "2": "📌 Đề tham khảo Nghệ An 2025–2026, câu 39 (đề không kèm đáp án, đáp án do người soạn tự giải)",
+   "4": "📌 Đề vào 10 Lai Châu 2026–2027, câu 36",
+   "5": "📌 Đề vào 10 Sơn La 2026–2027, câu 37",
+   "10": "📌 Đề tham khảo Nghệ An 2025–2026, câu 40 (đề không kèm đáp án, đáp án do người soạn tự giải)",
+   "11": "📌 Đề vào 10 Lào Cai 2026–2027, câu 24",
+   "12": "📌 Đề vào 10 Hưng Yên 2026–2027, câu 4",
+   "14": "📌 Đề vào 10 Hải Phòng 2026–2027, câu 20",
+   "18": "📌 Đề vào 10 Huế 2026–2027, câu 32"
+  },
+  "BT2": {
+   "1": "📌 Đề vào 10 Lai Châu 2026–2027, câu 37",
+   "2": "📌 Đề vào 10 Lào Cai 2026–2027, câu 25",
+   "3": "📌 Đề vào 10 Cần Thơ 2026–2027, câu 17",
+   "4": "📌 Đề vào 10 Hải Phòng 2026–2027, câu 17",
+   "5": "📌 Đề vào 10 Hưng Yên 2026–2027, câu 5",
+   "6": "📌 Đề vào 10 Huế 2026–2027, câu 29",
+   "10": "📌 Đề vào 10 An Giang 2026–2027, câu 34",
+   "11": "📌 Đề vào 10 Huế 2026–2027, câu 33",
+   "13": "📌 Đề vào 10 Nghệ An 2026–2027, câu 26",
+   "14": "📌 Đề vào 10 Hải Phòng 2026–2027, câu 18",
+   "15": "📌 Đề vào 10 An Giang 2026–2027, câu 33",
+   "16": "📌 Đề vào 10 Huế 2026–2027, câu 30"
+  }
+ },
+ "hint_fix": {},
+ "alt_ok": {}
+}

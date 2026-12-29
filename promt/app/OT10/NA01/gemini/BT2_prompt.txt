@@ -1,0 +1,63 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "NA - Sắp xếp hội thoại, đoạn văn và thư", bài tập "BT 2. Sắp xếp hội thoại dài (5–6 lượt lời)". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Đây là bài SẮP XẾP: mỗi câu hỏi gồm các câu có nhãn a, b, c…; phương án là các thứ tự. "check": tự sắp xếp lại KHÔNG nhìn đáp án, nếu có thứ tự khác cũng hợp lí hoặc có câu tiếng Anh sai thì ghi vào. "hint": chỉ ra câu mở đầu nên có đặc điểm gì hoặc từ nối / cặp hỏi–đáp cần để ý, KHÔNG nêu thứ tự. "explain": giải thích ngắn vì sao câu mở đầu, các cặp liên kết và câu kết như vậy, và vì sao 1–2 phương án sai bị loại. "vi": bản dịch tiếng Việt của cả đoạn theo thứ tự đúng, mỗi câu một dòng (dùng \n).
+
+1. a. Lan: Can I come with you? I want to buy some notebooks.
+b. Lan: Hi, Nam. Where are you going?
+c. Nam: I'm going to the bookshop. I need a new English dictionary.
+d. Nam: Of course. Let's go together.
+e. Lan: Great. Wait a minute, I'll get my bag.  A. b – c – a – d – e  B. e – d – a – c – b  C. e – b – c – a – d  D. c – a – d – e – b  → đáp án: A
+2. a. Doctor: How long have you had it?
+b. Doctor: What's the matter with you?
+c. Patient: I have a sore throat and a high temperature.
+d. Doctor: I think you have the flu. Take this medicine and stay in bed for two days.
+e. Patient: Since yesterday evening.  A. b – c – a – e – d  B. d – b – c – a – e  C. d – e – a – c – b  D. c – a – e – d – b  → đáp án: A
+3. a. Anna: That's reasonable. When do we have to register?
+b. Minh: Before Friday. You can register with our form teacher.
+c. Minh: Yes. Are you going to join it?
+d. Anna: Of course! But I don't know how much it costs.
+e. Minh: About 800,000 dong, including meals.
+f. Anna: Have you heard about the school trip to Ha Long Bay?  A. f – c – d – e – a – b  B. b – a – e – d – c – f  C. c – d – e – a – b – f  D. b – f – c – d – e – a  → đáp án: A
+4. a. Waiter: OK. Your meal will be ready in ten minutes.
+b. Customer: A glass of lemon tea, please.
+c. Customer: Yes. I'd like the fried rice with chicken, please.
+d. Waiter: Would you like anything to drink?
+e. Waiter: Are you ready to order?  A. c – d – b – a – e  B. a – b – d – c – e  C. a – e – c – d – b  D. e – c – d – b – a  → đáp án: D
+5. a. Ben: A little, but I had practised a lot before the contest.
+b. Hoa: Wow! Congratulations! What was the topic?
+c. Hoa: That's an interesting topic. Were you nervous?
+d. Hoa: You look happy today, Ben.
+e. Ben: Protecting the environment in our city.
+f. Ben: I am. I won the first prize in the English speaking contest.  A. a – c – e – b – f – d  B. d – f – b – e – c – a  C. f – b – e – c – a – d  D. a – d – f – b – e – c  → đáp án: B
+6. a. Thu: Good idea. It has a new exhibition about space.
+b. Son: Then how about going to the science museum instead?
+c. Son: Shall we go camping this weekend?
+d. Thu: I'd love to, but the weather forecast says it will rain.
+e. Son: Let's meet at the bus stop at 8 a.m.  A. e – c – d – b – a  B. e – a – b – d – c  C. d – b – a – e – c  D. c – d – b – a – e  → đáp án: D
+7. a. Officer: And how long is your holiday going to be?
+b. Traveller: I'm here on holiday.
+c. Officer: Good afternoon. Can I see your passport, please?
+d. Traveller: Here you are.
+e. Officer: Thank you. What is the purpose of your visit?
+f. Traveller: About two weeks.  A. f – a – b – e – d – c  B. c – d – e – b – a – f  C. d – e – b – a – f – c  D. f – c – d – e – b – a  → đáp án: B
+8. a. Librarian: They're on the second floor, next to the computer room.
+b. Librarian: Can I help you?
+c. Student: Can I borrow them for a week?
+d. Student: Yes. I'm looking for books about Vietnamese history.
+e. Librarian: Yes, but you need your student card.  A. e – b – d – a – c  B. e – c – a – d – b  C. b – d – a – c – e  D. d – a – c – e – b  → đáp án: C
+9. a. Mai: I'm thinking of learning to play the guitar.
+b. Tom: My cousin teaches guitar at a music centre near our school.
+c. Mai: Yes, but I don't know any good teachers.
+d. Mai: Really? Could you give me his phone number?
+e. Tom: That's a great idea! Are you going to take lessons?
+f. Tom: Sure. I'll send it to you tonight.  A. e – c – b – d – f – a  B. a – e – c – b – d – f  C. f – d – b – c – e – a  D. f – a – e – c – b – d  → đáp án: B
+10. a. Quang: Where can I catch it?
+b. Quang: Excuse me, does this bus go to the railway station?
+c. Driver: At the bus stop across the road.
+d. Driver: No, it doesn't. You need to take bus number 9.
+e. Quang: Thank you very much.  A. d – a – c – e – b  B. e – b – d – a – c  C. e – c – a – d – b  D. b – d – a – c – e  → đáp án: D

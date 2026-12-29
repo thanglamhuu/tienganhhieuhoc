@@ -1,0 +1,50 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T01.1. (Câu 13) You shouldn’t _______ old clothes that are still in good condition. You can donate them to charity.  A. hang out with  B. throw away  C. cut down on  D. take care of
+--- T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T02.1. (Câu 15) You should _______ your raincoat because it is raining heavily outside today.  A. take off  B. turn on  C. put on  D. look for
+--- T03: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T03.1. (Câu 3) We get used to _______ new words in online dictionaries.  A. looking on  B. looking out  C. looking up  D. looking after
+--- T04: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T04.1. (Câu 21) You should _______ smoking; it is not good for your health.  A. give up  B. turn on  C. take off  D. look after
+--- T05: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+T05.1. (Câu 24) It took my older brother a week to _______ his illness.  A. get in  B. get over  C. get up  D. get back
+--- T07: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+T07.1. (Câu 12) I’m _______ Steve. Have you seen him?  A. turning on  B. passing down  C. looking for  D. finding out
+--- T08: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+T08.1. (Câu 14) Two men _______ the bank and robbed a million dollars last month.  A. broke into  B. looked after  C. went off  D. turned off
+--- T09: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T09.1. (Câu 12) The locals of Thanh Ha commune, Hai Phong City are _______ a project to promote the development of ecotourism.  A. carrying out  B. using up  C. taking off  D. looking around
+T09.2. (Câu 37) Caroline learned a few words of Chinese on her summer vacation to China.  A. Caroline went over a few words of Chinese on her summer vacation to China.  B. Caroline made up a few words of Chinese on her summer vacation to China.  C. Caroline picked up a few words of Chinese on her summer vacation to China.  D. Caroline looked up a few words of Chinese on her summer vacation to China.
+--- T10: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+T10.1. (Câu 10) The Browns need someone to _______ their children when they are away from home.  A. look after  B. keep up  C. hang out  D. take in
+--- T11: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+T11.1. (Câu 11) How often do you _______ to your hometown?  A. go off  B. turn on  C. carry out  D. come back
+--- T12: Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027
+T12.1. (Câu 23) The plane _______ at 7:00 a.m, so we need to arrive at the airport early.  A. takes off  B. gets up  C. turns off  D. puts on
+--- T14: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+T14.1. (Câu 2) Please make sure your seatbelt is fastened securely and your tray table is stored before the plane _______.  A. turns up  B. goes off  C. takes off  D. gets on
+--- T15: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+T15.1. (Câu 18) Please _______ the lights before leaving the room to save energy.  A. look after  B. turn on  C. look up  D. turn off
+--- T16: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+T16.1. (Câu 15) Although Minh was very nervous, he managed to _______ his presentation successfully.  A. carry out  B. turn up  C. go off  D. come across
+--- T17: Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027
+T17.1. (Câu 8) As the eldest daughter in the family, Emily has to _______ her younger brothers.  A. look after  B. pass down  C. go over  D. apply for
+--- T18: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+T18.1. (Câu 8) The local authority is carrying __________ a plan to solve traffic congestion in the city centre.  A. up  B. at  C. out  D. of
+--- T20: Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027
+T20.1. (Câu 6) Techniques to make conical hats in this village have been _______ from generation to generation.  A. got on  B. given up  C. passed down  D. taken in
+--- T22: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+T22.1. (Câu 6) They are going to _______ a project which turns food waste into energy.  A. hang out  B. pass down  C. carry out  D. look out
+--- T23: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+T23.1. (Câu 17) Deborah is going to take extra lessons to _______ what she missed while she was away.  A. catch up on  B. take up with  C. put up with  D. get away with
+--- T25: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+T25.1. (Câu 31) Tìm phần SAI: <u>While</u> you <u>are doing</u> the test, try to look <u>into</u> the dictionary for <u>the meanings</u> of difficult words.  A. While  B. into  C. are doing  D. the meanings
+--- T26: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+T26.1. (Câu 6) We should try to _______ the use of plastic bags to protect the environment.  A. come down with  B. get on with  C. cut down on  D. run out of
+--- T27: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+T27.1. (Câu 2) Remember to _______ the lights and fans when we don’t use them.  A. turn off  B. go on  C. look for  D. come in

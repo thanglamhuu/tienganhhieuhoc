@@ -1,0 +1,73 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "CDxx/Tyy.n". Với mỗi câu trả về: {"n":"CDxx/Tyy.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- CD16/T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD16/T01.1. (Câu 21) Our flight from Amsterdam to London was delayed _______ the foggy weather.  A. although  B. because  C. in spite of  D. because of
+CD16/T01.2. (Câu 36) Bill took a taxi. He still arrived late for the concert.  A. Bill arrived late for the concert whether he took a taxi or not.  B. In spite of taking a taxi, Bill arrived late for the concert.  C. Bill arrived late for the concert because of the taxi.  D. Bill took a taxi to the concert, but he couldn’t catch it.
+--- CD16/T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD16/T02.1. (Câu 37) It rained very heavily after school. The students still walked home together happily.  A. Because it rained very heavily after school, the students walked home together happily.  B. Although it rained very heavily after school, the students walked home together happily.  C. Although it rained very heavily after school, but the students walked home together happily.  D. The students walked home together happily despite it rained very heavily after school.
+--- CD16/T03: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD16/T03.1. (Câu 10) _______ Minh was very tired, he decided to stop working and went to bed.  A. However  B. Although  C. Because  D. Therefore
+CD16/T03.2. (Câu 24) The dress is fashionable. She wants to buy it.  A. Although the dress is fashionable, she wants to buy it.  B. The dress is fashionable although she wants to buy it.  C. She wants to buy the dress, so it is fashionable.  D. Because the dress is fashionable, she wants to buy it.
+--- CD16/T04: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD16/T04.1. (Câu 20) The restaurant was full, _______ we couldn’t get a table.  A. but  B. so  C. because  D. despite
+--- CD16/T05: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+CD16/T05.1. (Câu 28) Tìm phần SAI: Although it <u>rained</u> heavily, <u>but</u> the explorers <u>managed</u> to walk to <u>the village</u>.  A. rained  B. but  C. managed  D. the village
+--- CD16/T07: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+CD16/T07.1. (Câu 36) Despite the heavy snow, the Christmas celebration took place last weekend.  A. Though it snowing heavily, the Christmas celebration took place last weekend.  B. Although it snowed heavy, the Christmas celebration took place last weekend.  C. Although the snow was heavy, the Christmas celebration took place last weekend.  D. In spite of it snowed heavily, the Christmas celebration took place last weekend.
+--- CD16/T08: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD16/T08.1. (Câu 36) Mr Ba is very busy; however, he spends time playing chess every evening.  A. If Mr Ba is very busy, he will spend time playing chess every evening.  B. Mr Ba spends time playing chess every evening, so he is very busy.  C. Although Mr Ba is very busy, he spends time playing chess every evening.  D. Mr Ba is very busy because he spends time playing chess every evening.
+--- CD16/T09: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+CD16/T09.1. (Câu 12) _______ he missed the bus this morning, he went to work on time.  A. Because  B. Although  C. However  D. Despite
+--- CD16/T10: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+CD16/T10.1. (Câu 5) _______ Nam was sick, he still joined the “Green Saturday” campaign.  A. Because  B. Although  C. Because of  D. In spite of
+--- CD16/T12: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD16/T12.1. (Câu 21) Tìm phần SAI: <u>Despite</u> it was <u>raining</u> hard, we still <u>went</u> to <u>school</u>.  A. Despite  B. raining  C. went  D. school
+CD16/T12.2. (Câu 27) The test was very difficult. Many students got high scores.  A. Although the test was very difficult, many students got high scores.  B. The test was very difficult, so many students got high scores.  C. Because the test was very difficult, many students got high scores.  D. Despite the test was very difficult, many students got high scores.
+--- CD16/T13: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+CD16/T13.1. (Câu 15) They still enjoyed their trip _______ the weather was bad.  A. because of  B. because  C. although  D. despite
+--- CD16/T15: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+CD16/T15.1. (Câu 5) _______ smartphones are very useful, they can distract students from studying.  A. Though  B. As  C. Since  D. Because
+--- CD16/T16: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+CD16/T16.1. (Câu 11) _______ she is busy, she tries to spend time with her children.  A. Although  B. In spite of  C. Because  D. Despite
+CD16/T16.2. (Câu 31) The flood was heavy. However, the rescue team was able to save the victims.  A. Because of the heavy flood, the rescue team was able to save the flood victims.  B. Because the heavy flood, the rescue team was able to save the victims.  C. The rescue team was able to save the victims in spite of the heavy flood.  D. The rescue team was able to save the victims if the flood was heavy.
+--- CD16/T17: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+CD16/T17.1. (Câu 1) Polar bears need ice to find food and live. _______, the ice is disappearing.  A. Although  B. However  C. So  D. Because
+
+--- CD21/T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD21/T01.1. (Câu 19) Some candidates failed the oral examination because they didn’t have enough _______.  A. confide  B. confident  C. confidence  D. confidential
+CD21/T01.2. (Câu 25) Tìm phần SAI: My best friend <u>likes</u> travelling by air <u>because</u> it is fast, <u>safe</u> and <u>comfortably</u>.  A. likes  B. comfortably  C. safe  D. because
+--- CD21/T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD21/T02.1. (Câu 8) We need to find a _______ to this traffic problem as soon as possible.  A. solution  B. solver  C. solve  D. solvable
+--- CD21/T03: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD21/T03.1. (Câu 4) I love my brother’s paintings because he is _______ in using colours.  A. creativity  B. create  C. creative  D. creatively
+CD21/T03.2. (Câu 18) The _______ of all the endangered species is everybody's responsibility.  A. protect  B. protection  C. protective  D. protectively
+--- CD21/T04: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD21/T04.1. (Câu 16) Tom is _______ about his final test tomorrow.  A. worried  B. worry  C. worries  D. worriedly
+--- CD21/T05: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+CD21/T05.1. (Câu 19) The little girl danced very _______ at the school festival yesterday.  A. beautiful  B. beauty  C. beautify  D. beautifully
+CD21/T05.2. (Câu 22) The temple is now under repair, so it is _______ to the public.  A. accessible  B. inaccessible  C. accessibly  D. access
+CD21/T05.3. (Câu 23) If you make a good _______ at the interview, you will probably get a job.  A. impress  B. impressive  C. impression  D. impressing
+CD21/T05.4. (Câu 26) Tìm phần SAI: She studied <u>hardly</u>, so she <u>passed</u> the <u>entrance</u> exam <u>with</u> high scores.  A. hardly  B. passed  C. entrance  D. with
+--- CD21/T06: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+CD21/T06.1. (Câu 7) Because of his hard work and determination, he will become a _______ businessman.  A. succeed  B. successfully  C. success  D. successful
+--- CD21/T07: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD21/T07.1. (Câu 11) The rapid _______ of the city has led to overcrowding, traffic congestion and a shortage of housing.  A. urbanisation  B. urbanise  C. urbanised  D. urban
+--- CD21/T08: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+CD21/T08.1. (Câu 7) Trang An Landscape Complex is an _______ destination, attracting many visitors every year.  A. amazingly  B. amazing  C. amaze  D. amazement
+--- CD21/T10: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD21/T10.1. (Câu 9) Foreign visitors were deeply impressed by the _______ of the Vietnamese people.  A. friend  B. unfriendly  C. friendliness  D. friendly
+--- CD21/T11: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+CD21/T11.1. (Câu 14) His daughter fancies doing things in a _______ way.  A. create  B. creative  C. creativity  D. creatively
+--- CD21/T12: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+CD21/T12.1. (Câu 14) I like my current job because of its _______ working hours.  A. flexibility  B. flex  C. flexible  D. inflexible
+--- CD21/T17: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+CD21/T17.1. (Câu 16) Susan has achieved great _______ in her career thanks to her hard work.  A. successful  B. successfully  C. succeed  D. success
+--- CD21/T18: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+CD21/T18.1. (Câu 10) Tìm phần SAI: I wish I <u>could</u> do a project <u>on</u> a <u>traditionally</u> festival <u>of</u> Khmer people.  A. could  B. on  C. traditionally  D. of
+--- CD21/T20: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+CD21/T20.1. (Câu 14) In the 19th century, the _______ of useful machines helped farmers work faster.  A. inventive  B. invent  C. invention  D. invented
+--- CD21/T21: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+CD21/T21.1. (Câu 29) Tìm phần SAI: If you <u>want</u> to <u>maintain</u> your health, you <u>should</u> exercise <u>regular</u>.  A. want  B. maintain  C. should  D. regular

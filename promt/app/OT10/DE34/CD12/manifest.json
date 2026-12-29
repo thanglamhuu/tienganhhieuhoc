@@ -1,0 +1,22 @@
+{
+ "lesson": "CD12",
+ "description": "Câu trong đề thi vào 10 các tỉnh 2026–2027",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "T01_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027"
+  },
+  {
+   "file": "T02_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027"
+  },
+  {
+   "file": "T03_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027"
+  }
+ ]
+}

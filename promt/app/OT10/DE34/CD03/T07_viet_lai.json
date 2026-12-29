@@ -1,0 +1,28 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t07_1",
+   "number": 1,
+   "firstSentence": "(Câu 1) Steven was sleeping. Lucy didn't want to wake him up. (while) (→ Lucy … sleeping.)",
+   "keyword": "",
+   "secondSentenceTemplate": "Lucy ______",
+   "answer": "Lucy didn’t want to wake Steven up while he was sleeping.",
+   "acceptedAnswers": [
+    "Lucy didn’t want to wake Steven up while he was sleeping.",
+    "didn’t want to wake Steven up while he was sleeping.",
+    "Lucy didn't want to wake Steven up while he was sleeping.",
+    "didn't want to wake Steven up while he was sleeping.",
+    "Lucy didn't want to wake him up while Steven was sleeping.",
+    "didn't want to wake him up while Steven was sleeping.",
+    "Lucy did not want to wake him up while Steven was sleeping.",
+    "did not want to wake him up while Steven was sleeping."
+   ],
+   "explanation": "📌 Đà Nẵng 2026–2027, Part 4-II câu 1 (tự luận)\nDùng “while + quá khứ tiếp diễn” làm mệnh đề thời gian đặt sau mệnh đề chính; đưa tên “Steven” lên trước và dùng đại từ “he” ở mệnh đề sau.",
+   "hint": "Nối bằng liên từ thời gian, câu phải kết thúc bằng “sleeping”.",
+   "translation": "Dịch: Lucy không muốn đánh thức Steven trong khi cậu ấy đang ngủ."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T01.1. (Câu 12) Several volunteers were injured while they _______ to rescue people from the collapsed building after the earthquake.  A. helped  B. helps  C. have helped  D. were helping
+--- T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T02.1. (Câu 17) My mother _______ dinner in the kitchen when the phone rang.  A. cooked  B. was cooking  C. is cooking  D. cooks
+--- T03: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T03.1. (Câu 25) While I _______ an online article, the computer crashed.  A. will read  B. am reading  C. read  D. was reading
+--- T04: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+T04.1. (Câu 11) He had a nightmare while he _______ in the camp by the old castle.  A. is sleeping  B. sleeps  C. has slept  D. was sleeping
+--- T05: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T05.1. (Câu 19) She finished her homework. She went out to play with her friends.  A. Before she finished her homework, she went out to play with her friends.  B. After she went out to play with her friends, she finished her homework.  C. As soon as she finished her homework, she went out to play with her friends.  D. While she finished her homework, she went out to play with her friends.
+--- T06: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+T06.1. (Câu 37) They were walking in the forest and it started to rain heavily.  A. It started to rain heavily while they were walking in the forest.  B. They were walking in the forest during the heavy rain.  C. It started to rain heavily in the middle of the forest.  D. They walked in the forest after the heavy rain.

@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t20_1",
+   "number": 1,
+   "firstSentence": "(Câu 35) Can you tell me who I should contact for a guided tour?",
+   "keyword": "",
+   "secondSentenceTemplate": "Can you tell me who to ______",
+   "answer": "Can you tell me who to contact for a guided tour?",
+   "acceptedAnswers": [
+    "Can you tell me who to contact for a guided tour?",
+    "contact for a guided tour?"
+   ],
+   "explanation": "📌 Quảng Ngãi 2026–2027, câu 35 (tự luận)\nTừ để hỏi + S + should + V được rút gọn thành từ để hỏi + to V: who I should contact → who to contact.",
+   "hint": "Từ để hỏi có thể đi với động từ nguyên mẫu có to.",
+   "translation": "Dịch: Bạn có thể cho tôi biết nên liên hệ với ai để đặt chuyến tham quan có hướng dẫn không?"
+  }
+ ]
+}

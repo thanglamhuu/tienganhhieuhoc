@@ -1,0 +1,46 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT2: BT 2. Mệnh đề quan hệ, mục đích, điều kiện, so…that / too…to, not only…but also
+BT2.1. I don't forget the man.
+He was at the canteen with his wife last week.  A. I don't forget the man who was at the canteen with his wife last week.  B. I don't forget the man whom was at the canteen with his wife last week.  C. I don't forget the man which was at the canteen with his wife last week.  D. I don't forget the man who he was at the canteen with his wife last week.
+BT2.2. The boy is standing in front of the building.
+He is my classmate.  A. The boy whose is standing in front of the building is my classmate.  B. The boy which is standing in front of the building is my classmate.  C. The boy who is standing in front of the building is my classmate.  D. The boy whom is standing in front of the building is my classmate.
+BT2.3. The lady is very kind.
+She often provides food and clothes for street children.  A. The lady who she often provides food and clothes for street children is very kind.  B. The lady she often provides food and clothes for street children is very kind.  C. The lady often provides food and clothes for street children is very kind.  D. The lady who often provides food and clothes for street children is very kind.
+BT2.4. My close friend Hoa wrote this bestseller.
+She has received the title "the author of the year".  A. My close friend Hoa has received the title "the author of the year" who wrote this bestseller.  B. My close friend Hoa, whom wrote this bestseller, has received the title "the author of the year".  C. My close friend Hoa, who wrote this bestseller, has received the title "the author of the year".  D. My close friend Hoa, whose wrote this bestseller, has received the title "the author of the year".
+BT2.5. Mrs. Alice is a dedicated teacher.
+I admire her very much.  A. Mrs. Alice, that I admire very much, is a dedicated teacher.  B. Mrs. Alice, who I admire her very much, is a dedicated teacher.  C. Mrs. Alice, whom I admire very much, is a dedicated teacher.  D. Mrs. Alice is a dedicated teacher, which I admire her very much.
+BT2.6. We all like talking to Jim.
+His sense of humour is amazing.  A. We all like talking to Jim, whose sense of humour is amazing.  B. Jim, who likes talking about his sense of humour, is amazing.  C. We are talking about Jim, whose sense of humour, is amazing.  D. Jim, who has an amazing sense of humour, always likes talking to us.
+BT2.7. This is the village.
+My grandparents live there.  A. This is the village which my grandparents live.  B. This is the village where my grandparents live there.  C. This is the village who my grandparents live in.  D. This is the village where my grandparents live.
+BT2.8. Lan saves money.
+She wants to buy a new bike.  A. Lan saves money so that she can buy a new bike.  B. Lan saves money, so she wants to buy a new bike.  C. Lan wants to buy a new bike so that she saves money.  D. Lan saves money in order that buying a new bike.
+BT2.9. He got up early.
+He wanted to catch the first bus.  A. He got up early so that catching the first bus.  B. He got up early in order to catch the first bus.  C. He got up early, although he wanted to catch the first bus.  D. He wanted to catch the first bus in order to get up early.
+BT2.10. You must study hard.
+Otherwise, you will fail the entrance exam.  A. Unless you study hard, you will fail the entrance exam.  B. If you study hard, you will fail the entrance exam.  C. If you don't study hard, you won't fail the entrance exam.  D. Unless you study hard, you won't fail the entrance exam.
+BT2.11. You want to stay healthy.
+You should play sports.  A. Unless you play sports, you will stay healthy.  B. You will stay healthy if you play sports.  C. If you don't play sports, you may stay healthy.  D. You may play sports if you stay healthy.
+BT2.12. Water these plants regularly.
+Otherwise, they will die.  A. Unless you water these plants regularly, they won't die.  B. Unless you water these plants regularly, they will die.  C. If you water these plants regularly, they will die.  D. Unless you don't water these plants regularly, they will die.
+BT2.13. The storm was very terrible.
+We couldn't go out.  A. The storm was too terrible that we couldn't go out.  B. The storm was terrible enough for us to go out.  C. It was such terrible storm that we couldn't go out.  D. The storm was so terrible that we couldn't go out.
+BT2.14. The noise was extremely loud.
+We couldn't hear the announcement clearly.  A. The noise was loud enough for us to hear the announcement clearly.  B. The noise was such loud that we couldn't hear the announcement clearly.  C. The noise was too loud that we couldn't hear the announcement clearly.  D. The noise was so loud that we couldn't hear the announcement clearly.
+BT2.15. The new electronic device was very complicated.
+We couldn't operate it successfully.  A. The new electronic device was so complicated that we couldn't operate it successfully.  B. The new electronic device was very complicated; however, we couldn't operate it successfully.  C. Although the new electronic device was very complicated, we couldn't operate it successfully.  D. The new electronic device was such complicated that we couldn't operate it successfully.
+BT2.16. The mountain is very high.
+No one can climb up to the top.  A. The mountain is so high that climbing up to the top is easy.  B. It is such a high mountain that no one can climb up to the top.  C. The mountain is very high since no one can climb up to the top.  D. The mountain is high enough for everyone to climb up to the top.
+BT2.17. The box is very heavy.
+I can't lift it.  A. The box is too heavy for me to lift it.  B. The box is heavy enough for me to lift.  C. The box is too heavy for me to lift.  D. The box is so heavy that I can lift it.
+BT2.18. Minh is 18 now.
+He can get a driving licence.  A. Minh is too old to get a driving licence.  B. Minh is enough old to get a driving licence.  C. Minh is so old that he can't get a driving licence.  D. Minh is old enough to get a driving licence.
+BT2.19. Hoa sings beautifully.
+She plays the piano well.  A. Hoa sings beautifully although she plays the piano well.  B. Hoa not only sings beautifully but also plays the piano well.  C. Hoa either sings beautifully or plays the piano well.  D. Hoa neither sings beautifully nor plays the piano well.
+BT2.20. My brother likes football.
+My sister likes football, too.  A. Neither my brother nor my sister likes football.  B. Either my brother or my sister likes football.  C. Both my brother and my sister like football.  D. Both my brother and my sister likes football.

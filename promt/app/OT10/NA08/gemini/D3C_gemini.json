@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Người phục vụ chào và hỏi gọi món trước; *And what would you like to drink?* chỉ đến sau khi khách đã gọi món ăn.",
+  "explain": "b (chào, gọi món chưa?) → d (vâng, cá nướng với cơm) → a (vâng, còn đồ uống?) → c (một cốc nước) → C. A sai vì a đứng ngay sau câu hỏi *Are you ready to order?* là vô lí.",
+  "vi": "b. Phục vụ: Chào buổi tối. Quý khách gọi món chưa ạ?\nd. Khách: Rồi. Tôi muốn món cá nướng với cơm.\na. Phục vụ: Vâng ạ. Quý khách muốn uống gì?\nc. Khách: Cho tôi một cốc nước lọc thôi."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Lời mời mở đầu; *When will you finish it?* hỏi về việc vừa được nhắc (*my science project*).",
+  "explain": "c (rủ chơi cầu lông) → a (muốn lắm nhưng phải làm xong dự án) → d (khi nào xong?) → e (khoảng ba giờ) → b (vậy gặp lúc ba rưỡi) → B. D sai vì e trả lời câu hỏi giờ giấc nên phải đứng sau d.",
+  "vi": "c. Minh: Hoa ơi, chiều nay chơi cầu lông với mình không?\na. Hoa: Mình rất muốn, nhưng mình phải làm xong dự án môn khoa học trước đã.\nd. Minh: Khi nào bạn làm xong?\ne. Hoa: Chắc khoảng ba giờ.\nb. Minh: Được. Vậy mình gặp nhau ở trung tâm thể thao lúc ba rưỡi nhé."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Lời khen mở đầu, lời cảm ơn đáp lại lời khen; *go there* chỉ nơi vừa được nhắc.",
+  "explain": "b (khen khăn đẹp) → a (cảm ơn, mua ở chợ đêm) → c (thật à? cuối tuần mình phải ra đó) → D. *there* trong c chỉ *the night market* nên c phải đứng sau a.",
+  "vi": "b. Lan: Chiếc khăn bạn quàng đẹp quá, Mai!\na. Mai: Cảm ơn bạn nhiều. Mình mua ở chợ đêm đấy.\nc. Lan: Thật à? Cuối tuần này mình phải ra đó mới được."
+ }
+]

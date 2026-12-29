@@ -1,0 +1,55 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- D2E: Đề 2 – Câu 21–25. Điền từ vào đoạn văn
+Đoạn văn:
+Exercising regularly is essential for maintaining good health. People (21) ___ exercise frequently have a lower risk of developing chronic illnesses. Regular physical activity strengthens the heart, improves circulation, and (22) ___ the immune system. It also helps control weight and reduces the risk of obesity. Besides, exercise is known to boost mental health by reducing stress and anxiety. It releases endorphins, which make people feel happier and more energetic. (23) ___ benefit of regular exercise is its role in improving sleep quality. When people exercise, they tend to fall asleep more easily and wake up feeling more refreshed. Moreover, physical activities can (24) ___ social bonds, as many people enjoy exercising with friends or in groups. All these factors contribute to a healthier and more (25) ___ lifestyle.
+Câu hỏi:
+D2E.1. Câu 21. Chọn đáp án đúng cho chỗ trống (21)  A. who  B. whose  C. whom  D. which
+D2E.2. Câu 22. Chọn đáp án đúng cho chỗ trống (22)  A. reduces  B. decreases  C. boosts  D. raises
+D2E.3. Câu 23. Chọn đáp án đúng cho chỗ trống (23)  A. Another  B. The others  C. Others  D. Other
+D2E.4. Câu 24. Chọn đáp án đúng cho chỗ trống (24)  A. strong  B. strengthen  C. strength  D. strongly
+D2E.5. Câu 25. Chọn đáp án đúng cho chỗ trống (25)  A. active  B. passive  C. relaxed  D. chaotic
+--- D2F: Đề 2 – Câu 26–31. Đọc hiểu: Critical thinking
+Đoạn văn:
+Thinking critically is really important. It means thinking carefully about information. It's like being a detective for your own thoughts! A good detective doesn't just accept everything they see or hear. Instead, they ask lots of questions, look for **clues** and think about different ideas.
+
+Why is critical thinking so important? It helps you make good decisions. Imagine you want to buy a new phone. What should you do? A critical thinker will look at many different phones. They will read reviews and think about what they need before buying one. They won't just buy the first phone they see!
+
+Critical thinking also helps you learn new things. When you read a book or listen to someone talk, critical thinking helps you understand the main ideas. It helps you decide what is important and what is not. It also helps you decide if the information is correct. You can even form your own opinions!
+
+You can use critical thinking in many places. At school, it helps you understand new information and solve problems. At work, it helps you make good decisions and understand what other people think. In your personal life, it helps you make good choices about your health, your money and your friends.
+
+How can you improve your critical thinking skills? It's easy! You can start by asking questions like "Why?" and "How?". Don't be afraid to ask questions about what you already believe. Look for answers to your questions. You can also try explaining your ideas to a friend. This helps you organize your thoughts and find any problems with your thinking.
+Câu hỏi:
+D2F.1. Câu 26. What is the main topic of the passage?  A. The importance of critical thinking  B. How to develop critical thinking skills  C. How to solve problems like a detective  D. The benefits of being a good decision-maker
+D2F.2. Câu 27. According to the passage, which of the following is NOT a benefit of critical thinking?  A. Making good decisions  B. Understanding new information  C. Accepting everything you hear  D. Forming your own opinions
+D2F.3. Câu 28. The word "clues" in paragraph 1 is closest in meaning to _______.  A. hints  B. questions  C. signals  D. tips
+D2F.4. Câu 29. Why does the author mention buying a new phone in the passage?  A. To show how critical thinking can help make better choices  B. To illustrate the importance of comparing options carefully  C. To highlight common mistakes when making decisions  D. To explain why critical thinking can be much more difficult
+D2F.5. Câu 30. Which of the following is recommended for improving critical thinking skills?  A. Asking questions like "Why?" and "How?"  B. Believing what you read without questioning  C. Avoiding discussions with others about your ideas  D. Focusing only on your existing beliefs
+D2F.6. Câu 31. What can be inferred about the relationship between critical thinking and personal life?  A. Critical thinking is mainly useful for academic and work-related tasks.  B. Critical thinking helps improve decisions about health and finances.  C. Critical thinking can help people understand different perspectives in relationships.  D. Critical thinking can improve communication skills in relationships.
+--- D2G: Đề 2 – Câu 32–40. Sắp xếp đoạn văn, tìm lỗi sai, câu gần nghĩa, kết hợp câu
+D2G.1. Câu 32. Chọn thứ tự đúng để tạo thành đoạn văn hợp lí:
+a. Furthermore, eating healthy foods such as fruits, vegetables, and whole grains helps reduce the risk of chronic illnesses like heart disease and diabetes.
+b. For instance, a balanced diet helps maintain a healthy weight and provides the necessary nutrients for optimal body function.
+c. Developing healthy eating habits can significantly improve one's quality of life.
+d. In conclusion, making mindful food choices is essential for leading a healthier and more fulfilling life.
+e. As a result, by choosing foods which are rich in nutrients and low in harmful additives, people can support their long-term well-being.  A. a – b – d – c – e  B. a – b – c – d – e  C. b – a – d – e – c  D. c – b – a – e – d
+D2G.2. Câu 33. Tìm phần SAI cần sửa:
+<u>The police</u> (A) are seeking an old man for <u>their</u> (B) alleged <u>involvement</u> (C) in international <u>terrorism</u> (D).  A. The police  B. their  C. involvement  D. terrorism
+D2G.3. Câu 34. Tìm phần SAI cần sửa:
+She is <u>a</u> (A) writer as <u>well</u> (B) as a <u>distinguishable</u> (C) modern <u>historian</u> (D).  A. a  B. well  C. distinguishable  D. historian
+D2G.4. Câu 35. Tìm phần SAI cần sửa:
+His <u>first</u> (A) book <u>is</u> (B) published <u>in</u> (C) association <u>with</u> (D) British Heritage in 1990.  A. first  B. is  C. in  D. with
+D2G.5. Câu 36. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+It is essential that all students attend the meeting.  A. All students don't have to attend the meeting.  B. All students must attend the meeting.  C. All students may attend the meeting.  D. All students could attend the meeting.
+D2G.6. Câu 37. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+The last time we met Peter was two years ago.  A. We haven't met Peter for two years.  B. We didn't meet Peter two years ago.  C. We haven't met Peter for the last time two years ago.  D. We have met Peter for the last time two years ago.
+D2G.7. Câu 38. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+My sister asked me, "When will you be back from your trip?"  A. My sister asked me when I will be back from my trip.  B. My sister asked me when will I be back from my trip.  C. My sister asked me when I would be back from my trip.  D. My sister asked me when would I be back from my trip.
+D2G.8. Câu 39. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+The job interview was difficult. She managed to pass it.  A. Although the job interview was difficult, she passed it.  B. She passed the job interview because it wasn't difficult.  C. The job interview was difficult, so she didn't pass it.  D. Despite the job interview being difficult, she failed it.
+D2G.9. Câu 40. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+The coffee was too hot. He waited before taking a sip.  A. He waited to sip the coffee because it was too hot.  B. Although the coffee was too hot, he drank it immediately.  C. He drank the coffee immediately despite it being too hot.  D. The coffee was so hot that he didn't wait to sip it.

@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t19_1",
+   "sentence": "(Câu 33) “Will pollution endanger the wildlife here?” I asked Tom. → I asked Tom if [gap] the wildlife there. (NO MORE THAN FOUR WORDS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pollution would endanger"
+     ],
+     "explanation": "📌 Gia Lai 2026–2027, câu 33 (tự luận) Câu hỏi Yes/No gián tiếp: if + S + V (trật tự câu khẳng định), will lùi thành would: pollution would endanger."
+    }
+   ],
+   "hint": "Câu hỏi gián tiếp không đảo trợ động từ và phải lùi thì.",
+   "translation": "Dịch: Tôi hỏi Tom liệu ô nhiễm có đe dọa động vật hoang dã ở đó không."
+  }
+ ]
+}

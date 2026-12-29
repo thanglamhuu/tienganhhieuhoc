@@ -1,0 +1,25 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- D3F: Đề 3 – Câu 33–35. Điền từ vào thông báo
+Đoạn văn:
+**LOST: SCHOOL BAG**
+
+A black school bag (33) ___ in the school library last Friday afternoon. It contains two maths books, a blue pencil case and a calculator. (34) ___ you find it, please take it to the school office in Room 105. Anyone who returns the bag will receive a small (35) ___ from its owner, Nam in class 9A.
+Câu hỏi:
+D3F.1. Câu 33. Chọn đáp án đúng cho chỗ trống (33)  A. lost  B. has lost  C. was losing  D. was lost
+D3F.2. Câu 34. Chọn đáp án đúng cho chỗ trống (34)  A. Should  B. Would  C. Could  D. Must
+D3F.3. Câu 35. Chọn đáp án đúng cho chỗ trống (35)  A. price  B. fine  C. reward  D. fee
+--- D3G: Đề 3 – Câu 36–40. Điền từ vào đoạn văn
+Đoạn văn:
+Water is one of the most (36) ___ resources on Earth, but many people still waste it every day. In some areas of our country, families do not have enough clean water for cooking and washing, especially in the dry season. Scientists warn that the shortage of fresh water may become more serious in the future (37) ___ the population is growing quickly and the climate is changing.
+
+Fortunately, there are many simple ways to save water at home. For example, we should turn off the tap while brushing our teeth and (38) ___ broken pipes as soon as possible. Taking short showers instead of baths can also save a large amount of water. (39) ___, rainwater can be collected and used to water plants in the garden. Schools can help by teaching students about the value of water and encouraging them to (40) ___ good habits from an early age. If each of us does a small thing, together we can make a big difference.
+Câu hỏi:
+D3G.1. Câu 36. Chọn đáp án đúng cho chỗ trống (36)  A. value  B. valuably  C. valuation  D. valuable
+D3G.2. Câu 37. Chọn đáp án đúng cho chỗ trống (37)  A. because  B. although  C. unless  D. so
+D3G.3. Câu 38. Chọn đáp án đúng cho chỗ trống (38)  A. repair  B. break  C. avoid  D. waste
+D3G.4. Câu 39. Chọn đáp án đúng cho chỗ trống (39)  A. However  B. In addition  C. Although  D. Therefore
+D3G.5. Câu 40. Chọn đáp án đúng cho chỗ trống (40)  A. develop  B. destroy  C. break  D. lose

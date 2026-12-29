@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t13_1",
+   "number": 1,
+   "firstSentence": "(Câu 49) She was only just recovering from the flu when she got stomach bug. (OVER)",
+   "keyword": "",
+   "secondSentenceTemplate": "She was ______",
+   "answer": "She was only just getting over the flu when she got stomach bug.",
+   "acceptedAnswers": [
+    "She was only just getting over the flu when she got stomach bug.",
+    "only just getting over the flu when she got stomach bug.",
+    "She was only just getting over the flu when she got a stomach bug.",
+    "only just getting over the flu when she got a stomach bug."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 49 (tự luận) — ⚠️ Bộ đề không có đáp án cho câu 48–50 của Thanh Hóa; đáp án này do tự giải.\nrecover from = get over (bình phục, khỏi bệnh); giữ thì quá khứ tiếp diễn: was getting over.",
+   "hint": "Tìm cụm động từ với “over” mang nghĩa “hồi phục sau bệnh”.",
+   "translation": "Dịch: Cô ấy vừa mới khỏi cúm thì lại bị đau bụng."
+  }
+ ]
+}

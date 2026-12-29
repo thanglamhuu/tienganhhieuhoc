@@ -1,0 +1,28 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t18_1",
+   "number": 1,
+   "firstSentence": "(Câu 30) The boy said, “I will travel to America with my parents next spring.”",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy said ______",
+   "answer": "The boy said he would travel to America with his parents the following spring.",
+   "acceptedAnswers": [
+    "The boy said he would travel to America with his parents the following spring.",
+    "he would travel to America with his parents the following spring.",
+    "The boy said that he would travel to America with his parents the following spring.",
+    "that he would travel to America with his parents the following spring.",
+    "The boy said he would travel to America with his parents the next spring.",
+    "he would travel to America with his parents the next spring.",
+    "The boy said that he would travel to America with his parents the next spring.",
+    "that he would travel to America with his parents the next spring."
+   ],
+   "explanation": "📌 Quảng Ngãi 2026–2027, câu 30 (tự luận)\nCâu trần thuật gián tiếp: will lùi thành would, I → he, my → his, next spring → the following/next spring.",
+   "hint": "Lùi thì, đổi ngôi và đổi trạng từ thời gian.",
+   "translation": "Dịch: Cậu bé nói rằng cậu sẽ đi Mỹ cùng bố mẹ vào mùa xuân năm sau."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Chọn từ theo nghĩa trong câu
+BT1.1. The local government has decided to _______ the ancient castle because several parts of it have been damaged.  A. discover  B. restore  C. replace  D. decorate
+BT1.2. The old building was _______ to ensure safety for its residents.  A. renovated  B. demolished  C. restricted  D. adjusted
+BT1.3. Chọn từ GẦN NGHĨA nhất với từ gạch chân: Eating plenty of fresh fruit and vegetables is <u>essential</u> for maintaining a healthy body.  A. necessary  B. ordinary  C. expensive  D. pleasant
+BT1.4. If everyone takes small steps, we can successfully _______ the natural beauty of our province for future generations.  A. provide  B. preserve  C. damage  D. discover
+BT1.5. Widespread littering at popular tourist spots is becoming a serious _______.  A. success  B. benefit  C. concern  D. solution
+BT1.6. The local government is trying its best to _______ the traditional craft villages.  A. invent  B. discover  C. explore  D. preserve
+BT1.7. Teaching young children can be a _______ job because it requires energy, creativity, and patience.  A. demanding  B. private  C. simple  D. hard-working
+BT1.8. Her grandson has taken a coding course to _______ his dream of becoming a software developer.  A. carry  B. win  C. pursue  D. make
+BT1.9. The view of Vietnam from outer space is _______ and breathtaking.  A. frustrating  B. optimistic  C. magnificent  D. traditional
+BT1.10. Do you think that the “ao dai” (long dress) _______ the beauty of Vietnamese women?  A. symbolises  B. pursues  C. accomplishes  D. contributes
+BT1.11. Ha Long Bay is a popular travel _______ for both local and international tourists.  A. location  B. departure  C. address  D. destination
+BT1.12. Tourists who can’t visit the museum in person can take a _______ tour on its website.  A. virtual  B. direct  C. physical  D. foreign
+BT1.13. We’re going camping this weekend, so we need a/an _______ stove that we can easily pack and transport.  A. cheap  B. ancient  C. huge  D. portable
+BT1.14. The town’s reliable public transportation makes it a _______ place for its residents.  A. dangerous  B. liveable  C. remote  D. confident
+BT1.15. Overfishing is a big _______ to the ecological balance of the ocean.  A. resource  B. habit  C. decision  D. threat
+BT1.16. If everybody _______ the traffic rules, the roads will be much safer for travelling.  A. completes  B. performs  C. obeys  D. controls
+BT1.17. Choosing a _______ that you love is essential for a happy life.  A. salary  B. office  C. passion  D. career
+BT1.18. Her teacher was very proud of her because she made a great _______ in her studies.  A. discovery  B. limitation  C. dependence  D. improvement
+BT1.19. The Lunar New Year holiday is the most important _______ for Vietnamese people.  A. interaction  B. religion  C. decoration  D. celebration
+BT1.20. The article seemed balanced at first, but its conclusion was clearly _______ toward one side of the argument.  A. careful  B. biased  C. cautious  D. practical
+BT1.21. My sister lives in a _______ street which is full of people and vehicles moving around.  A. bustling  B. quiet  C. calm  D. empty
+BT1.22. Some animals are in danger of extinction because people continue to _______ their habitats.  A. destroy  B. preserve  C. explore  D. protect
+BT1.23. Doing household chores is necessary for children to develop a sense of _______.  A. responsibility  B. humour  C. identity  D. security
+BT1.24. Skilled _______ in my village made these beautiful crafts.  A. doctors  B. artisans  C. singers  D. pilots
+BT1.25. My mother bought this shirt because it was good in quality and _______ in price.  A. reasonable  B. valuable  C. comfortable  D. enjoyable
+--- BT2: BT 2. Cụm từ cố định và kết hợp từ (collocation)
+BT2.1. Joining English clubs helps students _______ confidence when speaking in public.  A. make  B. take  C. do  D. gain
+BT2.2. Regular physical activity strengthens the heart, improves circulation, and _______ the immune system.  A. reduces  B. decreases  C. boosts  D. raises
+BT2.3. Doing sports and walking every day help us have a healthier and more _______ lifestyle.  A. active  B. passive  C. lazy  D. chaotic
+BT2.4. Scientists claim that they have _______ in finding a cure for cancer.  A. managed  B. succeeded  C. accomplished  D. achieved
+BT2.5. The leaders of the city are trying to _______ awareness of the importance of energy saving.  A. run  B. put  C. raise  D. make
+BT2.6. Daisy _______ a good impression on my parents. She was so polite.  A. played  B. made  C. built  D. caused
+BT2.7. I get quite depressed when I think about the damage we are _______ to the environment.  A. taking  B. putting  C. causing  D. giving
+BT2.8. The idea to _______ a visit to the local museum was welcomed by all the visitors.  A. walk  B. go  C. do  D. pay
+BT2.9. In the future, technology will play an important _______ in education.  A. job  B. work  C. role  D. task
+BT2.10. In the evenings, I _______ my homework and prepare my new lessons.  A. get  B. make  C. take  D. do
+BT2.11. She tries not to _______ mistakes when writing essays.  A. do  B. get  C. make  D. take
+BT2.12. The students in my school are _______ every effort to pass the entrance exam.  A. doing  B. taking  C. making  D. having
+BT2.13. Teenagers should _______ enough sleep to improve their concentration before the final exams.  A. keep  B. get  C. take  D. bring
+BT2.14. My mother _______ the responsibility for running the household.  A. runs  B. takes  C. makes  D. puts
+BT2.15. Good time management may help students _______ better results at school.  A. appear  B. revise  C. achieve  D. ignore
+BT2.16. His father is really keen _______ watching football on TV.  A. at  B. on  C. about  D. of
+BT2.17. Minh won the first prize in the English Speaking competition, so his parents are very _______ of him.  A. fond  B. proud  C. keen  D. interested
+BT2.18. Are you interested _______ joining our school’s green club this weekend?  A. in  B. at  C. with  D. on
+BT2.19. As more tourists travel to one place, it's difficult to keep a _______ between economic development and conservation of heritage sites.  A. landscape  B. priority  C. destination  D. balance
+BT2.20. You should _______ more attention to what your teacher explains.  A. make  B. get  C. set  D. pay
+--- BT3: BT 3. Từ dễ nhầm (trắc nghiệm và tìm lỗi sai)
+BT3.1. Riding a bicycle is an _______ way to travel because it costs almost nothing.  A. economic  B. economical  C. economy  D. economically
+BT3.2. My little sister is very _______. She cries whenever someone says something unkind to her.  A. sensible  B. sensitive  C. senseless  D. sensational
+BT3.3. The sun always _______ in the east and sets in the west.  A. raises  B. rises  C. is raising  D. raised
+BT3.4. Please _______ the books on the table carefully. Don’t throw them.  A. lie  B. lying  C. lay  D. lain
+BT3.5. I _______ him for his honesty.  A. respective  B. respectful  C. respectable  D. respect
+BT3.6. The temple is now under repair, so it is _______ to the public.  A. accessible  B. inaccessible  C. accessibly  D. access
+BT3.7. Could you _______ me your dictionary until Friday? I left mine at home.  A. borrow  B. lend  C. borrowed  D. lent
+BT3.8. Because of his hard work and determination, he will become a _______ businessman.  A. successive  B. successfully  C. success  D. successful
+BT3.9. Tìm phần SAI: She <u>is</u> a writer <u>as well as</u> a <u>distinguishable</u> modern <u>historian</u>.  A. is  B. as well as  C. distinguishable  D. historian
+BT3.10. Tìm phần SAI: I wish I <u>could</u> do a project <u>on</u> a <u>traditionally</u> festival <u>of</u> Khmer people.  A. could  B. on  C. traditionally  D. of
+BT3.11. Tìm phần SAI: <u>Taking</u> the bus <u>to school</u> is more <u>economic</u> than going <u>by taxi</u>.  A. Taking  B. to school  C. economic  D. by taxi
+BT3.12. Tìm phần SAI: The price of vegetables <u>has raised</u> <u>sharply</u> <u>since</u> the storm <u>last month</u>.  A. has raised  B. sharply  C. since  D. last month
+BT3.13. Tìm phần SAI: After lunch, my grandfather <u>usually</u> <u>lays down</u> <u>on the sofa</u> <u>for an hour</u>.  A. usually  B. lays down  C. on the sofa  D. for an hour
+BT3.14. Tìm phần SAI: It <u>was</u> very <u>sensitive</u> of you <u>to bring</u> an umbrella <u>because</u> it rained all afternoon.  A. was  B. sensitive  C. to bring  D. because
+BT3.15. Tìm phần SAI: The film <u>was so</u> <u>bored</u> that many students <u>fell asleep</u> <u>before</u> the end.  A. was so  B. bored  C. fell asleep  D. before

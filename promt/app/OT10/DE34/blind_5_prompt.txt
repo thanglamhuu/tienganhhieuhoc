@@ -1,0 +1,44 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "CDxx/Tyy.n". Với mỗi câu trả về: {"n":"CDxx/Tyy.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- CD15/T01: Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027
+CD15/T01.1. (Câu 31) Green Café / wooden tables / create / warm atmosphere / often / attract / young people.  A. The Green Café where wooden tables create a warm atmosphere often attracts young people.  B. The Green Café, whose wooden tables create a warm atmosphere, often attracts young people.  C. The Green Café in which wooden tables create a warm atmosphere often attract young people.  D. The Green Café, which wooden tables create a warm atmosphere, often attract young people.
+--- CD15/T02: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD15/T02.1. (Câu 11) Phong is searching for a documentary _______ provides detailed information about endangered species in Southeast Asia.  A. where  B. which  C. whose  D. who
+CD15/T02.2. (Câu 23) Tìm phần SAI: <u>The</u> song <u>who</u> we <u>listened to</u> last night <u>was</u> very interesting.  A. The  B. listened to  C. who  D. was
+CD15/T02.3. (Câu 37) I don’t forget the man. He was at the canteen with his wife last week.  A. I don’t forget the man who was at the canteen with his wife last week.  B. I don’t forget the man whom was at the canteen with his wife last week.  C. I don’t forget the man which was at the canteen with his wife last week.  D. I don’t forget the man who he was at the canteen with his wife last week.
+--- CD15/T03: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD15/T03.1. (Câu 14) The smartphone _______ I bought last week has a very good camera.  A. whom  B. whose  C. who  D. which
+--- CD15/T04: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD15/T04.1. (Câu 1) Sarah, _______ made dinner for us last night, is a great cook.  A. whose  B. which  C. where  D. who
+CD15/T04.2. (Câu 25) The boy is standing in front of the building. He is my classmate.  A. The boy whose is standing in front of the building is my classmate.  B. The boy which is standing in front of the building is my classmate.  C. The boy who is standing in front of the building is my classmate.  D. The boy whom is standing in front of the building is my classmate.
+--- CD15/T05: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD15/T05.1. (Câu 15) My friend, _______ lives in Ho Chi Minh City, will go abroad next week.  A. which  B. that  C. whose  D. who
+--- CD15/T06: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD15/T06.1. (Câu 6) I’m going to the library to return the dictionary _______ I borrowed last month.  A. whom  B. whose  C. which  D. who
+CD15/T06.2. (Câu 17) My close friend Hoa wrote this bestseller. She has received the title “the author of the year”.  A. My close friend Hoa has received the title “the author of the year” who wrote this bestseller.  B. My close friend Hoa, whom wrote this bestseller, has received the title “the author of the year”.  C. My close friend Hoa, who wrote this bestseller, has received the title “the author of the year”.  D. My close friend Hoa, whose wrote this bestseller, has received the title “the author of the year”.
+--- CD15/T07: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+CD15/T07.1. (Câu 5) Mrs. Alice is a dedicated teacher. I admire her very much.  A. Mrs. Alice, that I admire very much, is a dedicated teacher.  B. Mrs. Alice, who I admire her very much, is a dedicated teacher.  C. Mrs. Alice, whom I admire very much, is a dedicated teacher.  D. Mrs. Alice is a dedicated teacher, which I admire her very much.
+CD15/T07.2. (Câu 15) The paintings _______ Mr. David has in his house are worth around $100,000.  A. whom  B. who  C. what  D. which
+--- CD15/T09: Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027
+CD15/T09.1. (Câu 19) That is the girl _______ often volunteers to clean up the local park.  A. which  B. who  C. whom  D. whose
+--- CD15/T10: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD15/T10.1. (Câu 8) The student _______ painting won the first prize in the art competition is my cousin.  A. whose  B. who  C. whom  D. that
+--- CD15/T11: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+CD15/T11.1. (Câu 29) We all like talking to Jim. His sense of humour is amazing.  A. We all like talking to Jim, whose sense of humour is amazing.  B. Jim, who likes talking about his sense of humour, is amazing.  C. We are talking about Jim, whose sense of humour, is amazing.  D. Jim, who has an amazing sense of humour, always likes talking to us.
+--- CD15/T13: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+CD15/T13.1. (Câu 11) The man __________ daughter got a scholarship to study abroad was very happy.  A. who  B. that  C. whose  D. whom
+--- CD15/T16: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+CD15/T16.1. (Câu 4) The businessman _______ comes from Japan can speak three languages.  A. whom  B. whose  C. which  D. who
+--- CD15/T17: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+CD15/T17.1. (Câu 32) The film was extremely thrilling. I saw it at CGV cinema last night.  A. The film which I saw at CGV cinema last night was extremely thrilling.  B. The film which was extremely thrilling, I saw it at CGV cinema last night.  C. The film was extremely thrilling which I saw it at CGV cinema last night.  D. The film which I saw it at CGV cinema last night was extremely thrilling.
+--- CD15/T18: Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027
+CD15/T18.1. (Câu 10) Salesman: This smart watch has features _____ can track your sleep pattern and heart rate. Customer: That sounds wonderful! How much is it?  A. who  B. whom  C. that  D. whose
+--- CD15/T19: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+CD15/T19.1. (Câu 12) Hoi An, _______ attracts many tourists, is well-known for its yellow houses.  A. that  B. where  C. who  D. which
+CD15/T19.2. (Câu 27) Tìm phần SAI: The tourists met a <u>friendly</u> local guide <u>which</u> owns a <u>small</u> hotel <u>near</u> the beach.  A. friendly  B. which  C. small  D. near
+--- CD15/T20: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+CD15/T20.1. (Câu 6) Children should follow useful advice _______ their parents give to them.  A. who  B. whose  C. where  D. which
+CD15/T20.2. (Câu 17) The lady is very kind. She often provides food and clothes for street children.  A. The lady who she often provides food and clothes for street children is very kind.  B. The lady she often provides food and clothes for street children is very kind.  C. The lady often provides food and clothes for street children is very kind.  D. The lady who often provides food and clothes for street children is very kind.

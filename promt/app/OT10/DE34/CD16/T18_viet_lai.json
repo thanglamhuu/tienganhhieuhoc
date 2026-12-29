@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t18_1",
+   "number": 1,
+   "firstSentence": "(Câu 40) Despite the practicality of the project, nobody wanted to carry it out.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although the project ______",
+   "answer": "Although the project was practical, nobody wanted to carry it out.",
+   "acceptedAnswers": [
+    "Although the project was practical, nobody wanted to carry it out.",
+    "was practical, nobody wanted to carry it out."
+   ],
+   "explanation": "📌 TP. Hồ Chí Minh 2026–2027, câu 40 (tự luận)\nDespite + cụm danh từ chuyển thành Although + mệnh đề: the practicality of the project → the project was practical.",
+   "hint": "Although cần một mệnh đề có chủ ngữ và động từ.",
+   "translation": "Dịch: Mặc dù dự án mang tính thực tiễn, không ai muốn thực hiện nó."
+  }
+ ]
+}

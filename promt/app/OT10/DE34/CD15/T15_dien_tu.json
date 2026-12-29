@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t15_1",
+   "sentence": "(Câu 31) They bought this very expensive house two months ago. → This house, [gap] two months ago, is very expensive. (NO MORE THAN FOUR WORDS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which they bought"
+     ],
+     "explanation": "📌 Gia Lai 2026–2027, câu 31 (tự luận) This house làm tân ngữ của bought, là vật và có dấu phẩy nên dùng which: which they bought."
+    }
+   ],
+   "hint": "Mệnh đề quan hệ không xác định thay cho tân ngữ chỉ vật.",
+   "translation": "Dịch: Ngôi nhà này, cái mà họ mua cách đây hai tháng, rất đắt."
+  }
+ ]
+}

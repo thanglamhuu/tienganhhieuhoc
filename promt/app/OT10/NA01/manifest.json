@@ -1,0 +1,27 @@
+{
+ "lesson": "NA - Sắp xếp hội thoại, đoạn văn và thư",
+ "description": "Dạng câu 15–17 và 32 đề Nghệ An: sắp xếp hội thoại 3–6 lượt lời, sắp xếp câu thành đoạn văn và lá thư",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Sắp xếp hội thoại ngắn (3–4 lượt lời)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Sắp xếp hội thoại dài (5–6 lượt lời)"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Sắp xếp câu thành đoạn văn"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Sắp xếp câu thành lá thư / email"
+  }
+ ]
+}

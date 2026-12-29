@@ -1,0 +1,11 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T01.1. (Câu 7) There are only _______ apples in the basket. I need to buy more.  A. a little  B. a few  C. much  D. little
+--- T02: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T02.1. (Câu 7) There are too _______ parents waiting anxiously around school gates today, hoping their children to do well in the exams.  A. a little  B. many  C. a few  D. much
+--- T03: Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027
+T03.1. (Câu 2) How _______ sugar is there in a glass of milk tea?  A. any  B. few  C. many  D. much

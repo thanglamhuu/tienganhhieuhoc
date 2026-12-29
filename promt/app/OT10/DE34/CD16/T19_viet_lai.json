@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t19_1",
+   "number": 1,
+   "firstSentence": "(Câu 5) It rained heavily, but John went to class on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although it rained heavily, John went to class on time.",
+   "acceptedAnswers": [
+    "Although it rained heavily, John went to class on time.",
+    "it rained heavily, John went to class on time."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 5 (tự luận)\nBut nối hai ý trái ngược chuyển thành Although + mệnh đề, bỏ but.",
+   "hint": "Không dùng although và but trong cùng một câu.",
+   "translation": "Dịch: Mặc dù trời mưa to, John vẫn đến lớp đúng giờ."
+  }
+ ]
+}

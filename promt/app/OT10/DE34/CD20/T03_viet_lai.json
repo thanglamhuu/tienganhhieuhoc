@@ -1,0 +1,26 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t03_1",
+   "number": 1,
+   "firstSentence": "(Câu 34) I last watched a cartoon a long time ago. (→ I … for a long time.)",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I haven’t watched a cartoon for a long time.",
+   "acceptedAnswers": [
+    "I haven’t watched a cartoon for a long time.",
+    "haven’t watched a cartoon for a long time.",
+    "I haven't watched a cartoon for a long time.",
+    "haven't watched a cartoon for a long time.",
+    "I have not watched a cartoon for a long time.",
+    "have not watched a cartoon for a long time."
+   ],
+   "explanation": "📌 Ninh Bình 2026–2027, câu 34 (tự luận)\nS + last + V2 + thời gian + ago = S + haven’t/hasn’t + V3 + for + khoảng thời gian. Lần cuối xem cách đây lâu nghĩa là đã lâu không xem.",
+   "hint": "Chuyển từ quá khứ đơn với “last … ago” sang hiện tại hoàn thành phủ định với “for”.",
+   "translation": "Dịch: Đã lâu rồi tôi không xem phim hoạt hình."
+  }
+ ]
+}

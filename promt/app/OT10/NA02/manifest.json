@@ -1,0 +1,22 @@
+{
+ "lesson": "NA - Chọn từ, cụm từ cố định và từ dễ nhầm",
+ "description": "Dạng câu 9, 22, 25 và 34 đề Nghệ An: chọn từ theo nghĩa, cụm cố định (gain confidence, boost the immune system, keen on…) và cặp từ dễ nhầm",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn từ theo nghĩa trong câu"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Cụm từ cố định và kết hợp từ (collocation)"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Từ dễ nhầm (trắc nghiệm và tìm lỗi sai)"
+  }
+ ]
+}

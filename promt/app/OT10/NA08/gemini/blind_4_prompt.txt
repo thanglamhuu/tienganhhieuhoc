@@ -1,0 +1,78 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- D3A: Đề 3 – Câu 1–9. Từ gần nghĩa và hoàn thành câu (Đề luyện tập theo cấu trúc Nghệ An 2026–2027)
+D3A.1. Câu 1. Chọn từ / cụm từ GẦN NGHĨA nhất với phần gạch chân:
+Our teacher always encourages us to <u>take part in</u> school activities.  A. watch  B. organise  C. join  D. cancel
+D3A.2. Câu 2. Could you _______ the lights when you leave the room? We need to save electricity.  A. turn off  B. turn up  C. look after  D. give up
+D3A.3. Câu 3. My parents let me _______ out with my friends at weekends.  A. to go  B. going  C. go  D. went
+D3A.4. Câu 4. Volunteers _______ a great contribution to cleaning up the beach last Sunday.  A. did  B. made  C. took  D. got
+D3A.5. Câu 5. My brother _______ in Ha Noi since he graduated from university.  A. lives  B. lived  C. is living  D. has lived
+D3A.6. Câu 6. Many farmers in the area have to _______ their crops from heavy floods by building small walls.  A. protect  B. produce  C. prevent  D. pollute
+D3A.7. Câu 7. _______ it rains tomorrow, we will put off the picnic.  A. Unless  B. If  C. Although  D. So
+D3A.8. Câu 8. Nguyen Du, _______ wrote The Tale of Kieu, is a great Vietnamese poet.  A. that  B. which  C. who  D. whose
+D3A.9. Câu 9. The _______ of the new bridge has made travelling much easier for local people.  A. construct  B. construction  C. constructive  D. constructively
+--- D3B: Đề 3 – Câu 10–15. Đọc hiểu: Teenagers and Volunteer Work
+Đoạn văn:
+**Teenagers and Volunteer Work**
+
+Volunteering means giving your time to help others without being paid. In many countries, more and more teenagers are taking part in volunteer activities. They teach younger children, collect rubbish in parks, visit elderly people in care homes or raise money for families in need. Some schools even organise volunteer clubs so that students can work together on community projects.
+
+Volunteering brings many benefits to young people. First, it helps them develop useful skills such as teamwork, communication and problem-solving. These skills are not always taught in the classroom, but **they** are very important for their future jobs. Second, volunteers often feel happier and more confident because they can see the positive results of their work. When a teenager helps an old woman carry her shopping or teaches a child to read, he or she feels proud and useful. In addition, volunteering gives students a chance to meet people from different backgrounds and make new friends.
+
+However, volunteering also has some challenges. Some students find it hard to **balance** volunteer work with their studies, especially before important exams. Others may feel tired if they take on too many activities at once. Therefore, teenagers should choose activities that match their interests and plan their time carefully. A few hours a week is enough to make a real difference. In short, volunteering is a valuable experience that helps both the community and the volunteers themselves.
+Câu hỏi:
+D3B.1. Câu 10. What is the passage mainly about?  A. How schools teach problem-solving skills  B. Why teenagers should get paid jobs  C. Ways to raise money for poor families  D. The benefits and challenges of volunteering for teenagers
+D3B.2. Câu 11. According to paragraph 1, teenagers can volunteer by _______.  A. visiting elderly people in care homes  B. selling things in parks  C. teaching at universities  D. building new schools
+D3B.3. Câu 12. The word <u>they</u> in paragraph 2 refers to _______.  A. young people  B. classrooms  C. skills  D. jobs
+D3B.4. Câu 13. Why do volunteers often feel happier and more confident?  A. They can see the positive results of their work.  B. They receive a lot of money.  C. They do not have to study.  D. They become famous in their town.
+D3B.5. Câu 14. The word <u>balance</u> in paragraph 3 is closest in meaning to _______.  A. give up completely  B. compare quickly  C. pay for  D. manage both well
+D3B.6. Câu 15. Which of the following is best supported by the passage?  A. Volunteering is only useful for students who want good jobs.  B. Teenagers should spend all their free time volunteering.  C. Volunteering can be good for both the volunteers and the community.  D. Students should stop all volunteer work before exams.
+--- D3C: Đề 3 – Câu 16–18. Sắp xếp hội thoại
+D3C.1. Câu 16.
+a. Waiter: Certainly. And what would you like to drink?
+b. Waiter: Good evening. Are you ready to order?
+c. Customer: Just a glass of water, please.
+d. Customer: Yes. I'd like the grilled fish with rice, please.  A. b – a – d – c  B. b – d – c – a  C. b – d – a – c  D. d – b – a – c
+D3C.2. Câu 17.
+a. Hoa: I'd love to, but I have to finish my science project first.
+b. Minh: OK. Let's meet at the sports centre at half past three, then.
+c. Minh: Hoa, would you like to play badminton with me this afternoon?
+d. Minh: When will you finish it?
+e. Hoa: Probably at about three o'clock.  A. c – d – a – e – b  B. c – a – d – e – b  C. a – c – d – e – b  D. c – a – e – d – b
+D3C.3. Câu 18.
+a. Mai: Thanks a lot. I bought it at the night market.
+b. Lan: What a beautiful scarf you're wearing, Mai!
+c. Lan: Really? I should go there this weekend.  A. a – b – c  B. c – a – b  C. b – c – a  D. b – a – c
+--- D3D: Đề 3 – Câu 19–25. Trọng âm, tìm lỗi sai, phát âm
+D3D.1. Câu 19. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. prefer  B. happen  C. visit  D. answer
+D3D.2. Câu 20. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. holiday  B. energy  C. computer  D. family
+D3D.3. Câu 21. Tìm phần SAI cần sửa:
+We <u>have lived</u> (A) in this town <u>since</u> (B) ten years, and we <u>really</u> (C) <u>love</u> (D) it.  A. have lived  B. since  C. really  D. love
+D3D.4. Câu 22. Tìm phần SAI cần sửa:
+Lan <u>enjoys</u> (A) <u>reading</u> (B) books, and she has read <u>much</u> (C) novels <u>this year</u> (D).  A. enjoys  B. reading  C. much  D. this year
+D3D.5. Câu 23. Tìm phần SAI cần sửa:
+There <u>are</u> (A) <u>a lot of</u> (B) <u>interesting</u> (C) places <u>visiting</u> (D) in Nghe An.  A. are  B. a lot of  C. interesting  D. visiting
+D3D.6. Câu 24. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. c<u>a</u>ke  B. t<u>a</u>ble  C. m<u>a</u>ke  D. h<u>a</u>t
+D3D.7. Câu 25. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. want<u>ed</u>  B. play<u>ed</u>  C. need<u>ed</u>  D. decid<u>ed</u>
+--- D3E: Đề 3 – Câu 26–32. Kết hợp câu, sắp xếp đoạn văn, câu gần nghĩa, cụm từ trái nghĩa
+D3E.1. Câu 26. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+She is very young. She can't travel alone.  A. She is young enough to travel alone.  B. She is too young to travel alone.  C. She is so young that she can travel alone.  D. She is such young that she can't travel alone.
+D3E.2. Câu 27. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+He studied hard. He wanted to pass the final exam.  A. Although he wanted to pass the final exam, he studied hard.  B. He studied hard, but he wanted to pass the final exam.  C. He studied hard because of he wanted to pass the final exam.  D. He studied hard so that he could pass the final exam.
+D3E.3. Câu 28. Chọn thứ tự đúng để tạo thành đoạn văn hợp lí:
+a. Finally, a good book can help readers relax after a stressful day.
+b. Reading books has many advantages for students.
+c. Second, reading regularly improves their vocabulary and writing skills.
+d. Therefore, students should spend at least half an hour reading every day.
+e. First, it helps them widen their knowledge about the world.  A. b – c – e – a – d  B. e – b – c – a – d  C. b – e – a – c – d  D. b – e – c – a – d
+D3E.4. Câu 29. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+People say that this village was founded in the 15th century.  A. This village is said to be founded in the 15th century.  B. It is said that this village is founded in the 15th century.  C. This village is said to have been founded in the 15th century.  D. It was said that this village had founded in the 15th century.
+D3E.5. Câu 30. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+"I am going to visit my grandparents tomorrow," Nam said.  A. Nam said that he is going to visit his grandparents tomorrow.  B. Nam said that he was going to visit his grandparents the following day.  C. Nam said that I was going to visit my grandparents the next day.  D. Nam said that he is going to visit his grandparents the following day.
+D3E.6. Câu 31. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+He doesn't do exercise, so he isn't healthy.  A. If he did exercise, he would be healthy.  B. If he does exercise, he will be healthy.  C. If he had done exercise, he would have been healthy.  D. If he did exercise, he wouldn't be healthy.
+D3E.7. Câu 32. Chọn từ / cụm từ TRÁI NGHĨA với phần gạch chân:
+After weeks of hard work, the students were <u>over the moon</u> when they heard the exam results.  A. extremely happy  B. very sad  C. very surprised  D. quite proud

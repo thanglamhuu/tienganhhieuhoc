@@ -1,0 +1,39 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t10_1",
+   "sentence": "(Câu 6) I often [gap] up late at night. (stay)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stay"
+     ],
+     "explanation": "📌 Thanh Hóa 2026–2027, câu 6 (tự luận) “often” chỉ thói quen → hiện tại đơn; chủ ngữ “I” nên giữ nguyên động từ: stay."
+    }
+   ],
+   "hint": "Trạng từ tần suất chỉ thói quen ở hiện tại.",
+   "translation": "Dịch: Tôi thường thức khuya."
+  },
+  {
+   "id": "t10_2",
+   "sentence": "(Câu 7) Last night, when I came, they [gap] TV. (watch)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "were watching"
+     ],
+     "explanation": "📌 Thanh Hóa 2026–2027, câu 7 (tự luận) Hành động đang diễn ra tại thời điểm quá khứ khi có hành động khác xen vào (when I came) → quá khứ tiếp diễn; chủ ngữ “they” → were watching."
+    }
+   ],
+   "hint": "Hành động đang diễn ra trong quá khứ thì có việc khác xảy ra.",
+   "translation": "Dịch: Tối qua, khi tôi đến, họ đang xem TV."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t19_1",
+   "number": 1,
+   "firstSentence": "(Câu 36) We are excited about another lecture by Mrs Hoa in the near future.",
+   "keyword": "",
+   "secondSentenceTemplate": "We look ______",
+   "answer": "We look forward to another lecture by Mrs Hoa in the near future.",
+   "acceptedAnswers": [
+    "We look forward to another lecture by Mrs Hoa in the near future.",
+    "forward to another lecture by Mrs Hoa in the near future."
+   ],
+   "explanation": "📌 Quảng Ngãi 2026–2027, câu 36 (tự luận)\nBe excited about (háo hức về) ≈ look forward to + N/V-ing (mong chờ). To ở đây là giới từ nên theo sau là danh từ another lecture.",
+   "hint": "Dùng cụm động từ mang nghĩa “mong chờ”.",
+   "translation": "Dịch: Chúng tôi mong chờ một bài giảng khác của cô Hoa trong thời gian tới."
+  }
+ ]
+}

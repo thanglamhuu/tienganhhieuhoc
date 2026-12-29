@@ -1,0 +1,26 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t14_1",
+   "number": 1,
+   "firstSentence": "(Câu 2) Despite her contribution to the project, she received no recognition from her boss.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although she ______",
+   "answer": "Although she contributed to the project, she received no recognition from her boss.",
+   "acceptedAnswers": [
+    "Although she contributed to the project, she received no recognition from her boss.",
+    "contributed to the project, she received no recognition from her boss.",
+    "Although she made a contribution to the project, she received no recognition from her boss.",
+    "made a contribution to the project, she received no recognition from her boss.",
+    "Although she had contributed to the project, she received no recognition from her boss.",
+    "had contributed to the project, she received no recognition from her boss."
+   ],
+   "explanation": "📌 Đà Nẵng 2026–2027, Part 4-I câu 2 (tự luận)\nDespite + cụm danh từ → Although + mệnh đề: “her contribution” → “she contributed”.",
+   "hint": "Chuyển cụm danh từ sau “Despite” thành mệnh đề có chủ ngữ và động từ.",
+   "translation": "Dịch: Mặc dù cô ấy đã đóng góp cho dự án, cô ấy không nhận được sự ghi nhận nào từ sếp."
+  }
+ ]
+}

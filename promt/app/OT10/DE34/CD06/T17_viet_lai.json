@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t17_1",
+   "number": 1,
+   "firstSentence": "(Câu 1) \"Do you like playing the guitar, son?\" asked Mrs. Kim. (→ … playing the guitar.)",
+   "keyword": "",
+   "secondSentenceTemplate": "Mrs. Kim asked her son ______",
+   "answer": "Mrs. Kim asked her son if he liked playing the guitar.",
+   "acceptedAnswers": [
+    "Mrs. Kim asked her son if he liked playing the guitar.",
+    "if he liked playing the guitar.",
+    "Mrs. Kim asked her son whether he liked playing the guitar.",
+    "whether he liked playing the guitar."
+   ],
+   "explanation": "📌 Đà Nẵng 2026–2027, Part 4-I câu 1 (tự luận)\nCâu hỏi Yes/No → if/whether + S + V lùi thì: “Do you like” → “he liked”.",
+   "hint": "Câu hỏi Yes/No khi tường thuật cần liên từ, trật tự câu kể và lùi thì.",
+   "translation": "Dịch: Bà Kim hỏi con trai có thích chơi guitar không."
+  }
+ ]
+}

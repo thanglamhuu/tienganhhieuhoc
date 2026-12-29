@@ -1,0 +1,43 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT4: BT 4. Đọc hiểu – Vì sao loài ong quan trọng
+Đoạn văn:
+**Why Bees Matter**
+
+When people think of bees, they often imagine painful stings or sweet honey. However, these small insects play a much bigger role in our lives than most of us realise. As bees fly from flower to flower to collect nectar, tiny grains of pollen stick to their hairy bodies. When they land on the next flower, some of this pollen falls off. This process, called pollination, allows plants to produce fruit and seeds.
+
+Scientists estimate that about one third of the food we eat depends on pollination by bees and other insects. Apples, strawberries, coffee, almonds and many vegetables would become rare and expensive without **them**. Bees also help wild plants to grow, and these plants in turn provide food and **shelter** for birds and other animals. In other words, bees are an important link in the chain of nature.
+
+Unfortunately, bee populations in many parts of the world are falling. The strong chemicals that farmers use to kill pests can also harm bees. In addition, as forests and fields are replaced by roads and buildings, bees lose the wild flowers they need for food. Climate change is making the problem worse because flowers sometimes bloom before the bees are active.
+
+The good news is that ordinary people can help. Planting flowers on a balcony, avoiding chemical sprays in the garden and buying honey from local beekeepers are all simple actions. If enough people take these small steps, we can protect the tiny workers that keep our planet green.
+Câu hỏi:
+BT4.1. What is the main idea of the passage?  A. Bees are dangerous insects that people should keep away from.  B. Bees are important to nature and people, but they are in danger.  C. Honey is one of the healthiest foods in the world.  D. Farmers should grow more fruit and fewer vegetables.
+BT4.2. According to paragraph 1, pollination happens when ___.  A. bees make honey inside their hives  B. bees sting people who come too close  C. flowers grow taller in sunny weather  D. pollen carried by bees falls onto another flower
+BT4.3. The word **them** in paragraph 2 refers to ___.  A. apples and strawberries  B. many vegetables  C. bees and other insects  D. birds and other animals
+BT4.4. Which of the following is NOT mentioned in paragraph 3 as a reason why bee populations are falling?  A. diseases spread by other insects  B. strong chemicals used on farms  C. the loss of wild flowers  D. changes in the climate
+BT4.5. The word **shelter** in paragraph 2 mostly means ___.  A. a kind of sweet food  B. a long journey  C. a type of medicine  D. a safe place to live or stay
+BT4.6. What is the writer's purpose in paragraph 4?  A. to explain how honey is made  B. to suggest simple ways people can help bees  C. to describe the daily life of a beekeeper  D. to describe the different kinds of bees in the world
+--- BT5: BT 5. Đọc hiểu – Cuộc sống trên YouTube
+Đoạn văn:
+**Life on YouTube**
+
+Jessii, a popular YouTuber, has some advice for teenagers who dream of becoming famous on YouTube. She believes that popularity comes from being genuine rather than trying to impress others. Jessii encourages beginners to be themselves and **create** content they truly enjoy. When she first started making videos, she felt self-conscious and tried too hard to act in ways that people would like. Over time, however, she became more confident and started showing her real personality, which helped her connect better with viewers.
+
+Jessii also believes that creators should build their channels around topics **they** are truly passionate about rather than simply following trends. In her opinion, viewers can easily recognize when someone is forcing content just to become popular. She says that people are more likely to succeed when they focus on creating videos that inspire others and reflect their genuine interests.
+
+Before starting a YouTube channel, creators should also think carefully about **privacy** and safety. They do not need to reveal their real names or share where they live. For example, DanTDM, a famous 26-year-old English YouTuber, began his career by playing Minecraft and telling stories about the game's characters without showing his face. Some creators even turn off comments to avoid negative messages from online "haters".
+
+Today, many YouTube stars have gone far beyond the platform itself. Some have written books, appeared on television, and travelled around the world performing live shows. In 2017, DanTDM toured America, Australia, and the UK, and tickets sold out within minutes with almost no advertising except YouTube. His videos have been viewed nearly 11 billion times, far more than the audiences of major TV programs such as Idols or even the 2008 Beijing Olympics.
+
+*(Adapted from https://learnenglish.britishcouncil.org)*
+Câu hỏi:
+BT5.1. What is the main idea of the passage?  A. The differences between YouTube and television programs  B. The difficulties for YouTubers to gain success  C. Tips for becoming a successful YouTuber  D. Methods to achieve dreams through social media
+BT5.2. The word **create** in paragraph 1 is CLOSEST in meaning to ___.  A. copy  B. produce  C. repeat  D. manage
+BT5.3. The word **they** in paragraph 2 refers to ___.  A. creators  B. viewers  C. topics  D. channels
+BT5.4. The word **privacy** in paragraph 3 is OPPOSITE in meaning to ___.  A. popularity  B. publicity  C. personality  D. protection
+BT5.5. Which of the following statements is TRUE according to the passage?  A. DanTDM became famous after appearing on television programs in countries like America and the UK.  B. Jessii thinks that producing inspirational content for viewers helps creators obtain success more easily.  C. Jessii encourages beginners to follow popular trends closely instead of inventing fascinating videos.  D. Most successful YouTubers depend heavily on traditional advertising campaigns that support them most.
+BT5.6. Which of the following can be best inferred from the passage?  A. Teenagers mainly watch YouTube because television programs are disappearing quickly.  B. Some YouTube creators today can become as influential as famous footballers.  C. Many viewers don't know the true identity of some successful YouTube creators.  D. Most online viewers prefer creators who imitate current social media trends.

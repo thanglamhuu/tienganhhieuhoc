@@ -1,0 +1,26 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t25_1",
+   "number": 1,
+   "firstSentence": "(Câu 39) “Why don’t we visit the Royal Citadel first?” Quang said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Quang suggested ______",
+   "answer": "Quang suggested visiting the Royal Citadel first.",
+   "acceptedAnswers": [
+    "Quang suggested visiting the Royal Citadel first.",
+    "visiting the Royal Citadel first.",
+    "Quang suggested that we should visit the Royal Citadel first.",
+    "that we should visit the Royal Citadel first.",
+    "Quang suggested that we visit the Royal Citadel first.",
+    "that we visit the Royal Citadel first."
+   ],
+   "explanation": "📌 Khánh Hòa 2026–2027 (mã đề 01), câu 39 (tự luận) — ⚠️ Đáp án bộ đề viết “Quang suggested visiting / that we (should) the Royal Citadel first” – thiếu động từ visit ở cách thứ hai (lỗi đánh máy); đã bổ sung trong alt.\nWhy don’t we + V? là lời đề nghị, chuyển thành suggest + V-ing hoặc suggest that + S + (should) + V.",
+   "hint": "Lời rủ “Why don’t we…?” đổi sang động từ đề nghị.",
+   "translation": "Dịch: Quang đề nghị đi thăm Hoàng thành trước."
+  }
+ ]
+}

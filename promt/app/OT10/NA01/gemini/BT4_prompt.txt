@@ -1,0 +1,89 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "NA - Sắp xếp hội thoại, đoạn văn và thư", bài tập "BT 4. Sắp xếp câu thành lá thư / email". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Đây là bài SẮP XẾP: mỗi câu hỏi gồm các câu có nhãn a, b, c…; phương án là các thứ tự. "check": tự sắp xếp lại KHÔNG nhìn đáp án, nếu có thứ tự khác cũng hợp lí hoặc có câu tiếng Anh sai thì ghi vào. "hint": chỉ ra câu mở đầu nên có đặc điểm gì hoặc từ nối / cặp hỏi–đáp cần để ý, KHÔNG nêu thứ tự. "explain": giải thích ngắn vì sao câu mở đầu, các cặp liên kết và câu kết như vậy, và vì sao 1–2 phương án sai bị loại. "vi": bản dịch tiếng Việt của cả đoạn theo thứ tự đúng, mỗi câu một dòng (dùng \n).
+
+1. Dear Nam,
+a. Please write back soon and tell me about your summer plans.
+b. Thank you for your letter. I'm glad to hear you passed your exams.
+c. I'm writing to tell you about my new school.
+d. It is much bigger than my old one and has a modern library.
+e. My classmates are friendly, and they help me a lot.
+Best wishes,
+Lan  A. c – d – e – a – b  B. a – b – c – d – e  C. a – e – d – c – b  D. b – c – d – e – a  → đáp án: D
+2. Dear Mr Brown,
+a. I look forward to hearing from you.
+b. I am available at weekends and during the summer holiday.
+c. I am writing to apply for the part-time job as a tour guide that I saw in yesterday's newspaper.
+d. I am 18 years old and I can speak English fluently.
+e. Last summer, I worked as a volunteer guide at the city museum, so I have some experience.
+Yours sincerely,
+Tran Minh Duc  A. c – d – e – b – a  B. a – c – d – e – b  C. d – e – b – a – c  D. a – b – e – d – c  → đáp án: A
+3. Hi Tom,
+a. I'm having a birthday party next Saturday, and I'd like to invite you.
+b. How are you? I hope you're well.
+c. There will be lots of food, music and games.
+d. The party will start at 6 p.m. at my house.
+e. Can you come? Let me know by Thursday.
+Love,
+Mai  A. a – d – c – e – b  B. e – b – a – d – c  C. e – c – d – a – b  D. b – a – d – c – e  → đáp án: D
+4. Dear Sir or Madam,
+a. I hope you will deal with this matter quickly.
+b. I tried them with two different phones, but the problem was the same.
+c. I am writing to complain about the headphones I bought from your online shop last week.
+d. When they arrived, I found that the left side did not work.
+e. Therefore, I would like you to replace them or give me a refund.
+Yours faithfully,
+Le Thu Ha  A. a – e – b – d – c  B. c – d – b – e – a  C. a – c – d – b – e  D. d – b – e – a – c  → đáp án: B
+5. Hi Jack,
+a. After that, families sit together, eat mooncakes and watch the full moon.
+b. I'll send you some photos of my lantern next week.
+c. You asked me how Vietnamese people celebrate the Mid-Autumn Festival.
+d. On that night, children carry colourful lanterns and walk around the neighbourhood.
+e. Thanks for your email. It was great to hear from you.
+Bye for now,
+Phuong  A. b – e – c – d – a  B. e – c – d – a – b  C. b – a – d – c – e  D. c – d – a – b – e  → đáp án: B
+6. Dear Linh,
+a. My grandmother was ill, so my family had to visit her in the countryside.
+b. I've bought you a small present to say sorry.
+c. I'm sorry I couldn't come to your party last Sunday.
+d. I'll give it to you when we meet at school on Monday.
+e. She is much better now, so don't worry.
+Your friend,
+Hoa  A. c – a – e – b – d  B. a – e – b – d – c  C. d – b – e – a – c  D. d – c – a – e – b  → đáp án: A
+7. Dear Ms Smith,
+a. First, could you tell me when the course starts and how long it lasts?
+b. Second, I would like to know how many students there are in each class.
+c. Finally, please let me know the course fee.
+d. Thank you for your help, and I look forward to your reply.
+e. I am writing to ask for some information about the summer English course at your centre.
+Yours sincerely,
+Nguyen Van Tam  A. a – b – c – d – e  B. d – e – a – b – c  C. d – c – b – a – e  D. e – a – b – c – d  → đáp án: D
+8. Hi Daniel,
+a. Have you ever been to Hue? Write and tell me.
+b. Unfortunately, it rained on the last day, so we couldn't take a boat trip on the Perfume River.
+c. We stayed there for three days and visited many old palaces and tombs.
+d. The most interesting place was the Imperial City.
+e. I've just come back from a trip to Hue with my family.
+Cheers,
+Khoa  A. a – e – c – d – b  B. c – d – b – a – e  C. a – b – d – c – e  D. e – c – d – b – a  → đáp án: D
+9. Dear Grandma,
+a. Thank you so much for the lovely sweater you sent me for my birthday.
+b. I miss you a lot and hope to visit you in the summer.
+c. I wore it to school yesterday, and all my friends said it looked great.
+d. It's my favourite colour, and it fits me perfectly.
+e. Please take care of yourself.
+Lots of love,
+An  A. e – b – c – d – a  B. a – d – c – b – e  C. d – c – b – e – a  D. e – a – d – c – b  → đáp án: B
+10. Dear Editor,
+a. I am writing about the traffic problem near Le Loi Secondary School.
+b. I suggest that the police check this area more often during rush hours.
+c. Every morning, many cars and motorbikes park on the pavement in front of the school gate.
+d. I hope the local authorities will take action soon.
+e. As a result, students have to walk on the road, which is very dangerous.
+Yours faithfully,
+Pham Thi Mai  A. d – a – c – e – b  B. d – b – e – c – a  C. a – c – e – b – d  D. c – e – b – d – a  → đáp án: C

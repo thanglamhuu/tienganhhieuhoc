@@ -1,0 +1,43 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t29_1",
+   "number": 1,
+   "firstSentence": "(Câu 6) I don't know how to create a website.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish that ______",
+   "answer": "I wish that I knew how to create a website.",
+   "acceptedAnswers": [
+    "I wish that I knew how to create a website.",
+    "I knew how to create a website.",
+    "I wish that I could create a website.",
+    "I could create a website."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 6 (tự luận)\nƯớc trái hiện tại: wish + S + V quá khứ, don’t know → knew.",
+   "hint": "Đổi phủ định thành khẳng định và lùi thì.",
+   "translation": "Dịch: Tôi ước mình biết cách tạo một trang web."
+  },
+  {
+   "id": "t29_2",
+   "number": 2,
+   "firstSentence": "(Câu 7) Leave home early or you will be late for school.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you don’t leave home early, you will be late for school.",
+   "acceptedAnswers": [
+    "If you don’t leave home early, you will be late for school.",
+    "you don’t leave home early, you will be late for school.",
+    "If you don't leave home early, you will be late for school.",
+    "you don't leave home early, you will be late for school.",
+    "If you do not leave home early, you will be late for school.",
+    "you do not leave home early, you will be late for school."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 7 (tự luận)\nCâu mệnh lệnh + or (nếu không thì) chuyển thành điều kiện loại 1 phủ định: If you don’t + V, you will …",
+   "hint": "Or ở đây mang nghĩa “nếu không thì”.",
+   "translation": "Dịch: Nếu bạn không rời nhà sớm, bạn sẽ bị muộn học."
+  }
+ ]
+}

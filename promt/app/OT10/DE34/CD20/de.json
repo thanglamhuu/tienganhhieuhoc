@@ -1,0 +1,129 @@
+{
+ "lesson": "CD20",
+ "description": "Câu trong đề thi vào 10 các tỉnh 2026–2027",
+ "exercises": [
+  {
+   "id": "T01",
+   "kind": "mcq",
+   "title": "Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027",
+   "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027. Chọn đáp án đúng.",
+   "items": [
+    [
+     "(Câu 5) I haven’t met any of my relatives since I _______ to Ho Chi Minh City two years ago.",
+     [
+      "don’t move",
+      "didn’t move",
+      "moved",
+      "haven’t moved"
+     ],
+     "C"
+    ],
+    [
+     "(Câu 38) The last time they traveled with each other was two years ago.",
+     [
+      "They traveled with each other for two years.",
+      "They didn’t travel with each other for two years.",
+      "They haven’t traveled with each other for two years.",
+      "They haven’t traveled with each other since two years."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "T02",
+   "kind": "mcq",
+   "title": "Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027",
+   "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027. Chọn đáp án đúng.",
+   "items": [
+    [
+     "(Câu 3) Laura started working on this project seven years ago.",
+     [
+      "Laura has worked on this project for seven years.",
+      "Laura last worked on this project seven years ago.",
+      "Laura had worked on this project since seven years.",
+      "Laura has worked on this project for seven years ago."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "T03",
+   "kind": "rewrite",
+   "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027",
+   "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "(Câu 34) I last watched a cartoon a long time ago. (→ I … for a long time.)",
+     "I",
+     [
+      "I haven’t watched a cartoon for a long time."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "T04",
+   "kind": "rewrite",
+   "title": "Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027",
+   "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "(Câu 37) I started using this social media app three months ago.",
+     "I have",
+     [
+      "I have used this social media app for three months."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "T05",
+   "kind": "mcq",
+   "title": "Câu trong đề thi vào 10 tỉnh An Giang 2026–2027",
+   "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027. Chọn đáp án đúng.",
+   "items": [
+    [
+     "(Câu 31) The last time I played a computer game was two months ago.",
+     [
+      "I played a computer game during two months.",
+      "I haven’t played a computer game since two months.",
+      "I haven’t played a computer game for two months.",
+      "I have played a computer game for two months."
+     ],
+     "C"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "item_notes": {
+  "T01": {
+   "1": "📌 Lai Châu 2026–2027, câu 5",
+   "2": "📌 Lai Châu 2026–2027, câu 38"
+  },
+  "T02": {
+   "1": "📌 Hưng Yên 2026–2027, câu 3"
+  },
+  "T03": {
+   "1": "📌 Ninh Bình 2026–2027, câu 34 (tự luận)"
+  },
+  "T04": {
+   "1": "📌 Khánh Hòa 2026–2027 (mã đề 01), câu 37 (tự luận)"
+  },
+  "T05": {
+   "1": "📌 An Giang 2026–2027 (mã đề 246), câu 31"
+  }
+ },
+ "hint_fix": {},
+ "alt_ok": {
+  "T03": {
+   "*": "all"
+  },
+  "T04": {
+   "*": "all"
+  }
+ },
+ "lesson_id": "BH261229212834"
+}

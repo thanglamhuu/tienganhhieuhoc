@@ -1,0 +1,23 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t30_1",
+   "number": 1,
+   "firstSentence": "(Câu 38) It doesn’t matter to Lucie to help her friends with exercises after class.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lucie doesn’t mind ______",
+   "answer": "Lucie doesn’t mind helping her friends with exercises after class.",
+   "acceptedAnswers": [
+    "Lucie doesn’t mind helping her friends with exercises after class.",
+    "helping her friends with exercises after class.",
+    "Lucie doesn't mind helping her friends with exercises after class."
+   ],
+   "explanation": "📌 TP. Hồ Chí Minh 2026–2027, câu 38 (tự luận)\nMind + V-ing: phiền, ngại làm gì; to help → helping.",
+   "hint": "Nhớ dạng động từ đi sau mind.",
+   "translation": "Dịch: Lucie không ngại giúp các bạn làm bài tập sau giờ học."
+  }
+ ]
+}

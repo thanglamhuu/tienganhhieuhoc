@@ -1,0 +1,61 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "NA - Sắp xếp hội thoại, đoạn văn và thư", bài tập "BT 1. Sắp xếp hội thoại ngắn (3–4 lượt lời)". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Đây là bài SẮP XẾP: mỗi câu hỏi gồm các câu có nhãn a, b, c…; phương án là các thứ tự. "check": tự sắp xếp lại KHÔNG nhìn đáp án, nếu có thứ tự khác cũng hợp lí hoặc có câu tiếng Anh sai thì ghi vào. "hint": chỉ ra câu mở đầu nên có đặc điểm gì hoặc từ nối / cặp hỏi–đáp cần để ý, KHÔNG nêu thứ tự. "explain": giải thích ngắn vì sao câu mở đầu, các cặp liên kết và câu kết như vậy, và vì sao 1–2 phương án sai bị loại. "vi": bản dịch tiếng Việt của cả đoạn theo thứ tự đúng, mỗi câu một dòng (dùng \n).
+
+1. a. Tom: There's a music festival in the park. Would you like to go with me?
+b. Mai: Yes, I am. Why?
+c. Tom: Hi Mai, are you free this Saturday?  A. b – a – c  B. a – b – c  C. a – c – b  D. c – b – a  → đáp án: D
+2. a. Lan: Excuse me, how can I get to the city library?
+b. Man: Go straight ahead and turn left at the second corner.
+c. Lan: Thank you very much.  A. c – b – a  B. b – c – a  C. a – b – c  D. c – a – b  → đáp án: C
+3. a. Hoa: Congratulations! Was it difficult?
+b. Nam: I've just passed my driving test!
+c. Nam: Not really. I practised a lot.  A. a – c – b  B. c – b – a  C. c – a – b  D. b – a – c  → đáp án: D
+4. a. Teacher: All right. Please sit down and open your book.
+b. Teacher: Why are you late for class, Minh?
+c. Minh: I'm sorry. My bike had a flat tyre.  A. b – c – a  B. a – c – b  C. c – a – b  D. a – b – c  → đáp án: A
+5. a. Customer: OK, I'll take it.
+b. Shop assistant: It's 150,000 dong.
+c. Customer: How much is this T-shirt?  A. c – b – a  B. a – c – b  C. a – b – c  D. b – a – c  → đáp án: A
+6. a. Ann: I often read books. What about you?
+b. Linh: What do you usually do in your free time?
+c. Linh: I like playing badminton with my brother.
+d. Ann: That sounds fun. Can I join you some time?  A. d – b – a – c  B. d – c – a – b  C. b – a – c – d  D. a – c – d – b  → đáp án: C
+7. a. Hung: You're right. I will.
+b. Peter: You look tired, Hung. What's wrong?
+c. Hung: I stayed up late to finish my project.
+d. Peter: You should go to bed earlier tonight.  A. a – b – c – d  B. a – d – c – b  C. b – c – d – a  D. c – d – a – b  → đáp án: C
+8. a. Mai: Would you like some more cake?
+b. Jane: Yes, please. That would be nice.
+c. Jane: No, thanks. I'm full.
+d. Mai: How about a glass of orange juice, then?  A. b – a – c – d  B. c – d – b – a  C. b – d – c – a  D. a – c – d – b  → đáp án: D
+9. a. Ba: Thanks. I'll give it back tomorrow.
+b. Nga: Sure. Here you are.
+c. Ba: Could you lend me your dictionary?  A. c – b – a  B. b – a – c  C. a – b – c  D. a – c – b  → đáp án: A
+10. a. Receptionist: Good morning, Green Hotel. How can I help you?
+b. Mr Long: I'd like to book a single room for two nights.
+c. Receptionist: Certainly. When will you arrive?
+d. Mr Long: Next Friday.  A. d – c – b – a  B. d – a – b – c  C. b – c – d – a  D. a – b – c – d  → đáp án: D
+11. a. Nam: Really? When are you leaving?
+b. Kim: Next Monday, by coach.
+c. Kim: I'm going to Da Lat for my holiday.  A. b – c – a  B. b – a – c  C. a – b – c  D. c – a – b  → đáp án: D
+12. a. Mum: Finish it before you watch TV.
+b. Tuan: Not yet, Mum. I have one more exercise.
+c. Mum: Have you finished your homework, Tuan?
+d. Tuan: OK, I'll do it now.  A. b – a – d – c  B. d – c – b – a  C. c – b – a – d  D. d – a – b – c  → đáp án: C
+13. a. Huong: What do you think of the new school canteen?
+b. Lisa: I think the food is delicious and cheap.
+c. Huong: I agree. It's much better than the old one.  A. a – b – c  B. c – b – a  C. c – a – b  D. b – c – a  → đáp án: A
+14. a. Phong: Hello, may I speak to Mr Hai, please?
+b. Secretary: I'm afraid he's in a meeting. Can I take a message?
+c. Secretary: Certainly. I'll give him your message.
+d. Phong: Yes. Please tell him to call me back after lunch.  A. b – d – c – a  B. a – b – d – c  C. c – d – b – a  D. c – a – b – d  → đáp án: B
+15. a. Dung: What good news!
+b. Mary: I lost my wallet on the bus yesterday.
+c. Dung: Oh no! Did you report it to the bus company?
+d. Mary: Yes, and they found it this morning.  A. c – d – a – b  B. a – d – c – b  C. a – b – c – d  D. b – c – d – a  → đáp án: D

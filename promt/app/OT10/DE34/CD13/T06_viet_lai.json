@@ -1,0 +1,26 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t06_1",
+   "number": 1,
+   "firstSentence": "(Câu 46) Unless we go to bed early, we will feel tired tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we don’t go to bed early, we will feel tired tomorrow.",
+   "acceptedAnswers": [
+    "If we don’t go to bed early, we will feel tired tomorrow.",
+    "we don’t go to bed early, we will feel tired tomorrow.",
+    "If we don't go to bed early, we will feel tired tomorrow.",
+    "we don't go to bed early, we will feel tired tomorrow.",
+    "If we do not go to bed early, we will feel tired tomorrow.",
+    "we do not go to bed early, we will feel tired tomorrow."
+   ],
+   "explanation": "📌 Quảng Ninh 2026–2027, câu 46 (tự luận)\n\"Unless\" = \"If ... not\", nên mệnh đề điều kiện chuyển thành phủ định \"If we don't go to bed early\". Mệnh đề chính giữ nguyên \"we will feel tired tomorrow\".",
+   "hint": "Unless mang nghĩa \"nếu ... không\".",
+   "translation": "Dịch: Nếu chúng ta không đi ngủ sớm, ngày mai chúng ta sẽ thấy mệt."
+  }
+ ]
+}

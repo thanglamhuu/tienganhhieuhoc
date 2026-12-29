@@ -1,0 +1,89 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- D1E: Đề 1 – Câu 26–32. Kết hợp câu, sắp xếp đoạn văn, câu gần nghĩa, cụm từ trái nghĩa
+D1E.1. Câu 26. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+The storm was very terrible. We couldn't go out.  A. The storm was too terrible that we couldn't go out.  B. The storm was terrible enough for us to go out.  C. It was such terrible storm that we couldn't go out.  D. The storm was so terrible that we couldn't go out.
+D1E.2. Câu 27. Chọn câu KẾT HỢP đúng nhất hai câu sau:
+The test was very difficult. Many students got high scores.  A. Although the test was very difficult, many students got high scores.  B. The test was very difficult, so many students got high scores.  C. Because the test was very difficult, many students got high scores.  D. Despite the test was very difficult, many students got high scores.
+D1E.3. Câu 28. Chọn thứ tự đúng để tạo thành đoạn văn hợp lí:
+a. First, it provides a vast amount of information for learning and research.
+b. For these reasons, life without the internet is almost unimaginable today.
+c. Second, it offers various forms of entertainment such as movies and music.
+d. The internet has brought many benefits to our modern lives.
+e. Finally, it allows us to connect with friends and family around the world.  A. d – c – a – e – b  B. d – a – e – c – b  C. d – a – c – e – b  D. a – c – e – d – b
+D1E.4. Câu 29. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+People believe that the local government is planning to build a new bridge.  A. It was believed that the local government is planning to build a new bridge.  B. The local government is believed to have planned to build a new bridge.  C. It is believed that the local government was planning to build a new bridge.  D. The local government is believed to be planning to build a new bridge.
+D1E.5. Câu 30. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+"Do you like traditional music?" she asked me.  A. She asked me whether did I like traditional music.  B. She asked me if I like traditional music.  C. She asked me do I like traditional music.  D. She asked me if I liked traditional music.
+D1E.6. Câu 31. Chọn câu GẦN NGHĨA nhất với câu đã cho:
+I don't have enough money, so I can't buy that English book.  A. I wish I have enough money to buy that English book.  B. If I have enough money, I can buy that English book.  C. If I had enough money, I could buy that English book.  D. I wish I have had enough money to buy that English book.
+D1E.7. Câu 32. Chọn từ / cụm từ TRÁI NGHĨA với phần gạch chân:
+The manager decided to <u>turn a blind eye to</u> the employee's frequent lateness because he was the top salesperson.  A. show no interest in  B. ignore completely  C. make excuses for  D. pay attention to
+--- D1F: Đề 1 – Câu 33–35. Điền từ vào thông báo
+Đoạn văn:
+**ENGLISH SPEAKING COMPETITION**
+
+Are you good at English? (33) ___ don't you join our school's annual English Speaking Contest? The competition is open to all 9th graders. Each contestant will give a three-minute talk (34) ___ a topic related to the environment. The winner will receive a valuable prize and a (35) ___ of achievement. Register by October 15th!
+Câu hỏi:
+D1F.1. Câu 33. Chọn đáp án đúng cho chỗ trống (33)  A. Why  B. Where  C. What  D. When
+D1F.2. Câu 34. Chọn đáp án đúng cho chỗ trống (34)  A. in  B. at  C. about  D. to
+D1F.3. Câu 35. Chọn đáp án đúng cho chỗ trống (35)  A. ticket  B. card  C. paper  D. certificate
+--- D1G: Đề 1 – Câu 36–40. Điền từ vào đoạn văn
+Đoạn văn:
+Tourism plays an (36) ___ role in the economic development of our province. Millions of visitors come here every year to explore its natural beauty and historical sites. These attractions range from ancient temples to spectacular mountains. However, the rapid increase in tourists has also caused some negative impacts. For example, widespread littering at popular tourist spots is becoming a serious (37) ___.
+
+This heavily affects the habitats of local wildlife. To protect the environment, local authorities have launched a campaign to encourage eco-tourism. Tourists are strongly advised to bring reusable bags and (38) ___ throwing rubbish into the rivers or on the streets. Doing this will significantly help to reduce plastic waste in the local area. (39) ___, many hotels now offer convenient bicycle rentals so that guests can travel around without causing harmful air pollution. This also promotes a healthier lifestyle. If everyone takes small steps, we can successfully (40) ___ the natural beauty of our province for future generations.
+
+*(Adapted from Ministry of Agriculture and Environment of Viet Nam – "Green transition in tourism")*
+Câu hỏi:
+D1G.1. Câu 36. Chọn đáp án đúng cho chỗ trống (36)  A. importance  B. important  C. unimportant  D. importantly
+D1G.2. Câu 37. Chọn đáp án đúng cho chỗ trống (37)  A. success  B. benefit  C. concern  D. solution
+D1G.3. Câu 38. Chọn đáp án đúng cho chỗ trống (38)  A. consider  B. avoid  C. mind  D. suggest
+D1G.4. Câu 39. Chọn đáp án đúng cho chỗ trống (39)  A. Therefore  B. Furthermore  C. Although  D. However
+D1G.5. Câu 40. Chọn đáp án đúng cho chỗ trống (40)  A. provide  B. preserve  C. damage  D. discover
+--- D2A: Đề 2 – Câu 1–4. Phát âm và trọng âm (Đề tham khảo tuyển sinh 10 Nghệ An 2025–2026)
+D2A.1. Câu 1. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. watch<u>ed</u>  B. cook<u>ed</u>  C. danc<u>ed</u>  D. need<u>ed</u>
+D2A.2. Câu 2. Chọn từ có phần gạch chân PHÁT ÂM khác ba từ còn lại.  A. b<u>ea</u>r  B. h<u>ea</u>r  C. n<u>ea</u>r  D. cl<u>ea</u>r
+D2A.3. Câu 3. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. advice  B. service  C. event  D. machine
+D2A.4. Câu 4. Chọn từ có vị trí TRỌNG ÂM khác ba từ còn lại.  A. elephant  B. importance  C. technical  D. interesting
+--- D2B: Đề 2 – Câu 5–14. Hoàn thành câu, từ gần nghĩa và trái nghĩa
+D2B.1. Câu 5. The company's profits _______ significantly since the new CEO took over.  A. increased  B. increase  C. have increased  D. is increasing
+D2B.2. Câu 6. She had to leave early, _______?  A. didn't she  B. hadn't she  C. doesn't she  D. isn't she
+D2B.3. Câu 7. He is looking forward to _______ his family after the long trip.  A. see  B. seeing  C. seen  D. saw
+D2B.4. Câu 8. The athlete's _______ dedication to her sport has earned her global recognition.  A. remarkable  B. remarkably  C. remark  D. remarks
+D2B.5. Câu 9. The old building was _______ to ensure safety for its residents.  A. renovated  B. demolished  C. restricted  D. adjusted
+D2B.6. Câu 10. Scientists claim that they have _______ in finding a cure for cancer.  A. managed  B. succeeded  C. accomplished  D. achieved
+D2B.7. Câu 11. She continued to perform well _______ the pressure from the audience.  A. although  B. because of  C. in spite of  D. because
+D2B.8. Câu 12. Due to the severe storm, they decided to _______ the picnic until next weekend.  A. put out  B. put off  C. take down  D. take off
+D2B.9. Câu 13. Chọn từ / cụm từ GẦN NGHĨA nhất với phần gạch chân:
+The community organized an event to <u>support</u> local wildlife.  A. ignore  B. help  C. stop  D. avoid
+D2B.10. Câu 14. Chọn từ / cụm từ TRÁI NGHĨA với phần gạch chân:
+The building's interior design is very <u>modern</u> and innovative.  A. outdated  B. stylish  C. updated  D. creative
+--- D2C: Đề 2 – Câu 15–17. Sắp xếp hội thoại
+D2C.1. Câu 15.
+a. That's great! Staying active is so important.
+b. About three times a week.
+c. How often do you go to the gym?  A. a – b – c  B. b – a – c  C. a – c – b  D. c – b – a
+D2C.2. Câu 16.
+a. Have you chosen a destination for your summer vacation?
+b. That sounds fantastic! The beaches there are breathtaking, aren't they?
+c. Yes, we've decided to go to Bali this summer.
+d. Absolutely! I've seen photos, and the water is so clear and blue.  A. a – c – b – d  B. a – c – d – b  C. a – b – c – d  D. b – d – a – c
+D2C.3. Câu 17.
+a. Have you tried the new Italian restaurant downtown?
+b. Not yet, but I heard it's really popular.
+c. You should definitely try their pasta. It's delicious! I think you'll love it!
+d. Where did you hear about it?
+e. I saw a review in the local paper, and it got a fantastic rating.  A. a – b – d – e – c  B. a – b – e – d – c  C. a – c – b – d – e  D. b – a – d – e – c
+--- D2D: Đề 2 – Câu 18–20. Điền từ vào thông báo
+Đoạn văn:
+**ANNUAL SCHOOL SPORTS DAY ANNOUNCEMENT**
+
+All students (18) ___ by the school to participate in the Sports Day event scheduled for June 15. Each class should prepare a cheerleading routine. Each routine must not be longer than 3 minutes. Each class will (19) ___ two representatives for the relay race. (20) ___ you have any questions, please contact your sports teacher.
+Câu hỏi:
+D2D.1. Câu 18. Chọn đáp án đúng cho chỗ trống (18)  A. are expected  B. have expected  C. expected  D. expect
+D2D.2. Câu 19. Chọn đáp án đúng cho chỗ trống (19)  A. select  B. motivate  C. compete  D. participate
+D2D.3. Câu 20. Chọn đáp án đúng cho chỗ trống (20)  A. Ought  B. Should  C. Would  D. Could

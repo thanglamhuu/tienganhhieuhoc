@@ -1,0 +1,59 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "NA - Sắp xếp hội thoại, đoạn văn và thư", bài tập "BT 3. Sắp xếp câu thành đoạn văn". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+Đây là bài SẮP XẾP: mỗi câu hỏi gồm các câu có nhãn a, b, c…; phương án là các thứ tự. "check": tự sắp xếp lại KHÔNG nhìn đáp án, nếu có thứ tự khác cũng hợp lí hoặc có câu tiếng Anh sai thì ghi vào. "hint": chỉ ra câu mở đầu nên có đặc điểm gì hoặc từ nối / cặp hỏi–đáp cần để ý, KHÔNG nêu thứ tự. "explain": giải thích ngắn vì sao câu mở đầu, các cặp liên kết và câu kết như vậy, và vì sao 1–2 phương án sai bị loại. "vi": bản dịch tiếng Việt của cả đoạn theo thứ tự đúng, mỗi câu một dòng (dùng \n).
+
+1. a. Therefore, we should spend at least thirty minutes reading every day.
+b. First, it widens our knowledge about the world.
+c. Moreover, reading helps us relax after a long, tiring day.
+d. Second, it improves our vocabulary and writing skills.
+e. Reading books brings us many benefits.  A. b – d – c – a – e  B. a – c – d – b – e  C. a – e – b – d – c  D. e – b – d – c – a  → đáp án: D
+2. a. Plastic waste is becoming a serious problem in many cities.
+b. As a result, it pollutes the soil and harms sea animals.
+c. Every day, people throw away millions of plastic bags and bottles.
+d. To solve this problem, everyone should reduce the use of plastic products.
+e. This waste takes hundreds of years to break down.  A. d – a – c – e – b  B. c – e – b – d – a  C. d – b – e – c – a  D. a – c – e – b – d  → đáp án: D
+3. a. On the first day of the new year, children receive lucky money from adults.
+b. They also buy flowers and prepare special food such as banh chung.
+c. Tet is the most important festival in Viet Nam.
+d. Before Tet, people clean and decorate their houses.
+e. All in all, Tet is a time of joy and family reunion.  A. c – d – b – a – e  B. e – a – b – d – c  C. d – b – a – e – c  D. e – c – d – b – a  → đáp án: A
+4. a. I hope I can return there during my next summer holiday.
+b. I was born in a small village near the Lam River.
+c. On that river bank, children often fly kites in the afternoon.
+d. The village is surrounded by green rice fields and a long river bank.
+e. Although I now live in the city, I still miss my village very much.  A. a – e – c – d – b  B. d – c – e – a – b  C. b – d – c – e – a  D. a – b – d – c – e  → đáp án: C
+5. a. Although the work was tiring, it was the most meaningful summer of my life.
+b. The second one was to help the villagers repair their old school.
+c. The first task was to teach English to the children there.
+d. Last summer, my class joined a volunteer project in a mountain village.
+e. On the first day, we were given two tasks.  A. a – b – c – e – d  B. d – e – c – b – a  C. e – c – b – a – d  D. a – d – e – c – b  → đáp án: B
+6. a. On the one hand, students can study anywhere and at any time.
+b. They can also watch the lessons again if they don't understand them.
+c. In conclusion, online learning should be combined with classroom learning.
+d. Online learning has both advantages and disadvantages.
+e. On the other hand, they may feel lonely because they don't meet their friends.  A. c – d – a – b – e  B. a – b – e – c – d  C. d – a – b – e – c  D. c – e – b – a – d  → đáp án: C
+7. a. Planting a tree is easy if you follow these steps.
+b. Finally, check it every day until it grows strong.
+c. First, dig a hole about twice as wide as the roots.
+d. Next, put the young tree into the hole and fill it with soil.
+e. Then, water the tree carefully.  A. b – a – c – d – e  B. c – d – e – b – a  C. b – e – d – c – a  D. a – c – d – e – b  → đáp án: D
+8. a. It also makes them pay less attention to their studies.
+b. Parents, therefore, should help their children use smartphones wisely.
+c. Many teenagers today spend too much time on their smartphones.
+d. This habit can cause serious health problems, such as poor eyesight and lack of sleep.
+e. They use them to chat, play games and watch videos for hours.  A. c – e – d – a – b  B. e – d – a – b – c  C. b – a – d – e – c  D. b – c – e – d – a  → đáp án: A
+9. a. If every family does these things, we will save a large amount of water.
+b. One way is to turn off the tap while brushing your teeth.
+c. There are several simple ways to save water at home.
+d. In addition, you can reuse the water from washing vegetables to water plants.
+e. Another way is to take short showers instead of baths.  A. b – e – d – a – c  B. c – b – e – d – a  C. a – d – e – b – c  D. a – c – b – e – d  → đáp án: B
+10. a. She is tall and has long black hair.
+b. For example, she often helps weaker classmates with their homework.
+c. My best friend is Ngoc, and we have known each other since grade 6.
+d. Not only is she beautiful, but she is also very kind.
+e. That is why everyone in our class likes her.  A. e – c – a – d – b  B. a – d – b – e – c  C. c – a – d – b – e  D. e – b – d – a – c  → đáp án: C

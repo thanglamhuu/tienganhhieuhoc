@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t23_1",
+   "number": 1,
+   "firstSentence": "(Câu 29) Tìm và sửa lỗi sai: He suggested not use plastic bags because they were harmful to the environment.",
+   "keyword": "",
+   "secondSentenceTemplate": "He suggested ______",
+   "answer": "He suggested not using plastic bags because they were harmful to the environment.",
+   "acceptedAnswers": [
+    "He suggested not using plastic bags because they were harmful to the environment.",
+    "not using plastic bags because they were harmful to the environment."
+   ],
+   "explanation": "📌 Gia Lai 2026–2027, câu 29 (tự luận)\nSuggest + (not) V-ing nên sửa use → using.",
+   "hint": "Xem dạng động từ đi sau suggest.",
+   "translation": "Dịch: Anh ấy đề nghị không dùng túi ni-lông vì chúng có hại cho môi trường."
+  }
+ ]
+}

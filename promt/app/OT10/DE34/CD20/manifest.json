@@ -1,0 +1,32 @@
+{
+ "lesson": "CD20",
+ "description": "Câu trong đề thi vào 10 các tỉnh 2026–2027",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "T01_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027"
+  },
+  {
+   "file": "T02_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027"
+  },
+  {
+   "file": "T03_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027"
+  },
+  {
+   "file": "T04_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027"
+  },
+  {
+   "file": "T05_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu trong đề thi vào 10 tỉnh An Giang 2026–2027"
+  }
+ ]
+}

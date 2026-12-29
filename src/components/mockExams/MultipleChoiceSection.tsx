@@ -183,7 +183,7 @@ export default function MultipleChoiceSection({
               </button>
             </div>
           )}
-          <p className="font-semibold text-slate-800 pr-16">{idx + 1}. {q.question}</p>
+          <p className="font-semibold text-slate-800 pr-16 whitespace-pre-line">{idx + 1}. {q.question}</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {['A', 'B', 'C', 'D'].map(opt => {
               const optVal = q[`option${opt}` as keyof MultipleChoiceQuestion] as string;

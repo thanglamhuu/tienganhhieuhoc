@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Quảng Trị 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t15_1",
+   "number": 1,
+   "firstSentence": "(Câu 26) \"I will buy an English dictionary tomorrow.\" John said.",
+   "keyword": "",
+   "secondSentenceTemplate": "John said that ______",
+   "answer": "John said that he would buy an English dictionary the next day.",
+   "acceptedAnswers": [
+    "John said that he would buy an English dictionary the next day.",
+    "he would buy an English dictionary the next day.",
+    "John said that he would buy an English dictionary the following day.",
+    "he would buy an English dictionary the following day."
+   ],
+   "explanation": "📌 Quảng Trị 2026–2027, câu 26 (tự luận)\nI → he, will → would, tomorrow → the next day/the following day.",
+   "hint": "Đổi đại từ, lùi thì và đổi trạng từ thời gian.",
+   "translation": "Dịch: John nói rằng ngày hôm sau anh ấy sẽ mua một cuốn từ điển tiếng Anh."
+  }
+ ]
+}

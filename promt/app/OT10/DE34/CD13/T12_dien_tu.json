@@ -1,0 +1,39 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027",
+ "type": "word_bank_gap_fill",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Điền dạng đúng vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "t12_1",
+   "sentence": "(Câu 9) Mr. Mathew wishes he [gap] in Sapa now. (be)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "📌 Thanh Hóa 2026–2027, câu 9 (tự luận) Ước trái với hiện tại (now) → wish + quá khứ đơn; với “be” dùng “were” cho mọi ngôi (“was” cũng được chấp nhận trong văn nói)."
+    }
+   ],
+   "hint": "Câu ước cho hiện tại lùi về quá khứ.",
+   "translation": "Dịch: Ông Mathew ước giờ này ông đang ở Sa Pa."
+  },
+  {
+   "id": "t12_2",
+   "sentence": "(Câu 10) [gap] hard, you will pass the final exam. (you / study)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "If you study"
+     ],
+     "explanation": "📌 Thanh Hóa 2026–2027, câu 10 (tự luận) — ⚠️ Đề gốc in “You (study) ___ hard, you will pass the final exam.” — thiếu “If”, đáp án bộ đề ghi “If you study”. Đã sửa q thành “___ hard, … (you / study)” để khớp đáp án; người tổng hợp cân nhắc. Mệnh đề chính “you will pass” → điều kiện loại 1: If + S + hiện tại đơn → If you study."
+    }
+   ],
+   "hint": "Mệnh đề chính dùng “will” → mệnh đề điều kiện ở hiện tại đơn.",
+   "translation": "Dịch: Nếu bạn học chăm chỉ, bạn sẽ đỗ kỳ thi cuối kỳ."
+  }
+ ]
+}

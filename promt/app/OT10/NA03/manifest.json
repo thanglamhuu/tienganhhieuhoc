@@ -1,0 +1,67 @@
+{
+ "lesson": "NA - Điền từ vào thông báo, quảng cáo",
+ "description": "12 văn bản ngắn (thông báo, quảng cáo, tờ rơi, nội quy), mỗi văn bản 3 chỗ trống – dạng câu 18–20 đề Nghệ An",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Cuộc thi nói tiếng Anh (thông báo)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Ngày hội thể thao (thông báo)"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Tuần lễ trường xanh (hướng dẫn)"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Hội sách 2026 (quảng cáo)"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Vì sao chọn chúng tôi? (quảng cáo)"
+  },
+  {
+   "file": "BT6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 6. Chương trình tiếng Anh cho thiếu niên xanh (thông báo)"
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Khoá học kĩ năng số (thông báo)"
+  },
+  {
+   "file": "BT8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 8. Khám phá thành phố (quảng cáo)"
+  },
+  {
+   "file": "BT9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 9. Câu lạc bộ giao tiếp tiếng Anh (tờ rơi)"
+  },
+  {
+   "file": "BT10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 10. Ngày tình nguyện dọn vệ sinh (quảng cáo)"
+  },
+  {
+   "file": "BT11_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 11. Giảm rác thải nhựa ở trường (thông báo)"
+  },
+  {
+   "file": "BT12_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 12. Nội quy thư viện (nội quy)"
+  }
+ ]
+}

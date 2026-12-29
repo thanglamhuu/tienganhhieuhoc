@@ -1,0 +1,52 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Chọn đáp án đúng để hoàn thành câu
+BT1.1. You _______ do morning exercise and have a balanced diet to stay healthy.  A. ought  B. should  C. shouldn’t  D. can’t
+BT1.2. You _______ bring your smart devices into the examination room. It’s against the rules.  A. won’t  B. mustn’t  C. can  D. might
+BT1.3. You look tired. You _______ get more sleep at night.  A. should  B. mustn’t  C. can’t  D. needn’t
+BT1.4. The teacher told us that we _______ use calculators during yesterday’s maths test, so we did all the sums by hand.  A. can’t  B. couldn’t  C. won’t  D. don’t
+BT1.5. They have plenty of time, so they needn’t _______.  A. be hurry  B. to hurry  C. hurry  D. to be hurried
+BT1.6. You have a sore throat. You’d better _______ to the doctor.  A. to go  B. went  C. go  D. going
+BT1.7. My mother permitted me to go out at night. She said, “You _______ go out tonight.”  A. may  B. have to  C. must  D. ought to
+BT1.8. You _______ ring the bell; I have a key.  A. mustn’t  B. needn’t  C. couldn’t  D. wouldn’t
+BT1.9. The report must _______ without delay.  A. be done  B. have been done  C. do  D. be doing
+BT1.10. By the time a baby has reached his first birthday, he should _______ sit up or even stand up.  A. to be able to  B. able to  C. to be able  D. be able to
+BT1.11. The plane _______ take off after the fog had lifted.  A. must  B. can  C. was able to  D. may
+BT1.12. I _______ understand this letter. Will you translate it for me?  A. mustn’t  B. may not  C. can’t  D. shouldn’t
+BT1.13. Daisy’s parents don’t let her go to late-night discos. She _______ be at home by 9 o’clock in the evening.  A. has to  B. may  C. doesn’t have to  D. can
+BT1.14. Yesterday I _______ finish the work because I was very tired.  A. could  B. can’t  C. couldn’t  D. mustn’t
+BT1.15. “It _______ rain this evening. Why don’t you take an umbrella?” – “That’s a good idea.”  A. had better  B. could be  C. must  D. might
+BT1.16. “Since we have to be there in a hurry, we _______ take a taxi.” – “I agree.”  A. had better  B. may  C. have been used to  D. are able to
+BT1.17. “You _______ pay the bills today.” – “I know. I promise I won’t forget.”  A. would  B. shall  C. must  D. may
+BT1.18. “Have you seen Kate?” – “No, but she _______ be at her desk.”  A. may  B. ought  C. would  D. can
+BT1.19. At our school, students _______ wear uniforms on Saturdays. They can wear uniforms or casual clothes, as they like.  A. mustn’t  B. don’t have to  C. can’t  D. shouldn’t
+BT1.20. All the rubbish _______ into the right bins.  A. must put  B. must putting  C. must be put  D. must be putting
+BT1.21. Mobile phones can’t _______ in the exam room.  A. use  B. using  C. been used  D. be used
+BT1.22. Last week my brother broke his leg, so he _______ stay in hospital for three days.  A. had to  B. must  C. has to  D. ought
+BT1.23. We ought _______ our grandparents more often.  A. visit  B. to visit  C. visiting  D. visited
+BT1.24. You’d better _______ late for the job interview.  A. not be  B. not to be  C. don’t be  D. to not be
+BT1.25. When I was five, I _______ swim, but now I can swim very well.  A. couldn’t  B. can’t  C. mustn’t  D. needn’t
+--- BT2: BT 2. Chọn câu có nghĩa gần nhất với câu đã cho
+BT2.1. Câu gốc: It is essential that all students attend the meeting.  A. All students may attend the meeting.  B. All students could attend the meeting.  C. All students don’t have to attend the meeting.  D. All students must attend the meeting.
+BT2.2. Câu gốc: It is a good idea that tourists book hotels early for their trip.  A. Tourists mustn’t book hotels early for their trip.  B. Tourists should book hotels early for their trip.  C. Tourists might book hotels early for their trip.  D. Tourists can’t book hotels early for their trip.
+BT2.3. Câu gốc: It is not necessary for you to bring your laptop tomorrow.  A. You have to bring your laptop tomorrow.  B. You can’t bring your laptop tomorrow.  C. You mustn’t bring your laptop tomorrow.  D. You don’t have to bring your laptop tomorrow.
+BT2.4. Câu gốc: Perhaps Lan is at the library now.  A. Lan must be at the library now.  B. Lan may be at the library now.  C. Lan has to be at the library now.  D. Lan can’t be at the library now.
+BT2.5. Câu gốc: It is forbidden to take photos in this museum.  A. You needn’t take photos in this museum.  B. You mustn’t take photos in this museum.  C. You don’t have to take photos in this museum.  D. You should take photos in this museum.
+BT2.6. Câu gốc: My little brother is able to read and write in English.  A. My little brother can’t read and write in English.  B. My little brother must read and write in English.  C. My little brother may read and write in English.  D. My little brother can read and write in English.
+BT2.7. Câu gốc: You’d better see a dentist about your toothache.  A. You can’t see a dentist about your toothache.  B. You needn’t see a dentist about your toothache.  C. You mustn’t see a dentist about your toothache.  D. You should see a dentist about your toothache.
+BT2.8. Câu gốc: It isn’t necessary to water the plants today because it rained a lot last night.  A. We can’t water the plants today because it rained a lot last night.  B. We mustn’t water the plants today because it rained a lot last night.  C. We should water the plants today because it rained a lot last night.  D. We needn’t water the plants today because it rained a lot last night.
+BT2.9. Câu gốc: It’s possible that it will snow in Sa Pa tonight.  A. It might snow in Sa Pa tonight.  B. It won’t snow in Sa Pa tonight.  C. It must snow in Sa Pa tonight.  D. It can’t snow in Sa Pa tonight.
+BT2.10. Câu gốc: Students are not allowed to use mobile phones in class.  A. Students mustn’t use mobile phones in class.  B. Students may use mobile phones in class.  C. Students needn’t use mobile phones in class.  D. Students don’t have to use mobile phones in class.
+BT2.11. Câu gốc: It is compulsory for drivers to wear seat belts.  A. Drivers don’t have to wear seat belts.  B. Drivers may wear seat belts.  C. Drivers have to wear seat belts.  D. Drivers mustn’t wear seat belts.
+BT2.12. Câu gốc: I advise you to stay at home and rest.  A. You can’t stay at home and rest.  B. You ought to stay at home and rest.  C. You mustn’t stay at home and rest.  D. You needn’t stay at home and rest.
+BT2.13. Câu gốc: There is no need for Mai to cook dinner tonight because we are eating out.  A. Mai mustn’t cook dinner tonight because we are eating out.  B. Mai should cook dinner tonight because we are eating out.  C. Mai doesn’t have to cook dinner tonight because we are eating out.  D. Mai has to cook dinner tonight because we are eating out.
+BT2.14. Câu gốc: Nam couldn’t swim when he was six.  A. Nam was able to swim when he was six.  B. Nam didn’t have to swim when he was six.  C. Nam wasn’t able to swim when he was six.  D. Nam didn’t want to swim when he was six.
+BT2.15. Câu gốc: Visitors mustn’t feed the animals in the zoo.  A. Visitors don’t have to feed the animals in the zoo.  B. Visitors are not allowed to feed the animals in the zoo.  C. Visitors are allowed to feed the animals in the zoo.  D. Visitors are encouraged to feed the animals in the zoo.
+BT2.16. Câu gốc: We must finish this project by Friday.  A. This project must be finished by Friday.  B. This project might be finished by Friday.  C. This project needn’t be finished by Friday.  D. This project can’t be finished by Friday.
+BT2.17. Câu gốc: People should protect the environment.  A. The environment should be protected.  B. The environment can’t be protected.  C. The environment mustn’t be protected.  D. The environment needn’t be protected.
+BT2.18. Câu gốc: It is a good idea for teenagers to spend less time on social media.  A. Teenagers are able to spend less time on social media.  B. Teenagers had better spend less time on social media.  C. Teenagers may spend less time on social media.  D. Teenagers needn’t spend less time on social media.
+BT2.19. Câu gốc: Maybe my parents will buy me a new bike for my birthday.  A. My parents have to buy me a new bike for my birthday.  B. My parents can’t buy me a new bike for my birthday.  C. My parents may buy me a new bike for my birthday.  D. My parents must buy me a new bike for my birthday.
+BT2.20. Câu gốc: It wasn’t necessary for us to wear uniforms yesterday.  A. We couldn’t find our uniforms yesterday.  B. We weren’t allowed to wear uniforms yesterday.  C. We had to wear uniforms yesterday.  D. We didn’t have to wear uniforms yesterday.

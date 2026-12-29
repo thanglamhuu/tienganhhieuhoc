@@ -1,0 +1,60 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- T01: Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027
+T01.1. (Câu 27) If you visit a new place, _______ its culture and customs to behave appropriately.  A. learning  B. be learn  C. learn  D. will learn
+--- T02: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+T02.1. (Câu 17) I wish I _______ how to fix my motorbike, so I won’t have to spend so much money at the repair shop.  A. knew  B. would knew  C. know  D. had known
+T02.2. (Câu 20) I _______ that problem with him if I meet him tomorrow.  A. discuss  B. would discuss  C. discussed  D. will discuss
+T02.3. (Câu 40) Finish your homework; otherwise, you can’t go out with your friend.  A. If you finish your homework, you can’t go out with your friend.  B. Unless you finish your homework, you can go out with your friend.  C. If you don’t finish your homework, you can go out with your friend.  D. Unless you finish your homework, you can’t go out with your friend.
+--- T03: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+T03.1. (Câu 9) If you study hard for the final exam, you _______ good grades.  A. would get  B. got  C. get  D. will get
+T03.2. (Câu 36) Peter doesn't have a computer. He cannot learn about AI.  A. Peter wishes he had had a computer to learn about AI.  B. Peter wishes he have a computer to learn about AI.  C. Peter wishes he had a computer to learn about AI.  D. Peter wishes he has a computer to learn about AI.
+--- T04: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+T04.1. (Câu 5) The noise in the city is so loud. I wish I _______ in a peaceful countryside.  A. live  B. will live  C. have lived  D. lived
+T04.2. (Câu 28) You have to pay a fine if you park here for more than three hours.  A. You will have to pay a fine if you park here for less than three hours.  B. If you park here for more than three hours, you won’t have to pay a fine.  C. You won’t have to pay a fine if you don’t park here for more than three hours.  D. Unless you park here for more than three hours, you will have to pay a fine.
+--- T05: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+T05.1. (Câu 17) Jenny wishes she _______ a portable music player.  A. had  B. has  C. will have  D. has had
+--- T07: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+T07.1. (Câu 40) Unless you learn how to use AI tools, _______.  A. you would lose your career opportunities to robots  B. you will lose your career opportunities to robots  C. you lost your career opportunities to robots  D. you could lose your career opportunities to robots
+--- T08: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+T08.1. (Câu 9) Hoa doesn’t play the violin well. She wishes she _______ it better.  A. is playing  B. played  C. plays  D. will play
+T08.2. (Câu 10) If it _______, we will cancel the football match tomorrow.  A. rains  B. was raining  C. will rain  D. rained
+--- T09: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+T09.1. (Câu 38) Mary is disappointed because she is not experienced enough to apply for that job.  A. Mary wishes she were experienced enough to apply for that job.  B. Mary wishes she weren’t experienced in order not to apply for that job.  C. Mary wishes she didn’t have enough experience to apply for that job.  D. Mary wishes she is so experienced that she could apply for that job.
+T09.2. (Câu 40) Finish your homework immediately, or you will get bad marks.  A. If you finish your homework immediately, you will get bad marks.  B. If you have finished your homework, you may get bad marks.  C. If you don’t finish your homework immediately, you will get bad marks.  D. Unless you finish your homework immediately, you won’t get bad marks.
+--- T10: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+T10.1. (Câu 9) If you study hard, you _______ the exam with high scores.  A. would pass  B. pass  C. passed  D. will pass
+T10.2. (Câu 11) My son wishes he _______ Marketing instead of Computer Science now.  A. will study  B. has studied  C. studied  D. studies
+--- T11: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+T11.1. (Câu 1) If John _______ enough sleep, he won’t be tired at school tomorrow.  A. gets  B. got  C. will get  D. won’t get
+T11.2. (Câu 6) I wish I _______ more time to visit Tam Chuc Pagoda.  A. have  B. can have  C. am having  D. had
+--- T13: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+T13.1. (Câu 7) _______ you revise your lessons carefully, you won’t pass the entrance exam.  A. Unless  B. When  C. If  D. Because
+T13.2. (Câu 31) I don’t have enough money, so I can’t buy that English book.  A. I wish I have enough money to buy that English book.  B. If I have enough money, I can buy that English book.  C. If I had enough money, I could buy that English book.  D. I wish I have had enough money to buy that English book.
+--- T14: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+T14.1. (Câu 17) If she gets up early, she _______ more time to do morning exercise.  A. will have  B. would have  C. has  D. had
+--- T17: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+T17.1. (Câu 25) If it keeps raining tomorrow, we _______ our eco-tour in the forest.  A. will cancel  B. cancelled  C. could cancel  D. cancel
+T17.2. (Câu 33) You want to stay healthy. You should play sports.  A. Unless you play sports, you will stay healthy.  B. You will stay healthy if you play sports.  C. If you don’t play sports, you may stay healthy.  D. You may play sports if you stay healthy.
+T17.3. (Câu 36) She is very sad because she can’t speak English well.  A. She wishes she could speak English well when she was sad.  B. She wishes she weren’t sad to speak English better.  C. She wishes she were happy when she spoke English.  D. She wishes she could speak English better.
+--- T18: Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027
+T18.1. (Câu 1) I wish I _______ fluent in Korean to communicate with my K-pop idols.  A. am  B. will be  C. were  D. be
+T18.2. (Câu 6) If the villagers promote their handicrafts well, more tourists _______ their products.  A. buy  B. will buy  C. bought  D. would buy
+--- T19: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+T19.1. (Câu 9) My sister wishes she __________ play the guitar.  A. can  B. were  C. was  D. could
+--- T21: Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027
+T21.1. (Câu 7) If more chemicals are released into the environment, many species _______ extinct.  A. are becoming  B. will become  C. have become  D. became
+--- T24: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+T24.1. (Câu 8) If the weather is fine tomorrow, we _______ to see our grandparents.  A. were going  B. would go  C. went  D. will go
+T24.2. (Câu 9) I wish I _______ much money to help the homeless and the poor.  A. shall have  B. have  C. had  D. have had
+--- T26: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+T26.1. (Câu 13) If we cut down on plastic waste, we _______ our local beach.  A. was saving  B. will save  C. saved  D. would save
+T26.2. (Câu 38) He cannot live near his school. He wants to live nearer.  A. He wishes he will live near his school.  B. He wishes he lives near his school.  C. He wishes he is living near his school.  D. He wishes he could live near his school.
+--- T27: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+T27.1. (Câu 30) I don’t have enough time to finish all my tasks.  A. I wish I have enough time to finish all my tasks.  B. I wish I had enough time to finish all my tasks.  C. I wish I would have enough time to finish all my tasks.  D. I wish I didn’t have enough time to finish all my tasks.
+T27.2. (Câu 34) You must study hard. Otherwise, you will fail the entrance exam.  A. Unless you study hard, you will fail the entrance exam.  B. If you study hard, you will fail the entrance exam.  C. If you don’t study hard, you won’t fail the entrance exam.  D. Unless you study hard, you won’t fail the entrance exam.
+--- T28: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+T28.1. (Câu 7) Many people _______ organic food if it is cheaper.  A. bought  B. will buy  C. would buy  D. have bought

@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t09_1",
+   "number": 1,
+   "firstSentence": "(Câu 47) Tom enjoys playing football with his friends after school. (INTERESTED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom is ______",
+   "answer": "Tom is interested in playing football with his friends after school.",
+   "acceptedAnswers": [
+    "Tom is interested in playing football with his friends after school.",
+    "interested in playing football with his friends after school."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 47 (tự luận)\nenjoy + V-ing = be interested in + V-ing; tính từ “interested” đi với giới từ “in”.",
+   "hint": "Nhớ giới từ đi kèm tính từ “interested”.",
+   "translation": "Dịch: Tom thích chơi bóng đá với bạn bè sau giờ học."
+  }
+ ]
+}

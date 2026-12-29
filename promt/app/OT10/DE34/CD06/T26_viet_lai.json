@@ -1,0 +1,22 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027 – viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t26_1",
+   "number": 1,
+   "firstSentence": "(Câu 8) “Will you tell Daisy the truth when you meet her?” Maria asked Tom.",
+   "keyword": "",
+   "secondSentenceTemplate": "Maria asked Tom if ______",
+   "answer": "Maria asked Tom if he would tell Daisy the truth when he met her.",
+   "acceptedAnswers": [
+    "Maria asked Tom if he would tell Daisy the truth when he met her.",
+    "he would tell Daisy the truth when he met her."
+   ],
+   "explanation": "📌 Cần Thơ 2026–2027, câu 8 (tự luận)\nCâu hỏi Yes/No gián tiếp: if + S + V, you → he, will → would, meet → met.",
+   "hint": "Lùi thì ở cả hai mệnh đề và đổi ngôi you.",
+   "translation": "Dịch: Maria hỏi Tom liệu anh ấy có nói sự thật với Daisy khi gặp cô ấy không."
+  }
+ ]
+}

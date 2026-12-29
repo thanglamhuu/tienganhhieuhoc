@@ -1,0 +1,84 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "CDxx/Tyy.n". Với mỗi câu trả về: {"n":"CDxx/Tyy.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- CD02/T01: Câu trong đề thi vào 10 tỉnh Hà Nội 2026–2027
+CD02/T01.1. (Câu 28) Back then, her mother ran a small stall in the village market, and she always _______ fresh vegetables to nearby families.  A. was selling  B. has sold  C. sold  D. sells
+--- CD02/T02: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD02/T02.1. (Câu 14) My uncle has a small bookshop. The shop _______ a wide variety of English novels and comic books.  A. sells  B. sell  C. to sell  D. selling
+--- CD02/T03: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD02/T03.1. (Câu 10) Our English class _______ at 7:30 AM every Tuesday and Friday.  A. start  B. started  C. is starting  D. starts
+CD02/T03.2. (Câu 11) Two days ago, my parents _______ a new bicycle for my birthday.  A. is buying  B. buys  C. buy  D. bought
+CD02/T03.3. (Câu 13) Look! The birds _______ in the blue sky.  A. flies  B. were flying  C. fly  D. are flying
+--- CD02/T04: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD02/T04.1. (Câu 2) Last month, they _______ a charity event to support the local community.  A. organised  B. organise  C. will organise  D. are organising
+CD02/T04.2. (Câu 30) Tìm phần SAI: <u>When</u> I <u>arrived</u>, Brian and his friends <u>was</u> playing badminton in <u>the</u> yard.  A. the  B. was  C. When  D. arrived
+--- CD02/T05: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD02/T05.1. (Câu 12) Tìm phần SAI: Mary <u>will go</u> to Mark’s <u>birthday party</u> in <u>a</u> restaurant last Saturday <u>evening</u>.  A. a  B. will go  C. evening  D. birthday party
+CD02/T05.2. (Câu 26) This is the first time I _______ this app for learning English.  A. am using  B. used  C. have used  D. use
+CD02/T05.3. (Câu 27) Don’t make noise! Our leaders _______ an important plan.  A. discussed  B. are discussing  C. were discussing  D. discuss
+--- CD02/T06: Câu trong đề thi vào 10 tỉnh Quảng Ninh 2026–2027
+CD02/T06.1. (Câu 10) The children _______ an English song in the classroom at the moment.  A. sing  B. are singing  C. sang  D. will sing
+CD02/T06.2. (Câu 27) Tìm phần SAI: <u>Our</u> club <u>organizes</u> a party to <u>welcome</u> the <u>newcomers</u> last week.  A. Our  B. organizes  C. welcome  D. newcomers
+--- CD02/T07: Câu trong đề thi vào 10 tỉnh Phú Thọ 2026–2027
+CD02/T07.1. (Câu 13) Nam _______ an interesting film on TV with his family yesterday.  A. is watching  B. will watch  C. watched  D. watches
+--- CD02/T08: Câu trong đề thi vào 10 tỉnh Hưng Yên 2026–2027
+CD02/T08.1. (Câu 7) I _______ my homework when I suddenly heard a loud noise outside.  A. am doing  B. was doing  C. do  D. have done
+CD02/T08.2. (Câu 14) The number of students participating in volunteer work _______ recently.  A. has increased  B. are increasing  C. increase  D. have increased
+--- CD02/T09: Câu trong đề thi vào 10 tỉnh Ninh Bình 2026–2027
+CD02/T09.1. (Câu 2) While they _______ on the lake, it started to rain.  A. fished  B. fish  C. were fishing  D. are fishing
+--- CD02/T11: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD02/T11.1. (Câu 5) While we _______ the historical site, it started to rain heavily.  A. visited  B. were visiting  C. are visiting  D. have visited
+--- CD02/T12: Câu trong đề thi vào 10 tỉnh Hà Tĩnh 2026–2027
+CD02/T12.1. (Câu 8) The man came home last night while his wife _______ the housework.  A. is doing  B. does  C. was doing  D. did
+--- CD02/T13: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+CD02/T13.1. (Câu 24) According to the timetable, the train to Da Nang _______ at 6:30 tomorrow morning.  A. left  B. leave  C. leaves  D. is leaving
+--- CD02/T15: Câu trong đề thi vào 10 tỉnh Quảng Ngãi 2026–2027
+CD02/T15.1. (Câu 7) They __________ in the park when they met their old teacher.  A. were walking  B. walk  C. walked  D. walks
+--- CD02/T16: Câu trong đề thi vào 10 tỉnh Gia Lai 2026–2027
+CD02/T16.1. (Câu 3) While they _______ a movie at the cinema, the power suddenly went out.  A. watch  B. are watching  C. have watched  D. were watching
+--- CD02/T17: Câu trong đề thi vào 10 tỉnh Khánh Hòa 2026–2027
+CD02/T17.1. (Câu 10) While she _______ for the bus, it suddenly started to rain heavily.  A. waits  B. was waiting  C. is waiting  D. waited
+--- CD02/T18: Câu trong đề thi vào 10 tỉnh Đắk Lắk 2026–2027
+CD02/T18.1. (Câu 7) He _______ football with his friends yesterday afternoon.  A. plays  B. has played  C. played  D. is playing
+--- CD02/T19: Câu trong đề thi vào 10 tỉnh Đồng Nai 2026–2027
+CD02/T19.1. (Câu 2) Tessa found these photos while she _______ out her cupboards.  A. is cleaning  B. will clean  C. was cleaning  D. cleans
+CD02/T19.2. (Câu 9) Tìm phần SAI: <u>The</u> cakes <u>which</u> that <u>bakery</u> sells always <u>looks</u> delicious.  A. The  B. which  C. bakery  D. looks
+--- CD02/T20: Câu trong đề thi vào 10 tỉnh TP. Hồ Chí Minh 2026–2027
+CD02/T20.1. (Câu 7) Thomas: Have you ever visited the Museum of Fine Arts? Daisy: Yes, I _____ there with my classmates last summer.  A. go  B. am going  C. went  D. have been
+--- CD02/T21: Câu trong đề thi vào 10 tỉnh Đồng Tháp 2026–2027
+CD02/T21.1. (Câu 10) He _______ football last week.  A. plays  B. played  C. is playing  D. will play
+CD02/T21.2. (Câu 15) In the past, she usually listened to music while she _______ for the bus.  A. waits  B. will wait  C. wait  D. was waiting
+--- CD02/T22: Câu trong đề thi vào 10 tỉnh An Giang 2026–2027
+CD02/T22.1. (Câu 9) When the fire broke out, the neighbors _______ in the garden.  A. talked  B. are talking  C. have talked  D. were talking
+--- CD02/T23: Câu trong đề thi vào 10 tỉnh Cần Thơ 2026–2027
+CD02/T23.1. (Câu 5) When I arrived home yesterday, my mother _______ dinner.  A. cooked  B. was cooking  C. cooks  D. is cooking
+
+--- CD03/T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD03/T01.1. (Câu 12) Several volunteers were injured while they _______ to rescue people from the collapsed building after the earthquake.  A. helped  B. helps  C. have helped  D. were helping
+--- CD03/T02: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD03/T02.1. (Câu 17) My mother _______ dinner in the kitchen when the phone rang.  A. cooked  B. was cooking  C. is cooking  D. cooks
+--- CD03/T03: Câu trong đề thi vào 10 tỉnh Thái Nguyên 2026–2027
+CD03/T03.1. (Câu 25) While I _______ an online article, the computer crashed.  A. will read  B. am reading  C. read  D. was reading
+--- CD03/T04: Câu trong đề thi vào 10 tỉnh Bắc Ninh 2026–2027
+CD03/T04.1. (Câu 11) He had a nightmare while he _______ in the camp by the old castle.  A. is sleeping  B. sleeps  C. has slept  D. was sleeping
+--- CD03/T05: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD03/T05.1. (Câu 19) She finished her homework. She went out to play with her friends.  A. Before she finished her homework, she went out to play with her friends.  B. After she went out to play with her friends, she finished her homework.  C. As soon as she finished her homework, she went out to play with her friends.  D. While she finished her homework, she went out to play with her friends.
+--- CD03/T06: Câu trong đề thi vào 10 tỉnh Huế 2026–2027
+CD03/T06.1. (Câu 37) They were walking in the forest and it started to rain heavily.  A. It started to rain heavily while they were walking in the forest.  B. They were walking in the forest during the heavy rain.  C. It started to rain heavily in the middle of the forest.  D. They walked in the forest after the heavy rain.
+
+--- CD09/T01: Câu trong đề thi vào 10 tỉnh Sơn La 2026–2027
+CD09/T01.1. (Câu 40) Chat GPT understands natural texts so quickly.  A. Natural texts are understand so quickly by Chat GPT.  B. Natural texts were understood so quickly by Chat GPT.  C. Natural texts is understood so quickly by Chat GPT.  D. Natural texts are understood so quickly by Chat GPT.
+--- CD09/T02: Câu trong đề thi vào 10 tỉnh Nghệ An 2026–2027
+CD09/T02.1. (Câu 29) People believe that the local government is planning to build a new bridge.  A. It was believed that the local government is planning to build a new bridge.  B. The local government is believed to have planned to build a new bridge.  C. It is believed that the local government was planning to build a new bridge.  D. The local government is believed to be planning to build a new bridge.
+
+--- CD12/T01: Câu trong đề thi vào 10 tỉnh Lào Cai 2026–2027
+CD12/T01.1. (Câu 7) There are only _______ apples in the basket. I need to buy more.  A. a little  B. a few  C. much  D. little
+--- CD12/T02: Câu trong đề thi vào 10 tỉnh Hải Phòng 2026–2027
+CD12/T02.1. (Câu 7) There are too _______ parents waiting anxiously around school gates today, hoping their children to do well in the exams.  A. a little  B. many  C. a few  D. much
+--- CD12/T03: Câu trong đề thi vào 10 tỉnh Đà Nẵng 2026–2027
+CD12/T03.1. (Câu 2) How _______ sugar is there in a glass of milk tea?  A. any  B. few  C. many  D. much
+
+--- CD19/T01: Câu trong đề thi vào 10 tỉnh Lai Châu 2026–2027
+CD19/T01.1. (Câu 8) Your brothers submitted their graduation thesis last month, _______?  A. did they  B. don’t they  C. didn’t they  D. do they

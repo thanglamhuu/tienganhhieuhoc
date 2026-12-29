@@ -1,0 +1,24 @@
+{
+ "title": "Câu trong đề thi vào 10 tỉnh Thanh Hóa 2026–2027",
+ "type": "key_word_transformation",
+ "instruction": "Câu lấy từ đề thi tuyển sinh vào 10 năm 2026–2027 (tự luận). Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "t11_1",
+   "number": 1,
+   "firstSentence": "(Câu 45) Although he worked late last night, he didn’t feel tired.",
+   "keyword": "",
+   "secondSentenceTemplate": "However ______",
+   "answer": "However late he worked last night, he didn’t feel tired.",
+   "acceptedAnswers": [
+    "However late he worked last night, he didn’t feel tired.",
+    "late he worked last night, he didn’t feel tired.",
+    "However late he worked last night, he didn't feel tired.",
+    "late he worked last night, he didn't feel tired."
+   ],
+   "explanation": "📌 Thanh Hóa 2026–2027, câu 45 (tự luận)\nAlthough + S + V + adv = However + adv + S + V (dù … đến mấy): “However late he worked…”.",
+   "hint": "However + tính từ/trạng từ + S + V mang nghĩa nhượng bộ “dù … đến đâu”.",
+   "translation": "Dịch: Dù tối qua làm việc muộn đến mấy, anh ấy cũng không thấy mệt."
+  }
+ ]
+}

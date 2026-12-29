@@ -1,0 +1,57 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Hãy TỰ GIẢI các câu trắc nghiệm dưới đây (không có đáp án kèm theo).
+Mỗi câu được đánh số dạng "BTx.n". Với mỗi câu trả về: {"n":"BTx.n","answer":"A-D","also":"chữ cái các phương án KHÁC cũng chấp nhận được (nếu có, không thì \"\")","why":"lí do 1 câu tiếng Việt"}.
+Nếu câu có lỗi in / tiếng Anh không tự nhiên / không có đáp án đúng thì ghi vào "why" bắt đầu bằng "LỖI:".
+Chỉ trả về MỘT khối mã JSON (mảng). Không viết gì ngoài khối JSON.
+
+--- BT1: BT 1. Chọn đại từ, tính từ sở hữu, đại từ phản thân đúng
+BT1.1. This is Ms. White, my English teacher. I love _______ very much.  A. him  B. her  C. he  D. she
+BT1.2. This bike belongs to my brother. The old one over there is _______.  A. mine  B. I  C. my  D. me
+BT1.3. Today, many parents are happy for _______ teenage children to have a phone.  A. they  B. them  C. their  D. theirs
+BT1.4. Trainers will support the participants in choosing suitable activities and setting _______ learning goals.  A. theirs  B. their  C. them  D. they
+BT1.5. Read the text and answer the question.
+"In some places, there are stronger storms and longer droughts. Many animals are also losing their natural habitats."
+The word "their" refers to _______.  A. storms  B. places  C. animals  D. droughts
+BT1.6. Read the text and answer the question.
+"Students who spend many hours online may have less time for homework, physical exercise, and face-to-face communication with their family members and friends. Using digital devices late at night can also make it harder for them to sleep well. As a result, they may feel tired and find it difficult to concentrate at school the next day."
+The word "they" refers to _______.  A. digital devices  B. many hours  C. students  D. problems
+BT1.7. Read the text and answer the question.
+"My grandmother has a small garden behind her house. She grows vegetables and flowers in it, and she waters them every morning."
+The word "them" refers to _______.  A. vegetables and flowers  B. her house  C. the mornings  D. the garden
+BT1.8. Read the text and answer the question.
+"Last year our school built a new library. It is open from 7 a.m. to 9 p.m. and lends students up to five books at a time."
+The word "It" refers to _______.  A. our school  B. the new library  C. last year  D. a book
+BT1.9. Between you and _______, I don't think the plan will work.  A. I  B. my  C. me  D. mine
+BT1.10. My sister and _______ went to the cinema last night.  A. me  B. I  C. my  D. mine
+BT1.11. Mr Nam is our neighbour. We often visit _______ at weekends.  A. he  B. his  C. himself  D. him
+BT1.12. Is this pen _______ or Lan's?  A. yours  B. your  C. you  D. yourself
+BT1.13. The school celebrated _______ 50th anniversary last month.  A. it's  B. its  C. it  D. itself
+BT1.14. Their house is much bigger than _______.  A. our  B. us  C. ours  D. we
+BT1.15. A friend of _______ is coming to stay with us next week.  A. me  B. my  C. I  D. mine
+BT1.16. Lan likes travelling on _______ own because she can go wherever she wants.  A. her  B. hers  C. she  D. herself
+BT1.17. Did you enjoy _______ at the party last night, children?  A. yourself  B. themselves  C. yourselves  D. ourselves
+BT1.18. Be careful with that knife! You'll cut _______.  A. you  B. yourself  C. your  D. yours
+BT1.19. Nobody helped Tom. He repaired the bike by _______.  A. him  B. his  C. he  D. himself
+BT1.20. When we were children, we taught _______ to swim in the river near our house.  A. ourselves  B. us  C. our  D. ours
+BT1.21. Somebody has left _______ umbrella in the classroom.  A. they  B. them  C. their  D. theirs
+BT1.22. Lan said, "I like my new school."
+→ Lan said that _______ liked her new school.  A. he  B. she  C. I  D. her
+BT1.23. These books aren't ours. They're _______.  A. their  B. them  C. they  D. theirs
+BT1.24. – Is this Linh's phone?
+– Yes, it's _______. I saw her using it a minute ago.  A. hers  B. her  C. she  D. herself
+BT1.25. It's _______ fault, not mine. You didn't lock the door.  A. yours  B. your  C. you  D. yourself
+--- BT2: BT 2. Tìm lỗi sai về đại từ (dạng câu 33)
+BT2.1. Tìm phần SAI: The police <u>are seeking</u> <u>an old man</u> for <u>their</u> alleged <u>involvement</u> in international terrorism.  A. are seeking  B. an old man  C. their  D. involvement
+BT2.2. Tìm phần SAI: The local newspaper <u>praised</u> a <u>teenage boy</u> for <u>her</u> brave act of <u>saving</u> a drowning child.  A. praised  B. teenage boy  C. her  D. saving
+BT2.3. Tìm phần SAI: <u>Each of</u> the girls <u>has</u> brought <u>his</u> <u>own</u> lunch to the picnic.  A. Each of  B. has  C. his  D. own
+BT2.4. Tìm phần SAI: My brother and <u>me</u> <u>are going</u> to visit <u>our</u> grandparents <u>next</u> week.  A. me  B. are going  C. our  D. next
+BT2.5. Tìm phần SAI: Mrs Lan <u>gave</u> <u>some</u> useful advice <u>about</u> the entrance exam to Nam and <u>I</u>.  A. gave  B. some  C. about  D. I
+BT2.6. Tìm phần SAI: The cat <u>was</u> lying in <u>the</u> sun and licking <u>it's</u> paws <u>happily</u>.  A. was  B. the  C. it's  D. happily
+BT2.7. Tìm phần SAI: That umbrella <u>isn't</u> mine. <u>My</u> is <u>the</u> blue one <u>near</u> the door.  A. isn't  B. My  C. the  D. near
+BT2.8. Tìm phần SAI: <u>Did</u> you enjoy <u>yourself</u> <u>at</u> the party last night, <u>children</u>?  A. Did  B. yourself  C. at  D. children
+BT2.9. Tìm phần SAI: My grandfather <u>is</u> 80, but he still lives <u>by his own</u> and <u>does</u> all the <u>housework</u>.  A. is  B. by his own  C. does  D. housework
+BT2.10. Tìm phần SAI: <u>On</u> the <u>first</u> day, the new students <u>introduced</u> <u>theirselves</u> to the class.  A. On  B. first  C. introduced  D. theirselves
+BT2.11. Tìm phần SAI: <u>Their</u> house is <u>much</u> bigger than <u>our</u>, but it is <u>farther</u> from the city centre.  A. Their  B. much  C. our  D. farther
+BT2.12. Tìm phần SAI: Dolphins <u>are</u> very <u>intelligent</u> <u>animals</u>, and <u>it</u> can learn new tricks quickly.  A. are  B. intelligent  C. animals  D. it
+BT2.13. Tìm phần SAI: A friend <u>of me</u> <u>is</u> coming <u>to stay</u> with us <u>next</u> week.  A. of me  B. is  C. to stay  D. next
+BT2.14. Tìm phần SAI: Teenagers <u>should</u> take care of <u>theirs</u> health by <u>eating</u> well and <u>sleeping</u> enough.  A. should  B. theirs  C. eating  D. sleeping
+BT2.15. Tìm phần SAI: <u>Him</u> and his sister <u>often</u> go <u>swimming</u> <u>together</u> on Sundays.  A. Him  B. often  C. swimming  D. together
