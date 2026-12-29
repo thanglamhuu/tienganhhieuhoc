@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 5: So sánh (Comparisons)",
+ "description": "So sánh bằng, so sánh hơn, so sánh nhất, so sánh kép và tính từ bất quy tắc",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Cho dạng đúng của tính từ trong ngoặc"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Viết lại các câu sau sao cho nghĩa không thay đổi"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Khoanh lỗi sai và sửa lại cho đúng"
+  }
+ ]
+}

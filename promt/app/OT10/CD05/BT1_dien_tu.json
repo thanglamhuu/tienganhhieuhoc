@@ -1,0 +1,463 @@
+{
+ "title": "BT 1. Cho dạng đúng của tính từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng so sánh đúng của từ trong ngoặc (gõ cả **as / the / more** nếu cần, ví dụ: *as easy*, *the tallest*).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "This exercise is (easy) [gap] as that one.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as easy"
+     ],
+     "explanation": "Câu có từ 'as' ở sau và không có 'not', báo hiệu cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Quan sát từ 'as' đứng ngay sau chỗ trống để xác định cấu trúc so sánh bằng.",
+   "translation": "Dịch: Bài tập này dễ như bài tập kia."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "He is (fat) [gap] as you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as fat"
+     ],
+     "explanation": "Đây là câu khẳng định có từ 'as' theo sau, nên ta áp dụng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Chú ý từ 'as' đứng sau chỗ trống trong câu khẳng định.",
+   "translation": "Dịch: Anh ấy béo như bạn."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "English is not (difficult) [gap] as Chinese.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as difficult",
+      "so difficult"
+     ],
+     "explanation": "Trong câu phủ định có 'not ... as', ta dùng cấu trúc so sánh không bằng 'not as/so + adj + as'."
+    }
+   ],
+   "hint": "Để ý thể phủ định 'not' trước chỗ trống và từ 'as' phía sau.",
+   "translation": "Dịch: Tiếng Anh không khó bằng tiếng Trung."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "Was the party (fun) [gap] as she expected?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as fun"
+     ],
+     "explanation": "Câu hỏi có 'as' ở sau nên ta dùng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Xem xét dạng câu nghi vấn và từ 'as' đứng ngay sau chỗ trống.",
+   "translation": "Dịch: Bữa tiệc có vui như cô ấy mong đợi không?"
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "Apple is (popular) [gap] as Samsung.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as popular"
+     ],
+     "explanation": "Câu khẳng định có từ 'as' theo sau nên ta áp dụng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Chú ý từ 'as' phía sau chỗ trống trong câu khẳng định.",
+   "translation": "Dịch: Apple phổ biến như Samsung."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "The weather today is not (hot) [gap] as it was yesterday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as hot",
+      "so hot"
+     ],
+     "explanation": "Câu phủ định có 'not ... as' nên ta dùng cấu trúc so sánh không bằng 'not as/so + adj + as'."
+    }
+   ],
+   "hint": "Quan sát từ phủ định 'not' đứng trước và 'as' đứng sau chỗ trống.",
+   "translation": "Dịch: Thời tiết hôm nay không nóng bằng hôm qua."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "Pham Nhat Vuong's career is (successful) [gap] as many billionaires' careers in the world.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as successful"
+     ],
+     "explanation": "Đây là câu khẳng định có 'as' theo sau nên ta dùng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc so sánh bằng dựa vào từ 'as' đứng sau chỗ trống.",
+   "translation": "Dịch: Sự nghiệp của Phạm Nhật Vượng thành công như sự nghiệp của nhiều tỷ phú trên thế giới."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "Saigon used to be (developed) [gap] as several countries in Asia.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as developed"
+     ],
+     "explanation": "Câu có từ 'as' phía sau nên ta áp dụng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Chú ý từ 'as' đứng ngay sau chỗ trống trong câu khẳng định.",
+   "translation": "Dịch: Sài Gòn từng phát triển như một vài quốc gia ở châu Á."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "My mom's dishes are (delicious) [gap] as food served at restaurants.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as delicious"
+     ],
+     "explanation": "Câu khẳng định có từ 'as' phía sau nên ta dùng cấu trúc so sánh bằng 'as + adj + as'."
+    }
+   ],
+   "hint": "Dựa vào từ 'as' theo sau chỗ trống để chọn đúng cấu trúc so sánh.",
+   "translation": "Dịch: Các món ăn của mẹ tôi ngon như đồ ăn phục vụ ở nhà hàng."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "Many people believe that Quang Hai is not (talented) [gap] as many famous football players in the world.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as talented",
+      "so talented"
+     ],
+     "explanation": "Trong câu phủ định có 'not ... as', ta áp dụng cấu trúc so sánh không bằng 'not as/so + adj + as'."
+    }
+   ],
+   "hint": "Chú ý từ 'not' trước chỗ trống và 'as' sau chỗ trống.",
+   "translation": "Dịch: Nhiều người tin rằng Quang Hải không tài năng bằng nhiều cầu thủ bóng đá nổi tiếng trên thế giới."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "Urban sprawl has happened (fast) [gap] than ever before.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "faster"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Fast' là trạng từ ngắn (1 âm tiết) nên ta thêm đuôi '-er'."
+    }
+   ],
+   "hint": "Để ý từ 'than' đứng sau chỗ trống và xác định 'fast' là từ ngắn hay dài.",
+   "translation": "Dịch: Sự mở rộng đô thị đã diễn ra nhanh hơn bao giờ hết."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "Ha Noi is much (populous) [gap] than my hometown.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more populous"
+     ],
+     "explanation": "Câu có 'than' (nhấn mạnh bởi 'much') nên ta dùng so sánh hơn. 'Populous' là tính từ dài (3 âm tiết) nên ta thêm 'more' phía trước."
+    }
+   ],
+   "hint": "Quan sát từ 'much' phía trước, 'than' phía sau và đếm số âm tiết của từ trong ngoặc.",
+   "translation": "Dịch: Hà Nội đông dân hơn nhiều so với quê tôi."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "The city center is (densely) [gap] populated than the suburbs.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more densely"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Densely' là trạng từ dài (có đuôi '-ly') nên ta thêm 'more' phía trước."
+    }
+   ],
+   "hint": "Chú ý từ 'than' đứng sau cụm từ cần điền và từ loại trạng từ kết thúc bằng '-ly'.",
+   "translation": "Dịch: Trung tâm thành phố có mật độ dân cư đông đúc hơn vùng ngoại ô."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "You can count on Peter. He is (reliable) [gap] than he appears to be.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more reliable"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Reliable' là tính từ dài nên ta dùng cấu trúc 'more + adj'."
+    }
+   ],
+   "hint": "Nhìn từ 'than' phía sau chỗ trống và số âm tiết của tính từ 'reliable'.",
+   "translation": "Dịch: Bạn có thể tin cậy Peter. Anh ấy đáng tin cậy hơn vẻ bề ngoài."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "This singer performs (well) [gap] than she used to three years ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Well' là trạng từ bất quy tắc, chuyển sang so sánh hơn là 'better'."
+    }
+   ],
+   "hint": "Để ý từ 'than' và nhớ dạng so sánh hơn bất quy tắc của trạng từ 'well'.",
+   "translation": "Dịch: Ca sĩ này biểu diễn hay hơn so với ba năm trước."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "This year we travel (far) [gap] than we did last year.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "farther",
+      "further"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Far' có hai dạng so sánh hơn bất quy tắc là 'farther' (thường chỉ khoảng cách địa lý) và 'further'."
+    }
+   ],
+   "hint": "Chú ý từ 'than' đứng sau chỗ trống và dạng bất quy tắc của 'far' khi nói về khoảng cách.",
+   "translation": "Dịch: Năm nay chúng tôi đi du lịch xa hơn năm ngoái."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "I noticed that today my daughter looked (happy) [gap] than usual.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "happier"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Happy' là tính từ 2 âm tiết tận cùng bằng '-y' nên đổi 'y' thành 'i' rồi thêm '-er'."
+    }
+   ],
+   "hint": "Xem từ 'than' phía sau và quy tắc biến đổi tính từ 2 âm tiết tận cùng bằng '-y'.",
+   "translation": "Dịch: Tôi nhận thấy hôm nay con gái mình trông vui vẻ hơn bình thường."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "As people get old, they try to maintain a (healthy) [gap] lifestyle than when they are young.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "healthier"
+     ],
+     "explanation": "Câu có 'than' nên ta dùng so sánh hơn. 'Healthy' là tính từ 2 âm tiết tận cùng bằng '-y' nên đổi 'y' thành 'i' rồi thêm '-er'."
+    }
+   ],
+   "hint": "Để ý từ 'than' ở vế sau và đuôi '-y' của tính từ trong ngoặc.",
+   "translation": "Dịch: Khi con người già đi, họ cố gắng duy trì lối sống lành mạnh hơn khi còn trẻ."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "Traveling by bus is much (slow) [gap] than traveling by bullet train.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "slower"
+     ],
+     "explanation": "Câu có 'than' (đi kèm 'much' để nhấn mạnh) nên ta dùng so sánh hơn. 'Slow' là tính từ ngắn nên ta thêm đuôi '-er'."
+    }
+   ],
+   "hint": "Chú ý từ 'than' phía sau và xác định 'slow' là tính từ ngắn.",
+   "translation": "Dịch: Đi lại bằng xe buýt chậm hơn nhiều so với đi tàu cao tốc."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "Jim didn't feel well today, so he performed (badly) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "worse"
+     ],
+     "explanation": "Ngữ cảnh câu (hôm nay không khỏe) ngầm so sánh với bình thường nên ta dùng so sánh hơn. 'Badly' là trạng từ bất quy tắc, chuyển thành 'worse'."
+    }
+   ],
+   "hint": "Dựa vào ngữ cảnh so sánh ngầm với phong độ thường ngày và nhớ dạng bất quy tắc của 'badly'.",
+   "translation": "Dịch: Hôm nay Jim cảm thấy không khỏe, nên anh ấy đã thể hiện tệ hơn."
+  },
+  {
+   "id": "bt1_21",
+   "sentence": "Josh is the second (intelligent) [gap] student in his class.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "most intelligent"
+     ],
+     "explanation": "Cụm 'the second' đứng trước báo hiệu cấu trúc so sánh nhất với số thứ tự. Vì đã có 'the' nên với tính từ dài 'intelligent', ta chỉ điền 'most intelligent'."
+    }
+   ],
+   "hint": "Quan sát cụm 'the second' đã có sẵn trước chỗ trống để dùng so sánh nhất mà không lặp mạo từ.",
+   "translation": "Dịch: Josh là học sinh thông minh thứ hai trong lớp."
+  },
+  {
+   "id": "bt1_22",
+   "sentence": "Hanoi is amongst (polluted) [gap] cities in the world.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the most polluted"
+     ],
+     "explanation": "Câu có cụm 'amongst ... in the world' nên ta dùng so sánh nhất. 'Polluted' là tính từ dài nên ta dùng 'the most polluted'."
+    }
+   ],
+   "hint": "Chú ý cụm 'amongst ... cities in the world' báo hiệu phạm vi so sánh nhất.",
+   "translation": "Dịch: Hà Nội nằm trong số những thành phố ô nhiễm nhất trên thế giới."
+  },
+  {
+   "id": "bt1_23",
+   "sentence": "By far, this is (stunning) [gap] scene I have ever seen.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the most stunning"
+     ],
+     "explanation": "Cụm 'By far' và 'I have ever seen' là dấu hiệu điển hình của so sánh nhất. 'Stunning' là tính từ dài nên ta dùng 'the most stunning'."
+    }
+   ],
+   "hint": "Để ý các dấu hiệu 'By far' và thì hiện tại hoàn thành 'I have ever seen'.",
+   "translation": "Dịch: Cho đến nay, đây là cảnh tượng tuyệt đẹp nhất mà tôi từng thấy."
+  },
+  {
+   "id": "bt1_24",
+   "sentence": "He seems to be (tall) [gap] amongst the children at his age.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the tallest"
+     ],
+     "explanation": "Cụm 'amongst the children' báo hiệu so sánh nhất. 'Tall' là tính từ ngắn nên ta dùng cấu trúc 'the + adj-est'."
+    }
+   ],
+   "hint": "Chú ý phạm vi so sánh 'amongst the children at his age' để chọn cấp độ so sánh nhất.",
+   "translation": "Dịch: Cậu bé có vẻ là người cao nhất trong số những đứa trẻ bằng tuổi."
+  },
+  {
+   "id": "bt1_25",
+   "sentence": "We had a great holiday. It was one of (enjoyable) [gap] holidays we've ever had.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the most enjoyable"
+     ],
+     "explanation": "Cụm 'one of' đi kèm 'we've ever had' yêu cầu dạng so sánh nhất. 'Enjoyable' là tính từ dài nên ta dùng 'the most enjoyable'."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc 'one of' kết hợp với 'we've ever had'.",
+   "translation": "Dịch: Chúng tôi đã có một kỳ nghỉ tuyệt vời. Đó là một trong những kỳ nghỉ thú vị nhất mà chúng tôi từng có."
+  },
+  {
+   "id": "bt1_26",
+   "sentence": "It was an awful day. It was (bad) [gap] day of my life.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the worst"
+     ],
+     "explanation": "Cụm 'of my life' báo hiệu so sánh nhất. 'Bad' là tính từ bất quy tắc, sang so sánh nhất là 'the worst'."
+    }
+   ],
+   "hint": "Chú ý cụm 'of my life' và nhớ dạng so sánh nhất bất quy tắc của tính từ 'bad'.",
+   "translation": "Dịch: Đó là một ngày kinh khủng. Đó là ngày tồi tệ nhất trong cuộc đời tôi."
+  },
+  {
+   "id": "bt1_27",
+   "sentence": "The United States is very large, but Canada is (large) [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "larger"
+     ],
+     "explanation": "Câu so sánh giữa hai quốc gia (the United States và Canada) nên ta dùng so sánh hơn. 'Large' tận cùng bằng '-e' nên chỉ cần thêm '-r'."
+    }
+   ],
+   "hint": "Xác định số lượng đối tượng được so sánh là hai quốc gia (Mỹ và Canada).",
+   "translation": "Dịch: Hoa Kỳ rất lớn, nhưng Canada còn lớn hơn."
+  },
+  {
+   "id": "bt1_28",
+   "sentence": "She is by far (rich) [gap] woman in Vietnam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the richest"
+     ],
+     "explanation": "Cụm 'by far' kết hợp với 'in Vietnam' báo hiệu so sánh nhất. 'Rich' là tính từ ngắn nên ta dùng 'the richest'."
+    }
+   ],
+   "hint": "Để ý cụm 'by far' và phạm vi 'in Vietnam' để áp dụng cấu trúc so sánh nhất.",
+   "translation": "Dịch: Bà ấy là người phụ nữ giàu nhất Việt Nam."
+  },
+  {
+   "id": "bt1_29",
+   "sentence": "I think that he is one of (boring) [gap] people in the world.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "the most boring"
+     ],
+     "explanation": "Cụm 'one of ... in the world' báo hiệu so sánh nhất. 'Boring' là tính từ dài nên ta dùng 'the most boring'."
+    }
+   ],
+   "hint": "Chú ý cấu trúc 'one of' và phạm vi 'in the world'.",
+   "translation": "Dịch: Tôi nghĩ anh ta là một trong những người nhàm chán nhất trên thế giới."
+  },
+  {
+   "id": "bt1_30",
+   "sentence": "I have had the (happy) [gap] days in my life.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "happiest"
+     ],
+     "explanation": "⚠️ Đáp án sách in 'the happiness' là lỗi in; đúng là 'happiest' (the happiest days). Mạo từ 'the' và cụm 'in my life' báo hiệu so sánh nhất. 'Happy' là tính từ 2 âm tiết tận cùng bằng '-y' nên đổi 'y' thành 'i' rồi thêm '-est'."
+    }
+   ],
+   "hint": "Quan sát mạo từ 'the' đã có sẵn trước chỗ trống và phạm vi 'in my life'.",
+   "translation": "Dịch: Tôi đã có những ngày hạnh phúc nhất trong cuộc đời mình."
+  }
+ ]
+}

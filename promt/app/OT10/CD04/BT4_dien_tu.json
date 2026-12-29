@@ -1,0 +1,161 @@
+{
+ "title": "BT 4. Hoàn thành câu bằng cách điền từ thích hợp vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **tiểu từ / giới từ** còn thiếu (có thể gồm 2 từ) để tạo cụm động từ đúng.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "Peter always looks [gap] to his senior colleagues.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "'look up to' nghĩa là kính trọng, ngưỡng mộ ai đó."
+    }
+   ],
+   "hint": "Peter luôn ngưỡng mộ, kính trọng các đồng nghiệp cấp cao hơn.",
+   "translation": "Dịch: Peter luôn kính trọng các đồng nghiệp cấp cao của mình."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "Mary is going [gap] a singing competition.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in for"
+     ],
+     "explanation": "'go in for' nghĩa là tham gia (một cuộc thi, kỳ thi)."
+    }
+   ],
+   "hint": "Cần cụm từ đi với 'go' mang nghĩa tham gia một cuộc thi hát.",
+   "translation": "Dịch: Mary sắp tham gia một cuộc thi hát."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "Nothing can make [gap] the loss of my cat.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "up for"
+     ],
+     "explanation": "'make up for' nghĩa là đền bù, bù đắp cho (mất mát, thiệt hại)."
+    }
+   ],
+   "hint": "Không gì có thể bù đắp được sự mất mát của con mèo.",
+   "translation": "Dịch: Không gì có thể bù đắp được sự mất mát con mèo của tôi."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "Jim didn't work yesterday because he came [gap] flu.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "down with"
+     ],
+     "explanation": "'come down with' nghĩa là mắc bệnh, bị nhiễm (cúm, cảm lạnh...)."
+    }
+   ],
+   "hint": "Cụm từ với 'come' mang nghĩa mắc một căn bệnh nhẹ như cảm cúm.",
+   "translation": "Dịch: Hôm qua Jim không đi làm vì cậu ấy bị cúm."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "My mother always reminds me to stay [gap] bad people.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "away from"
+     ],
+     "explanation": "'stay away from' nghĩa là tránh xa ai hoặc cái gì."
+    }
+   ],
+   "hint": "Mẹ luôn nhắc nhở tôi phải tránh xa người xấu.",
+   "translation": "Dịch: Mẹ tôi luôn nhắc nhở tôi phải tránh xa những người xấu."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "As a child, I used to wait [gap] the present from Santa Claus.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "up for",
+      "for"
+     ],
+     "explanation": "'wait up for' nghĩa là thức chờ ai/cái gì. Nếu chỉ đơn thuần là chờ đợi thì dùng 'wait for'."
+    }
+   ],
+   "hint": "Hồi nhỏ tôi thường thức chờ quà từ ông già Noel.",
+   "translation": "Dịch: Hồi nhỏ, tôi thường thức chờ món quà từ ông già Noel."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "I can't put [gap] his selfishness any more.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "up with"
+     ],
+     "explanation": "'put up with' nghĩa là chịu đựng ai đó hoặc tính xấu của họ."
+    }
+   ],
+   "hint": "Cần hoàn thiện cụm động từ bắt đầu bằng 'put' mang nghĩa chịu đựng.",
+   "translation": "Dịch: Tôi không thể chịu đựng được sự ích kỷ của anh ấy nữa."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "They argue a lot. They seem to never get [gap] each other.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on with",
+      "along with"
+     ],
+     "explanation": "'get on with' hoặc 'get along with' đều nghĩa là hòa thuận, hòa hợp với ai đó."
+    }
+   ],
+   "hint": "Họ cãi nhau nhiều vì dường như không bao giờ hòa hợp với nhau.",
+   "translation": "Dịch: Họ cãi nhau rất nhiều. Họ dường như không bao giờ hòa hợp với nhau."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "Last year we went [gap] an operation.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "through"
+     ],
+     "explanation": "'go through' nghĩa là trải qua (một chuyện khó khăn, ca phẫu thuật...)."
+    }
+   ],
+   "hint": "Cần giới từ đi với 'went' mang nghĩa trải qua một ca phẫu thuật.",
+   "translation": "Dịch: Năm ngoái chúng tôi đã trải qua một ca phẫu thuật."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "Last week we got [gap] all the old furniture and bought new ones.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rid of"
+     ],
+     "explanation": "'get rid of' nghĩa là loại bỏ, vứt bỏ thứ gì không còn cần thiết nữa."
+    }
+   ],
+   "hint": "Họ đã loại bỏ toàn bộ đồ nội thất cũ để mua đồ mới.",
+   "translation": "Dịch: Tuần trước chúng tôi đã bỏ đi toàn bộ đồ nội thất cũ và mua đồ mới."
+  }
+ ]
+}

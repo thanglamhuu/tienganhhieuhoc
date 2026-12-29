@@ -1,0 +1,245 @@
+{
+ "title": "BT 4. Chia dạng đúng của động từ trong ngoặc với \"to V / V-ing\"",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc ở dạng **to V** hoặc **V-ing** (gõ cả *not* nếu có).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "Robert promised (keep) [gap] it as a secret.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to keep"
+     ],
+     "explanation": "Cấu trúc với động từ tường thuật lời hứa: promise + to V (hứa sẽ làm gì)."
+    }
+   ],
+   "hint": "Ghi nhớ dạng động từ đi sau động từ tường thuật 'promise' (hứa).",
+   "translation": "Dịch: Robert hứa sẽ giữ bí mật điều đó."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "The doctor advised him (stop) [gap] smoking and (eat) [gap] more vegetables.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to stop"
+     ],
+     "explanation": "Cấu trúc: advise + O + to V (khuyên ai đó làm gì)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to eat",
+      "eat"
+     ],
+     "explanation": "Vế song song sau 'and' cũng theo cấu trúc advise sb to V: (to) eat."
+    }
+   ],
+   "hint": "Xác định cấu trúc khuyên bảo ai làm gì với động từ 'advise' có tân ngữ đi kèm.",
+   "translation": "Dịch: Bác sĩ khuyên anh ấy bỏ thuốc lá và ăn nhiều rau hơn."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "I couldn't move the piano alone, so I asked Tom (give) [gap] me a hand.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to give"
+     ],
+     "explanation": "Cấu trúc: ask + O + to V (nhờ/yêu cầu ai đó làm gì)."
+    }
+   ],
+   "hint": "Áp dụng cấu trúc nhờ vả/yêu cầu ai làm gì với động từ 'ask + O'.",
+   "translation": "Dịch: Tôi không thể tự di chuyển cây đàn piano, vì vậy tôi đã nhờ Tom giúp một tay."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "Lisa told her boyfriend (not smoke) [gap] in her dining room.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "not to smoke"
+     ],
+     "explanation": "Cấu trúc phủ định: tell + O + not to V (bảo ai đó không được làm gì)."
+    }
+   ],
+   "hint": "Chú ý vị trí của 'not' trong cấu trúc câu mệnh lệnh phủ định với 'tell + O'.",
+   "translation": "Dịch: Lisa bảo bạn trai không được hút thuốc trong phòng ăn của cô ấy."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "My parents reminded me (plant) [gap] the flowers.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to plant"
+     ],
+     "explanation": "Cấu trúc: remind + O + to V (nhắc nhở ai đó làm gì)."
+    }
+   ],
+   "hint": "Ghi nhớ cấu trúc nhắc nhở ai làm gì đi với động từ 'remind'.",
+   "translation": "Dịch: Bố mẹ nhắc tôi trồng hoa."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "The boy admitted (not do) [gap] the homework.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "not doing",
+      "not having done"
+     ],
+     "explanation": "Cấu trúc: admit + (not) V-ing / having V3/ed (thừa nhận đã không làm gì)."
+    }
+   ],
+   "hint": "Xác định dạng động từ theo sau động từ 'admit' (thừa nhận) ở thể phủ định.",
+   "translation": "Dịch: Cậu bé thừa nhận đã không làm bài tập về nhà."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "Our grandparents used to suggest (wear) [gap] sunglasses when we were out on bright sunny days.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wearing"
+     ],
+     "explanation": "Cấu trúc: suggest + V-ing (gợi ý làm gì)."
+    }
+   ],
+   "hint": "Ghi nhớ dạng động từ theo sau trực tiếp động từ 'suggest' (gợi ý).",
+   "translation": "Dịch: Ông bà chúng tôi thường gợi ý đeo kính râm khi chúng tôi ra ngoài vào những ngày nắng gắt."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "Robert offered (help) [gap] Carlo do the dishes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to help"
+     ],
+     "explanation": "Cấu trúc: offer + to V (đề nghị làm gì)."
+    }
+   ],
+   "hint": "Ghi nhớ cấu trúc đề nghị giúp đỡ đi với động từ 'offer'.",
+   "translation": "Dịch: Robert đề nghị giúp Carlo rửa bát."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "The captain ordered his men (abandon) [gap] the ship immediately.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to abandon"
+     ],
+     "explanation": "Cấu trúc: order + O + to V (ra lệnh cho ai đó làm gì)."
+    }
+   ],
+   "hint": "Xác định cấu trúc ra lệnh ai làm gì với 'order + O'.",
+   "translation": "Dịch: Thuyền trưởng ra lệnh cho thủy thủ đoàn rời tàu ngay lập tức."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "Tom promised (give) [gap] Janet the answer by the end of the week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to give"
+     ],
+     "explanation": "Cấu trúc: promise + to V (hứa sẽ làm gì)."
+    }
+   ],
+   "hint": "Áp dụng quy tắc chia động từ sau 'promise'.",
+   "translation": "Dịch: Tom hứa sẽ cho Janet câu trả lời vào cuối tuần."
+  },
+  {
+   "id": "bt4_11",
+   "sentence": "Jane criticized Frank for (disclose) [gap] their confidential report to the press.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "disclosing",
+      "having disclosed"
+     ],
+     "explanation": "Sau giới từ 'for' dùng danh động từ: criticize + O + for + V-ing / having V3/ed (chỉ trích ai vì đã làm gì)."
+    }
+   ],
+   "hint": "Chú ý giới từ 'for' đứng ngay trước chỗ trống trong cấu trúc 'criticize sb for...'.",
+   "translation": "Dịch: Jane chỉ trích Frank vì đã tiết lộ báo cáo mật của họ cho báo chí."
+  },
+  {
+   "id": "bt4_12",
+   "sentence": "The kidnappers threatened (kill) [gap] our boy if we did not pay the ransom.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to kill"
+     ],
+     "explanation": "Cấu trúc: threaten + to V (đe dọa sẽ làm gì)."
+    }
+   ],
+   "hint": "Ghi nhớ cấu trúc đe dọa làm gì đi với động từ 'threaten'.",
+   "translation": "Dịch: Những kẻ bắt cóc đe dọa sẽ giết con trai chúng tôi nếu chúng tôi không trả tiền chuộc."
+  },
+  {
+   "id": "bt4_13",
+   "sentence": "John apologized to his Mum for (break) [gap] his promise.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "breaking",
+      "having broken"
+     ],
+     "explanation": "Cấu trúc: apologize to sb for + V-ing / having V3/ed (xin lỗi ai vì đã làm gì)."
+    }
+   ],
+   "hint": "Chú ý giới từ 'for' trong cấu trúc xin lỗi ai vì đã làm gì.",
+   "translation": "Dịch: John xin lỗi mẹ vì đã thất hứa."
+  },
+  {
+   "id": "bt4_14",
+   "sentence": "Steve warned Mike (not touch) [gap] the wires as it might be deadly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "not to touch"
+     ],
+     "explanation": "Cấu trúc: warn + O + not to V (cảnh báo ai đó không được làm gì)."
+    }
+   ],
+   "hint": "Dựa vào ngữ cảnh 'as it might be deadly' (vì nó có thể gây chết người) để xác định nghĩa phủ định và cấu trúc với 'warn + O'.",
+   "translation": "Dịch: Steve cảnh báo Mike không được chạm vào dây điện vì nó có thể gây chết người."
+  },
+  {
+   "id": "bt4_15",
+   "sentence": "Nam criticized Lan for (have) [gap] told the truth.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "having"
+     ],
+     "explanation": "Sau giới từ 'for' dùng V-ing kết hợp với 'told' tạo thành dạng phân từ hoàn thành: criticize + O + for + having + V3/ed."
+    }
+   ],
+   "hint": "Chú ý giới từ 'for' đứng trước chỗ trống và phân từ 'told' đứng ngay sau.",
+   "translation": "Dịch: Nam chỉ trích Lan vì đã nói ra sự thật."
+  }
+ ]
+}

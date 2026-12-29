@@ -62,6 +62,9 @@ export default function QuizCSVImport({
             const choiceC = row[choiceCKey];
             const choiceD = row[choiceDKey];
             const explanation = row[explanationKey];
+            const hintKey = Object.keys(row).find(k => k.toLowerCase() === 'hint');
+            const translationKey = Object.keys(row).find(k => k.toLowerCase() === 'translation');
+            const instructionKey = Object.keys(row).find(k => k.toLowerCase() === 'instruction' || k.toLowerCase() === 'passage');
 
             return {
               rawQuestion: question,
@@ -70,7 +73,10 @@ export default function QuizCSVImport({
               rawChoiceB: choiceB,
               rawChoiceC: choiceC,
               rawChoiceD: choiceD,
-              rawExplanation: explanation
+              rawExplanation: explanation,
+              rawHint: hintKey ? row[hintKey] : "",
+              rawTranslation: translationKey ? row[translationKey] : "",
+              rawInstruction: instructionKey ? row[instructionKey] : ""
             };
           })
           .filter((item) => {
@@ -132,8 +138,18 @@ export default function QuizCSVImport({
               options,
               correctAnswerIndex: correctAnswerIndex >= 0 ? correctAnswerIndex : 0,
               explanation: item.rawExplanation?.toString()?.trim() || "",
+              ...(item.rawHint?.toString()?.trim() ? { hint: item.rawHint.toString().trim() } : {}),
+              ...(item.rawTranslation?.toString()?.trim() ? { translation: item.rawTranslation.toString().trim() } : {}),
             };
           });
+
+        // Cột tùy chọn "instruction"/"passage": lấy giá trị khác rỗng đầu tiên làm đề bài chung (vd. đoạn văn bài đọc)
+        const csvInstruction = (data as any[])
+          .map((row: any) => {
+            const k = Object.keys(row || {}).find((x) => x.toLowerCase() === "instruction" || x.toLowerCase() === "passage");
+            return k ? String(row[k] ?? "").trim() : "";
+          })
+          .find((v: string) => v) || "";
 
         if (!questions.length) {
           alert("Không tìm thấy câu hỏi hợp lệ trong CSV. Vui lòng kiểm tra lại tên cột (question, correct, choiceA, choiceB, choiceC, choiceD, explanation).");
@@ -150,6 +166,7 @@ export default function QuizCSVImport({
               title: "Trắc nghiệm từ File CSV",
               type: "imported",
               questions,
+              ...(csvInstruction ? { instruction: csvInstruction } : {}),
               createdAt: new Date().toISOString(),
             },
           );

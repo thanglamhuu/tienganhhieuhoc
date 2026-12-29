@@ -1,0 +1,24 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 3: Câu phức (Complex Sentences)", bài tập "BT 3. Điền liên từ thích hợp vào chỗ trống để hoàn thành những câu sau". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "alt": mảng, mỗi chỗ trống một mảng các đáp án KHÁC cũng đúng ngữ pháp và hợp nghĩa (chưa có trong đáp án đã cho), không có thì [];
+5) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"alt":[[...],...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. ___ it's pouring with rain, we are going for a walk in the park.  → đáp án: Although/Though/Even though
+2. ___ she hands in the assignment before Tuesday, she will get a very bad mark.  → đáp án: Unless
+3. He decided to trust Jim this time ___ he was not an honest man.  → đáp án: although/though/even though
+4. Jennifer decided to break up with Peter ___ he didn't spend much time with her.  → đáp án: because/as/since
+5. Danny bought a new car ___ his old car was still in good condition.  → đáp án: although/though/even though
+6. I will be in great trouble ___ my mother knows my final test scores.  → đáp án: if/when/once
+7. Janice will have finished the report ___ the time you receive the letter.  → đáp án: by
+8. The concert will be cancelled ___ no more tickets are sold.  → đáp án: if
+9. Children are not allowed to enter this place ___ they are accompanied by adults.  → đáp án: unless
+10. You should bring your coats ___ the temperature falls at night.  → đáp án: in case
+11. ___ my sister doesn't like eating salad, she eats it regularly to keep fit.  → đáp án: Although/Though/Even though
+12. I won't come to Jim's party ___ he invites me.  → đáp án: even if
+13. ___ you tell me the truth, I can't help you.  → đáp án: Unless
+14. ___ the firemen arrived, the fire had already been put out by the local residents.  → đáp án: When/By the time/Before
+15. You can leave early ___ you want to.  → đáp án: if

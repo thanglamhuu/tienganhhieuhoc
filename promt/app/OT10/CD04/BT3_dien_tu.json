@@ -1,0 +1,185 @@
+{
+ "title": "BT 3. Hoàn thành các câu sau đây bằng những cụm động từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Dùng cụm động từ trong khung (chia dạng đúng) để hoàn thành câu.",
+ "wordBank": [
+  "cut down on",
+  "deal with",
+  "hold on",
+  "take up",
+  "count on",
+  "put up with",
+  "turn down",
+  "come down with",
+  "tell off",
+  "bring out"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "This singer will [gap] a new album this year.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bring out"
+     ],
+     "explanation": "'bring out' nghĩa là phát hành, xuất bản, cho ra mắt (sản phẩm, album nhạc, sách). Sau 'will' dùng động từ nguyên thể."
+    }
+   ],
+   "hint": "Chọn cụm động từ mang nghĩa phát hành, cho ra mắt một album mới.",
+   "translation": "Dịch: Ca sĩ này sẽ phát hành một album mới trong năm nay."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "Peter is very reliable. You can [gap] him.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "count on"
+     ],
+     "explanation": "'count on' nghĩa là tin cậy, dựa vào ai đó. Sau động từ khuyết thiếu 'can' dùng nguyên thể."
+    }
+   ],
+   "hint": "Peter rất đáng tin cậy, nên bạn có thể tin tưởng, dựa vào anh ấy.",
+   "translation": "Dịch: Peter rất đáng tin cậy. Bạn có thể tin tưởng vào anh ấy."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "You should [gap] your essay [gap] 500 words.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cut"
+     ],
+     "explanation": "'cut ... down' là cụm động từ tách được, tân ngữ 'your essay' đứng giữa."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "down to",
+      "down on"
+     ],
+     "explanation": "Điền 'down to' (giảm xuống còn mức cụ thể) hoặc 'down on' (theo cụm từ trong hộp từ)."
+    }
+   ],
+   "hint": "Cần tách cụm động từ mang nghĩa cắt giảm bài luận xuống còn 500 từ.",
+   "translation": "Dịch: Bạn nên cắt giảm bài luận của mình xuống còn 500 từ."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "Jim is depressed as he has been [gap] by five companies so far.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "turned down"
+     ],
+     "explanation": "'turn down' nghĩa là từ chối. Ở thể bị động thì hiện tại hoàn thành ('has been + V3/ed') chia thành 'turned down'."
+    }
+   ],
+   "hint": "Jim chán nản vì bị năm công ty từ chối (chú ý thể bị động 'has been ___').",
+   "translation": "Dịch: Jim đang chán nản vì cho đến nay cậu ấy đã bị năm công ty từ chối."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "I can't [gap] such disturbing noise any more.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "put up with"
+     ],
+     "explanation": "'put up with' nghĩa là chịu đựng (ai hoặc điều gì khó chịu). Sau 'can't' giữ nguyên thể."
+    }
+   ],
+   "hint": "Tôi không thể chịu đựng được tiếng ồn khó chịu này nữa.",
+   "translation": "Dịch: Tôi không thể chịu đựng được tiếng ồn khó chịu như vậy thêm nữa."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "My mother is always [gap] me [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "telling"
+     ],
+     "explanation": "'tell somebody off' nghĩa là rầy la, mắng mỏ ai. Sau 'is always' dùng dạng V-ing là 'telling off'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Tiểu từ 'off' đứng sau tân ngữ 'me': tell sb off (la rầy ai)."
+    }
+   ],
+   "hint": "Cấu trúc 'is always + V-ing' diễn tả hành động lặp đi lặp lại gây khó chịu (mẹ luôn mắng tôi).",
+   "translation": "Dịch: Mẹ tôi lúc nào cũng mắng tôi."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "Mr. Smith has [gap] golf.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "taken up"
+     ],
+     "explanation": "'take up' nghĩa là bắt đầu một sở thích hay môn thể thao mới. Chia quá khứ phân từ sau 'has' là 'taken up'."
+    }
+   ],
+   "hint": "Ông Smith đã bắt đầu chơi môn thể thao mới là golf (chú ý thì hiện tại hoàn thành 'has ___').",
+   "translation": "Dịch: Ông Smith đã bắt đầu chơi golf."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "Are you tired of [gap] complaints from your customers?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "dealing with"
+     ],
+     "explanation": "'deal with' nghĩa là giải quyết, xử lý (khiếu nại của khách hàng). Sau 'tired of' dùng V-ing là 'dealing with'."
+    }
+   ],
+   "hint": "Sau giới từ 'of', động từ phải ở dạng V-ing, mang nghĩa giải quyết khiếu nại.",
+   "translation": "Dịch: Bạn có thấy mệt mỏi khi phải giải quyết các khiếu nại từ khách hàng không?"
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "How are you now? I heard that you [gap] flu last week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "came down with"
+     ],
+     "explanation": "'come down with' nghĩa là mắc bệnh (cảm cúm, ốm vặt). Chia quá khứ đơn theo 'last week' thành 'came down with'."
+    }
+   ],
+   "hint": "Có dấu hiệu 'last week' (quá khứ đơn), cần cụm từ mang nghĩa bị ốm/nhiễm bệnh cúm.",
+   "translation": "Dịch: Giờ bạn thấy thế nào rồi? Tôi nghe nói tuần trước bạn bị cúm."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "[gap]! I think we've got lost. This isn't the right road.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Hold on"
+     ],
+     "explanation": "'Hold on' nghĩa là chờ một chút, khoan đã (dùng để ngắt lời hoặc dừng lại khi phát hiện nhầm đường)."
+    }
+   ],
+   "hint": "Cần cụm từ cảm thán ở đầu câu mang nghĩa 'Khoan đã! Chờ chút!'.",
+   "translation": "Dịch: Khoan đã! Tôi nghĩ chúng ta bị lạc rồi. Đây không phải là đường đúng."
+  }
+ ]
+}

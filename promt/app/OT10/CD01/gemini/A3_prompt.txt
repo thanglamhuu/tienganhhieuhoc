@@ -1,0 +1,48 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Bài tập "A. Phát âm – BT 3. Chọn từ có phần gạch chân phát âm khác với các từ còn lại" (phần trong ngoặc vuông [ ] là phần được gạch chân, chọn từ có phần gạch chân phát âm khác). Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai hoặc câu có hơn một đáp án hợp lý thì ghi vào "check";
+2) viết "hint": gợi ý làm bài ngắn (1 câu), chỉ nhắc quy tắc cần nhớ, KHÔNG nêu từ nào là đáp án và KHÔNG nêu âm của đáp án;
+3) viết "explain": giải thích tiếng Việt ngắn gọn, có phiên âm IPA Anh-Anh của cả 4 từ và chỉ rõ vì sao đáp án khác;
+4) viết "vi": nghĩa tiếng Việt ngắn của 4 từ theo dạng "A. từ: nghĩa; B. ...".
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"" ,"hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A. h[ea]d  B. pl[ea]se  C. h[ea]vy  D. m[ea]sure  → đáp án: B
+2. A. n[o]te  B. gl[o]ves  C. s[o]me  D. [o]ther  → đáp án: A
+3. A. n[ow]  B. h[ow]  C. bl[ow]  D. am[ou]nt  → đáp án: C
+4. A. d[ear]  B. y[ear]  C. w[ear]  D. disapp[ear]  → đáp án: C
+5. A. h[a]te  B. p[a]n  C. c[a]rrot  D. m[a]tter  → đáp án: A
+6. A. improv[ed]  B. return[ed]  C. arriv[ed]  D. stopp[ed]  → đáp án: D
+7. A. nerv[ou]s  B. sc[ou]t  C. h[ou]sehold  D. m[ou]se  → đáp án: A
+8. A. favor[i]te  B. f[i]nd  C. outs[i]de  D. l[i]brary  → đáp án: A
+9. A. l[a]st  B. t[a]ste  C. f[a]st  D. t[a]sk  → đáp án: B
+10. A. f[u]ture  B. s[u]mmer  C. n[u]mber  D. dr[u]mmer  → đáp án: A
+11. A. t[i]me  B. k[i]nd  C. b[i]d  D. n[i]ce  → đáp án: C
+12. A. h[ar]d  B. c[ar]ry  C. c[ar]d  D. y[ar]d  → đáp án: B
+13. A. m[y]  B. bab[y]  C. sp[y]  D. cr[y]  → đáp án: B
+14. A. w[e]ll  B. g[e]t  C. s[e]nd  D. pr[e]tty  → đáp án: D
+15. A. w[ea]ther  B. r[ea]dy  C. m[ea]n  D. h[ea]d  → đáp án: C
+16. A. br[ea]k  B. m[ea]n  C. pl[ea]se  D. m[ea]t  → đáp án: A
+17. A. l[u]cky  B. p[u]nish  C. p[u]ll  D. h[u]ngry  → đáp án: C
+18. A. pl[a]net  B. ch[a]racter  C. h[a]ppy  D. classm[a]te  → đáp án: D
+19. A. l[e]tter  B. tw[e]lve  C. p[e]rson  D. s[e]ntence  → đáp án: C
+20. A. h[u]mor  B. m[u]sic  C. c[u]cumber  D. s[u]n  → đáp án: D
+21. A. f[a]vorite  B. n[a]me  C. h[a]ppy  D. d[a]nger  → đáp án: C
+22. A. [e]nd  B. h[e]lp  C. s[e]t  D. b[e]fore  → đáp án: D
+23. A. ph[o]to  B. h[o]ld  C. f[o]rk  D. sl[o]w  → đáp án: C
+24. A. tr[ai]n  B. w[ai]t  C. afr[ai]d  D. ch[ai]r  → đáp án: D
+25. A. h[a]bit  B. p[a]per  C. t[a]ble  D. gr[a]de  → đáp án: A
+26. A. m[ea]ning  B. h[ea]rt  C. pl[ea]se  D. sp[ea]k  → đáp án: B
+27. A. l[i]ght  B. k[i]nd  C. [i]ntelligent  D. underl[i]ne  → đáp án: C
+28. A. c[o]me  B. m[o]re  C. m[o]ney  D. s[o]mebody  → đáp án: B
+29. A. com[b]  B. clim[b]  C. bom[b]  D. [b]aby  → đáp án: D
+30. A. n[a]tion  B. n[a]tional  C. n[a]tionality  D. intern[a]tional  → đáp án: A
+31. A. b[a]nk  B. p[a]per  C. expl[ai]n  D. s[a]me  → đáp án: A
+32. A. f[u]n  B. s[u]n  C. s[u]permarket  D. l[u]nch  → đáp án: C
+33. A. d[i]fferent  B. l[i]terature  C. t[i]dy  D. f[i]nger  → đáp án: C
+34. A. c[a]t  B. f[a]t  C. f[a]ther  D. [a]pple  → đáp án: C
+35. A. d[au]nt  B. astron[au]t  C. v[au]lting  D. [au]nt  → đáp án: D
+36. A. cl[ea]r  B. tr[ea]sure  C. spr[ea]d  D. dr[ea]d  → đáp án: A
+37. A. ab[ou]t  B. sh[ou]t  C. w[ou]nded  D. c[ou]nt  → đáp án: C
+38. A. n[o]ne  B. d[o]zen  C. y[o]ungster  D. h[o]me  → đáp án: D
+39. A. cruc[ial]  B. part[ial]  C. mater[ial]  D. financ[ial]  → đáp án: C
+40. A. m[a]jor  B. n[a]tive  C. s[a]ilor  D. [a]pplicant  → đáp án: D

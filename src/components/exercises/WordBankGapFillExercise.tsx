@@ -8,6 +8,7 @@ import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import { isTeacherRole } from "../../utils/roles";
   import InputGap from "./InputGap";
+import { HintTranslateBar } from "./RichInline";
 
 // Helper to extract gaps from a question
 const getQuestionGaps = (q: any) => {
@@ -602,6 +603,8 @@ export default function WordBankGapFillExercise({
                     </span>
                   )}
                 </div>
+
+                <HintTranslateBar hint={q.hint} translation={q.translation} />
 
                 {/* Individual Gap Explanations & Correct Answers list */}
                 {isSubmitted && showAnswers && (

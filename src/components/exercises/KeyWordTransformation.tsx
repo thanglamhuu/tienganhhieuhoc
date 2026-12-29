@@ -7,6 +7,7 @@ import { UserProfile, QuizSection, QuizQuestion } from "../../types";
 import { doc, setDoc, updateDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import { isTeacherRole } from "../../utils/roles";
+import { HintTranslateBar } from "./RichInline";
 
 export interface KeyWordTransformationProps {
   quiz: QuizSection;
@@ -96,7 +97,8 @@ export default function KeyWordTransformation({
     } else if (Array.isArray(rawAccepted)) {
       rawAccepted.forEach((item: any) => {
         if (typeof item === "string") {
-          normalizedAcceptedList.push(...item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean));
+          // Mỗi phần tử mảng là một đáp án trọn vẹn (có thể chứa dấu phẩy) → chỉ tách theo xuống dòng
+          normalizedAcceptedList.push(...item.split(/\n+/).map((x: string) => x.trim()).filter(Boolean));
         } else if (item) {
           normalizedAcceptedList.push(String(item).trim());
         }
@@ -216,7 +218,7 @@ export default function KeyWordTransformation({
       } else if (Array.isArray(rawAns)) {
         answersArray = rawAns.flatMap((item: any) =>
           typeof item === "string"
-            ? item.split(/[\n,]+/).map((x: string) => x.trim()).filter(Boolean)
+            ? item.split(/\n+/).map((x: string) => x.trim()).filter(Boolean)
             : [String(item).trim()]
         ).filter(Boolean);
       } else if (q.answer) {
@@ -344,9 +346,9 @@ export default function KeyWordTransformation({
                       {/* Original Sentence */}
                       <div className="text-slate-700 font-medium text-base select-text leading-relaxed">
                         {q.firstSentence}
-                        <span className="ml-3 font-mono bg-indigo-50 border border-indigo-100 text-indigo-700 font-extrabold uppercase px-2.5 py-0.5 rounded-lg text-xs tracking-wider inline-block">
+                        {q.keyword && <span className="ml-3 font-mono bg-indigo-50 border border-indigo-100 text-indigo-700 font-extrabold uppercase px-2.5 py-0.5 rounded-lg text-xs tracking-wider inline-block">
                           {q.keyword}
-                        </span>
+                        </span>}
                       </div>
 
 
@@ -361,11 +363,11 @@ export default function KeyWordTransformation({
                         <div className="relative inline-block">
                           <input
                             type="text"
-                            placeholder="Nhập 2-5 từ..."
+                            placeholder={q.keyword ? "Nhập 2-5 từ..." : "Viết tiếp câu..."}
                             disabled={isSubmitted}
                             value={userVal}
                             onChange={(e) => handleInputChange(q.id, e.target.value)}
-                            className={`tahhInputGap w-60  ${inputBorderClass}`}
+                            className={`tahhInputGap ${q.keyword ? "w-60" : "w-full sm:w-[28rem]"}  ${inputBorderClass}`}
                           />
 
                           {/* Floating Status Check/X Icons */}
@@ -389,11 +391,20 @@ export default function KeyWordTransformation({
                     </div>
                   </div>
 
+                  <div className="pl-7"><HintTranslateBar hint={q.hint} translation={q.translation} /></div>
+
                   {/* Feedback explanation or correction show */}
                   {isSubmitted && (
                     <div className="pl-9 space-y-1">
                       <p className="tahhGt">
-                        Đáp án đúng: {Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers.join(' / ') : (q.answer || "")}
+                        Đáp án đúng: {(() => {
+                          const list = Array.isArray(q.acceptedAnswers) ? q.acceptedAnswers : [];
+                          // Bài viết lại câu (không keyword): chỉ hiện các câu đầy đủ, bỏ biến thể "phần tiếp theo"
+                          const full = !q.keyword && beforeText.trim()
+                            ? list.filter((a) => cleanStr(a).startsWith(cleanStr(beforeText)))
+                            : [];
+                          return full.length ? full.join(" / ") : (list.length ? list.join(" / ") : (q.answer || ""));
+                        })()}
                       </p>
                       {(q.explanation || q.explain || q.explaination) && (
                         <p className="tahhGt whitespace-pre-line">
@@ -412,7 +423,9 @@ export default function KeyWordTransformation({
         {!isSubmitted && (
           <div className="flex items-center gap-2 bg-indigo-50 border border-indigo-150 rounded-xl p-3.5 text-xs text-indigo-700">
             <HelpCircle size={16} className="shrink-0" />
-            <span>Viết lại câu sử dụng đúng keyword cho sẵn mà không được thay đổi dạng của keyword. Câu hoàn chỉnh phải chứa từ 2 đến 5 từ trong phần chỗ trống.</span>
+            <span>{quiz.questions?.some((q) => q.keyword)
+              ? "Viết lại câu sử dụng đúng keyword cho sẵn mà không được thay đổi dạng của keyword. Câu hoàn chỉnh phải chứa từ 2 đến 5 từ trong phần chỗ trống."
+              : "Viết tiếp câu thứ hai sao cho nghĩa không đổi so với câu gốc. Không cần gõ lại phần đầu câu đã cho; dấu câu và chữ hoa không ảnh hưởng kết quả."}</span>
           </div>
         )}
 

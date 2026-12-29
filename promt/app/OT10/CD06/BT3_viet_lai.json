@@ -1,0 +1,234 @@
+{
+ "title": "BT 3. Viết các câu sang câu gián tiếp dạng mệnh lệnh",
+ "type": "key_word_transformation",
+ "instruction": "Chuyển câu mệnh lệnh sang gián tiếp: **(not) to + V**. Bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "\"Fill in the form, Sir,\" the receptionist said.",
+   "keyword": "",
+   "secondSentenceTemplate": "The receptionist asked the guest ______",
+   "answer": "The receptionist asked the guest to fill in the form.",
+   "acceptedAnswers": [
+    "The receptionist asked the guest to fill in the form.",
+    "to fill in the form."
+   ],
+   "explanation": "Cấu trúc: S + asked + O + to V (bỏ từ xưng hô 'Sir').",
+   "hint": "Dùng cấu trúc câu mệnh lệnh khẳng định gián tiếp sau 'asked the guest'.",
+   "translation": "Dịch: Nhân viên lễ tân yêu cầu vị khách điền vào mẫu đơn."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "\"Take off your shoes,\" she told us.",
+   "keyword": "",
+   "secondSentenceTemplate": "She told us ______",
+   "answer": "She told us to take off our shoes.",
+   "acceptedAnswers": [
+    "She told us to take off our shoes.",
+    "to take off our shoes.",
+    "She told us to take our shoes off.",
+    "to take our shoes off."
+   ],
+   "explanation": "Cấu trúc câu mệnh lệnh khẳng định: S + told + O + to V ('take off your shoes' -> 'to take off our shoes').",
+   "hint": "Đổi tính từ sở hữu 'your' theo 'us' và thêm 'to' trước động từ nguyên mẫu.",
+   "translation": "Dịch: Cô ấy bảo chúng tôi cởi giày ra."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "\"Mind your own business,\" she told him.",
+   "keyword": "",
+   "secondSentenceTemplate": "She told him ______",
+   "answer": "She told him to mind his own business.",
+   "acceptedAnswers": [
+    "She told him to mind his own business.",
+    "to mind his own business."
+   ],
+   "explanation": "Áp dụng cấu trúc mệnh lệnh gián tiếp: S + told + O + to V.",
+   "hint": "Đổi 'your' theo tân ngữ 'him' và dùng dạng động từ 'to V'.",
+   "translation": "Dịch: Cô ấy bảo anh ta lo việc của mình đi."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "She said to him: \"Give me another glass of wine.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She told ______",
+   "answer": "She told him to give her another glass of wine.",
+   "acceptedAnswers": [
+    "She told him to give her another glass of wine.",
+    "him to give her another glass of wine."
+   ],
+   "explanation": "Cấu trúc: S + told + O + to V ('Give me' -> 'to give her').",
+   "hint": "Xác định đúng tân ngữ ('him'), đổi đại từ 'me' theo 'she' và dùng 'to V'.",
+   "translation": "Dịch: Cô ấy bảo anh ấy đưa cho cô ấy một ly rượu vang khác."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "She said to me: \"Bring me a book.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked me to bring her a book.",
+   "acceptedAnswers": [
+    "She asked me to bring her a book.",
+    "me to bring her a book."
+   ],
+   "explanation": "Cấu trúc câu yêu cầu: S + asked + O + to V.",
+   "hint": "Đặt tân ngữ 'me' sau 'asked', đổi đại từ 'me' trong ngoặc kép thành 'her' và thêm 'to'.",
+   "translation": "Dịch: Cô ấy nhờ tôi mang cho cô ấy một cuốn sách."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "The mother said to him: \"Open the window, please!\"",
+   "keyword": "",
+   "secondSentenceTemplate": "The mother told ______",
+   "answer": "The mother told him to open the window.",
+   "acceptedAnswers": [
+    "The mother told him to open the window.",
+    "him to open the window."
+   ],
+   "explanation": "Áp dụng cấu trúc mệnh lệnh gián tiếp: S + told + O + to V.",
+   "hint": "Bỏ từ lịch sự 'please', thêm tân ngữ 'him' và dùng 'to V'.",
+   "translation": "Dịch: Người mẹ bảo cậu ấy mở cửa sổ."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "The captain said to them: \"Wait here until I come back.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "The captain asked ______",
+   "answer": "The captain asked them to wait there until he came back.",
+   "acceptedAnswers": [
+    "The captain asked them to wait there until he came back.",
+    "them to wait there until he came back."
+   ],
+   "explanation": "Dùng cấu trúc 'asked + O + to V', đồng thời đổi 'here' -> 'there' và lùi 'come' -> 'came'.",
+   "hint": "Đổi 'here' thành 'there', 'I' theo 'the captain' và lùi thì động từ trong mệnh đề phụ 'until'.",
+   "translation": "Dịch: Thuyền trưởng yêu cầu họ đợi ở đó cho đến khi ông ấy quay lại."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "\"Do come and enjoy tea with my family,\" she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She invited us ______",
+   "answer": "She invited us to come and enjoy tea with her family.",
+   "acceptedAnswers": [
+    "She invited us to come and enjoy tea with her family.",
+    "to come and enjoy tea with her family."
+   ],
+   "explanation": "Cấu trúc lời mời gián tiếp: S + invited + O + to V.",
+   "hint": "Bỏ trợ động từ nhấn mạnh 'Do', dùng 'to V' và đổi 'my' theo 'she'.",
+   "translation": "Dịch: Cô ấy mời chúng tôi đến uống trà cùng gia đình cô ấy."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "\"Don't touch it,\" she said to him.",
+   "keyword": "",
+   "secondSentenceTemplate": "She told him ______",
+   "answer": "She told him not to touch it.",
+   "acceptedAnswers": [
+    "She told him not to touch it.",
+    "not to touch it."
+   ],
+   "explanation": "Áp dụng cấu trúc câu mệnh lệnh phủ định: S + told + O + not to V.",
+   "hint": "Chú ý câu mệnh lệnh phủ định bắt đầu bằng 'Don't' khi chuyển sang gián tiếp sẽ dùng 'not to V'.",
+   "translation": "Dịch: Cô ấy bảo anh ta đừng chạm vào nó."
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "\"Don't do that again,\" he said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "He told me ______",
+   "answer": "He told me not to do that again.",
+   "acceptedAnswers": [
+    "He told me not to do that again.",
+    "not to do that again."
+   ],
+   "explanation": "Cấu trúc mệnh lệnh phủ định gián tiếp: S + told + O + not to V.",
+   "hint": "Dùng cấu trúc phủ định 'not to V' sau tân ngữ 'me'.",
+   "translation": "Dịch: Anh ấy bảo tôi đừng làm điều đó nữa."
+  },
+  {
+   "id": "bt3_11",
+   "number": 11,
+   "firstSentence": "\"Don't talk to me like that,\" he said.",
+   "keyword": "",
+   "secondSentenceTemplate": "He told her ______",
+   "answer": "He told her not to talk to him like that.",
+   "acceptedAnswers": [
+    "He told her not to talk to him like that.",
+    "not to talk to him like that."
+   ],
+   "explanation": "Cấu trúc: S + told + O + not to V ('to me' -> 'to him').",
+   "hint": "Dùng 'not to V' và đổi đại từ tân ngữ 'me' theo người nói ('he').",
+   "translation": "Dịch: Anh ấy bảo cô ấy đừng nói chuyện với anh ấy như thế."
+  },
+  {
+   "id": "bt3_12",
+   "number": 12,
+   "firstSentence": "\"Don't repair the computer yourself,\" she warned him.",
+   "keyword": "",
+   "secondSentenceTemplate": "She warned him ______",
+   "answer": "She warned him not to repair the computer himself.",
+   "acceptedAnswers": [
+    "She warned him not to repair the computer himself.",
+    "not to repair the computer himself."
+   ],
+   "explanation": "Cấu trúc cảnh báo gián tiếp: S + warned + O + not to V ('yourself' -> 'himself').",
+   "hint": "Dùng 'not to V' sau 'warned him' và đổi đại từ phản thân 'yourself' theo 'him'.",
+   "translation": "Dịch: Cô ấy cảnh báo anh ấy không được tự mình sửa máy tính."
+  },
+  {
+   "id": "bt3_13",
+   "number": 13,
+   "firstSentence": "\"Don't let him in,\" she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She told me ______",
+   "answer": "She told me not to let him in.",
+   "acceptedAnswers": [
+    "She told me not to let him in.",
+    "not to let him in."
+   ],
+   "explanation": "Cấu trúc: S + told + O + not to V.",
+   "hint": "Áp dụng cấu trúc mệnh lệnh phủ định gián tiếp với 'not to V'.",
+   "translation": "Dịch: Cô ấy bảo tôi đừng cho anh ta vào."
+  },
+  {
+   "id": "bt3_14",
+   "number": 14,
+   "firstSentence": "\"Don't go out without me,\" he begged her.",
+   "keyword": "",
+   "secondSentenceTemplate": "He begged her ______",
+   "answer": "He begged her not to go out without him.",
+   "acceptedAnswers": [
+    "He begged her not to go out without him.",
+    "not to go out without him."
+   ],
+   "explanation": "Cấu trúc van xin gián tiếp: S + begged + O + not to V ('without me' -> 'without him').",
+   "hint": "Dùng 'not to V' sau 'begged her' và đổi đại từ tân ngữ 'me' theo 'he'.",
+   "translation": "Dịch: Anh ấy van xin cô ấy đừng đi ra ngoài mà không có anh ấy."
+  },
+  {
+   "id": "bt3_15",
+   "number": 15,
+   "firstSentence": "\"Don't forget your bag,\" she told me.",
+   "keyword": "",
+   "secondSentenceTemplate": "She told me ______",
+   "answer": "She told me not to forget my bag.",
+   "acceptedAnswers": [
+    "She told me not to forget my bag.",
+    "not to forget my bag."
+   ],
+   "explanation": "Cấu trúc mệnh lệnh phủ định: S + told + O + not to V ('your bag' -> 'my bag').",
+   "hint": "Dùng 'not to V' và đổi tính từ sở hữu 'your' theo 'me'.",
+   "translation": "Dịch: Cô ấy dặn tôi đừng quên túi xách của mình."
+  }
+ ]
+}

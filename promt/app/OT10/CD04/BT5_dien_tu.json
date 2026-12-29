@@ -1,0 +1,160 @@
+{
+ "title": "BT 5. Hoàn thành các câu bằng cách điền tiểu từ thích hợp vào chỗ trống",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **một tiểu từ** thích hợp vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt5_1",
+   "sentence": "We will set [gap] for Tokyo in the next few hours.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "off",
+      "out"
+     ],
+     "explanation": "'set off' hoặc 'set out' đều nghĩa là khởi hành, lên đường."
+    }
+   ],
+   "hint": "Cần tiểu từ đi với 'set' mang nghĩa khởi hành đi Tokyo.",
+   "translation": "Dịch: Chúng tôi sẽ khởi hành đi Tokyo trong vài giờ tới."
+  },
+  {
+   "id": "bt5_2",
+   "sentence": "Everyone says that Jim takes [gap] his father but I think he is more like his mother.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "after"
+     ],
+     "explanation": "'take after' nghĩa là giống (ngoại hình, tính cách) một người thân trong gia đình."
+    }
+   ],
+   "hint": "Mọi người nói Jim giống bố nhưng tôi thấy cậu ấy giống mẹ hơn.",
+   "translation": "Dịch: Mọi người đều nói Jim giống bố nhưng tôi nghĩ cậu ấy giống mẹ hơn."
+  },
+  {
+   "id": "bt5_3",
+   "sentence": "Who will take [gap] your position when you are on parental leave?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "over"
+     ],
+     "explanation": "'take over' nghĩa là tiếp quản, đảm nhận vị trí hoặc công việc của người khác."
+    }
+   ],
+   "hint": "Ai sẽ tiếp quản vị trí của bạn khi bạn nghỉ thai sản?",
+   "translation": "Dịch: Ai sẽ tiếp quản vị trí của bạn khi bạn nghỉ thai sản?"
+  },
+  {
+   "id": "bt5_4",
+   "sentence": "There are four of us so Peter cuts the cake [gap] four pieces.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "'cut something into something' nghĩa là cắt thứ gì thành nhiều phần."
+    }
+   ],
+   "hint": "Có 4 người nên Peter cắt chiếc bánh thành 4 miếng.",
+   "translation": "Dịch: Có bốn người chúng tôi nên Peter cắt chiếc bánh thành bốn miếng."
+  },
+  {
+   "id": "bt5_5",
+   "sentence": "I am going to buy a new bike, so I put my old one [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "away"
+     ],
+     "explanation": "'put something away' nghĩa là cất dọn đồ đạc vào đúng chỗ, không dùng đến nữa."
+    }
+   ],
+   "hint": "Sắp mua xe mới nên tôi cất chiếc xe cũ đi.",
+   "translation": "Dịch: Tôi sắp mua một chiếc xe đạp mới nên tôi đã cất chiếc xe cũ đi."
+  },
+  {
+   "id": "bt5_6",
+   "sentence": "Remember to put the trash [gap] before the garbage truck comes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "'put out' nghĩa là đặt ra ngoài (như để rác ra ngoài cửa)."
+    }
+   ],
+   "hint": "Nhớ mang rác để ra ngoài trước khi xe rác đến.",
+   "translation": "Dịch: Hãy nhớ mang rác ra ngoài trước khi xe rác tới."
+  },
+  {
+   "id": "bt5_7",
+   "sentence": "You must take [gap] your hat before you come into a temple.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "'take off' nghĩa là cởi bỏ (mũ, quần áo, giày dép...)."
+    }
+   ],
+   "hint": "Bạn phải cởi/bỏ mũ trước khi vào đền.",
+   "translation": "Dịch: Bạn phải bỏ mũ trước khi bước vào đền."
+  },
+  {
+   "id": "bt5_8",
+   "sentence": "I hate the way my manager shuts me [gap] when she disagrees with me.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "'shut somebody up' nghĩa là bắt ai đó im miệng, không cho nói nữa."
+    }
+   ],
+   "hint": "Tôi ghét cách quản lý bắt tôi im lặng mỗi khi không đồng ý.",
+   "translation": "Dịch: Tôi ghét cách quản lý bắt tôi im lặng khi cô ấy không đồng ý với tôi."
+  },
+  {
+   "id": "bt5_9",
+   "sentence": "What are you looking [gap]? My car keys.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "'look for' nghĩa là tìm kiếm ai hoặc cái gì."
+    }
+   ],
+   "hint": "Câu trả lời là 'chìa khóa xe' nên câu hỏi mang nghĩa bạn đang tìm kiếm gì.",
+   "translation": "Dịch: Bạn đang tìm gì vậy? Chìa khóa xe của tôi."
+  },
+  {
+   "id": "bt5_10",
+   "sentence": "Watch [gap] for the dog. Everyone says that it is a fierce dog.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "'watch out for' nghĩa là cẩn thận, đề phòng, coi chừng ai hoặc cái gì."
+    }
+   ],
+   "hint": "Câu cảnh báo hãy cẩn thận, coi chừng con chó dữ.",
+   "translation": "Dịch: Coi chừng con chó đấy. Mọi người đều nói nó là một con chó dữ."
+  }
+ ]
+}

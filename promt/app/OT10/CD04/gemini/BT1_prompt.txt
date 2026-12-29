@@ -1,0 +1,48 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 4: Cụm động từ (Phrasal Verbs)", bài tập "BT 1. Khoanh vào đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. They have turned ___ Jim's application for the job.  A. down  B. up  → đáp án: A
+2. You may have to deal ___ many problems in the workplace.  A. with  B. about  → đáp án: A
+3. Small birds mainly live ___ insects.  A. on  B. off  → đáp án: A
+4. When does the plane take ___?  A. off  B. up  → đáp án: A
+5. Why did you decide to take ___ skiing?  A. on  B. up  → đáp án: B
+6. Remember to warm ___ carefully before you play sports.  A. up  B. down  → đáp án: A
+7. There's no need to dress ___. It is just an informal party.  A. up  B. down  → đáp án: A
+8. Have you worked ___ the solution yet?  A. out  B. in  → đáp án: A
+9. Oops, I think we've run out ___ petrol.  A. of  B. on  → đáp án: A
+10. Jim seems not to get ___ well with his classmates.  A. on  B. off  → đáp án: A
+11. My husband has decided to set ___ a business on his own.  A. up  B. down  → đáp án: A
+12. Do you think James will find ___ the truth?  A. out  B. up  → đáp án: A
+13. Does Jim have many friends to count ___ in difficult times?  A. on  B. off  → đáp án: A
+14. Yesterday, my uncle dropped ___ my house to the surprise of everyone.  A. to  B. by  → đáp án: B
+15. Were you brought ___ by your grandparents?  A. up  B. in  → đáp án: A
+16. Who does Jim take ___?  A. after  B. in  → đáp án: A
+17. I am waiting ___ the result of the test.  A. after  B. for  → đáp án: B
+18. They haven't agreed ___ what make of car they would buy.  A. on  B. with  → đáp án: A
+19. "Who did you run ___ yesterday?" - "It was my old teacher."  A. out of  B. into  → đáp án: B
+20. If we don't conserve the natural gas, it will soon be used ___.  A. up  B. to  → đáp án: A
+21. After years of being badly treated, James doesn't believe ___ the good things in life any more.  A. about  B. in  → đáp án: B
+22. Why did you stay ___ so late last night?  A. up  B. on  → đáp án: A
+23. When Mr. Brown went on a business trip, Mrs. Smith took ___ his work.  A. over  B. off  → đáp án: A
+24. Jim promised to pick ___ me from the airport.  A. on  B. up  → đáp án: B
+25. Peter took ___ his raincoat before he came in.  A. off  B. up  → đáp án: A
+26. Many of my friends came to the airport to see ___ me.  A. over  B. off  → đáp án: B
+27. The teacher told us to put ___ interesting details of the presentation.  A. away  B. down  → đáp án: B
+28. It is the shared mind that keeps ___ us.  A. up  B. together  → đáp án: B
+29. My mother told me to ___ on warm clothes before I went out.  A. put  B. get  → đáp án: A
+30. Jim really ___ me down when he forgot my birthday.  A. got  B. put  → đáp án: A
+31. My father never ___ me off but my mother is always shouting at me.  A. tells  B. drops  → đáp án: A
+32. I couldn't believe she ___ down my invitation for the second time.  A. turned  B. got  → đáp án: A
+33. My mother often lets me ___ after my younger brother.  A. look  B. take  → đáp án: A
+34. "Why did she ___ up with you?" - "She said I didn't care much about her."  A. break  B. stay  → đáp án: A
+35. Please ___ me off in front of the theater.  A. drop  B. tell  → đáp án: A
+36. We've been ___ up to travel to New York this summer.  A. saving  B. looking  → đáp án: A
+37. Have you ___ out clean towels for the guests?  A. taken  B. put  → đáp án: B
+38. I remember ___ Jim back but he kept asking me for his money.  A. paying  B. looking  → đáp án: A
+39. Jim's poor test results ___ his parents down.  A. got  B. looked  → đáp án: A
+40. My grandmother ___ away before I was born.  A. died  B. passed  → đáp án: B

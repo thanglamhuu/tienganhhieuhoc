@@ -152,6 +152,10 @@ export interface QuizQuestion {
   explanation?: string;
   explain?: string;
   explaination?: string;
+  /** Gợi ý làm bài (nút "Gợi ý", hiện trước khi trả lời) */
+  hint?: string;
+  /** Bản dịch / nghĩa tiếng Việt (nút "Dịch") */
+  translation?: string;
   segments?: InlineChoiceSegment[];
   
   // Fields for rewrite_correction

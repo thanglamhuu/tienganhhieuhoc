@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Bài tập "B. Trọng âm – BT 1. Chọn từ có trọng âm khác với các từ còn lại" (chọn từ có vị trí trọng âm chính khác các từ còn lại). Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai hoặc câu có hơn một đáp án hợp lý thì ghi vào "check";
+2) viết "hint": gợi ý làm bài ngắn (1 câu), chỉ nhắc quy tắc cần nhớ, KHÔNG nêu từ nào là đáp án và KHÔNG nêu âm của đáp án;
+3) viết "explain": giải thích tiếng Việt ngắn gọn, có phiên âm IPA Anh-Anh của cả 4 từ và chỉ rõ vì sao đáp án khác;
+4) viết "vi": nghĩa tiếng Việt ngắn của 4 từ theo dạng "A. từ: nghĩa; B. ...".
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"" ,"hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A. harrow  B. arrive  C. repair  D. announce  → đáp án: A
+2. A. reply  B. appeal  C. offer  D. support  → đáp án: C
+3. A. answer  B. allow  C. agree  D. deny  → đáp án: A
+4. A. compare  B. approve  C. enter  D. pollute  → đáp án: C
+5. A. mother  B. relax  C. father  D. garden  → đáp án: B
+6. A. decide  B. combine  C. apply  D. happen  → đáp án: D
+7. A. promise  B. picture  C. listen  D. accept  → đáp án: D
+8. A. attract  B. verbal  C. signal  D. social  → đáp án: A
+9. A. open  B. provide  C. complete  D. prefer  → đáp án: A
+10. A. become  B. promise  C. suggest  D. disorder  → đáp án: B
+11. A. surgeon  B. surplus  C. shampoo  D. enter  → đáp án: C
+12. A. create  B. inform  C. surface  D. surprise  → đáp án: C
+13. A. enough  B. reply  C. complete  D. person  → đáp án: D
+14. A. involved  B. obstacle  C. prepare  D. supposed  → đáp án: B
+15. A. money  B. army  C. affair  D. people  → đáp án: C
+16. A. study  B. knowledge  C. precise  D. message  → đáp án: C
+17. A. contain  B. express  C. carbon  D. obey  → đáp án: C
+18. A. impress  B. favor  C. occur  D. police  → đáp án: B
+19. A. regret  B. selfish  C. purpose  D. preface  → đáp án: A
+20. A. writer  B. teacher  C. builder  D. career  → đáp án: D

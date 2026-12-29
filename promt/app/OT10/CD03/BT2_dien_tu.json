@@ -1,0 +1,171 @@
+{
+ "title": "BT 2. Hoàn thành các câu sau bằng các liên từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chọn liên từ thích hợp trong khung để điền vào chỗ trống. Mỗi từ dùng một lần.",
+ "wordBank": [
+  "since",
+  "although",
+  "while",
+  "unless",
+  "before",
+  "as though",
+  "when",
+  "as long as",
+  "because",
+  "in case"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "[gap] Jim came home, he realized that someone had broken into his house.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "When"
+     ],
+     "explanation": "Dùng 'When' (khi) để chỉ một thời điểm trong quá khứ lúc hành động về nhà diễn ra và hành động đột nhập đã xảy ra trước đó."
+    }
+   ],
+   "hint": "Chú ý sự phối hợp giữa thì quá khứ đơn ('came', 'realized') và thì quá khứ hoàn thành ('had broken into').",
+   "translation": "Dịch: Khi Jim về nhà, cậu ấy nhận ra rằng ai đó đã đột nhập vào nhà mình."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "You'd better bring your raincoat [gap] rain pours down.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in case"
+     ],
+     "explanation": "Dùng 'in case' (phòng khi) để chỉ sự chuẩn bị đề phòng tình huống trời đổ mưa có thể xảy ra."
+    }
+   ],
+   "hint": "Xét mục đích dự phòng của lời khuyên 'bạn nên mang theo áo mưa'.",
+   "translation": "Dịch: Bạn nên mang theo áo mưa phòng khi trời đổ mưa."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "They have been colleagues [gap] they graduated.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "Cấu trúc hiện tại hoàn thành + 'since' + quá khứ đơn dùng để chỉ mốc thời gian bắt đầu của một hành động kéo dài đến hiện tại."
+    }
+   ],
+   "hint": "Để ý dấu hiệu thì hiện tại hoàn thành ở vế trước ('have been') và quá khứ đơn ở vế sau ('graduated').",
+   "translation": "Dịch: Họ đã là đồng nghiệp kể từ khi họ tốt nghiệp."
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "[gap] Jim puts more effort in his studying, he won't catch up with his classmates.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Unless"
+     ],
+     "explanation": "Dùng 'Unless' (trừ khi / nếu không) vì câu mang nghĩa điều kiện phủ định: nếu Jim không nỗ lực hơn thì cậu ấy sẽ không theo kịp các bạn."
+    }
+   ],
+   "hint": "Dịch nghĩa phủ định ở vế sau ('won't catch up') để chọn liên từ điều kiện mang nghĩa 'nếu... không'.",
+   "translation": "Dịch: Trừ khi Jim nỗ lực hơn trong việc học, cậu ấy sẽ không theo kịp các bạn cùng lớp."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "My mother always reminds me to wash my hands [gap] I have meals.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "before"
+     ],
+     "explanation": "Dùng 'before' (trước khi) để chỉ thứ tự hành động rửa tay cần diễn ra trước bữa ăn."
+    }
+   ],
+   "hint": "Xét trình tự thời gian hợp lý giữa việc 'rửa tay' và 'ăn cơm'.",
+   "translation": "Dịch: Mẹ tôi luôn nhắc tôi rửa tay trước khi ăn cơm."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "We will go picnicking [gap] the weather is fine.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as long as"
+     ],
+     "explanation": "Dùng 'as long as' (miễn là) để nêu điều kiện để hành động ở mệnh đề chính xảy ra (tương tự câu điều kiện loại 1)."
+    }
+   ],
+   "hint": "Chú ý điều kiện cần thiết để chuyến đi dã ngoại có thể diễn ra.",
+   "translation": "Dịch: Chúng tôi sẽ đi dã ngoại miễn là thời tiết đẹp."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "James behaved [gap] nothing had happened.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as though"
+     ],
+     "explanation": "Dùng 'as though' (như thể là) để diễn tả cách cư xử giả bộ như chưa từng có chuyện gì xảy ra dù thực tế đã có."
+    }
+   ],
+   "hint": "Để ý động từ chỉ thái độ/cách cư xử ('behaved') đi kèm thì quá khứ hoàn thành ('had happened') diễn tả điều trái với thực tế.",
+   "translation": "Dịch: James cư xử như thể chưa từng có chuyện gì xảy ra."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "I can't make it on Saturday [gap] I will be fully occupied.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because",
+      "since"
+     ],
+     "explanation": "Dùng 'because' (bởi vì) để nêu rõ lý do giải thích cho việc không thể tham dự ở vế trước."
+    }
+   ],
+   "hint": "Xác định mối quan hệ nguyên nhân - kết quả giữa việc 'không thể đến vào thứ Bảy' và 'sẽ rất bận'.",
+   "translation": "Dịch: Tôi không thể tham dự vào thứ Bảy vì tôi sẽ bận kín lịch."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "When I got home, my father was mowing the lawn [gap] my mother was watering the flowers.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "while"
+     ],
+     "explanation": "Dùng 'while' (trong khi) để nối hai hành động xảy ra song song cùng một lúc trong quá khứ."
+    }
+   ],
+   "hint": "Chú ý hai hành động cùng ở thì quá khứ tiếp diễn ('was mowing' và 'was watering').",
+   "translation": "Dịch: Khi tôi về nhà, bố tôi đang cắt cỏ trong khi mẹ tôi đang tưới hoa."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "[gap] I don't get on well with Mary, I really admire her intelligence and beauty.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Although"
+     ],
+     "explanation": "Dùng 'Although' (mặc dù) để nối hai mệnh đề có ý nghĩa đối lập, nhượng bộ nhau."
+    }
+   ],
+   "hint": "Để ý sự tương phản giữa 'không hòa hợp' và 'rất ngưỡng mộ'.",
+   "translation": "Dịch: Mặc dù tôi không hòa hợp lắm với Mary, tôi thực sự ngưỡng mộ trí thông minh và sắc đẹp của cô ấy."
+  }
+ ]
+}

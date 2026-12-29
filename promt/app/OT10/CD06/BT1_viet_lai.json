@@ -1,0 +1,355 @@
+{
+ "title": "BT 1. Viết lại câu bằng cách chuyển từ câu trực tiếp sang câu gián tiếp",
+ "type": "key_word_transformation",
+ "instruction": "Chuyển sang câu gián tiếp, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu).",
+ "questions": [
+  {
+   "id": "bt1_1",
+   "number": 1,
+   "firstSentence": "Nam said: \"I have just received a postcard from my foreign friend.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam said ______",
+   "answer": "Nam said that he had just received a postcard from his foreign friend.",
+   "acceptedAnswers": [
+    "Nam said that he had just received a postcard from his foreign friend.",
+    "that he had just received a postcard from his foreign friend.",
+    "Nam said he had just received a postcard from his foreign friend.",
+    "he had just received a postcard from his foreign friend."
+   ],
+   "explanation": "Sử dụng cấu trúc câu trần thuật gián tiếp: S + said (that) + S + V (lùi từ 'have received' về 'had received').",
+   "hint": "Chú ý đổi đại từ ngôi thứ nhất ('I', 'my') theo người nói (Nam) và lùi thì hiện tại hoàn thành.",
+   "translation": "Dịch: Nam nói rằng cậu ấy vừa nhận được một tấm bưu thiếp từ người bạn nước ngoài."
+  },
+  {
+   "id": "bt1_2",
+   "number": 2,
+   "firstSentence": "Thu said: \"All the students will have a meeting next week.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Thu said ______",
+   "answer": "Thu said that all the students would have a meeting the following week.",
+   "acceptedAnswers": [
+    "Thu said that all the students would have a meeting the following week.",
+    "that all the students would have a meeting the following week.",
+    "Thu said that all the students would have a meeting the next week.",
+    "that all the students would have a meeting the next week.",
+    "Thu said all the students would have a meeting the following week.",
+    "all the students would have a meeting the following week.",
+    "Thu said all the students would have a meeting the next week.",
+    "all the students would have a meeting the next week."
+   ],
+   "explanation": "Áp dụng quy tắc lùi thì ('will' -> 'would') và đổi 'next week' thành 'the following week' hoặc 'the next week'.",
+   "hint": "Nhớ lùi động từ khuyết thiếu 'will' và chuyển đổi cụm từ chỉ thời gian 'next week'.",
+   "translation": "Dịch: Thu nói rằng tất cả học sinh sẽ có một cuộc họp vào tuần sau."
+  },
+  {
+   "id": "bt1_3",
+   "number": 3,
+   "firstSentence": "I told my teacher: \"I forgot to do my homework.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "I told my teacher ______",
+   "answer": "I told my teacher that I had forgotten to do my homework.",
+   "acceptedAnswers": [
+    "I told my teacher that I had forgotten to do my homework.",
+    "that I had forgotten to do my homework.",
+    "I told my teacher I had forgotten to do my homework.",
+    "I had forgotten to do my homework."
+   ],
+   "explanation": "Chuyển động từ 'forgot' (quá khứ đơn) về quá khứ hoàn thành ('had forgotten') trong câu gián tiếp.",
+   "hint": "Vì người nói là 'I' nên giữ nguyên đại từ nhân xưng và tính từ sở hữu, đồng thời lùi thì quá khứ đơn.",
+   "translation": "Dịch: Tôi nói với giáo viên rằng tôi đã quên làm bài tập về nhà."
+  },
+  {
+   "id": "bt1_4",
+   "number": 4,
+   "firstSentence": "Peter said: \"If I pass this test, my father will buy me a new skateboard.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter said ______",
+   "answer": "Peter said that if he passed that test, his father would buy him a new skateboard.",
+   "acceptedAnswers": [
+    "Peter said that if he passed that test, his father would buy him a new skateboard.",
+    "that if he passed that test, his father would buy him a new skateboard.",
+    "Peter said if he passed that test, his father would buy him a new skateboard.",
+    "if he passed that test, his father would buy him a new skateboard."
+   ],
+   "explanation": "Câu điều kiện loại 1 khi chuyển sang gián tiếp sẽ lùi thì giống câu điều kiện loại 2 ('pass' -> 'passed', 'will buy' -> 'would buy').",
+   "hint": "Đây là câu điều kiện loại 1 khi tường thuật: lùi thì ở cả hai mệnh đề và đổi 'this' cùng các đại từ.",
+   "translation": "Dịch: Peter nói rằng nếu cậu ấy vượt qua bài kiểm tra đó, bố cậu ấy sẽ mua cho cậu ấy một chiếc ván trượt mới."
+  },
+  {
+   "id": "bt1_5",
+   "number": 5,
+   "firstSentence": "Her father said to her: \"You can go to the movie with your friend.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Her father told her ______",
+   "answer": "Her father told her that she could go to the movie with her friend.",
+   "acceptedAnswers": [
+    "Her father told her that she could go to the movie with her friend.",
+    "that she could go to the movie with her friend.",
+    "Her father told her she could go to the movie with her friend.",
+    "she could go to the movie with her friend."
+   ],
+   "explanation": "Dùng cấu trúc 'told + O + (that) + S + V', đổi 'can' thành 'could' và giữ nguyên phần sau.",
+   "hint": "Chú ý đổi đại từ 'you', 'your' theo người nghe ('her') và lùi thì động từ khuyết thiếu 'can'.",
+   "translation": "Dịch: Bố cô ấy bảo cô ấy rằng cô ấy có thể đi xem phim với bạn."
+  },
+  {
+   "id": "bt1_6",
+   "number": 6,
+   "firstSentence": "\"I am looking forward to my grandfather's gift,\" Phong said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Phong said ______",
+   "answer": "Phong said that he was looking forward to his grandfather's gift.",
+   "acceptedAnswers": [
+    "Phong said that he was looking forward to his grandfather's gift.",
+    "that he was looking forward to his grandfather's gift.",
+    "Phong said he was looking forward to his grandfather's gift.",
+    "he was looking forward to his grandfather's gift."
+   ],
+   "explanation": "Lùi thì hiện tại tiếp diễn ('am looking') về quá khứ tiếp diễn ('was looking') trong câu trần thuật gián tiếp.",
+   "hint": "Chú ý đổi chủ ngữ 'I', tính từ sở hữu 'my' theo 'Phong' và lùi thì hiện tại tiếp diễn.",
+   "translation": "Dịch: Phong nói rằng cậu ấy đang mong chờ món quà của ông nội."
+  },
+  {
+   "id": "bt1_7",
+   "number": 7,
+   "firstSentence": "\"We will start collecting the data next month,\" Minh said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Minh told me ______",
+   "answer": "Minh told me that they would start collecting the data the following month.",
+   "acceptedAnswers": [
+    "Minh told me that they would start collecting the data the following month.",
+    "that they would start collecting the data the following month.",
+    "Minh told me that they would start collecting the data the next month.",
+    "that they would start collecting the data the next month.",
+    "Minh told me they would start collecting the data the following month.",
+    "they would start collecting the data the following month.",
+    "Minh told me they would start collecting the data the next month.",
+    "they would start collecting the data the next month."
+   ],
+   "explanation": "Tường thuật lời nói gián tiếp với 'told me (that)', lùi 'will' -> 'would' và đổi 'next month' -> 'the following month/the next month'.",
+   "hint": "Chú ý đổi 'we' thành 'they', lùi 'will' và chuyển đổi trạng từ 'next month'.",
+   "translation": "Dịch: Minh nói với tôi rằng họ sẽ bắt đầu thu thập dữ liệu vào tháng sau."
+  },
+  {
+   "id": "bt1_8",
+   "number": 8,
+   "firstSentence": "\"Are there any oranges in the fridge?\" she asked her mom.",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked her mom ______",
+   "answer": "She asked her mom if there were any oranges in the fridge.",
+   "acceptedAnswers": [
+    "She asked her mom if there were any oranges in the fridge.",
+    "if there were any oranges in the fridge.",
+    "She asked her mom whether there were any oranges in the fridge.",
+    "whether there were any oranges in the fridge."
+   ],
+   "explanation": "Cấu trúc câu hỏi Yes/No gián tiếp: S + asked + O + if/whether + S + V (lùi thì 'are' -> 'were').",
+   "hint": "Đây là câu hỏi Yes/No với 'Are there', nhớ dùng 'if/whether', bỏ đảo ngữ và lùi thì.",
+   "translation": "Dịch: Cô ấy hỏi mẹ liệu trong tủ lạnh có quả cam nào không."
+  },
+  {
+   "id": "bt1_9",
+   "number": 9,
+   "firstSentence": "\"Were you reading this book at 8 o'clock last Sunday?\" she asked Ba.",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked Ba ______",
+   "answer": "She asked Ba if he had been reading that book at 8 o'clock the previous Sunday.",
+   "acceptedAnswers": [
+    "She asked Ba if he had been reading that book at 8 o'clock the previous Sunday.",
+    "if he had been reading that book at 8 o'clock the previous Sunday.",
+    "She asked Ba if he was reading that book at 8 o'clock the Sunday before.",
+    "if he was reading that book at 8 o'clock the Sunday before.",
+    "She asked Ba whether he had been reading that book at 8 o'clock the previous Sunday.",
+    "whether he had been reading that book at 8 o'clock the previous Sunday.",
+    "She asked Ba whether he had been reading that book at 8 o'clock the Sunday before.",
+    "whether he had been reading that book at 8 o'clock the Sunday before."
+   ],
+   "explanation": "Câu hỏi Yes/No gián tiếp dùng 'if/whether'; thì quá khứ tiếp diễn ('were reading') lùi về quá khứ hoàn thành tiếp diễn ('had been reading') hoặc giữ nguyên khi có mốc thời gian cụ thể.",
+   "hint": "Đổi từ chỉ định 'this', trạng từ 'last Sunday' và lùi thì quá khứ tiếp diễn trong câu hỏi Yes/No.",
+   "translation": "Dịch: Cô ấy hỏi Ba liệu cậu ấy có đang đọc cuốn sách đó vào lúc 8 giờ sáng/tối Chủ nhật tuần trước không."
+  },
+  {
+   "id": "bt1_10",
+   "number": 10,
+   "firstSentence": "\"Will it rain tomorrow morning?\" he asked his friend.",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked his friend ______",
+   "answer": "He asked his friend if it would rain the next morning.",
+   "acceptedAnswers": [
+    "He asked his friend if it would rain the next morning.",
+    "if it would rain the next morning.",
+    "He asked his friend if it would rain the following morning.",
+    "if it would rain the following morning.",
+    "He asked his friend whether it would rain the next morning.",
+    "whether it would rain the next morning.",
+    "He asked his friend whether it would rain the following morning.",
+    "whether it would rain the following morning."
+   ],
+   "explanation": "Cấu trúc: S + asked + O + if/whether + S + would + V, đổi 'tomorrow morning' thành 'the next/following morning'.",
+   "hint": "Dùng từ nối cho câu hỏi Yes/No, lùi 'will' và đổi 'tomorrow morning'.",
+   "translation": "Dịch: Anh ấy hỏi bạn mình liệu sáng hôm sau trời có mưa không."
+  },
+  {
+   "id": "bt1_11",
+   "number": 11,
+   "firstSentence": "\"Do your sister and brother go to the same school?\" she asked Nam.",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked Nam ______",
+   "answer": "She asked Nam if his sister and brother went to the same school.",
+   "acceptedAnswers": [
+    "She asked Nam if his sister and brother went to the same school.",
+    "if his sister and brother went to the same school.",
+    "She asked Nam whether his sister and brother went to the same school.",
+    "whether his sister and brother went to the same school."
+   ],
+   "explanation": "Câu hỏi Yes/No ở thì hiện tại đơn khi chuyển sang gián tiếp dùng 'if/whether + S + V2/ed' ('go' -> 'went').",
+   "hint": "Bỏ trợ động từ 'do', đổi 'your' theo 'Nam' và lùi thì động từ chính 'go'.",
+   "translation": "Dịch: Cô ấy hỏi Nam liệu anh chị em của cậu ấy có học cùng trường không."
+  },
+  {
+   "id": "bt1_12",
+   "number": 12,
+   "firstSentence": "He said: \"Have you finished your task, Nam?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked Nam ______",
+   "answer": "He asked Nam if he had finished his task.",
+   "acceptedAnswers": [
+    "He asked Nam if he had finished his task.",
+    "if he had finished his task.",
+    "He asked Nam whether he had finished his task.",
+    "whether he had finished his task."
+   ],
+   "explanation": "Chuyển câu hỏi Yes/No từ hiện tại hoàn thành ('Have you finished') sang quá khứ hoàn thành ('had finished') với 'if/whether'.",
+   "hint": "Chú ý bỏ tên gọi 'Nam' trong ngoặc kép, dùng 'if/whether', đổi đại từ và lùi thì hiện tại hoàn thành.",
+   "translation": "Dịch: Anh ấy hỏi Nam liệu cậu ấy đã hoàn thành nhiệm vụ chưa."
+  },
+  {
+   "id": "bt1_13",
+   "number": 13,
+   "firstSentence": "\"Can you lend me ten pounds?\" said the boy to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy asked me ______",
+   "answer": "The boy asked me if I could lend him ten pounds.",
+   "acceptedAnswers": [
+    "The boy asked me if I could lend him ten pounds.",
+    "if I could lend him ten pounds.",
+    "The boy asked me whether I could lend him ten pounds.",
+    "whether I could lend him ten pounds."
+   ],
+   "explanation": "Dùng cấu trúc câu hỏi Yes/No gián tiếp với 'if/whether', lùi 'can' thành 'could' và giữ trật tự S + V.",
+   "hint": "Chú ý đổi cả đại từ chủ ngữ 'you' (thành 'I') và tân ngữ 'me' (theo 'the boy'), đồng thời lùi 'can'.",
+   "translation": "Dịch: Cậu bé hỏi tôi liệu tôi có thể cho cậu ấy mượn 10 bảng Anh không."
+  },
+  {
+   "id": "bt1_14",
+   "number": 14,
+   "firstSentence": "I said to John, \"Why aren't you looking for a job?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "I asked John ______",
+   "answer": "I asked John why he wasn't looking for a job.",
+   "acceptedAnswers": [
+    "I asked John why he wasn't looking for a job.",
+    "why he wasn't looking for a job.",
+    "I asked John why he was not looking for a job.",
+    "why he was not looking for a job."
+   ],
+   "explanation": "Cấu trúc câu hỏi Wh-: S + asked + O + Wh-word + S + V (lùi 'aren't looking' -> 'wasn't looking').",
+   "hint": "Đây là câu hỏi Wh- (Why), nhớ giữ lại từ để hỏi, đổi trật tự S + V và lùi thì.",
+   "translation": "Dịch: Tôi hỏi John tại sao anh ấy không đi tìm việc."
+  },
+  {
+   "id": "bt1_15",
+   "number": 15,
+   "firstSentence": "\"How do you go to the airport?\" his friend asked him.",
+   "keyword": "",
+   "secondSentenceTemplate": "His friend asked him ______",
+   "answer": "His friend asked him how he went to the airport.",
+   "acceptedAnswers": [
+    "His friend asked him how he went to the airport.",
+    "how he went to the airport."
+   ],
+   "explanation": "Áp dụng cấu trúc câu hỏi Wh- gián tiếp: S + asked + O + how + S + V2/ed ('go' -> 'went').",
+   "hint": "Giữ nguyên từ để hỏi 'how', bỏ trợ động từ 'do', đổi đại từ và lùi thì động từ 'go'.",
+   "translation": "Dịch: Bạn của anh ấy hỏi anh ấy đi ra sân bay bằng cách nào."
+  },
+  {
+   "id": "bt1_16",
+   "number": 16,
+   "firstSentence": "\"Whose car did you borrow last night?\" I said to him.",
+   "keyword": "",
+   "secondSentenceTemplate": "I asked him ______",
+   "answer": "I asked him whose car he had borrowed the night before.",
+   "acceptedAnswers": [
+    "I asked him whose car he had borrowed the night before.",
+    "whose car he had borrowed the night before.",
+    "I asked him whose car he had borrowed the previous night.",
+    "whose car he had borrowed the previous night."
+   ],
+   "explanation": "Câu hỏi Wh- gián tiếp với cụm 'whose car', lùi 'did borrow' về quá khứ hoàn thành 'had borrowed' và đổi 'last night' -> 'the night before / the previous night'.",
+   "hint": "Cụm từ để hỏi là 'whose car'; nhớ bỏ 'did', lùi thì quá khứ đơn và đổi 'last night'.",
+   "translation": "Dịch: Tôi hỏi anh ấy tối hôm trước anh ấy đã mượn xe của ai."
+  },
+  {
+   "id": "bt1_17",
+   "number": 17,
+   "firstSentence": "\"Where does your father work?\" the teacher asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked me ______",
+   "answer": "The teacher asked me where my father worked.",
+   "acceptedAnswers": [
+    "The teacher asked me where my father worked.",
+    "where my father worked."
+   ],
+   "explanation": "Dùng cấu trúc câu hỏi Wh-: S + asked + O + where + S + V2/ed ('work' -> 'worked').",
+   "hint": "Bỏ trợ động từ 'does', đổi 'your' thành 'my' và lùi thì động từ 'work'.",
+   "translation": "Dịch: Giáo viên hỏi tôi bố tôi làm việc ở đâu."
+  },
+  {
+   "id": "bt1_18",
+   "number": 18,
+   "firstSentence": "Tam's friend asked him: \"How long will you stay in England?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Tam's friend asked him ______",
+   "answer": "Tam's friend asked him how long he would stay in England.",
+   "acceptedAnswers": [
+    "Tam's friend asked him how long he would stay in England.",
+    "how long he would stay in England."
+   ],
+   "explanation": "Cấu trúc câu hỏi Wh-: S + asked + O + how long + S + would + V.",
+   "hint": "Giữ cụm từ để hỏi 'how long', đổi đại từ 'you' theo 'him' và lùi 'will'.",
+   "translation": "Dịch: Bạn của Tâm hỏi cậu ấy sẽ ở lại nước Anh bao lâu."
+  },
+  {
+   "id": "bt1_19",
+   "number": 19,
+   "firstSentence": "\"What have you done to cope with your work stress?\" my doctor asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "My doctor asked me ______",
+   "answer": "My doctor asked me what I had done to cope with my work stress.",
+   "acceptedAnswers": [
+    "My doctor asked me what I had done to cope with my work stress.",
+    "what I had done to cope with my work stress."
+   ],
+   "explanation": "Chuyển câu hỏi Wh- từ hiện tại hoàn thành ('have done') về quá khứ hoàn thành ('had done') với trật tự S + V.",
+   "hint": "Giữ từ để hỏi 'what', đổi 'you'/'your' theo 'me' và lùi thì hiện tại hoàn thành.",
+   "translation": "Dịch: Bác sĩ hỏi tôi đã làm gì để đối phó với căng thẳng công việc."
+  },
+  {
+   "id": "bt1_20",
+   "number": 20,
+   "firstSentence": "\"How many lessons are you going to learn next month?\" he asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me how many lessons I was going to learn the following month.",
+   "acceptedAnswers": [
+    "He asked me how many lessons I was going to learn the following month.",
+    "how many lessons I was going to learn the following month.",
+    "He asked me how many lessons I was going to learn the next month.",
+    "how many lessons I was going to learn the next month."
+   ],
+   "explanation": "Áp dụng cấu trúc câu hỏi Wh- gián tiếp, lùi thì 'are going to' về 'was going to' cho chủ ngữ 'I' và đổi trạng từ chỉ thời gian.",
+   "hint": "Cụm từ để hỏi là 'how many lessons'; lùi 'are going to' và đổi 'next month'.",
+   "translation": "Dịch: Anh ấy hỏi tôi tháng sau tôi định học bao nhiêu bài học."
+  }
+ ]
+}

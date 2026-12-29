@@ -1,0 +1,204 @@
+{
+ "title": "BT 1. Chia động từ ở thì Hiện tại đơn và Hiện tại tiếp diễn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc ở thì **Hiện tại đơn** hoặc **Hiện tại tiếp diễn**. Gõ đáp án vào từng chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "What [gap] they (do) [gap] in the winter?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Dấu hiệu 'in the winter' diễn tả thói quen theo mùa nên dùng thì Hiện tại đơn. Với câu hỏi có động từ thường và chủ ngữ 'they' (số nhiều), ta mượn trợ động từ 'do'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Trong câu hỏi thì Hiện tại đơn đã mượn trợ động từ 'do' ở trước chủ ngữ, nên động từ chính 'do' giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ thời gian lặp lại hằng năm 'in the winter' và cấu trúc câu hỏi Wh- với chủ ngữ số nhiều 'they'.",
+   "translation": "Dịch: Họ thường làm gì vào mùa đông?"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "Now I (do) [gap] the cooking while Hoa (listen) [gap] to music.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "am doing",
+      "'m doing"
+     ],
+     "explanation": "Dấu hiệu 'Now' diễn tả hành động đang xảy ra ngay lúc nói nên dùng thì Hiện tại tiếp diễn. Chủ ngữ 'I' đi với 'am' + V-ing."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "is listening"
+     ],
+     "explanation": "Sau 'while' là hành động đang diễn ra song song cùng lúc nên cũng dùng thì Hiện tại tiếp diễn. Chủ ngữ 'Hoa' (số ít) đi với 'is' + V-ing."
+    }
+   ],
+   "hint": "Chú ý trạng từ 'Now' ở đầu câu và liên từ 'while' nối hai hành động đang diễn ra song song tại thời điểm nói.",
+   "translation": "Dịch: Bây giờ tôi đang nấu ăn trong khi Hoa đang nghe nhạc."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "At the moment, Nam and his friends (go) [gap] shopping at the mall.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "are going"
+     ],
+     "explanation": "Dấu hiệu 'At the moment' chỉ hành động đang diễn ra tại thời điểm nói nên dùng thì Hiện tại tiếp diễn. Chủ ngữ 'Nam and his friends' là số nhiều nên dùng 'are' + V-ing."
+    }
+   ],
+   "hint": "Nhận diện cụm trạng từ chỉ thời điểm hiện tại 'At the moment' và xác định chủ ngữ số ít hay số nhiều.",
+   "translation": "Dịch: Hiện tại, Nam và các bạn của cậu ấy đang đi mua sắm ở trung tâm thương mại."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "On Friday, I (have) [gap] English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Dấu hiệu 'On Friday' diễn tả thời khóa biểu cố định nên dùng thì Hiện tại đơn. Với chủ ngữ 'I', động từ 'have' giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Chú ý cụm từ 'On Friday' diễn tả một lịch trình, thời khóa biểu cố định.",
+   "translation": "Dịch: Vào thứ Sáu, tôi có tiết tiếng Anh."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "He (like) [gap] apples, but he (not like) [gap] bananas.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "likes"
+     ],
+     "explanation": "Câu diễn tả sở thích cá nhân nên dùng thì Hiện tại đơn. Với chủ ngữ 'he' (ngôi thứ ba số ít), ta thêm '-s' vào sau động từ 'like'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "doesn't like",
+      "does not like"
+     ],
+     "explanation": "Ở vế phủ định của thì Hiện tại đơn với chủ ngữ 'he', ta mượn trợ động từ phủ định 'doesn't' và đưa động từ chính 'like' về nguyên mẫu."
+    }
+   ],
+   "hint": "Chú ý động từ chỉ sở thích 'like' (động từ chỉ trạng thái) và dạng khẳng định, phủ định với chủ ngữ ngôi thứ ba số ít 'he'.",
+   "translation": "Dịch: Cậu ấy thích táo, nhưng cậu ấy không thích chuối."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "Tom (be) [gap] my friend. He (play) [gap] sports every day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Câu diễn tả một sự thật hiển nhiên nên dùng thì Hiện tại đơn. Chủ ngữ 'Tom' (ngôi thứ ba số ít) đi với động từ 'to be' là 'is'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "plays"
+     ],
+     "explanation": "Dấu hiệu 'every day' chỉ thói quen hằng ngày nên dùng thì Hiện tại đơn. Với chủ ngữ 'He', ta thêm '-s' vào sau động từ 'play'."
+    }
+   ],
+   "hint": "Xét giới thiệu sự thật hiển nhiên ở câu đầu và dấu hiệu tần suất 'every day' ở câu sau với chủ ngữ ngôi thứ ba số ít.",
+   "translation": "Dịch: Tom là bạn của tôi. Cậu ấy chơi thể thao mỗi ngày."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "He (teach) [gap] English in a big school in town.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "teaches"
+     ],
+     "explanation": "Câu diễn tả sự thật, công việc cố định nên dùng thì Hiện tại đơn. Với chủ ngữ 'He' (số ít) và động từ 'teach' kết thúc bằng '-ch', ta thêm '-es'."
+    }
+   ],
+   "hint": "Câu diễn tả một nghề nghiệp hoặc công việc cố định lâu dài; chú ý quy tắc thêm -s/-es khi động từ kết thúc bằng 'ch'.",
+   "translation": "Dịch: Thầy ấy dạy tiếng Anh ở một trường lớn trong thị trấn."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "We usually (read) [gap] books, (listen) [gap] to music or (watch) [gap] TV.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "read"
+     ],
+     "explanation": "Dấu hiệu 'usually' chỉ thói quen nên dùng thì Hiện tại đơn. Với chủ ngữ 'We' (số nhiều), động từ 'read' giữ nguyên mẫu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "listen"
+     ],
+     "explanation": "Động từ 'listen' nằm trong cấu trúc liệt kê song song cùng chủ ngữ 'We' ở thì Hiện tại đơn nên giữ nguyên mẫu."
+    },
+    {
+     "id": "gap_2",
+     "acceptedAnswers": [
+      "watch"
+     ],
+     "explanation": "Động từ 'watch' nằm trong cấu trúc liệt kê song song cùng chủ ngữ 'We' ở thì Hiện tại đơn nên giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Chú ý trạng từ tần suất 'usually' và sự hòa hợp giữa các động từ liệt kê cùng chia theo chủ ngữ số nhiều 'We'.",
+   "translation": "Dịch: Chúng tôi thường đọc sách, nghe nhạc hoặc xem TV."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "Look! They (run) [gap] together.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "are running"
+     ],
+     "explanation": "Dấu hiệu câu mệnh lệnh 'Look!' chỉ hành động đang xảy ra ngay trước mắt nên dùng thì Hiện tại tiếp diễn. Chủ ngữ 'They' đi với 'are', động từ 'run' gấp đôi chữ 'n' rồi thêm '-ing'."
+    }
+   ],
+   "hint": "Chú ý từ cảm thán gây sự chú ý 'Look!' ở đầu câu và quy tắc gấp đôi phụ âm cuối trước khi thêm -ing.",
+   "translation": "Dịch: Nhìn kìa! Họ đang chạy cùng nhau."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "Keep silent! I (listen) [gap] to the radio.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "am listening",
+      "'m listening"
+     ],
+     "explanation": "Dấu hiệu 'Keep silent!' cho thấy hành động đang diễn ra ngay lúc nói nên dùng thì Hiện tại tiếp diễn. Chủ ngữ 'I' đi với 'am' (viết tắt là 'm) + V-ing."
+    }
+   ],
+   "hint": "Chú ý câu mệnh lệnh 'Keep silent!' nhắc nhở hành động đang diễn ra ngay tại lúc nói.",
+   "translation": "Dịch: Giữ im lặng nào! Tôi đang nghe đài."
+  }
+ ]
+}

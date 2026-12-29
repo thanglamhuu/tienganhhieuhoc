@@ -1,0 +1,48 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 2: Thì (Tenses)", bài tập "BT 5. Chọn đáp án đúng nhất". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. He ___ to New York three times this year.  A. was  B. had been  C. is  D. has been  → đáp án: D
+2. The second World War ___ in 1939.  A. started  B. starts  C. has started  D. start  → đáp án: A
+3. We ___ as soon as you have finished your work.  A. will go  B. go  C. went  D. have gone  → đáp án: A
+4. I ___ the book by the time you come tonight.  A. will be finishing  B. have finished  C. will have finished  D. finished  → đáp án: C
+5. Television ___ very popular since 1950s.  A. has been  B. was  C. had been  D. is  → đáp án: A
+6. Peter ___ at the moment, so he can't answer the phone.  A. has worked  B. is working  C. worked  D. works  → đáp án: B
+7. Don't go anywhere until I ___ back.  A. came  B. have come  C. come  D. will come  → đáp án: C
+8. The King just ___ here yesterday.  A. had come  B. comes  C. has come  D. came  → đáp án: D
+9. It is the largest ship I ___.  A. had seen  B. saw  C. have ever seen  D. see  → đáp án: C
+10. At 8 o'clock this evening, my friends and I ___ a famous film in the cinema.  A. will watch  B. watched  C. will be watching  D. have watched  → đáp án: C
+11. Mary ___ an hour ago.  A. phoned  B. has phoned  C. phones  D. was phoning  → đáp án: A
+12. This is the house that Jack ___ three years ago.  A. was building  B. builds  C. had built  D. built  → đáp án: C
+13. Don't make noise. My mother ___ with her friends.  A. talked  B. talks  C. is talking  D. was talking  → đáp án: C
+14. She ___ the piano since she was ten years old.  A. played  B. has played  C. plays  D. had played  → đáp án: B
+15. Up to now, I ___ a lot of information about her.  A. learnt  B. would learn  C. learn  D. have learnt  → đáp án: D
+16. Mary ___ in London for 15 years.  A. lives  B. was living  C. is living  D. has lived  → đáp án: D
+17. I'm hungry now. I ___ anything today.  A. didn't eat  B. haven't eaten  C. don't eat  D. won't eat  → đáp án: B
+18. When we arrived home last night, everybody ___.  A. has already slept  B. had already slept  C. was already sleeping  D. already sleeping  → đáp án: B
+19. Mark Twain ___ loved his wife before he met her.  A. is  B. was  C. has  D. had  → đáp án: D
+20. How ___ since we left school?  A. will you  B. have you been  C. are you  D. are you being  → đáp án: B
+21. They ___ a presentation at this time tomorrow morning.  A. are making  B. are going to make  C. will be making  D. will making  → đáp án: C
+22. Mary ___ an hour ago.  A. don't see  B. hadn't seen  C. didn't see  D. haven't seen  → đáp án: C
+23. What will Nam do when he ___ school next year?  A. could finish  B. will finish  C. has finished  D. finishes  → đáp án: D
+24. I ___ in Hanoi before I moved to HCM City.  A. had been living  B. had lived  C. have lived  D. have been living  → đáp án: A
+25. When I was a boy, I ___ tea to coffee.  A. preferred  B. was preferring  C. have preferred  D. prefer  → đáp án: A
+26. He went back to work in his country after he ___ his course on Advanced Engineering in London.  A. was finishing  B. finishes  C. has finished  D. had finished  → đáp án: D
+27. He ___ up his mind yet.  A. hasn't made  B. didn't make  C. wasn't making  D. wasn't make  → đáp án: A
+28. I ___ TV while my father ___ a newspaper last night.  A. am watching / was reading  B. was watching / was reading  C. am watching / is reading  D. was watching / is reading  → đáp án: B
+29. Tom and Mary ___ for Vietnam tomorrow.  A. have left  B. leaving  C. leave  D. will leave  → đáp án: D
+30. The science lessons in this class ___ difficult today.  A. are  B. be  C. was  D. is  → đáp án: A
+31. - Peter, please help me do the washing up. - Sorry, Mum. I ___ TV.  A. had watched  B. am watching  C. watched  D. watch  → đáp án: B
+32. He has ___ in giving up smoking.  A. succeeds  B. succeed  C. succeeded  D. succeeding  → đáp án: C
+33. While I ___ TV last night, a mouse ran across the room.  A. was watching  B. am watching  C. watched  D. watch  → đáp án: A
+34. It rained yesterday after it ___ dry for months.  A. is  B. will be  C. had been  D. has been  → đáp án: C
+35. I'm going on holiday. This time next week I ___ on the beach in the sea.  A. will lie  B. am lying  C. will be lying  D. lie  → đáp án: C
+36. We must start now. The next train ___ at 2:15 p.m.  A. will leave  B. has leave  C. left  D. leaves  → đáp án: A
+37. The motorway ___ in 1986.  A. finished  B. has finished  C. finishes  D. was finished  → đáp án: A
+38. What were you ___ at 8:00 last night?  A. do  B. doing  C. done  D. did  → đáp án: B
+39. She'll be a millionaire by the time she ___ forty.  A. was  B. will be  C. is  D. is going to be  → đáp án: C
+40. People ___ English and French in Canada.  A. are speaking  B. had spoken  C. have spoken  D. speak  → đáp án: D

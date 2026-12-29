@@ -1,0 +1,18 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 2: Thì (Tenses)", bài tập "BT 4. Chia động từ ở thì Hiện tại đơn, Tương lai đơn và Tương lai tiếp diễn". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. When you (go) ___ into the office, Mr John (sit) ___ at the front desk.  → đáp án: go | will be sitting
+2. Our English teacher (explain) ___ that lesson to us tomorrow.  → đáp án: will explain
+3. We (wait) ___ for you when you (get) ___ back tomorrow.  → đáp án: will wait/will be waiting | get
+4. What ___ you (do) ___ at 7:00 pm next Sunday? I (practice) ___ my English lesson then.  → đáp án: will | be doing | will be practicing/will be practising/'ll be practicing/'ll be practising
+5. When I see Mr Pike tomorrow, I (remind) ___ him of that.  → đáp án: will remind/'ll remind
+6. When you (come) ___ next Monday, I (work) ___ at my desk.  → đáp án: come | will work/will be working/'ll be working
+7. He (work) ___ on the report at this time tomorrow.  → đáp án: will be working
+8. Please wait here until you (see) ___ her.  → đáp án: see
+9. The Browns (do) ___ their housework when you (come) ___ next Sunday.  → đáp án: will do/will be doing | come
+10. Don't leave until you (see) ___ her.  → đáp án: see

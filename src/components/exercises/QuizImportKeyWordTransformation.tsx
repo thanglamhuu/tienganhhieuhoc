@@ -69,6 +69,8 @@ export default function QuizImportKeyWordTransformation({
             answer: q.answer || accepted[0] || "",
             acceptedAnswers: accepted,
             explanation: q.explanation || q.explain || q.explaination || "",
+            ...(typeof q.hint === "string" && q.hint.trim() ? { hint: q.hint.trim() } : {}),
+            ...(typeof q.translation === "string" && q.translation.trim() ? { translation: q.translation.trim() } : {}),
           };
         });
 

@@ -1,0 +1,22 @@
+{
+ "lesson": "Chuyên đề 3: Câu phức (Complex Sentences)",
+ "description": "Mệnh đề độc lập, mệnh đề phụ thuộc và các liên từ phụ thuộc phổ biến",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Khoanh vào đáp án đúng"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Hoàn thành các câu sau bằng các liên từ cho sẵn"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Điền liên từ thích hợp vào chỗ trống để hoàn thành những câu sau"
+  }
+ ]
+}

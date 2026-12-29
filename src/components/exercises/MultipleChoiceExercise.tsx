@@ -4,6 +4,7 @@ import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
+import RichInline, { HintTranslateBar, stripInlineTags } from "./RichInline";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { QuizSection, QuizQuestion, UserProfile } from "../../types";
 import { trackCompleteQuiz } from "../../utils/analytics";
@@ -115,7 +116,7 @@ export default function MultipleChoiceExercise({
 
     const speakText = (text: string, callback?: () => void) => {
       if ("speechSynthesis" in window) {
-        const utterance = new SpeechSynthesisUtterance(text);
+        const utterance = new SpeechSynthesisUtterance(stripInlineTags(text));
         const voices = window.speechSynthesis.getVoices();
         const selectedVoice = voices.find((v) => v.lang.startsWith("en")) || voices[0];
         if (selectedVoice) {
@@ -126,7 +127,7 @@ export default function MultipleChoiceExercise({
         }
         window.speechSynthesis.speak(utterance);
       } else {
-        const baiduUrl = `https://tts.baidu.com/text2audio?lan=en&ie=UTF-8&text=${encodeURIComponent(text)}`;
+        const baiduUrl = `https://tts.baidu.com/text2audio?lan=en&ie=UTF-8&text=${encodeURIComponent(stripInlineTags(text))}`;
         const audio = new Audio(baiduUrl);
         if (callback) {
           audio.onended = callback;
@@ -400,7 +401,7 @@ export default function MultipleChoiceExercise({
                   Đề bài
                 </p>
                 <p className="font-bold text-slate-800 text-base leading-relaxed">
-                  {currentWrongItem.question.question}
+                  <RichInline text={currentWrongItem.question.question} />
                 </p>
               </div>
 
@@ -489,7 +490,7 @@ export default function MultipleChoiceExercise({
                       <span className={badgeClass}>
                         {String.fromCharCode(97 + oIdx)}
                       </span>
-                      {option}
+                      <RichInline text={option} />
                     </button>
                   );
                 })}
@@ -526,7 +527,8 @@ export default function MultipleChoiceExercise({
               <div key={question.id} className="space-y-1.5">
                 <div className="flex justify-between items-start">
                   <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base">
-                    Câu {qIdx + 1}{question.question ? `: ${question.question}` : ""}
+                    Câu {qIdx + 1}{question.question ? ": " : ""}
+                    {question.question ? <RichInline text={question.question} /> : null}
                   </p>
                   {isTeacherRole(user?.role) && (
                     <button
@@ -538,6 +540,8 @@ export default function MultipleChoiceExercise({
                     </button>
                   )}
                 </div>
+
+                <HintTranslateBar hint={question.hint} translation={question.translation} />
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-1.5">
                   {question.options.map((option, oIdx) => {
@@ -573,7 +577,7 @@ export default function MultipleChoiceExercise({
                         <span className={badgeClass}>
                           {String.fromCharCode(97 + oIdx)}
                         </span>
-                        {option}
+                        <RichInline text={option} />
                       </button>
                     );
                   })}

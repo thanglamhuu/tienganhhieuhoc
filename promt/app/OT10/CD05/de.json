@@ -1,0 +1,624 @@
+{
+ "lesson": "Chuyên đề 5: So sánh (Comparisons)",
+ "description": "So sánh bằng, so sánh hơn, so sánh nhất, so sánh kép và tính từ bất quy tắc",
+ "pages": "21-25",
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "fill",
+   "title": "BT 1. Cho dạng đúng của tính từ trong ngoặc",
+   "instruction": "Viết dạng so sánh đúng của từ trong ngoặc (gõ cả **as / the / more** nếu cần, ví dụ: *as easy*, *the tallest*).",
+   "items": [
+    [
+     "This exercise is (easy) ___ as that one.",
+     [
+      "as easy"
+     ]
+    ],
+    [
+     "He is (fat) ___ as you.",
+     [
+      "as fat"
+     ]
+    ],
+    [
+     "English is not (difficult) ___ as Chinese.",
+     [
+      "as difficult/so difficult"
+     ]
+    ],
+    [
+     "Was the party (fun) ___ as she expected?",
+     [
+      "as fun"
+     ]
+    ],
+    [
+     "Apple is (popular) ___ as Samsung.",
+     [
+      "as popular"
+     ]
+    ],
+    [
+     "The weather today is not (hot) ___ as it was yesterday.",
+     [
+      "as hot/so hot"
+     ]
+    ],
+    [
+     "Pham Nhat Vuong's career is (successful) ___ as many billionaires' careers in the world.",
+     [
+      "as successful"
+     ]
+    ],
+    [
+     "Saigon used to be (developed) ___ as several countries in Asia.",
+     [
+      "as developed"
+     ]
+    ],
+    [
+     "My mom's dishes are (delicious) ___ as food served at restaurants.",
+     [
+      "as delicious"
+     ]
+    ],
+    [
+     "Many people believe that Quang Hai is not (talented) ___ as many famous football players in the world.",
+     [
+      "as talented/so talented"
+     ]
+    ],
+    [
+     "Urban sprawl has happened (fast) ___ than ever before.",
+     [
+      "faster"
+     ]
+    ],
+    [
+     "Ha Noi is much (populous) ___ than my hometown.",
+     [
+      "more populous"
+     ]
+    ],
+    [
+     "The city center is (densely) ___ populated than the suburbs.",
+     [
+      "more densely"
+     ]
+    ],
+    [
+     "You can count on Peter. He is (reliable) ___ than he appears to be.",
+     [
+      "more reliable"
+     ]
+    ],
+    [
+     "This singer performs (well) ___ than she used to three years ago.",
+     [
+      "better"
+     ]
+    ],
+    [
+     "This year we travel (far) ___ than we did last year.",
+     [
+      "farther/further"
+     ]
+    ],
+    [
+     "I noticed that today my daughter looked (happy) ___ than usual.",
+     [
+      "happier"
+     ]
+    ],
+    [
+     "As people get old, they try to maintain a (healthy) ___ lifestyle than when they are young.",
+     [
+      "healthier"
+     ]
+    ],
+    [
+     "Traveling by bus is much (slow) ___ than traveling by bullet train.",
+     [
+      "slower"
+     ]
+    ],
+    [
+     "Jim didn't feel well today, so he performed (badly) ___.",
+     [
+      "worse"
+     ]
+    ],
+    [
+     "Josh is the second (intelligent) ___ student in his class.",
+     [
+      "most intelligent"
+     ]
+    ],
+    [
+     "Hanoi is amongst (polluted) ___ cities in the world.",
+     [
+      "the most polluted"
+     ]
+    ],
+    [
+     "By far, this is (stunning) ___ scene I have ever seen.",
+     [
+      "the most stunning"
+     ]
+    ],
+    [
+     "He seems to be (tall) ___ amongst the children at his age.",
+     [
+      "the tallest"
+     ]
+    ],
+    [
+     "We had a great holiday. It was one of (enjoyable) ___ holidays we've ever had.",
+     [
+      "the most enjoyable"
+     ]
+    ],
+    [
+     "It was an awful day. It was (bad) ___ day of my life.",
+     [
+      "the worst"
+     ]
+    ],
+    [
+     "The United States is very large, but Canada is (large) ___.",
+     [
+      "larger"
+     ]
+    ],
+    [
+     "She is by far (rich) ___ woman in Vietnam.",
+     [
+      "the richest"
+     ]
+    ],
+    [
+     "I think that he is one of (boring) ___ people in the world.",
+     [
+      "the most boring"
+     ]
+    ],
+    [
+     "I have had the (happy) ___ days in my life.",
+     [
+      "happiest"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Chọn đáp án đúng",
+   "items": [
+    [
+     "In Vietnam, it is normally ___ in the South than in the North.",
+     [
+      "hot",
+      "hotter",
+      "hottest",
+      "hoter"
+     ],
+     "B"
+    ],
+    [
+     "My younger brother is ___.",
+     [
+      "more and more naughty",
+      "much and much naughty",
+      "most and most naughty",
+      "naughtier and naughtier"
+     ],
+     "D"
+    ],
+    [
+     "Jane is not ___ as her brother.",
+     [
+      "more intelligent",
+      "so intelligent",
+      "intelligenter",
+      "intelligent"
+     ],
+     "B"
+    ],
+    [
+     "Can Tho is ___ from Sai Gon than Bien Hoa is.",
+     [
+      "farther",
+      "further",
+      "far",
+      "farer"
+     ],
+     "A"
+    ],
+    [
+     "The ___ we start, the sooner we will be back.",
+     [
+      "early",
+      "earliest",
+      "earlier",
+      "earlyer"
+     ],
+     "C"
+    ],
+    [
+     "The harder this student works, ___ he becomes.",
+     [
+      "the most understanding",
+      "the more understanding",
+      "more understanding",
+      "understandinger"
+     ],
+     "B"
+    ],
+    [
+     "___ people use the Internet every day.",
+     [
+      "Many and many",
+      "Most and most",
+      "More and more",
+      "The more"
+     ],
+     "C"
+    ],
+    [
+     "She is the ___ daughter in her family.",
+     [
+      "older",
+      "more old",
+      "eldest",
+      "oldest"
+     ],
+     "C"
+    ],
+    [
+     "She speaks English as ___ as you.",
+     [
+      "clear",
+      "clearly",
+      "clearness",
+      "clearer"
+     ],
+     "B"
+    ],
+    [
+     "It gets ___ when the winter is coming.",
+     [
+      "cold and cold",
+      "the coldest and coldest",
+      "colder and colder",
+      "more and more cold"
+     ],
+     "C"
+    ],
+    [
+     "The ___ he is, the more miserable he gets.",
+     [
+      "richer",
+      "more rich",
+      "rich",
+      "the richer"
+     ],
+     "A"
+    ],
+    [
+     "He drives as ___ his father does.",
+     [
+      "careful as",
+      "more carefully",
+      "the most careful",
+      "carefully as"
+     ],
+     "D"
+    ],
+    [
+     "I did ___ than I expected on the test, but not really badly.",
+     [
+      "worst",
+      "the worst",
+      "more bad",
+      "worse"
+     ],
+     "D"
+    ],
+    [
+     "Of the two sisters, Linda is ___.",
+     [
+      "so beautiful as",
+      "more beautiful",
+      "the most beautiful",
+      "beautiful"
+     ],
+     "B"
+    ],
+    [
+     "Women's employment rate is getting ___.",
+     [
+      "high and high",
+      "higher and the highest",
+      "high and higher",
+      "higher and higher"
+     ],
+     "D"
+    ],
+    [
+     "Hotels have developed ___ restaurants.",
+     [
+      "as rapidly as",
+      "so rapidly that",
+      "as rapid as",
+      "as rapid than"
+     ],
+     "A"
+    ],
+    [
+     "She is ___ student in my class.",
+     [
+      "most hard-working",
+      "more hard-working",
+      "the most hard-working",
+      "as hard-working"
+     ],
+     "C"
+    ],
+    [
+     "Health care in the country is said to become ___.",
+     [
+      "good and good",
+      "best and best",
+      "the better and the better",
+      "better and better"
+     ],
+     "D"
+    ],
+    [
+     "___ the man gets, ___ he becomes.",
+     [
+      "The more old / the more weak",
+      "The older / the weaker",
+      "The older / the weakest",
+      "older / weaker"
+     ],
+     "B"
+    ],
+    [
+     "Of all athletes, Alex is ___.",
+     [
+      "the less qualified",
+      "the less and less qualified",
+      "the more and more qualified",
+      "the least qualified"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "rewrite",
+   "title": "BT 3. Viết lại các câu sau sao cho nghĩa không thay đổi",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu cũng được).",
+   "items": [
+    [
+     "No one in my class is taller than Peter.",
+     "Peter",
+     [
+      "Peter is the tallest person in my class.",
+      "Peter is the tallest student in my class."
+     ]
+    ],
+    [
+     "Mount Everest is the highest mountain in the world.",
+     "No mountain",
+     [
+      "No mountain in the world is higher than Mount Everest.",
+      "No mountain in the world is as high as Mount Everest."
+     ]
+    ],
+    [
+     "This is the first time I have ever met such a pretty girl.",
+     "She",
+     [
+      "She is the prettiest girl I have ever met."
+     ]
+    ],
+    [
+     "This computer works better than that one.",
+     "That computer",
+     [
+      "That computer works worse than this one.",
+      "That computer doesn't work as well as this one.",
+      "That computer doesn't work so well as this one."
+     ]
+    ],
+    [
+     "The black car is cheaper than the red car.",
+     "The red car",
+     [
+      "The red car is more expensive than the black car.",
+      "The red car isn't as cheap as the black car.",
+      "The red car isn't so cheap as the black car."
+     ]
+    ],
+    [
+     "He works much. He feels tired.",
+     "The more",
+     [
+      "The more he works, the more tired he feels."
+     ]
+    ],
+    [
+     "The apartment is big. The rent is high.",
+     "The bigger",
+     [
+      "The bigger the apartment is, the higher the rent is."
+     ]
+    ],
+    [
+     "We set off soon. We will arrive soon.",
+     "The sooner",
+     [
+      "The sooner we set off, the sooner we will arrive."
+     ]
+    ],
+    [
+     "The joke is good. The laughter is loud.",
+     "The better",
+     [
+      "The better the joke is, the louder the laughter is."
+     ]
+    ],
+    [
+     "She gets fat. She feels tired.",
+     "The fatter",
+     [
+      "The fatter she gets, the more tired she feels."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Khoanh lỗi sai và sửa lại cho đúng",
+   "items": [
+    [
+     "This girl is <u>the most</u> (A) beautiful <u>of</u> (B) the two daughters <u>that</u> (C) he <u>has</u> (D).",
+     [
+      "the most",
+      "of",
+      "that",
+      "has"
+     ],
+     "A"
+    ],
+    [
+     "Frank <u>plays</u> (A) tennis <u>worse</u> (B) <u>of</u> (C) all the <u>players</u> (D).",
+     [
+      "plays",
+      "worse",
+      "of",
+      "players"
+     ],
+     "B"
+    ],
+    [
+     "<u>The most</u> (A) he <u>tries</u> (B), <u>the more</u> (C) he <u>succeeds</u> (D).",
+     [
+      "The most",
+      "tries",
+      "the more",
+      "succeeds"
+     ],
+     "A"
+    ],
+    [
+     "She can <u>pronounce</u> (A) English words <u>more</u> (B) <u>correct</u> (C) than she <u>could</u> (D) last term.",
+     [
+      "pronounce",
+      "more",
+      "correct",
+      "could"
+     ],
+     "C"
+    ],
+    [
+     "<u>In</u> (A) this class, the students <u>are talking</u> (B) more <u>loudlier</u> (C) than <u>the teacher</u> (D).",
+     [
+      "In",
+      "are talking",
+      "loudlier",
+      "the teacher"
+     ],
+     "C"
+    ],
+    [
+     "This summer <u>is</u> (A) <u>hotter</u> (B) and <u>winder</u> (C) than <u>last</u> (D) summer.",
+     [
+      "is",
+      "hotter",
+      "winder",
+      "last"
+     ],
+     "C"
+    ],
+    [
+     "You should <u>practise</u> (A) English <u>oftener</u> (B) <u>to be</u> (C) a better <u>speaker of English</u> (D).",
+     [
+      "practise",
+      "oftener",
+      "to be",
+      "speaker of English"
+     ],
+     "B"
+    ],
+    [
+     "Ha Anh <u>can</u> (A) now <u>speak</u> (B) English <u>more well</u> (C) than the last time I <u>met</u> (D) him.",
+     [
+      "can",
+      "speak",
+      "more well",
+      "met"
+     ],
+     "C"
+    ],
+    [
+     "<u>She</u> (A) is <u>much more</u> (B) intelligent <u>than</u> (C) Nam <u>does</u> (D).",
+     [
+      "She",
+      "much more",
+      "than",
+      "does"
+     ],
+     "D"
+    ],
+    [
+     "The <u>more rich</u> (A) he <u>is</u> (B), the <u>more</u> (C) miserable he <u>gets</u> (D).",
+     [
+      "more rich",
+      "is",
+      "more",
+      "gets"
+     ],
+     "A"
+    ]
+   ]
+  }
+ ],
+ "corrections": {
+  "BT4": {
+   "1": "the most → the more",
+   "2": "worse → the worst",
+   "3": "The most → The more",
+   "4": "correct → correctly",
+   "5": "loudlier → loudly",
+   "6": "winder → windier",
+   "7": "oftener → more often",
+   "8": "more well → better",
+   "9": "does → is",
+   "10": "more rich → richer"
+  }
+ },
+ "item_notes": {
+  "BT1": {
+   "30": "⚠️ Đáp án sách in 'the happiness' là lỗi in; đúng là 'happiest' (the happiest days)."
+  },
+  "BT2": {
+   "14": "📝 Văn phong chuẩn là \"Linda is the more beautiful\" (có the khi so sánh giữa 2 người với of the two)."
+  }
+ },
+ "notes": [
+  "BT1 câu 1-4 ở trang 22",
+  "BT2 câu 5: sách in phương án D 'early' trùng A → đổi thành 'earlyer' (dạng sai)"
+ ],
+ "alt_ok": {
+  "BT3": {
+   "*": "all"
+  }
+ }
+}

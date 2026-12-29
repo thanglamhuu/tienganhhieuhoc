@@ -1,0 +1,60 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 4: Cụm động từ (Phrasal Verbs)", bài tập "BT 1. Khoanh vào đáp án đúng"; "BT 7. Tìm lỗi sai trong các câu sau". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+--- BT 1. Khoanh vào đáp án đúng
+BT1.1. They have turned ___ Jim's application for the job.  A. down  B. up  → đáp án: A
+BT1.2. You may have to deal ___ many problems in the workplace.  A. with  B. about  → đáp án: A
+BT1.3. Small birds mainly live ___ insects.  A. on  B. off  → đáp án: A
+BT1.4. When does the plane take ___?  A. off  B. up  → đáp án: A
+BT1.5. Why did you decide to take ___ skiing?  A. on  B. up  → đáp án: B
+BT1.6. Remember to warm ___ carefully before you play sports.  A. up  B. down  → đáp án: A
+BT1.7. There's no need to dress ___. It is just an informal party.  A. up  B. down  → đáp án: A
+BT1.8. Have you worked ___ the solution yet?  A. out  B. in  → đáp án: A
+BT1.9. Oops, I think we've run out ___ petrol.  A. of  B. on  → đáp án: A
+BT1.10. Jim seems not to get ___ well with his classmates.  A. on  B. off  → đáp án: A
+BT1.11. My husband has decided to set ___ a business on his own.  A. up  B. down  → đáp án: A
+BT1.12. Do you think James will find ___ the truth?  A. out  B. up  → đáp án: A
+BT1.13. Does Jim have many friends to count ___ in difficult times?  A. on  B. off  → đáp án: A
+BT1.14. Yesterday, my uncle dropped ___ my house to the surprise of everyone.  A. to  B. by  → đáp án: B
+BT1.15. Were you brought ___ by your grandparents?  A. up  B. in  → đáp án: A
+BT1.16. Who does Jim take ___?  A. after  B. in  → đáp án: A
+BT1.17. I am waiting ___ the result of the test.  A. after  B. for  → đáp án: B
+BT1.18. They haven't agreed ___ what make of car they would buy.  A. on  B. with  → đáp án: A
+BT1.19. "Who did you run ___ yesterday?" - "It was my old teacher."  A. out of  B. into  → đáp án: B
+BT1.20. If we don't conserve the natural gas, it will soon be used ___.  A. up  B. to  → đáp án: A
+BT1.21. After years of being badly treated, James doesn't believe ___ the good things in life any more.  A. about  B. in  → đáp án: B
+BT1.22. Why did you stay ___ so late last night?  A. up  B. on  → đáp án: A
+BT1.23. When Mr. Brown went on a business trip, Mrs. Smith took ___ his work.  A. over  B. off  → đáp án: A
+BT1.24. Jim promised to pick ___ me from the airport.  A. on  B. up  → đáp án: B
+BT1.25. Peter took ___ his raincoat before he came in.  A. off  B. up  → đáp án: A
+BT1.26. Many of my friends came to the airport to see ___ me.  A. over  B. off  → đáp án: B
+BT1.27. The teacher told us to put ___ interesting details of the presentation.  A. away  B. down  → đáp án: B
+BT1.28. It is the shared mind that keeps ___ us.  A. up  B. together  → đáp án: B
+BT1.29. My mother told me to ___ on warm clothes before I went out.  A. put  B. get  → đáp án: A
+BT1.30. Jim really ___ me down when he forgot my birthday.  A. got  B. put  → đáp án: A
+BT1.31. My father never ___ me off but my mother is always shouting at me.  A. tells  B. drops  → đáp án: A
+BT1.32. I couldn't believe she ___ down my invitation for the second time.  A. turned  B. got  → đáp án: A
+BT1.33. My mother often lets me ___ after my younger brother.  A. look  B. take  → đáp án: A
+BT1.34. "Why did she ___ up with you?" - "She said I didn't care much about her."  A. break  B. stay  → đáp án: A
+BT1.35. Please ___ me off in front of the theater.  A. drop  B. tell  → đáp án: A
+BT1.36. We've been ___ up to travel to New York this summer.  A. saving  B. looking  → đáp án: A
+BT1.37. Have you ___ out clean towels for the guests?  A. taken  B. put  → đáp án: B
+BT1.38. I remember ___ Jim back but he kept asking me for his money.  A. paying  B. looking  → đáp án: A
+BT1.39. Jim's poor test results ___ his parents down.  A. got  B. looked  → đáp án: A
+BT1.40. My grandmother ___ away before I was born.  A. died  B. passed  → đáp án: B
+--- BT 7. Tìm lỗi sai trong các câu sau
+BT7.1. We <u>have</u> (A) already <u>worked up</u> (B) a new way <u>of</u> (C) doing <u>it</u> (D).  A. have  B. worked up  C. of  D. it  → đáp án: B
+BT7.2. I can't <u>keep up to</u> (A) all the <u>changes</u> (B) in <u>technology</u> (C) <u>nowadays</u> (D).  A. keep up to  B. changes  C. technology  D. nowadays  → đáp án: A
+BT7.3. <u>Have</u> (A) you ever <u>considered</u> (B) <u>getting rid</u> (C) your bad <u>habits</u> (D)?  A. Have  B. considered  C. getting rid  D. habits  → đáp án: C
+BT7.4. The teacher <u>asked</u> (A) us to <u>see through</u> (B) the textbook <u>before</u> (C) she <u>continued</u> (D).  A. asked  B. see through  C. before  D. continued  → đáp án: B
+BT7.5. Mary <u>and</u> (A) Peter <u>broke them up</u> (B) after <u>two months</u> (C) <u>dating</u> (D).  A. and  B. broke them up  C. two months  D. dating  → đáp án: B
+BT7.6. You <u>should</u> (A) <u>clear your room up</u> (B) before <u>mom</u> (C) <u>comes back</u> (D).  A. should  B. clear your room up  C. mom  D. comes back  → đáp án: B
+BT7.7. I <u>was</u> (A) <u>happy</u> (B) that I <u>ran my old teacher into</u> (C) <u>yesterday</u> (D).  A. was  B. happy  C. ran my old teacher into  D. yesterday  → đáp án: C
+BT7.8. Mary <u>is</u> (A) <u>always</u> (B) <u>showing</u> (C) <u>her jewelry off</u> (D).  A. is  B. always  C. showing  D. her jewelry off  → đáp án: D
+BT7.9. <u>Both</u> (A) of us <u>agreed with</u> (B) <u>Jane's opinion</u> (C) about our <u>plan</u> (D).  A. Both  B. agreed with  C. Jane's opinion  D. plan  → đáp án: B
+BT7.10. Last year <u>a research</u> (A) on the consequences <u>of</u> (B) <u>water pollution</u> (C) was <u>carried on</u> (D).  A. a research  B. of  C. water pollution  D. carried on  → đáp án: D

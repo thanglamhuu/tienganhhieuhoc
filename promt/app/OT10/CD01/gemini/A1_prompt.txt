@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Bài tập "A. Phát âm – BT 1. Chọn từ có phần gạch chân phát âm khác với các từ còn lại" (phần trong ngoặc vuông [ ] là phần được gạch chân, chọn từ có phần gạch chân phát âm khác). Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai hoặc câu có hơn một đáp án hợp lý thì ghi vào "check";
+2) viết "hint": gợi ý làm bài ngắn (1 câu, không lộ đáp án), ví dụ nhắc quy tắc cần nhớ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn, có phiên âm IPA Anh-Anh của cả 4 từ và chỉ rõ vì sao đáp án khác;
+4) viết "vi": nghĩa tiếng Việt ngắn của 4 từ theo dạng "A. từ: nghĩa; B. ...".
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"" ,"hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A. skim[s]  B. work[s]  C. sit[s]  D. laugh[s]  → đáp án: A
+2. A. fix[es]  B. push[es]  C. miss[es]  D. go[es]  → đáp án: D
+3. A. cri[es]  B. buzz[es]  C. studi[es]  D. suppli[es]  → đáp án: B
+4. A. hold[s]  B. not[es]  C. repli[es]  D. sing[s]  → đáp án: B
+5. A. keep[s]  B. giv[es]  C. clean[s]  D. prepar[es]  → đáp án: A
+6. A. run[s]  B. fill[s]  C. draw[s]  D. catch[es]  → đáp án: D
+7. A. drop[s]  B. kick[s]  C. see[s]  D. hop[es]  → đáp án: C
+8. A. lamp[s]  B. knock[s]  C. chang[es]  D. want[s]  → đáp án: C
+9. A. drink[s]  B. rid[es]  C. travel[s]  D. leav[es]  → đáp án: A
+10. A. call[s]  B. glass[es]  C. smil[es]  D. learn[s]  → đáp án: B
+11. A. school[s]  B. yard[s]  C. lab[s]  D. seat[s]  → đáp án: D
+12. A. kniv[es]  B. tree[s]  C. class[es]  D. agree[s]  → đáp án: C
+13. A. bus[es]  B. hors[es]  C. caus[es]  D. ti[es]  → đáp án: D
+14. A. garag[es]  B. boat[s]  C. bik[es]  D. roof[s]  → đáp án: A
+15. A. ship[s]  B. road[s]  C. street[s]  D. speak[s]  → đáp án: B
+16. A. cat[s]  B. tape[s]  C. ride[s]  D. cook[s]  → đáp án: C
+17. A. walk[s]  B. begin[s]  C. help[s]  D. cut[s]  → đáp án: B
+18. A. shoot[s]  B. ground[s]  C. concentrate[s]  D. forest[s]  → đáp án: B
+19. A. help[s]  B. laugh[s]  C. cook[s]  D. find[s]  → đáp án: D
+20. A. hour[s]  B. father[s]  C. dream[s]  D. think[s]  → đáp án: D

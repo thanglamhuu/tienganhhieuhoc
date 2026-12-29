@@ -1,0 +1,45 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 6: Câu gián tiếp (Reported Speech)", bài tập "BT 2. Chọn đáp án đúng"; "BT 5. Chọn câu sao cho nghĩa không thay đổi". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+--- BT 2. Chọn đáp án đúng
+BT2.1. The interviewer asked me what experience ___ for the job.  A. do you get  B. did I get  C. I got  D. you got  → đáp án: C
+BT2.2. They asked me whether I was working ___.  A. next day afternoon  B. the afternoon followed  C. the following afternoon  D. tomorrow afternoon  → đáp án: C
+BT2.3. "Where have you been hiding?", she asked. She asked me where ___ hiding.  A. I have been  B. have I been  C. had I be  D. I had been  → đáp án: D
+BT2.4. He asked me ___ home the day before.  A. what time I leave  B. what time I will leave  C. what time I had left  D. what time I left  → đáp án: C
+BT2.5. John asked me ___ in English.  A. what does this word mean  B. what that word means  C. what did this word mean  D. what that word meant  → đáp án: D
+BT2.6. She said I ___ an angel.  A. am  B. was  C. were  D. have been  → đáp án: B
+BT2.7. Peter said that he had lived in London four years ___.  A. then  B. ago  C. before  D. later  → đáp án: C
+BT2.8. John asked me ___ interested in any kind of sports.  A. if I were  B. if were I  C. if was I  D. if I was  → đáp án: D
+BT2.9. Do you know where ___?  A. he lives  B. did he live  C. does he live  D. he lived  → đáp án: D
+BT2.10. She asked me ___ the seat ___ or not.  A. if / had occupied  B. whether / was occupied  C. if / has been occupied  D. whether / occupied  → đáp án: B
+BT2.11. She said she ___ collect it for me after work.  A. would  B. did  C. will  D. had  → đáp án: A
+BT2.12. I asked him but ___ he said nothing.  A. what the matter was  B. what was the matter  C. the matter was what  D. what's the matter was  → đáp án: A
+BT2.13. He asked me where I ___.  A. have studied  B. study  C. am studying  D. studied  → đáp án: D
+BT2.14. James ___ him up when the bus reached the square.  A. told me wake  B. asked me to wake  C. said me to wake  D. requested me waking  → đáp án: B
+BT2.15. Excuse me. Could you tell me ___?  A. what time is it  B. what is the time  C. what time it is  D. it is what time  → đáp án: C
+BT2.16. We wonder ___ from his office after that scandal.  A. why did he not resign  B. why he did not resign  C. why he not resign  D. why didn't he resign  → đáp án: B
+BT2.17. Jim wanted to know ___.  A. that why were his friends laughing  B. why were his friends laughing  C. why his friends were laughing  D. the reason why his friends laughing  → đáp án: C
+BT2.18. Mr Hawk told me that he would give me his answer the ___ day.  A. previous  B. following  C. before  D. last  → đáp án: B
+BT2.19. She ___ him whether he liked the steak she cooked.  A. asks  B. wondered  C. wanted to know  D. asked  → đáp án: B
+BT2.20. His neighbours sometimes wondered ___ he did for a living.  A. why  B. when  C. where  D. what  → đáp án: D
+--- BT 5. Chọn câu sao cho nghĩa không thay đổi
+BT5.1. "If I were you, I would go to the doctor," Minh said to Lan.  A. Minh told Lan to become a doctor.  B. Minh told Lan he would go to the doctor.  C. Minh advised Lan to go to the doctor.  D. Minh advised Lan not to go to the doctor.  → đáp án: C
+BT5.2. "You'd better apologise for being late," said my mother.  A. My mother advised me to apologise for being late.  B. My mother suggested me to apologise for being late.  C. My mother suggested apologising for being late.  D. My mother warned me to apologise for being late.  → đáp án: A
+BT5.3. "Don't open your books," the teacher said to the pupils.  A. The teacher told the pupils to not open their books.  B. The teacher told the pupils did not open their books.  C. The teacher told the pupils not open their books.  D. The teacher told the pupils not to open their books.  → đáp án: D
+BT5.4. "Why don't you study hard for the coming exam, Ba?" Tom said.  A. Tom advised me not to study hard for the coming exam.  B. Tom advised me to study hard for the coming exam.  C. Tom advised Ba not to study hard for the coming exam.  D. Tom advised Ba to study hard for the coming exam.  → đáp án: D
+BT5.5. "I'm really sorry for being late again," Nga said.  A. I felt sorry for Nga's being late again.  B. Nga was sorry for my being late again.  C. Nga excused for my being late again.  D. Nga apologized for being late again.  → đáp án: D
+BT5.6. "How beautiful the dress you have just bought is!" Peter said to Mary.  A. Peter promised to buy Mary a beautiful dress.  B. Peter said thanks to Mary for her beautiful dress.  C. Peter complimented Mary on her beautiful dress.  D. Peter asked Mary how she had just bought her beautiful dress.  → đáp án: C
+BT5.7. "Please accept my apology for arriving late," Nga said to her teacher.  A. Nga apologised to her teacher for her late arrival.  B. Nga thought she would apologise to her teacher for arriving late.  C. Nga quickly made an apology and the teacher accepted it.  D. Nga had to make an apology because her teacher demanded it.  → đáp án: A
+BT5.8. "You shouldn't have told the truth, Lan," said Nam.  A. Nam suspected that Lan had told the truth.  B. Nam criticized Lan for having told the truth.  C. Nam accused Lan of having told the truth.  D. Nam blamed Lan for having told the truth.  → đáp án: B
+BT5.9. "I will pay back the money, Nga," said Nam.  A. Nam apologized to Nga for borrowing her money.  B. Nam offered to pay Nga the money back.  C. Nam promised to pay back Nga's money.  D. Nam suggested paying back the money to Nga.  → đáp án: C
+BT5.10. "Would you like to come to my birthday party, Lan?" asked Huy.  A. Huy invited Lan to his birthday party.  B. Huy asked if Lan was able to come to his birthday party.  C. Huy asked Lan if she liked his birthday party or not.  D. Huy reminded Lan of his coming birthday party.  → đáp án: A
+BT5.11. "Why don't you ask the teacher for help?" Hung said to me.  A. Hung recommended me not to ask the teacher for help.  B. Hung advised me to ask the teacher for help.  C. Hung told me the reason why I did not ask the teacher for help.  D. Hung suggested that he should ask the teacher for help.  → đáp án: D
+BT5.12. "Remember to pick me up at 5 o'clock tomorrow afternoon," she said.  A. She told me to remember to pick her up at 5 o'clock tomorrow afternoon.  B. She reminded me to pick her up at 5 o'clock the following afternoon.  C. She reminded me to remember to pick her up at 5 o'clock tomorrow afternoon.  D. She told me to pick her up at 5 o'clock tomorrow afternoon.  → đáp án: B
+BT5.13. "I would be grateful if you did the work," he said to me.  A. He politely asked me to do the work.  B. He flattered me because I did the work.  C. He thanked me for doing the work.  D. He felt great because I did the work.  → đáp án: C
+BT5.14. "I will not leave until I see her," Nam said.  A. Nam was persuaded to see her before leaving.  B. Nam asked he would leave before he saw her.  C. Nam refused to leave until he saw her.  D. Nam decided to leave because he did not see her.  → đáp án: C
+BT5.15. "Stop smoking or you'll feel worse," the doctor told me.  A. The doctor suggested smoking to feel better.  B. The doctor advised me to give up smoking to feel better.  C. I was ordered not to smoke to feel better.  D. I was warned against smoking a lot of cigarettes.  → đáp án: B

@@ -1,0 +1,40 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 5: So sánh (Comparisons)", bài tập "BT 2. Chọn đáp án đúng"; "BT 4. Khoanh lỗi sai và sửa lại cho đúng". Mỗi câu được đánh số dạng "BTx.n"; trường "n" giữ nguyên chuỗi đó. Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+--- BT 2. Chọn đáp án đúng
+BT2.1. In Vietnam, it is normally ___ in the South than in the North.  A. hot  B. hotter  C. hottest  D. hoter  → đáp án: B
+BT2.2. My younger brother is ___.  A. more and more naughty  B. much and much naughty  C. most and most naughty  D. naughtier and naughtier  → đáp án: D
+BT2.3. Jane is not ___ as her brother.  A. more intelligent  B. so intelligent  C. intelligenter  D. intelligent  → đáp án: B
+BT2.4. Can Tho is ___ from Sai Gon than Bien Hoa is.  A. farther  B. further  C. far  D. farer  → đáp án: A
+BT2.5. The ___ we start, the sooner we will be back.  A. early  B. earliest  C. earlier  D. earlyer  → đáp án: C
+BT2.6. The harder this student works, ___ he becomes.  A. the most understanding  B. the more understanding  C. more understanding  D. understandinger  → đáp án: B
+BT2.7. ___ people use the Internet every day.  A. Many and many  B. Most and most  C. More and more  D. The more  → đáp án: C
+BT2.8. She is the ___ daughter in her family.  A. older  B. more old  C. eldest  D. oldest  → đáp án: C
+BT2.9. She speaks English as ___ as you.  A. clear  B. clearly  C. clearness  D. clearer  → đáp án: B
+BT2.10. It gets ___ when the winter is coming.  A. cold and cold  B. the coldest and coldest  C. colder and colder  D. more and more cold  → đáp án: C
+BT2.11. The ___ he is, the more miserable he gets.  A. richer  B. more rich  C. rich  D. the richer  → đáp án: A
+BT2.12. He drives as ___ his father does.  A. careful as  B. more carefully  C. the most careful  D. carefully as  → đáp án: D
+BT2.13. I did ___ than I expected on the test, but not really badly.  A. worst  B. the worst  C. more bad  D. worse  → đáp án: D
+BT2.14. Of the two sisters, Linda is ___.  A. so beautiful as  B. more beautiful  C. the most beautiful  D. beautiful  → đáp án: B
+BT2.15. Women's employment rate is getting ___.  A. high and high  B. higher and the highest  C. high and higher  D. higher and higher  → đáp án: D
+BT2.16. Hotels have developed ___ restaurants.  A. as rapidly as  B. so rapidly that  C. as rapid as  D. as rapid than  → đáp án: A
+BT2.17. She is ___ student in my class.  A. most hard-working  B. more hard-working  C. the most hard-working  D. as hard-working  → đáp án: C
+BT2.18. Health care in the country is said to become ___.  A. good and good  B. best and best  C. the better and the better  D. better and better  → đáp án: D
+BT2.19. ___ the man gets, ___ he becomes.  A. The more old / the more weak  B. The older / the weaker  C. The older / the weakest  D. older / weaker  → đáp án: B
+BT2.20. Of all athletes, Alex is ___.  A. the less qualified  B. the less and less qualified  C. the more and more qualified  D. the least qualified  → đáp án: D
+--- BT 4. Khoanh lỗi sai và sửa lại cho đúng
+BT4.1. This girl is <u>the most</u> (A) beautiful <u>of</u> (B) the two daughters <u>that</u> (C) he <u>has</u> (D).  A. the most  B. of  C. that  D. has  → đáp án: A
+BT4.2. Frank <u>plays</u> (A) tennis <u>worse</u> (B) <u>of</u> (C) all the <u>players</u> (D).  A. plays  B. worse  C. of  D. players  → đáp án: B
+BT4.3. <u>The most</u> (A) he <u>tries</u> (B), <u>the more</u> (C) he <u>succeeds</u> (D).  A. The most  B. tries  C. the more  D. succeeds  → đáp án: A
+BT4.4. She can <u>pronounce</u> (A) English words <u>more</u> (B) <u>correct</u> (C) than she <u>could</u> (D) last term.  A. pronounce  B. more  C. correct  D. could  → đáp án: C
+BT4.5. <u>In</u> (A) this class, the students <u>are talking</u> (B) more <u>loudlier</u> (C) than <u>the teacher</u> (D).  A. In  B. are talking  C. loudlier  D. the teacher  → đáp án: C
+BT4.6. This summer <u>is</u> (A) <u>hotter</u> (B) and <u>winder</u> (C) than <u>last</u> (D) summer.  A. is  B. hotter  C. winder  D. last  → đáp án: C
+BT4.7. You should <u>practise</u> (A) English <u>oftener</u> (B) <u>to be</u> (C) a better <u>speaker of English</u> (D).  A. practise  B. oftener  C. to be  D. speaker of English  → đáp án: B
+BT4.8. Ha Anh <u>can</u> (A) now <u>speak</u> (B) English <u>more well</u> (C) than the last time I <u>met</u> (D) him.  A. can  B. speak  C. more well  D. met  → đáp án: C
+BT4.9. <u>She</u> (A) is <u>much more</u> (B) intelligent <u>than</u> (C) Nam <u>does</u> (D).  A. She  B. much more  C. than  D. does  → đáp án: D
+BT4.10. The <u>more rich</u> (A) he <u>is</u> (B), the <u>more</u> (C) miserable he <u>gets</u> (D).  A. more rich  B. is  C. more  D. gets  → đáp án: A

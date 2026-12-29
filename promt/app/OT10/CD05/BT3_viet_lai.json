@@ -1,0 +1,181 @@
+{
+ "title": "BT 3. Viết lại các câu sau sao cho nghĩa không thay đổi",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Chỉ cần gõ **phần tiếp theo** (hoặc gõ cả câu cũng được).",
+ "questions": [
+  {
+   "id": "bt3_1",
+   "number": 1,
+   "firstSentence": "No one in my class is taller than Peter.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter ______",
+   "answer": "Peter is the tallest person in my class.",
+   "acceptedAnswers": [
+    "Peter is the tallest person in my class.",
+    "is the tallest person in my class.",
+    "Peter is the tallest student in my class.",
+    "is the tallest student in my class.",
+    "Peter is the tallest in my class.",
+    "is the tallest in my class."
+   ],
+   "explanation": "Câu gốc dùng 'No one ... is taller than Peter', khi viết lại bằng chủ ngữ 'Peter' ta chuyển sang cấu trúc so sánh nhất: 'S + be + the + adj-est + (danh từ) + phạm vi'.",
+   "hint": "Chuyển từ cấu trúc phủ định so sánh hơn với 'No one' sang cấu trúc so sánh nhất của tính từ ngắn.",
+   "translation": "Dịch: Peter là người/học sinh cao nhất trong lớp tôi."
+  },
+  {
+   "id": "bt3_2",
+   "number": 2,
+   "firstSentence": "Mount Everest is the highest mountain in the world.",
+   "keyword": "",
+   "secondSentenceTemplate": "No mountain ______",
+   "answer": "No mountain in the world is higher than Mount Everest.",
+   "acceptedAnswers": [
+    "No mountain in the world is higher than Mount Everest.",
+    "in the world is higher than Mount Everest.",
+    "No mountain in the world is as high as Mount Everest.",
+    "in the world is as high as Mount Everest.",
+    "No mountain in the world is so high as Mount Everest.",
+    "in the world is so high as Mount Everest."
+   ],
+   "explanation": "Khi chuyển từ so sánh nhất sang 'No + N', ta dùng so sánh hơn ('is higher than') hoặc so sánh không bằng ('is as/so high as').",
+   "hint": "Chuyển từ câu so sánh nhất sang câu phủ định với 'No mountain' bằng so sánh hơn hoặc so sánh không bằng.",
+   "translation": "Dịch: Không ngọn núi nào trên thế giới cao hơn/cao bằng đỉnh Everest."
+  },
+  {
+   "id": "bt3_3",
+   "number": 3,
+   "firstSentence": "This is the first time I have ever met such a pretty girl.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She is the prettiest girl I have ever met.",
+   "acceptedAnswers": [
+    "She is the prettiest girl I have ever met.",
+    "is the prettiest girl I have ever met."
+   ],
+   "explanation": "Cấu trúc 'This is the first time S have/has ever met such a + adj + N' được viết lại tương đương bằng so sánh nhất: 'S + be + the + adj-est + N + S + have/has ever met'.",
+   "hint": "Nhận diện cấu trúc 'This is the first time + S + have/has ever + V3/ed' để chuyển sang so sánh nhất với mệnh đề quan hệ.",
+   "translation": "Dịch: Cô ấy là cô gái xinh đẹp nhất mà tôi từng gặp."
+  },
+  {
+   "id": "bt3_4",
+   "number": 4,
+   "firstSentence": "This computer works better than that one.",
+   "keyword": "",
+   "secondSentenceTemplate": "That computer ______",
+   "answer": "That computer works worse than this one.",
+   "acceptedAnswers": [
+    "That computer works worse than this one.",
+    "works worse than this one.",
+    "That computer doesn't work as well as this one.",
+    "doesn't work as well as this one.",
+    "That computer does not work as well as this one.",
+    "does not work as well as this one.",
+    "That computer doesn't work so well as this one.",
+    "doesn't work so well as this one.",
+    "That computer does not work so well as this one.",
+    "does not work so well as this one."
+   ],
+   "explanation": "Khi đổi ngược chủ ngữ so sánh, ta dùng trạng từ trái nghĩa 'worse' (của 'better') trong so sánh hơn, hoặc dùng phủ định 'doesn't work as/so well as' trong so sánh không bằng.",
+   "hint": "Đảo ngược chủ ngữ nên có thể dùng trạng từ trái nghĩa ở dạng so sánh hơn hoặc chuyển sang thể phủ định với so sánh không bằng.",
+   "translation": "Dịch: Cái máy tính kia hoạt động tệ hơn/không tốt bằng cái này."
+  },
+  {
+   "id": "bt3_5",
+   "number": 5,
+   "firstSentence": "The black car is cheaper than the red car.",
+   "keyword": "",
+   "secondSentenceTemplate": "The red car ______",
+   "answer": "The red car is more expensive than the black car.",
+   "acceptedAnswers": [
+    "The red car is more expensive than the black car.",
+    "is more expensive than the black car.",
+    "The red car isn't as cheap as the black car.",
+    "isn't as cheap as the black car.",
+    "The red car is not as cheap as the black car.",
+    "is not as cheap as the black car.",
+    "The red car isn't so cheap as the black car.",
+    "isn't so cheap as the black car.",
+    "The red car is not so cheap as the black car.",
+    "is not so cheap as the black car."
+   ],
+   "explanation": "Đổi ngược chủ ngữ so sánh: ta dùng tính từ trái nghĩa 'more expensive' ở dạng so sánh hơn, hoặc giữ nguyên tính từ 'cheap' ở dạng phủ định 'isn't as/so cheap as'.",
+   "hint": "Khi đảo hai vật so sánh với nhau, hãy nghĩ đến tính từ trái nghĩa của 'cheaper' hoặc cấu trúc phủ định 'not as/so ... as'.",
+   "translation": "Dịch: Chiếc xe hơi màu đỏ đắt hơn/không rẻ bằng chiếc xe màu đen."
+  },
+  {
+   "id": "bt3_6",
+   "number": 6,
+   "firstSentence": "He works much. He feels tired.",
+   "keyword": "",
+   "secondSentenceTemplate": "The more ______",
+   "answer": "The more he works, the more tired he feels.",
+   "acceptedAnswers": [
+    "The more he works, the more tired he feels.",
+    "he works, the more tired he feels."
+   ],
+   "explanation": "Ghép hai câu bằng cấu trúc so sánh kép: 'much' chuyển thành 'The more', còn tính từ 'tired' chuyển thành 'the more tired'.",
+   "hint": "Áp dụng cấu trúc so sánh kép đồng tiến 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'.",
+   "translation": "Dịch: Anh ấy làm việc càng nhiều thì anh ấy càng cảm thấy mệt."
+  },
+  {
+   "id": "bt3_7",
+   "number": 7,
+   "firstSentence": "The apartment is big. The rent is high.",
+   "keyword": "",
+   "secondSentenceTemplate": "The bigger ______",
+   "answer": "The bigger the apartment is, the higher the rent is.",
+   "acceptedAnswers": [
+    "The bigger the apartment is, the higher the rent is.",
+    "the apartment is, the higher the rent is."
+   ],
+   "explanation": "Dùng cấu trúc so sánh kép 'The + adj-er + S + be, the + adj-er + S + be'. Tính từ 'big' gấp đôi phụ âm cuối thành 'bigger', 'high' thêm '-er' thành 'higher'.",
+   "hint": "Chú ý đưa cả hai tính từ ngắn ở hai câu lên đầu mỗi vế theo đúng công thức so sánh kép.",
+   "translation": "Dịch: Căn hộ càng lớn thì tiền thuê càng cao."
+  },
+  {
+   "id": "bt3_8",
+   "number": 8,
+   "firstSentence": "We set off soon. We will arrive soon.",
+   "keyword": "",
+   "secondSentenceTemplate": "The sooner ______",
+   "answer": "The sooner we set off, the sooner we will arrive.",
+   "acceptedAnswers": [
+    "The sooner we set off, the sooner we will arrive.",
+    "we set off, the sooner we will arrive."
+   ],
+   "explanation": "Ghép hai câu bằng cấu trúc so sánh kép với trạng từ ngắn: 'The + adv-er + S + V, the + adv-er + S + V' (giữ nguyên thì của từng vế).",
+   "hint": "Áp dụng cấu trúc so sánh kép cho cả hai trạng từ ngắn đứng ở cuối hai câu đơn.",
+   "translation": "Dịch: Chúng ta khởi hành càng sớm thì chúng ta sẽ đến nơi càng sớm."
+  },
+  {
+   "id": "bt3_9",
+   "number": 9,
+   "firstSentence": "The joke is good. The laughter is loud.",
+   "keyword": "",
+   "secondSentenceTemplate": "The better ______",
+   "answer": "The better the joke is, the louder the laughter is.",
+   "acceptedAnswers": [
+    "The better the joke is, the louder the laughter is.",
+    "the joke is, the louder the laughter is."
+   ],
+   "explanation": "Dùng cấu trúc so sánh kép: tính từ bất quy tắc 'good' đổi thành 'The better', còn tính từ ngắn 'loud' đổi thành 'the louder'.",
+   "hint": "Nhớ dạng so sánh hơn bất quy tắc của 'good' và thêm đuôi phù hợp cho tính từ ngắn 'loud' trong so sánh kép.",
+   "translation": "Dịch: Câu chuyện cười càng hay thì tiếng cười càng lớn."
+  },
+  {
+   "id": "bt3_10",
+   "number": 10,
+   "firstSentence": "She gets fat. She feels tired.",
+   "keyword": "",
+   "secondSentenceTemplate": "The fatter ______",
+   "answer": "The fatter she gets, the more tired she feels.",
+   "acceptedAnswers": [
+    "The fatter she gets, the more tired she feels.",
+    "she gets, the more tired she feels."
+   ],
+   "explanation": "Dùng cấu trúc so sánh kép: tính từ ngắn 'fat' gấp đôi 't' thành 'The fatter', còn 'tired' dùng 'the more tired'.",
+   "hint": "Chú ý quy tắc gấp đôi phụ âm với 'fat' và cách chia so sánh hơn đối với tính từ phân từ 'tired'.",
+   "translation": "Dịch: Cô ấy càng béo thì cô ấy càng cảm thấy mệt."
+  }
+ ]
+}

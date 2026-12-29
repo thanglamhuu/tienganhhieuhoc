@@ -1,0 +1,18 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 2: Thì (Tenses)", bài tập "BT 1. Chia động từ ở thì Hiện tại đơn và Hiện tại tiếp diễn". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. What ___ they (do) ___ in the winter?  → đáp án: do | do
+2. Now I (do) ___ the cooking while Hoa (listen) ___ to music.  → đáp án: am doing/'m doing | is listening
+3. At the moment, Nam and his friends (go) ___ shopping at the mall.  → đáp án: are going
+4. On Friday, I (have) ___ English.  → đáp án: have
+5. He (like) ___ apples, but he (not like) ___ bananas.  → đáp án: likes | doesn't like
+6. Tom (be) ___ my friend. He (play) ___ sports every day.  → đáp án: is | plays
+7. He (teach) ___ English in a big school in town.  → đáp án: teaches
+8. We usually (read) ___ books, (listen) ___ to music or (watch) ___ TV.  → đáp án: read | listen | watch
+9. Look! They (run) ___ together.  → đáp án: are running
+10. Keep silent! I (listen) ___ to the radio.  → đáp án: am listening/'m listening

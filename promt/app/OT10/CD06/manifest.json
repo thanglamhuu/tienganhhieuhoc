@@ -1,0 +1,32 @@
+{
+ "lesson": "Chuyên đề 6: Câu gián tiếp (Reported Speech)",
+ "description": "Lùi thì, đổi trạng từ và đại từ; câu kể, câu hỏi, câu mệnh lệnh và động từ tường thuật đặc biệt",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 1. Viết lại câu bằng cách chuyển từ câu trực tiếp sang câu gián tiếp"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn đáp án đúng"
+  },
+  {
+   "file": "BT3_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 3. Viết các câu sang câu gián tiếp dạng mệnh lệnh"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Chia dạng đúng của động từ trong ngoặc với \"to V / V-ing\""
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Chọn câu sao cho nghĩa không thay đổi"
+  }
+ ]
+}

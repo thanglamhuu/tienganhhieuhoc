@@ -1,0 +1,198 @@
+{
+ "title": "BT 6. Hoàn thành câu bằng 1 cụm động từ thích hợp",
+ "type": "word_bank_gap_fill",
+ "instruction": "Dùng cụm động từ trong khung (chia dạng đúng). Với cụm tách được, điền động từ vào chỗ trống trước và tiểu từ vào chỗ trống sau.",
+ "wordBank": [
+  "pay back",
+  "get down",
+  "believe in",
+  "save up",
+  "tell off",
+  "pull out",
+  "see off",
+  "agree with",
+  "watch out",
+  "make up"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt6_1",
+   "sentence": "I have seen a lot of people burst into tears when they [gap] their friends and family [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "see"
+     ],
+     "explanation": "'see somebody off' nghĩa là tiễn ai đó. Chủ ngữ 'they' chia nguyên thể 'see'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Tiểu từ 'off' đặt sau tân ngữ 'their friends and family'."
+    }
+   ],
+   "hint": "Rất nhiều người bật khóc khi tiễn bạn bè và gia đình.",
+   "translation": "Dịch: Tôi đã thấy rất nhiều người bật khóc khi họ tiễn bạn bè và gia đình mình."
+  },
+  {
+   "id": "bt6_2",
+   "sentence": "Do you [gap] me that you didn't try hard enough?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "agree with"
+     ],
+     "explanation": "'agree with somebody' nghĩa là đồng ý với ai đó."
+    }
+   ],
+   "hint": "Bạn có đồng ý với tôi rằng bạn đã không cố gắng đủ không?",
+   "translation": "Dịch: Bạn có đồng ý với tôi rằng bạn đã không cố gắng đủ không?"
+  },
+  {
+   "id": "bt6_3",
+   "sentence": "Has your teacher ever [gap] you [gap]? No, she hasn't. She is a nice teacher.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "told"
+     ],
+     "explanation": "'tell somebody off' nghĩa là mắng mỏ, rầy la ai. Chia quá khứ phân từ sau 'Has' là 'told'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Tiểu từ 'off' đặt sau đại từ 'you'."
+    }
+   ],
+   "hint": "Giáo viên của bạn đã bao giờ mắng bạn chưa? (Chú ý thì hiện tại hoàn thành 'Has ... ever ___').",
+   "translation": "Dịch: Cô giáo của bạn đã bao giờ mắng bạn chưa? Chưa đâu. Cô ấy là một giáo viên tốt bụng."
+  },
+  {
+   "id": "bt6_4",
+   "sentence": "Last week, I borrowed Tom $50 to buy a book but I haven't [gap] him [gap] yet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "paid"
+     ],
+     "explanation": "'pay somebody back' nghĩa là trả lại tiền cho ai. Chia quá khứ phân từ sau 'haven't' là 'paid'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "back"
+     ],
+     "explanation": "Tiểu từ 'back' đặt sau đại từ 'him'."
+    }
+   ],
+   "hint": "Tôi mượn Tom 50 đô nhưng vẫn chưa trả lại cho anh ấy (thì hiện tại hoàn thành).",
+   "translation": "Dịch: Tuần trước, tôi đã mượn Tom 50 đô để mua một cuốn sách nhưng tôi vẫn chưa trả lại anh ấy."
+  },
+  {
+   "id": "bt6_5",
+   "sentence": "My boyfriend walked towards me and then he [gap] a small gift.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pulled out"
+     ],
+     "explanation": "'pull out' nghĩa là lôi ra, rút ra. Chia quá khứ đơn theo động từ 'walked' là 'pulled out'."
+    }
+   ],
+   "hint": "Bạn trai bước lại gần và rút/lấy ra một món quà nhỏ (chú ý thì quá khứ đơn).",
+   "translation": "Dịch: Bạn trai tôi bước về phía tôi rồi lấy ra một món quà nhỏ."
+  },
+  {
+   "id": "bt6_6",
+   "sentence": "I never [gap] ghosts but my brother is always scared of them.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "believe in"
+     ],
+     "explanation": "'believe in' nghĩa là tin vào sự tồn tại của cái gì (ma quỷ)."
+    }
+   ],
+   "hint": "Tôi không bao giờ tin vào sự tồn tại của ma nhưng anh trai tôi rất sợ.",
+   "translation": "Dịch: Tôi chưa bao giờ tin vào ma nhưng anh trai tôi thì luôn sợ chúng."
+  },
+  {
+   "id": "bt6_7",
+   "sentence": "[gap]! There is a car coming.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Watch out"
+     ],
+     "explanation": "'Watch out!' là câu cảm thán mang nghĩa 'Coi chừng! Cẩn thận!'."
+    }
+   ],
+   "hint": "Câu cảnh báo có xe đang lao tới!",
+   "translation": "Dịch: Coi chừng! Có một chiếc ô tô đang tới."
+  },
+  {
+   "id": "bt6_8",
+   "sentence": "I hate the way Peter tells lies and [gap] stories to cheat people.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "makes up"
+     ],
+     "explanation": "'make up' nghĩa là bịa đặt (câu chuyện, lời nói dối). Chia hiện tại đơn ngôi thứ ba số ít song song với 'tells' là 'makes up'."
+    }
+   ],
+   "hint": "Tôi ghét cách Peter nói dối và bịa chuyện để lừa mọi người (chia theo 'tells').",
+   "translation": "Dịch: Tôi ghét cách Peter nói dối và bịa ra những câu chuyện để lừa gạt mọi người."
+  },
+  {
+   "id": "bt6_9",
+   "sentence": "Have you [gap] enough to buy a new car?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "saved up"
+     ],
+     "explanation": "'save up' nghĩa là tiết kiệm, dành dụm tiền. Chia quá khứ phân từ sau 'Have you' là 'saved up'."
+    }
+   ],
+   "hint": "Bạn đã tiết kiệm đủ tiền để mua một chiếc ô tô mới chưa?",
+   "translation": "Dịch: Bạn đã tiết kiệm đủ tiền để mua một chiếc ô tô mới chưa?"
+  },
+  {
+   "id": "bt6_10",
+   "sentence": "I promised my mother not to [gap] her [gap], so I tried my best to get high scores.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "'get somebody down' nghĩa là làm ai đó buồn phiền, thất vọng. Sau 'not to' dùng nguyên thể 'get'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "down"
+     ],
+     "explanation": "Tiểu từ 'down' đặt sau đại từ 'her'."
+    }
+   ],
+   "hint": "Tôi hứa với mẹ không làm bà thất vọng nên đã cố gắng hết sức.",
+   "translation": "Dịch: Tôi đã hứa với mẹ là không làm bà thất vọng, nên tôi đã cố gắng hết sức để đạt điểm cao."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Bài tập "A. Phát âm – BT 2. Chọn từ có phần gạch chân phát âm khác với các từ còn lại" (phần trong ngoặc vuông [ ] là phần được gạch chân, chọn từ có phần gạch chân phát âm khác). Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai hoặc câu có hơn một đáp án hợp lý thì ghi vào "check";
+2) viết "hint": gợi ý làm bài ngắn (1 câu), chỉ nhắc quy tắc cần nhớ, KHÔNG nêu từ nào là đáp án và KHÔNG nêu âm của đáp án;
+3) viết "explain": giải thích tiếng Việt ngắn gọn, có phiên âm IPA Anh-Anh của cả 4 từ và chỉ rõ vì sao đáp án khác;
+4) viết "vi": nghĩa tiếng Việt ngắn của 4 từ theo dạng "A. từ: nghĩa; B. ...".
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"" ,"hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A. talk[ed]  B. fish[ed]  C. arriv[ed]  D. stepp[ed]  → đáp án: C
+2. A. wish[ed]  B. wrapp[ed]  C. laugh[ed]  D. turn[ed]  → đáp án: D
+3. A. consider[ed]  B. rescu[ed]  C. pull[ed]  D. rough[ed]  → đáp án: D
+4. A. produc[ed]  B. arrang[ed]  C. check[ed]  D. suppli[ed]  → đáp án: D
+5. A. caus[ed]  B. examin[ed]  C. operat[ed]  D. advis[ed]  → đáp án: C
+6. A. discover[ed]  B. destroy[ed]  C. develop[ed]  D. open[ed]  → đáp án: C
+7. A. repair[ed]  B. invent[ed]  C. wound[ed]  D. succeed[ed]  → đáp án: A
+8. A. watch[ed]  B. park[ed]  C. broaden[ed]  D. encourag[ed]  → đáp án: C
+9. A. deliver[ed]  B. organiz[ed]  C. replac[ed]  D. obey[ed]  → đáp án: C
+10. A. paint[ed]  B. provid[ed]  C. protect[ed]  D. equipp[ed]  → đáp án: D
+11. A. test[ed]  B. mark[ed]  C. present[ed]  D. found[ed]  → đáp án: B
+12. A. us[ed]  B. finish[ed]  C. marri[ed]  D. rain[ed]  → đáp án: B
+13. A. allow[ed]  B. dress[ed]  C. flash[ed]  D. mix[ed]  → đáp án: A
+14. A. switch[ed]  B. stay[ed]  C. believ[ed]  D. clear[ed]  → đáp án: A
+15. A. recommend[ed]  B. wait[ed]  C. hand[ed]  D. design[ed]  → đáp án: D
+16. A. fill[ed]  B. clean[ed]  C. plough[ed]  D. watch[ed]  → đáp án: D
+17. A. visit[ed]  B. decid[ed]  C. engag[ed]  D. disappoint[ed]  → đáp án: C
+18. A. kiss[ed]  B. stopp[ed]  C. laugh[ed]  D. clos[ed]  → đáp án: D
+19. A. reform[ed]  B. appoint[ed]  C. stay[ed]  D. install[ed]  → đáp án: B
+20. A. fitt[ed]  B. educat[ed]  C. lock[ed]  D. intend[ed]  → đáp án: C

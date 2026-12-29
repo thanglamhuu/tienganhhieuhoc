@@ -152,6 +152,8 @@ export default function QuizWordBankImport({
             id: q.id || `wb_${Date.now()}_${index}`,
             sentence: sentence,
             gaps: gapsList,
+            ...(typeof q.hint === "string" && q.hint.trim() ? { hint: q.hint.trim() } : {}),
+            ...(typeof q.translation === "string" && q.translation.trim() ? { translation: q.translation.trim() } : {}),
           };
         });
 

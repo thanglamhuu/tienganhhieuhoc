@@ -1,0 +1,191 @@
+{
+ "title": "BT 2. Chia động từ ở thì Quá khứ đơn và Hiện tại hoàn thành",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc ở thì **Quá khứ đơn** hoặc **Hiện tại hoàn thành**.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "I (not see) [gap] him last Monday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't see",
+      "did not see"
+     ],
+     "explanation": "Dấu hiệu 'last Monday' là mốc thời gian cụ thể đã kết thúc trong quá khứ nên dùng thì Quá khứ đơn. Ở thể phủ định với động từ thường, ta mượn trợ động từ 'didn't' và đưa động từ chính 'see' về nguyên mẫu."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ mốc thời gian đã kết thúc hoàn toàn trong quá khứ 'last Monday'.",
+   "translation": "Dịch: Thứ Hai tuần trước tôi đã không gặp anh ấy."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "Up to the present, we (write) [gap] almost every lesson in the book.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have written",
+      "'ve written"
+     ],
+     "explanation": "Dấu hiệu 'Up to the present' (cho đến tận bây giờ) chỉ hành động kéo dài từ quá khứ đến hiện tại nên dùng thì Hiện tại hoàn thành. Chủ ngữ 'we' đi với 'have' (viết tắt là 've) + V3 của 'write'."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ thời gian tính từ quá khứ đến hiện tại 'Up to the present'.",
+   "translation": "Dịch: Cho đến nay, chúng tôi đã viết hầu như mọi bài học trong sách."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "How many times [gap] you (see) [gap] him since he went to Edinburgh?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Dấu hiệu 'since + S + V2/ed' và câu hỏi 'How many times' yêu cầu dùng thì Hiện tại hoàn thành. Với chủ ngữ 'you' trong câu hỏi, ta đảo trợ động từ 'have' lên trước chủ ngữ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "seen"
+     ],
+     "explanation": "Trong câu hỏi thì Hiện tại hoàn thành, động từ chính 'see' chia ở dạng quá khứ phân từ (V3)."
+    }
+   ],
+   "hint": "Chú ý câu hỏi số lần kết hợp với liên từ 'since' chỉ mốc thời gian bắt đầu trong quá khứ.",
+   "translation": "Dịch: Bạn đã gặp anh ấy bao nhiêu lần kể từ khi anh ấy đến Edinburgh rồi?"
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "Mary (lose) [gap] her hat and she (look) [gap] for it until now.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has lost"
+     ],
+     "explanation": "Hành động làm mất mũ xảy ra trong quá khứ nhưng kết quả vẫn còn ảnh hưởng đến hiện tại (vẫn đang tìm) nên dùng thì Hiện tại hoàn thành. Chủ ngữ 'Mary' (số ít) đi với 'has' + V3 của 'lose'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "has looked"
+     ],
+     "explanation": "Dấu hiệu 'until now' (cho đến bây giờ) yêu cầu dùng thì Hiện tại hoàn thành (hoặc hiện tại hoàn thành tiếp diễn) cho chủ ngữ số ít 'she', với cấu trúc 'has' + V3 của 'look'."
+    }
+   ],
+   "hint": "Chú ý vế trước chỉ hành động đã xảy ra nhưng để lại kết quả ở hiện tại, còn vế sau có cụm 'until now'.",
+   "translation": "Dịch: Mary đã làm mất chiếc mũ của mình và cô ấy đã tìm nó cho đến tận bây giờ."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "I (read) [gap] the novel written by Jack London several times before.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have read",
+      "'ve read"
+     ],
+     "explanation": "Dấu hiệu 'several times before' (vài lần trước đây) diễn tả trải nghiệm không rõ thời điểm cụ thể nên dùng thì Hiện tại hoàn thành. Chủ ngữ 'I' đi với 'have' (viết tắt là 've) + V3 của 'read' (lưu ý viết giống nguyên mẫu nhưng đọc là /red/)."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ số lần trải nghiệm trong quá khứ 'several times before'.",
+   "translation": "Dịch: Trước đây tôi đã đọc cuốn tiểu thuyết do Jack London viết vài lần rồi."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "He (write) [gap] a book since last year.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has written"
+     ],
+     "explanation": "Dấu hiệu 'since + mốc thời gian' ('since last year') chỉ hành động bắt đầu từ năm ngoái và vẫn kéo dài đến hiện tại nên dùng thì Hiện tại hoàn thành. Chủ ngữ 'He' (số ít) đi với 'has' + V3 của 'write'."
+    }
+   ],
+   "hint": "Chú ý giới từ 'since' đi kèm với mốc thời gian 'last year' ở cuối câu.",
+   "translation": "Dịch: Anh ấy đã viết một cuốn sách kể từ năm ngoái."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "Mr Green (teach) [gap] English in this school since he (graduate) [gap] from the university in 1986.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has taught"
+     ],
+     "explanation": "Trong câu có liên từ 'since', mệnh đề chính chỉ hành động kéo dài đến hiện tại nên dùng thì Hiện tại hoàn thành. Chủ ngữ 'Mr Green' (số ít) đi với 'has' + V3 của 'teach'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "graduated"
+     ],
+     "explanation": "Mệnh đề đứng sau 'since' (lại có thêm mốc 'in 1986') chỉ mốc thời gian bắt đầu trong quá khứ nên dùng thì Quá khứ đơn, động từ 'graduate' chia ở dạng V-ed."
+    }
+   ],
+   "hint": "Áp dụng công thức chuẩn của 'since': mệnh đề chính chia Hiện tại hoàn thành, mệnh đề sau 'since' chia Quá khứ đơn.",
+   "translation": "Dịch: Thầy Green đã dạy tiếng Anh ở ngôi trường này kể từ khi thầy tốt nghiệp đại học vào năm 1986."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "My father (not smoke) [gap] for 5 years.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hasn't smoked",
+      "has not smoked"
+     ],
+     "explanation": "Dấu hiệu 'for + khoảng thời gian' ('for 5 years') chỉ hành động kéo dài đến hiện tại nên dùng thì Hiện tại hoàn thành. Với chủ ngữ số ít 'My father' ở thể phủ định, ta dùng 'hasn't' + V-ed của 'smoke'."
+    }
+   ],
+   "hint": "Chú ý cụm từ chỉ khoảng thời gian 'for 5 years' và dạng phủ định với chủ ngữ số ít 'My father'.",
+   "translation": "Dịch: Bố tôi đã không hút thuốc trong 5 năm rồi."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "How long [gap] Bob and Mary (be) [gap] married?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Câu hỏi với 'How long' hỏi về khoảng thời gian kéo dài đến hiện tại nên dùng thì Hiện tại hoàn thành. Với chủ ngữ số nhiều 'Bob and Mary', ta đảo trợ động từ 'have' lên trước chủ ngữ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Trong câu hỏi thì Hiện tại hoàn thành, động từ 'to be' đứng sau chủ ngữ được chia ở dạng quá khứ phân từ (V3)."
+    }
+   ],
+   "hint": "Chú ý từ để hỏi khoảng thời gian 'How long' và xác định chủ ngữ 'Bob and Mary' là số nhiều.",
+   "translation": "Dịch: Bob và Mary đã kết hôn được bao lâu rồi?"
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "She (win) [gap] the gold medal in 1986.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "won"
+     ],
+     "explanation": "Dấu hiệu 'in 1986' là mốc thời gian xác định đã kết thúc hoàn toàn trong quá khứ nên dùng thì Quá khứ đơn. Động từ bất quy tắc 'win' chia ở dạng quá khứ (V2)."
+    }
+   ],
+   "hint": "Chú ý mốc thời gian cụ thể trong quá khứ 'in 1986' đi kèm ở cuối câu.",
+   "translation": "Dịch: Cô ấy đã giành huy chương vàng vào năm 1986."
+  }
+ ]
+}

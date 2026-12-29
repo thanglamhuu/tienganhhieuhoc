@@ -1,0 +1,251 @@
+{
+ "title": "BT 3. Điền liên từ thích hợp vào chỗ trống để hoàn thành những câu sau",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền **một liên từ** thích hợp vào chỗ trống (không có từ cho sẵn).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "[gap] it's pouring with rain, we are going for a walk in the park.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     "explanation": "Dùng liên từ chỉ sự nhượng bộ (mặc dù) để nối hai mệnh đề có nghĩa trái ngược nhau."
+    }
+   ],
+   "hint": "Chú ý sự tương phản giữa thời tiết ('mưa như trút nước') và hành động ('đi dạo trong công viên').",
+   "translation": "Dịch: Mặc dù trời đang mưa như trút nước, chúng tôi vẫn đi dạo trong công viên."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "[gap] she hands in the assignment before Tuesday, she will get a very bad mark.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Unless"
+     ],
+     "explanation": "Dùng 'Unless' (trừ khi / nếu không) vì câu mang nghĩa điều kiện phủ định: nếu cô ấy không nộp bài trước thứ Ba thì sẽ bị điểm kém."
+    }
+   ],
+   "hint": "Xét mối quan hệ điều kiện phủ định giữa việc 'nộp bài trước thứ Ba' và 'bị điểm rất kém'.",
+   "translation": "Dịch: Trừ khi cô ấy nộp bài tập trước thứ Ba, cô ấy sẽ bị điểm rất kém."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "He decided to trust Jim this time [gap] he was not an honest man.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "although",
+      "though",
+      "even though"
+     ],
+     "explanation": "Dùng liên từ chỉ sự nhượng bộ (mặc dù) để diễn tả hành động xảy ra trái với lẽ thường."
+    }
+   ],
+   "hint": "Để ý sự đối lập giữa việc 'quyết định tin tưởng' và tính cách 'không trung thực'.",
+   "translation": "Dịch: Anh ấy quyết định tin tưởng Jim lần này mặc dù anh ta không phải là người trung thực."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "Jennifer decided to break up with Peter [gap] he didn't spend much time with her.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because",
+      "as",
+      "since"
+     ],
+     "explanation": "Dùng liên từ chỉ nguyên nhân (bởi vì) để nêu lý do cho quyết định chia tay ở mệnh đề chính."
+    }
+   ],
+   "hint": "Xác định mối quan hệ nguyên nhân - kết quả giữa việc 'chia tay' và 'không dành nhiều thời gian cho nhau'.",
+   "translation": "Dịch: Jennifer quyết định chia tay với Peter vì anh ấy không dành nhiều thời gian cho cô ấy."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "Danny bought a new car [gap] his old car was still in good condition.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "although",
+      "though",
+      "even though"
+     ],
+     "explanation": "Dùng liên từ chỉ sự nhượng bộ (mặc dù) để nối hai sự việc đối lập nhau."
+    }
+   ],
+   "hint": "Nhận xét sự tương phản giữa việc 'mua xe mới' và 'xe cũ vẫn còn tốt'.",
+   "translation": "Dịch: Danny đã mua một chiếc xe mới mặc dù chiếc xe cũ của anh ấy vẫn còn trong tình trạng tốt."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "I will be in great trouble [gap] my mother knows my final test scores.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "if",
+      "when",
+      "once",
+      "as soon as"
+     ],
+     "explanation": "Dùng liên từ chỉ điều kiện hoặc thời gian (nếu/khi/một khi) phù hợp với cấu trúc câu điều kiện loại 1 hoặc mệnh đề trạng ngữ chỉ thời gian ở tương lai."
+    }
+   ],
+   "hint": "Chú ý sự phối hợp thì tương lai đơn ('will be') và hiện tại đơn ('knows') diễn tả điều kiện hoặc thời điểm.",
+   "translation": "Dịch: Tôi sẽ gặp rắc rối lớn nếu/khi/một khi mẹ tôi biết điểm thi cuối kỳ của tôi."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "Janice will have finished the report [gap] the time you receive the letter.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Cấu trúc 'by the time + S + V(hiện tại đơn), S + will have + V3/ed' (vào lúc/trước khi) dùng để chỉ một hành động sẽ hoàn tất trước một thời điểm trong tương lai."
+    }
+   ],
+   "hint": "Để ý cụm từ cố định với '... the time' và thì tương lai hoàn thành ('will have finished').",
+   "translation": "Dịch: Janice sẽ hoàn thành báo cáo trước lúc bạn nhận được lá thư này."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "The concert will be cancelled [gap] no more tickets are sold.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "if"
+     ],
+     "explanation": "Dùng 'if' (nếu) vì mệnh đề sau đã mang nghĩa phủ định ('no more tickets'), không dùng 'unless' để tránh phủ định kép."
+    }
+   ],
+   "hint": "Chú ý điều kiện trực tiếp để buổi hòa nhạc bị hủy (đã có từ phủ định 'no' ở mệnh đề sau).",
+   "translation": "Dịch: Buổi hòa nhạc sẽ bị hủy nếu không bán thêm được vé nào nữa."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "Children are not allowed to enter this place [gap] they are accompanied by adults.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "unless"
+     ],
+     "explanation": "Dùng 'unless' (trừ khi / nếu không) để nối mệnh đề phủ định ở vế trước với điều kiện bắt buộc ở vế sau."
+    }
+   ],
+   "hint": "Xét điều kiện ngoại lệ để trẻ em được phép vào nơi này ('có người lớn đi cùng').",
+   "translation": "Dịch: Trẻ em không được phép vào nơi này trừ khi có người lớn đi cùng."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "You should bring your coats [gap] the temperature falls at night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in case"
+     ],
+     "explanation": "Dùng 'in case' (phòng khi) để chỉ sự chuẩn bị trước cho tình huống có thể xảy ra (nhiệt độ giảm vào ban đêm)."
+    }
+   ],
+   "hint": "Xét mục đích dự phòng của lời khuyên 'bạn nên mang theo áo khoác'.",
+   "translation": "Dịch: Bạn nên mang theo áo khoác phòng khi nhiệt độ giảm xuống vào ban đêm."
+  },
+  {
+   "id": "bt3_11",
+   "sentence": "[gap] my sister doesn't like eating salad, she eats it regularly to keep fit.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     "explanation": "Dùng liên từ chỉ sự nhượng bộ (mặc dù) để nối hai vế có ý nghĩa tương phản nhau."
+    }
+   ],
+   "hint": "Để ý sự trái ngược giữa việc 'không thích ăn salad' và 'ăn thường xuyên'.",
+   "translation": "Dịch: Mặc dù chị gái tôi không thích ăn salad, chị ấy vẫn ăn nó thường xuyên để giữ dáng."
+  },
+  {
+   "id": "bt3_12",
+   "sentence": "I won't come to Jim's party [gap] he invites me.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "even if",
+      "unless"
+     ],
+     "explanation": "Dùng 'even if' (ngay cả khi / dù cho) để nhấn mạnh rằng dù điều kiện ở vế sau có xảy ra thì kết quả ở mệnh đề chính vẫn không thay đổi."
+    }
+   ],
+   "hint": "Xét sắc thái nhấn mạnh sự kiên quyết không thay đổi dù tình huống giả định ('anh ấy mời tôi') có xảy ra hay không.",
+   "translation": "Dịch: Tôi sẽ không đến bữa tiệc của Jim ngay cả khi anh ấy mời tôi."
+  },
+  {
+   "id": "bt3_13",
+   "sentence": "[gap] you tell me the truth, I can't help you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Unless"
+     ],
+     "explanation": "Dùng 'Unless' (trừ khi / nếu không) vì câu diễn tả điều kiện phủ định: nếu bạn không nói sự thật thì tôi không thể giúp được."
+    }
+   ],
+   "hint": "Dịch nghĩa mệnh đề chính ('I can't help you') để tìm liên từ điều kiện mang nghĩa 'nếu... không'.",
+   "translation": "Dịch: Trừ khi bạn nói cho tôi sự thật, tôi không thể giúp bạn."
+  },
+  {
+   "id": "bt3_14",
+   "sentence": "[gap] the firemen arrived, the fire had already been put out by the local residents.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "When",
+      "By the time",
+      "Before"
+     ],
+     "explanation": "Dùng liên từ chỉ thời gian (khi/vào lúc/trước khi) để nối hành động xảy ra sau ở quá khứ đơn với hành động đã hoàn tất trước đó ở quá khứ hoàn thành."
+    }
+   ],
+   "hint": "Chú ý sự phối hợp thì giữa quá khứ đơn ('arrived') và quá khứ hoàn thành ('had already been put out').",
+   "translation": "Dịch: Khi/Vào lúc/Trước khi lính cứu hỏa đến, đám cháy đã được người dân địa phương dập tắt rồi."
+  },
+  {
+   "id": "bt3_15",
+   "sentence": "You can leave early [gap] you want to.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "if",
+      "whenever"
+     ],
+     "explanation": "Dùng 'if' (nếu) để nêu điều kiện nhẹ nhàng cho phép một hành động xảy ra."
+    }
+   ],
+   "hint": "Xác định mối quan hệ điều kiện đơn giản giữa việc 'có thể về sớm' và 'muốn về'.",
+   "translation": "Dịch: Bạn có thể về sớm nếu bạn muốn."
+  }
+ ]
+}

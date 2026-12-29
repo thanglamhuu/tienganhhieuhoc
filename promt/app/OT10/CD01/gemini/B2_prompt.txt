@@ -1,0 +1,38 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Bài tập "B. Trọng âm – BT 2. Chọn từ có trọng âm khác với các từ còn lại" (chọn từ có vị trí trọng âm chính khác các từ còn lại). Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai hoặc câu có hơn một đáp án hợp lý thì ghi vào "check";
+2) viết "hint": gợi ý làm bài ngắn (1 câu), chỉ nhắc quy tắc cần nhớ, KHÔNG nêu từ nào là đáp án và KHÔNG nêu âm của đáp án;
+3) viết "explain": giải thích tiếng Việt ngắn gọn, có phiên âm IPA Anh-Anh của cả 4 từ và chỉ rõ vì sao đáp án khác;
+4) viết "vi": nghĩa tiếng Việt ngắn của 4 từ theo dạng "A. từ: nghĩa; B. ...".
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"" ,"hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. A. obvious  B. probably  C. finally  D. approaching  → đáp án: D
+2. A. maximum  B. decision  C. requirement  D. admission  → đáp án: A
+3. A. energy  B. consequently  C. application  D. difficulty  → đáp án: C
+4. A. considerable  B. information  C. librarian  D. technician  → đáp án: B
+5. A. interviewer  B. preparation  C. economics  D. education  → đáp án: A
+6. A. certificate  B. necessary  C. economy  D. geography  → đáp án: B
+7. A. mathematics  B. engineering  C. scientific  D. laboratory  → đáp án: D
+8. A. university  B. application  C. technology  D. entertainment  → đáp án: C
+9. A. library  B. entertain  C. understand  D. referee  → đáp án: A
+10. A. requirement  B. condition  C. example  D. previous  → đáp án: D
+11. A. memory  B. exactly  C. radio  D. management  → đáp án: B
+12. A. powerful  B. interesting  C. exciting  D. difficult  → đáp án: C
+13. A. conference  B. lecturer  C. reference  D. researcher  → đáp án: D
+14. A. computer  B. establish  C. business  D. remember  → đáp án: C
+15. A. typical  B. favorite  C. division  D. organize  → đáp án: C
+16. A. mechanic  B. chemistry  C. cinema  D. finally  → đáp án: A
+17. A. advantage  B. musical  C. politics  D. apartment  → đáp án: B
+18. A. expression  B. easily  C. depression  D. disruptive  → đáp án: B
+19. A. eleven  B. history  C. nursery  D. different  → đáp án: A
+20. A. physical  B. achievement  C. government  D. national  → đáp án: B
+21. A. parallel  B. dependent  C. primary  D. educate  → đáp án: B
+22. A. general  B. applicant  C. usually  D. October  → đáp án: D
+23. A. economic  B. experience  C. entertainment  D. introduction  → đáp án: B
+24. A. qualification  B. disappointedly  C. responsibility  D. recommendation  → đáp án: B
+25. A. addition  B. suitable  C. shortcoming  D. honestly  → đáp án: A
+26. A. traditional  B. majority  C. appropriate  D. electrician  → đáp án: D
+27. A. imprisonment  B. behave  C. dissatisfied  D. picturesque  → đáp án: D
+28. A. afternoon  B. necessary  C. compliment  D. serious  → đáp án: A
+29. A. accountant  B. professor  C. develop  D. typical  → đáp án: D
+30. A. invitation  B. computation  C. industry  D. understand  → đáp án: C

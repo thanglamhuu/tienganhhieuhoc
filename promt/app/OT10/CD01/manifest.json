@@ -1,0 +1,45 @@
+{
+  "lesson": {
+    "title": "Chuyên đề 1: Ngữ âm (Phonetics)",
+    "accessType": "inbox",
+    "description": "Phát âm đuôi -s/-es, -ed, nguyên âm, phụ âm và trọng âm"
+  },
+  "theory": "ly_thuyet.md",
+  "exercises": [
+    {
+      "file": "A1_trac_nghiem.csv",
+      "card": "imported",
+      "title": "A. Phát âm – BT 1. Chọn từ có phần gạch chân phát âm khác với các từ còn lại",
+      "count": 20
+    },
+    {
+      "file": "A2_trac_nghiem.csv",
+      "card": "imported",
+      "title": "A. Phát âm – BT 2. Chọn từ có phần gạch chân phát âm khác với các từ còn lại",
+      "count": 20
+    },
+    {
+      "file": "A3_trac_nghiem.csv",
+      "card": "imported",
+      "title": "A. Phát âm – BT 3. Chọn từ có phần gạch chân phát âm khác với các từ còn lại",
+      "count": 40
+    },
+    {
+      "file": "B1_trac_nghiem.csv",
+      "card": "imported",
+      "title": "B. Trọng âm – BT 1. Chọn từ có trọng âm khác với các từ còn lại",
+      "count": 20
+    },
+    {
+      "file": "B2_trac_nghiem.csv",
+      "card": "imported",
+      "title": "B. Trọng âm – BT 2. Chọn từ có trọng âm khác với các từ còn lại",
+      "count": 30
+    }
+  ],
+  "notes": [
+    "A1 câu 7: sách in đáp án B, nhưng chỉ 'sees' đọc /z/ (drops, kicks, hopes đọc /s/) → dùng C.",
+    "A2 câu 4 và câu 8, B2 câu 17: mỗi câu có 2 cặp cách đọc/trọng âm, đề chưa chặt; giữ đáp án sách, giải thích ghi rõ.",
+    "B1 câu 15: sách in 'affaird', sửa thành 'affair'."
+  ]
+}

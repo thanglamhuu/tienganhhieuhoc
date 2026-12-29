@@ -1,0 +1,42 @@
+{
+ "lesson": "Chuyên đề 4: Cụm động từ (Phrasal Verbs)",
+ "description": "Ý nghĩa các tiểu từ, cụm động từ thông dụng và cụm động từ tách được",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Khoanh vào đáp án đúng"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Điền một động từ thích hợp để hoàn thành các câu dưới đây"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Hoàn thành các câu sau đây bằng những cụm động từ cho sẵn"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Hoàn thành câu bằng cách điền từ thích hợp vào chỗ trống"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Hoàn thành các câu bằng cách điền tiểu từ thích hợp vào chỗ trống"
+  },
+  {
+   "file": "BT6_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 6. Hoàn thành câu bằng 1 cụm động từ thích hợp"
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Tìm lỗi sai trong các câu sau"
+  }
+ ]
+}

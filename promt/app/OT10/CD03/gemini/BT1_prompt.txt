@@ -1,0 +1,23 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 3: Câu phức (Complex Sentences)", bài tập "BT 1. Khoanh vào đáp án đúng". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": giải thích tiếng Việt ngắn gọn (2-3 câu) vì sao đáp án đúng và vì sao các lựa chọn khác sai;
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án đúng).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"answer":"A-D","check":"","hint":"...","explain":"...","vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. My mother used to tell me stories ___ I went to bed.  A. since  B. until  C. before  → đáp án: C
+2. You'd better take the keys ___ I'm out.  A. in case  B. since  C. after  → đáp án: A
+3. My brother likes eating fried chicken ___ it's very bad for his health.  A. because  B. although  C. when  → đáp án: B
+4. Yesterday, Jim was playing the piano ___ his sister was playing the flute.  A. as  B. although  C. while  → đáp án: C
+5. You shouldn't spend too much time on computer ___ it is harmful to your eyes.  A. as  B. when  C. although  → đáp án: A
+6. I will phone you ___ I get there.  A. while  B. as soon as  C. until  → đáp án: B
+7. The scientist usually works in his lab ___ the sun sets.  A. until  B. as soon as  C. although  → đáp án: A
+8. ___ you promise not to tell lies again, I won't forgive you.  A. If  B. Even if  C. Unless  → đáp án: C
+9. ___ her legs were hurt, she made an attempt to finish the running track.  A. Even if  B. As if  C. Even though  → đáp án: C
+10. She talked ___ she witnessed the accident. But in fact she knew nothing.  A. as if  B. even though  C. even if  → đáp án: A
+11. I didn't finish my homework ___ I was seriously ill yesterday.  A. when  B. though  C. since  → đáp án: C
+12. James decides to save money from now ___ he has enough money to travel this summer.  A. so that  B. though  C. when  → đáp án: A
+13. ___ we have been friends for only one year, we deeply understand each other.  A. If  B. Though  C. Once  → đáp án: B
+14. Mr. Smith doesn't like dogs, ___ his wife loves them.  A. when  B. so that  C. whereas  → đáp án: C
+15. I was cycling home yesterday ___ I saw Jim standing near the fountain.  A. when  B. while  C. since  → đáp án: A

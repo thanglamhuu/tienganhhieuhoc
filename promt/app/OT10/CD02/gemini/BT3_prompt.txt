@@ -1,0 +1,23 @@
+Bạn là giáo viên tiếng Anh luyện thi vào lớp 10 ở Việt Nam. Chuyên đề "Chuyên đề 2: Thì (Tenses)", bài tập "BT 3. Chia động từ ở thì Quá khứ đơn, Quá khứ tiếp diễn và Quá khứ hoàn thành". Đáp án đã có sẵn sau dấu →.
+Với MỖI câu, hãy:
+1) kiểm tra đáp án; nếu thấy sai, có lỗi in, hoặc có hơn một đáp án hợp lý thì ghi ngắn vào "check" (nếu ổn để "");
+2) viết "hint": gợi ý làm bài 1 câu ngắn, chỉ ra dấu hiệu / quy tắc cần để ý, TUYỆT ĐỐI KHÔNG nêu đáp án hay dạng đúng của từ;
+3) viết "explain": mảng, mỗi chỗ trống ___ một chuỗi giải thích tiếng Việt ngắn (1-2 câu: dấu hiệu nào, dùng cấu trúc gì);
+4) viết "vi": bản dịch tiếng Việt tự nhiên của cả câu (đã điền đáp án).
+Chỉ trả về MỘT khối mã JSON (mảng), mỗi phần tử: {"n":số câu,"check":"","hint":"...","explain":["...",...],"vi":"..."}. Không viết gì ngoài khối JSON.
+
+1. When the police (arrive) ___, the car (go) ___.  → đáp án: arrived | had gone
+2. While we (do) ___ a sight-seeing tour, our friends (lie) ___ on the beach.  → đáp án: were doing | were lying
+3. They (eat) ___ everything by the time they (arrive) ___ at the party.  → đáp án: had eaten | arrived
+4. While Tom (play) ___ the piano, his mother (do) ___ the washing-up.  → đáp án: was playing | was doing
+5. I (go) ___ after they (finish) ___ their work.  → đáp án: went | had finished
+6. The light went out while I (have) ___ dinner.  → đáp án: was having
+7. He (do) ___ nothing before he (see) ___ me.  → đáp án: had done | saw
+8. When they (get) ___ the station, the train (leave) ___.  → đáp án: got/got to | had left
+9. The house (catch) ___ fire while they were sleeping.  → đáp án: caught
+10. While Tom was reading, Amely (watch) ___ a documentary on TV.  → đáp án: was watching
+11. The burglar (open) ___ the safe when he (hear) ___ footsteps. He immediately (put) ___ out his torch and (crawl) ___ under the bed.  → đáp án: was opening | heard | put | crawled
+12. Last night I (drop) ___ a plate when I (do) ___ the washing-up. Fortunately it (not/break) ___.  → đáp án: dropped | was doing | didn't break
+13. Mary and I (dance) ___ the house when the telephone rang.  → đáp án: were dancing
+14. I (open) ___ the letter when the wind (blow) ___ it out of my hand.  → đáp án: was opening | blew
+15. The boy fell and hurt himself while he (ride) ___ a bicycle.  → đáp án: was riding
