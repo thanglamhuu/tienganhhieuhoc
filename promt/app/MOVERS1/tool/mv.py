@@ -5,7 +5,7 @@ Biến môi trường MV_SCAN trỏ tới thư mục có sb/NNN.jpg (trang sách
 MV_SCAN2 trỏ tới thư mục cùng cấu trúc của Movers 2.
 Mọi tọa độ x, y, r trên tranh tính theo % (x, r theo chiều rộng; y theo chiều cao).
 """
-import json, os, random, re
+import functools, json, os, random, re
 from PIL import Image
 
 SCANS = {1: os.environ.get('MV_SCAN'), 2: os.environ.get('MV_SCAN2')}
@@ -16,12 +16,17 @@ BOXES = {k: json.load(open(os.path.join(v, 'boxes.json'))) for k, v in SCANS.ite
 book = lambda unit: 1 if unit <= 5 else 2
 
 
+@functools.lru_cache(4)
+def page_image(b, page):
+    return Image.open(f'{SCANS[b]}/sb/{page:03}.jpg').convert('RGB')
+
+
 def crop(page, box, trim=(0, 0, 0, 0), unit=1):
     """box: số thứ tự khung trong ảnh ov/NNN.jpg, hoặc (x, y, w, h) pixel trên trang.
     trim: cắt bớt (trái, trên, phải, dưới) theo % của khung."""
     x, y, w, h = BOXES[book(unit)][f'{page:03}'][box] if isinstance(box, int) else box
     l, t, r, b = trim
-    im = Image.open(f'{SCANS[book(unit)]}/sb/{page:03}.jpg').convert('RGB')
+    im = page_image(book(unit), page)
     return im.crop((int(x + w * l / 100), int(y + h * t / 100), int(x + w - w * r / 100), int(y + h - h * b / 100)))
 
 

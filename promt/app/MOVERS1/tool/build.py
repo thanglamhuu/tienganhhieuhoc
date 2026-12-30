@@ -82,7 +82,7 @@ for u in units:
             quizzes += [dict(q, id=f'{sid}_bt{i + 1}') for i, q in enumerate(picture_words(u, ws, sid, sid))]
         quizzes += [dict(q, id=f'{lid}_p{i + 1}') for i, q in enumerate(l['exercises'])]
         for i, q in enumerate(quizzes): q['sortOrder'] = i
-        lessons.append(dict(id=lid, title=l['title'], description=l['description'], thumbnail=l['thumbnail'], order=num,
+        lessons.append(dict(id=lid, title=l['title'] if u > 5 else 'Movers 1 · ' + l['title'], description=l['description'], thumbnail=l['thumbnail'], order=num,
                             accessType='free' if u == 1 else 'inbox', readingContent=l['readingContent'], createdAt=f'2026-12-30T03:{num:02}:00.000Z',
                             words=words, vocabSections=secs, quizSections=quizzes))
         print(f"{lid} {l['title']}: {len(words)} từ, {len(quizzes)} phần bài tập")
