@@ -142,7 +142,7 @@ export default function PictureColourExercise(props: PictureExerciseProps) {
           onClick={() => setColour("eraser")}
           title="Tẩy"
           aria-label="Tẩy màu"
-          className={`w-10 h-10 rounded-full border-2 flex items-center justify-center cursor-pointer text-slate-700 ${colour === "eraser" ? "border-amber-500 bg-amber-700" : "border-slate-300 bg-white"}`}
+          className={`w-10 h-10 rounded-full border-2 flex items-center justify-center cursor-pointer text-slate-700 ${colour === "eraser" ? "!border-amber-400 bg-amber-700" : "border-slate-300 bg-white"}`}
         >
           <Eraser size={20} />
         </button>

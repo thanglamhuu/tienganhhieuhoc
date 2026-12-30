@@ -36,7 +36,7 @@ export default function PictureMatchExercise(props: PictureExerciseProps) {
                     q.isExample
                       ? "border-slate-200 bg-white"
                       : active === q.id && !ex.submitted
-                        ? "border-amber-500 bg-white cursor-pointer"
+                        ? "!border-amber-400 ring-2 ring-amber-400/40 bg-white cursor-pointer"
                         : "border-slate-200 bg-white cursor-pointer"
                   }`}
                 >
@@ -69,7 +69,7 @@ export default function PictureMatchExercise(props: PictureExerciseProps) {
                 type="button"
                 disabled={ex.submitted}
                 onClick={() => choose(o.id)}
-                className="w-full rounded-2xl border-2 border-slate-200 bg-white overflow-hidden hover:border-amber-500 transition cursor-pointer active:scale-95"
+                className="w-full rounded-2xl border-2 border-slate-200 bg-white overflow-hidden hover:!border-amber-400 transition cursor-pointer active:scale-95"
               >
                 <img src={o.imageUrl} alt={o.text || `Tranh ${o.id}`} className="w-full" />
                 <span className="block py-1 text-base font-bold text-slate-800">{o.text || o.id}</span>

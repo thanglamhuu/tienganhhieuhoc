@@ -26,19 +26,26 @@ export default function PictureChoiceExercise(props: PictureExerciseProps) {
                 {options.map((o) => {
                   const right = reveal && o.id === q.answer;
                   const wrong = ex.submitted && value === o.id && o.id !== q.answer;
+                  const picked = value === o.id;
+                  // Cần "!" vì giao diện tối ép viền và màu chữ của mọi .bg-white (src/index.css).
+                  const [frame, caption] = right
+                    ? ["!border-emerald-500", "bg-emerald-600 !text-white"]
+                    : wrong
+                      ? ["!border-rose-500", "bg-rose-600 !text-white"]
+                      : picked
+                        ? ["!border-amber-400 ring-4 ring-amber-400/40", "bg-amber-400 !text-black"]
+                        : ["border-slate-200 enabled:hover:!border-amber-300", "text-slate-800"];
                   return (
                     <button
                       key={o.id}
                       type="button"
                       disabled={reveal}
                       onClick={() => ex.setAnswer(q.id, o.id)}
-                      aria-pressed={value === o.id}
-                      className={`rounded-2xl border-4 bg-white overflow-hidden transition cursor-pointer disabled:cursor-default ${
-                        right ? "border-emerald-500" : wrong ? "border-rose-500" : value === o.id ? "border-amber-500" : "border-slate-200 hover:border-amber-300"
-                      }`}
+                      aria-pressed={picked}
+                      className={`rounded-2xl border-4 bg-white overflow-hidden transition cursor-pointer disabled:cursor-default ${frame}`}
                     >
                       {o.imageUrl && <img src={o.imageUrl} alt={`Tranh ${o.id}`} className="w-full" loading="lazy" />}
-                      <span className="block py-1 px-2 text-base font-bold text-slate-800">{o.text || o.id}</span>
+                      <span className={`block py-1 px-2 text-base font-bold ${caption}`}>{right || (picked && !wrong) ? "✓ " : wrong ? "✗ " : ""}{o.text || o.id}</span>
                     </button>
                   );
                 })}

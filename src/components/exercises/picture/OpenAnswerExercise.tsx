@@ -43,7 +43,7 @@ export default function OpenAnswerExercise(props: PictureExerciseProps) {
                         disabled={ex.submitted}
                         onClick={() => ex.setAnswer(q.id, spoken ? "" : SPOKEN)}
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-bold border-2 cursor-pointer ${
-                          spoken ? "bg-emerald-600 border-emerald-600 text-white" : "bg-white border-emerald-500 text-emerald-700"
+                          spoken ? "bg-emerald-600 border-emerald-600 text-white" : "bg-white !border-emerald-500 !text-emerald-400"
                         }`}
                       >
                         <Mic size={16} /> Con đã nói xong
