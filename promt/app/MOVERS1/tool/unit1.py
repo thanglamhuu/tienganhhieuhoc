@@ -343,7 +343,7 @@ Ben and his grandpa went outside into the garden. There was a new red bike next 
     ("The first person Ben saw at his grandparents' house was his [gap].", [(['grandma', 'grandmother'], 'his grandmother opened the door: bà ra mở cửa.')], 'Ai mở cửa cho Ben?', 'Người đầu tiên Ben gặp ở nhà ông bà là … của bạn ấy.'),
     ("Ben's mother didn't buy [gap] she brought with her.", [(['the cakes'], "They're not from a shop—she made them: mẹ tự làm bánh.")], 'Mẹ mang món gì đến?', 'Mẹ Ben không mua … mà mẹ mang theo.'),
     ("Ben's grandfather asked him what present he wanted because [gap] was on Thursday.", [(['his birthday', "Ben's birthday"], "What would you like for your birthday? It's on Thursday.")], 'Thứ Năm là ngày gì của Ben?', 'Ông hỏi Ben thích quà gì vì … là vào thứ Năm.'),
-    ('When his grandfather took him outside, Ben saw a [gap] near the wall.', [(['new red bike'], 'There was a new red bike next to the wall.')], 'Có 3 từ: hai tính từ và một danh từ.', 'Khi ông dẫn ra ngoài, Ben thấy một … gần bức tường.'),
+    ('When his grandfather took him outside, Ben saw a [gap] near the wall.', [(['new red bike', 'red bike', 'new bike', 'bike'], 'There was a new red bike next to the wall.')], 'Có 3 từ: hai tính từ và một danh từ.', 'Khi ông dẫn ra ngoài, Ben thấy một … gần bức tường.'),
     ('Ben told [gap] that his present was the best and then hopped on it.', [(['his grandfather', 'his grandpa'], "'Thanks, Grandpa! That's the best present…': Ben nói với ông.")], 'Ben nói câu đó với ai?', 'Ben nói với … rằng món quà là tuyệt nhất rồi nhảy lên xe.')])
 
 R6 = pic(U, 'r6', 21, 0)
