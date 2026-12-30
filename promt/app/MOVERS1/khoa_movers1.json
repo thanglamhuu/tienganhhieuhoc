@@ -2,7 +2,7 @@
  "course": {
   "id": "KH261230_MOVERS1",
   "title": "Movers 1 & 2 – Skills Builder (Tiếng Anh cấp 1 qua tranh)",
-  "description": "Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2) và 4 bài ôn tập, có audio, lời thoại song ngữ và từ vựng bằng hình.",
+  "description": "Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2) và 5 bài ôn tập, có audio, lời thoại song ngữ và từ vựng bằng hình.",
   "accessMode": "inbox",
   "isHidden": true,
   "thumbnail": "/public/img-khoahoc/movers1/thumb.webp"
@@ -64307,7 +64307,7 @@
   },
   {
    "id": "BH261230MV34",
-   "title": "Ôn tập 4 · Mini test (Đề thi thử nhỏ)",
+   "title": "Ôn tập 4 · Mini test 1 (Đề thi thử nhỏ số 1)",
    "description": "Làm thử một đề nhỏ: nghe, đọc, viết và nói",
    "thumbnail": "/public/img-khoahoc/movers1/u1/thumb_l.webp",
    "order": 33,
@@ -66423,6 +66423,1460 @@
       }
      ],
      "id": "BH261230MV34_p7",
+     "sortOrder": 8
+    }
+   ]
+  },
+  {
+   "id": "BH261230MV35",
+   "title": "Ôn tập 5 · Mini test 2 (Đề thi thử nhỏ số 2)",
+   "description": "Làm thử đề nhỏ thứ hai: nghe, đọc, viết và nói",
+   "thumbnail": "/public/img-khoahoc/movers1/u6/thumb_l.webp",
+   "order": 34,
+   "accessType": "inbox",
+   "readingContent": "",
+   "createdAt": "2026-12-30T03:34:00.000Z",
+   "words": [
+    {
+     "english": "read",
+     "vietnamese": "đọc",
+     "ipa": "/riːd/",
+     "partsOfSpeech": "v.",
+     "thumbnail": "/public/img-khoahoc/movers1/u9/s3_9.webp",
+     "example": "She is reading.",
+     "viexample": "Bạn ấy đang đọc.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_01",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "write",
+     "vietnamese": "viết",
+     "ipa": "/raɪt/",
+     "partsOfSpeech": "v.",
+     "thumbnail": "/public/img-khoahoc/movers1/u9/s3_13.webp",
+     "example": "She is writing.",
+     "viexample": "Bạn ấy đang viết.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_02",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "work on a computer",
+     "vietnamese": "làm việc trên máy tính",
+     "ipa": "/wɜːk ɒn ə kəmˈpjuːtə/",
+     "partsOfSpeech": "v. phr.",
+     "thumbnail": "/public/img-khoahoc/movers1/u9/s3_1.webp",
+     "example": "She is working on a computer.",
+     "viexample": "Bạn ấy đang làm việc trên máy tính.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_03",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "dance",
+     "vietnamese": "nhảy múa",
+     "ipa": "/dɑːns/",
+     "partsOfSpeech": "v.",
+     "thumbnail": "/public/img-khoahoc/movers1/u10/s3_13.webp",
+     "example": "They are dancing.",
+     "viexample": "Họ đang nhảy múa.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_04",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "ride a bike",
+     "vietnamese": "đi xe đạp",
+     "ipa": "/ˌraɪd ə ˈbaɪk/",
+     "partsOfSpeech": "v.",
+     "thumbnail": "/public/img-khoahoc/movers1/u10/s3_9.webp",
+     "example": "He is riding a bike.",
+     "viexample": "Bạn ấy đang đi xe đạp.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_05",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "sail a boat",
+     "vietnamese": "lái thuyền buồm",
+     "ipa": "/ˌseɪl ə ˈbəʊt/",
+     "partsOfSpeech": "v.",
+     "thumbnail": "/public/img-khoahoc/movers1/u10/s3_5.webp",
+     "example": "They are sailing a boat.",
+     "viexample": "Họ đang lái thuyền buồm.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A2",
+     "id": "BH261230MV35_tv1_06",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "swimming",
+     "vietnamese": "bơi lội",
+     "ipa": "/ˈswɪmɪŋ/",
+     "partsOfSpeech": "n.",
+     "thumbnail": "/public/img-khoahoc/movers1/u4/l3_C.webp",
+     "example": "I think swimming is my favourite sport.",
+     "viexample": "Cháu nghĩ bơi là môn cháu thích nhất.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A1",
+     "id": "BH261230MV35_tv1_07",
+     "sectionId": "BH261230MV35_tv1"
+    },
+    {
+     "english": "climbing",
+     "vietnamese": "leo núi",
+     "ipa": "/ˈklaɪmɪŋ/",
+     "partsOfSpeech": "n.",
+     "thumbnail": "/public/img-khoahoc/movers1/u4/l3_H.webp",
+     "example": "We practised climbing.",
+     "viexample": "Bố con cháu tập leo núi.",
+     "exampleIpa": "",
+     "explanation": "",
+     "difficulty": "A2",
+     "id": "BH261230MV35_tv1_08",
+     "sectionId": "BH261230MV35_tv1"
+    }
+   ],
+   "vocabSections": [
+    {
+     "id": "BH261230MV35_tv1",
+     "title": "Things we do – Việc hay làm",
+     "sortOrder": 0
+    }
+   ],
+   "quizSections": [
+    {
+     "type": "picture_choice",
+     "title": "🎧 Nghe từ, chọn tranh đúng",
+     "instruction": "Bấm loa để nghe từ, rồi chọn tranh đúng.",
+     "questions": [
+      {
+       "question": "read",
+       "speak": "read",
+       "answer": "B",
+       "explanation": "read /riːd/: đọc",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_9.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_13.webp"
+        }
+       ],
+       "id": "q1",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "write",
+       "speak": "write",
+       "answer": "A",
+       "explanation": "write /raɪt/: viết",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_13.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_13.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        }
+       ],
+       "id": "q2",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "work on a computer",
+       "speak": "work on a computer",
+       "answer": "A",
+       "explanation": "work on a computer /wɜːk ɒn ə kəmˈpjuːtə/: làm việc trên máy tính",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp"
+        }
+       ],
+       "id": "q3",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "dance",
+       "speak": "dance",
+       "answer": "C",
+       "explanation": "dance /dɑːns/: nhảy múa",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_13.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp"
+        }
+       ],
+       "id": "q4",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "ride a bike",
+       "speak": "ride a bike",
+       "answer": "C",
+       "explanation": "ride a bike /ˌraɪd ə ˈbaɪk/: đi xe đạp",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_13.webp"
+        }
+       ],
+       "id": "q5",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "sail a boat",
+       "speak": "sail a boat",
+       "answer": "A",
+       "explanation": "sail a boat /ˌseɪl ə ˈbəʊt/: lái thuyền buồm",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp"
+        }
+       ],
+       "id": "q6",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "swimming",
+       "speak": "swimming",
+       "answer": "C",
+       "explanation": "swimming /ˈswɪmɪŋ/: bơi lội",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp"
+        }
+       ],
+       "id": "q7",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "climbing",
+       "speak": "climbing",
+       "answer": "A",
+       "explanation": "climbing /ˈklaɪmɪŋ/: leo núi",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp"
+        },
+        {
+         "id": "D",
+         "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp"
+        }
+       ],
+       "id": "q8",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "parentSectionId": "BH261230MV35_tv1",
+     "id": "BH261230MV35_tv1_bt1",
+     "sortOrder": 0
+    },
+    {
+     "type": "picture_choice",
+     "title": "🖼️ Nhìn tranh, chọn từ đúng",
+     "instruction": "Nhìn tranh rồi chọn từ tiếng Anh đúng.",
+     "questions": [
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u9/s3_9.webp",
+       "answer": "A",
+       "explanation": "read /riːd/: đọc",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "read"
+        },
+        {
+         "id": "B",
+         "text": "ride a bike"
+        },
+        {
+         "id": "C",
+         "text": "dance"
+        },
+        {
+         "id": "D",
+         "text": "swimming"
+        }
+       ],
+       "id": "q1",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u9/s3_13.webp",
+       "answer": "A",
+       "explanation": "write /raɪt/: viết",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "write"
+        },
+        {
+         "id": "B",
+         "text": "work on a computer"
+        },
+        {
+         "id": "C",
+         "text": "sail a boat"
+        },
+        {
+         "id": "D",
+         "text": "read"
+        }
+       ],
+       "id": "q2",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u9/s3_1.webp",
+       "answer": "B",
+       "explanation": "work on a computer /wɜːk ɒn ə kəmˈpjuːtə/: làm việc trên máy tính",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "sail a boat"
+        },
+        {
+         "id": "B",
+         "text": "work on a computer"
+        },
+        {
+         "id": "C",
+         "text": "write"
+        },
+        {
+         "id": "D",
+         "text": "dance"
+        }
+       ],
+       "id": "q3",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u10/s3_13.webp",
+       "answer": "B",
+       "explanation": "dance /dɑːns/: nhảy múa",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "read"
+        },
+        {
+         "id": "B",
+         "text": "dance"
+        },
+        {
+         "id": "C",
+         "text": "climbing"
+        },
+        {
+         "id": "D",
+         "text": "write"
+        }
+       ],
+       "id": "q4",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u10/s3_9.webp",
+       "answer": "C",
+       "explanation": "ride a bike /ˌraɪd ə ˈbaɪk/: đi xe đạp",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "read"
+        },
+        {
+         "id": "B",
+         "text": "swimming"
+        },
+        {
+         "id": "C",
+         "text": "ride a bike"
+        },
+        {
+         "id": "D",
+         "text": "sail a boat"
+        }
+       ],
+       "id": "q5",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u10/s3_5.webp",
+       "answer": "A",
+       "explanation": "sail a boat /ˌseɪl ə ˈbəʊt/: lái thuyền buồm",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "sail a boat"
+        },
+        {
+         "id": "B",
+         "text": "dance"
+        },
+        {
+         "id": "C",
+         "text": "climbing"
+        },
+        {
+         "id": "D",
+         "text": "swimming"
+        }
+       ],
+       "id": "q6",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u4/l3_C.webp",
+       "answer": "B",
+       "explanation": "swimming /ˈswɪmɪŋ/: bơi lội",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "dance"
+        },
+        {
+         "id": "B",
+         "text": "swimming"
+        },
+        {
+         "id": "C",
+         "text": "read"
+        },
+        {
+         "id": "D",
+         "text": "work on a computer"
+        }
+       ],
+       "id": "q7",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Đây là gì?",
+       "imageUrl": "/public/img-khoahoc/movers1/u4/l3_H.webp",
+       "answer": "C",
+       "explanation": "climbing /ˈklaɪmɪŋ/: leo núi",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "text": "dance"
+        },
+        {
+         "id": "B",
+         "text": "read"
+        },
+        {
+         "id": "C",
+         "text": "climbing"
+        },
+        {
+         "id": "D",
+         "text": "write"
+        }
+       ],
+       "id": "q8",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "parentSectionId": "BH261230MV35_tv1",
+     "id": "BH261230MV35_tv1_bt2",
+     "sortOrder": 1
+    },
+    {
+     "type": "picture_label",
+     "title": "Listening 1. Listen and draw lines.",
+     "instruction": "Nghe rồi nối tên với đúng người trong tranh: chạm vào **tên**, sau đó chạm vào dấu **?** ngay dưới người đó. Có một tên không dùng đến.",
+     "questions": [
+      {
+       "id": "p1",
+       "answer": "Fred",
+       "explanation": "the man with the moustache, holding his ticket.\nNgười đàn ông có ria mép, đang cầm vé.",
+       "x": 36.0,
+       "y": 84.2,
+       "isExample": true,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p2",
+       "answer": "Peter",
+       "explanation": "the man with the beard = người đàn ông có râu, đang đóng chiếc túi to. Túi đó là của chú Fred.",
+       "x": 49.0,
+       "y": 89.0,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p3",
+       "answer": "Jim",
+       "explanation": "buying a book, a box of chocolates under his arm = đang mua sách, kẹp hộp sô-cô-la dưới cánh tay.",
+       "x": 25.5,
+       "y": 51.8,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p4",
+       "answer": "Julia",
+       "explanation": "curly blonde hair, trying to take a picture = tóc vàng xoăn, đang chụp ảnh.",
+       "x": 6.5,
+       "y": 99.5,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p5",
+       "answer": "Pat",
+       "explanation": "getting on the train, the yellow scarf = đang lên tàu, quàng khăn vàng.",
+       "x": 53.0,
+       "y": 66.3,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p6",
+       "answer": "Sue",
+       "explanation": "the woman in the pink hat, giving sandwiches = bà đội mũ hồng, đang đưa bánh mì kẹp cho chú Fred. Cô ở cửa tàu cũng đội mũ nhưng quàng khăn vàng, đó là Pat.",
+       "x": 23.5,
+       "y": 84.5,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p7",
+       "answer": "",
+       "explanation": "",
+       "x": 42.5,
+       "y": 65.6,
+       "isDecoy": true,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p8",
+       "answer": "",
+       "explanation": "",
+       "x": 15.5,
+       "y": 80.5,
+       "isDecoy": true,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p9",
+       "answer": "",
+       "explanation": "",
+       "x": 29.0,
+       "y": 68.2,
+       "isDecoy": true,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "p10",
+       "answer": "",
+       "explanation": "",
+       "x": 60.0,
+       "y": 61.0,
+       "isDecoy": true,
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "wordBank": [
+      "Fred",
+      "Helen",
+      "Jim",
+      "Pat",
+      "Julia",
+      "Peter",
+      "Sue"
+     ],
+     "imageUrl": "/public/img-khoahoc/movers1/u4/l1.webp",
+     "audioUrl": "/public/img-khoahoc/movers1/audio/CD2-01.mp3",
+     "transcript": "**Woman:** Nice photo!<br>*Bức ảnh đẹp quá!*\n\n**Girl:** Hi, Miss Sand. We went to the train station yesterday.<br>*Em chào cô Sand. Hôm qua nhà em ra ga tàu ạ.*\n\n**Woman:** Oh, why?<br>*Ồ, để làm gì vậy?*\n\n**Girl:** To say goodbye to Uncle Fred.<br>*Để tạm biệt chú Fred ạ.*\n\n**Woman:** Is that the man with the moustache?<br>*Có phải người đàn ông có ria mép không?*\n\n**Girl:** Yes, that's him, holding his ticket.<br>*Vâng, đúng chú ấy ạ, chú đang cầm vé.*\n\n**— One —**\n\n**Woman:** Oh dear! That man's bag is huge.<br>*Ôi trời! Túi của người đàn ông kia to quá.*\n\n**Girl:** You mean the man with the beard?<br>*Cô nói người đàn ông có râu ạ?*\n\n**Woman:** Yes.<br>*Ừ.*\n\n**Girl:** Oh, that's not his bag.<br>*À, đó không phải túi của bố đâu ạ.*\n\n**Woman:** How do you know?<br>*Sao em biết?*\n\n**Girl:** Because that's my dad. His name's Peter, and he's helping my uncle close it.<br>*Vì đó là bố em. Bố em tên là Peter, bố đang giúp chú em đóng túi lại.*\n\n**— Two —**\n\n**Woman:** So, is that boy your brother?<br>*Thế bạn trai kia là anh em của em à?*\n\n**Girl:** The one buying a book? Yes, that's Jim.<br>*Bạn đang mua sách ạ? Vâng, đó là Jim.*\n\n**Woman:** Why has he got a box of chocolates under his arm?<br>*Sao bạn ấy kẹp hộp sô-cô-la dưới cánh tay thế?*\n\n**Girl:** They're a present for my uncle.<br>*Đó là quà tặng chú em ạ.*\n\n**— Three —**\n\n**Woman:** Where's your mum?<br>*Mẹ em đâu?*\n\n**Girl:** She's the woman with the curly blonde hair.<br>*Mẹ em là người có mái tóc vàng xoăn ạ.*\n\n**Woman:** Oh, yes, I see her. What's her name?<br>*À, cô thấy rồi. Mẹ em tên là gì?*\n\n**Girl:** Julia. She's trying to take a picture of the family.<br>*Julia ạ. Mẹ đang cố chụp ảnh cả nhà.*\n\n**Woman:** Yes, I can see her camera.<br>*Ừ, cô thấy máy ảnh của mẹ em rồi.*\n\n**— Four —**\n\n**Woman:** Oh! I know the woman who's getting on the train!<br>*Ồ! Cô biết người phụ nữ đang lên tàu!*\n\n**Girl:** Really? The woman with the yellow scarf?<br>*Thật ạ? Cô quàng khăn vàng ấy ạ?*\n\n**Woman:** Yes, her name is Pat. She's my friend's granddaughter.<br>*Ừ, cô ấy tên là Pat. Cô ấy là cháu gái của bạn cô.*\n\n**Girl:** She was the first person on the train.<br>*Cô ấy là người đầu tiên lên tàu ạ.*\n\n**— Five —**\n\n**Woman:** Who's the woman in the pink hat?<br>*Người phụ nữ đội mũ hồng là ai vậy?*\n\n**Girl:** That's my grandmother. She's called Sue.<br>*Đó là bà em. Bà tên là Sue.*\n\n**Woman:** Is she giving sandwiches to your uncle?<br>*Bà đang đưa bánh mì kẹp cho chú em à?*\n\n**Girl:** That's right. She's the best cook!<br>*Đúng ạ. Bà em nấu ăn ngon nhất!*\n\n**Woman:** Oh, that's sweet!<br>*Ôi, đáng yêu quá!*",
+     "id": "BH261230MV35_p1",
+     "sortOrder": 2
+    },
+    {
+     "type": "word_bank_gap_fill",
+     "title": "Listening 2. Listen and write.",
+     "instruction": "**Going to the shopping centre**\n\nNghe rồi viết một từ hoặc một số vào mỗi chỗ trống.\n\n*Ví dụ: Paul needs: school **trousers***",
+     "questions": [
+      {
+       "sentence": "Paul wants: a new [gap]",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "football"
+         ],
+         "explanation": "Can I get a new football? Football: quả bóng đá. Quả cũ bị mất rồi."
+        }
+       ],
+       "hint": "Paul làm mất món đồ chơi này và tìm cả ngày hôm qua.",
+       "translation": "Paul muốn có: một … mới",
+       "id": "q1",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Name of shopping centre: The Blue [gap] Centre",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "Waterfall"
+         ],
+         "explanation": "Mẹ đánh vần W-A-T-E-R-F-A-L-L. Waterfall: thác nước."
+        }
+       ],
+       "hint": "Nghe mẹ đánh vần từng chữ cái.",
+       "translation": "Tên trung tâm mua sắm",
+       "id": "q2",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Number of shops: [gap]",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "57",
+          "fifty-seven",
+          "fifty seven"
+         ],
+         "explanation": "they have fifty-seven different shops: có 57 cửa hàng."
+        }
+       ],
+       "hint": "Câu trả lời là một con số.",
+       "translation": "Số cửa hàng",
+       "id": "q3",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Present for Dad's birthday: a [gap]",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "scarf"
+         ],
+         "explanation": "How about a scarf? Bố chưa có khăn quàng. Đồng hồ (watch) thì bố có rồi."
+        }
+       ],
+       "hint": "Mẹ bảo mua thứ mà bố chưa có.",
+       "translation": "Quà sinh nhật cho bố: một …",
+       "id": "q4",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Food for dinner: [gap] and salad",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "chicken"
+         ],
+         "explanation": "Let's get chicken and salad. Khoai tây chiên (chips) thì mẹ không đồng ý."
+        }
+       ],
+       "hint": "Có một món Paul xin nhưng mẹ nói \"No\".",
+       "translation": "Đồ ăn cho bữa tối: … và sa-lát",
+       "id": "q5",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "wordBank": [],
+     "reuseAllowed": true,
+     "isParagraphMode": false,
+     "imageUrl": "/public/img-khoahoc/movers1/u9/l2.webp",
+     "audioUrl": "/public/img-khoahoc/movers1/audio/M2-CD2-07.mp3",
+     "transcript": "**Woman:** Let's go shopping, Paul. You need new school trousers.<br>*Mình đi mua sắm nhé, Paul. Con cần quần mới để đi học.*\n\n**Boy:** But I have two pairs!<br>*Nhưng con có hai cái rồi mà!*\n\n**Woman:** Yes, but they're old and too short for you. We can get you a nice sweater, too. Come on!<br>*Ừ, nhưng chúng cũ rồi và ngắn quá so với con. Mình có thể mua cho con một chiếc áo len đẹp nữa. Đi nào!*\n\n**Boy:** All right...<br>*Vâng ạ...*\n\n**— One —**\n\n**Boy:** Can I get a new football, too, please?<br>*Mẹ mua cho con cả quả bóng đá mới nữa được không ạ?*\n\n**Woman:** Where's the old one?<br>*Quả cũ đâu rồi?*\n\n**Boy:** I don't know. I lost it. I looked for it all day yesterday, but I couldn't find it.<br>*Con không biết. Con làm mất rồi. Hôm qua con tìm cả ngày mà không thấy.*\n\n**Woman:** All right. We can get one, then.<br>*Được rồi. Vậy mình mua một quả.*\n\n**Boy:** Thanks, Mum!<br>*Con cảm ơn mẹ!*\n\n**— Two —**\n\n**Boy:** Which shopping centre do you want to go to?<br>*Mẹ muốn đi trung tâm mua sắm nào ạ?*\n\n**Woman:** The Blue Waterfall Centre. It's next to the bus station.<br>*Trung tâm Blue Waterfall. Nó ở cạnh bến xe buýt.*\n\n**Boy:** The Blue 'what' Centre?<br>*Trung tâm Blue \"gì\" ạ?*\n\n**Woman:** The Blue Waterfall. W-A-T-E-R-F-A-L-L.<br>*Blue Waterfall. Đánh vần là W-A-T-E-R-F-A-L-L.*\n\n**Boy:** Oh, OK.<br>*À, vâng ạ.*\n\n**— Three —**\n\n**Boy:** Do you know how many shops they have at that shopping centre?<br>*Mẹ có biết ở trung tâm đó có bao nhiêu cửa hàng không?*\n\n**Woman:** No. Do you?<br>*Không. Con biết à?*\n\n**Boy:** Yes, it says on my phone that they have fifty-seven different shops.<br>*Vâng, điện thoại con ghi là họ có năm mươi bảy cửa hàng khác nhau.*\n\n**Woman:** Fifty-seven shops! That's a lot.<br>*Năm mươi bảy cửa hàng! Nhiều thật.*\n\n**Boy:** I know!<br>*Đúng thế ạ!*\n\n**— Four —**\n\n**Woman:** We also need a present for your dad's birthday.<br>*Mình còn cần mua quà sinh nhật cho bố con nữa.*\n\n**Boy:** You're right. I want to get him a watch.<br>*Mẹ nói đúng. Con muốn mua cho bố một chiếc đồng hồ đeo tay.*\n\n**Woman:** He has a watch. Get him something he doesn't have.<br>*Bố có đồng hồ rồi. Con mua thứ gì bố chưa có ấy.*\n\n**Boy:** How about a scarf?<br>*Một chiếc khăn quàng thì sao ạ?*\n\n**Woman:** Well, he doesn't have one. I think he'd really like a scarf.<br>*Ừm, bố chưa có khăn. Mẹ nghĩ bố sẽ rất thích một chiếc khăn quàng.*\n\n**— Five —**\n\n**Boy:** Do you want to go to the supermarket, too?<br>*Mẹ có muốn đi siêu thị nữa không ạ?*\n\n**Woman:** Yes. We need to buy some food for dinner.<br>*Có. Mình cần mua đồ ăn cho bữa tối.*\n\n**Boy:** Brilliant. Can we get some chips?<br>*Tuyệt quá. Mình mua khoai tây chiên được không ạ?*\n\n**Woman:** No. Let's get chicken and salad.<br>*Không. Mình mua thịt gà và sa-lát nhé.*\n\n**Boy:** OK, chicken and salad is fine.<br>*Vâng, thịt gà và sa-lát cũng được ạ.*",
+     "id": "BH261230MV35_p2",
+     "sortOrder": 3
+    },
+    {
+     "type": "picture_choice",
+     "title": "Listening 3. Listen and tick the box.",
+     "instruction": "Nghe từng đoạn hội thoại rồi chọn tranh đúng.",
+     "questions": [
+      {
+       "id": "k0",
+       "question": "Which was the best cake at the party?",
+       "translation": "Bánh nào ngon nhất ở bữa tiệc?",
+       "answer": "B",
+       "explanation": "",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_0A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_0B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_0C.webp"
+        }
+       ],
+       "isExample": true,
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "k1",
+       "question": "Who is Mrs Grey's granddaughter?",
+       "translation": "Ai là cháu gái của bà Grey?",
+       "answer": "B",
+       "explanation": "Daisy's hair is long and straight: tóc Daisy dài và thẳng. Bạn cầm gậy có tóc xoăn nên không phải Daisy.",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_1A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_1B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_1C.webp"
+        }
+       ],
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "k2",
+       "question": "How does Pat's dad go to work?",
+       "translation": "Bố của Pat đi làm bằng gì?",
+       "answer": "A",
+       "explanation": "He goes by train: đi bằng tàu hỏa. Bố không lái ô tô, cũng không đi xe buýt vì xe buýt chậm.",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_2A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_2B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_2C.webp"
+        }
+       ],
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "k3",
+       "question": "Which swimsuit does Sally choose?",
+       "translation": "Sally chọn bộ đồ bơi nào?",
+       "answer": "A",
+       "explanation": "Whales are cool! Sally chọn bộ có hình cá voi. Lúc đầu bạn ấy thích cá heo nhưng đã đổi ý, còn cá mập thì bạn ấy không thích.",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_3A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_3B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_3C.webp"
+        }
+       ],
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "k4",
+       "question": "Where did Jim's grandmother move?",
+       "translation": "Bà của Jim chuyển đến đâu?",
+       "answer": "C",
+       "explanation": "with a nice big balcony, next to the library: nhà có ban công to, ở cạnh thư viện.",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_4A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_4B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_4C.webp"
+        }
+       ],
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "id": "k5",
+       "question": "What is Lily's favourite sport?",
+       "translation": "Lily thích môn thể thao nào nhất?",
+       "answer": "A",
+       "explanation": "\"My favourite is tennis.\" – \"Mine too.\" Lily cũng thích quần vợt nhất. Khúc côn cầu là môn bạn ấy thích trước đây.",
+       "pictureOptions": [
+        {
+         "id": "A",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_5A.webp"
+        },
+        {
+         "id": "B",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_5B.webp"
+        },
+        {
+         "id": "C",
+         "imageUrl": "/public/img-khoahoc/movers1/u2/l4_5C.webp"
+        }
+       ],
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "audioUrl": "/public/img-khoahoc/movers1/audio/CD1-10.mp3",
+     "transcript": "**— Which was the best cake at the party? —**\n\n**Girl:** My parents had a party last week.<br>*Tuần trước bố mẹ tớ tổ chức tiệc.*\n\n**Boy:** Cool! Did you have a cake?<br>*Hay quá! Nhà cậu có bánh ngọt không?*\n\n**Girl:** Oh, we had three! A pear cake, a lime cake—<br>*Ồ, có tận ba cái! Bánh lê, bánh chanh xanh...*\n\n**Boy:** A lime cake?<br>*Bánh chanh xanh á?*\n\n**Girl:** Yes, it was very good. But I liked the coconut cake best.<br>*Ừ, ngon lắm. Nhưng tớ thích bánh dừa nhất.*\n\n**— One. Who is Mrs Grey's granddaughter? —**\n\n**Man:** Are you enjoying the game, Mrs Grey?<br>*Bà xem trận đấu có vui không, bà Grey?*\n\n**Woman:** Yes, thank you. That's my granddaughter, Daisy—with the long hair.<br>*Vui lắm, cảm ơn anh. Kia là cháu gái tôi, Daisy, con bé tóc dài ấy.*\n\n**Man:** The girl holding the bat?<br>*Cô bé đang cầm gậy ạ?*\n\n**Woman:** No. Her hair is curly. Daisy's hair is straight.<br>*Không. Bạn ấy tóc xoăn. Tóc Daisy thẳng cơ.*\n\n**Man:** Oh, yes! She's pretty.<br>*À, tôi thấy rồi! Cô bé xinh quá.*\n\n**— Two. How does Pat's dad go to work? —**\n\n**Man:** What does your dad do, Pat?<br>*Bố cháu làm nghề gì, Pat?*\n\n**Boy:** He fixes cars. But he doesn't drive to work.<br>*Bố cháu sửa ô tô ạ. Nhưng bố không lái xe đi làm.*\n\n**Man:** Oh? Does he take the bus?<br>*Ồ? Bố cháu đi xe buýt à?*\n\n**Boy:** No. Buses are slow because the roads are always busy in the morning. He goes by train.<br>*Không ạ. Xe buýt chậm lắm vì buổi sáng đường luôn đông. Bố cháu đi tàu hỏa.*\n\n**Man:** You're right. That's the best.<br>*Cháu nói đúng. Đi tàu là tốt nhất.*\n\n**— Three. Which swimsuit does Sally choose? —**\n\n**Woman:** Sally, come on! Please choose a swimsuit!<br>*Sally, nhanh lên con! Con chọn một bộ đồ bơi đi!*\n\n**Girl:** I don't know, Mum... I like the one with the dolphin on it.<br>*Con không biết nữa, mẹ ơi... Con thích bộ có hình cá heo.*\n\n**Woman:** OK, then.<br>*Được, vậy lấy bộ đó nhé.*\n\n**Girl:** No ... let's get this one. I don't like sharks—whales are cool!<br>*Không... mình lấy bộ này đi mẹ. Con không thích cá mập, cá voi mới tuyệt!*\n\n**Woman:** Great!<br>*Tốt quá!*\n\n**— Four. Where did Jim's grandmother move? —**\n\n**Boy:** My grandma moved last week!<br>*Tuần trước bà tớ chuyển nhà!*\n\n**Girl:** Oh, did she get the house near the bus station?<br>*Ồ, bà cậu mua ngôi nhà gần bến xe buýt à?*\n\n**Boy:** No, it had a lot of stairs. She can't climb them.<br>*Không, nhà đó nhiều cầu thang lắm. Bà tớ không leo được.*\n\n**Girl:** The one near the hospital was nice.<br>*Ngôi nhà gần bệnh viện cũng đẹp mà.*\n\n**Boy:** Yes, but she found a better one—with a nice big balcony. Next to the library.<br>*Ừ, nhưng bà tìm được nhà tốt hơn, có ban công to đẹp. Ngay cạnh thư viện.*\n\n**— Five. What is Lily's favourite sport? —**\n\n**Girl:** Let's watch some sport on TV.<br>*Mình xem thể thao trên ti vi đi.*\n\n**Boy:** What's on? Badminton?<br>*Đang chiếu gì thế? Cầu lông à?*\n\n**Girl:** Yes. It's not my favourite, but I like it.<br>*Ừ. Không phải môn tớ thích nhất, nhưng tớ cũng thích.*\n\n**Boy:** My favourite is tennis.<br>*Tớ thích quần vợt nhất.*\n\n**Girl:** Mine too. It was hockey, but it changed.<br>*Tớ cũng thế. Trước đây là khúc côn cầu, nhưng giờ khác rồi.*",
+     "id": "BH261230MV35_p3",
+     "sortOrder": 4
+    },
+    {
+     "type": "imported",
+     "title": "Reading 1. Read the text and choose the best answer.",
+     "instruction": "Ben đang nói chuyện với Lucy ở sân chơi. Chọn câu trả lời đúng nhất của Lucy.\n\n*Ví dụ: **Ben:** Hello, Lucy. Is that your new bike? – **Lucy:** Yes, it is.*",
+     "questions": [
+      {
+       "question": "Ben: It's great! When did you get it?",
+       "options": [
+        "At the shop.",
+        "Last Saturday.",
+        "Every Saturday."
+       ],
+       "correctAnswerIndex": 1,
+       "explanation": "\"When did you get it?\" hỏi thời điểm đã nhận: Last Saturday = thứ Bảy tuần trước.",
+       "hint": "\"When\" hỏi về thời gian. Việc này chỉ xảy ra một lần.",
+       "translation": "Đẹp quá! Cậu có nó khi nào?",
+       "id": "q1"
+      },
+      {
+       "question": "Ben: Who bought it for you?",
+       "options": [
+        "My grandparents did.",
+        "It was for my sister.",
+        "I bought some bread."
+       ],
+       "correctAnswerIndex": 0,
+       "explanation": "\"Who bought it…?\" hỏi ai mua: ông bà tớ mua.",
+       "hint": "\"Who\" hỏi về người đã mua.",
+       "translation": "Ai mua nó cho cậu?",
+       "id": "q2"
+      },
+      {
+       "question": "Ben: Do you often ride it to school?",
+       "options": [
+        "No, I walked there.",
+        "No, it isn't.",
+        "Yes, every day."
+       ],
+       "correctAnswerIndex": 2,
+       "explanation": "\"often\" hỏi mức độ thường xuyên: every day = ngày nào cũng đi.",
+       "hint": "Câu hỏi hỏi về việc thường làm, không phải việc đã qua.",
+       "translation": "Cậu có hay đi nó đến trường không?",
+       "id": "q3"
+      },
+      {
+       "question": "Ben: Can I ride it, please?",
+       "options": [
+        "Yes, but you must wear a helmet.",
+        "Yes, I can ride it.",
+        "Yes, you're riding."
+       ],
+       "correctAnswerIndex": 0,
+       "explanation": "\"Can I…?\" là xin phép: được, nhưng cậu phải đội mũ bảo hiểm.",
+       "hint": "Ben đang xin phép. Câu nào là cho phép?",
+       "translation": "Tớ đi thử được không?",
+       "id": "q4"
+      },
+      {
+       "question": "Ben: Oh no, I haven't got one.",
+       "options": [
+        "You got it.",
+        "It's a red one.",
+        "Don't worry. You can use mine."
+       ],
+       "correctAnswerIndex": 2,
+       "explanation": "\"You can use mine\" = cậu dùng mũ của tớ cũng được.",
+       "hint": "Ben không có mũ. Lucy sẽ giúp thế nào?",
+       "translation": "Ôi không, tớ không có mũ.",
+       "id": "q5"
+      },
+      {
+       "question": "Ben: Thanks! Shall we go to the park after school?",
+       "options": [
+        "Yes, we were.",
+        "Yes, great idea!",
+        "No, I went there."
+       ],
+       "correctAnswerIndex": 1,
+       "explanation": "\"Shall we…?\" là lời rủ: great idea = ý hay đấy.",
+       "hint": "Đây là lời rủ. Câu nào là đồng ý?",
+       "translation": "Cảm ơn cậu! Tan học mình ra công viên nhé?",
+       "id": "q6"
+      }
+     ],
+     "id": "BH261230MV35_p4",
+     "sortOrder": 5
+    },
+    {
+     "type": "grammar_tense_choice",
+     "title": "Reading 2. Read the text. Choose the right words.",
+     "instruction": "**Dolphins** – Đọc bài về cá heo và chọn từ đúng.",
+     "questions": [],
+     "paragraphSegments": [
+      {
+       "type": "text",
+       "value": "Dolphins live in the sea, but they "
+      },
+      {
+       "type": "choice",
+       "id": "c1",
+       "choiceGroupId": "c1",
+       "explanation": "\"but\" = nhưng: sống ở biển nhưng không phải là cá.",
+       "options": [
+        {
+         "id": "c1_0",
+         "text": "are",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c1_1",
+         "text": "aren't",
+         "isCorrect": true,
+         "explanation": "\"but\" = nhưng: sống ở biển nhưng không phải là cá."
+        },
+        {
+         "id": "c1_2",
+         "text": "isn't",
+         "isCorrect": false,
+         "explanation": ""
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": " fish. They are very clever and they can swim "
+      },
+      {
+       "type": "choice",
+       "id": "c2",
+       "choiceGroupId": "c2",
+       "explanation": "\"swim quickly\" = bơi nhanh. Đi với động từ thì thêm -ly.",
+       "options": [
+        {
+         "id": "c2_0",
+         "text": "quick",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c2_1",
+         "text": "quickly",
+         "isCorrect": true,
+         "explanation": "\"swim quickly\" = bơi nhanh. Đi với động từ thì thêm -ly."
+        },
+        {
+         "id": "c2_2",
+         "text": "quicker",
+         "isCorrect": false,
+         "explanation": ""
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": ".\n\nMost dolphins are smaller "
+      },
+      {
+       "type": "choice",
+       "id": "c3",
+       "choiceGroupId": "c3",
+       "explanation": "\"smaller than\" = nhỏ hơn.",
+       "options": [
+        {
+         "id": "c3_0",
+         "text": "than",
+         "isCorrect": true,
+         "explanation": "\"smaller than\" = nhỏ hơn."
+        },
+        {
+         "id": "c3_1",
+         "text": "then",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c3_2",
+         "text": "that",
+         "isCorrect": false,
+         "explanation": ""
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": " whales. They eat fish and they like "
+      },
+      {
+       "type": "choice",
+       "id": "c4",
+       "choiceGroupId": "c4",
+       "explanation": "Sau like dùng động từ thêm -ing: like playing.",
+       "options": [
+        {
+         "id": "c4_0",
+         "text": "play",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c4_1",
+         "text": "plays",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c4_2",
+         "text": "playing",
+         "isCorrect": true,
+         "explanation": "Sau like dùng động từ thêm -ing: like playing."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": " in the water. Sometimes they jump out "
+      },
+      {
+       "type": "choice",
+       "id": "c5",
+       "choiceGroupId": "c5",
+       "explanation": "\"out of the water\" = ra khỏi mặt nước.",
+       "options": [
+        {
+         "id": "c5_0",
+         "text": "of",
+         "isCorrect": true,
+         "explanation": "\"out of the water\" = ra khỏi mặt nước."
+        },
+        {
+         "id": "c5_1",
+         "text": "at",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c5_2",
+         "text": "on",
+         "isCorrect": false,
+         "explanation": ""
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": " the water!\n\nA dolphin is an animal "
+      },
+      {
+       "type": "choice",
+       "id": "c6",
+       "choiceGroupId": "c6",
+       "explanation": "\"an animal which…\" = con vật mà… Nói về con vật dùng which.",
+       "options": [
+        {
+         "id": "c6_0",
+         "text": "who",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c6_1",
+         "text": "where",
+         "isCorrect": false,
+         "explanation": ""
+        },
+        {
+         "id": "c6_2",
+         "text": "which",
+         "isCorrect": true,
+         "explanation": "\"an animal which…\" = con vật mà… Nói về con vật dùng which."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "value": " lots of people love."
+      }
+     ],
+     "id": "BH261230MV35_p5",
+     "sortOrder": 6
+    },
+    {
+     "type": "word_bank_gap_fill",
+     "title": "Reading 3. Read the story. Complete the sentences.",
+     "instruction": "Đọc truyện, rồi viết **1, 2 hoặc 3 từ** vào mỗi chỗ trống.\n\n**The noise in the basement**\n\nIt was Friday night and it was raining. Anna and her brother Nick were in the living room. Their parents were in the kitchen. Anna was doing a puzzle and Nick was reading a comic.\n\nSuddenly, they heard a strange noise. It came from the basement! 'What was that?' asked Nick. He was afraid. 'I don't know,' said Anna, 'but I want to look.' She was very brave. She took a torch and they went slowly down the stairs.\n\nIt was dark in the basement. Something moved behind a big box! Nick wanted to run, but Anna looked behind the box and started to smile. There was their cat, Coco, with three small kittens!\n\n'Mum! Dad! Come quickly!' the children shouted. Mum brought a warm blanket for the kittens and Dad gave Coco some milk. 'This is the best surprise!' said Nick. He wasn't afraid now.",
+     "questions": [
+      {
+       "sentence": "The weather was bad because it was [gap].",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "raining",
+          "rainy",
+          "wet"
+         ],
+         "explanation": "\"It was Friday night and it was raining\": trời đang mưa."
+        }
+       ],
+       "hint": "Đọc câu đầu tiên của truyện.",
+       "translation": "Thời tiết xấu vì trời đang ….",
+       "id": "q1",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Nick was reading [gap] when they heard the noise.",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "a comic",
+          "his comic",
+          "the comic",
+          "a comic book"
+         ],
+         "explanation": "\"Nick was reading a comic\": Nick đang đọc truyện tranh."
+        }
+       ],
+       "hint": "Nick đang đọc cái gì?",
+       "translation": "Nick đang đọc … thì họ nghe thấy tiếng động.",
+       "id": "q2",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "The strange noise came from [gap].",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "the basement",
+          "their basement",
+          "basement"
+         ],
+         "explanation": "\"It came from the basement\": tiếng động phát ra từ tầng hầm."
+        }
+       ],
+       "hint": "Tiếng động ở phòng nào?",
+       "translation": "Tiếng động lạ phát ra từ ….",
+       "id": "q3",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Anna and Nick went down [gap] slowly.",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "the stairs",
+          "stairs"
+         ],
+         "explanation": "\"they went slowly down the stairs\": hai chị em đi chậm xuống cầu thang."
+        }
+       ],
+       "hint": "Muốn xuống tầng hầm phải đi qua đâu?",
+       "translation": "Anna và Nick đi chậm xuống ….",
+       "id": "q4",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Coco and her kittens were behind [gap].",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "a big box",
+          "the big box",
+          "a box",
+          "the box"
+         ],
+         "explanation": "\"Anna looked behind the box… There was their cat\": mèo ở sau cái hộp to."
+        }
+       ],
+       "hint": "Có vật gì che trước con mèo?",
+       "translation": "Coco và các mèo con ở phía sau ….",
+       "id": "q5",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Mum brought [gap] to keep the kittens warm.",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "a warm blanket",
+          "a blanket",
+          "the blanket",
+          "the warm blanket"
+         ],
+         "explanation": "\"Mum brought a warm blanket for the kittens\": mẹ mang chăn ấm cho mèo con."
+        }
+       ],
+       "hint": "Mẹ mang gì để mèo con đỡ lạnh?",
+       "translation": "Mẹ mang … đến để giữ ấm cho mèo con.",
+       "id": "q6",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "sentence": "Dad gave some [gap] to Coco.",
+       "gaps": [
+        {
+         "id": "g0",
+         "acceptedAnswers": [
+          "milk"
+         ],
+         "explanation": "\"Dad gave Coco some milk\": bố cho Coco ít sữa."
+        }
+       ],
+       "hint": "Bố cho Coco uống gì?",
+       "translation": "Bố cho Coco ít ….",
+       "id": "q7",
+       "question": "",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "wordBank": [],
+     "reuseAllowed": true,
+     "isParagraphMode": false,
+     "id": "BH261230MV35_p6",
+     "sortOrder": 7
+    },
+    {
+     "type": "open_answer",
+     "title": "Speaking and writing. Let's talk about you.",
+     "instruction": "Nghe câu hỏi (bấm loa) rồi trả lời. Con có thể **nói to** hoặc **viết**, sau đó bấm **Câu mẫu** để so sánh.",
+     "questions": [
+      {
+       "question": "What do you do after school?",
+       "speak": "What do you do after school?",
+       "translation": "Tan học con làm gì?",
+       "hint": "I do my homework / I play …",
+       "sampleAnswer": "After school, I do my homework and play badminton.",
+       "explanation": "Tan học, con làm bài tập rồi chơi cầu lông.",
+       "id": "q1",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Who do you play with at the weekend?",
+       "speak": "Who do you play with at the weekend?",
+       "translation": "Cuối tuần con chơi với ai?",
+       "hint": "I play with my …",
+       "sampleAnswer": "I play with my cousins at the weekend.",
+       "explanation": "Cuối tuần con chơi với anh chị em họ.",
+       "id": "q2",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Where did you go on your last holiday?",
+       "speak": "Where did you go on your last holiday?",
+       "translation": "Kỳ nghỉ vừa rồi con đi đâu?",
+       "hint": "I went to …",
+       "sampleAnswer": "I went to the beach with my family.",
+       "explanation": "Con đi biển với gia đình.",
+       "id": "q3",
+       "options": [],
+       "correctAnswerIndex": 0
+      },
+      {
+       "question": "Tell me about your best friend.",
+       "speak": "Tell me about your best friend.",
+       "translation": "Hãy kể về bạn thân nhất của con.",
+       "hint": "My best friend is … He's / She's …",
+       "sampleAnswer": "My best friend is Nam. He's funny and he likes football.",
+       "explanation": "Bạn thân nhất của con là Nam. Bạn ấy vui tính và thích bóng đá.",
+       "id": "q4",
+       "options": [],
+       "correctAnswerIndex": 0
+      }
+     ],
+     "id": "BH261230MV35_p7",
      "sortOrder": 8
     }
    ]

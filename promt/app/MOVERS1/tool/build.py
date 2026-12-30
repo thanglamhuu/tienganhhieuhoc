@@ -6,7 +6,7 @@ from mv import *
 from PIL import ImageChops, ImageDraw
 
 COURSE = dict(id='KH261230_MOVERS1', title='Movers 1 & 2 – Skills Builder (Tiếng Anh cấp 1 qua tranh)',
-              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2) và 4 bài ôn tập, có audio, lời thoại song ngữ và từ vựng bằng hình.',
+              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2) và 5 bài ôn tập, có audio, lời thoại song ngữ và từ vựng bằng hình.',
               accessMode='inbox', isHidden=True, thumbnail=f'{URL}/thumb.webp')
 KEY = json.load(open(os.path.join(HERE, 'key.json'), encoding='utf8'))
 CHECK = os.path.join(SCANS[1] or SCANS[2], 'check'); os.makedirs(CHECK, exist_ok=True)

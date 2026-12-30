@@ -1,6 +1,6 @@
-"""4 bài ôn tập tổng hợp (BH261230MV31–34), chia theo CHỦ ĐỀ của cả hai sách.
+"""5 bài ôn tập tổng hợp (BH261230MV31–35), chia theo CHỦ ĐỀ của cả hai sách.
 Từ và tranh lấy lại từ 30 bài đã dựng; câu đố, truyện, ngữ pháp, câu nói là nội dung viết mới (không có trong sách).
-Ba phần nghe ở đề thi thử chép lại từ Unit cũ, đổi tiêu đề."""
+Ba phần nghe ở mỗi đề thi thử chép lại từ Unit cũ, đổi tiêu đề."""
 import copy, random
 from mv import gaps, mcq, choice_text, lesson, section
 
@@ -195,7 +195,7 @@ def make(done):
         return q
     V = [('Health and every day – Sức khỏe và hằng ngày', words('headache 6, stomach-ache 6, cough 6, toothache 26, wake up 27, get dressed 27, have breakfast 27, go to sleep 27'))]
     B = bank(V)
-    out.append(lesson('Ôn tập 4 · Mini test (Đề thi thử nhỏ)', 'Làm thử một đề nhỏ: nghe, đọc, viết và nói', done[0]['thumbnail'], V, [
+    out.append(lesson('Ôn tập 4 · Mini test 1 (Đề thi thử nhỏ số 1)', 'Làm thử một đề nhỏ: nghe, đọc, viết và nói', done[0]['thumbnail'], V, [
         listen(3, 3, 'Listening 1. Listen and write a letter in each box.'),
         listen(8, 4, 'Listening 2. Listen and tick the box.'),
         listen(10, 5, 'Listening 3. Listen and colour and write.'),
@@ -236,4 +236,49 @@ Then Lily started to laugh. 'Look at that duck!' she said. A big white duck was 
             ('What did you do last weekend?', 'Cuối tuần trước con đã làm gì?', 'I went to … / I played …', 'I went to the park and played with my friends.', 'Con ra công viên và chơi với các bạn.'),
             ("Who's the funniest person in your family?", 'Ai vui tính nhất nhà con?', 'My … is the funniest.', 'My uncle is the funniest person in my family.', 'Chú con là người vui tính nhất nhà.'),
             ('What are you going to do this evening?', 'Tối nay con định làm gì?', "I'm going to …", "I'm going to read a book and go to bed early.", 'Con định đọc sách rồi đi ngủ sớm.')])]))
+
+    # ================= 5. Đề thi thử nhỏ số 2 =================
+    V = [('Things we do – Việc hay làm', words('read 27, write 27, work on a computer 27, dance 30, ride a bike 30, sail a boat 30, swimming 10, climbing 10'))]
+    B = bank(V)
+    out.append(lesson('Ôn tập 5 · Mini test 2 (Đề thi thử nhỏ số 2)', 'Làm thử đề nhỏ thứ hai: nghe, đọc, viết và nói', done[15]['thumbnail'], V, [
+        listen(4, 1, 'Listening 1. Listen and draw lines.'),
+        listen(9, 2, 'Listening 2. Listen and write.'),
+        listen(2, 4, 'Listening 3. Listen and tick the box.'),
+        mcq('Reading 1. Read the text and choose the best answer.', 'Ben đang nói chuyện với Lucy ở sân chơi. Chọn câu trả lời đúng nhất của Lucy.\n\n*Ví dụ: **Ben:** Hello, Lucy. Is that your new bike? – **Lucy:** Yes, it is.*', [
+            ('Ben: It\'s great! When did you get it?', ['At the shop.', 'Last Saturday.', 'Every Saturday.'], 'B', '"When did you get it?" hỏi thời điểm đã nhận: Last Saturday = thứ Bảy tuần trước.', '"When" hỏi về thời gian. Việc này chỉ xảy ra một lần.', 'Đẹp quá! Cậu có nó khi nào?'),
+            ('Ben: Who bought it for you?', ['My grandparents did.', 'It was for my sister.', 'I bought some bread.'], 'A', '"Who bought it…?" hỏi ai mua: ông bà tớ mua.', '"Who" hỏi về người đã mua.', 'Ai mua nó cho cậu?'),
+            ('Ben: Do you often ride it to school?', ['No, I walked there.', "No, it isn't.", 'Yes, every day.'], 'C', '"often" hỏi mức độ thường xuyên: every day = ngày nào cũng đi.', 'Câu hỏi hỏi về việc thường làm, không phải việc đã qua.', 'Cậu có hay đi nó đến trường không?'),
+            ('Ben: Can I ride it, please?', ["Yes, but you must wear a helmet.", 'Yes, I can ride it.', "Yes, you're riding."], 'A', '"Can I…?" là xin phép: được, nhưng cậu phải đội mũ bảo hiểm.', 'Ben đang xin phép. Câu nào là cho phép?', 'Tớ đi thử được không?'),
+            ("Ben: Oh no, I haven't got one.", ['You got it.', "It's a red one.", "Don't worry. You can use mine."], 'C', '"You can use mine" = cậu dùng mũ của tớ cũng được.', 'Ben không có mũ. Lucy sẽ giúp thế nào?', 'Ôi không, tớ không có mũ.'),
+            ('Ben: Thanks! Shall we go to the park after school?', ['Yes, we were.', 'Yes, great idea!', 'No, I went there.'], 'B', '"Shall we…?" là lời rủ: great idea = ý hay đấy.', 'Đây là lời rủ. Câu nào là đồng ý?', 'Cảm ơn cậu! Tan học mình ra công viên nhé?')]),
+        choice_text('Reading 2. Read the text. Choose the right words.', '**Dolphins** – Đọc bài về cá heo và chọn từ đúng.', [
+            'Dolphins live in the sea, but they ', (['are', "aren't", "isn't"], "aren't", '"but" = nhưng: sống ở biển nhưng không phải là cá.'), ' fish. They are very clever and they can swim ',
+            (['quick', 'quickly', 'quicker'], 'quickly', '"swim quickly" = bơi nhanh. Đi với động từ thì thêm -ly.'), '.\n\nMost dolphins are smaller ',
+            (['than', 'then', 'that'], 'than', '"smaller than" = nhỏ hơn.'), ' whales. They eat fish and they like ',
+            (['play', 'plays', 'playing'], 'playing', 'Sau like dùng động từ thêm -ing: like playing.'), ' in the water. Sometimes they jump out ',
+            (['of', 'at', 'on'], 'of', '"out of the water" = ra khỏi mặt nước.'), ' the water!\n\nA dolphin is an animal ',
+            (['who', 'where', 'which'], 'which', '"an animal which…" = con vật mà… Nói về con vật dùng which.'), ' lots of people love.']),
+        gaps('Reading 3. Read the story. Complete the sentences.', '''Đọc truyện, rồi viết **1, 2 hoặc 3 từ** vào mỗi chỗ trống.
+
+**The noise in the basement**
+
+It was Friday night and it was raining. Anna and her brother Nick were in the living room. Their parents were in the kitchen. Anna was doing a puzzle and Nick was reading a comic.
+
+Suddenly, they heard a strange noise. It came from the basement! 'What was that?' asked Nick. He was afraid. 'I don't know,' said Anna, 'but I want to look.' She was very brave. She took a torch and they went slowly down the stairs.
+
+It was dark in the basement. Something moved behind a big box! Nick wanted to run, but Anna looked behind the box and started to smile. There was their cat, Coco, with three small kittens!
+
+'Mum! Dad! Come quickly!' the children shouted. Mum brought a warm blanket for the kittens and Dad gave Coco some milk. 'This is the best surprise!' said Nick. He wasn't afraid now.''', [
+            ('The weather was bad because it was [gap].', [(['raining', 'rainy', 'wet'], '"It was Friday night and it was raining": trời đang mưa.')], 'Đọc câu đầu tiên của truyện.', 'Thời tiết xấu vì trời đang ….'),
+            ('Nick was reading [gap] when they heard the noise.', [(['a comic', 'his comic', 'the comic', 'a comic book'], '"Nick was reading a comic": Nick đang đọc truyện tranh.')], 'Nick đang đọc cái gì?', 'Nick đang đọc … thì họ nghe thấy tiếng động.'),
+            ('The strange noise came from [gap].', [(['the basement', 'their basement', 'basement'], '"It came from the basement": tiếng động phát ra từ tầng hầm.')], 'Tiếng động ở phòng nào?', 'Tiếng động lạ phát ra từ ….'),
+            ('Anna and Nick went down [gap] slowly.', [(['the stairs', 'stairs'], '"they went slowly down the stairs": hai chị em đi chậm xuống cầu thang.')], 'Muốn xuống tầng hầm phải đi qua đâu?', 'Anna và Nick đi chậm xuống ….'),
+            ('Coco and her kittens were behind [gap].', [(['a big box', 'the big box', 'a box', 'the box'], '"Anna looked behind the box… There was their cat": mèo ở sau cái hộp to.')], 'Có vật gì che trước con mèo?', 'Coco và các mèo con ở phía sau ….'),
+            ('Mum brought [gap] to keep the kittens warm.', [(['a warm blanket', 'a blanket', 'the blanket', 'the warm blanket'], '"Mum brought a warm blanket for the kittens": mẹ mang chăn ấm cho mèo con.')], 'Mẹ mang gì để mèo con đỡ lạnh?', 'Mẹ mang … đến để giữ ấm cho mèo con.'),
+            ('Dad gave some [gap] to Coco.', [(['milk'], '"Dad gave Coco some milk": bố cho Coco ít sữa.')], 'Bố cho Coco uống gì?', 'Bố cho Coco ít ….')]),
+        talk("Speaking and writing. Let's talk about you.", [
+            ('What do you do after school?', 'Tan học con làm gì?', 'I do my homework / I play …', 'After school, I do my homework and play badminton.', 'Tan học, con làm bài tập rồi chơi cầu lông.'),
+            ('Who do you play with at the weekend?', 'Cuối tuần con chơi với ai?', 'I play with my …', 'I play with my cousins at the weekend.', 'Cuối tuần con chơi với anh chị em họ.'),
+            ('Where did you go on your last holiday?', 'Kỳ nghỉ vừa rồi con đi đâu?', 'I went to …', 'I went to the beach with my family.', 'Con đi biển với gia đình.'),
+            ('Tell me about your best friend.', 'Hãy kể về bạn thân nhất của con.', "My best friend is … He's / She's …", "My best friend is Nam. He's funny and he likes football.", 'Bạn thân nhất của con là Nam. Bạn ấy vui tính và thích bóng đá.')])]))
     return out
