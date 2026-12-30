@@ -34,3 +34,4 @@ tới khi 0 lỗi, và xem ảnh `$MV_SCAN/check/u<u>_l1.jpg`, `_l5.jpg`, `_s1.j
 - Nén: audio mp3 32 kbps mono 24 kHz (24 kbps làm mất dải 4–8 kHz của âm /s/, /f/); tranh webp mức 75, method 6.
 - `yarn deploy` chạy `git reset --hard` ở kho web: tranh, audio mới phải commit và push trong kho `tienganhhieuhoc.github.io` TRƯỚC khi deploy, nếu không sẽ mất. `khoa_movers1.json` chỉ được ghi khi chạy `build.py` không kèm số unit.
 - Chỗ `key.json` cố ý khác sách giáo viên Movers 2: Unit 5 Listening Part 4 câu 5 là B (Jane đi giày patin, ván trượt là của chị họ; sách in C). Unit 2 Listening Part 3 "rabbit" giữ D như sách nhưng chấm đúng cả C (audio nói "at the funfair").
+- Bài ôn tập: `tool/ontap.py` (4 bài BH261230MV31–34), chỉ được dựng khi chạy `build.py` không kèm số unit.

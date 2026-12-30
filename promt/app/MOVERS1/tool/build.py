@@ -6,7 +6,7 @@ from mv import *
 from PIL import ImageChops, ImageDraw
 
 COURSE = dict(id='KH261230_MOVERS1', title='Movers 1 & 2 – Skills Builder (Tiếng Anh cấp 1 qua tranh)',
-              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2), có audio, lời thoại song ngữ và từ vựng bằng hình.',
+              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2) và 4 bài ôn tập, có audio, lời thoại song ngữ và từ vựng bằng hình.',
               accessMode='inbox', isHidden=True, thumbnail=f'{URL}/thumb.webp')
 KEY = json.load(open(os.path.join(HERE, 'key.json'), encoding='utf8'))
 CHECK = os.path.join(SCANS[1] or SCANS[2], 'check'); os.makedirs(CHECK, exist_ok=True)
@@ -66,26 +66,40 @@ def check(u, L):
         if any(not w['thumbnail'] for _, ws in l['vocab'] for w in ws): errs.append(f"{l['title']}: có từ thiếu tranh")
 
 
+def pack(num, l, title, access, seed_unit):
+    """Ghép một bài: từ vựng, 2 bài học từ qua tranh cho mỗi nhóm từ, rồi các phần bài tập."""
+    lid = f'BH261230MV{num + 1:02}'
+    words, secs, quizzes = [], [], []
+    for v, (name, ws) in enumerate(l['vocab']):
+        sid = f'{lid}_tv{v + 1}'
+        secs.append(dict(id=sid, title=name, sortOrder=v * 100))
+        words += [dict(w, id=f'{sid}_{i + 1:02}', sectionId=sid) for i, w in enumerate(ws)]
+        quizzes += [dict(q, id=f'{sid}_bt{i + 1}') for i, q in enumerate(picture_words(seed_unit, ws, sid, sid))]
+    quizzes += [dict(q, id=f'{lid}_p{i + 1}') for i, q in enumerate(l['exercises'])]
+    for i, q in enumerate(quizzes): q['sortOrder'] = i
+    lessons.append(dict(id=lid, title=title, description=l['description'], thumbnail=l['thumbnail'], order=num,
+                        accessType=access, readingContent=l['readingContent'], createdAt=f'2026-12-30T03:{num:02}:00.000Z',
+                        words=words, vocabSections=secs, quizSections=quizzes))
+    print(f'{lid} {title}: {len(words)} từ, {len(quizzes)} phần bài tập')
+
+
 units = [int(a) for a in sys.argv[1:]] or list(range(1, 11))
-lessons, n = [], 0
+lessons = []
 for u in units:
     L = importlib.import_module(f'unit{u}').LESSONS
     check(u, L)
     for j, l in enumerate(L):
-        num = (u - 1) * 3 + j
-        lid = f'BH261230MV{num + 1:02}'
-        words, secs, quizzes = [], [], []
-        for v, (title, ws) in enumerate(l['vocab']):
-            sid = f'{lid}_tv{v + 1}'
-            secs.append(dict(id=sid, title=title, sortOrder=v * 100))
-            words += [dict(w, id=f'{sid}_{i + 1:02}', sectionId=sid) for i, w in enumerate(ws)]
-            quizzes += [dict(q, id=f'{sid}_bt{i + 1}') for i, q in enumerate(picture_words(u, ws, sid, sid))]
-        quizzes += [dict(q, id=f'{lid}_p{i + 1}') for i, q in enumerate(l['exercises'])]
-        for i, q in enumerate(quizzes): q['sortOrder'] = i
-        lessons.append(dict(id=lid, title=l['title'] if u > 5 else 'Movers 1 · ' + l['title'], description=l['description'], thumbnail=l['thumbnail'], order=num,
-                            accessType='free' if u == 1 else 'inbox', readingContent=l['readingContent'], createdAt=f'2026-12-30T03:{num:02}:00.000Z',
-                            words=words, vocabSections=secs, quizSections=quizzes))
-        print(f"{lid} {l['title']}: {len(words)} từ, {len(quizzes)} phần bài tập")
+        pack((u - 1) * 3 + j, l, l['title'] if u > 5 else 'Movers 1 · ' + l['title'], 'free' if u == 1 else 'inbox', u)
+if len(units) == 10:  # ôn tập lấy từ và tranh của cả 30 bài
+    from ontap import make
+    for j, l in enumerate(make(list(lessons))):
+        for m in re.findall(re.escape(URL) + r'[^"\')\s]+', json.dumps(l)):
+            if not os.path.exists(local(m)): errs.append(f'Thiếu tệp {m}')
+        for q in l['exercises']:
+            if q.get('wordBank') and q['type'] == 'word_bank_gap_fill':
+                got = [g['acceptedAnswers'][0] for x in q['questions'] for g in x['gaps']]
+                if len(set(got)) != len(got) or not set(got) <= set(q['wordBank']) or len(q['wordBank']) != len(got) + 2: errs.append(f"{l['title']}: hộp từ không khớp")
+        pack(30 + j, l, l['title'], 'inbox', 0)
 print('\n'.join('LỖI ' + e for e in errs) or 'KHỚP ĐÁP ÁN, 0 lỗi')
 if not errs and len(units) == 10:
     cover = Image.open(f'{SCANS[1]}/sb/001.jpg').convert('RGB'); w, h = cover.size
