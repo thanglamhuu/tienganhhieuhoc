@@ -24,3 +24,11 @@ tới khi 0 lỗi, và xem ảnh `$MV_SCAN/check/u<u>_l1.jpg`, `_l5.jpg`, `_s1.j
 - `r1` cắt bỏ dòng chữ dưới tranh bằng trim đáy 17 (kiểm tra bằng mắt). Khung chưa được dò thì truyền (x, y, w, h) pixel trên `sb/NNN.jpg`.
 - Từ vựng: mọi từ có tranh trong L3, R1, R3 và Speaking Part 3; IPA giọng Anh; ví dụ lấy từ bài.
 - Đáp án theo sách. Thấy sách sai hoặc mâu thuẫn thì ghi vào giải thích và báo lại.
+
+## Movers 2 (unit 6–10 = Unit 1–5 của sách Movers 2)
+
+- Sách `E:\eng\KhoDe\Skills Builder movers 2`, scan ở `MV_SCAN2` (cùng cấu trúc với `MV_SCAN`). Bố cục trang giống hệt Movers 1: dùng cùng công thức trang với u = số unit trong sách. Trong file `unit<N>.py`, đặt `U = 5 + u`; ID bài BH261230MV16…30.
+- Tên bài: `Movers 2 · Unit <u> – Listening (Nghe)` (tương tự cho Reading & Writing, Speaking).
+- `boxes.json` đã bỏ khung tiêu đề Unit nên số khung khớp Movers 1; trang truyện Part 3 (`015`, `035`…) xem `ov/` trước, khung nào không dò được thì truyền (x, y, w, h).
+- Nhãn tên Part 1 đặt ngay dưới chân nhân vật, chừa ít nhất ~2,7% chiều cao mỗi phía, cách nhau ngang ít nhất 13% nếu cùng hàng.
+- Nén: audio mp3 32 kbps mono 24 kHz (24 kbps làm mất dải 4–8 kHz của âm /s/, /f/); tranh webp mức 75, method 6.

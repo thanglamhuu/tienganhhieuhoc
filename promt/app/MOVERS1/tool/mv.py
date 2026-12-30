@@ -1,39 +1,46 @@
-"""Thư viện soạn khóa Skills Builder Movers 1.
+"""Thư viện soạn khóa Skills Builder Movers (unit 1–5: sách Movers 1; unit 6–10: Unit 1–5 của sách Movers 2).
 
 Mỗi unit là một file unitN.py gọi các hàm dưới đây; build.py gộp thành khoa_movers1.json.
-Biến môi trường MV_SCAN trỏ tới thư mục có sb/NNN.jpg (trang sách) và boxes.json (khung tranh).
+Biến môi trường MV_SCAN trỏ tới thư mục có sb/NNN.jpg (trang sách) và boxes.json (khung tranh) của Movers 1,
+MV_SCAN2 trỏ tới thư mục cùng cấu trúc của Movers 2.
 Mọi tọa độ x, y, r trên tranh tính theo % (x, r theo chiều rộng; y theo chiều cao).
 """
 import json, os, random, re
 from PIL import Image
 
-SCAN = os.environ['MV_SCAN']
+SCANS = {1: os.environ.get('MV_SCAN'), 2: os.environ.get('MV_SCAN2')}
 HERE = os.path.dirname(os.path.abspath(__file__))
 MEDIA = os.path.abspath(os.path.join(HERE, '../../../../../tienganhhieuhoc.github.io/public/img-khoahoc/movers1'))
 URL = '/public/img-khoahoc/movers1'
-BOXES = json.load(open(os.path.join(SCAN, 'boxes.json')))
+BOXES = {k: json.load(open(os.path.join(v, 'boxes.json'))) for k, v in SCANS.items() if v}
+book = lambda unit: 1 if unit <= 5 else 2
 
 
-def crop(page, box, trim=(0, 0, 0, 0)):
+def crop(page, box, trim=(0, 0, 0, 0), unit=1):
     """box: số thứ tự khung trong ảnh ov/NNN.jpg, hoặc (x, y, w, h) pixel trên trang.
     trim: cắt bớt (trái, trên, phải, dưới) theo % của khung."""
-    x, y, w, h = BOXES[f'{page:03}'][box] if isinstance(box, int) else box
+    x, y, w, h = BOXES[book(unit)][f'{page:03}'][box] if isinstance(box, int) else box
     l, t, r, b = trim
-    im = Image.open(f'{SCAN}/sb/{page:03}.jpg').convert('RGB')
+    im = Image.open(f'{SCANS[book(unit)]}/sb/{page:03}.jpg').convert('RGB')
     return im.crop((int(x + w * l / 100), int(y + h * t / 100), int(x + w - w * r / 100), int(y + h - h * b / 100)))
 
 
 def pic(unit, name, page, box, trim=(0, 0, 0, 0), rotate=0):
     """Cắt tranh, lưu .webp, trả về đường dẫn trên web. rotate=90/-90 cho trang Speaking in ngang (độ, ngược kim đồng hồ)."""
-    im = crop(page, box, trim)
+    im = crop(page, box, trim, unit)
     if rotate:
         im = im.rotate(rotate, expand=True)
     os.makedirs(f'{MEDIA}/u{unit}', exist_ok=True)
-    im.save(f'{MEDIA}/u{unit}/{name}.webp', quality=82, method=4)
+    # Movers 2 nén mạnh hơn (mức 75, method 6): nhẹ hơn khoảng 1/4, nhìn không khác bản gốc.
+    opt = dict(quality=82, method=4) if book(unit) == 1 else dict(quality=75, method=6, use_sharp_yuv=True)
+    im.save(f'{MEDIA}/u{unit}/{name}.webp', **opt)
     return f'{URL}/u{unit}/{name}.webp'
 
 
 def audio(unit, part):
+    if book(unit) == 2:  # Movers 2: CD1 có 11 track, track 1 là lời giới thiệu
+        n = (unit - 6) * 5 + part + 1
+        return f'{URL}/audio/' + (f'M2-CD1-{n:02}.mp3' if n <= 11 else f'M2-CD2-{n - 11:02}.mp3')
     n = (unit - 1) * 5 + part + 1  # CD1 track 1 là lời giới thiệu
     return f'{URL}/audio/' + (f'CD1-{n:02}.mp3' if n <= 16 else f'CD2-{n - 16:02}.mp3')
 

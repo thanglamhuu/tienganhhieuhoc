@@ -14,10 +14,13 @@ function LabelPicture(props: PictureExerciseProps) {
   const example = quiz.questions.find((q) => q.isExample);
   const scored = quiz.questions.filter(isScored);
 
-  // Mỗi tên chỉ gắn cho một người: gắn chỗ mới thì gỡ chỗ cũ.
+  // Mỗi tên gắn cho một người (hai người trùng tên thì hai lần): gắn quá số đó thì gỡ chỗ cũ nhất.
   const assign = (id: string, label: string) => {
     const next = { ...ex.answers };
-    Object.keys(next).forEach((k) => next[k] === label && delete next[k]);
+    const limit = Math.max(1, scored.filter((q) => q.answer === label).length);
+    const old = Object.keys(next).filter((k) => k !== id && next[k] === label);
+    old.slice(0, Math.max(0, old.length - limit + 1)).forEach((k) => delete next[k]);
+    delete next[id];
     next[id] = label;
     ex.update(next);
     setName(null);

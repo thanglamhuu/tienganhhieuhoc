@@ -1,15 +1,15 @@
 """python build.py [unit...]  → kiểm tra từng unit với key.json (chép độc lập từ sách giáo viên), vẽ ảnh kiểm tra vào
-$MV_SCAN/check/, và khi đủ 5 unit thì ghi khoa_movers1.json để nhập ở trang Khoá học."""
+$MV_SCAN/check/, và khi đủ 10 unit thì ghi khoa_movers1.json để nhập ở trang Khoá học."""
 import importlib, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mv import *
 from PIL import ImageChops, ImageDraw
 
-COURSE = dict(id='KH261230_MOVERS1', title='Movers 1 – Skills Builder (Tiếng Anh cấp 1 qua tranh)',
-              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 5 unit, có audio, lời thoại song ngữ và từ vựng bằng hình.',
+COURSE = dict(id='KH261230_MOVERS1', title='Movers 1 & 2 – Skills Builder (Tiếng Anh cấp 1 qua tranh)',
+              description='Luyện thi Cambridge Movers cho học sinh tiểu học: nghe, đọc, viết và nói qua tranh. 10 unit (Movers 1 và Movers 2), có audio, lời thoại song ngữ và từ vựng bằng hình.',
               accessMode='inbox', isHidden=True, thumbnail=f'{URL}/thumb.webp')
 KEY = json.load(open(os.path.join(HERE, 'key.json'), encoding='utf8'))
-CHECK = os.path.join(SCAN, 'check'); os.makedirs(CHECK, exist_ok=True)
+CHECK = os.path.join(SCANS[1] or SCANS[2], 'check'); os.makedirs(CHECK, exist_ok=True)
 errs = []
 RGB = dict(red='#ef4444', orange='#fb923c', yellow='#fde047', green='#4ade80', blue='#60a5fa', purple='#c084fc', pink='#f9a8d4', brown='#b07a4b', grey='#9ca3af', black='#4b5563')
 
@@ -66,7 +66,7 @@ def check(u, L):
         if any(not w['thumbnail'] for _, ws in l['vocab'] for w in ws): errs.append(f"{l['title']}: có từ thiếu tranh")
 
 
-units = [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5]
+units = [int(a) for a in sys.argv[1:]] or list(range(1, 11))
 lessons, n = [], 0
 for u in units:
     L = importlib.import_module(f'unit{u}').LESSONS
@@ -87,8 +87,8 @@ for u in units:
                             words=words, vocabSections=secs, quizSections=quizzes))
         print(f"{lid} {l['title']}: {len(words)} từ, {len(quizzes)} phần bài tập")
 print('\n'.join('LỖI ' + e for e in errs) or 'KHỚP ĐÁP ÁN, 0 lỗi')
-if not errs and len(units) == 5:
-    cover = Image.open(f'{SCAN}/sb/001.jpg').convert('RGB'); w, h = cover.size
+if not errs and len(units) == 10:
+    cover = Image.open(f'{SCANS[1]}/sb/001.jpg').convert('RGB'); w, h = cover.size
     cover.crop((int(w * .13), int(h * .355), int(w * .83), int(h * .84))).save(f'{MEDIA}/thumb.webp', quality=85)
     json.dump(dict(course=COURSE, lessons=lessons), open(os.path.join(HERE, '..', 'khoa_movers1.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print('Đã ghi khoa_movers1.json')
