@@ -80,7 +80,7 @@ function LabelPicture(props: PictureExerciseProps) {
               onClick={() => clickSpot(q.id)}
               aria-label={value ? `Người này là ${value}` : "Chọn người này"}
               style={{ left: `${q.x}%`, top: `${q.y}%` }}
-              className={`absolute -translate-x-1/2 -translate-y-1/2 min-w-7 h-7 px-1.5 rounded-full border-2 shadow-lg text-xs font-bold cursor-pointer ${state}`}
+              className={`absolute -translate-x-1/2 -translate-y-1/2 min-w-5 h-5 px-1 rounded-full border shadow text-[11px] leading-none font-bold cursor-pointer before:absolute before:-inset-1.5 before:content-[''] ${state}`}
             >
               {ex.submitted && !ok && q.answer ? q.answer : value || "?"}
             </button>

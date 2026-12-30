@@ -43,13 +43,13 @@ Boy: Her name's Vicky. She's videoing the parrots for our school website. || B�
 Woman: What a great idea! || Ý tưởng hay quá!
 """
 part1 = label_task(U, 83, 0, (0.4, 4.2, 0.4, 0.4), ['Jack', 'Jim', 'Mary', 'Paul', 'Peter', 'Zoe', 'Vicky'], [
-    (34, 33, 'Paul', "The one with the green hat, climbing up the stairs.\nBạn trai đội mũ xanh lá, đang leo cầu thang.", 'VD'),
-    (18, 42, 'Jack', "the man with the map and the red beard = chú cầm bản đồ, có bộ râu đỏ."),
-    (54, 41, 'Zoe', "blond, waving at the kangaroos = bạn tóc vàng, đang vẫy tay với chuột túi. Bạn cầm điện thoại đứng bên cạnh là người khác."),
-    (38, 90, 'Jim', "the boy in the green sweater, near the lions = bạn trai mặc áo len xanh lá, đứng gần sư tử."),
-    (28, 83, 'Mary', "bags of fruit, long brown hair = xách túi trái cây, tóc nâu dài. Cô tóc vàng đeo kính không phải Mary."),
-    (64, 39, 'Vicky', "the second girl on the balcony, with the phone, videoing the parrots = bạn gái thứ hai trên ban công, cầm điện thoại quay phim vẹt."),
-    (10, 78, '', ''), (19, 77, '', '')], L1)
+    (33.6, 41.9, 'Paul', "The one with the green hat, climbing up the stairs.\nBạn trai đội mũ xanh lá, đang leo cầu thang.", 'VD'),
+    (10.3, 61.4, 'Jack', "the man with the map and the red beard = chú cầm bản đồ, có bộ râu đỏ."),
+    (53, 50, 'Zoe', "blond, waving at the kangaroos = bạn tóc vàng, đang vẫy tay với chuột túi. Bạn cầm điện thoại đứng bên cạnh là người khác."),
+    (41.1, 99, 'Jim', "the boy in the green sweater, near the lions = bạn trai mặc áo len xanh lá, đứng gần sư tử."),
+    (29.2, 99, 'Mary', "bags of fruit, long brown hair = xách túi trái cây, tóc nâu dài. Cô tóc vàng đeo kính không phải Mary."),
+    (65.4, 49.5, 'Vicky', "the second girl on the balcony, with the phone, videoing the parrots = bạn gái thứ hai trên ban công, cầm điện thoại quay phim vẹt."),
+    (10.3, 86.5, '', ''), (17.8, 89.5, '', '')], L1)
 
 L2 = """
 Man: Daisy, I'm going to the vegetable market now. || Daisy, bây giờ bố đi chợ rau đây.

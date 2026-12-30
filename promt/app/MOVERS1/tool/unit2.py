@@ -44,13 +44,13 @@ Girl: That's Matt's mum. She's called Julia. She comes to every lesson. || Đó 
 Man: Well, I think everyone enjoys that class! || Chú thấy ai cũng thích lớp học đó!
 """
 part1 = label_task(U, 23, 0, (0.5, 2, 0.5, 0.5), ['Sally', 'Julia', 'Sam', 'Mary', 'Matt', 'Jane', 'Charlie'], [
-    (72, 44, 'Mary', "She's wearing a white skirt and dancing with a tall boy.\nBạn mặc chân váy trắng, đang nhảy với bạn trai cao.", 'VD'),
-    (87, 82, 'Jane', 'the woman playing the piano, in the red dress = cô mặc váy đỏ đang chơi đàn piano.'),
-    (6, 83, 'Matt', 'the blond boy in the blue sweater = bạn trai tóc vàng mặc áo len xanh dương, đang mời bạn gái nhảy.'),
-    (54, 25, 'Sam', 'long black hair, dancing with the thin boy = tóc đen dài, đang nhảy với bạn trai gầy.'),
-    (7.5, 48, 'Sally', "the woman who's holding the box of hats = cô giáo đang ôm hộp mũ."),
-    (52, 64, 'Julia', "near the piano, videoing the children = đứng gần đàn piano, đang quay phim các bạn."),
-    (33, 25, '', ''), (89, 34, '', ''), (25, 85, '', '')], L1)
+    (72.8, 57.6, 'Mary', "She's wearing a white skirt and dancing with a tall boy.\nBạn mặc chân váy trắng, đang nhảy với bạn trai cao.", 'VD'),
+    (89.6, 96.6, 'Jane', 'the woman playing the piano, in the red dress = cô mặc váy đỏ đang chơi đàn piano.'),
+    (8.4, 93.7, 'Matt', 'the blond boy in the blue sweater = bạn trai tóc vàng mặc áo len xanh dương, đang mời bạn gái nhảy.'),
+    (54, 38.8, 'Sam', 'long black hair, dancing with the thin boy = tóc đen dài, đang nhảy với bạn trai gầy.'),
+    (12.4, 66.3, 'Sally', "the woman who's holding the box of hats = cô giáo đang ôm hộp mũ."),
+    (53, 82.6, 'Julia', "near the piano, videoing the children = đứng gần đàn piano, đang quay phim các bạn."),
+    (36.1, 40, '', ''), (88.6, 54.6, '', ''), (25.7, 95.1, '', '')], L1)
 
 L2 = """
 Woman: Everyone get on the boat, please. We're going to the island now. || Mời cả lớp lên thuyền. Bây giờ chúng ta đi ra đảo nhé.

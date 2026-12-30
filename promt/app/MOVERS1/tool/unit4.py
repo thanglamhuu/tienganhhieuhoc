@@ -47,13 +47,13 @@ Girl: That's right. She's the best cook! || Đúng ạ. Bà em nấu ăn ngon nh
 Woman: Oh, that's sweet! || Ôi, đáng yêu quá!
 """
 part1 = label_task(U, 63, 0, (0.3, 2.9, 0.3, 0.6), ['Fred', 'Helen', 'Jim', 'Pat', 'Julia', 'Peter', 'Sue'], [
-    (37, 71, 'Fred', "the man with the moustache, holding his ticket.\nNgười đàn ông có ria mép, đang cầm vé.", 'VD'),
-    (51, 79, 'Peter', "the man with the beard = người đàn ông có râu, đang đóng chiếc túi to. Túi đó là của chú Fred."),
-    (25.5, 46, 'Jim', "buying a book, a box of chocolates under his arm = đang mua sách, kẹp hộp sô-cô-la dưới cánh tay."),
-    (5, 87, 'Julia', "curly blonde hair, trying to take a picture = tóc vàng xoăn, đang chụp ảnh."),
-    (49.5, 57, 'Pat', "getting on the train, the yellow scarf = đang lên tàu, quàng khăn vàng."),
-    (23, 76, 'Sue', "the woman in the pink hat, giving sandwiches = bà đội mũ hồng, đang đưa bánh mì kẹp cho chú Fred. Cô ở cửa tàu cũng đội mũ nhưng quàng khăn vàng, đó là Pat."),
-    (42.5, 59, '', ''), (13.5, 70, '', ''), (24.5, 64.5, '', ''), (58, 50, '', '')], L1)
+    (36.1, 84.2, 'Fred', "the man with the moustache, holding his ticket.\nNgười đàn ông có ria mép, đang cầm vé.", 'VD'),
+    (49, 88.8, 'Peter', "the man with the beard = người đàn ông có râu, đang đóng chiếc túi to. Túi đó là của chú Fred."),
+    (25.6, 52.9, 'Jim', "buying a book, a box of chocolates under his arm = đang mua sách, kẹp hộp sô-cô-la dưới cánh tay."),
+    (6.8, 98.9, 'Julia', "curly blonde hair, trying to take a picture = tóc vàng xoăn, đang chụp ảnh."),
+    (53, 66.9, 'Pat', "getting on the train, the yellow scarf = đang lên tàu, quàng khăn vàng."),
+    (23.7, 84.4, 'Sue', "the woman in the pink hat, giving sandwiches = bà đội mũ hồng, đang đưa bánh mì kẹp cho chú Fred. Cô ở cửa tàu cũng đội mũ nhưng quàng khăn vàng, đó là Pat."),
+    (42.5, 66.2, '', ''), (15.7, 80.6, '', ''), (29.1, 68.7, '', ''), (59.9, 61.8, '', '')], L1)
 
 L2 = """
 Boy: Dad, come on! The hockey game starts at 3. || Bố ơi, nhanh lên! Trận khúc côn cầu bắt đầu lúc 3 giờ.

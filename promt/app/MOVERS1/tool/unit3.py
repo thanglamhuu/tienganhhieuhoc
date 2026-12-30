@@ -42,13 +42,13 @@ Girl: Yes. Her name's Daisy. She's teaching the dog to catch. || Vâng. Em ấy 
 Woman: Well, that was an exciting trip! || Chà, chuyến đi thú vị thật!
 """
 part1 = label_task(U, 43, 0, (0.3, 1.9, 0.3, 0.3), ['Peter', 'Lily', 'Paul', 'Vicky', 'Daisy', 'Jack', 'Fred'], [
-    (88, 27, 'Peter', "The man in the blue boat.\nNgười đàn ông trên thuyền màu xanh, đang câu cá.", 'VD'),
-    (88, 51, 'Paul', "near the island, red hair = ở gần hòn đảo và có tóc đỏ. Bạn đang bơi kia tóc nâu nên không phải Paul."),
-    (66, 85, 'Jack', "the boy in the grey sweater, feeding a rabbit = bạn trai mặc áo len xám, đang cho thỏ ăn."),
-    (18, 27, 'Lily', "under the tree, sitting on the blue blanket = ở dưới gốc cây, ngồi trên tấm thảm xanh."),
-    (41, 74, 'Fred', "The kite is like a dolphin, and his sweater is purple = diều hình cá heo, áo len màu tím. (Bài nghe nói con diều màu tím, nhưng trong tranh cá heo màu xanh đậm.)"),
-    (17, 83, 'Daisy', "the girl throwing the ball to the little dog = bạn gái đang ném bóng cho chú chó nhỏ."),
-    (73, 44, '', ''), (64, 22, '', ''), (25, 56, '', '')], L1)
+    (87.8, 42.7, 'Peter', "The man in the blue boat.\nNgười đàn ông trên thuyền màu xanh, đang câu cá.", 'VD'),
+    (92.7, 58.3, 'Paul', "near the island, red hair = ở gần hòn đảo và có tóc đỏ. Bạn đang bơi kia tóc nâu nên không phải Paul."),
+    (65.9, 96.8, 'Jack', "the boy in the grey sweater, feeding a rabbit = bạn trai mặc áo len xám, đang cho thỏ ăn."),
+    (7.8, 38.1, 'Lily', "under the tree, sitting on the blue blanket = ở dưới gốc cây, ngồi trên tấm thảm xanh."),
+    (43, 83.1, 'Fred', "The kite is like a dolphin, and his sweater is purple = diều hình cá heo, áo len màu tím. (Bài nghe nói con diều màu tím, nhưng trong tranh cá heo màu xanh đậm.)"),
+    (15.2, 97.7, 'Daisy', "the girl throwing the ball to the little dog = bạn gái đang ném bóng cho chú chó nhỏ."),
+    (74.8, 51.1, '', ''), (64.9, 30.9, '', ''), (25.2, 66, '', '')], L1)
 
 L2 = """
 Woman: Wake up, Vicky. Do you know what day it is? || Dậy thôi, Vicky. Cháu biết hôm nay là thứ mấy không?

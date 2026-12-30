@@ -143,6 +143,7 @@ def lesson(title, description, thumbnail, vocab, exercises, reading=''):
 
 def label_task(unit, page, box, trim, names, spots, script_text, title=None):
     """Listening Part 1. spots: (x, y, tên hoặc '' nếu là người gây nhiễu, giải thích); người ví dụ thêm 'VD' ở cuối.
+    x, y là chỗ đặt nhãn: ngay DƯỚI chân nhân vật, không che quần áo, đồ cầm tay hay vật dùng để tìm câu trả lời.
     x, y đọc trên ảnh lưới grid/<trang>_<khung>.jpg (trước khi trim)."""
     l, t, r, b = trim
     qs = []
@@ -155,7 +156,7 @@ def label_task(unit, page, box, trim, names, spots, script_text, title=None):
             q['isExample'] = True
         qs.append(q)
     return section('picture_label', title or 'Part 1. Listen and draw lines.',
-                   'Nghe rồi nối tên với đúng người trong tranh: chạm vào **tên**, sau đó chạm vào dấu **?** trên người đó. Có một tên không dùng đến.',
+                   'Nghe rồi nối tên với đúng người trong tranh: chạm vào **tên**, sau đó chạm vào dấu **?** ngay dưới người đó. Có một tên không dùng đến.',
                    qs, wordBank=names, imageUrl=pic(unit, 'l1', page, box, trim), audioUrl=audio(unit, 1), transcript=script(script_text))
 
 

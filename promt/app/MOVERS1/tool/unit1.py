@@ -44,13 +44,13 @@ Woman: Is he safe on that chair? || Bạn ấy đứng trên ghế có an toàn 
 Boy: He is, don't worry, Mrs Lake. || An toàn ạ, cô đừng lo, cô Lake.
 """
 part1 = label_task(U, 3, 0, (0, 4.6, 0, 0), ['Jim', 'Lily', 'Charlie', 'Vicky', 'Daisy', 'Matt', 'Peter'], [
-    (27, 28, 'Charlie', "The boy who's wearing a scarf.\nBạn trai quàng khăn, đang treo tranh.", 'VD'),
-    (35, 55, 'Lily', "carrying a lot of comic books = ôm rất nhiều truyện tranh."),
-    (14, 82, 'Daisy', "the girl with the pink pencil, making a comic = bạn gái cầm bút chì hồng, đang làm truyện tranh."),
-    (92, 49, 'Vicky', "the teacher in the purple skirt = cô giáo mặc chân váy tím."),
-    (61, 84, 'Matt', "moving the table, black hair = khiêng bàn và có tóc đen. Bạn kia tóc đỏ nên không phải Matt."),
-    (78, 22, 'Jim', "standing on the chair = đứng trên ghế, đang treo bóng bay."),
-    (15, 23, '', ''), (41, 83, '', ''), (92, 83, '', '')], L1)
+    (28, 38.9, 'Charlie', "The boy who's wearing a scarf.\nBạn trai quàng khăn, đang treo tranh.", 'VD'),
+    (36, 67.1, 'Lily', "carrying a lot of comic books = ôm rất nhiều truyện tranh."),
+    (16, 96.7, 'Daisy', "the girl with the pink pencil, making a comic = bạn gái cầm bút chì hồng, đang làm truyện tranh."),
+    (93, 60.9, 'Vicky', "the teacher in the purple skirt = cô giáo mặc chân váy tím."),
+    (62, 97.1, 'Matt', "moving the table, black hair = khiêng bàn và có tóc đen. Bạn kia tóc đỏ nên không phải Matt."),
+    (78.5, 38, 'Jim', "standing on the chair = đứng trên ghế, đang treo bóng bay."),
+    (17, 36.6, '', ''), (40, 97.1, '', ''), (92, 97.1, '', '')], L1)
 
 L2 = """
 Man: OK, everyone. The bus is here to take us to the sports centre. || Nào các em. Xe buýt đến đón chúng ta tới trung tâm thể thao rồi.
