@@ -4,6 +4,7 @@ import { Book, Plus, Loader2, MoreVertical, EyeOff, Lock } from 'lucide-react';
 import { collection, query, orderBy, getDocs, doc, setDoc } from 'firebase/firestore';
 import { db } from '../firebase';
 import { UserProfile, Course } from '../types';
+import CoursePackageImport from '../components/CoursePackageImport';
 import CourseConfigModal from '../components/CourseConfigModal';
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
 
@@ -76,12 +77,15 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
           <Book className="text-emerald-600" /> Khoá học
         </h1>
         {isTeacher && (
+          <div className="flex flex-wrap items-center justify-end gap-2">
+          <CoursePackageImport user={user} onDone={fetchCourses} />
           <button 
             onClick={() => setIsAdding(!isAdding)}
             className="flex items-center gap-1 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition cursor-pointer font-medium text-sm"
           >
             <Plus size={18} /> Thêm khoá học
           </button>
+          </div>
         )}
       </div>
 

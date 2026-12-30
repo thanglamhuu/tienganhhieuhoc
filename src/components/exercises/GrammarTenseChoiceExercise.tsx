@@ -427,7 +427,7 @@ export default function GrammarTenseChoiceExercise({
               Kết quả: <strong className={correctCount === totalChoices ? "text-emerald-600 font-black" : "text-amber-600 font-black"}>{correctCount}/{totalChoices}</strong> câu chính xác.
             </span>
           ) : (
-            <span>Nhấp vào 1 trong 2 lựa chọn in đậm ở mỗi chỗ trống để hoàn thành bài tập.</span>
+            <span>Nhấp vào một lựa chọn ở mỗi chỗ trống để hoàn thành bài tập.</span>
           )}
         </div>
 

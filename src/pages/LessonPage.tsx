@@ -62,6 +62,7 @@ import GrammarTenseChoiceExercise from "../components/exercises/GrammarTenseChoi
 import QuizImportGrammarTenseChoiceExercise from "../components/exercises/QuizImportGrammarTenseChoiceExercise";
 import PhrasalVerbTransformationExercise from "../components/exercises/PhrasalVerbTransformationExercise";
 import QuizImportPhrasalVerbTransformation from "../components/exercises/QuizImportPhrasalVerbTransformation";
+import PictureExercise, { SectionMedia, isPictureType, pictureStats } from "../components/exercises/picture";
 import { isCorrectAnswer } from "../utils/quizHelpers";
 import { trackOpenLesson } from "../utils/analytics";
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
@@ -292,6 +293,10 @@ const calculateProgressSummary = (
           }
         }
       });
+    } else if (isPictureType(quiz.type)) {
+      const stats = pictureStats(quiz, fAns[quiz.id]);
+      totalQuestions += stats.total;
+      correctCount += stats.correct;
     } else {
       const answers = qAns[quiz.id] || {};
       (quiz.questions || []).forEach((q, idx) => {
@@ -525,6 +530,10 @@ const calculateDetailedSectionBreakdown = (
         }
       });
       sectionTotal = totalChoiceGroups;
+    } else if (isPictureType(quiz.type)) {
+      const stats = pictureStats(quiz, fAns[quiz.id]);
+      sectionTotal = stats.total;
+      sectionCorrect = stats.correct;
     } else {
       const answers = qAns[quiz.id] || {};
       (quiz.questions || []).forEach((q, idx) => {
@@ -1935,7 +1944,24 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
 
             {!isSectionCollapsed(quiz.id) && (
               <div className="p-2 sm:p-3">
-                {quiz.type === "scrambled_sentences" ? (
+                <SectionMedia quiz={quiz} />
+                {isPictureType(quiz.type) ? (
+                  <PictureExercise
+                    quiz={quiz}
+                    user={user}
+                    courseId={courseId}
+                    lessonId={lessonId}
+                    initialAnswers={fillInAnswers[quiz.id]}
+                    onAnswersChange={(qId, fAns) => {
+                      setFillInAnswers((prev) => {
+                        const updated = { ...prev, [qId]: fAns };
+                        saveLessonProgress(quizAnswers, scrambledAnswers, inlineChoiceAnswers, updated);
+                        return updated;
+                      });
+                    }}
+                    onRequireAuth={onRequireAuth}
+                  />
+                ) : quiz.type === "scrambled_sentences" ? (
                   <ScrambledSentencesList
                     quizId={quiz.id}
                     questionList={quiz.questions.map((q) => ({

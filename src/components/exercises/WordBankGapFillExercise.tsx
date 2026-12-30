@@ -444,6 +444,9 @@ export default function WordBankGapFillExercise({
                   onClick={() => handleWordSelect(word)}
                   className="px-2.5 py-1 rounded-lg text-sm font-semibold transition-all duration-200 shadow-sm border select-none cursor-pointer bg-amber-50/50 hover:bg-amber-50 text-slate-700 border-amber-100 hover:border-amber-200 active:scale-95"
                 >
+                  {quiz.wordBankImages?.[idx] && (
+                    <img src={quiz.wordBankImages[idx]} alt="" className="w-24 sm:w-28 rounded-md mb-1 mx-auto" />
+                  )}
                   {word}
                 </button>
               );

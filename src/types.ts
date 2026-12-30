@@ -205,6 +205,30 @@ export interface QuizQuestion {
   }[];
   answer?: string;
   number?: number;
+
+  // Các dạng bài có tranh (picture_*, open_answer)
+  imageUrl?: string;
+  pictureOptions?: PictureOption[];
+  /** Câu ví dụ đã có sẵn đáp án, không tính điểm */
+  isExample?: boolean;
+  /** picture_label: nhân vật không có tên trong bài, không tính điểm */
+  isDecoy?: boolean;
+  /** Vị trí trên tranh, tính theo % chiều rộng / chiều cao; r theo % chiều rộng */
+  x?: number;
+  y?: number;
+  r?: number;
+  /** picture_colour: đường viền của vật cần tô (một hoặc nhiều mảng) */
+  areas?: { points: { x: number; y: number }[] }[];
+  kind?: "colour" | "write";
+  sampleAnswer?: string;
+  /** Câu tiếng Anh máy sẽ đọc khi bấm loa */
+  speak?: string;
+}
+
+export interface PictureOption {
+  id: string;
+  imageUrl?: string;
+  text?: string;
 }
 
 export interface ParagraphSegmentOption {
@@ -248,7 +272,13 @@ export interface QuizSection {
     | "key_word_transformation"
     | "word_formation_capitals"
     | "grammar_tense_choice"
-    | "phrasal_verb_transformation";
+    | "phrasal_verb_transformation"
+    | "picture_label"
+    | "picture_find"
+    | "picture_match"
+    | "picture_choice"
+    | "picture_colour"
+    | "open_answer";
   questions: QuizQuestion[];
   createdAt: string;
   instruction?: string;
@@ -260,6 +290,15 @@ export interface QuizSection {
   parentSectionId?: string;
   pronounceQuestion?: boolean;
   pronounceAnswer?: boolean;
+  // Tranh, audio, lời thoại đi kèm (dùng được cho mọi dạng bài)
+  imageUrl?: string;
+  imageUrl2?: string;
+  imageUrls?: string[];
+  audioUrl?: string;
+  transcript?: string;
+  pictureOptions?: PictureOption[];
+  /** Tranh cho từng từ trong wordBank (cùng thứ tự) */
+  wordBankImages?: string[];
 }
 
 export interface PinnedWord {
