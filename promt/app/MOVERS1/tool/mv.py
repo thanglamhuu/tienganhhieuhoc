@@ -36,9 +36,7 @@ def pic(unit, name, page, box, trim=(0, 0, 0, 0), rotate=0):
     if rotate:
         im = im.rotate(rotate, expand=True)
     os.makedirs(f'{MEDIA}/u{unit}', exist_ok=True)
-    # Movers 2 nén mạnh hơn (mức 75, method 6): nhẹ hơn khoảng 1/4, nhìn không khác bản gốc.
-    opt = dict(quality=82, method=4) if book(unit) == 1 else dict(quality=75, method=6, use_sharp_yuv=True)
-    im.save(f'{MEDIA}/u{unit}/{name}.webp', **opt)
+    im.save(f'{MEDIA}/u{unit}/{name}.webp', quality=75, method=6, use_sharp_yuv=True)
     return f'{URL}/u{unit}/{name}.webp'
 
 
