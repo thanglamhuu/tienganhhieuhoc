@@ -56,7 +56,7 @@ function LabelPicture(props: PictureExerciseProps) {
         })}
       </div>
 
-      <div className="relative mx-auto w-full max-w-2xl select-none">
+      <div className="relative mx-auto w-full max-w-[21rem] select-none">
         <img src={quiz.imageUrl} alt="Tranh của bài" className="w-full rounded-2xl" draggable={false} />
         {quiz.questions.map((q) => {
           const value = q.isExample ? q.answer : ex.answers[q.id];
@@ -80,7 +80,7 @@ function LabelPicture(props: PictureExerciseProps) {
               onClick={() => clickSpot(q.id)}
               aria-label={value ? `Người này là ${value}` : "Chọn người này"}
               style={{ left: `${q.x}%`, top: `${q.y}%` }}
-              className={`absolute -translate-x-1/2 -translate-y-1/2 min-w-9 h-9 px-2 rounded-full border-2 shadow-lg text-sm font-bold cursor-pointer ${state}`}
+              className={`absolute -translate-x-1/2 -translate-y-1/2 min-w-7 h-7 px-1.5 rounded-full border-2 shadow-lg text-xs font-bold cursor-pointer ${state}`}
             >
               {ex.submitted && !ok && q.answer ? q.answer : value || "?"}
             </button>
@@ -121,7 +121,7 @@ function FindDifferences(props: PictureExerciseProps) {
 
   return (
     <PictureFrame quiz={quiz} ex={ex}>
-      <div className="grid gap-3 md:grid-cols-2">
+      <div className="grid gap-3 md:grid-cols-2 max-w-2xl mx-auto">
         <img src={quiz.imageUrl} alt="Tranh 1" className="w-full rounded-2xl border border-slate-200" />
         <div className="relative cursor-pointer select-none" onClick={tap}>
           <img src={quiz.imageUrl2} alt="Tranh 2, chạm vào chỗ khác tranh 1" className="w-full rounded-2xl border border-slate-200" draggable={false} />

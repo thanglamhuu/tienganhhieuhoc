@@ -197,7 +197,7 @@ export function SectionMedia({ quiz }: { quiz: QuizSection }) {
       {images.length > 0 && (
         <div className="flex flex-wrap justify-center gap-3">
           {images.map((src) => (
-            <img key={src} src={src} alt="" loading="lazy" className="max-w-full max-h-[70vh] rounded-2xl border border-slate-200" />
+            <img key={src} src={src} alt="" loading="lazy" className="max-w-full max-h-[35vh] rounded-2xl border border-slate-200" />
           ))}
         </div>
       )}

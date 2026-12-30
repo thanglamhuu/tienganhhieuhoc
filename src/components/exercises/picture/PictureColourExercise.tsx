@@ -148,7 +148,7 @@ export default function PictureColourExercise(props: PictureExerciseProps) {
         </button>
       </div>
 
-      <div className="relative mx-auto w-full max-w-2xl">
+      <div className="relative mx-auto w-full max-w-[21rem]">
         <canvas ref={canvasRef} onClick={tap} className="w-full rounded-2xl border border-slate-200 cursor-crosshair" />
         {writeItems.map((q) => (
           <input
@@ -160,8 +160,8 @@ export default function PictureColourExercise(props: PictureExerciseProps) {
             placeholder="viết…"
             aria-label="Viết chữ vào tranh"
             autoComplete="off"
-            style={{ left: `clamp(3rem, ${q.x}%, calc(100% - 3rem))`, top: `${q.y}%` }}
-            className={`absolute -translate-x-1/2 -translate-y-1/2 w-20 sm:w-24 h-8 text-center text-base font-bold rounded-lg border-2 !bg-[#ffffff] !text-[#0f172a] ${
+            style={{ left: `clamp(2.5rem, ${q.x}%, calc(100% - 2.5rem))`, top: `${q.y}%` }}
+            className={`absolute -translate-x-1/2 -translate-y-1/2 w-20 h-7 text-center text-base font-bold rounded-lg border-2 !bg-[#ffffff] !text-[#0f172a] ${
               ex.submitted ? (isPictureCorrect(quiz.type, q, ex.answers[q.id]) ? "!border-emerald-500" : "!border-rose-500") : "!border-sky-500"
             }`}
           />
