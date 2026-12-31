@@ -7,7 +7,15 @@ import { db } from "../firebase";
 import { Course, UserProfile } from "../types";
 import { canOpenCourse } from "../utils/courses";
 
-export default function CourseGate({ user, children }: { user: UserProfile | null; children: ReactNode }) {
+export default function CourseGate({
+  user,
+  authReady,
+  children,
+}: {
+  user: UserProfile | null;
+  authReady: boolean;
+  children: ReactNode;
+}) {
   const { courseId } = useParams<{ courseId: string }>();
   const [result, setResult] = useState<{ courseId?: string; course: Course | null; denied: boolean } | null>(null);
 
@@ -23,14 +31,16 @@ export default function CourseGate({ user, children }: { user: UserProfile | nul
     };
   }, [courseId, user?.email]);
 
-  if (!result || result.courseId !== courseId)
+  const blocked = !!result && (result.denied || (!!result.course && !canOpenCourse(result.course, user)));
+
+  if (!result || result.courseId !== courseId || (blocked && !authReady))
     return (
       <div className="flex justify-center p-12">
         <Loader2 className="animate-spin text-emerald-600" size={32} />
       </div>
     );
 
-  if (result.denied || (result.course && !canOpenCourse(result.course, user)))
+  if (blocked)
     return (
       <div className="max-w-md mx-auto text-center py-16 px-4 space-y-3">
         <Lock className="mx-auto text-amber-400" size={36} />

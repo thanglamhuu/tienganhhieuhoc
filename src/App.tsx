@@ -62,6 +62,8 @@ import { isTeacherRole, isTAdminRole, isAdminEmail } from "./utils/roles";
 
 function AppContent() {
   const [user, setUser] = useState<any>(null);
+  // false cho tới khi Firebase báo xong đang đăng nhập hay không.
+  const [authReady, setAuthReady] = useState(false);
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -103,6 +105,7 @@ function AppContent() {
       } else {
         setUser(null);
       }
+      setAuthReady(true);
     });
 
     return () => unsubscribe();
@@ -510,27 +513,27 @@ function AppContent() {
           <Route path="/courses" element={<CoursesPage user={user} />} />
           <Route
             path="/courses/:courseId"
-            element={<CourseGate user={user}><CourseDetailsPage user={user} /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><CourseDetailsPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/spelling"
-            element={<CourseGate user={user}><SpellingTestPage user={user} mode="course" /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><SpellingTestPage user={user} mode="course" /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId"
-            element={<CourseGate user={user}><LessonPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><LessonPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/import"
-            element={<CourseGate user={user}><ImportWordsPage user={user} /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><ImportWordsPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/flashcards"
-            element={<CourseGate user={user}><FlashcardPage user={user} /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><FlashcardPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/spelling"
-            element={<CourseGate user={user}><SpellingTestPage user={user} /></CourseGate>}
+            element={<CourseGate user={user} authReady={authReady}><SpellingTestPage user={user} /></CourseGate>}
           />
           <Route path="/practice" element={<PracticePage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} />} />
           <Route
@@ -560,15 +563,15 @@ function AppContent() {
           />
           <Route
             path="/admin/courses"
-            element={isTeacherRole(user?.role) ? <CourseSettingsPage user={user} /> : <Navigate to="/" />}
+            element={!authReady ? null : isTeacherRole(user?.role) ? <CourseSettingsPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/admin/feedbacks"
-            element={isTeacherRole(user?.role) ? <FeedbacksPage user={user} /> : <Navigate to="/" />}
+            element={!authReady ? null : isTeacherRole(user?.role) ? <FeedbacksPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/admin/sessions"
-            element={isTeacherRole(user?.role) ? <SessionTrackingPage user={user} /> : <Navigate to="/" />}
+            element={!authReady ? null : isTeacherRole(user?.role) ? <SessionTrackingPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/profile"
