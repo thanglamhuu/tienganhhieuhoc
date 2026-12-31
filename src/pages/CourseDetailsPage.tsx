@@ -35,6 +35,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const [course, setCourse] = useState<Course | null>(null);
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const [lessonQuery, setLessonQuery] = useState("");
+  const [yearFilter, setYearFilter] = useState("");
   const [courseProgress, setCourseProgress] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [isAdding, setIsAdding] = useState(false);
@@ -448,13 +449,29 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const normVi = (t: string) =>
     (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
   const queryWords = normVi(lessonQuery).split(/[\s\[\]()–\-,.]+/).filter(Boolean);
+  // Năm thi lấy từ tiêu đề: "[2026–2027]" → 2026 (năm diễn ra kỳ thi), không có thì lấy năm 20xx đầu tiên trong tiêu đề
+  const lessonYear = (title: string) => {
+    const m = (title || "").match(/\[\s*(20\d\d)\s*[–\-\/]\s*20\d\d\s*\]/) || (title || "").match(/\b(20\d\d)\b/);
+    return m ? m[1] : "";
+  };
+  const yearCounts: Record<string, number> = {};
+  lessons.forEach((l) => {
+    const y = lessonYear(l.title);
+    if (y) yearCounts[y] = (yearCounts[y] || 0) + 1;
+  });
+  const hasYears = Object.keys(yearCounts).length > 0;
+  const yearChips = hasYears
+    ? Array.from(new Set(["2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts)])).sort((a, b) => b.localeCompare(a))
+    : [];
   const shownLessons = lessons
     .map((lesson, idx) => ({ lesson, idx }))
     .filter(({ lesson }) => {
+      if (yearFilter && lessonYear(lesson.title) !== yearFilter) return false;
       if (!queryWords.length) return true;
       const t = normVi(`${lesson.title} ${lesson.description || ""}`);
       return queryWords.every((w) => t.includes(w));
     });
+  const filtering = !!lessonQuery.trim() || !!yearFilter;
 
   return (
     <div className="space-y-6">
@@ -689,6 +706,35 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
         </form>
       )}
 
+      {yearChips.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 mb-3" role="group" aria-label="Lọc theo năm thi">
+          <span className="text-xs font-semibold text-slate-500 mr-1">Năm thi:</span>
+          {["", ...yearChips].map((y) => {
+            const n = y ? yearCounts[y] || 0 : lessons.length;
+            const active = yearFilter === y;
+            return (
+              <button
+                key={y || "all"}
+                type="button"
+                disabled={!n}
+                aria-pressed={active}
+                onClick={() => setYearFilter(active && y ? "" : y)}
+                className={`px-3 py-1 rounded-full text-sm font-semibold border transition-colors ${
+                  active
+                    ? "bg-emerald-600 border-emerald-600 text-white"
+                    : n
+                      ? "bg-white border-slate-300 text-slate-700 hover:border-emerald-500"
+                      : "bg-white border-slate-200 text-slate-300 cursor-not-allowed"
+                }`}
+              >
+                {y || "Tất cả"}
+                <span className={`ml-1 text-xs ${active ? "text-emerald-100" : "text-slate-400"}`}>{n}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       {lessons.length > 6 && (
         <div className="relative mb-3">
           <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
@@ -696,10 +742,10 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
             type="search"
             value={lessonQuery}
             onChange={(e) => setLessonQuery(e.target.value)}
-            placeholder="Tìm bài theo tiêu đề (ví dụ: Hà Nội 2025, khảo sát, mock 12…)"
+            placeholder="Tìm theo tỉnh, năm hoặc tên đề (ví dụ: Nghệ An, Hà Nội 2026, khảo sát…)"
             className="w-full pl-10 pr-24 py-2.5 bg-white border border-slate-300 rounded-xl text-sm text-slate-800 focus:outline-none focus:border-emerald-500"
           />
-          {lessonQuery.trim() && (
+          {filtering && (
             <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-500">
               {shownLessons.length}/{lessons.length} bài
             </span>
@@ -708,7 +754,9 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
       )}
 
       {lessons.length > 0 && shownLessons.length === 0 ? (
-        <div className="text-center py-8 text-sm text-slate-500">Không có bài nào khớp "{lessonQuery}".</div>
+        <div className="text-center py-8 text-sm text-slate-500">
+          Không có bài nào khớp{lessonQuery.trim() ? ` "${lessonQuery}"` : ""}{yearFilter ? ` trong năm ${yearFilter}` : ""}.
+        </div>
       ) : lessons.length === 0 ? (
         <div className="text-center py-12 bg-white rounded-2xl border border-dashed border-slate-300">
           <BookOpen className="mx-auto h-12 w-12 text-slate-300" />
