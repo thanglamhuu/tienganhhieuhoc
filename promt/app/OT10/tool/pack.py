@@ -54,7 +54,8 @@ for d in dirs:
        'accessType':'free','thumbnail':'','readingAudioUrl':'','readingVideoUrl':'','readingImageUrl':'',
        'createdAt':(base+datetime.timedelta(minutes=i)).isoformat()+'Z','quizSections':secs}
     if not d.startswith('CD'):   # đề thi: một bài = một đề, nộp bài mới chấm; từ vựng B2+ ở đầu bài
-        L['exam']={'scale':de.get('scale',10)}
+        import re as _re; _m=_re.search(r'Thời gian:[\s*]*(\d+)\s*phút',th)
+        L['exam']={'scale':de.get('scale',10),'minutes':de.get('minutes',int(_m.group(1)) if _m else 60)}
         L['readingContent']=th.rstrip()+'\n\n> 📝 Làm như thi thật: chọn đáp án cho tất cả các câu rồi bấm **Nộp bài** ở cuối màn hình. Sau khi nộp, trang báo điểm theo thang '+str(de.get('scale',10))+', đánh dấu câu sai và hiện giải thích từng câu.\n'
         vf=os.path.join(root,d,'gemini','vocab.json')
         if os.path.exists(vf):

@@ -79,3 +79,24 @@ export function HintTranslateBar({ hint, translation }: { hint?: string; transla
     </div>
   );
 }
+
+/** Lời giải thích: hiện **đậm** / *nghiêng*, <u>gạch chân</u>; không lặp chữ "Giải thích:" nếu nội dung đã có */
+export function ExplainText({ text, label = "Giải thích: " }: { text: string; label?: string }) {
+  const t = (text || "").replace(/\\n/g, "\n");
+  const hasLabel = /(^|\n)\s*Giải thích\s*:/i.test(t);
+  const parts = t.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g);
+  return (
+    <span className="whitespace-pre-line">
+      {hasLabel ? null : label}
+      {parts.map((p, i) =>
+        /^\*\*[^*]+\*\*$/.test(p) ? (
+          <b key={i}><RichInline text={p.slice(2, -2)} /></b>
+        ) : /^\*[^*]+\*$/.test(p) ? (
+          <i key={i}><RichInline text={p.slice(1, -1)} /></i>
+        ) : (
+          <RichInline key={i} text={p} />
+        ),
+      )}
+    </span>
+  );
+}

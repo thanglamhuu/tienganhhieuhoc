@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Check, X, RotateCcw, Eye, EyeOff, Settings, AlertTriangle, Save, Plus, Trash2 } from "lucide-react";
 import InstructionMarkdown from "./InstructionMarkdown";
+import { ExplainText } from "./RichInline";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { UserProfile, QuizSection } from "../../types";
@@ -556,7 +557,7 @@ export default function WordBankGapFillExercise({
                         )}
                       </div>
                       <div className="tahhGt whitespace-pre-line">
-                        <span>💡</span> Giải thích: {gap.explanation || gap.explain || gap.explaination}
+                        <span>💡</span> <ExplainText text={gap.explanation || gap.explain || gap.explaination || ""} />
                       </div>
 
                     </div>
@@ -644,7 +645,7 @@ export default function WordBankGapFillExercise({
                               )}
                               <span className="tahhGt inline">
                                 {gaps.length > 1 ? `Chỗ trống ${gapIdx + 1}:` : `Đáp án đúng: ${(gap.acceptedAnswers || []).join(" / ")}. `}
-                                Giải thích: {gap.explanation || gap.explain || gap.explaination}
+                                <ExplainText text={gap.explanation || gap.explain || gap.explaination || ""} />
                               </span>
                             </div>
                           </div>

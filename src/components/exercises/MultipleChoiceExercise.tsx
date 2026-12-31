@@ -4,7 +4,7 @@ import { doc, getDoc, setDoc, updateDoc, deleteDoc } from "firebase/firestore";
 import { db } from "../../firebase";
 import confetti from "canvas-confetti";
 import InstructionMarkdown from "./InstructionMarkdown";
-import RichInline, { HintTranslateBar, stripInlineTags } from "./RichInline";
+import RichInline, { HintTranslateBar, stripInlineTags, ExplainText } from "./RichInline";
 import { CongratulationBanner, triggerHighResultConfetti } from "./CongratulationBanner";
 import { QuizSection, QuizQuestion, UserProfile } from "../../types";
 import { trackCompleteQuiz } from "../../utils/analytics";
@@ -582,7 +582,7 @@ export default function MultipleChoiceExercise({
                           "inline-block w-5 h-5 rounded-full bg-emerald-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                       } else if (oIdx === selectedAnswer) {
                         btnClass =
-                          "p-1 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-850 shadow-sm font-bold transition text-sm";
+                          "p-1 px-2.5 text-left border border-red-500 rounded-xl bg-red-50 text-red-700 shadow-sm font-bold transition text-sm";
                         badgeClass =
                           "inline-block w-5 h-5 rounded-full bg-red-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
                       } else {
@@ -609,7 +609,7 @@ export default function MultipleChoiceExercise({
 
                 {hasAnswered && (question.explanation || question.explain || question.explaination) && (
                   <div className="tahhGt">
-                    Giải thích: {question.explanation || question.explain || question.explaination}
+                    <ExplainText text={question.explanation || question.explain || question.explaination || ""} />
                   </div>
                 )}
               </div>

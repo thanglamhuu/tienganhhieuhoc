@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Send, RotateCcw, Award, X, ChevronRight } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Send, RotateCcw, Award, X, ChevronRight, Timer } from "lucide-react";
 import RichInline, { stripInlineTags } from "./RichInline";
 import { QuizSection } from "../../types";
 
@@ -21,19 +21,38 @@ export default function ExamSubmitBar({
   submitted,
   onSubmit,
   onRetry,
+  minutes,
+  timerKey,
 }: {
   results: ExamSectionResult[];
   scale: number;
   submitted: boolean;
   onSubmit: () => void;
   onRetry: () => void;
+  minutes?: number;
+  /** khóa localStorage lưu lúc bắt đầu làm bài */
+  timerKey?: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [now, setNow] = useState(Date.now());
   const total = results.reduce((a, r) => a + r.total, 0);
   const correct = results.reduce((a, r) => a + r.correct, 0);
   const answered = results.reduce((a, r) => a + Math.min(r.answered, r.total), 0);
   const score = total ? (correct / total) * scale : 0;
   const perItem = total ? scale / total : 0;
+
+  // Đồng hồ: bắt đầu tính khi chọn câu đầu tiên
+  const startRaw = timerKey ? localStorage.getItem(timerKey) : null;
+  useEffect(() => {
+    if (timerKey && answered > 0 && !localStorage.getItem(timerKey)) localStorage.setItem(timerKey, String(Date.now()));
+  }, [answered, timerKey]);
+  useEffect(() => {
+    if (!minutes || submitted) return;
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, [minutes, submitted]);
+  const left = minutes && startRaw ? Math.round(minutes * 60 - (now - Number(startRaw)) / 1000) : null;
+  const clock = left === null ? null : left <= 0 ? "Hết giờ" : `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
 
   const submit = () => {
     const left = total - answered;
@@ -52,9 +71,14 @@ export default function ExamSubmitBar({
 
   return (
     <>
-      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[95] flex items-center gap-2 bg-white/95 backdrop-blur border border-slate-300 shadow-2xl rounded-full pl-4 pr-1.5 py-1.5">
+      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[95] flex items-center gap-2 bg-white border border-slate-300 shadow-2xl rounded-full pl-4 pr-1.5 py-1.5">
         {!submitted ? (
           <>
+            {minutes ? (
+              <span className={`flex items-center gap-1 text-sm font-bold whitespace-nowrap ${left !== null && left <= 300 ? "text-red-600" : "text-slate-600"}`} title={`Thời gian làm bài ${minutes} phút, tính từ lúc chọn câu đầu tiên`}>
+                <Timer size={15} /> {clock || `${minutes}:00`}
+              </span>
+            ) : null}
             <span className="text-sm font-semibold text-slate-600 whitespace-nowrap">
               Đã làm <b className="text-purple-700">{answered}</b>/{total}
             </span>

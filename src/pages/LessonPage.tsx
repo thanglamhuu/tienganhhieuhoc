@@ -1739,7 +1739,10 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     setFillInAnswers(f2);
     saveLessonProgress(q2, scrambledAnswers, inlineChoiceAnswers, f2);
     setExamSubmitted(false);
-    if (lessonId) localStorage.removeItem(`examSubmitted_${lessonId}`);
+    if (lessonId) {
+      localStorage.removeItem(`examSubmitted_${lessonId}`);
+      Object.keys(localStorage).filter((k) => k.startsWith(`examStart_${lessonId}_`)).forEach((k) => localStorage.removeItem(k));
+    }
     setExamRound((r) => r + 1);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -2452,6 +2455,8 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
           submitted={examSubmitted}
           onSubmit={submitExam}
           onRetry={retryExam}
+          minutes={lesson.exam.minutes}
+          timerKey={lessonId ? `examStart_${lessonId}_${examRound}` : undefined}
         />
       )}
 

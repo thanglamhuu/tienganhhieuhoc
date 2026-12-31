@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { ExplainText } from "./RichInline";
 import { Check, X, RotateCcw, Settings, AlertTriangle, Save, Plus, Trash2, HelpCircle } from "lucide-react";
 import InstructionMarkdown from "./InstructionMarkdown";
 import { useExerciseKeyboardShortcut } from "./useExerciseKeyboardShortcut";
@@ -418,7 +419,7 @@ export default function KeyWordTransformation({
                       </p>
                       {(q.explanation || q.explain || q.explaination) && (
                         <p className="tahhGt whitespace-pre-line">
-                          Giải thích: {q.explanation || q.explain || q.explaination}
+                          <ExplainText text={q.explanation || q.explain || q.explaination || ""} />
                         </p>
                       )}
                     </div>
