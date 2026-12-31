@@ -1,0 +1,84 @@
+{
+ "title": "Câu 16–20. Cho dạng đúng của từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e4_1",
+   "sentence": "Câu 16. Floods, droughts and typhoons are [gap] disasters. (NATURE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "📌 Practice test 3 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 111–115 Trước danh từ disasters cần một tính từ; 'natural' (thuộc về tự nhiên) phù hợp ngữ cảnh thiên tai."
+    }
+   ],
+   "hint": "Cần tính từ đứng trước danh từ số nhiều disasters để chỉ đặc điểm thuộc về tự nhiên.",
+   "translation": "Dịch: Lũ lụt, hạn hán và bão là những thảm họa thiên nhiên."
+  },
+  {
+   "id": "e4_2",
+   "sentence": "Câu 17. English is [gap] spoken in many countries. (WIDE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "widely"
+     ],
+     "explanation": "Vị trí trước quá khứ phân từ spoken cần trạng từ; 'widely' nghĩa là rộng rãi, phổ biến."
+    }
+   ],
+   "hint": "Cần trạng từ bổ nghĩa cho động từ phân từ spoken trong câu bị động.",
+   "translation": "Dịch: Tiếng Anh được nói rộng rãi ở nhiều quốc gia."
+  },
+  {
+   "id": "e4_3",
+   "sentence": "Câu 18. The local authority didn't [gap] to build a factory in my hometown. (AGREEMENT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "agree"
+     ],
+     "explanation": "Sau didn't phải dùng động từ nguyên thể không to; chuyển danh từ agreement thành động từ 'agree' (đồng ý)."
+    }
+   ],
+   "hint": "Sau trợ động từ phủ định didn't cần động từ nguyên thể.",
+   "translation": "Dịch: Chính quyền địa phương đã không đồng ý xây dựng nhà máy ở quê tôi."
+  },
+  {
+   "id": "e4_4",
+   "sentence": "Câu 19. My father has an [gap] habit of staying up late every night. (HEALTH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "unhealthy"
+     ],
+     "explanation": "Ngữ cảnh thức khuya mỗi đêm đòi hỏi tính từ mang nghĩa tiêu cực; 'unhealthy' (không lành mạnh) hợp nghĩa nhất."
+    }
+   ],
+   "hint": "Cần tính từ mang nghĩa trái ngược với lành mạnh sau mạo từ an và trước danh từ habit.",
+   "translation": "Dịch: Bố tôi có thói quen không lành mạnh là thức khuya mỗi đêm."
+  },
+  {
+   "id": "e4_5",
+   "sentence": "Câu 20. It was raining [gap]; therefore, we decided to stay at home instead of going out. (HEAVY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heavily"
+     ],
+     "explanation": "Động từ was raining cần trạng từ chỉ mức độ đi kèm; 'heavily' (nặng hạt, xối xả) là cách kết hợp từ chuẩn."
+    }
+   ],
+   "hint": "Cần trạng từ chỉ mức độ bổ nghĩa cho động từ tiếp diễn was raining.",
+   "translation": "Dịch: Trời đang mưa rất to; vì vậy, chúng tôi quyết định ở nhà thay vì ra ngoài."
+  }
+ ]
+}

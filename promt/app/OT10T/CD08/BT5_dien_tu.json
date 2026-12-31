@@ -1,0 +1,296 @@
+{
+ "title": "BT 5. Cho dạng đúng của từ trong ngoặc (thiên nhiên, ngôn ngữ, công nghệ, nghề nghiệp)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt5_1",
+   "sentence": "Do you know the exact [gap] of the entrance to the Botanical Garden? (LOCATE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "location"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 8, bài V Cụm 'the exact + N + of' đòi hỏi danh từ; từ LOCATE chuyển thành danh từ 'location' (vị trí, địa điểm)."
+    }
+   ],
+   "hint": "Sau tính từ 'exact' và trước 'of the entrance' cần một danh từ chỉ vị trí.",
+   "translation": "Dịch: Bạn có biết vị trí chính xác của lối vào Vườn Bách thảo không?"
+  },
+  {
+   "id": "bt5_2",
+   "sentence": "The Amazon Rainforest is famous for its natural [gap]. (DIVERSE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "diversity",
+      "diversities"
+     ],
+     "explanation": "Sau 'natural' cần danh từ; 'diversity' (sự đa dạng) là đáp án phổ biến và tự nhiên nhất cho hệ sinh thái rừng mưa."
+    }
+   ],
+   "hint": "Sau tính từ sở hữu 'its' và tính từ 'natural' cần một danh từ.",
+   "translation": "Dịch: Rừng mưa Amazon nổi tiếng với sự đa dạng tự nhiên của nó."
+  },
+  {
+   "id": "bt5_3",
+   "sentence": "The heavy rain made the cave [gap]. The water level was so high that it would be dangerous to enter the cave. (ACCESS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "inaccessible"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi accessible; nước dâng cao, vào hang nguy hiểm → inaccessible (không thể vào). Sau 'made the cave' cần tính từ; ngữ cảnh mực nước dâng cao nguy hiểm đòi hỏi tiền tố phủ định 'inaccessible' (không thể tiếp cận)."
+    }
+   ],
+   "hint": "Cấu trúc 'make + tân ngữ + tính từ' kết hợp với ý nguy hiểm không thể vào hang cần tính từ mang nghĩa phủ định.",
+   "translation": "Dịch: Trận mưa lớn khiến hang động không thể tiếp cận được. Mực nước dâng cao đến mức sẽ rất nguy hiểm nếu đi vào hang."
+  },
+  {
+   "id": "bt5_4",
+   "sentence": "The [gap] encountered a snowstorm on their way to Mount Everest. (EXPLORE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "explorers"
+     ],
+     "explanation": "Chủ ngữ chỉ người gặp bão tuyết và ứng với 'their way' nên dùng danh từ số nhiều 'explorers' (các nhà thám hiểm)."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' và đại từ sở hữu 'their' ở vế sau cần danh từ chỉ người ở dạng số nhiều.",
+   "translation": "Dịch: Các nhà thám hiểm đã gặp bão tuyết trên đường chinh phục đỉnh Everest."
+  },
+  {
+   "id": "bt5_5",
+   "sentence": "Many kinds of birds fly south [gap] in the winter. (ANNUAL)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "annually"
+     ],
+     "explanation": "Động từ 'fly' cần trạng từ chỉ tần suất đi kèm; 'annually' (hằng năm) phù hợp với ngữ cảnh 'in the winter'."
+    }
+   ],
+   "hint": "Cần trạng từ bổ nghĩa cho động từ 'fly' để diễn tả tần suất theo năm.",
+   "translation": "Dịch: Nhiều loài chim bay về phương nam hằng năm vào mùa đông."
+  },
+  {
+   "id": "bt5_6",
+   "sentence": "I had nothing but [gap] when I saw the giant mountain. (ADMIRE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "admiration"
+     ],
+     "explanation": "Thành ngữ 'nothing but' ở đây cần danh từ chỉ cảm xúc; ADMIRE chuyển thành 'admiration' (sự ngưỡng mộ)."
+    }
+   ],
+   "hint": "Sau 'nothing but' cần một danh từ không đếm được chỉ cảm xúc.",
+   "translation": "Dịch: Tôi không có gì ngoài sự ngưỡng mộ khi nhìn thấy ngọn núi khổng lồ."
+  },
+  {
+   "id": "bt5_7",
+   "sentence": "She is [gap] in three languages, which allows her to easily communicate with people from different countries. (FLUENCY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "fluent"
+     ],
+     "explanation": "Sau 'is' cần tính từ; 'fluent' (thông thạo, trôi chảy) kết hợp đúng với giới từ 'in' trong 'fluent in three languages'."
+    }
+   ],
+   "hint": "Sau động từ to be 'is' cần tính từ miêu tả năng lực ngôn ngữ.",
+   "translation": "Dịch: Cô ấy thông thạo ba ngôn ngữ, điều này giúp cô ấy dễ dàng giao tiếp với mọi người từ nhiều quốc gia khác nhau."
+  },
+  {
+   "id": "bt5_8",
+   "sentence": "The city has a diverse population, with [gap] from various countries contributing to its cultural richness. (IMMIGRATE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "immigration",
+      "immigrants"
+     ],
+     "explanation": "Sau giới từ 'with' cần danh từ: 'immigration' (sự nhập cư) chỉ hiện tượng, còn 'immigrants' (người nhập cư) chỉ nhóm người góp phần làm giàu văn hóa."
+    }
+   ],
+   "hint": "Sau giới từ 'with' cần danh từ; xét xem nói về hiện tượng di cư hay con người.",
+   "translation": "Dịch: Thành phố có dân số đa dạng, với người nhập cư từ nhiều quốc gia góp phần làm phong phú thêm bản sắc văn hóa."
+  },
+  {
+   "id": "bt5_9",
+   "sentence": "The conference featured renowned [gap] who shared their expertise on a wide range of topics. (SPEAK)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "speakers"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi speaker; \"renowned ___ who shared their expertise\" cần danh từ số nhiều speakers. Động từ 'featured' cùng đại từ 'who' đòi hỏi danh từ chỉ người số nhiều; 'speakers' (các diễn giả) phù hợp với ngữ cảnh hội nghị."
+    }
+   ],
+   "hint": "Sau tính từ 'renowned' và mệnh đề quan hệ 'who shared...' cần danh từ chỉ người số nhiều.",
+   "translation": "Dịch: Hội nghị có sự góp mặt của các diễn giả nổi tiếng, những người đã chia sẻ chuyên môn về nhiều chủ đề khác nhau."
+  },
+  {
+   "id": "bt5_10",
+   "sentence": "English is the [gap] language of many countries, including the United Kingdom and the United States. (OFFICE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "official"
+     ],
+     "explanation": "Vị trí trước danh từ 'language' cần tính từ; 'official' (chính thức) tạo thành cụm 'official language' (ngôn ngữ chính thức)."
+    }
+   ],
+   "hint": "Trước danh từ 'language' cần tính từ chỉ tính pháp lý/nhà nước.",
+   "translation": "Dịch: Tiếng Anh là ngôn ngữ chính thức của nhiều quốc gia, bao gồm Vương quốc Anh và Hoa Kỳ."
+  },
+  {
+   "id": "bt5_11",
+   "sentence": "I love my [gap] Bluetooth speaker because I can take it anywhere with me. (PORT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "portable"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi ported (không có nghĩa); loa mang đi đâu cũng được → portable. Cần tính từ bổ nghĩa cho 'Bluetooth speaker'; 'portable' (xách tay, gọn nhẹ dễ mang theo) khớp với mệnh đề 'take it anywhere'."
+    }
+   ],
+   "hint": "Giữa tính từ sở hữu 'my' và tên thiết bị cần tính từ chỉ khả năng mang theo.",
+   "translation": "Dịch: Tôi rất thích chiếc loa Bluetooth di động của mình vì tôi có thể mang nó theo bất cứ đâu."
+  },
+  {
+   "id": "bt5_12",
+   "sentence": "With a 3D [gap], you can create intricate and customised objects layer by layer using digital designs. (PRINT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "printer"
+     ],
+     "explanation": "Sau mạo từ 'a' và '3D' cần danh từ đếm được chỉ máy móc; 'printer' (máy in) phù hợp với ngữ cảnh tạo vật thể từng lớp."
+    }
+   ],
+   "hint": "Sau '3D' và dấu phẩy ở mệnh đề 'With a 3D ___' cần danh từ chỉ thiết bị.",
+   "translation": "Dịch: Với máy in 3D, bạn có thể tạo ra các vật thể phức tạp và tùy chỉnh từng lớp bằng các bản thiết kế số."
+  },
+  {
+   "id": "bt5_13",
+   "sentence": "The new [gap] headphones allow me to enjoy music without being tethered to my device. (WIRE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wireless"
+     ],
+     "explanation": "Vị trí định ngữ trước 'headphones' cần tính từ; 'wireless' (không dây) khớp với ý 'without being tethered to my device'."
+    }
+   ],
+   "hint": "Trước danh từ 'headphones' cần tính từ ghép chỉ đặc điểm không dùng dây.",
+   "translation": "Dịch: Chiếc tai nghe không dây mới giúp tôi thưởng thức âm nhạc mà không bị vướng dây vào thiết bị."
+  },
+  {
+   "id": "bt5_14",
+   "sentence": "[gap] vacuum cleaners are efficient and convenient devices that autonomously clean floors without human intervention. (ROBOT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Robotic"
+     ],
+     "explanation": "Bổ nghĩa cho 'vacuum cleaners' cần tính từ; 'Robotic' (thuộc về robot, tự động) phù hợp với mô tả 'autonomously clean'."
+    }
+   ],
+   "hint": "Đầu câu đứng trước 'vacuum cleaners' cần tính từ chỉ đặc điểm tự động hóa.",
+   "translation": "Dịch: Máy hút bụi robot là những thiết bị hiệu quả và tiện lợi, tự động làm sạch sàn nhà mà không cần con người can thiệp."
+  },
+  {
+   "id": "bt5_15",
+   "sentence": "A surgeon is a [gap] job as it requires accuracy and high skills. (DEMAND)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "demanding"
+     ],
+     "explanation": "Cần tính từ miêu tả tính chất công việc; 'demanding' (đòi hỏi cao, vất vả) phù hợp với vế giải thích 'requires accuracy and high skills'."
+    }
+   ],
+   "hint": "Sau 'a' và trước danh từ 'job' cần tính từ mang nghĩa đòi hỏi cao.",
+   "translation": "Dịch: Bác sĩ phẫu thuật là một công việc đòi hỏi cao vì nó yêu cầu sự chính xác và kỹ năng cao."
+  },
+  {
+   "id": "bt5_16",
+   "sentence": "Going to university will help students get [gap] training in specific fields. (FORM)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "formal"
+     ],
+     "explanation": "Bổ nghĩa cho danh từ 'training' cần tính từ; 'formal' (chính quy, bài bản) phù hợp với môi trường đại học."
+    }
+   ],
+   "hint": "Trước danh từ 'training' cần tính từ chỉ tính chính quy, bài bản.",
+   "translation": "Dịch: Học đại học sẽ giúp sinh viên được đào tạo bài bản trong các lĩnh vực cụ thể."
+  },
+  {
+   "id": "bt5_17",
+   "sentence": "He doesn't want to become a bank clerk because it's boring and [gap]. (REPEAT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "repetitive"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi repeating; tính từ \"lặp đi lặp lại, nhàm chán\" là repetitive. Liên từ 'and' nối hai tính từ vị ngữ sau 'it's'; 'repetitive' (lặp đi lặp lại) diễn tả sắc thái nhàm chán của công việc."
+    }
+   ],
+   "hint": "Sau 'and' nối song song với tính từ 'boring' cần một tính từ khác.",
+   "translation": "Dịch: Anh ấy không muốn trở thành nhân viên ngân hàng vì công việc đó nhàm chán và lặp đi lặp lại."
+  },
+  {
+   "id": "bt5_18",
+   "sentence": "He is a famous fashion designer who has great [gap]. (CREATE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "creativity"
+     ],
+     "explanation": "Sau 'great' cần danh từ không đếm được; CREATE chuyển thành 'creativity' (sự sáng tạo, óc sáng tạo)."
+    }
+   ],
+   "hint": "Sau tính từ 'great' cần danh từ chỉ phẩm chất/năng lực.",
+   "translation": "Dịch: Anh ấy là một nhà thiết kế thời trang nổi tiếng có óc sáng tạo tuyệt vời."
+  },
+  {
+   "id": "bt5_19",
+   "sentence": "English, with its numerous [gap] like British, American, and Australian, is widely spoken as an international language. (VARIOUS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "varieties"
+     ],
+     "explanation": "Sau 'numerous' cần danh từ số nhiều; 'varieties' (các biến thể, dạng) phù hợp với các giọng/biến thể tiếng Anh được liệt kê."
+    }
+   ],
+   "hint": "Sau tính từ 'numerous' và trước 'like British, American...' cần danh từ số nhiều.",
+   "translation": "Dịch: Tiếng Anh, với nhiều biến thể như Anh-Anh, Anh-Mỹ và Anh-Úc, được sử dụng rộng rãi như một ngôn ngữ quốc tế."
+  }
+ ]
+}

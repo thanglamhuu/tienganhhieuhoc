@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Xác định vế sau có phải là lý do giải thích cho cảm xúc ở vế trước hay không.",
+  "explain": [
+   "Vế sau nêu nguyên nhân khiến Olivia vui nên dùng liên từ chỉ lý do."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Olivia rất vui vì cô ấy đã vượt qua kỳ thi."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Xem vế sau có phải là kết quả trực tiếp của hành động ở vế trước hay không.",
+  "explain": [
+   "Không học bài dẫn đến kết quả là trượt môn lịch sử nên dùng liên từ chỉ kết quả."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh ấy đã không học bài nên anh ấy đã trượt kỳ thi lịch sử."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chú ý hai hành động xảy ra nối tiếp nhau theo trình tự thời gian.",
+  "explain": [
+   "Hai mệnh đề liệt kê hai hành động nối tiếp nhau trong ngày nên dùng liên từ nối."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Mẹ tôi thường về nhà lúc 5 giờ và sau đó nấu bữa tối."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Tìm xem vế sau đưa ra nguyên nhân cho việc đi học muộn ở vế trước.",
+  "explain": [
+   "Xe buýt đến muộn là lý do giải thích việc đi học trễ nên dùng liên từ chỉ nguyên nhân."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sáng nay tôi đi học muộn vì xe buýt đến muộn."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Đối chiếu ý định đến thăm với thực tế người đó không có nhà.",
+  "explain": [
+   "Đến nhà Jane nhưng cô ấy lại đi vắng thể hiện sự tương phản nên dùng liên từ đối lập."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đã đến nhà Jane nhưng cô ấy lại đi vắng."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Dựa vào cụm \"whichever you prefer\" để nhận biết mối quan hệ giữa hai lựa chọn.",
+  "explain": [
+   "Hai mệnh đề đưa ra hai khả năng để chọn lựa nên dùng liên từ chỉ sự lựa chọn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng ta có thể đi bơi hoặc đi cưỡi ngựa, tùy bạn thích cái nào."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Xét xem mục tiêu trở thành bác sĩ giải thích lý do cho việc học chăm chỉ.",
+  "explain": [
+   "Vế sau nêu lý do khiến cô ấy học rất chăm chỉ nên dùng liên từ chỉ nguyên nhân."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy đang học rất chăm chỉ vì cô ấy muốn trở thành bác sĩ."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "So sánh nỗ lực ôn tập với kết quả điểm số trái ngược ở vế sau.",
+  "explain": [
+   "Học chăm nhưng không đạt điểm cao là hai ý trái ngược nhau nên dùng liên từ tương phản."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Carol đã học chăm cho bài kiểm tra toán nhưng cô ấy không thể đạt điểm cao."
+ },
+ {
+  "n": 9,
+  "check": "Đáp án 'and' không phù hợp về nghĩa; câu này chỉ chấp nhận 'so' (hoặc thêm dấu phẩy trước 'so').",
+  "hint": "Chú ý vế thứ hai diễn tả hệ quả xảy ra do nền nhà ướt và trơn.",
+  "explain": [
+   "Nền nhà ướt và trơn là nguyên nhân dẫn đến kết quả Mason suýt ngã, nên liên từ chỉ kết quả 'so' phù hợp; 'and' chỉ nối ý bổ sung nên không chuẩn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sàn nhà ướt và trơn trượt nên Mason suýt ngã."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Nhìn vào hai cụm động từ song song chỉ thói quen giữ dáng của Mike.",
+  "explain": [
+   "Liên từ nối hai hành động cùng bổ sung cho việc giữ dáng của Mike."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Mike ăn thực phẩm lành mạnh và tập thể dục đều đặn để giữ dáng."
+ }
+]

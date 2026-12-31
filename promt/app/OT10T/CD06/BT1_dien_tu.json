@@ -1,0 +1,460 @@
+{
+ "title": "BT 1. Điền and, but, so, or, because",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền and, but, so, or hoặc because vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "I wanted to go for a walk, [gap] it started raining.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài I Liên từ 'but' nối hai mệnh đề mang ý trái ngược nhau: muốn đi dạo nhưng trời lại mưa."
+    }
+   ],
+   "hint": "Xét mối quan hệ tương phản giữa mong muốn đi dạo và trời mưa.",
+   "translation": "Dịch: Tôi muốn đi dạo, nhưng trời bắt đầu mưa."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "She likes coffee, [gap] she doesn’t like tea.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để diễn tả sự tương phản giữa hai vế: thích cà phê nhưng không thích trà."
+    }
+   ],
+   "hint": "Tìm liên từ biểu thị sự đối lập giữa thích cà phê và không thích trà.",
+   "translation": "Dịch: Cô ấy thích cà phê, nhưng cô ấy không thích trà."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "He didn’t study hard, [gap] he failed the exam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Dùng 'so' để chỉ kết quả: không học chăm nên anh ấy đã trượt kỳ thi."
+    }
+   ],
+   "hint": "Vế sau nêu kết quả của việc không học chăm ở vế trước.",
+   "translation": "Dịch: Anh ấy không học chăm, nên anh ấy đã trượt kỳ thi."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "Do you want tea [gap] coffee with your breakfast?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' trong câu hỏi để đưa ra sự lựa chọn giữa trà và cà phê."
+    }
+   ],
+   "hint": "Câu hỏi lựa chọn giữa hai thức uống.",
+   "translation": "Dịch: Bạn muốn uống trà hay cà phê với bữa sáng?"
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "I went to bed early [gap] I was very tired.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để giới thiệu nguyên nhân: đi ngủ sớm vì rất mệt."
+    }
+   ],
+   "hint": "Vế sau giải thích lý do đi ngủ sớm.",
+   "translation": "Dịch: Tôi đi ngủ sớm vì tôi rất mệt."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "We can take a taxi, [gap] we can walk to the station.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nối hai khả năng lựa chọn: đi taxi hoặc đi bộ ra ga."
+    }
+   ],
+   "hint": "Hai mệnh đề nêu hai phương án di chuyển có thể chọn.",
+   "translation": "Dịch: Chúng ta có thể đi taxi, hoặc chúng ta có thể đi bộ ra ga."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "She loves chocolate, [gap] she doesn’t eat it often.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' vì yêu sô-cô-la nhưng lại ít ăn."
+    }
+   ],
+   "hint": "So sánh sở thích với tần suất ăn để thấy sự trái ngược.",
+   "translation": "Dịch: Cô ấy thích sô-cô-la, nhưng cô ấy không ăn nó thường xuyên."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "He stayed home [gap] he was feeling sick.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để chỉ lý do: anh ấy ở nhà vì cảm thấy không khỏe."
+    }
+   ],
+   "hint": "Vế sau cho biết nguyên nhân ở nhà.",
+   "translation": "Dịch: Anh ấy ở nhà vì anh ấy cảm thấy không khỏe."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "I forgot my keys, [gap] I couldn’t get into the house.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Dùng 'so' để chỉ kết quả trực tiếp của việc quên chìa khóa."
+    }
+   ],
+   "hint": "Quên chìa khóa dẫn đến hệ quả không vào được nhà.",
+   "translation": "Dịch: Tôi quên chìa khóa, nên tôi không thể vào nhà."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "Would you like to go to the movies [gap] stay home tonight?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nêu hai lựa chọn: đi xem phim hay ở nhà."
+    }
+   ],
+   "hint": "Lời mời lựa chọn giữa hai hoạt động buổi tối.",
+   "translation": "Dịch: Tối nay bạn muốn đi xem phim hay ở nhà?"
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "I can’t come to the party [gap] I have to work.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để nêu nguyên nhân: không thể tới dự tiệc vì phải làm việc."
+    }
+   ],
+   "hint": "Vế sau giải thích lý do không thể đến dự tiệc.",
+   "translation": "Dịch: Tôi không thể đến dự tiệc vì tôi phải làm việc."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "They wanted to play football, [gap] they didn’t have a ball.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để thể hiện sự đối lập giữa mong muốn và điều kiện thực tế."
+    }
+   ],
+   "hint": "Mong muốn đá bóng trái ngược với thực tế không có bóng.",
+   "translation": "Dịch: Họ muốn đá bóng, nhưng họ không có bóng."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "I bought a new jacket [gap] it was on sale.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để chỉ nguyên nhân: mua áo mới vì đang giảm giá."
+    }
+   ],
+   "hint": "Vế sau nêu lý do mua áo khoác mới.",
+   "translation": "Dịch: Tôi đã mua một chiếc áo khoác mới vì nó đang giảm giá."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "You can have a sandwich [gap] a salad for lunch.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "and",
+      "or"
+     ],
+     "explanation": "Đáp án 'and/or' hợp lý vì trong ngữ cảnh bữa trưa bạn có thể chọn một món hoặc lấy cả hai."
+    }
+   ],
+   "hint": "Câu gợi ý ăn trưa có thể chọn một hoặc cả hai món.",
+   "translation": "Dịch: Bạn có thể ăn bánh mì kẹp hoặc/và sa-lát cho bữa trưa."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "He missed the bus, [gap] he was late to work.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Vế sau (anh ấy đi làm muộn) là kết quả trực tiếp của vế trước (anh ấy lỡ xe buýt), nên dùng liên từ chỉ kết quả 'so'."
+    }
+   ],
+   "hint": "Xác định vế sau là nguyên nhân hay kết quả của việc lỡ xe buýt.",
+   "translation": "Dịch: Anh ấy đã lỡ xe buýt, vì vậy anh ấy đi làm muộn."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "We could go to the beach [gap] we could go to the mountains.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nối hai phương án lựa chọn: đi biển hoặc đi núi."
+    }
+   ],
+   "hint": "Hai địa điểm du lịch được đưa ra để cân nhắc chọn một.",
+   "translation": "Dịch: Chúng ta có thể đi biển hoặc chúng ta có thể đi núi."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "She wanted to go shopping, [gap] all the stores were closed.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để diễn tả sự cản trở trái ngược với mong muốn ban đầu."
+    }
+   ],
+   "hint": "Ý định đi mua sắm đối lập với việc các cửa hàng đóng cửa.",
+   "translation": "Dịch: Cô ấy muốn đi mua sắm, nhưng tất cả các cửa hàng đều đã đóng cửa."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "He likes to cook, [gap] he doesn’t like to clean.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để nối hai mệnh đề mang ý tương phản."
+    }
+   ],
+   "hint": "Thích nấu ăn nhưng không thích dọn dẹp là hai thái độ trái ngược.",
+   "translation": "Dịch: Anh ấy thích nấu ăn, nhưng anh ấy không thích dọn dẹp."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "I need to save money [gap] I want to buy a new phone.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để chỉ nguyên nhân của việc cần tiết kiệm tiền."
+    }
+   ],
+   "hint": "Vế sau nêu mục đích/lý do cần tiết kiệm tiền.",
+   "translation": "Dịch: Tôi cần tiết kiệm tiền vì tôi muốn mua một chiếc điện thoại mới."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "They didn’t bring an umbrella, [gap] they got wet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Dùng 'so' để chỉ kết quả của việc không mang ô."
+    }
+   ],
+   "hint": "Không mang ô dẫn đến kết quả bị ướt.",
+   "translation": "Dịch: Họ không mang ô, nên họ bị ướt."
+  },
+  {
+   "id": "bt1_21",
+   "sentence": "I went to the gym [gap] I wanted to get fit.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để giới thiệu nguyên nhân: đi tập vì muốn giữ dáng."
+    }
+   ],
+   "hint": "Vế sau giải thích lý do đi tập gym.",
+   "translation": "Dịch: Tôi đã đến phòng gym vì tôi muốn giữ dáng."
+  },
+  {
+   "id": "bt1_22",
+   "sentence": "She wants to go to the concert, [gap] she can’t afford a ticket.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để nối mong muốn với rào cản tài chính trái ngược."
+    }
+   ],
+   "hint": "Muốn đi xem hòa nhạc nhưng không đủ tiền mua vé.",
+   "translation": "Dịch: Cô ấy muốn đi xem hòa nhạc, nhưng cô ấy không đủ tiền mua vé."
+  },
+  {
+   "id": "bt1_23",
+   "sentence": "Do you want to watch a movie [gap] play video games?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nối hai hành động có thể chọn: xem phim hoặc chơi điện tử."
+    }
+   ],
+   "hint": "Câu hỏi đưa ra hai lựa chọn giải trí.",
+   "translation": "Dịch: Bạn muốn xem phim hay chơi trò chơi điện tử?"
+  },
+  {
+   "id": "bt1_24",
+   "sentence": "He is studying hard [gap] he wants to pass the exam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Dùng 'because' để chỉ nguyên nhân: học chăm vì muốn đỗ kỳ thi."
+    }
+   ],
+   "hint": "Vế sau nêu lý do học chăm chỉ.",
+   "translation": "Dịch: Anh ấy đang học chăm chỉ vì anh ấy muốn đỗ kỳ thi."
+  },
+  {
+   "id": "bt1_25",
+   "sentence": "We can stay here [gap] we can go somewhere else.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nối hai lựa chọn: ở lại đây hoặc đi chỗ khác."
+    }
+   ],
+   "hint": "Hai mệnh đề biểu thị sự lựa chọn địa điểm.",
+   "translation": "Dịch: Chúng ta có thể ở lại đây hoặc chúng ta có thể đi nơi khác."
+  },
+  {
+   "id": "bt1_26",
+   "sentence": "She called me, [gap] I didn’t answer the phone.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để diễn tả sự tương phản giữa cuộc gọi và việc không trả lời."
+    }
+   ],
+   "hint": "Cô ấy gọi nhưng người nói không nghe máy.",
+   "translation": "Dịch: Cô ấy đã gọi cho tôi, nhưng tôi không nghe máy."
+  },
+  {
+   "id": "bt1_27",
+   "sentence": "They’re going on vacation, [gap] they need to finish their work first.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Dùng 'but' để nối hai vế mang ý đối lập nhẹ giữa đi nghỉ và phải xong việc."
+    }
+   ],
+   "hint": "Sắp đi nghỉ nhưng vẫn còn điều kiện/việc cần làm trước.",
+   "translation": "Dịch: Họ sắp đi nghỉ, nhưng họ cần hoàn thành công việc trước."
+  },
+  {
+   "id": "bt1_28",
+   "sentence": "I had a headache, [gap] I took some medicine.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Dùng 'so' để chỉ kết quả/hành động tiếp theo do đau đầu."
+    }
+   ],
+   "hint": "Bị đau đầu dẫn đến hành động uống thuốc.",
+   "translation": "Dịch: Tôi bị đau đầu, nên tôi đã uống thuốc."
+  },
+  {
+   "id": "bt1_29",
+   "sentence": "Would you like to eat out tonight [gap] cook at home?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Dùng 'or' để nêu hai phương án ăn tối."
+    }
+   ],
+   "hint": "Câu hỏi lựa chọn giữa ăn ngoài và tự nấu ở nhà.",
+   "translation": "Dịch: Tối nay bạn muốn ăn ngoài hay tự nấu ở nhà?"
+  },
+  {
+   "id": "bt1_30",
+   "sentence": "She didn’t feel well, [gap] she stayed in bed all day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Dùng 'so' để chỉ kết quả của việc không khỏe."
+    }
+   ],
+   "hint": "Cảm thấy không khỏe dẫn đến kết quả nằm liệt giường cả ngày.",
+   "translation": "Dịch: Cô ấy cảm thấy không khỏe, nên cô ấy đã nằm trên giường cả ngày."
+  }
+ ]
+}

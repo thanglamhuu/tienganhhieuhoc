@@ -1,0 +1,47 @@
+{
+ "lesson": "[Đà Nẵng] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đà Nẵng",
+ "description": "Đề môn Tiếng Anh kỳ thi tuyển sinh vào lớp 10 năm học 2026–2027 của Sở GD&ĐT Đà Nẵng (60 phút; trắc nghiệm, biến đổi từ, chia động từ, đọc hiểu, viết lại câu).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–12. Phần I: Ngữ pháp, từ vựng, giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 13–16. Phần II: Biến đổi từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 17–20. Phần III: Chia động từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Phần IV: Đọc điền từ: Samar cycles through Japan"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Phần V: Biển báo và thông báo"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–32. Phần VI: Đọc hiểu: The Wright brothers"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–34. Phần VII: Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–36. Phần VIII: Kết hợp câu"
+  }
+ ]
+}

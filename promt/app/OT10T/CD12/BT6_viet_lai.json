@@ -1,0 +1,327 @@
+{
+ "title": "BT 6. Câu ước ở hiện tại: viết lại câu với \"wish\"",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu với wish, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt6_1",
+   "number": 1,
+   "firstSentence": "The weather isn’t nice today.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish the weather was nice today.",
+   "acceptedAnswers": [
+    "I wish the weather was nice today.",
+    "the weather was nice today.",
+    "I wish the weather were nice today.",
+    "the weather were nice today."
+   ],
+   "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài III.1\nCâu gốc ở hiện tại đơn phủ định nên khi viết lại với 'wish' ta đổi sang quá khứ đơn khẳng định. Trong văn viết chuẩn thi vào 10, 'were' được ưu tiên cho mọi ngôi.",
+   "hint": "Dùng câu ước ở hiện tại với động từ to be chia ở quá khứ giả định (were/was).",
+   "translation": "Dịch: Tôi ước hôm nay thời tiết đẹp."
+  },
+  {
+   "id": "bt6_2",
+   "number": 2,
+   "firstSentence": "I have to do a lot of homework today.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I didn't have to do a lot of homework today.",
+   "acceptedAnswers": [
+    "I wish I didn't have to do a lot of homework today.",
+    "I didn't have to do a lot of homework today.",
+    "I wish I did not have to do a lot of homework today.",
+    "I did not have to do a lot of homework today."
+   ],
+   "explanation": "Câu gốc dùng 'have to' ở hiện tại khẳng định nên đổi thành 'didn't have to' sau 'wish'. Nghĩa gốc giữ nguyên mà không cần đổi chủ ngữ.",
+   "hint": "Dùng cấu trúc 'wish + S + V-ed/quá khứ đơn' để diễn tả điều trái với hiện tại.",
+   "translation": "Dịch: Tôi ước hôm nay mình không phải làm nhiều bài tập về nhà."
+  },
+  {
+   "id": "bt6_3",
+   "number": 3,
+   "firstSentence": "My father isn’t here to help me now.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish my father was here to help me now.",
+   "acceptedAnswers": [
+    "I wish my father was here to help me now.",
+    "my father was here to help me now.",
+    "I wish my father were here to help me now.",
+    "my father were here to help me now."
+   ],
+   "explanation": "Trạng thái hiện tại 'isn't here' được lùi thì thành quá khứ giả định để thể hiện mong ước trái ngược. Khi đi thi viết, 'were' là lựa chọn an toàn nhất.",
+   "hint": "Dùng câu ước ở hiện tại với 'were' hoặc 'was' cho chủ ngữ số ít.",
+   "translation": "Dịch: Tôi ước bố tôi ở đây để giúp tôi bây giờ."
+  },
+  {
+   "id": "bt6_4",
+   "number": 4,
+   "firstSentence": "We live in a small house.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I lived in a big house.",
+   "acceptedAnswers": [
+    "I wish I lived in a big house.",
+    "I lived in a big house.",
+    "I wish I didn't live in a small house.",
+    "I didn't live in a small house.",
+    "I wish I did not live in a small house.",
+    "I did not live in a small house.",
+    "I wish we lived in a big house.",
+    "we lived in a big house.",
+    "I wish we didn't live in a small house.",
+    "we didn't live in a small house.",
+    "I wish we did not live in a small house.",
+    "we did not live in a small house."
+   ],
+   "explanation": "Câu gốc nói về 'we' nên viết lại tự nhiên nhất vẫn là 'I wish we...'. Có thể đổi sang phủ định của 'live in a small house' hoặc khẳng định 'live in a big house'.",
+   "hint": "Dùng 'wish + S + V-ed/quá khứ đơn' và giữ đúng chủ ngữ 'we' của câu gốc.",
+   "translation": "Dịch: Tôi ước chúng tôi không sống trong một ngôi nhà nhỏ."
+  },
+  {
+   "id": "bt6_5",
+   "number": 5,
+   "firstSentence": "It’s a pity that I don’t have a longer vacation.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had a longer vacation.",
+   "acceptedAnswers": [
+    "I wish I had a longer vacation.",
+    "I had a longer vacation."
+   ],
+   "explanation": "Cụm 'It's a pity that...' tương đương với câu ước. Động từ 'don't have' ở hiện tại được chuyển thành 'had' sau 'I wish'.",
+   "hint": "Dùng 'wish + S + V2/V-ed' để đổi từ phủ định hiện tại sang khẳng định giả định.",
+   "translation": "Dịch: Tôi ước mình có một kỳ nghỉ dài hơn."
+  },
+  {
+   "id": "bt6_6",
+   "number": 6,
+   "firstSentence": "Linda can’t go to the cinema with her friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "Linda wishes ______",
+   "answer": "Linda wishes she could go to the cinema with her friends.",
+   "acceptedAnswers": [
+    "Linda wishes she could go to the cinema with her friends.",
+    "she could go to the cinema with her friends."
+   ],
+   "explanation": "Câu gốc dùng 'can't' nên khi chuyển sang câu ước ở hiện tại ta dùng 'could'. Chủ ngữ ngôi thứ ba số ít 'Linda' đi với 'wishes'.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' cho khả năng trái với hiện tại.",
+   "translation": "Dịch: Linda ước cô ấy có thể đi xem phim cùng bạn bè."
+  },
+  {
+   "id": "bt6_7",
+   "number": 7,
+   "firstSentence": "I’m sorry that there aren’t any apples in the fridge.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish there were some apples in the fridge.",
+   "acceptedAnswers": [
+    "I wish there were some apples in the fridge.",
+    "there were some apples in the fridge."
+   ],
+   "explanation": "Câu gốc phủ định với 'any apples' nên khi chuyển sang điều ước khẳng định ta đổi thành 'some apples'. Động từ 'aren't' lùi thành 'were' (hoặc 'was').",
+   "hint": "Dùng 'wish + there + were/was + some + danh từ đếm được số nhiều'.",
+   "translation": "Dịch: Tôi ước có vài quả táo trong tủ lạnh."
+  },
+  {
+   "id": "bt6_8",
+   "number": 8,
+   "firstSentence": "He’s sorry that he can’t swim as fast as his father.",
+   "keyword": "",
+   "secondSentenceTemplate": "He wishes ______",
+   "answer": "He wishes he could swim as fast as his father.",
+   "acceptedAnswers": [
+    "He wishes he could swim as fast as his father.",
+    "he could swim as fast as his father."
+   ],
+   "explanation": "Cụm 'He's sorry that...' báo hiệu câu ước trái với thực tế hiện tại. Đổi 'can't swim' thành 'could swim' và giữ nguyên cấu trúc so sánh bằng.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' để diễn tả điều không thể ở hiện tại.",
+   "translation": "Dịch: Anh ấy ước anh ấy có thể bơi nhanh như bố mình."
+  },
+  {
+   "id": "bt6_9",
+   "number": 9,
+   "firstSentence": "We can’t go out tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish we could go out tonight.",
+   "acceptedAnswers": [
+    "I wish we could go out tonight.",
+    "we could go out tonight."
+   ],
+   "explanation": "Câu gốc có 'can't go out' ở hiện tại nên đổi thành 'could go out' sau 'wish'. Thời gian 'tonight' giữ nguyên.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' cho mong ước về khả năng/sự cho phép tối nay.",
+   "translation": "Dịch: Tôi ước tối nay chúng tôi có thể ra ngoài."
+  },
+  {
+   "id": "bt6_10",
+   "number": 10,
+   "firstSentence": "What a pity! He can’t come here with us now.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish he could come here with us now.",
+   "acceptedAnswers": [
+    "I wish he could come here with us now.",
+    "he could come here with us now."
+   ],
+   "explanation": "Thán từ 'What a pity!' diễn tả điều đáng tiếc tương đương với câu ước. Chuyển 'can't come' thành 'could come' sau 'I wish'.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' để thể hiện sự tiếc nuối ở hiện tại.",
+   "translation": "Dịch: Tôi ước anh ấy có thể đến đây với chúng tôi bây giờ."
+  },
+  {
+   "id": "bt6_11",
+   "number": 11,
+   "firstSentence": "Lan is sorry that she can’t go to the movie tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan wishes ______",
+   "answer": "Lan wishes she could go to the movie tonight.",
+   "acceptedAnswers": [
+    "Lan wishes she could go to the movie tonight.",
+    "she could go to the movie tonight."
+   ],
+   "explanation": "Câu gốc dùng 'can't go' nên viết lại với 'could go' sau 'wishes'. Chủ ngữ vế sau dùng đại từ 'she' thay cho 'Lan'.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' cho tình huống không thể xảy ra tối nay.",
+   "translation": "Dịch: Lan ước cô ấy có thể đi xem phim tối nay."
+  },
+  {
+   "id": "bt6_12",
+   "number": 12,
+   "firstSentence": "I’m sorry that I don’t know how to use an Ipad.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I knew how to use an Ipad.",
+   "acceptedAnswers": [
+    "I wish I knew how to use an Ipad.",
+    "I knew how to use an Ipad."
+   ],
+   "explanation": "Câu gốc phủ định ở hiện tại đơn nên đổi thành quá khứ đơn khẳng định 'knew'. Phần 'how to use an iPad' giữ nguyên.",
+   "hint": "Dùng 'wish + S + V2/V-ed' để lùi thì động từ 'don't know' ở hiện tại.",
+   "translation": "Dịch: Tôi ước tôi biết cách sử dụng iPad."
+  },
+  {
+   "id": "bt6_13",
+   "number": 13,
+   "firstSentence": "I am not tall enough to play basketball.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I was tall enough to play basketball.",
+   "acceptedAnswers": [
+    "I wish I was tall enough to play basketball.",
+    "I was tall enough to play basketball.",
+    "I wish I were tall enough to play basketball.",
+    "I were tall enough to play basketball."
+   ],
+   "explanation": "Câu gốc phủ định 'am not tall enough' đổi thành khẳng định giả định 'were/was tall enough'. Trong bài thi, 'were' là dạng chuẩn nhất.",
+   "hint": "Dùng câu ước ở hiện tại với 'were' hoặc 'was' cho tính từ chỉ chiều cao.",
+   "translation": "Dịch: Tôi ước mình đủ cao để chơi bóng rổ."
+  },
+  {
+   "id": "bt6_14",
+   "number": 14,
+   "firstSentence": "He doesn’t help his mother with housework.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish he helped his mother with housework.",
+   "acceptedAnswers": [
+    "I wish he helped his mother with housework.",
+    "he helped his mother with housework."
+   ],
+   "explanation": "Động từ 'doesn't help' ở hiện tại đơn được chuyển thành 'helped' sau 'I wish he'. Các thành phần còn lại giữ nguyên.",
+   "hint": "Dùng 'wish + S + V-ed/quá khứ đơn' để đổi hành động phủ định hiện tại.",
+   "translation": "Dịch: Tôi ước anh ấy giúp mẹ làm việc nhà."
+  },
+  {
+   "id": "bt6_15",
+   "number": 15,
+   "firstSentence": "I’m sorry that I don’t have enough money to help you.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had enough money to help you.",
+   "acceptedAnswers": [
+    "I wish I had enough money to help you.",
+    "I had enough money to help you."
+   ],
+   "explanation": "Cấu trúc 'I'm sorry that I don't have...' đổi thành 'I wish I had...'. Nghĩa mục đích 'to help you' giữ nguyên.",
+   "hint": "Dùng 'wish + S + V2/V-ed' để chuyển 'don't have' sang quá khứ giả định.",
+   "translation": "Dịch: Tôi ước tôi có đủ tiền để giúp bạn."
+  },
+  {
+   "id": "bt6_16",
+   "number": 16,
+   "firstSentence": "My brother is too short to play basketball.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish my brother was tall enough to play basketball.",
+   "acceptedAnswers": [
+    "I wish my brother was tall enough to play basketball.",
+    "my brother was tall enough to play basketball.",
+    "I wish my brother were tall enough to play basketball.",
+    "my brother were tall enough to play basketball."
+   ],
+   "explanation": "Câu gốc dùng 'too short' nên khi viết lại theo hướng tích cực ta đổi sang 'tall enough' với 'were/was'. Chú ý giữ đúng chủ ngữ 'my brother'.",
+   "hint": "Chuyển 'too + adj' sang 'adj + enough' ở dạng khẳng định giả định sau 'wish'.",
+   "translation": "Dịch: Tôi ước anh/em trai tôi đủ cao để chơi bóng rổ."
+  },
+  {
+   "id": "bt6_17",
+   "number": 17,
+   "firstSentence": "My grandmother doesn’t stay with me.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish my grandmother stayed with me.",
+   "acceptedAnswers": [
+    "I wish my grandmother stayed with me.",
+    "my grandmother stayed with me."
+   ],
+   "explanation": "Câu gốc phủ định ở hiện tại đơn nên lùi thành quá khứ đơn 'stayed'. Chủ ngữ 'my grandmother' giữ nguyên.",
+   "hint": "Dùng 'wish + S + V-ed/quá khứ đơn' để đổi 'doesn't stay' thành khẳng định giả định.",
+   "translation": "Dịch: Tôi ước bà tôi ở cùng với tôi."
+  },
+  {
+   "id": "bt6_18",
+   "number": 18,
+   "firstSentence": "He is sorry that he can’t swim very well.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish he could swim very well.",
+   "acceptedAnswers": [
+    "I wish he could swim very well.",
+    "he could swim very well."
+   ],
+   "explanation": "Đổi 'can't swim' thành 'could swim' sau 'I wish he'. Trạng từ 'very well' giữ nguyên vị trí.",
+   "hint": "Dùng 'wish + S + could + V(nguyên mẫu)' cho khả năng hiện tại.",
+   "translation": "Dịch: Anh ấy ước anh ấy có thể bơi rất giỏi."
+  },
+  {
+   "id": "bt6_19",
+   "number": 19,
+   "firstSentence": "It’s a pity that my brother doesn’t have a good job at the moment.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother wishes ______",
+   "answer": "My brother wishes he had a good job at the moment.",
+   "acceptedAnswers": [
+    "My brother wishes he had a good job at the moment.",
+    "he had a good job at the moment."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi \"he had a job at the moment\"; câu gốc là \"doesn’t have a good job\" nên đáp án đúng: he had a good job at the moment.\nCụm 'It's a pity that...' tương đương với câu ước. Đổi 'doesn't have' thành 'had' và giữ nguyên 'at the moment'.",
+   "hint": "Dùng 'wish + S + V2/V-ed' cho tình huống đang diễn ra 'at the moment'.",
+   "translation": "Dịch: Anh/em trai tôi ước anh/em ấy có một công việc tốt vào lúc này."
+  },
+  {
+   "id": "bt6_20",
+   "number": 20,
+   "firstSentence": "I don’t know how to speak French.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I knew how to speak French.",
+   "acceptedAnswers": [
+    "I wish I knew how to speak French.",
+    "I knew how to speak French."
+   ],
+   "explanation": "Câu gốc phủ định hiện tại đơn đổi thành quá khứ đơn khẳng định 'knew'. Cụm 'how to speak French' giữ nguyên.",
+   "hint": "Dùng 'wish + S + V2/V-ed' để chuyển 'don't know' sang quá khứ đơn.",
+   "translation": "Dịch: Tôi ước tôi biết cách nói tiếng Pháp."
+  }
+ ]
+}

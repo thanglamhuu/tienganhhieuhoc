@@ -1,0 +1,43 @@
+{
+ "title": "Câu 35–36. Phần VIII: Kết hợp câu",
+ "type": "key_word_transformation",
+ "instruction": "Kết hợp hai câu thành một câu, dùng từ trong ngoặc và bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. Steven was sleeping. Lucy didn't want to wake him up. (while)\n→ Lucy ___ sleeping.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lucy ______",
+   "answer": "Lucy didn't want to wake Steven up while he was sleeping.",
+   "acceptedAnswers": [
+    "Lucy didn't want to wake Steven up while he was sleeping.",
+    "didn't want to wake Steven up while he was sleeping.",
+    "Lucy did not want to wake Steven up while he was sleeping.",
+    "did not want to wake Steven up while he was sleeping.",
+    "Lucy didn't want to wake up Steven while he was sleeping.",
+    "didn't want to wake up Steven while he was sleeping.",
+    "Lucy did not want to wake up Steven while he was sleeping.",
+    "did not want to wake up Steven while he was sleeping."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT Đà Nẵng (bản đánh máy)\nLiên từ 'while' nối mệnh đề chính với mệnh đề quá khứ tiếp diễn diễn tả hành động nền đang diễn ra. Để câu rõ nghĩa khi bắt đầu bằng 'Lucy', ta đưa 'Steven' vào làm tân ngữ của 'wake up' và dùng 'he' ở mệnh đề sau 'while'.",
+   "hint": "Kết hợp hai câu bằng liên từ 'while' để diễn tả hai hành động xảy ra song song trong quá khứ, thay đại từ 'him' bằng tên riêng 'Steven'.",
+   "translation": "Dịch: Lucy không muốn đánh thức Steven dậy trong khi anh ấy đang ngủ."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. The man is an experienced English teacher. He helped me with my pronunciation. (who)\n→ The man ___ English teacher.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who helped me with my pronunciation is an experienced English teacher.",
+   "acceptedAnswers": [
+    "The man who helped me with my pronunciation is an experienced English teacher.",
+    "who helped me with my pronunciation is an experienced English teacher."
+   ],
+   "explanation": "Đại từ quan hệ 'who' thay thế cho chủ ngữ chỉ người 'He' ở câu thứ hai, đứng ngay sau 'The man'. Sau mệnh đề quan hệ là động từ chính 'is' và phần bổ ngữ của câu gốc.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ 'who' ngay sau danh từ chỉ người 'The man' để bổ sung thông tin.",
+   "translation": "Dịch: Người đàn ông đã giúp tôi luyện phát âm là một giáo viên tiếng Anh giàu kinh nghiệm."
+  }
+ ]
+}

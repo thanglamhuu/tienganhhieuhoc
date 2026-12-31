@@ -1,0 +1,178 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. The film is so boring.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish the film weren't so boring.",
+   "acceptedAnswers": [
+    "I wish the film weren't so boring.",
+    "the film weren't so boring.",
+    "I wish the film were not so boring.",
+    "the film were not so boring.",
+    "I wish the film wasn't so boring.",
+    "the film wasn't so boring.",
+    "I wish the film was not so boring.",
+    "the film was not so boring."
+   ],
+   "explanation": "📌 Practice test 3 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 111–115\nCâu gốc ở hiện tại nên viết lại bằng cấu trúc 'I wish + S + weren't/wasn't + adj' để diễn tả mong ước trái ngược thực tế. Trong văn viết chuẩn, 'weren't' được ưu tiên hơn nhưng 'wasn't' vẫn chấp nhận được.",
+   "hint": "Dùng câu điều ước trái với hiện tại (wish + S + V2/ed / were(n't)).",
+   "translation": "Dịch: Tôi ước bộ phim không chán đến thế."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. The novel was so interesting that I couldn't stop reading it.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such an interesting novel that I couldn't stop reading it.",
+   "acceptedAnswers": [
+    "It was such an interesting novel that I couldn't stop reading it.",
+    "such an interesting novel that I couldn't stop reading it.",
+    "It was such an interesting novel that I could not stop reading it.",
+    "such an interesting novel that I could not stop reading it."
+   ],
+   "explanation": "Cấu trúc 'so + tính từ + that' được đổi sang 'such + a/an + tính từ + danh từ đếm được số ít + that' để giữ nguyên sắc thái nhấn mạnh. 'novel' là danh từ đếm được số ít nên dùng 'an interesting novel'.",
+   "hint": "Chuyển cấu trúc 'so + adj' sang 'such + (a/an) + adj + N + that-clause'.",
+   "translation": "Dịch: Đó là một cuốn tiểu thuyết hay đến mức tôi không thể ngừng đọc."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. My daughter was doing her homework when I got home.",
+   "keyword": "",
+   "secondSentenceTemplate": "While ______",
+   "answer": "While my daughter was doing her homework, I got home.",
+   "acceptedAnswers": [
+    "While my daughter was doing her homework, I got home.",
+    "my daughter was doing her homework, I got home."
+   ],
+   "explanation": "'While' đi với thì quá khứ tiếp diễn để chỉ hành động kéo dài ('was doing'), còn hành động xen vào dùng quá khứ đơn ('got'). Khi mệnh đề 'While' đứng đầu câu, cần có dấu phẩy ngăn cách.",
+   "hint": "Dùng liên từ 'While' trước mệnh đề chỉ hành động đang diễn ra ở quá khứ tiếp diễn.",
+   "translation": "Dịch: Trong khi con gái tôi đang làm bài tập về nhà thì tôi về đến nhà."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. This book helps me a lot in my life.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is the book ______",
+   "answer": "This is the book which helps me a lot in my life.",
+   "acceptedAnswers": [
+    "This is the book which helps me a lot in my life.",
+    "which helps me a lot in my life.",
+    "This is the book that helps me a lot in my life.",
+    "that helps me a lot in my life."
+   ],
+   "explanation": "Kết hợp hai ý bằng mệnh đề quan hệ với 'which' hoặc 'that' làm chủ ngữ thay cho 'the book'. Vì 'the book' là số ít ở thì hiện tại đơn nên động từ theo sau chia là 'helps'.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ quan hệ thay cho danh từ chỉ vật.",
+   "translation": "Dịch: Đây là cuốn sách giúp ích cho tôi rất nhiều trong cuộc sống."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. Reading books is not as interesting as watching movies.",
+   "keyword": "",
+   "secondSentenceTemplate": "Watching movies is ______",
+   "answer": "Watching movies is more interesting than reading books.",
+   "acceptedAnswers": [
+    "Watching movies is more interesting than reading books.",
+    "more interesting than reading books."
+   ],
+   "explanation": "'Reading books is not as interesting as watching movies' nghĩa là xem phim thú vị hơn đọc sách. Với tính từ dài 'interesting', ta dùng 'more interesting than' và đảo hai vế.",
+   "hint": "Đổi so sánh không bằng ('not as ... as') sang so sánh hơn với tính từ dài.",
+   "translation": "Dịch: Xem phim thú vị hơn đọc sách."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. In spite of not having much time, I still try to help my children with their study.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although I don't have much time, I still try to help my children with their study.",
+   "acceptedAnswers": [
+    "Although I don't have much time, I still try to help my children with their study.",
+    "I don't have much time, I still try to help my children with their study.",
+    "Although I do not have much time, I still try to help my children with their study.",
+    "I do not have much time, I still try to help my children with their study."
+   ],
+   "explanation": "Cụm danh động từ phủ định 'In spite of not having much time' được đổi thành mệnh đề nhượng bộ 'Although I don't/do not have much time'. Mệnh đề chính giữ nguyên để bảo toàn ý tương phản.",
+   "hint": "Dùng 'Although' + mệnh đề đầy đủ (S + V) ở thì hiện tại đơn, giữ nguyên mệnh đề chính.",
+   "translation": "Dịch: Mặc dù tôi không có nhiều thời gian, tôi vẫn cố gắng giúp các con học tập."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. My grandmother last told a fairy tale five years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My grandmother hasn't ______",
+   "answer": "My grandmother hasn't told a fairy tale for five years.",
+   "acceptedAnswers": [
+    "My grandmother hasn't told a fairy tale for five years.",
+    "told a fairy tale for five years.",
+    "My grandmother has not told a fairy tale for five years."
+   ],
+   "explanation": "Diễn tả hành động đã ngừng xảy ra trong một khoảng thời gian tính đến hiện tại bằng cấu trúc 'hasn't + V3/ed + for + khoảng thời gian'. 'five years ago' đổi thành 'for five years'.",
+   "hint": "Chuyển 'last + V2/ed ... ago' sang thì hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Bà tôi đã không kể chuyện cổ tích được năm năm rồi."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. I think it would be a good idea if you joined the English class for beginners.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest you should join the English class for beginners.",
+   "acceptedAnswers": [
+    "I suggest you should join the English class for beginners.",
+    "you should join the English class for beginners.",
+    "I suggest that you should join the English class for beginners.",
+    "that you should join the English class for beginners.",
+    "I suggest you join the English class for beginners.",
+    "you join the English class for beginners.",
+    "I suggest that you join the English class for beginners.",
+    "that you join the English class for beginners.",
+    "I suggest joining the English class for beginners.",
+    "joining the English class for beginners."
+   ],
+   "explanation": "Động từ 'suggest' có thể đi với mệnh đề giả định/khuyên nhủ '(that) + S + (should) + động từ nguyên mẫu' hoặc 'V-ing' khi không nêu chủ ngữ riêng. Cả năm dạng trong đáp án đều chuẩn ngữ pháp.",
+   "hint": "Dùng 'suggest' theo sau bởi mệnh đề '(that) + S + (should) + V_inf' hoặc 'V-ing'.",
+   "translation": "Dịch: Tôi gợi ý bạn nên tham gia lớp tiếng Anh cho người mới bắt đầu."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. My brother doesn't have a smartphone.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother wishes ______",
+   "answer": "My brother wishes he had a smartphone.",
+   "acceptedAnswers": [
+    "My brother wishes he had a smartphone.",
+    "he had a smartphone."
+   ],
+   "explanation": "Câu gốc 'doesn't have' ở hiện tại đơn nên khi viết với 'wishes', động từ 'have' lùi về quá khứ đơn là 'had'. Chủ ngữ 'he' thay cho 'My brother'.",
+   "hint": "Dùng câu điều ước trái với hiện tại: 'wish + S + V2/ed'.",
+   "translation": "Dịch: Anh/Em trai tôi ước mình có một chiếc điện thoại thông minh."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. I had a shower and the telephone rang.",
+   "keyword": "",
+   "secondSentenceTemplate": "When I ______",
+   "answer": "When I was having a shower, the telephone rang.",
+   "acceptedAnswers": [
+    "When I was having a shower, the telephone rang.",
+    "was having a shower, the telephone rang."
+   ],
+   "explanation": "Hành động tắm ('had a shower') đang diễn ra thì điện thoại reo ('rang'), nên đổi sang 'was having a shower' ở mệnh đề 'When'. Nhớ thêm dấu phẩy trước mệnh đề chính.",
+   "hint": "Dùng 'When' + quá khứ tiếp diễn cho hành động đang diễn ra, kết hợp quá khứ đơn cho hành động xen vào.",
+   "translation": "Dịch: Khi tôi đang tắm thì điện thoại reo."
+  }
+ ]
+}

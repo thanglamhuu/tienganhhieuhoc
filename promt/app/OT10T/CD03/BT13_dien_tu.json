@@ -1,0 +1,159 @@
+{
+ "title": "BT 13. Hoàn thành câu với động từ cho sẵn (quá khứ đơn)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Dùng các động từ trong khung, chia ở thì quá khứ đơn để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt13_1",
+   "sentence": "My brother [gap] TV all day yesterday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "watched"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XIII Hành động xem TV diễn ra hôm qua đã kết thúc, chọn động từ watch chia quá khứ đơn: watched."
+    }
+   ],
+   "hint": "Dấu hiệu yesterday kết hợp với tân ngữ TV.",
+   "translation": "Dịch: Anh trai tôi đã xem TV cả ngày hôm qua."
+  },
+  {
+   "id": "bt13_2",
+   "sentence": "We [gap] to school last week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "walked"
+     ],
+     "explanation": "Di chuyển đến trường tuần trước dùng quá khứ đơn của walk là walked."
+    }
+   ],
+   "hint": "Dấu hiệu last week và cụm đi đến trường.",
+   "translation": "Dịch: Tuần trước chúng tôi đã đi bộ đến trường."
+  },
+  {
+   "id": "bt13_3",
+   "sentence": "Mr. Pike [gap] a big hamburger for breakfast this morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "ate"
+     ],
+     "explanation": "Hành động ăn bữa sáng đã kết thúc sáng nay, dùng quá khứ bất quy tắc của eat là ate."
+    }
+   ],
+   "hint": "Dấu hiệu this morning trong ngữ cảnh đã qua với tân ngữ a big hamburger.",
+   "translation": "Dịch: Sáng nay ông Pike đã ăn một chiếc bánh hamburger lớn cho bữa sáng."
+  },
+  {
+   "id": "bt13_4",
+   "sentence": "Mary [gap] her grandparents last summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "visited"
+     ],
+     "explanation": "Hành động thăm ông bà hè năm ngoái dùng quá khứ đơn của visit là visited."
+    }
+   ],
+   "hint": "Dấu hiệu last summer với tân ngữ chỉ người (her grandparents).",
+   "translation": "Dịch: Mùa hè năm ngoái Mary đã về thăm ông bà."
+  },
+  {
+   "id": "bt13_5",
+   "sentence": "Peter [gap] me a letter two days ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wrote"
+     ],
+     "explanation": "Hành động viết thư hai ngày trước dùng quá khứ bất quy tắc của write là wrote."
+    }
+   ],
+   "hint": "Dấu hiệu two days ago với tân ngữ a letter.",
+   "translation": "Dịch: Peter đã viết cho tôi một lá thư cách đây hai ngày."
+  },
+  {
+   "id": "bt13_6",
+   "sentence": "John [gap] chess with his friend last night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "played"
+     ],
+     "explanation": "Chơi cờ tối qua dùng quá khứ đơn của play là played."
+    }
+   ],
+   "hint": "Dấu hiệu last night và môn cờ (chess).",
+   "translation": "Dịch: John đã chơi cờ với bạn của anh ấy tối qua."
+  },
+  {
+   "id": "bt13_7",
+   "sentence": "Mr. Smith [gap] a new house last month.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bought"
+     ],
+     "explanation": "Hành động mua nhà tháng trước dùng quá khứ bất quy tắc của buy là bought."
+    }
+   ],
+   "hint": "Dấu hiệu last month với tân ngữ a new house.",
+   "translation": "Dịch: Ông Smith đã mua một ngôi nhà mới vào tháng trước."
+  },
+  {
+   "id": "bt13_8",
+   "sentence": "The tennis match [gap] at half past nine.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "began"
+     ],
+     "explanation": "Trong mạch bài quá khứ đơn, trận đấu bắt đầu lúc 9 giờ 30 dùng began."
+    }
+   ],
+   "hint": "Chủ ngữ là trận đấu quần vợt (The tennis match) và mốc giờ cụ thể.",
+   "translation": "Dịch: Trận quần vợt bắt đầu lúc chín giờ rưỡi."
+  },
+  {
+   "id": "bt13_9",
+   "sentence": "Julia [gap] some photos yesterday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "took"
+     ],
+     "explanation": "Kết hợp take + photos ở quá khứ đơn (yesterday) là took."
+    }
+   ],
+   "hint": "Dấu hiệu yesterday đi với cụm chụp ảnh (some photos).",
+   "translation": "Dịch: Hôm qua Julia đã chụp vài bức ảnh."
+  },
+  {
+   "id": "bt13_10",
+   "sentence": "Vinh [gap] late this morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "got up"
+     ],
+     "explanation": "Hành động thức dậy muộn sáng nay dùng quá khứ bất quy tắc của get up là got up."
+    }
+   ],
+   "hint": "Trạng ngữ late this morning trong ngữ cảnh đã qua.",
+   "translation": "Dịch: Sáng nay Vinh đã dậy muộn."
+  }
+ ]
+}

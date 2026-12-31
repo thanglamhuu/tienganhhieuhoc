@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Trị] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Trị (mã đề 102)",
+ "description": "Đề thi chính thức tuyển sinh THPT môn Tiếng Anh (chung) tỉnh Quảng Trị năm học 2026–2027, khóa ngày 25/5/2026, mã đề 102 (60 phút): trắc nghiệm A–C, trả lời câu hỏi, điền từ, sắp xếp từ, viết lại câu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Biển báo và thông báo"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–8. Sắp xếp lời thoại thành hội thoại"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 9–12. Chọn lời thoại điền vào hội thoại"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–16. Đọc điền từ: Online shopping"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–20. Đọc hiểu: Environmental problems on Earth"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 21–24. Đọc hiểu, trả lời câu hỏi: Travelling in the USA"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–28. Điền một từ thích hợp vào đoạn văn: City life"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–32. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

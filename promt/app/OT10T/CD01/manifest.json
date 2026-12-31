@@ -1,0 +1,32 @@
+{
+ "lesson": "Chuyên đề 1: Phát âm",
+ "description": "Phân biệt nguyên âm /æ/, /ɑː/, /e/ và /aʊ/, /əʊ/, /eə/ qua dạng bài chọn từ có phần gạch chân phát âm khác.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn từ có phần gạch chân phát âm khác (/aʊ/, /əʊ/, /eə/)"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Chọn từ có phần gạch chân phát âm khác (/aʊ/, /əʊ/, /eə/)"
+  }
+ ]
+}

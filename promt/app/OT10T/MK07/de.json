@@ -1,0 +1,514 @@
+{
+ "lesson": "Đề mock số 07",
+ "order": 407,
+ "description": "Đề luyện thi vào 10 form Hà Nội, 40 câu trắc nghiệm (mock test 7).",
+ "source": "100 ĐỀ ÔN THI VÀO 10 HÀ NỘI – 25 ĐỀ MOCK.docx, MOCK TEST 7; đáp án: 25 ĐỀ MOCK KEY.pdf",
+ "notes": [
+  "Sửa lỗi in / OCR nhỏ trong nguồn: \"‘Tm afraid\" → \"“I’m afraid\"; \"encourage US to\" → \"encourage us to\"",
+  "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
+  "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 7), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Phương án C gốc \"They can lose weight and keep fit\" gần với ý \"help to keep us slim\" (chính KEY cũng nói C \"đúng nhưng thừa\") → đổi C thành \"They can gain weight quickly.\" để chỉ còn B đúng."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections": {
+  "E6": {
+   "4": "Đề gốc in lỗi dấu \"/\" thành \"I\" (\"The noise I the traffic\") → sửa thành \"/\"."
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm chính khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "d<u>e</u>pendent",
+      "d<u>e</u>mocratic",
+      "g<u>e</u>neration",
+      "ecc<u>e</u>ntric"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "establish<u>ed</u>",
+      "replac<u>ed</u>",
+      "breath<u>ed</u>",
+      "bask<u>ed</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "permission",
+      "admission",
+      "precision",
+      "destination"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "annual",
+      "urgent",
+      "comprise",
+      "comment"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu hoặc đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 5. Did you ___ a new haircut recently? You look great!",
+     [
+      "get",
+      "got",
+      "was getting",
+      "have got"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. His performance was ___ than any of his previous shows, leaving the audience speechless.",
+     [
+      "more better",
+      "much best",
+      "far better",
+      "most better"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Were it not for my ___ helping hands, I wouldn’t have been able to finish this project on time.",
+     [
+      "friend",
+      "friends",
+      "friend’s",
+      "friends’"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. Henrietta thought in reverence, “For ___, for ___ was that bird singing?’’",
+     [
+      "who - what",
+      "which - that",
+      "whom - what",
+      "what – which"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Karl: “I’m afraid the meeting might be rescheduled.”\nJim: “___”",
+     [
+      "I understand, please keep me updated.",
+      "That’s not going to work for me.",
+      "Oh, when is the new date?",
+      "Reschedule it yourself."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Marcus was making plans to hang out with his friends when an emergency ___ up.",
+     [
+      "made",
+      "cropped",
+      "took",
+      "set"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. ___ of the proposals presented by the committee were accepted without any revisions.",
+     [
+      "Few",
+      "Much",
+      "Little",
+      "Every"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Her ___ skills were crucial to solving the problem efficiently.",
+     [
+      "analytical",
+      "analysis",
+      "analyze",
+      "analyzed"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–16. Đọc thông báo",
+   "instruction": "Đọc thông báo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 13. Chỗ trống (13)",
+     [
+      "assisted",
+      "assistance",
+      "assistant",
+      "assisting"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Chỗ trống (14)",
+     [
+      "of",
+      "in",
+      "at",
+      "during"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. Chỗ trống (15)",
+     [
+      "∅",
+      "a",
+      "an",
+      "the"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. Chỗ trống (16)",
+     [
+      "amplified",
+      "simplified",
+      "quantified",
+      "qualified"
+     ],
+     "D"
+    ]
+   ],
+   "passage": "**5 STEPS TO TAKE IF YOUR ELEVATOR STOPS**\n\nIf the elevator has stopped, it is important to follow these steps:\n\n1. Remain calm and do not attempt to leave the cab without first being cleared to do so by a certified technician or the Fire Department. Request (13) ___, use the elevator’s emergency button, intercom or phone.\n\n2. Keep your distance from the door (14) ___ all times and do not try to force the doors open.\n\n3. Remember that (15) ___ elevator has air circulation openings, so there will be no limit on available air inside the cab.\n\n4. Wait for qualified assistance to arrive. Only a (16) ___ technician or the Fire Department should perform a rescue, if one is deemed necessary.\n\n(Adopted from blog.otis.com)"
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn",
+   "instruction": "Sắp xếp các câu a–c thành đoạn văn hợp lý, rồi chọn câu kết phù hợp nhất.",
+   "items": [
+    [
+     "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Drain and toss them with sesame oil to prevent sticking.\nb. For the sauce, sauté garlic, chili flakes, and cumin, then add soy sauce, rice wine, sugar, vinegar. Cook until it thickens.\nc. Knead the dough until smooth, cut it into strips, and boil until the noodles rise to the surface.",
+     [
+      "c-a-b",
+      "b-a-c",
+      "a-c-b",
+      "c-b-a"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
+     [
+      "Be sure to knead the dough thoroughly, as this step helps create a smooth texture.",
+      "Try to keep them even in thickness for consistent cooking.",
+      "Toss the noodles in the sauce and garnish with coriander and peanuts.",
+      "After boiling, rinse the noodles with cold water to maintain their firmness."
+     ],
+     "C"
+    ]
+   ],
+   "passage": "Making homemade noodles with a rich sauce is a simple process. First, mix flour, salt, and water until the dough forms, then let it rest for 45 minutes. ___"
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "were",
+      "have been",
+      "are",
+      "is"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "home",
+      "climate",
+      "habitat",
+      "environment"
+     ],
+     "B"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "percent in",
+      "percentage at",
+      "percent on",
+      "percentage of"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "making it",
+      "making them",
+      "letting living",
+      "letting Earth"
+     ],
+     "A"
+    ],
+    [
+     "Câu 23. Chỗ trống (23)",
+     [
+      "lonely",
+      "alone",
+      "singly",
+      "together"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. Chỗ trống (24)",
+     [
+      "come up with",
+      "get away with",
+      "figure it out",
+      "make do with"
+     ],
+     "A"
+    ]
+   ],
+   "passage": "Tropical rain forests (19) ___ found in the Amazon region of South America, central America, Africa, South and Southeast Asia. Rain forests are very important to the world’s (20) ___. The Amazon rain forests alone receive about 30 to 40 percent of the total rainfall on the Earth and produce about the same (21) ___ the world’s oxygen. Some scientists believe that the decreased size of rainforests will affect the climate on the Earth, (22) ___ uncomfortable or even dangerous for life. Saving our rain forests is an international problem. One country, or even a few countries, cannot solve the problem (23) ___. The nations of the world must work together to (24) ___ a solution before it is too late."
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo",
+   "instruction": "Chọn câu gần nghĩa nhất, câu viết đúng từ gợi ý, và ý đúng của biển báo / thông báo.",
+   "items": [
+    [
+     "Câu 25. Michael announced, \"I will be heading to the conference this afternoon.\"",
+     [
+      "Michael declared that he will be heading to the conference this afternoon.",
+      "Michael stated he would head to the conference later in the day.",
+      "Michael did not plan to attend the conference that afternoon.",
+      "Michael informed us he will be going to the conference in the afternoon."
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. It would have been better if he had told us he couldn’t come.",
+     [
+      "He must have told us he couldn’t come.",
+      "He should have told us he couldn't come.",
+      "It doesn't matter that he didn’t tell us he couldn't come.",
+      "He can't have told us he couldn't come."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. Please/ not go out / until / rain / stop.",
+     [
+      "Please was not going out until the rain had stopped.",
+      "Please did not go out until the rain stops.",
+      "Please do not go out until the rain stops.",
+      "Please do not go out until the rain is stopping."
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. The noise / the traffic / prevented / me / go to sleep.",
+     [
+      "The noise from the traffic prevented me from going to sleep.",
+      "The noise from the traffic is preventing me from go to sleep.",
+      "The noise from the traffic will preventing me from going to sleep.",
+      "The noise of the traffic prevents me from going to sleep."
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. What does the sign say?\n[img:/img/ot10t/MK07_29.png]",
+     [
+      "Do not walk into the exam area.",
+      "Do not tell questions to the examiner.",
+      "Please remain quiet during the examination.",
+      "Do not talk to the other students."
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. What does the notice say?\n[img:/img/ot10t/MK07_30.png]",
+     [
+      "It costs at least £50 to park here for two hours.",
+      "There are no parking charges after 2.00 p.m.",
+      "You have to pay a fine if you park here for three hours.",
+      "If you park for an hour, you have to pay £54."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–36. Đọc hiểu",
+   "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
+   "items": [
+    [
+     "Câu 31. What is the best title for the passage?",
+     [
+      "Different Nutritional Needs for Teenagers",
+      "Healthy Eating Habits for Teenagers",
+      "Teens’ Problems following Healthy Diets",
+      "Parents' Roles in Teens’ Eating Habits"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. According to the passage, what is ONE possible effect of eating fruits?",
+     [
+      "They can get illnesses like diabetes and obesity.",
+      "Their bodies can stay healthy.",
+      "They can gain weight quickly.",
+      "They are more prone to heart disease."
+     ],
+     "B"
+    ],
+    [
+     "Câu 33. According to the passage, how is a portion of large fruit such as melon or pineapple measured?",
+     [
+      "One whole fruit of melon or pineapple",
+      "A 5-cm slice of melon or pineapple",
+      "Two pieces of fruit for large fruits",
+      "Three large spoonfuls of melon or pineapple"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. The word \"<u>they</u>” in paragraph 2 refers to ___.",
+     [
+      "scientific studies",
+      "fruits and vegetables",
+      "vegetables",
+      "fruits"
+     ],
+     "B"
+    ],
+    [
+     "Câu 35. The word “<u>portion</u>\" in paragraph 4 is CLOSEST in meaning to ___.",
+     [
+      "size",
+      "plate",
+      "serving",
+      "dish"
+     ],
+     "C"
+    ],
+    [
+     "Câu 36. Which of the following is NOT mentioned in the passage?",
+     [
+      "The portions of the fruits or vegetables depend on the size of the food.",
+      "Eating a lot of fruits can prevent illnesses.",
+      "Fruits and vegetables contain important nutrients to keep our bodies healthy.",
+      "Teens’ poor eating habits can pose a health risk during their adulthood."
+     ],
+     "D"
+    ]
+   ],
+   "passage": "How much fruit do you eat every day? And how many vegetables? Food experts today think that we don't have enough of these foods in our diet and they say that we eat too much fat and sugar. This is why the World Health Organization has started a campaign to encourage us to eat more fruit and vegetables. The campaign in the UK is called Five a Day.\n\n**Why eat fruit and vegetables?**\n\nFruit and vegetables are full of important vitamins and minerals which our bodies need to be healthy. Scientific studies have shown that eating a lot of them can prevent some illnesses like diabetes and obesity. Also, fruit and vegetables don't contain much fat and they don't have many calories, so <u>they</u> help to keep us slim.\n\n**What counts?**\n\nNearly all fruit and vegetables count towards your five a day, except potatoes. The food can be fresh, frozen, or in a can, like peaches or peas. It can be raw, cooked, or even dried, like raisins or banana chips. A glass of 100% fruit juice with no added sugar also counts as one portion.\n\n**How much is a portion?**\n\nA <u>portion</u> of fresh fruit or vegetables depends on the size of the food. In the case of small-sized fruit like plums or mandarin oranges, one portion is two pieces of fruit. A piece of medium-sized fruit like an apple, an orange, or a pear also counts as one portion. With larger fruit like melon and pineapple, one portion is a 5 cm slice. We use the same method for calculating portions with vegetables. In the case of salad vegetables, a medium-sized tomato or a 5cm piece of cucumber count as one portion each. For smaller, cooked vegetables like beans and carrots, one portion is three large spoonfuls of vegetables.\n\n(Adapted from English File, Oxford University Press)"
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 37–40. Điền câu vào đoạn văn",
+   "instruction": "Chọn cụm từ / câu phù hợp nhất cho mỗi chỗ trống trong đoạn văn.",
+   "items": [
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "known for its unique aroma reminiscent of vanilla",
+      "they also freeze well for later use",
+      "You can keep both pandan paste and fresh leaves on hand to enjoy the fresh flavor and bright hue they bring to your cooking",
+      "For instance, it is often used to infuse coconut rice with aromatic flavors, alongside lemongrass"
+     ],
+     "A"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "known for its unique aroma reminiscent of vanilla",
+      "they also freeze well for later use",
+      "You can keep both pandan paste and fresh leaves on hand to enjoy the fresh flavor and bright hue they bring to your cooking",
+      "For instance, it is often used to infuse coconut rice with aromatic flavors, alongside lemongrass"
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "known for its unique aroma reminiscent of vanilla",
+      "they also freeze well for later use",
+      "You can keep both pandan paste and fresh leaves on hand to enjoy the fresh flavor and bright hue they bring to your cooking",
+      "For instance, it is often used to infuse coconut rice with aromatic flavors, alongside lemongrass"
+     ],
+     "D"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "known for its unique aroma reminiscent of vanilla",
+      "they also freeze well for later use",
+      "You can keep both pandan paste and fresh leaves on hand to enjoy the fresh flavor and bright hue they bring to your cooking",
+      "For instance, it is often used to infuse coconut rice with aromatic flavors, alongside lemongrass"
+     ],
+     "C"
+    ]
+   ],
+   "passage": "Pandan, believed to have originated from Indonesia's Maluku Islands, is a popular ingredient throughout Southeast Asia, (37) ___, with hints of rose or coconut. Fresh pandan leaves offer a grassy note similar to matcha and are widely available in Southeast Asian grocery stores; (38) ___. In recent times, pandan has gained popularity in desserts and beverages, but it has long been a staple in Indonesian and other Southeast Asian savory dishes. (39) ___. In savory dishes like stir-fries, curries, and soups, pandan leaves are tied into knots and added to enhance depth and impart a creamy, vanilla-like tone. When preparing sweet dishes with milk or coconut milk, pandan is blended and strained to achieve a concentrated essence and distinctive green color. To substitute vanilla extract in baking, you can use pandan paste, which is also commonly added to enhance the vibrant green color of dishes. (40) ___.\n\n(Adapted from thesuardian.com)"
+  }
+ ]
+}

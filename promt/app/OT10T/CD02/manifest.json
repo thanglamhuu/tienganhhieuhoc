@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 2: Trọng âm",
+ "description": "Quy tắc trọng âm từ 2 và 3 âm tiết qua dạng bài chọn từ có trọng âm khác.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn từ có trọng âm khác (từ 2 âm tiết)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn từ có trọng âm khác (từ 3 âm tiết trở lên)"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn từ có vị trí trọng âm chính khác"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn từ có vị trí trọng âm chính khác"
+  }
+ ]
+}

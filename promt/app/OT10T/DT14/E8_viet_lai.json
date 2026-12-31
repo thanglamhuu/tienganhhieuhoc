@@ -1,0 +1,71 @@
+{
+ "title": "Câu 29–32. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 29. hanging / I / enjoy / out / at / my / weekend / friends / with / the /.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I enjoy hanging out with my friends at the weekend.",
+   "acceptedAnswers": [
+    "I enjoy hanging out with my friends at the weekend.",
+    "enjoy hanging out with my friends at the weekend."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào 10 chính thức – Sở GD&ĐT Quảng Trị, năm học 2026–2027, mã đề 102\nĐộng từ enjoy luôn đi với danh động từ (V-ing). Trạng từ chỉ nơi chốn/đi cùng thường đứng trước trạng từ chỉ thời gian ở cuối câu.",
+   "hint": "Dùng cấu trúc S + enjoy + V-ing followed by a prepositional phrase of accompaniment and time.",
+   "translation": "Dịch: Tôi thích đi chơi với bạn bè vào cuối tuần."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 30. could / if / asked / He / me / I / English / speak /.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He asked me if I could speak English.",
+   "acceptedAnswers": [
+    "He asked me if I could speak English.",
+    "asked me if I could speak English."
+   ],
+   "explanation": "Khi tường thuật câu hỏi Yes/No, dùng if/whether và đưa mệnh đề về trật tự khẳng định (S + V). Động từ khuyết thiếu can lùi thì thành could.",
+   "hint": "Dùng câu tường thuật dạng Yes/No với asked + O + if + S + V (lùi thì).",
+   "translation": "Dịch: Anh ấy hỏi tôi liệu tôi có thể nói tiếng Anh không."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 31. regularly / sports / healthy / helps / fit / Playing / us / and / stay /.",
+   "keyword": "",
+   "secondSentenceTemplate": "Playing ______",
+   "answer": "Playing sports regularly helps us stay fit and healthy.",
+   "acceptedAnswers": [
+    "Playing sports regularly helps us stay fit and healthy.",
+    "sports regularly helps us stay fit and healthy.",
+    "Playing sports regularly helps us stay healthy and fit.",
+    "sports regularly helps us stay healthy and fit."
+   ],
+   "explanation": "Cụm danh động từ Playing sports regularly làm chủ ngữ số ít nên động từ chia helps. Sau help + tân ngữ có thể dùng động từ nguyên mẫu không to (stay) kết hợp tính từ ghép.",
+   "hint": "Dùng cấu trúc V-ing làm chủ ngữ + helps + O + V (nguyên mẫu không to) + tính từ.",
+   "translation": "Dịch: Chơi thể thao thường xuyên giúp chúng ta giữ dáng và khỏe mạnh."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 32. went / visit / the / her / hospital / She / to / grandmother / yesterday / to /.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She went to the hospital to visit her grandmother yesterday.",
+   "acceptedAnswers": [
+    "She went to the hospital to visit her grandmother yesterday.",
+    "went to the hospital to visit her grandmother yesterday.",
+    "She went to the hospital yesterday to visit her grandmother.",
+    "went to the hospital yesterday to visit her grandmother."
+   ],
+   "explanation": "Động từ chỉ mục đích dùng to-infinitive (to visit). Trong tiếng Anh, cụm chỉ nơi chốn thường đứng trước cụm chỉ mục đích và trạng từ thời gian yesterday.",
+   "hint": "Dùng S + V (quá khứ đơn) + to + V (chỉ mục đích) + trạng ngữ thời gian.",
+   "translation": "Dịch: Hôm qua cô ấy đã đến bệnh viện để thăm bà."
+  }
+ ]
+}

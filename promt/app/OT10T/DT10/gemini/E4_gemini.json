@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Theo trình tự thử đồ: xin thử (b) -> chỉ phòng thử (a) -> nhận xét chật và hỏi cỡ lớn hơn (d) -> báo hết cỡ (c).",
+  "explain": "Khách hỏi thử váy (**b**), nhân viên đồng ý và chỉ phòng (**a**), khách chê chật xin cỡ to hơn (**d**), nhân viên xin lỗi vì đã là cỡ lớn nhất (**c**). Các thứ tự khác làm đứt mạch hỏi - đáp.",
+  "vi": "Khách: Xin lỗi, tôi có thể thử chiếc váy truyền thống này không? — Nhân viên: Vâng, tất nhiên ạ. Phòng thử đồ ở đằng kia. — Khách: Nó hơi chật. Bạn có cỡ lớn hơn không? — Nhân viên: Xin lỗi, đó là cỡ lớn nhất chúng tôi có."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Bắt đầu bằng lời hỏi thăm sức khỏe (c), nêu triệu chứng (d), phán đoán bệnh và hỏi uống thuốc (e), trả lời (b), rồi khuyên đi khám (a).",
+  "explain": "Mary hỏi thăm (**c**), Tom nêu triệu chứng (**d**), Mary đoán cúm và hỏi đã uống thuốc chưa (**e**), Tom trả lời và hỏi cách xử lý (**b**), Mary khuyên đi khám ngay (**a**). Các chuỗi khác sai trật tự hội thoại.",
+  "vi": "Mary: Trông bạn không khỏe lắm. Có chuyện gì thế? — Tom: Mình bị đau đầu dữ dội và sốt cao. — Mary: Có thể bạn bị cúm rồi. Bạn đã uống thuốc nào chưa? — Tom: Chưa. Mình nên làm gì đây? — Mary: Bạn nên đi khám bác sĩ ngay."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Lan rủ đi bảo tàng (b) -> Nam hưởng ứng và hỏi giờ (a) -> Lan chốt thời gian, địa điểm (c).",
+  "explain": "Lan đưa ra lời rủ (**b**), Nam đồng tình và hỏi giờ gặp (**a**), Lan chốt 8 giờ sáng ở cổng trường (**c**). Các phương án khác đặt lời đồng ý hoặc giờ hẹn trước lời rủ.",
+  "vi": "Lan: Thứ Bảy này đi thăm bảo tàng thì sao? — Nam: Nghe tuyệt đấy! Mấy giờ chúng ta gặp nhau? — Lan: Gặp nhau lúc 8 giờ sáng ở cổng trường nhé."
+ }
+]

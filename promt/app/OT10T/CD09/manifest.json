@@ -1,0 +1,32 @@
+{
+ "lesson": "Chuyên đề 9: Câu có chức năng giao tiếp",
+ "description": "Nhờ giúp đỡ, đề nghị giúp, cảm ơn, xin lỗi, thuyết phục, xin phép và cách đáp lại.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Nhờ giúp đỡ, đề nghị giúp đỡ và đáp lại"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Cảm ơn và đáp lại"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Xin lỗi và đáp lại"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Thuyết phục và đáp lại"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Xin phép và đáp lại"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Tìm cụm trạng từ chỉ thời gian ở tương lai trong câu.",
+  "explain": [
+   "Dấu hiệu \"in August next year\" chỉ thời điểm tương lai nên dùng thì tương lai đơn (will + V nguyên mẫu)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh ấy sẽ hoàn thành việc học vào tháng Tám năm tới."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chú ý cụm từ mở đầu câu nói về thời điểm chưa tới.",
+  "explain": [
+   "Cụm \"In the future\" diễn tả dự đoán trong tương lai nên chia tương lai đơn (will + V)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Trong tương lai, ngày càng nhiều người sẽ sử dụng năng lượng tái tạo."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Đây là câu hỏi dự đoán nghề nghiệp/tương lai; nhớ đảo trợ động từ lên trước chủ ngữ.",
+  "explain": [
+   "Câu hỏi tương lai đơn với chủ ngữ \"you\" cần đảo \"will\" lên trước chủ ngữ và giữ \"do\" ở dạng nguyên mẫu."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn sẽ làm gì khi lớn lên?"
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Câu nêu nhận định/dự đoán về trải nghiệm trong tương lai (xe không người lái).",
+  "explain": [
+   "Nhận định dự đoán ở tương lai đơn dùng cấu trúc \"will + be\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Đi xe không người lái sẽ rất thú vị."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Xác định từ chỉ thời gian tương lai gần ở cuối câu hỏi.",
+  "explain": [
+   "Trạng từ \"tomorrow\" báo hiệu tương lai đơn; với câu hỏi số lượng, dùng \"will + attend\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ngày mai sẽ có bao nhiêu học sinh tham dự cuộc thi?"
+ },
+ {
+  "n": 6,
+  "check": "Có thể thiếu phủ định (won't travel) nếu xét nghĩa thực tế/ngữ cảnh bài tập tương lai đơn.",
+  "hint": "Xét mốc thời gian \"In the next 50 years\" và cân nhắc nghĩa phủ định hay khẳng định theo đề.",
+  "explain": [
+   "Đáp án cho sẵn dùng khẳng định \"will travel\" theo đúng yêu cầu chia tương lai đơn của bài, dù về nghĩa thực tế thường dễ gặp dạng phủ định."
+  ],
+  "alt": [
+   [
+    "won't travel",
+    "will not travel"
+   ]
+  ],
+  "vi": "Trong 50 năm tới, mọi người sẽ đi làm bằng ô tô thông thường."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Câu nghi vấn Yes/No có dấu hiệu thời gian vào thứ Sáu tuần tới.",
+  "explain": [
+   "Cụm \"next Friday\" chỉ tương lai nên câu hỏi Yes/No đưa \"Will\" lên đầu câu và theo sau là \"she come\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy có đến dự sinh nhật Mai vào thứ Sáu tới không?"
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Khi có \"I don't think\", mệnh đề phía sau thường chia thì tương lai đơn ở dạng nào?",
+  "explain": [
+   "Với \"I don't think\", phủ định thường đặt ở mệnh đề chính nên mệnh đề sau chia khẳng định tương lai đơn \"will get\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không nghĩ mình sẽ nhận được học bổng năm nay."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Chú ý cấu trúc phủ định chuyển sang mệnh đề chính với \"I don't think\".",
+  "explain": [
+   "Sau \"I don't think\", mệnh đề dự đoán chia tương lai đơn khẳng định \"will win\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không nghĩ anh ấy sẽ thắng cuộc bầu cử tiếp theo."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Nhận diện từ phủ định trong ngoặc và chia tương lai đơn cho dự đoán.",
+  "explain": [
+   "Dự đoán phủ định ở tương lai đơn với \"not score\" dùng \"won't score\" hoặc \"will not score\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi chắc chắn họ sẽ không ghi thêm bàn thắng nào nữa."
+ },
+ {
+  "n": 11,
+  "check": "",
+  "hint": "Câu dự đoán tình hình sân bay vào tháng Tám (theo ngữ cảnh chuyên đề tương lai đơn).",
+  "explain": [
+   "Theo chuyên đề tương lai đơn, dự đoán trạng thái dùng \"will be\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sân bay sẽ đông đúc vào tháng Tám."
+ },
+ {
+  "n": 12,
+  "check": "",
+  "hint": "Đây là câu hỏi dự đoán thời tiết năm nay; đảo trợ động từ lên trước chủ ngữ.",
+  "explain": [
+   "Câu hỏi tương lai đơn dự đoán thời tiết dùng \"Will it snow\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Năm nay có tuyết rơi không?"
+ },
+ {
+  "n": 13,
+  "check": "",
+  "hint": "Câu hỏi về khả năng trong tương lai; chú ý dạng nguyên mẫu sau \"will\".",
+  "explain": [
+   "Sau \"Will\" và chủ ngữ \"you\", động từ giữ nguyên mẫu là \"be able\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn có thể tìm được một công việc tốt khi ra trường không?"
+ },
+ {
+  "n": 14,
+  "check": "",
+  "hint": "Từ để hỏi \"Who\" đóng vai trò chủ ngữ trong mệnh đề dự đoán tương lai.",
+  "explain": [
+   "\"Who\" làm chủ ngữ nên không đảo trợ động từ, chia tương lai đơn \"will win\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn nghĩ ai sẽ vô địch kỳ World Cup tiếp theo?"
+ },
+ {
+  "n": 15,
+  "check": "",
+  "hint": "Động từ \"hope\" kết hợp với dấu hiệu \"tomorrow\" và nét nghĩa phủ định trong ngoặc.",
+  "explain": [
+   "Sau \"I hope\", diễn tả điều mong muốn không xảy ra ở tương lai dùng \"won't forget\" hoặc \"will not forget\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Hãy nhắc tôi về lịch hẹn nha sĩ ngày mai. Tôi hy vọng mình sẽ không quên."
+ },
+ {
+  "n": 16,
+  "check": "",
+  "hint": "Cụm \"I have a feeling\" thể hiện dự đoán chủ quan kèm phủ định trong ngoặc.",
+  "explain": [
+   "Dự đoán phủ định ở tương lai đơn với \"not arrive\" dùng \"won't arrive\" hoặc \"will not arrive\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Xe buýt trễ rồi. Tôi có linh cảm nó sẽ không đến trước 5 giờ."
+ },
+ {
+  "n": 17,
+  "check": "",
+  "hint": "Câu nêu dự đoán so sánh giá cả khi lựa chọn mua sắm.",
+  "explain": [
+   "Dự đoán ở thì tương lai đơn với chủ ngữ \"Coke\" dùng \"will be\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Hãy mua ở siêu thị đi. Coca sẽ rẻ hơn."
+ },
+ {
+  "n": 18,
+  "check": "",
+  "hint": "Lời đề nghị/cam kết giúp đỡ nảy sinh ngay trong tình huống giao tiếp.",
+  "explain": [
+   "Đưa ra sự giúp đỡ ở tương lai đơn dùng cấu trúc \"will help\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Jane giỏi Toán. Cô ấy sẽ giúp bạn."
+ },
+ {
+  "n": 19,
+  "check": "",
+  "hint": "Cấu trúc phủ định chuyển sang mệnh đề chính với \"don't think\".",
+  "explain": [
+   "Mệnh đề chính đã phủ định (\"don't think\"), nên mệnh đề sau chia khẳng định tương lai đơn \"will have\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không nghĩ hôm nay chúng ta sẽ tổ chức tiệc nướng."
+ },
+ {
+  "n": 20,
+  "check": "",
+  "hint": "Nhìn mốc năm xa ở tương lai để chọn dạng động từ.",
+  "explain": [
+   "Mốc \"In 2300\" chỉ tương lai xa nên dùng tương lai đơn \"will be\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Vào năm 2300, thế giới sẽ tràn ngập robot."
+ }
+]

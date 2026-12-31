@@ -1,0 +1,52 @@
+{
+ "title": "Câu 31–33. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 31. likes / this traditional cone hat. / My friend / wearing /",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend ______",
+   "answer": "My friend likes wearing this traditional cone hat.",
+   "acceptedAnswers": [
+    "My friend likes wearing this traditional cone hat.",
+    "likes wearing this traditional cone hat."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào 10 chính thức – Sở GD&ĐT Ninh Bình, năm học 2026–2027\nĐộng từ 'like' có thể đi với danh động từ (V-ing) để diễn tả sở thích thường xuyên. Cụm danh từ theo đúng trật tự tính từ - danh từ là 'this traditional cone hat'.",
+   "hint": "Dùng cấu trúc chủ ngữ + like + V-ing/to-V + tân ngữ chỉ trang phục truyền thống.",
+   "translation": "Dịch: Bạn tôi thích đội chiếc nón lá truyền thống này."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 32. better at English / is / than / Nam / his sister. /",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam ______",
+   "answer": "Nam is better at English than his sister.",
+   "acceptedAnswers": [
+    "Nam is better at English than his sister.",
+    "is better at English than his sister."
+   ],
+   "explanation": "'Better' là dạng so sánh hơn của 'good', đi với giới từ 'at' trong cụm 'be good/better at something'. Câu so sánh trình độ tiếng Anh của Nam với chị/em gái.",
+   "hint": "Dùng cấu trúc so sánh hơn với tính từ ngắn/bất quy tắc: S1 + to be + adj-er + than + S2.",
+   "translation": "Dịch: Nam giỏi tiếng Anh hơn chị/em gái của cậu ấy."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 33. cause many problems, / scientists suggest / Because / be stricter laws / to a new place. / there / from / taking plants and animals / to stop people / invasive species /",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because invasive species cause many problems, scientists suggest there be stricter laws to stop people from taking plants and animals to a new place.",
+   "acceptedAnswers": [
+    "Because invasive species cause many problems, scientists suggest there be stricter laws to stop people from taking plants and animals to a new place.",
+    "invasive species cause many problems, scientists suggest there be stricter laws to stop people from taking plants and animals to a new place."
+   ],
+   "explanation": "Sau 'suggest' dùng thức giả định nên động từ của 'there' giữ nguyên dạng 'be' (không chia theo số). Cụm 'stop people from taking...' diễn tả việc ngăn cản hành động đưa sinh vật ngoại lai đến nơi mới.",
+   "hint": "Dùng mệnh đề chỉ nguyên nhân với 'Because', sau đó là mệnh đề giả định 'suggest (that) + S + (should) + V nguyên thể' và 'stop sb from V-ing'.",
+   "translation": "Dịch: Vì các loài xâm lấn gây ra nhiều vấn đề, các nhà khoa học đề xuất cần có luật nghiêm ngặt hơn để ngăn con người đưa thực vật và động vật đến một nơi mới."
+  }
+ ]
+}

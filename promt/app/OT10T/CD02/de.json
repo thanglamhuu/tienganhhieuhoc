@@ -1,0 +1,820 @@
+{
+ "lesson": "Chuyên đề 2: Trọng âm",
+ "order": 2,
+ "description": "Quy tắc trọng âm từ 2 và 3 âm tiết qua dạng bài chọn từ có trọng âm khác.",
+ "source": "rich/cd_baitap.txt (14 chuyên đề ôn vào 10 – phần đáp án bài tập), trang 5–8",
+ "notes": [
+  "Bỏ bài I và IV (đánh dấu trọng âm rồi đọc to) và bài III (xếp từ vào cột theo trọng âm).",
+  "Bài VI (BT 3): nguồn tô cả dòng, không có đáp án → tự giải: 1B artisan, 2B electrician, 3C function, 4D advice, 5A handicraft, 6A museum, 7A relationship, 8C officer, 9D bamboo, 10B career.",
+  "Bỏ gạch chân lạc ở \"speciality\" (BT 3 câu 7) vì đây là bài trọng âm."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 2, bài II"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 2, bài V"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 2, bài VI"
+  },
+  "BT4": {
+   "14": "⚠️ communal có 2 cách đọc: /ˈkɒmjʊnl/ (trọng âm 1) và /kəˈmjuːnl/ (trọng âm 2); đáp án gốc theo cách đọc /kəˈmjuːnl/.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 2, bài VII"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "mcq",
+   "title": "BT 1. Chọn từ có trọng âm khác (từ 2 âm tiết)",
+   "instruction": "Chọn từ có vị trí trọng âm chính khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "enjoy",
+      "seldom",
+      "money",
+      "member"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2.",
+     [
+      "people",
+      "costume",
+      "invite",
+      "country"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3.",
+     [
+      "prepare",
+      "listen",
+      "receive",
+      "begin"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "machine",
+      "nation",
+      "cloudy",
+      "mommy"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5.",
+     [
+      "protect",
+      "person",
+      "village",
+      "actual"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6.",
+     [
+      "never",
+      "happen",
+      "quiet",
+      "attend"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7.",
+     [
+      "morning",
+      "forget",
+      "England",
+      "maybe"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8.",
+     [
+      "award",
+      "lovely",
+      "sunny",
+      "pronoun"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9.",
+     [
+      "peaceful",
+      "labour",
+      "diverse",
+      "wealthy"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10.",
+     [
+      "perhaps",
+      "decide",
+      "cheerful",
+      "relax"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11.",
+     [
+      "famous",
+      "meeting",
+      "alone",
+      "purple"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12.",
+     [
+      "thousand",
+      "Easter",
+      "turkey",
+      "neglect"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13.",
+     [
+      "balloon",
+      "forget",
+      "review",
+      "comment"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14.",
+     [
+      "camping",
+      "discuss",
+      "direct",
+      "remake"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15.",
+     [
+      "symbol",
+      "control",
+      "greasy",
+      "access"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16.",
+     [
+      "listen",
+      "travel",
+      "borrow",
+      "obey"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17.",
+     [
+      "traffic",
+      "agree",
+      "noisy",
+      "student"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18.",
+     [
+      "pavement",
+      "review",
+      "samba",
+      "concert"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19.",
+     [
+      "manner",
+      "tourist",
+      "machine",
+      "action"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20.",
+     [
+      "window",
+      "tourist",
+      "story",
+      "Japan"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Chọn từ có trọng âm khác (từ 3 âm tiết trở lên)",
+   "instruction": "Chọn từ có vị trí trọng âm chính khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "another",
+      "energy",
+      "example",
+      "develop"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "afternoon",
+      "tomorrow",
+      "consider",
+      "pollution"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3.",
+     [
+      "quality",
+      "suggestion",
+      "natural",
+      "yesterday"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "vacation",
+      "abundant",
+      "disaster",
+      "traveling"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5.",
+     [
+      "easily",
+      "Netherlands",
+      "countryside",
+      "convenient"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6.",
+     [
+      "basketball",
+      "recycle",
+      "invasion",
+      "expensive"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7.",
+     [
+      "holiday",
+      "plentiful",
+      "renewable",
+      "atmosphere"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8.",
+     [
+      "happiness",
+      "gathering",
+      "violin",
+      "everyone"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9.",
+     [
+      "family",
+      "difference",
+      "photograph",
+      "protection"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10.",
+     [
+      "opinion",
+      "volunteer",
+      "museum",
+      "comparison"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11.",
+     [
+      "activity",
+      "biogas",
+      "exciting",
+      "conclusion"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12.",
+     [
+      "carnival",
+      "powerful",
+      "envelop",
+      "waterfall"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13.",
+     [
+      "collection",
+      "volleyball",
+      "negative",
+      "dangerous"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14.",
+     [
+      "excursion",
+      "celebrate",
+      "valuable",
+      "motorbike"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15.",
+     [
+      "unfortunate",
+      "advantage",
+      "ambition",
+      "limitation"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16.",
+     [
+      "musician",
+      "enormous",
+      "natural",
+      "improvement"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17.",
+     [
+      "effective",
+      "plentiful",
+      "dangerous",
+      "limited"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18.",
+     [
+      "population",
+      "education",
+      "consumption",
+      "satisfaction"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19.",
+     [
+      "energy",
+      "countryside",
+      "changeable",
+      "volunteer"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20.",
+     [
+      "renewable",
+      "artificial",
+      "unfortunate",
+      "continuous"
+     ],
+     "B"
+    ],
+    [
+     "Câu 21.",
+     [
+      "different",
+      "serious",
+      "effective",
+      "regular"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22.",
+     [
+      "dangerous",
+      "countryside",
+      "energy",
+      "volunteer"
+     ],
+     "D"
+    ],
+    [
+     "Câu 23.",
+     [
+      "incapable",
+      "sincere",
+      "loyalty",
+      "success"
+     ],
+     "C"
+    ],
+    [
+     "Câu 24.",
+     [
+      "development",
+      "satisfaction",
+      "population",
+      "education"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25.",
+     [
+      "attraction",
+      "humorous",
+      "acquaintance",
+      "unselfish"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26.",
+     [
+      "excellent",
+      "marvelous",
+      "familiar",
+      "similar"
+     ],
+     "C"
+    ],
+    [
+     "Câu 27.",
+     [
+      "musician",
+      "scientist",
+      "energy",
+      "biogas"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28.",
+     [
+      "abundant",
+      "wonderful",
+      "convenient",
+      "important"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29.",
+     [
+      "excellent",
+      "dangerous",
+      "plentiful",
+      "polluting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 30.",
+     [
+      "exercise",
+      "calendar",
+      "travelling",
+      "convenience"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Chọn từ có vị trí trọng âm chính khác",
+   "instruction": "Chọn từ có vị trí trọng âm chính khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "community",
+      "artisan",
+      "attraction",
+      "protection"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "delivery",
+      "electrician",
+      "facility",
+      "original"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3.",
+     [
+      "police",
+      "preserve",
+      "function",
+      "remind"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4.",
+     [
+      "suburb",
+      "tourist",
+      "fragrance",
+      "advice"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5.",
+     [
+      "handicraft",
+      "congestion",
+      "protection",
+      "commuter"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6.",
+     [
+      "museum",
+      "handicraft",
+      "pottery",
+      "symbolize"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7.",
+     [
+      "relationship",
+      "speciality",
+      "information",
+      "individual"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8.",
+     [
+      "collector",
+      "equipment",
+      "officer",
+      "occasion"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9.",
+     [
+      "garbage",
+      "litter",
+      "rubbish",
+      "bamboo"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10.",
+     [
+      "shorten",
+      "career",
+      "function",
+      "fragrance"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Chọn từ có vị trí trọng âm chính khác",
+   "instruction": "Chọn từ có vị trí trọng âm chính khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "traffic",
+      "online",
+      "itchy",
+      "dusty"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "terrible",
+      "attractive",
+      "interesting",
+      "dangerous"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3.",
+     [
+      "reliable",
+      "comfortable",
+      "convenient",
+      "amenities"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "leftover",
+      "livable",
+      "congestion",
+      "properly"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5.",
+     [
+      "process",
+      "metro",
+      "pricey",
+      "advance"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6.",
+     [
+      "mental",
+      "delay",
+      "advise",
+      "awake"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7.",
+     [
+      "additional",
+      "anxiety",
+      "appropriate",
+      "optimistic"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8.",
+     [
+      "accomplish",
+      "assignment",
+      "distraction",
+      "minimise"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9.",
+     [
+      "counsellor",
+      "physical",
+      "maintaining",
+      "organise"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10.",
+     [
+      "manage",
+      "result",
+      "habit",
+      "punish"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11.",
+     [
+      "building",
+      "structure",
+      "basic",
+      "report"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12.",
+     [
+      "modern",
+      "complete",
+      "ancient",
+      "barefoot"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13.",
+     [
+      "worship",
+      "promote",
+      "believe",
+      "preserve"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14.",
+     [
+      "communal",
+      "monument",
+      "occupied",
+      "heritage"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15.",
+     [
+      "ingredient",
+      "associate",
+      "generation",
+      "significant"
+     ],
+     "C"
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "BT4": {
+   "10": {
+    "hint": "Ba từ là danh từ / động từ hai âm tiết nhấn âm 1; tìm từ có trọng âm rơi vào âm tiết thứ hai."
+   },
+   "13": {
+    "hint": "Động từ hai âm tiết thường nhấn âm 2; tìm từ là ngoại lệ nhấn âm 1."
+   }
+  }
+ }
+}

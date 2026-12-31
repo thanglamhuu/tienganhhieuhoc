@@ -1,0 +1,434 @@
+{
+ "lesson": "Chuyên đề 1: Phát âm",
+ "order": 1,
+ "description": "Phân biệt nguyên âm /æ/, /ɑː/, /e/ và /aʊ/, /əʊ/, /eə/ qua dạng bài chọn từ có phần gạch chân phát âm khác.",
+ "source": "rich/cd_baitap.txt (14 chuyên đề ôn vào 10 – phần đáp án bài tập), trang 2–4",
+ "notes": [
+  "Bỏ các bài xếp từ vào cột theo âm (phần A bài I, phần B bài I) và bài luyện đọc câu (phần A bài II, phần B bài II).",
+  "Nguồn ghi chú: craftsman, last có 2 cách đọc (/ɑː/ và /æ/) – không ảnh hưởng đáp án."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài III"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài IV"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài V"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài III"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài IV"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "mcq",
+   "title": "BT 1. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "p<u>ai</u>d",
+      "l<u>ai</u>d",
+      "s<u>ai</u>d",
+      "m<u>ai</u>d"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2.",
+     [
+      "st<u>a</u>rt",
+      "<u>a</u>pple",
+      "fl<u>a</u>t",
+      "h<u>a</u>ppy"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3.",
+     [
+      "f<u>a</u>mily",
+      "m<u>a</u>ny",
+      "gr<u>a</u>nd",
+      "tr<u>a</u>vel"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "<u>a</u>rticle",
+      "gl<u>a</u>ss",
+      "d<u>a</u>rk",
+      "c<u>a</u>t"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5.",
+     [
+      "b<u>a</u>g",
+      "f<u>a</u>ntastic",
+      "ch<u>a</u>t",
+      "<u>a</u>ny"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6.",
+     [
+      "h<u>a</u>nd",
+      "fr<u>a</u>grance",
+      "c<u>a</u>rry",
+      "attr<u>a</u>ction"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7.",
+     [
+      "f<u>a</u>cility",
+      "p<u>a</u>ss",
+      "g<u>ar</u>bage",
+      "<u>ar</u>tisan"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8.",
+     [
+      "f<u>u</u>nction",
+      "r<u>u</u>n",
+      "c<u>u</u>t",
+      "aut<u>u</u>mn"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9.",
+     [
+      "d<u>e</u>livery",
+      "<u>e</u>lectrician",
+      "pott<u>e</u>ry",
+      "r<u>e</u>mind"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10.",
+     [
+      "<u>a</u>rtisan",
+      "cr<u>a</u>ftsman",
+      "g<u>a</u>rbage",
+      "fr<u>a</u>grance"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "p<u>a</u>rk",
+      "<u>a</u>dvice",
+      "f<u>a</u>cility",
+      "<u>a</u>round"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2.",
+     [
+      "attr<u>a</u>ction",
+      "wr<u>a</u>p",
+      "h<u>a</u>ndicraft",
+      "tr<u>a</u>dition"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3.",
+     [
+      "g<u>a</u>rbage",
+      "<u>a</u>rtisan",
+      "loc<u>a</u>l",
+      "l<u>a</u>st"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4.",
+     [
+      "sp<u>e</u>ciality",
+      "pott<u>e</u>ry",
+      "coll<u>e</u>ctor",
+      "prot<u>e</u>ct"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5.",
+     [
+      "<u>e</u>lectrician",
+      "tick<u>e</u>t",
+      "<u>e</u>nvironment",
+      "ch<u>e</u>ck-up"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Chọn từ có phần gạch chân phát âm khác (/æ/, /ɑː/, /e/)",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "g<u>a</u>rden",
+      "<u>a</u>rtist",
+      "c<u>a</u>ndy",
+      "dr<u>a</u>ma"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2.",
+     [
+      "st<u>a</u>mp",
+      "m<u>a</u>tch",
+      "s<u>a</u>nd",
+      "st<u>a</u>rt"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3.",
+     [
+      "l<u>a</u>mp",
+      "m<u>a</u>ny",
+      "<u>a</u>ngry",
+      "c<u>a</u>mp"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "gr<u>a</u>mmar",
+      "<u>a</u>nimal",
+      "<u>a</u>ccess",
+      "h<u>a</u>rvest"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5.",
+     [
+      "c<u>a</u>rry",
+      "l<u>a</u>rge",
+      "ap<u>a</u>rt",
+      "p<u>a</u>rk"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6.",
+     [
+      "c<u>a</u>shier",
+      "p<u>a</u>rty",
+      "tr<u>a</u>ffic",
+      "<u>a</u>ctress"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7.",
+     [
+      "m<u>a</u>tter",
+      "gar<u>a</u>ge",
+      "f<u>a</u>ntastic",
+      "attr<u>a</u>ctive"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8.",
+     [
+      "<u>a</u>ccident",
+      "tr<u>a</u>vel",
+      "l<u>a</u>nguage",
+      "prep<u>a</u>re"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9.",
+     [
+      "pl<u>ea</u>sure",
+      "w<u>ea</u>ther",
+      "sp<u>ea</u>ker",
+      "f<u>ea</u>ther"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10.",
+     [
+      "<u>a</u>nybody",
+      "<u>a</u>ncestor",
+      "n<u>a</u>tural",
+      "c<u>a</u>lendar"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Chọn từ có phần gạch chân phát âm khác (/aʊ/, /əʊ/, /eə/)",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "r<u>ow</u>",
+      "br<u>ow</u>n",
+      "d<u>ow</u>n",
+      "c<u>ow</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2.",
+     [
+      "p<u>ea</u>r",
+      "b<u>ea</u>r",
+      "w<u>ea</u>r",
+      "<u>ea</u>ger"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3.",
+     [
+      "g<u>o</u>",
+      "s<u>o</u>",
+      "d<u>o</u>",
+      "n<u>o</u>te"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4.",
+     [
+      "c<u>a</u>re",
+      "p<u>a</u>ckage",
+      "r<u>a</u>re",
+      "sh<u>a</u>re"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5.",
+     [
+      "ar<u>ou</u>nd",
+      "s<u>ou</u>th",
+      "l<u>ou</u>d",
+      "en<u>ou</u>gh"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT5",
+   "kind": "mcq",
+   "title": "BT 5. Chọn từ có phần gạch chân phát âm khác (/aʊ/, /əʊ/, /eə/)",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "b<u>ea</u>r",
+      "n<u>ea</u>r",
+      "w<u>ea</u>r",
+      "p<u>ea</u>r"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "sl<u>ow</u>ly",
+      "d<u>ow</u>ntown",
+      "p<u>ow</u>er",
+      "cr<u>ow</u>ded"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3.",
+     [
+      "c<u>oa</u>st",
+      "upl<u>oa</u>d",
+      "abr<u>oa</u>d",
+      "r<u>oa</u>dside"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4.",
+     [
+      "h<u>o</u>me",
+      "sh<u>o</u>pping",
+      "c<u>o</u>mb",
+      "l<u>o</u>cate"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5.",
+     [
+      "d<u>ou</u>ble",
+      "c<u>ou</u>ncil",
+      "s<u>ou</u>theast",
+      "th<u>ou</u>sand"
+     ],
+     "A"
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "BT2": {
+   "4": {
+    "explain": "**pottery** /ˈpɒtəri/: chữ e đọc là /ə/ (âm yếu). Ba từ còn lại có e đọc là /e/: **speciality** /ˌspeʃiˈæləti/, **collector** /kəˈlektə/, **protect** /prəˈtekt/."
+   },
+   "5": {
+    "explain": "**check-up** /ˈtʃek ʌp/: chữ e đọc là /e/. Ba từ còn lại có e đọc là /ɪ/: **electrician** /ɪˌlekˈtrɪʃn/, **ticket** /ˈtɪkɪt/, **environment** /ɪnˈvaɪrənmənt/."
+   }
+  },
+  "BT1": {
+   "9": {
+    "explain": "**pottery** /ˈpɒtəri/: chữ e nằm ở âm tiết không nhấn, đọc là /ə/. Ba từ còn lại có e đọc là /ɪ/: **delivery** /dɪˈlɪvəri/, **electrician** /ɪˌlekˈtrɪʃn/, **remind** /rɪˈmaɪnd/."
+   }
+  }
+ }
+}

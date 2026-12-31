@@ -1,0 +1,159 @@
+{
+ "title": "BT 4. Điền giới từ chỉ nơi chốn at / in / on",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền at, in hoặc on vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "They were [gap] home yesterday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 5, bài IV Dùng \"at\" trong cụm cố định \"at home\" để chỉ ở nhà."
+    }
+   ],
+   "hint": "Cụm từ cố định chỉ trạng thái có mặt trong nhà, không có mạo từ đứng trước danh từ.",
+   "translation": "Dịch: Hôm qua họ ở nhà."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "Her café is [gap] the end of the street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng \"at\" trong cụm \"at the end of\" để chỉ vị trí tại điểm cuối của con đường."
+    }
+   ],
+   "hint": "Xác định xem người nói xem vị trí cuối con đường như một điểm mốc hay phần bên trong đầu/cuối.",
+   "translation": "Dịch: Quán cà phê của cô ấy nằm ở cuối con đường."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "Can you see the green hat [gap] that shelf?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng \"on\" vì chiếc mũ nằm trên bề mặt của cái kệ."
+    }
+   ],
+   "hint": "Chú ý bề mặt phẳng nằm ngang nơi đồ vật được đặt lên.",
+   "translation": "Dịch: Bạn có thấy chiếc mũ màu xanh lá trên cái kệ đó không?"
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "Mary lives [gap] Ho Chi Minh City.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước tên thành phố lớn để chỉ nơi cư trú bên trong phạm vi đô thị."
+    }
+   ],
+   "hint": "Cân nhắc giới từ dùng cho không gian rộng lớn như thành phố hay tỉnh.",
+   "translation": "Dịch: Mary sống ở Thành phố Hồ Chí Minh."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "I often surf the Internet when I’m [gap] the bus.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng \"on\" với các phương tiện công cộng lớn như xe buýt (\"on the bus\")."
+    }
+   ],
+   "hint": "Nhớ quy tắc giới từ cho phương tiện giao thông công cộng có thể đi lại bên trong.",
+   "translation": "Dịch: Tôi thường lướt mạng khi đang ở trên xe buýt."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "My family were [gap] Canada last summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước tên quốc gia để chỉ ở trong lãnh thổ nước đó."
+    }
+   ],
+   "hint": "Nghĩ đến giới từ chỉ không gian bao trùm cho tên một quốc gia.",
+   "translation": "Dịch: Gia đình tôi đã ở Canada vào mùa hè năm ngoái."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "Turn right and the supermarket is [gap] the left.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng \"on\" trong cụm cố định \"on the left\" để chỉ phía bên trái."
+    }
+   ],
+   "hint": "Học thuộc cụm chỉ phương hướng khi chỉ vị trí bên trái hoặc bên phải.",
+   "translation": "Dịch: Rẽ phải và siêu thị nằm ở bên trái."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "All the stories [gap] the book are very interesting.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" để chỉ nội dung nằm bên trong quyển sách."
+    }
+   ],
+   "hint": "Xem nội dung nằm bên trong một vật có trang bìa như quyển sách.",
+   "translation": "Dịch: Tất cả những câu chuyện trong cuốn sách đều rất thú vị."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "She was [gap] the airport one hour ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng \"at\" trong cụm \"at the airport\" để chỉ có mặt tại khu vực sân bay."
+    }
+   ],
+   "hint": "Xác định địa điểm công cộng được xem như một điểm đến hoặc mốc hoạt động.",
+   "translation": "Dịch: Cô ấy đã ở sân bay một giờ trước."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "He works [gap] 58 Hai Ba Trung Street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng \"at\" trước địa chỉ cụ thể có cả số nhà và tên đường."
+    }
+   ],
+   "hint": "Quan sát địa chỉ có kèm số nhà cụ thể đứng trước tên đường.",
+   "translation": "Dịch: Anh ấy làm việc tại số 58 đường Hai Bà Trưng."
+  }
+ ]
+}

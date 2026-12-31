@@ -1,0 +1,489 @@
+{
+ "title": "BT 3. Chia dạng đúng của động từ (V / to V / V-ing)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền dạng đúng của động từ trong ngoặc: V (nguyên mẫu không to), to V hoặc V-ing.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "She can [gap] (sing) quite well.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "sing"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 4, bài III Sau động từ khuyết thiếu 'can', dùng động từ nguyên mẫu không 'to' (bare infinitive)."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu (can), động từ chia ở dạng nguyên mẫu không 'to'.",
+   "translation": "Dịch: Cô ấy có thể hát khá hay."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "I used to [gap] (live) in a caravan.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "live"
+     ],
+     "explanation": "Cụm 'used to' chỉ thói quen/trạng thái trong quá khứ theo sau là động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "Cấu trúc diễn tả thói quen trong quá khứ 'used to + ...' đi với động từ nguyên mẫu.",
+   "translation": "Dịch: Tôi từng sống trong một chiếc xe nhà lưu động."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "You ought [gap] (go) today. It may [gap] (rain) tomorrow.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "'Ought' đi với 'to + V' để chỉ lời khuyên."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "rain"
+     ],
+     "explanation": "Sau 'may' dùng động từ nguyên mẫu không 'to' để chỉ khả năng có thể xảy ra."
+    }
+   ],
+   "hint": "Chú ý 'ought' luôn có 'to', còn 'may' là động từ khuyết thiếu.",
+   "translation": "Dịch: Hôm nay bạn nên đi. Ngày mai trời có thể mưa."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "May I [gap] (use) your phone?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "use"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'may' trong câu hỏi xin phép dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "Câu hỏi xin phép với động từ khuyết thiếu 'may' đi với động từ nguyên mẫu.",
+   "translation": "Dịch: Tôi có thể dùng điện thoại của bạn được không?"
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "My mother loves [gap] (watch) Korean movies.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "watching",
+      "to watch"
+     ],
+     "explanation": "'Love' chấp nhận cả V-ing và to V; đáp án đã cho 'watching/to watch' là hợp lệ."
+    }
+   ],
+   "hint": "Động từ chỉ sở thích 'love' có thể đi với cả danh động từ và động từ nguyên mẫu có 'to'.",
+   "translation": "Dịch: Mẹ tôi thích xem phim Hàn Quốc."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "If you want [gap] (get) there, you should [gap] (start) at once.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to get"
+     ],
+     "explanation": "'Want' theo sau là 'to + V'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "start"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'should' dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "'Want' đi với động từ có 'to', còn 'should' là động từ khuyết thiếu.",
+   "translation": "Dịch: Nếu bạn muốn đến đó, bạn nên xuất phát ngay."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "You'll be able [gap] (do) it yourself when you are older.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to do"
+     ],
+     "explanation": "Cấu trúc 'be able to + V' diễn tả khả năng làm điều gì."
+    }
+   ],
+   "hint": "Cụm 'be able' có cấu trúc tương đương 'can' nhưng cần 'to' trước động từ.",
+   "translation": "Dịch: Khi lớn hơn, bạn sẽ có thể tự làm việc đó."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "Will you help me [gap] (move) the bookcase?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to move",
+      "move"
+     ],
+     "explanation": "'Help + O' có thể đi với cả 'to V' và 'V'; đáp án đã cho 'to move/move' là hợp lệ."
+    }
+   ],
+   "hint": "Động từ 'help' có thể đi với tân ngữ rồi theo sau bởi hai dạng nguyên mẫu.",
+   "translation": "Dịch: Bạn giúp tôi di chuyển giá sách được không?"
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "He wouldn't let my baby [gap] (play) with his gold watch.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "play"
+     ],
+     "explanation": "Sau 'let + O', dùng động từ nguyên mẫu không 'to' (không dùng 'to play')."
+    }
+   ],
+   "hint": "Cấu trúc 'let + tân ngữ + ...' dùng động từ nguyên mẫu không có 'to'.",
+   "translation": "Dịch: Anh ấy không cho em bé của tôi chơi với chiếc đồng hồ vàng của anh ấy."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "Could you [gap] (tell) me the time, please?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "tell"
+     ],
+     "explanation": "Sau 'Could you' trong câu yêu cầu/đề nghị dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "Câu đề nghị lịch sự bắt đầu bằng 'Could you' cần động từ nguyên mẫu.",
+   "translation": "Dịch: Làm ơn cho tôi biết mấy giờ rồi được không?"
+  },
+  {
+   "id": "bt3_11",
+   "sentence": "The children are interested in [gap] (watch) cartoons.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "watching"
+     ],
+     "explanation": "Giới từ 'in' yêu cầu danh động từ (V-ing) theo sau."
+    }
+   ],
+   "hint": "Sau giới từ 'in' trong cụm 'be interested in', động từ phải thêm -ing.",
+   "translation": "Dịch: Bọn trẻ thích xem phim hoạt hình."
+  },
+  {
+   "id": "bt3_12",
+   "sentence": "He told me [gap] [gap] (try) (come) early.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to try"
+     ],
+     "explanation": "'Tell + O + to V' dùng để truyền đạt lời yêu cầu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to come"
+     ],
+     "explanation": "'Try + to V' mang nghĩa cố gắng làm điều gì."
+    }
+   ],
+   "hint": "'Tell + tân ngữ' và 'try' (cố gắng làm gì) đều dùng cấu trúc có 'to'.",
+   "translation": "Dịch: Anh ấy bảo tôi cố gắng đến sớm."
+  },
+  {
+   "id": "bt3_13",
+   "sentence": "We are looking forward to [gap] (read) your new book.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reading"
+     ],
+     "explanation": "'To' trong 'look forward to' là giới từ nên động từ theo sau phải ở dạng V-ing."
+    }
+   ],
+   "hint": "Cẩn thận với 'to' ở cuối 'look forward to'—đây là giới từ, không phải dấu hiệu nguyên mẫu.",
+   "translation": "Dịch: Chúng tôi đang mong được đọc cuốn sách mới của bạn."
+  },
+  {
+   "id": "bt3_14",
+   "sentence": "I don’t enjoy [gap] (go) to the dentist.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "'Enjoy' đi với V-ing để diễn tả việc thích làm gì."
+    }
+   ],
+   "hint": "Động từ 'enjoy' thường đi kèm danh động từ chỉ hoạt động.",
+   "translation": "Dịch: Tôi không thích đi nha sĩ."
+  },
+  {
+   "id": "bt3_15",
+   "sentence": "Would you mind [gap] (write) your name and address here?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "writing"
+     ],
+     "explanation": "Sau 'Would you mind', dùng V-ing để diễn tả lời nhờ vả lịch sự."
+    }
+   ],
+   "hint": "Cấu trúc 'Would you mind' luôn theo sau bởi danh động từ.",
+   "translation": "Dịch: Bạn vui lòng viết tên và địa chỉ của bạn vào đây được không?"
+  },
+  {
+   "id": "bt3_16",
+   "sentence": "There might [gap] (be) living creatures living in Mars.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'might', dùng động từ nguyên mẫu 'be'."
+    }
+   ],
+   "hint": "Động từ khuyết thiếu 'might' đi với dạng nguyên mẫu của 'to be'.",
+   "translation": "Dịch: Có thể có sinh vật sống trên sao Hỏa."
+  },
+  {
+   "id": "bt3_17",
+   "sentence": "I suggest [gap] (hold) another meeting next week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "holding"
+     ],
+     "explanation": "'Suggest' đi trực tiếp với V-ing khi đề xuất một hoạt động chung."
+    }
+   ],
+   "hint": "Động từ 'suggest' khi không có mệnh đề 'that' thường đi với V-ing.",
+   "translation": "Dịch: Tôi đề nghị tổ chức một cuộc họp khác vào tuần tới."
+  },
+  {
+   "id": "bt3_18",
+   "sentence": "I’m sorry sir, I’m late, but I promise [gap] (not / be) late again.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "not to be"
+     ],
+     "explanation": "'Promise + (not) to V' dùng để hứa làm hoặc không làm gì."
+    }
+   ],
+   "hint": "Động từ 'promise' đi với động từ có 'to'; dạng phủ định đặt 'not' trước 'to'.",
+   "translation": "Dịch: Xin lỗi ngài, tôi đến muộn, nhưng tôi hứa sẽ không đến muộn nữa."
+  },
+  {
+   "id": "bt3_19",
+   "sentence": "Would you mind [gap] (show) me how [gap] (work) the new machine?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "showing"
+     ],
+     "explanation": "'Would you mind' đi với V-ing."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to work"
+     ],
+     "explanation": "Cấu trúc 'how + to V' chỉ cách thức thực hiện hành động."
+    }
+   ],
+   "hint": "'Would you mind' dùng V-ing, còn cụm từ để hỏi 'how' thường đi với 'to V'.",
+   "translation": "Dịch: Bạn vui lòng chỉ cho tôi cách vận hành chiếc máy mới được không?"
+  },
+  {
+   "id": "bt3_20",
+   "sentence": "I’d like [gap] (warn) you that the test is going to be difficult.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to warn"
+     ],
+     "explanation": "'Would like + to V' diễn tả mong muốn lịch sự."
+    }
+   ],
+   "hint": "Cụm 'would like' tương đương 'want' về cấu trúc động từ theo sau.",
+   "translation": "Dịch: Tôi muốn cảnh báo bạn rằng bài kiểm tra sẽ khó đấy."
+  },
+  {
+   "id": "bt3_21",
+   "sentence": "I dislike [gap] (be) invited to parties where there is loud music.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "'Dislike' đi với V-ing; vì chủ ngữ 'I' nhận hành động được mời nên dùng dạng bị động 'being (invited)'."
+    }
+   ],
+   "hint": "'Dislike' cần V-ing, đồng thời ý câu mang sắc thái bị động (được mời).",
+   "translation": "Dịch: Tôi không thích được mời đến những bữa tiệc có nhạc lớn."
+  },
+  {
+   "id": "bt3_22",
+   "sentence": "We must [gap] (tell) him the truth.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "tell"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'must', dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "'Must' là động từ khuyết thiếu bắt buộc, theo sau là nguyên mẫu không 'to'.",
+   "translation": "Dịch: Chúng tôi phải nói cho anh ấy biết sự thật."
+  },
+  {
+   "id": "bt3_23",
+   "sentence": "I enjoy [gap] (walk) in the rain.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "walking"
+     ],
+     "explanation": "'Enjoy' đi với V-ing."
+    }
+   ],
+   "hint": "Động từ 'enjoy' theo sau bởi danh động từ chỉ hoạt động.",
+   "translation": "Dịch: Tôi thích đi dạo dưới mưa."
+  },
+  {
+   "id": "bt3_24",
+   "sentence": "She can’t afford [gap] (buy) a car.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to buy"
+     ],
+     "explanation": "'Can't afford + to V' diễn tả không đủ tiền hoặc điều kiện để làm gì."
+    }
+   ],
+   "hint": "Cụm 'can't afford' (không đủ khả năng chi trả) luôn đi với 'to V'.",
+   "translation": "Dịch: Cô ấy không đủ tiền mua ô tô."
+  },
+  {
+   "id": "bt3_25",
+   "sentence": "I decided [gap] (go) on Saturday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "'Decide + to V' diễn tả quyết định làm gì."
+    }
+   ],
+   "hint": "Động từ 'decide' (quyết định) đi với động từ nguyên mẫu có 'to'.",
+   "translation": "Dịch: Tôi quyết định đi vào thứ Bảy."
+  },
+  {
+   "id": "bt3_26",
+   "sentence": "We must [gap] (study) harder for the exam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "study"
+     ],
+     "explanation": "Sau động từ khuyết thiếu 'must', dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "Sau 'must', động từ giữ nguyên dạng gốc không thêm 'to'.",
+   "translation": "Dịch: Chúng tôi phải học chăm chỉ hơn cho kỳ thi."
+  },
+  {
+   "id": "bt3_27",
+   "sentence": "Remember [gap] (post) the letters.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to post"
+     ],
+     "explanation": "'Remember + to V' nghĩa là nhớ phải làm một việc chưa thực hiện."
+    }
+   ],
+   "hint": "Động từ 'remember' khi nói về việc cần làm trong tương lai sẽ dùng 'to V'.",
+   "translation": "Dịch: Nhớ gửi những lá thư nhé."
+  },
+  {
+   "id": "bt3_28",
+   "sentence": "I’m sorry for [gap] (keep) you late.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "keeping"
+     ],
+     "explanation": "Giới từ 'for' yêu cầu V-ing theo sau."
+    }
+   ],
+   "hint": "Sau giới từ 'for' trong 'be sorry for', động từ chia ở dạng V-ing.",
+   "translation": "Dịch: Tôi xin lỗi vì đã làm bạn trễ giờ."
+  },
+  {
+   "id": "bt3_29",
+   "sentence": "You should [gap] (do) morning exercises to keep fit.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Sau 'should', dùng động từ nguyên mẫu không 'to'."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu 'should', dùng động từ nguyên mẫu không 'to'.",
+   "translation": "Dịch: Bạn nên tập thể dục buổi sáng để giữ dáng."
+  },
+  {
+   "id": "bt3_30",
+   "sentence": "My father used [gap] (live) on a farm when he was a child.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to live"
+     ],
+     "explanation": "'Used + to V' diễn tả trạng thái/thói quen từng tồn tại trong quá khứ."
+    }
+   ],
+   "hint": "Khác với 'be/get used to', 'used' đứng một mình chỉ quá khứ đi với 'to V'.",
+   "translation": "Dịch: Bố tôi từng sống ở nông trại khi còn nhỏ."
+  }
+ ]
+}

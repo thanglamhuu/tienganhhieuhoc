@@ -1,0 +1,99 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với \"for\" để chỉ hành động bắt đầu trong quá khứ và kéo dài đến hiện tại.",
+  "explain": "Chuyển từ \"started + V-ing + mốc thời gian ago\" sang thì hiện tại hoàn thành (has + V3/ed) hoặc hiện tại hoàn thành tiếp diễn (has been + V-ing) kèm \"for + khoảng thời gian\".",
+  "alt": [
+   "Mary has worked at this company for 5 years.",
+   "Mary has been working at this company for five years.",
+   "Mary has worked at this company for five years."
+  ],
+  "vi": "Mary đã làm việc tại công ty này được 5 năm."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng cụm động từ \"pass down\" hoặc \"pass on\" (có thể tách tân ngữ) với nghĩa truyền lại kỹ năng cho thế hệ sau.",
+  "explain": "Thay \"gave ... to\" bằng cụm động từ \"pass down\" hoặc \"pass on\" (truyền lại, trao lại). Tân ngữ danh từ có thể đứng giữa hoặc sau cụm động từ.",
+  "alt": [
+   "My parents passed the skills down to my brother and me.",
+   "My parents passed on the skills to my brother and me.",
+   "My parents passed the skills on to my brother and me."
+  ],
+  "vi": "Bố mẹ tôi đã truyền lại những kỹ năng đó cho anh/em trai tôi và tôi."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc \"such + (a/an) + adj + danh từ + that + mệnh đề\" để diễn tả mức độ gây ra kết quả.",
+  "explain": "Chuyển \"so + adj + that\" sang \"such + a/an + adj + danh từ đếm được số ít + that\" để giữ nguyên ý bài kiểm tra quá khó đến mức không làm kịp.",
+  "alt": [],
+  "vi": "Đó là một bài kiểm tra khó đến mức tôi không thể làm xong đúng giờ."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng \"Unless\" (= If ... not) ở mệnh đề điều kiện loại 1 và giữ nguyên mệnh đề chính.",
+  "explain": "\"Unless\" mang nghĩa phủ định \"nếu không\", nên thay thế trực tiếp cho \"If ... don't/doesn't\". Mệnh đề kết quả dùng thì tương lai đơn như câu gốc.",
+  "alt": [
+   "Unless you take an umbrella, you will get wet."
+  ],
+  "vi": "Trừ khi bạn mang ô, bạn sẽ bị ướt."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Dùng liên từ \"Although\" đứng trước mệnh đề chỉ sự nhượng bộ (chủ ngữ + động từ), bỏ \"but\".",
+  "explain": "\"Although\" nối hai mệnh đề tương phản giống \"but\", nhưng không dùng cả \"although\" và \"but\" trong cùng một câu. Giữ nguyên thì quá khứ đơn của hai mệnh đề.",
+  "alt": [],
+  "vi": "Mặc dù Tom rất buồn ngủ, cậu ấy vẫn thức khuya để hoàn thành dự án."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Sau \"Because of\" dùng cụm danh từ (tính từ sở hữu/mạo từ + tính từ + danh từ) thay cho mệnh đề nguyên nhân.",
+  "explain": "Chuyển mệnh đề \"it was raining heavily\" thành cụm danh từ \"the heavy rain\" để phù hợp với giới từ \"because of\". Mệnh đề chính giữ nguyên thì quá khứ đơn.",
+  "alt": [
+   "Because of the heavy rain, she stayed at home."
+  ],
+  "vi": "Vì mưa lớn nên cô ấy đã ở nhà."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Dùng mệnh đề \"that\" sau \"suggest\" với động từ nguyên mẫu (hoặc \"should + V\") để đưa ra lời đề nghị.",
+  "explain": "Cấu trúc \"suggest that + S + (should) + V_inf\" dùng để gợi ý hành động cho cả nhóm. Trong tiếng Anh Anh có thể viết \"organise\" thay cho \"organize\".",
+  "alt": [
+   "I suggest that we should organize a picnic this weekend.",
+   "I suggest that we organise a picnic this weekend."
+  ],
+  "vi": "Tôi đề nghị chúng ta tổ chức một buổi dã ngoại vào cuối tuần này."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Dùng đại từ quan hệ \"whose\" để nối danh từ chỉ sở hữu (his students) vào mệnh đề quan hệ.",
+  "explain": "Thay tính từ sở hữu \"His\" bằng \"whose\" để tạo mệnh đề quan hệ bổ nghĩa cho \"The teacher\". Giữ trọn vẹn mệnh đề chính \"The teacher ... is very kind\".",
+  "alt": [],
+  "vi": "Người thầy mà học sinh của thầy rất yêu quý thì rất tốt bụng."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Dùng câu ước cho hiện tại/tương lai gần với \"could + V_inf\" để diễn tả điều không thể thực hiện.",
+  "explain": "Khi muốn ước thay đổi khả năng ở hiện tại hoặc cuối tuần này, dùng cấu trúc \"wish + S + could + V_inf\". Bỏ phần cảm thán \"It's a pity!\".",
+  "alt": [],
+  "vi": "Tôi ước mình có thể về thăm ông bà vào cuối tuần này."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Chuyển câu hỏi có từ để hỏi sang gián tiếp: giữ \"where\", đổi ngôi, lùi thì (will -> would) và dùng trật tự câu kể.",
+  "explain": "Trong câu tường thuật dạng Wh-question, không đảo trợ động từ lên trước chủ ngữ; đổi \"we\" thành \"they\", \"will\" thành \"would\", và \"this\" thành \"that\".",
+  "alt": [
+   "Nam asked his sister where they would go that summer."
+  ],
+  "vi": "Nam hỏi chị/em gái rằng họ sẽ đi đâu vào kỳ nghỉ hè đó."
+ }
+]

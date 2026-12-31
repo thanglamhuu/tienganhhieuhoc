@@ -1,0 +1,279 @@
+[
+ {
+  "n": 1,
+  "check": "Có thể dùng 'is going to go' nếu là kế hoạch đã đặt lịch, nhưng 'will go' phù hợp yêu cầu thì tương lai đơn.",
+  "hint": "Dấu hiệu 'Tomorrow' gợi ý hành động xảy ra trong tương lai.",
+  "explain": [
+   "Trạng từ 'Tomorrow' chỉ thời điểm tương lai nên dùng cấu trúc tương lai đơn với 'will' + động từ nguyên thể."
+  ],
+  "alt": [
+   [
+    "is going to go"
+   ]
+  ],
+  "vi": "Ngày mai, cô ấy sẽ đi nha sĩ."
+ },
+ {
+  "n": 2,
+  "check": "Có thể dùng 'are going to have' nếu đã chuẩn bị trước, nhưng 'will have' đúng với chuyên đề tương lai đơn.",
+  "hint": "Cụm từ 'next Saturday' báo hiệu thời gian ở tương lai.",
+  "explain": [
+   "Cụm 'next Saturday' chỉ tương lai nên dùng 'will have' theo yêu cầu chia thì tương lai đơn."
+  ],
+  "alt": [
+   [
+    "are going to have"
+   ]
+  ],
+  "vi": "Chúng tôi sẽ tổ chức một bữa tiệc vào thứ Bảy tới."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Trạng từ 'later' chỉ một thời điểm sắp tới trong tương lai.",
+  "explain": [
+   "'Later' biểu thị thời điểm sau hiện tại, phù hợp với thì tương lai đơn 'will meet'."
+  ],
+  "alt": [
+   [
+    "is going to meet"
+   ]
+  ],
+  "vi": "Anh ấy sẽ gặp bạn bè của mình sau đó."
+ },
+ {
+  "n": 4,
+  "check": "Trong ngữ cảnh 'by tonight' (trước tối nay), thì tương lai hoàn thành 'will have finished' tự nhiên hơn, dù 'will finish' vẫn chấp nhận được ở mức cơ bản.",
+  "hint": "Cụm 'by tonight' chỉ mốc hoàn tất trước một thời điểm trong tương lai.",
+  "explain": [
+   "Dù bài tập yêu cầu tương lai đơn ('will finish'), 'by tonight' thường dùng tương lai hoàn thành để nhấn mạnh sự hoàn tất trước tối nay."
+  ],
+  "alt": [
+   [
+    "will have finished"
+   ]
+  ],
+  "vi": "Tôi sẽ đọc xong cuốn sách này trước tối nay."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Cụm 'next weekend' chỉ thời gian ở tương lai.",
+  "explain": [
+   "'Next weekend' là dấu hiệu thời gian tương lai nên dùng 'will visit'."
+  ],
+  "alt": [
+   [
+    "are going to visit"
+   ]
+  ],
+  "vi": "Họ sẽ thăm ông bà vào cuối tuần tới."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Cụm 'next month' chỉ tháng sắp tới.",
+  "explain": [
+   "'Next month' báo hiệu tương lai nên dùng 'will start'."
+  ],
+  "alt": [
+   [
+    "is going to start"
+   ]
+  ],
+  "vi": "Cô ấy sẽ bắt đầu công việc mới vào tháng tới."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Cụm 'next year' chỉ năm sau.",
+  "explain": [
+   "'Next year' chỉ thời điểm tương lai nên chia 'will travel'."
+  ],
+  "alt": [
+   [
+    "are going to travel"
+   ]
+  ],
+  "vi": "Chúng tôi sẽ đi du lịch Ý vào năm tới."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Trạng từ 'soon' chỉ hành động sẽ xảy ra sớm trong tương lai.",
+  "explain": [
+   "'Soon' là dấu hiệu phổ biến của thì tương lai đơn, dùng 'will buy'."
+  ],
+  "alt": [
+   [
+    "is going to buy"
+   ]
+  ],
+  "vi": "Anh ấy sẽ sớm mua một chiếc xe hơi mới."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Câu có 'not' và 'tomorrow' cần dạng phủ định của thì tương lai đơn.",
+  "explain": [
+   "Với 'tomorrow' và 'not', dạng phủ định tương lai đơn là 'won’t come' hoặc 'will not come'."
+  ],
+  "alt": [
+   [
+    "aren’t going to come",
+    "are not going to come"
+   ]
+  ],
+  "vi": "Họ sẽ không đến bữa tiệc vào ngày mai."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Cụm 'next week' chỉ tuần sắp tới.",
+  "explain": [
+   "'Next week' chỉ tương lai nên dùng 'will move'."
+  ],
+  "alt": [
+   [
+    "is going to move"
+   ]
+  ],
+  "vi": "Cô ấy sẽ chuyển đến căn hộ mới vào tuần tới."
+ },
+ {
+  "n": 11,
+  "check": "",
+  "hint": "Cụm 'next summer' chỉ mùa hè năm sau.",
+  "explain": [
+   "'Next summer' là dấu hiệu tương lai nên dùng 'will travel'."
+  ],
+  "alt": [
+   [
+    "is going to travel"
+   ]
+  ],
+  "vi": "Cô ấy sẽ đi du lịch châu Âu vào mùa hè tới."
+ },
+ {
+  "n": 12,
+  "check": "",
+  "hint": "Trạng từ 'tomorrow' chỉ ngày mai.",
+  "explain": [
+   "'Tomorrow' báo hiệu tương lai nên dùng 'will have'."
+  ],
+  "alt": [
+   [
+    "are going to have"
+   ]
+  ],
+  "vi": "Chúng tôi sẽ đi dã ngoại trong công viên vào ngày mai."
+ },
+ {
+  "n": 13,
+  "check": "Trùng nội dung với BT19.6.",
+  "hint": "Cụm 'next month' chỉ thời gian ở tương lai.",
+  "explain": [
+   "Dấu hiệu 'next month' phù hợp với thì tương lai đơn 'will start'."
+  ],
+  "alt": [
+   [
+    "is going to start"
+   ]
+  ],
+  "vi": "Anh ấy sẽ bắt đầu công việc mới vào tháng tới."
+ },
+ {
+  "n": 14,
+  "check": "",
+  "hint": "Cụm 'next weekend' chỉ cuối tuần sắp tới.",
+  "explain": [
+   "'Next weekend' chỉ tương lai nên dùng 'will visit'."
+  ],
+  "alt": [
+   [
+    "are going to visit"
+   ]
+  ],
+  "vi": "Họ sẽ thăm họ hàng vào cuối tuần tới."
+ },
+ {
+  "n": 15,
+  "check": "",
+  "hint": "Trạng từ 'later' chỉ thời điểm sau đó trong tương lai.",
+  "explain": [
+   "'Later' chỉ thời gian tương lai gần nên dùng 'will meet'."
+  ],
+  "alt": [
+   [
+    "am going to meet"
+   ]
+  ],
+  "vi": "Tôi sẽ gặp bạn bè để ăn trưa sau đó."
+ },
+ {
+  "n": 16,
+  "check": "",
+  "hint": "Cụm 'next year' chỉ năm tới.",
+  "explain": [
+   "'Next year' chỉ thời điểm tương lai nên dùng 'will move'."
+  ],
+  "alt": [
+   [
+    "is going to move"
+   ]
+  ],
+  "vi": "Cô ấy sẽ chuyển đến căn hộ mới vào năm tới."
+ },
+ {
+  "n": 17,
+  "check": "",
+  "hint": "Cụm 'next month' chỉ tháng sắp tới.",
+  "explain": [
+   "'Next month' báo hiệu tương lai nên dùng 'will go'."
+  ],
+  "alt": [
+   [
+    "are going to go"
+   ]
+  ],
+  "vi": "Họ sẽ đi nghỉ mát vào tháng tới."
+ },
+ {
+  "n": 18,
+  "check": "Trùng nội dung với BT19.8.",
+  "hint": "Trạng từ 'soon' chỉ thời điểm sắp xảy ra.",
+  "explain": [
+   "'Soon' là dấu hiệu tương lai đơn nên dùng 'will buy'."
+  ],
+  "alt": [
+   [
+    "is going to buy"
+   ]
+  ],
+  "vi": "Anh ấy sẽ sớm mua một chiếc xe hơi mới."
+ },
+ {
+  "n": 19,
+  "check": "",
+  "hint": "Câu có 'not' và 'after this' diễn tả sự việc phủ định ở tương lai.",
+  "explain": [
+   "Ngữ cảnh nói về tương lai sau sự việc này nên dùng phủ định 'won’t see' hoặc 'will not see'."
+  ],
+  "alt": [],
+  "vi": "Chúng tôi sẽ không gặp lại nhau sau chuyện này."
+ },
+ {
+  "n": 20,
+  "check": "",
+  "hint": "Cụm 'in two years' chỉ khoảng thời gian tính từ hiện tại đến tương lai.",
+  "explain": [
+   "'In + khoảng thời gian' chỉ tương lai nên dùng 'will graduate'."
+  ],
+  "alt": [
+   [
+    "is going to graduate"
+   ]
+  ],
+  "vi": "Cô ấy sẽ tốt nghiệp đại học trong hai năm nữa."
+ }
+]

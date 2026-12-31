@@ -1,0 +1,47 @@
+{
+ "lesson": "Chuyên đề 8: Từ loại",
+ "description": "Cấu tạo từ (danh từ, động từ, tính từ, trạng từ) và vị trí từ loại trong câu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1a_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Cho dạng đúng của từ trong ngoặc (phần 1)"
+  },
+  {
+   "file": "BT1b_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Cho dạng đúng của từ trong ngoặc (phần 2)"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Chọn dạng đúng của từ"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Cho dạng đúng của từ trong ngoặc (chủ đề thành phố, cộng đồng)"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Cho dạng đúng của từ trong ngoặc (sức khỏe, văn hóa, cảm xúc)"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Cho dạng đúng của từ trong ngoặc (thiên nhiên, ngôn ngữ, công nghệ, nghề nghiệp)"
+  },
+  {
+   "file": "BT6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 6. Chọn dạng đúng của từ (phỏng vấn xin việc, tính cách)"
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Chọn dạng đúng của từ (du lịch, đời sống, môi trường)"
+  }
+ ]
+}

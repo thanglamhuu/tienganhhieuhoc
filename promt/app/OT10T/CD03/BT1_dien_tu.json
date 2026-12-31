@@ -1,0 +1,159 @@
+{
+ "title": "BT 1. Chia động từ ở thì hiện tại đơn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại đơn).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "We sometimes [gap] books. (read)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "read"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài I Chủ ngữ là 'We' (ngôi thứ nhất số nhiều) nên động từ 'read' ở thì hiện tại đơn giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều 'We' kết hợp với trạng từ tần suất 'sometimes' báo hiệu thói quen ở hiện tại đơn.",
+   "translation": "Dịch: Thỉnh thoảng chúng tôi đọc sách."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "Emily usually [gap] to the disco. (go)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "goes"
+     ],
+     "explanation": "Chủ ngữ là 'Emily' (ngôi thứ ba số ít) và có 'usually' nên động từ 'go' kết thúc bằng -o phải thêm -es thành 'goes'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít 'Emily' cùng trạng từ 'usually' yêu cầu chia động từ ở thì hiện tại đơn.",
+   "translation": "Dịch: Emily thường đi quẩy ở sàn nhảy."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "It often [gap] on Sundays. (rain)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rains"
+     ],
+     "explanation": "Chủ ngữ 'It' (ngôi thứ ba số ít) kết hợp với 'often' nên động từ 'rain' ở thì hiện tại đơn thêm -s thành 'rains'."
+    }
+   ],
+   "hint": "Chủ ngữ giả 'It' với 'often' và 'on Sundays' diễn tả sự việc lặp lại ở hiện tại đơn.",
+   "translation": "Dịch: Trời thường mưa vào các ngày Chủ nhật."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "Pete and his sister often [gap] the family's car. (wash)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wash"
+     ],
+     "explanation": "'Pete and his sister' là danh từ ghép số nhiều nên động từ 'wash' ở thì hiện tại đơn giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Chủ ngữ kép 'Pete and his sister' là số nhiều, đi với 'often' nên chia hiện tại đơn không thêm đuôi.",
+   "translation": "Dịch: Pete và em/chị gái anh ấy thường rửa xe của gia đình."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "I always [gap] to the bus stop. (hurry)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "hurry"
+     ],
+     "explanation": "Chủ ngữ 'I' ở thì hiện tại đơn không chia thêm -s/-es nên giữ nguyên động từ 'hurry'."
+    }
+   ],
+   "hint": "Chủ ngữ 'I' đi với trạng từ tần suất 'always' dùng thì hiện tại đơn.",
+   "translation": "Dịch: Tôi luôn vội vã chạy ra trạm xe buýt."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "I [gap] lemonade very much. (like)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Chủ ngữ 'I' kết hợp với động từ 'like' ở thì hiện tại đơn giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Động từ chỉ cảm xúc/sở thích đi với chủ ngữ 'I' ở thì hiện tại đơn.",
+   "translation": "Dịch: Tôi rất thích nước chanh."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "The girls always [gap] to pop music. (listen)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "listen"
+     ],
+     "explanation": "Chủ ngữ 'The girls' là số nhiều nên động từ 'listen' ở thì hiện tại đơn giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Danh từ số nhiều 'The girls' cùng 'always' chỉ thói quen ở thì hiện tại đơn.",
+   "translation": "Dịch: Các bạn nữ luôn nghe nhạc pop."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "Janet never [gap] jeans. (wear)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wears"
+     ],
+     "explanation": "Chủ ngữ 'Janet' (ngôi thứ ba số ít) nên động từ 'wear' ở thì hiện tại đơn thêm -s thành 'wears'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít 'Janet' đi với 'never' diễn tả thói quen phủ định ở thì hiện tại đơn.",
+   "translation": "Dịch: Janet không bao giờ mặc quần bò."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "Mr Smith [gap] Spanish and French. (teach)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "teaches"
+     ],
+     "explanation": "Chủ ngữ 'Mr Smith' (ngôi thứ ba số ít) nên động từ 'teach' kết thúc bằng -ch phải thêm -es thành 'teaches'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít 'Mr Smith' chỉ nghề nghiệp/sự thật lặp lại ở thì hiện tại đơn.",
+   "translation": "Dịch: Thầy Smith dạy tiếng Tây Ban Nha và tiếng Pháp."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "Mary often [gap] her homework after school. (do)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "does"
+     ],
+     "explanation": "Chủ ngữ 'Mary' (ngôi thứ ba số ít) nên động từ 'do' kết thúc bằng -o phải thêm -es thành 'does'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít 'Mary' cùng 'often' và 'after school' báo hiệu thì hiện tại đơn.",
+   "translation": "Dịch: Mary thường làm bài tập về nhà sau giờ học."
+  }
+ ]
+}

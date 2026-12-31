@@ -1,0 +1,823 @@
+{
+ "lesson": "Chuyên đề 6: Liên từ",
+ "order": 6,
+ "description": "Liên từ kết hợp (and, but, or, so), liên từ tương quan (both…and, so…that, such…that) và liên từ phụ thuộc (because, although, while, until, as soon as…).",
+ "source": "rich/cd_baitap.txt (14 chuyên đề ôn vào 10 – phần đáp án bài tập), trang 44–47",
+ "notes": [
+  "Lấy đủ 3 bài; bài III có 50 câu nên tách đôi.",
+  "Bài I câu \"You can have a sandwich ___ a salad\": nguồn ghi AND, chấp nhận thêm or (hợp nghĩa hơn).",
+  "Bài III câu 43: nguồn không tô đáp án → tự giải A (such…that)."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài I"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài II"
+  },
+  "BT3": {
+   "10": "⚠️ Đáp án gốc ghi A (so…that), đúng là C (such…that) vì sau chỗ trống là cụm danh từ \"a good singer\".",
+   "20": "⚠️ Phương án gốc A \"After\" cũng đúng nghĩa → sửa A thành \"Although\" để chỉ còn đáp án C.",
+   "21": "⚠️ Đáp án gốc ghi A (so), đúng là D (although): mệt nhưng vẫn không ngừng làm → quan hệ tương phản.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
+  },
+  "BT4": {
+   "9": "⚠️ Phương án gốc A \"but\" cũng đúng (uống thuốc nhưng vẫn thấy ốm) → sửa A thành \"unless\" để chỉ còn đáp án B.",
+   "13": "⚠️ Phương án gốc A \"after\" cũng đúng nghĩa → sửa A thành \"although\" để chỉ còn đáp án C.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
+  }
+ },
+ "corrections": {
+  "BT2": {
+   "4": "tills → this"
+  },
+  "BT1": {
+   "15": "đảo hai vế cho đúng quan hệ nguyên nhân – kết quả"
+  },
+  "BT4": {
+   "25": "They arrived late → They got up late, (cả because và so đều hợp nghĩa với câu gốc)"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "fill",
+   "title": "BT 1. Điền and, but, so, or, because",
+   "instruction": "Điền and, but, so, or hoặc because vào chỗ trống.",
+   "items": [
+    [
+     "I wanted to go for a walk, ___ it started raining.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "She likes coffee, ___ she doesn’t like tea.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "He didn’t study hard, ___ he failed the exam.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "Do you want tea ___ coffee with your breakfast?",
+     [
+      "or"
+     ]
+    ],
+    [
+     "I went to bed early ___ I was very tired.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "We can take a taxi, ___ we can walk to the station.",
+     [
+      "or"
+     ]
+    ],
+    [
+     "She loves chocolate, ___ she doesn’t eat it often.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "He stayed home ___ he was feeling sick.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "I forgot my keys, ___ I couldn’t get into the house.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "Would you like to go to the movies ___ stay home tonight?",
+     [
+      "or"
+     ]
+    ],
+    [
+     "I can’t come to the party ___ I have to work.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "They wanted to play football, ___ they didn’t have a ball.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "I bought a new jacket ___ it was on sale.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "You can have a sandwich ___ a salad for lunch.",
+     [
+      "and/or"
+     ]
+    ],
+    [
+     "He missed the bus, ___ he was late to work.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "We could go to the beach ___ we could go to the mountains.",
+     [
+      "or"
+     ]
+    ],
+    [
+     "She wanted to go shopping, ___ all the stores were closed.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "He likes to cook, ___ he doesn’t like to clean.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "I need to save money ___ I want to buy a new phone.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "They didn’t bring an umbrella, ___ they got wet.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "I went to the gym ___ I wanted to get fit.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "She wants to go to the concert, ___ she can’t afford a ticket.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "Do you want to watch a movie ___ play video games?",
+     [
+      "or"
+     ]
+    ],
+    [
+     "He is studying hard ___ he wants to pass the exam.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "We can stay here ___ we can go somewhere else.",
+     [
+      "or"
+     ]
+    ],
+    [
+     "She called me, ___ I didn’t answer the phone.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "They’re going on vacation, ___ they need to finish their work first.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "I had a headache, ___ I took some medicine.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "Would you like to eat out tonight ___ cook at home?",
+     [
+      "or"
+     ]
+    ],
+    [
+     "She didn’t feel well, ___ she stayed in bed all day.",
+     [
+      "so"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "fill",
+   "title": "BT 2. Điền and, but, so, or, because",
+   "instruction": "Điền and, but, so, or hoặc because vào chỗ trống.",
+   "items": [
+    [
+     "Olivia was very happy ___ she passed her examination.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "He didn’t study ___ he failed the history exam.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "My mother usually gets home at 5 o’clock ___ then she cooks dinner.",
+     [
+      "and"
+     ]
+    ],
+    [
+     "I was late for class this morning ___ the bus was late.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "We went to Jane’s house ___ she was out.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "We can go to the pool ___ we can go horse-riding, whichever you prefer.",
+     [
+      "or"
+     ]
+    ],
+    [
+     "She is studying very hard ___ she wants to be a doctor.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "Carol studied hard for the maths test ___ she couldn’t get a good mark.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "The floor was wet and slippery ___ Mason almost fell.",
+     [
+      "and/so"
+     ]
+    ],
+    [
+     "Mike ate healthy food ___ did regular exercises to keep fit.",
+     [
+      "and"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Chọn liên từ đúng (phần 1)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. I stayed at home ___ it was raining.",
+     [
+      "because",
+      "although",
+      "until",
+      "so"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. We waited ___ the train arrived.",
+     [
+      "while",
+      "because",
+      "until",
+      "but"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. ___ it was late, he continued working.",
+     [
+      "Although",
+      "So",
+      "Or",
+      "Until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. She ran ___ fast ___ she won the race.",
+     [
+      "both…and",
+      "so…that",
+      "although…that",
+      "such…that"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. I studied hard, ___ I passed the exam.",
+     [
+      "so",
+      "but",
+      "because",
+      "or"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. He went to the market ___ he could buy some vegetables.",
+     [
+      "but",
+      "although",
+      "or",
+      "because"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. I will call you ___ I arrive at the hotel.",
+     [
+      "after",
+      "before",
+      "as soon as",
+      "until"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. We can go to the park ___ we can stay home.",
+     [
+      "but",
+      "or",
+      "so",
+      "although"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. He left the office ___ he finished his work.",
+     [
+      "before",
+      "after",
+      "until",
+      "so"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. She was ___ a good singer ___ everyone admired her.",
+     [
+      "so…that",
+      "although..that",
+      "such…that",
+      "until…that"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. ___ he was tired, he kept working.",
+     [
+      "So",
+      "Because",
+      "Although",
+      "Until"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. I will stay here ___ you come back.",
+     [
+      "after",
+      "while",
+      "before",
+      "until"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. He didn’t bring an umbrella, ___ he got wet.",
+     [
+      "so",
+      "because",
+      "but",
+      "although"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. ___ she was talking, the phone rang.",
+     [
+      "Before",
+      "While",
+      "After",
+      "Until"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. He is ___ rich ___ he owns a private jet.",
+     [
+      "so…that",
+      "such…that",
+      "although…that",
+      "because…that"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. I was tired, ___ I went to bed early.",
+     [
+      "so",
+      "but",
+      "and",
+      "although"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. She waited ___ the bus arrived.",
+     [
+      "until",
+      "after",
+      "so",
+      "although"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. They are ___ talented ___ hardworking.",
+     [
+      "both…and",
+      "so…that",
+      "although…that",
+      "because…that"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. I need to finish this project ___ it is due tomorrow.",
+     [
+      "so",
+      "until",
+      "because",
+      "but"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. ___ I finish my homework, I will call you.",
+     [
+      "Although",
+      "Until",
+      "As soon as",
+      "While"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. She was very tired, ___ she didn’t stop working.",
+     [
+      "so",
+      "because",
+      "or",
+      "although"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. ___ it was raining, we decided to go for a walk.",
+     [
+      "Although",
+      "So",
+      "But",
+      "Because"
+     ],
+     "A"
+    ],
+    [
+     "Câu 23. He went to the gym ___ he could stay fit.",
+     [
+      "so",
+      "because",
+      "before",
+      "until"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. She started cooking ___ I set the table.",
+     [
+      "after",
+      "until",
+      "while",
+      "before"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. The test was ___ difficult ___ no one passed.",
+     [
+      "such…that",
+      "although…so",
+      "so…that",
+      "until…that"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Chọn liên từ đúng (phần 2)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 26. I called him ___ he didn’t answer the phone.",
+     [
+      "because",
+      "but",
+      "although",
+      "so"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. He didn’t study, ___ he failed the exam.",
+     [
+      "so",
+      "but",
+      "because",
+      "or"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. She waited ___ the rain stopped.",
+     [
+      "after",
+      "until",
+      "so",
+      "but"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. We can take a taxi ___ we can walk.",
+     [
+      "and",
+      "so",
+      "or",
+      "although"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. ___ I was cooking, she was cleaning the house.",
+     [
+      "While",
+      "So",
+      "But",
+      "Until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 31. He works hard ___ he wants to succeed.",
+     [
+      "so",
+      "because",
+      "but",
+      "although"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. They arrived late ___ the traffic was bad.",
+     [
+      "because",
+      "although",
+      "so",
+      "and"
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. We can go to the movies ___ we can stay home.",
+     [
+      "so",
+      "but",
+      "or",
+      "because"
+     ],
+     "C"
+    ],
+    [
+     "Câu 34. He took the medicine ___ he still felt sick.",
+     [
+      "unless",
+      "because",
+      "until",
+      "so"
+     ],
+     "B"
+    ],
+    [
+     "Câu 35. ___ he was walking to school, he met an old friend.",
+     [
+      "While",
+      "So",
+      "After",
+      "Until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 36. She woke up early ___ she had a meeting.",
+     [
+      "because",
+      "so",
+      "and",
+      "until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. He will wait ___ you arrive.",
+     [
+      "until",
+      "as soon as",
+      "before",
+      "after"
+     ],
+     "A"
+    ],
+    [
+     "Câu 38. I will call you ___ I finish my work.",
+     [
+      "although",
+      "before",
+      "as soon as",
+      "while"
+     ],
+     "C"
+    ],
+    [
+     "Câu 39. They are ___ intelligent ___ hardworking.",
+     [
+      "both…and",
+      "or",
+      "so…that",
+      "although…and"
+     ],
+     "A"
+    ],
+    [
+     "Câu 40. I want to buy this book ___ I don’t have enough money.",
+     [
+      "so",
+      "because",
+      "but",
+      "although"
+     ],
+     "C"
+    ],
+    [
+     "Câu 41. She felt cold, ___ she turned on the heater.",
+     [
+      "so",
+      "because",
+      "but",
+      "until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 42. I will wait here ___ you come back.",
+     [
+      "until",
+      "after",
+      "before",
+      "because"
+     ],
+     "A"
+    ],
+    [
+     "Câu 43. He was ___ a great teacher ___ all his students loved him.",
+     [
+      "such…that",
+      "so…that",
+      "although…that",
+      "but…and"
+     ],
+     "A"
+    ],
+    [
+     "Câu 44. She called me ___ I didn’t answer.",
+     [
+      "but",
+      "although",
+      "because",
+      "so"
+     ],
+     "A"
+    ],
+    [
+     "Câu 45. ___ it was snowing, we went skiing.",
+     [
+      "Because",
+      "Although",
+      "But",
+      "Until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 46. He didn’t study hard ___ he failed the test.",
+     [
+      "so",
+      "because",
+      "but",
+      "although"
+     ],
+     "A"
+    ],
+    [
+     "Câu 47. I need to finish my work ___ I can relax later.",
+     [
+      "so",
+      "but",
+      "because",
+      "until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 48. ___ the movie started, I bought some popcorn.",
+     [
+      "Before",
+      "After",
+      "While",
+      "So"
+     ],
+     "A"
+    ],
+    [
+     "Câu 49. She was ___ tired ___ she fell asleep immediately.",
+     [
+      "so…that",
+      "such…that",
+      "although",
+      "until"
+     ],
+     "A"
+    ],
+    [
+     "Câu 50. They got up late, ___ they missed the train.",
+     [
+      "because",
+      "so",
+      "but",
+      "although"
+     ],
+     "B"
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "BT4": {
+   "20": {
+    "explain": "Tuyết rơi là **lý do** để đi trượt tuyết → dùng **Because** (bởi vì). *Although* (mặc dù) chỉ sự trái ngược, không hợp nghĩa; *But* không đứng đầu câu nối hai mệnh đề kiểu này; *Until* (cho đến khi) chỉ thời gian.",
+    "hint": "Tuyết rơi có phải là điều kiện thuận lợi để đi trượt tuyết không? Chọn liên từ chỉ quan hệ phù hợp."
+   }
+  }
+ }
+}

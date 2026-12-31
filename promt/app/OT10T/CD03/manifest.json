@@ -1,0 +1,132 @@
+{
+ "lesson": "Chuyên đề 3: Thì của động từ",
+ "description": "Hiện tại đơn, hiện tại tiếp diễn, hiện tại hoàn thành, quá khứ đơn, quá khứ tiếp diễn và tương lai đơn: chia động từ và trắc nghiệm.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Chia động từ ở thì hiện tại đơn"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Chia động từ ở thì hiện tại đơn"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Chia động từ ở thì hiện tại đơn"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn đáp án đúng (hiện tại đơn)"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Chia động từ ở thì hiện tại tiếp diễn"
+  },
+  {
+   "file": "BT6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 6. Chọn đáp án đúng (hiện tại tiếp diễn)"
+  },
+  {
+   "file": "BT7_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 7. Chia động từ ở thì hiện tại hoàn thành"
+  },
+  {
+   "file": "BT8_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 8. Chia động từ ở thì hiện tại hoàn thành"
+  },
+  {
+   "file": "BT9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 9. Chọn đáp án đúng (hiện tại hoàn thành)"
+  },
+  {
+   "file": "BT10_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 10. Chia động từ ở thì quá khứ đơn"
+  },
+  {
+   "file": "BT11_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 11. Chia động từ ở thì quá khứ đơn"
+  },
+  {
+   "file": "BT12_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 12. Chia động từ ở thì quá khứ đơn"
+  },
+  {
+   "file": "BT13_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 13. Hoàn thành câu với động từ cho sẵn (quá khứ đơn)"
+  },
+  {
+   "file": "BT14_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 14. Chia động từ: quá khứ đơn hay hiện tại hoàn thành"
+  },
+  {
+   "file": "BT15_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 15. Chọn đáp án đúng (quá khứ đơn – hiện tại hoàn thành)"
+  },
+  {
+   "file": "BT16_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 16. Chia động từ ở thì quá khứ tiếp diễn"
+  },
+  {
+   "file": "BT17_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 17. Chia động từ: quá khứ tiếp diễn hay quá khứ đơn"
+  },
+  {
+   "file": "BT18_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 18. Chọn đáp án đúng (quá khứ tiếp diễn – quá khứ đơn)"
+  },
+  {
+   "file": "BT19_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 19. Chia động từ ở thì tương lai đơn"
+  },
+  {
+   "file": "BT20_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 20. Dự đoán tương lai với will"
+  },
+  {
+   "file": "BT21_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 21. Chia động từ ở thì tương lai đơn"
+  },
+  {
+   "file": "BT22_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 22. Chọn đáp án đúng (tương lai đơn)"
+  },
+  {
+   "file": "BT23_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 23. Chia động từ ở thì thích hợp (tổng hợp)"
+  },
+  {
+   "file": "BT24_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 24. Chọn đáp án đúng (tổng hợp các thì) (phần 1)"
+  },
+  {
+   "file": "BT25_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 25. Chọn đáp án đúng (tổng hợp các thì) (phần 2)"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "lesson": "[Đồng Nai] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đồng Nai",
+ "description": "Đề chính thức môn Tiếng Anh kỳ thi tuyển sinh vào lớp 10 năm học 2026–2027 của Sở GD&ĐT thành phố Đồng Nai (60 phút; trắc nghiệm, hoàn thành hội thoại, viết lại câu, sắp xếp từ).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–6. Ngữ pháp, từ vựng, giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 7–8. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 9–10. Tìm lỗi sai"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 11–15. Hoàn thành hội thoại (chọn A–F)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–17. Sắp xếp hội thoại / lá thư"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–22. Đọc điền từ: Life before mobile phones"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–27. Đọc hiểu: My fashion blog"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–30. Đọc thông báo, tin nhắn, đoạn văn ngắn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–34. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–36. Sắp xếp từ thành câu"
+  }
+ ]
+}

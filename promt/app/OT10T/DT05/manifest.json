@@ -1,0 +1,47 @@
+{
+ "lesson": "[Hà Tĩnh] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Hà Tĩnh (mã đề 02)",
+ "description": "Đề chính thức tuyển sinh vào 10 Hà Tĩnh năm học 2026–2027 (mã đề 02), 40 câu: điền từ, đọc văn bản ngắn, trắc nghiệm, đọc hiểu, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 1–4. Điền từ cho sẵn vào đoạn văn: English Speaking Club"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–7. Đọc văn bản ngắn (thiệp mời, lời nhắn, nội quy)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 8–21. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 22–26. Đọc điền từ: Learning from failure"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 27–28. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–30. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu: Tiny bedroom gardens"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–40. Viết lại câu"
+  }
+ ]
+}

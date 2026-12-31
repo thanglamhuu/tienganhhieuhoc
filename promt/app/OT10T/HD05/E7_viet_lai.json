@@ -1,0 +1,173 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. David started learning French two years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "David has ______",
+   "answer": "David has learned French for two years.",
+   "acceptedAnswers": [
+    "David has learned French for two years.",
+    "learned French for two years.",
+    "David has learnt French for two years.",
+    "learnt French for two years.",
+    "David has been learning French for two years.",
+    "been learning French for two years."
+   ],
+   "explanation": "📌 Practice test 5 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 119–122\nChuyển từ \"started + V-ing + ago\" sang \"has/have + V3/ed (hoặc been + V-ing) + for + khoảng thời gian\" để giữ nguyên nghĩa. Cả dạng chính tả Anh-Mỹ (learned) và Anh-Anh (learnt) đều chấp nhận được.",
+   "hint": "Dùng thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với \"for + khoảng thời gian\" để diễn tả hành động bắt đầu ở quá khứ và kéo dài đến hiện tại.",
+   "translation": "Dịch: David đã học tiếng Pháp được hai năm rồi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. I haven't gone swimming for a long time, so I don't swim as well as before.",
+   "keyword": "",
+   "secondSentenceTemplate": "I don't ______",
+   "answer": "I don't swim as well as before because I haven't gone swimming for a long time.",
+   "acceptedAnswers": [
+    "I don't swim as well as before because I haven't gone swimming for a long time.",
+    "swim as well as before because I haven't gone swimming for a long time.",
+    "I do not swim as well as before because I haven't gone swimming for a long time.",
+    "I don't swim as well as before because I have not gone swimming for a long time.",
+    "swim as well as before because I have not gone swimming for a long time."
+   ],
+   "explanation": "Cấu trúc \"A, so B\" tương đương với \"B because A\". Khi viết lại bắt đầu bằng \"I don't...\", giữ nguyên thì của từng mệnh đề.",
+   "hint": "Đảo mệnh đề kết quả lên trước và nối với mệnh đề nguyên nhân bằng \"because\".",
+   "translation": "Dịch: Tôi bơi không giỏi như trước nữa vì tôi đã lâu không đi bơi."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. If you practice English regularly, your English will improve faster.",
+   "keyword": "",
+   "secondSentenceTemplate": "The more ______",
+   "answer": "The more regularly you practice English, the faster your English will improve.",
+   "acceptedAnswers": [
+    "The more regularly you practice English, the faster your English will improve.",
+    "regularly you practice English, the faster your English will improve.",
+    "The more regularly you practise English, the faster your English will improve.",
+    "regularly you practise English, the faster your English will improve."
+   ],
+   "explanation": "Câu điều kiện loại 1 diễn tả mối quan hệ nhân quả có thể chuyển sang so sánh kép để nhấn mạnh mức độ tăng tiến. Trạng từ \"regularly\" chuyển thành \"more regularly\" và \"faster\" giữ dạng so sánh hơn.",
+   "hint": "Áp dụng cấu trúc so sánh kép \"The + so sánh hơn + S + V, the + so sánh hơn + S + V\".",
+   "translation": "Dịch: Bạn càng luyện tập tiếng Anh thường xuyên thì tiếng Anh của bạn sẽ tiến bộ càng nhanh."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. If we don't save energy, our electricity bills will be very high.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless we save energy, our electricity bills will be very high.",
+   "acceptedAnswers": [
+    "Unless we save energy, our electricity bills will be very high.",
+    "we save energy, our electricity bills will be very high."
+   ],
+   "explanation": "\"Unless\" có nghĩa là \"trừ khi\" (= if... not), nên động từ theo sau \"Unless\" phải ở dạng khẳng định. Mệnh đề kết quả giữ nguyên thì tương lai đơn.",
+   "hint": "Thay \"If + mệnh đề phủ định\" bằng \"Unless + mệnh đề khẳng định\" và giữ nguyên mệnh đề chính.",
+   "translation": "Dịch: Trừ khi chúng ta tiết kiệm năng lượng, hóa đơn tiền điện sẽ rất cao."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. I don't know where I should find more information about the history project.",
+   "keyword": "",
+   "secondSentenceTemplate": "I don't know where to ______",
+   "answer": "I don't know where to find more information about the history project.",
+   "acceptedAnswers": [
+    "I don't know where to find more information about the history project.",
+    "find more information about the history project.",
+    "I do not know where to find more information about the history project."
+   ],
+   "explanation": "Khi chủ ngữ hai vế giống nhau, ta có thể rút gọn \"where I should find\" thành \"where to find\". Cấu trúc này thường gặp trong đề thi vào lớp 10.",
+   "hint": "Rút gọn mệnh đề nghi vấn gián tiếp \"wh- + S + should + V\" thành \"wh- + to V\".",
+   "translation": "Dịch: Tôi không biết tìm thêm thông tin về dự án lịch sử ở đâu."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. Mary has a good relationship with her colleagues at work.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary gets ______",
+   "answer": "Mary gets along well with her colleagues at work.",
+   "acceptedAnswers": [
+    "Mary gets along well with her colleagues at work.",
+    "along well with her colleagues at work.",
+    "Mary gets on well with her colleagues at work.",
+    "on well with her colleagues at work.",
+    "Mary gets along with her colleagues at work.",
+    "along with her colleagues at work.",
+    "Mary gets on with her colleagues at work.",
+    "on with her colleagues at work."
+   ],
+   "explanation": "Cụm \"get along/on with somebody\" nghĩa là hòa hợp, có quan hệ tốt với ai. Thêm \"well\" giúp nhấn mạnh mức độ thân thiện, gần gũi.",
+   "hint": "Dùng cụm động từ \"get along (well) with\" hoặc \"get on (well) with\" để thay cho \"have a good relationship with\".",
+   "translation": "Dịch: Mary hòa hợp tốt với các đồng nghiệp ở chỗ làm."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. They were late for the meeting because of the heavy traffic.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because the traffic was heavy, they were late for the meeting.",
+   "acceptedAnswers": [
+    "Because the traffic was heavy, they were late for the meeting.",
+    "the traffic was heavy, they were late for the meeting."
+   ],
+   "explanation": "\"Because of\" đi với cụm danh từ (the heavy traffic), còn \"because\" đi với mệnh đề (the traffic was heavy). Lùi thì quá khứ đơn phù hợp với ngữ cảnh.",
+   "hint": "Đổi cụm danh từ chỉ nguyên nhân sau \"because of\" thành mệnh đề đầy đủ \"S + V\" sau \"because\".",
+   "translation": "Dịch: Vì giao thông tắc nghẽn nên họ đã đến cuộc họp muộn."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. The man is my uncle. His daughter won the national singing contest.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man whose ______",
+   "answer": "The man whose daughter won the national singing contest is my uncle.",
+   "acceptedAnswers": [
+    "The man whose daughter won the national singing contest is my uncle.",
+    "daughter won the national singing contest is my uncle."
+   ],
+   "explanation": "Thay tính từ sở hữu \"his\" bằng \"whose\" để tạo mệnh đề quan hệ xác định \"whose daughter won the national singing contest\". Giữ nguyên động từ chính \"is my uncle\".",
+   "hint": "Dùng đại từ quan hệ sở hữu \"whose\" để nối \"the man\" với \"his daughter\", sau đó thêm vị ngữ chính của câu.",
+   "translation": "Dịch: Người đàn ông có con gái giành giải nhất cuộc thi hát toàn quốc là chú/bác của tôi."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. It's a pity that I can't go on the trip with my friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could go on the trip with my friends.",
+   "acceptedAnswers": [
+    "I wish I could go on the trip with my friends.",
+    "I could go on the trip with my friends."
+   ],
+   "explanation": "Câu gốc dùng \"can't\" ở hiện tại nên khi chuyển sang câu ước ở hiện tại, ta lùi thành \"could\". Cấu trúc giữ nguyên chủ ngữ \"I\".",
+   "hint": "Dùng cấu trúc \"I wish + S + could + V\" để diễn tả điều ước không có thật hoặc không thể thực hiện ở hiện tại.",
+   "translation": "Dịch: Tôi ước mình có thể đi du lịch cùng các bạn."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. \"Where do you usually spend your summer vacation?\" the teacher asked Linda.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked Linda ______",
+   "answer": "The teacher asked Linda where she usually spent her summer vacation.",
+   "acceptedAnswers": [
+    "The teacher asked Linda where she usually spent her summer vacation.",
+    "where she usually spent her summer vacation."
+   ],
+   "explanation": "Trong câu tường thuật với \"Where\", không đảo trợ động từ \"do\" lên trước chủ ngữ. Động từ \"spend\" ở hiện tại đơn lùi về quá khứ đơn \"spent\", đồng thời đổi đại từ \"you\" thành \"she\" và \"your\" thành \"her\".",
+   "hint": "Chuyển câu hỏi có từ để hỏi sang câu gián tiếp: giữ từ hỏi, đổi trật tự thành \"S + V\" và lùi thì.",
+   "translation": "Dịch: Giáo viên hỏi Linda rằng cô ấy thường dành kỳ nghỉ hè ở đâu."
+  }
+ ]
+}

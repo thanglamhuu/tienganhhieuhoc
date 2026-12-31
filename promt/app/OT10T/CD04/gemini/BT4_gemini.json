@@ -1,0 +1,366 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Cấu trúc 'Would you mind + ...' yêu cầu một dạng động từ đặc biệt.",
+  "explain": [
+   "Cụm từ 'Would you mind' luôn đi kèm danh động từ (V-ing) để diễn tả lời nhờ vả lịch sự."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn có phiền trông túi giúp tôi vài phút không?"
+ },
+ {
+  "n": 2,
+  "check": "Lỗi vị trí chỗ trống: 'let' đã nằm sẵn trong ngoặc, chỗ trống lẽ ra là động từ chính.",
+  "hint": "Sau trợ động từ khuyết thiếu 'won't' (will not) là động từ nguyên mẫu không 'to'.",
+  "explain": [
+   "Sau 'won't' dùng động từ nguyên mẫu không 'to' ('let'), và theo sau 'let + tân ngữ' cũng là động từ nguyên mẫu không 'to' (như 'borrow')."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy sẽ không cho bạn mượn xe hơi đâu."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Động từ chỉ sở thích 'enjoy' đứng trước một dạng động từ cố định.",
+  "explain": [
+   "Động từ 'enjoy' theo sau bởi V-ing để diễn tả sở thích đang diễn ra."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi thích nghe nhạc trong lúc nấu ăn."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Động từ 'want' thường đi với động từ nguyên mẫu có 'to'.",
+  "explain": [
+   "Cấu trúc 'want + to V' diễn tả mong muốn làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh ấy muốn mua một trò chơi máy tính mới."
+ },
+ {
+  "n": 5,
+  "check": "Lỗi vị trí chỗ trống: 'cry' nằm trong ngoặc nhưng đáp án ghi 'cry' (thực ra 'made her cry' đã đủ).",
+  "hint": "Cấu trúc sai khiến chủ động 'make + tân ngữ + ...' dùng dạng nguyên mẫu không 'to'.",
+  "explain": [
+   "Trong câu chủ động, 'make + tân ngữ + V (bare infinitive)' diễn tả việc ép buộc hoặc khiến ai đó làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Những lời lẽ gay gắt của họ đã làm cô ấy khóc."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Cụm 'would like' khác với 'like' thông thường khi nói về mong muốn cụ thể.",
+  "explain": [
+   "Cấu trúc 'would like + to V' diễn tả mong muốn lịch sự tại thời điểm nói."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi muốn nói chuyện với ông Davis ạ. Ông ấy có ở đó không?"
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Động từ 'avoid' (tránh) luôn đi kèm dạng V-ing.",
+  "explain": [
+   "Sau 'avoid' dùng V-ing để diễn tả hành động cần tránh thực hiện."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Vui lòng tránh mắc những lỗi ngớ ngẩn trong bài tập này."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Sau 'would love' là dạng động từ nguyên mẫu có 'to'.",
+  "explain": [
+   "Cấu trúc 'would love + to V' diễn tả mong muốn hoặc sở thích cụ thể."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bọn trẻ rất muốn ăn khoai tây chiên."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Động từ 'love' có thể đi với hai dạng động từ mà nghĩa ít thay đổi.",
+  "explain": [
+   "Động từ 'love' dùng được cả 'to V' và 'V-ing' để diễn tả tình cảm yêu thích công việc."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy thực sự thích làm việc với trẻ em."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Động từ tri giác 'watch' có thể đi với V-ing (đang diễn ra) hoặc V nguyên mẫu (trọn vẹn).",
+  "explain": [
+   "Sau 'watch + tân ngữ', 'playing' nhấn mạnh hành động đang diễn ra, còn 'play' nhấn mạnh toàn bộ sự việc."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi nhìn bọn trẻ chơi đùa ngoài sân."
+ },
+ {
+  "n": 11,
+  "check": "",
+  "hint": "Chú ý vế sau 'but your mobile was off' để phân biệt 'try to V' và 'try V-ing'.",
+  "explain": [
+   "Cấu trúc 'try + to V' mang nghĩa cố gắng làm gì nhưng có thể không thành công, phù hợp với ngữ cảnh máy tắt."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đã cố gọi cho bạn nhưng điện thoại của bạn bị tắt."
+ },
+ {
+  "n": 12,
+  "check": "",
+  "hint": "Động từ 'help' có hai cấu trúc phổ biến với tân ngữ.",
+  "explain": [
+   "Cấu trúc 'help + tân ngữ + V / to V' đều đúng ngữ pháp trong tiếng Anh hiện đại."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Hôm qua anh ấy đã giúp tôi sửa xe đạp."
+ },
+ {
+  "n": 13,
+  "check": "Lỗi vị trí chỗ trống: 'call' nằm trong ngoặc lẽ ra là động từ chính sau 'should'.",
+  "hint": "Sau động từ khuyết thiếu 'should' là động từ nguyên mẫu không 'to'.",
+  "explain": [
+   "Sau động từ khuyết thiếu 'should' luôn dùng động từ nguyên mẫu không 'to' ('call')."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn nên gọi điện cho bố mẹ thường xuyên hơn."
+ },
+ {
+  "n": 14,
+  "check": "",
+  "hint": "Động từ 'intend' (dự định) thường đi với 'to V'.",
+  "explain": [
+   "Cấu trúc 'intend + to V' diễn tả dự định hoặc kế hoạch trong tương lai."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ dự định xây nhà trên các sân chơi của trường."
+ },
+ {
+  "n": 15,
+  "check": "",
+  "hint": "Thành ngữ 'can't stand' (không chịu nổi) luôn theo sau bởi một dạng động từ.",
+  "explain": [
+   "Cụm 'can't stand + V-ing' diễn tả sự khó chịu hoặc không thể chịu đựng một việc gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không thể chịu nổi việc rửa chén bát."
+ },
+ {
+  "n": 16,
+  "check": "",
+  "hint": "Sau giới từ 'of' trong cụm 'be fond of', động từ phải chia theo quy tắc giới từ.",
+  "explain": [
+   "Sau giới từ 'of' (trong 'be fond of'), động từ luôn ở dạng V-ing."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi thích xem các chương trình trò chơi truyền hình."
+ },
+ {
+  "n": 17,
+  "check": "",
+  "hint": "Cấu trúc 'Do you mind + ...' đòi hỏi danh động từ.",
+  "explain": [
+   "Sau 'Do you mind' dùng V-ing để diễn tả lời đề nghị lịch sự."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn có phiền tưới cây giúp tôi khi tôi đi nghỉ mát không?"
+ },
+ {
+  "n": 18,
+  "check": "",
+  "hint": "Động từ 'plan' (lên kế hoạch) đi với động từ nguyên mẫu có 'to'.",
+  "explain": [
+   "Cấu trúc 'plan + to V' diễn tả kế hoạch đã định trước."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cuối tuần này chúng tôi dự định xem phim hành động ở nhà."
+ },
+ {
+  "n": 19,
+  "check": "",
+  "hint": "Động từ 'agree' (đồng ý) theo sau bởi 'to V'.",
+  "explain": [
+   "Cấu trúc 'agree + to V' diễn tả sự đồng ý thực hiện một hành động."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tuấn đã đồng ý cho tôi mượn xe đạp vào cuối tuần."
+ },
+ {
+  "n": 20,
+  "check": "Lỗi vị trí chỗ trống: 'afford' nằm trong ngoặc lẽ ra là động từ chính sau 'can't'.",
+  "hint": "Sau 'can't' là động từ nguyên mẫu không 'to', sau đó mới tới 'to lose'.",
+  "explain": [
+   "Sau động từ khuyết thiếu 'can't' dùng nguyên mẫu không 'to' ('afford'), kết hợp cụm 'can't afford + to V'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không thể để lỡ cơ hội này."
+ },
+ {
+  "n": 21,
+  "check": "",
+  "hint": "Động từ 'suggest' khi đi trực tiếp với động từ (không có 'that') dùng dạng nào?",
+  "explain": [
+   "Cấu trúc 'suggest + V-ing' dùng để đưa ra lời đề nghị hoặc gợi ý chung."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Giáo viên của tôi gợi ý luyện tập piano mỗi ngày để tiến bộ."
+ },
+ {
+  "n": 22,
+  "check": "",
+  "hint": "Động từ 'promise' (hứa) đi với 'to V'.",
+  "explain": [
+   "Cấu trúc 'promise + to V' diễn tả lời hứa sẽ làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Emily hứa sẽ học chăm chỉ cho kỳ thi sắp tới."
+ },
+ {
+  "n": 23,
+  "check": "",
+  "hint": "Động từ 'fancy' (thích, thèm) trong tiếng Anh Anh luôn đi với V-ing.",
+  "explain": [
+   "Sau 'fancy' dùng V-ing để diễn tả sự thích thú hoặc hứng thú làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Nancy và Tom thích đi bộ đường dài trên núi."
+ },
+ {
+  "n": 24,
+  "check": "",
+  "hint": "Động từ 'avoid' yêu cầu dạng danh động từ.",
+  "explain": [
+   "Cấu trúc 'avoid + V-ing' diễn tả việc né tránh một hành động."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi tránh tranh cãi với nhau."
+ },
+ {
+  "n": 25,
+  "check": "",
+  "hint": "Động từ 'decide' (quyết định) đi với 'to V'.",
+  "explain": [
+   "Cấu trúc 'decide + to V' diễn tả quyết định làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy quyết định viết thư cho người bạn sống ở nước ngoài."
+ },
+ {
+  "n": 26,
+  "check": "",
+  "hint": "Động từ 'finish' (hoàn thành) đi kèm V-ing.",
+  "explain": [
+   "Cấu trúc 'finish + V-ing' diễn tả việc làm xong một hành động."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bọn trẻ dọn dẹp xong phòng trước khi ra ngoài."
+ },
+ {
+  "n": 27,
+  "check": "",
+  "hint": "Sau từ để hỏi 'what' trong cụm 'know what + ...' là dạng động từ rút gọn.",
+  "explain": [
+   "Cấu trúc 'từ để hỏi (what/how/where...) + to V' dùng để diễn tả sự phân vân không biết nên làm gì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi không biết phải làm gì trong tình huống này."
+ },
+ {
+  "n": 28,
+  "check": "",
+  "hint": "Động từ 'want' đi với 'to V'.",
+  "explain": [
+   "Cấu trúc 'want + to V' diễn tả mong muốn đi đâu đó."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chị/Em gái tôi muốn đến trung tâm mua sắm và mua một chiếc váy mới cho bữa tiệc tuần tới."
+ },
+ {
+  "n": 29,
+  "check": "",
+  "hint": "Liên từ 'and' nối hai động từ đồng dạng sau 'enjoys'.",
+  "explain": [
+   "Động từ 'enjoy' theo sau bởi V-ing ('playing').",
+   "Liên từ 'and' nối song song với 'playing' nên dùng dạng V-ing ('painting')."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Ben thích chơi bóng chuyền và vẽ tranh vào thời gian rảnh."
+ },
+ {
+  "n": 30,
+  "check": "",
+  "hint": "Cả 'would like' và 'want' đều có cấu trúc cố định với động từ theo sau.",
+  "explain": [
+   "Cấu trúc 'would like + to V' diễn tả mong muốn học một kỹ năng.",
+   "Cấu trúc 'want + to V' diễn tả mong muốn thể hiện bản thân."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Quang muốn học cách chơi đàn guitar vì anh ấy muốn thể hiện bản thân qua âm nhạc."
+ }
+]

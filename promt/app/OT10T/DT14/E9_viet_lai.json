@@ -1,0 +1,73 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 33. \"I will buy an English dictionary tomorrow.\" John said.",
+   "keyword": "",
+   "secondSentenceTemplate": "John said that ______",
+   "answer": "John said that he would buy an English dictionary the next day.",
+   "acceptedAnswers": [
+    "John said that he would buy an English dictionary the next day.",
+    "he would buy an English dictionary the next day.",
+    "John said that he would buy an English dictionary the following day.",
+    "he would buy an English dictionary the following day."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào 10 chính thức – Sở GD&ĐT Quảng Trị, năm học 2026–2027, mã đề 102\nKhi động từ tường thuật ở quá khứ (said), will đổi thành would, I đổi thành he và tomorrow đổi thành the next day hoặc the following day. Giữ nguyên phần mở đầu John said that.",
+   "hint": "Dùng câu gián tiếp với lùi thì will thành would và đổi đại từ, trạng từ thời gian.",
+   "translation": "Dịch: John nói rằng ngày hôm sau anh ấy sẽ mua một cuốn từ điển tiếng Anh."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 34. I don't have enough time to finish the project.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had enough time to finish the project.",
+   "acceptedAnswers": [
+    "I wish I had enough time to finish the project.",
+    "I had enough time to finish the project."
+   ],
+   "explanation": "Câu gốc ở hiện tại đơn (don't have) nên khi viết với I wish để diễn tả điều ước trái hiện tại, ta lùi thì thành quá khứ đơn (had).",
+   "hint": "Dùng câu ước trái với hiện tại: I wish + S + V2/ed (hoặc were).",
+   "translation": "Dịch: Tôi ước mình có đủ thời gian để hoàn thành dự án."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Because of her tiredness, she decided to take a break.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because she was tired, she decided to take a break.",
+   "acceptedAnswers": [
+    "Because she was tired, she decided to take a break.",
+    "she was tired, she decided to take a break.",
+    "Because she felt tired, she decided to take a break.",
+    "she felt tired, she decided to take a break."
+   ],
+   "explanation": "Because of + cụm danh từ/V-ing đổi sang Because + mệnh đề (chủ ngữ + động từ). Danh từ tiredness chuyển thành tính từ tired ở thì quá khứ đơn cho hợp ngữ cảnh.",
+   "hint": "Chuyển cụm danh từ chỉ nguyên nhân thành mệnh đề trạng ngữ với Because + S + V.",
+   "translation": "Dịch: Vì mệt nên cô ấy quyết định nghỉ giải lao."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 36. If you don’t listen to the teacher, you won’t understand the lesson.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you listen to the teacher, you won't understand the lesson.",
+   "acceptedAnswers": [
+    "Unless you listen to the teacher, you won't understand the lesson.",
+    "you listen to the teacher, you won't understand the lesson.",
+    "Unless you listen to the teacher, you will not understand the lesson.",
+    "you listen to the teacher, you will not understand the lesson."
+   ],
+   "explanation": "Unless mang nghĩa phủ định tương đương If ... not nên bỏ don't ở mệnh đề điều kiện. Mệnh đề kết quả (you won't understand the lesson) giữ nguyên cấu trúc câu điều kiện loại 1.",
+   "hint": "Dùng Unless (= If ... not) trong câu điều kiện loại 1 với mệnh đề chính giữ nguyên.",
+   "translation": "Dịch: Trừ khi bạn nghe giáo viên giảng, bạn sẽ không hiểu bài."
+  }
+ ]
+}

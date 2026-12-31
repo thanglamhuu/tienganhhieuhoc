@@ -1,0 +1,693 @@
+{
+ "title": "BT 4. Câu điều kiện loại 1: chia động từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc (If + hiện tại đơn, S + will/can/may/should + V).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "If Sarah [gap] (study) hard, she [gap] (get) good grades.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "studies"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài II.1 Chủ ngữ Sarah là ngôi thứ ba số ít trong câu điều kiện loại 1 nên động từ study chia thành studies."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will get"
+     ],
+     "explanation": "Mệnh đề chính diễn tả kết quả có thể xảy ra ở tương lai nên dùng will get."
+    }
+   ],
+   "hint": "Mệnh đề If dùng thì hiện tại đơn với chủ ngữ số ít; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu Sarah học chăm chỉ, cô ấy sẽ đạt điểm cao."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "If you [gap] (not go) to bed early, you [gap] (feel) tired tomorrow.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "don't go",
+      "do not go"
+     ],
+     "explanation": "Chủ ngữ you ở mệnh đề điều kiện loại 1 phủ định dùng don't go hoặc do not go."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will feel",
+      "can feel"
+     ],
+     "explanation": "Mệnh đề chính dùng will feel (kết quả) hoặc can feel (khả năng)."
+    }
+   ],
+   "hint": "Mệnh đề If phủ định dùng trợ động từ ở hiện tại đơn; mệnh đề chính diễn tả kết quả hoặc khả năng.",
+   "translation": "Dịch: Nếu bạn không đi ngủ sớm, bạn sẽ cảm thấy mệt vào ngày mai."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "If Tom [gap] (exercise) regularly, he [gap] (stay) healthy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "exercises"
+     ],
+     "explanation": "Chủ ngữ Tom là số ít nên động từ exercise thêm s thành exercises."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will stay"
+     ],
+     "explanation": "Mệnh đề chính dùng will stay để chỉ kết quả ở tương lai."
+    }
+   ],
+   "hint": "Chủ ngữ số ít ở mệnh đề If đi với hiện tại đơn; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu Tom tập thể dục đều đặn, anh ấy sẽ giữ được sức khỏe."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "If we [gap] (help) our parents, they [gap] (be) happy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "help"
+     ],
+     "explanation": "Chủ ngữ we ở hiện tại đơn giữ nguyên động từ help."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be"
+     ],
+     "explanation": "Động từ to be sau will giữ nguyên dạng be."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều ở mệnh đề If dùng động từ nguyên thể; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu chúng ta giúp đỡ bố mẹ, họ sẽ vui."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "If I [gap] (save) money, I [gap] (buy) a new phone.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "save"
+     ],
+     "explanation": "Chủ ngữ I trong mệnh đề điều kiện loại 1 dùng save."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will buy",
+      "can buy"
+     ],
+     "explanation": "Mệnh đề chính chấp nhận will buy hoặc can buy."
+    }
+   ],
+   "hint": "Mệnh đề If với I chia hiện tại đơn; mệnh đề chính dùng trợ động từ khuyết thiếu chỉ tương lai hoặc khả năng.",
+   "translation": "Dịch: Nếu tôi tiết kiệm tiền, tôi sẽ mua một chiếc điện thoại mới."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "If your friends [gap] (talk) to you, you [gap] (listen) to them.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "talk"
+     ],
+     "explanation": "Chủ ngữ your friends là số nhiều nên dùng talk."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "should listen"
+     ],
+     "explanation": "Dùng should listen để diễn tả lời khuyên hợp lý trong tình huống này."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều ở mệnh đề If giữ nguyên động từ; mệnh đề chính có thể dùng động từ khuyên bảo.",
+   "translation": "Dịch: Nếu bạn bè nói chuyện với bạn, bạn nên lắng nghe họ."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "If everyone [gap] (respect) each other, the world [gap] (become) a better place.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "respects"
+     ],
+     "explanation": "Everyone là chủ ngữ số ít nên respect chia thành respects."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will become"
+     ],
+     "explanation": "Mệnh đề chính dùng will become để chỉ kết quả dự đoán."
+    }
+   ],
+   "hint": "Đại từ bất định everyone luôn coi là số ít; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu mọi người tôn trọng lẫn nhau, thế giới sẽ trở thành một nơi tốt đẹp hơn."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "If Linda [gap] (learn) how to cook, she [gap] (be) more independent.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "learns"
+     ],
+     "explanation": "Chủ ngữ Linda là số ít nên learn chia thành learns."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be",
+      "may be"
+     ],
+     "explanation": "Mệnh đề chính dùng will be hoặc may be."
+    }
+   ],
+   "hint": "Chủ ngữ số ít ở mệnh đề If chia hiện tại đơn; mệnh đề chính dùng will/may + be.",
+   "translation": "Dịch: Nếu Linda học cách nấu ăn, cô ấy sẽ tự lập hơn."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "If they [gap] (practice) public speaking, they [gap] (become) more confident.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "practice"
+     ],
+     "explanation": "Chủ ngữ they trong mệnh đề điều kiện loại 1 dùng practice."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will become",
+      "may become"
+     ],
+     "explanation": "Mệnh đề chính dùng will become hoặc may become."
+    }
+   ],
+   "hint": "Chủ ngữ they ở mệnh đề If dùng dạng nguyên thể; mệnh đề chính dùng will/may + V nguyên thể.",
+   "translation": "Dịch: Nếu họ luyện nói trước đám đông, họ sẽ tự tin hơn."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "If we [gap] (try) new things, we [gap] (discover) our hidden talents.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "try"
+     ],
+     "explanation": "Chủ ngữ we dùng động từ nguyên thể try."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will discover",
+      "can discover"
+     ],
+     "explanation": "Mệnh đề chính dùng will discover hoặc can discover."
+    }
+   ],
+   "hint": "Chủ ngữ we ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu chúng ta thử những điều mới, chúng ta sẽ khám phá ra tài năng tiềm ẩn của mình."
+  },
+  {
+   "id": "bt4_11",
+   "sentence": "If Peter [gap] (pay) attention in class, he [gap] (understand) the lesson better.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pays"
+     ],
+     "explanation": "Chủ ngữ Peter là số ít nên pay chia thành pays."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will understand",
+      "can understand"
+     ],
+     "explanation": "Mệnh đề chính dùng will understand hoặc can understand."
+    }
+   ],
+   "hint": "Chủ ngữ số ít Peter ở mệnh đề If thêm s; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu Peter chú ý trên lớp, cậu ấy sẽ hiểu bài tốt hơn."
+  },
+  {
+   "id": "bt4_12",
+   "sentence": "If you [gap] (not do) your homework, the teacher [gap] (be) disappointed.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "don't do",
+      "do not do"
+     ],
+     "explanation": "Chủ ngữ you ở câu phủ định hiện tại đơn dùng don't do hoặc do not do."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be"
+     ],
+     "explanation": "Mệnh đề chính dùng will be."
+    }
+   ],
+   "hint": "Mệnh đề If phủ định dùng don't/do not + V; mệnh đề chính dùng will + be.",
+   "translation": "Dịch: Nếu bạn không làm bài tập về nhà, giáo viên sẽ thất vọng."
+  },
+  {
+   "id": "bt4_13",
+   "sentence": "If we [gap] (ask) questions, the teacher [gap] (explain) more clearly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "ask"
+     ],
+     "explanation": "Chủ ngữ we dùng ask."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will explain"
+     ],
+     "explanation": "Mệnh đề chính dùng will explain."
+    }
+   ],
+   "hint": "Chủ ngữ we ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu chúng ta đặt câu hỏi, giáo viên sẽ giải thích rõ ràng hơn."
+  },
+  {
+   "id": "bt4_14",
+   "sentence": "If you [gap] (revise) before the exam, you [gap] (pass) easily.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "revise"
+     ],
+     "explanation": "Chủ ngữ you dùng revise."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will pass",
+      "can pass"
+     ],
+     "explanation": "Mệnh đề chính dùng will pass hoặc can pass."
+    }
+   ],
+   "hint": "Chủ ngữ you ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu bạn ôn tập trước kỳ thi, bạn sẽ đỗ dễ dàng."
+  },
+  {
+   "id": "bt4_15",
+   "sentence": "If I [gap] (join) a study group, I [gap] (learn) faster.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "join"
+     ],
+     "explanation": "Chủ ngữ I dùng join."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will learn",
+      "can learn"
+     ],
+     "explanation": "Mệnh đề chính dùng will learn hoặc can learn."
+    }
+   ],
+   "hint": "Chủ ngữ I ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu tôi tham gia nhóm học tập, tôi sẽ học nhanh hơn."
+  },
+  {
+   "id": "bt4_16",
+   "sentence": "If students [gap] (study) every day, they [gap] (not have) to cram for exams.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "study"
+     ],
+     "explanation": "Chủ ngữ students là số nhiều nên dùng study."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "won't have",
+      "will not have"
+     ],
+     "explanation": "Mệnh đề chính phủ định dùng won't have hoặc will not have."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều ở mệnh đề If dùng hiện tại đơn; mệnh đề chính phủ định dùng won't/will not + V.",
+   "translation": "Dịch: Nếu học sinh học mỗi ngày, các em sẽ không phải học nhồi cho các kỳ thi."
+  },
+  {
+   "id": "bt4_17",
+   "sentence": "If you [gap] (not listen) carefully, you [gap] (not know) what to do in the test.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "don't listen",
+      "do not listen"
+     ],
+     "explanation": "Mệnh đề If với you phủ định dùng don't listen hoặc do not listen."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "won't know",
+      "will not know"
+     ],
+     "explanation": "Mệnh đề chính phủ định dùng won't know hoặc will not know."
+    }
+   ],
+   "hint": "Cả hai mệnh đề đều là câu điều kiện loại 1 dạng phủ định.",
+   "translation": "Dịch: Nếu bạn không nghe kỹ, bạn sẽ không biết phải làm gì trong bài kiểm tra."
+  },
+  {
+   "id": "bt4_18",
+   "sentence": "If we [gap] (prepare) well, we [gap] (be) more confident during the exam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "prepare"
+     ],
+     "explanation": "Chủ ngữ we dùng prepare."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be"
+     ],
+     "explanation": "Mệnh đề chính dùng will be."
+    }
+   ],
+   "hint": "Chủ ngữ we ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will + be.",
+   "translation": "Dịch: Nếu chúng ta chuẩn bị tốt, chúng ta sẽ tự tin hơn trong kỳ thi."
+  },
+  {
+   "id": "bt4_19",
+   "sentence": "If she [gap] (memorize) the vocabulary, she [gap] (improve) her English quickly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "memorizes"
+     ],
+     "explanation": "Chủ ngữ she là số ít nên memorize chia thành memorizes."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will improve",
+      "can improve"
+     ],
+     "explanation": "Mệnh đề chính dùng will improve hoặc can improve."
+    }
+   ],
+   "hint": "Chủ ngữ số ít she ở mệnh đề If chia hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu cô ấy ghi nhớ từ vựng, cô ấy sẽ cải thiện tiếng Anh nhanh chóng."
+  },
+  {
+   "id": "bt4_20",
+   "sentence": "If they [gap] (focus) on their weak points, they [gap] (be) ready for the test.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "focus"
+     ],
+     "explanation": "Chủ ngữ they dùng focus."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be"
+     ],
+     "explanation": "Mệnh đề chính dùng will be."
+    }
+   ],
+   "hint": "Chủ ngữ they ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will + be.",
+   "translation": "Dịch: Nếu họ tập trung vào các điểm yếu của mình, họ sẽ sẵn sàng cho bài kiểm tra."
+  },
+  {
+   "id": "bt4_21",
+   "sentence": "If we [gap] (recycle) plastic, we [gap] (help) protect the environment.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "recycle"
+     ],
+     "explanation": "Chủ ngữ we dùng recycle."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will help",
+      "can help"
+     ],
+     "explanation": "Mệnh đề chính dùng will help hoặc can help."
+    }
+   ],
+   "hint": "Chủ ngữ we ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu chúng ta tái chế nhựa, chúng ta sẽ giúp bảo vệ môi trường."
+  },
+  {
+   "id": "bt4_22",
+   "sentence": "If you [gap] (use) less water, you [gap] (save) resources for the future.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "use"
+     ],
+     "explanation": "Chủ ngữ you dùng use."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will save",
+      "can save"
+     ],
+     "explanation": "Mệnh đề chính dùng will save hoặc can save."
+    }
+   ],
+   "hint": "Chủ ngữ you ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu bạn dùng ít nước hơn, bạn sẽ tiết kiệm tài nguyên cho tương lai."
+  },
+  {
+   "id": "bt4_23",
+   "sentence": "If people [gap] (plant) more trees, they [gap] (reduce) air pollution.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "plant"
+     ],
+     "explanation": "Chủ ngữ people là số nhiều nên dùng plant."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will reduce",
+      "can reduce"
+     ],
+     "explanation": "Mệnh đề chính dùng will reduce hoặc can reduce."
+    }
+   ],
+   "hint": "Chủ ngữ people ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu mọi người trồng nhiều cây hơn, họ sẽ giảm ô nhiễm không khí."
+  },
+  {
+   "id": "bt4_24",
+   "sentence": "If they [gap] (turn off) the lights when not needed, they [gap] (save) electricity.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "turn off"
+     ],
+     "explanation": "Chủ ngữ they dùng turn off."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will save",
+      "can save"
+     ],
+     "explanation": "Mệnh đề chính dùng will save hoặc can save."
+    }
+   ],
+   "hint": "Chủ ngữ they ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu họ tắt đèn khi không cần thiết, họ sẽ tiết kiệm điện."
+  },
+  {
+   "id": "bt4_25",
+   "sentence": "If I [gap] (bring) reusable bags, I [gap] (not use) plastic ones.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bring"
+     ],
+     "explanation": "Chủ ngữ I dùng bring."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "won't use",
+      "will not use"
+     ],
+     "explanation": "Mệnh đề chính phủ định dùng won't use hoặc will not use."
+    }
+   ],
+   "hint": "Mệnh đề If khẳng định hiện tại đơn; mệnh đề chính phủ định dùng won't/will not + V.",
+   "translation": "Dịch: Nếu tôi mang túi tái sử dụng, tôi sẽ không dùng túi nhựa."
+  },
+  {
+   "id": "bt4_26",
+   "sentence": "If you [gap] (bike) to school, you [gap] (reduce) your carbon footprint.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bike"
+     ],
+     "explanation": "Chủ ngữ you dùng động từ bike."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will reduce",
+      "can reduce"
+     ],
+     "explanation": "Mệnh đề chính dùng will reduce hoặc can reduce."
+    }
+   ],
+   "hint": "Chủ ngữ you ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu bạn đạp xe đi học, bạn sẽ giảm lượng khí thải carbon của mình."
+  },
+  {
+   "id": "bt4_27",
+   "sentence": "If we [gap] (not protect) the forests, animals [gap] (lose) their homes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "don't protect",
+      "do not protect"
+     ],
+     "explanation": "Chủ ngữ we ở câu phủ định hiện tại đơn dùng don't protect hoặc do not protect."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will lose"
+     ],
+     "explanation": "Mệnh đề chính dùng will lose."
+    }
+   ],
+   "hint": "Mệnh đề If phủ định dùng don't/do not + V; mệnh đề chính dùng will + V nguyên thể.",
+   "translation": "Dịch: Nếu chúng ta không bảo vệ rừng, các loài động vật sẽ mất nơi ở."
+  },
+  {
+   "id": "bt4_28",
+   "sentence": "If you [gap] (reuse) your old clothes, you [gap] (produce) less waste.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reuse"
+     ],
+     "explanation": "Chủ ngữ you dùng reuse."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will produce",
+      "can produce"
+     ],
+     "explanation": "Mệnh đề chính dùng will produce hoặc can produce."
+    }
+   ],
+   "hint": "Chủ ngữ you ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/can + V nguyên thể.",
+   "translation": "Dịch: Nếu bạn tái sử dụng quần áo cũ, bạn sẽ tạo ra ít rác thải hơn."
+  },
+  {
+   "id": "bt4_29",
+   "sentence": "If people [gap] (stop) littering, the streets [gap] (be) cleaner.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stop"
+     ],
+     "explanation": "Chủ ngữ people là số nhiều nên dùng stop."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will be"
+     ],
+     "explanation": "Mệnh đề chính dùng will be."
+    }
+   ],
+   "hint": "Chủ ngữ people ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will + be.",
+   "translation": "Dịch: Nếu mọi người ngừng xả rác, đường phố sẽ sạch hơn."
+  },
+  {
+   "id": "bt4_30",
+   "sentence": "If students [gap] (learn) about the environment, they [gap] (make) better choices in the future.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "learn"
+     ],
+     "explanation": "Chủ ngữ students là số nhiều nên dùng learn."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "will make",
+      "may make",
+      "can make"
+     ],
+     "explanation": "Mệnh đề chính chấp nhận will make, may make hoặc can make."
+    }
+   ],
+   "hint": "Chủ ngữ students ở mệnh đề If dùng hiện tại đơn; mệnh đề chính dùng will/may/can + V nguyên thể.",
+   "translation": "Dịch: Nếu học sinh tìm hiểu về môi trường, các em sẽ đưa ra những lựa chọn tốt hơn trong tương lai."
+  }
+ ]
+}

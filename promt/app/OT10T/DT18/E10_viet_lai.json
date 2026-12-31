@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 35. phone / expensive / That / mine. / was / more / than",
+   "keyword": "",
+   "secondSentenceTemplate": "That ______",
+   "answer": "That phone was more expensive than mine.",
+   "acceptedAnswers": [
+    "That phone was more expensive than mine.",
+    "phone was more expensive than mine."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT thành phố Đồng Nai (đề chính thức)\nCâu khẳng định ở thì quá khứ đơn dùng cấu trúc so sánh hơn \"more expensive than\". Đại từ sở hữu \"mine\" đứng cuối để thay thế cho \"my phone\".",
+   "hint": "Sắp xếp theo trật tự câu so sánh hơn: S + be + more + adj + than + đại từ sở hữu.",
+   "translation": "Dịch: Chiếc điện thoại đó đắt hơn điện thoại của tôi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 36. don't / environmental problems / people / take / If / more serious. / will / action, / immediate / become",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If people don't take immediate action, environmental problems will become more serious.",
+   "acceptedAnswers": [
+    "If people don't take immediate action, environmental problems will become more serious.",
+    "people don't take immediate action, environmental problems will become more serious.",
+    "If people do not take immediate action, environmental problems will become more serious.",
+    "people do not take immediate action, environmental problems will become more serious."
+   ],
+   "explanation": "Câu điều kiện loại 1 diễn tả sự việc có thể xảy ra ở hiện tại hoặc tương lai với mệnh đề \"If\" chia hiện tại đơn. Mệnh đề chính dùng \"will become\" kết hợp tính từ so sánh hơn \"more serious\".",
+   "hint": "Sắp xếp theo câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will + V (nguyên mẫu).",
+   "translation": "Dịch: Nếu mọi người không hành động ngay lập tức, các vấn đề môi trường sẽ trở nên nghiêm trọng hơn."
+  }
+ ]
+}

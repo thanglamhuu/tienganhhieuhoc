@@ -1,0 +1,42 @@
+{
+ "lesson": "Chuyên đề 4: Dạng của động từ",
+ "description": "Khi nào dùng V nguyên mẫu, to V hay V-ing sau động từ, động từ khuyết thiếu, giới từ và tính từ.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Hoàn thành câu với động từ cho sẵn (V-ing / to V)"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Chia dạng đúng của động từ (V / to V / V-ing)"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Chia dạng đúng của động từ (V / to V / V-ing)"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Chia dạng đúng của động từ (V / to V / V-ing)"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Chia dạng đúng của động từ (to V / V-ing) (phần 1)"
+  },
+  {
+   "file": "BT6_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 6. Chia dạng đúng của động từ (to V / V-ing) (phần 2)"
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Chọn đáp án đúng (dạng của động từ)"
+  }
+ ]
+}

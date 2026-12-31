@@ -1,0 +1,519 @@
+{
+ "lesson": "Đề mẫu số 2 (tiêu đề Sở GD&ĐT Hà Nội)",
+ "order": 102,
+ "description": "Đề 40 câu trắc nghiệm theo form tuyển sinh vào 10 Hà Nội (60 phút).",
+ "source": "ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 30-33",
+ "notes": [
+  "Không gắn nhãn [Hà Nội] [năm học]: đề in \"SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NỘI – ĐỀ MẪU 02\" nhưng không ghi năm học; cùng nội dung (sửa nhẹ) có trong bộ \"25 đề tham khảo\" dưới dạng đề mẫu tiêu đề Sở \"ĐỀ MINH HỌA – Mã đề 05\", nên không chắc là đề chính thức của Sở của năm nào.",
+  "Đáp án lấy theo phần tô màu trong đề (tr. 30–33) và dòng đáp án 37–40 in trong đề; câu 34 không tô màu → tự giải (B).",
+  "Sửa: câu 10 sửa lỗi in \"live\" → \"lives\"; câu 24 sửa phương án B; câu 30, 37, 40 sửa đáp án gốc sai (⚠️ trong item_notes)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E2": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E3": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E4": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E5": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "6": "⚠️ Đề gốc 4 phương án (you mastering / mastering you / mastered you / mastered) đều không hợp ngữ pháp (đáp án tô màu B \"mastering you\"). Đổi B thành \"mastering them\" (làm chủ ngữ pháp và từ vựng) để có một đáp án đúng."
+  },
+  "E6": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "6": "⚠️ Đáp án gốc tô D, nhưng thông báo ghi lớp tuần này học ở phòng 101 (không phải 102), sớm nửa tiếng lúc 6:30 → đúng là B (lớp học tuần này ở chỗ khác)."
+  },
+  "E7": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E8": {
+   "1": "📌 Đề mẫu 02 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027 ⚠️ Đáp án gốc ghi 37-B, 40-D; đúng là 37-D (In 2024, Typhoon Yagi became the strongest storm…) vì \"is now remembered\" không hợp với \"In 2024\", còn câu 40 là B (…and Typhoon Yagi is now remembered as one of the worst storms…).",
+   "4": "⚠️ Đáp án gốc ghi D, đúng là B (xem ghi chú câu 37)."
+  }
+ },
+ "corrections": {
+  "E2": {
+   "6": "live → lives (lỗi in trong đề gốc)"
+  },
+  "E5": {
+   "6": "B: mastering you → mastering them"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác / có trọng âm khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. ",
+     [
+      "sw<u>o</u>rd",
+      "rem<u>o</u>ve",
+      "abs<u>o</u>rb",
+      "n<u>o</u>rmal"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. ",
+     [
+      "<u>h</u>onest",
+      "<u>h</u>our",
+      "<u>h</u>otel",
+      "<u>h</u>onour"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. ",
+     [
+      "interview",
+      "shortage",
+      "applicant",
+      "supportive"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. ",
+     [
+      "fashionable",
+      "compliment",
+      "suppose",
+      "absolute"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. Tourists are encouraged to reduce their ___ by using public transportation or walking instead of driving.",
+     [
+      "carbon footprint",
+      "travel time",
+      "ticket prices",
+      "luggage weight"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Next year, she ___ her degree and ___ her new job as a software developer.",
+     [
+      "will complete / start",
+      "has completed / started",
+      "will completed / will start",
+      "completed / starting"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Nam thinks studying in the morning is ___ than at night because he feels more focused.",
+     [
+      "more effective",
+      "most effective",
+      "so effective",
+      "the most effective"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. If you ___ breakfast today, you ___ hungry before lunch and might not concentrate well.",
+     [
+      "skip/will be",
+      "skips/are",
+      "skipping/will being",
+      "will skip/be"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Anna and Emma are discussing their plans.\n- Anna: \"How about going for a hike this Saturday, Emma?\"\n- Emma: \"___\"",
+     [
+      "That sounds great!",
+      "Yes, I can swim.",
+      "Well done!",
+      "I'm not sure if it's hot."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. The woman ___ gives me violin lessons lives in this apartment.",
+     [
+      "whom",
+      "who",
+      "which",
+      "whose"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. A robot can do ___ different things from looking after a baby to building a house.",
+     [
+      "many",
+      "much",
+      "a lot",
+      "a little"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. I think country life is so boring and ___ because you’re not close to shops and services.",
+     [
+      "inconvenient",
+      "comfortable",
+      "peaceful",
+      "unhealthy"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–16. Đọc thông báo: The future of transportation",
+   "instruction": "Đọc thông báo/quảng cáo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "**THE FUTURE OF TRANSPORTATION**\n\nIn the future, transportation is expected to change dramatically. People might travel (13) ___ flying cars and high-speed trains. Cities will likely have (14) ___ advanced public transit systems that are both efficient and eco-friendly. With these innovations, the way we travel will become faster and (15) ___ with new technologies. However, it is important to remember that (16) ___ safety must always be a priority as we embrace new technologies.",
+   "items": [
+    [
+     "Câu 13. ",
+     [
+      "by",
+      "with",
+      "on",
+      "in"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. ",
+     [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. ",
+     [
+      "filled",
+      "full",
+      "equipped",
+      "improved"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. ",
+     [
+      "technology",
+      "technological",
+      "technologically",
+      "technologist"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn",
+   "instruction": "Chọn cách sắp xếp đúng các câu để tạo thành đoạn văn hoặc lá thư hợp lý.",
+   "items": [
+    [
+     "Câu 17. Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.\na. After finally verifying my email, I discovered that I had forgotten my password.\nb. I completed the registration process quickly but faced issues.\nc. I received an error message when I tried to log in.",
+     [
+      "b – c – a",
+      "a – c – b",
+      "c – b – a",
+      "b – a – c"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Choose the sentence that can end the text (in Câu 17) most appropriately.",
+     [
+      "Eventually, I managed to reset my password and access my account.",
+      "I decided to contact customer support for help.",
+      "I then realized I had entered the wrong email address.",
+      "The website was down for maintenance."
+     ],
+     "A"
+    ]
+   ],
+   "passage": "I tried to create a new social media account yesterday. It didn’t go as smoothly as I hoped. ___."
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ: Learning foreign languages",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "English is my mother tongue. Besides, I can speak French and Spanish. I studied the two languages when I was at high school. Now, I am still learning Spanish at the University. As for me, mastering a foreign language is not easy. After studying a language, (19) ___ is very necessary and useful. Traveling to the country where the target language is spoken is very helpful, but if you cannot speak the language well enough, you will certainly have troubles. I also frequently go to the movies, watch television, (20) ___ to the radio in the language I am trying to learn. (21) ___ is another good way to learn. Books are good, but I personally think newspapers and magazines are better. (22) ___, getting (23) ___ knowledge of the language is the most important thing. Grammar and vocabulary should be practised first. Finally, (24) ___ is the key to becoming fluent.",
+   "items": [
+    [
+     "Câu 19. ",
+     [
+      "enough practice",
+      "enough not practice",
+      "not enough practice",
+      "practice enough not"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. ",
+     [
+      "listen",
+      "hear",
+      "listens",
+      "hears"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. ",
+     [
+      "Practice",
+      "Practiced",
+      "Practicing",
+      "Practices"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. ",
+     [
+      "Therefore",
+      "But",
+      "Moreover",
+      "However"
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. ",
+     [
+      "many",
+      "some",
+      "any",
+      "others"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. ",
+     [
+      "you mastering",
+      "mastering them",
+      "mastered you",
+      "mastered"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo",
+   "instruction": "Chọn câu gần nghĩa nhất, câu được dựng đúng từ gợi ý, hoặc ý nghĩa của biển báo.",
+   "items": [
+    [
+     "Câu 25. This book is difficult, so I cannot read it in one day.",
+     [
+      "The book is difficult enough for me to read in one day.",
+      "The book is too difficult for me to read in one day.",
+      "The book is too difficult for me to read it in one day.",
+      "The book is not too difficult for me to read in one day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. The suitcase was very heavy. She couldn't carry it by herself.",
+     [
+      "The suitcase was so heavy that she couldn't carry it by herself.",
+      "The suitcase was heavy, but she could carry it alone.",
+      "The suitcase wasn't heavy enough for her to carry alone.",
+      "The suitcase was heavy enough for her to carry it alone."
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. She / tell me I the trip I village / where I born / grow up.",
+     [
+      "She told me about the trip to the village where she was born and grew up.",
+      "She told me about the trip to the village where she is born and grew up.",
+      "She tells me about the trip the village where she is born and grew up.",
+      "She tells me about the trip to village where she be born and grew up"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. telephone/apologize/come late",
+     [
+      "He telephoned me apologizing for coming late.",
+      "He telephones me for apologizing coming late.",
+      "He telephoned me to apologize for coming late.",
+      "He does not telephone to apologize for coming late."
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. What does the sign mean?\n[img:/img/ot10t/SO02_29.png]",
+     [
+      "There’s no water here.",
+      "The faucet is dripping.",
+      "Water here is not drinkable",
+      "Water is leaking here."
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. What does this notice say?\n[img:/img/ot10t/SO02_30.png]",
+     [
+      "There won’t be a dance class next week.",
+      "The dance class will be somewhere different this week.",
+      "The dance class will only last for half an hour this week.",
+      "There will be a dance class in room 102 at 6:30 p.m. this week."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–36. Đọc hiểu: Cat Ba Island",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
+   "passage": "Being overshadowed by Ha Long Bay to the north, Cat Ba Island is often left out of the itineraries of the majority of travellers coming to Viet Nam. Nevertheless, Cat Ba Island is one of the most attractive destinations in Viet Nam.\n\nThe massive island of Cat Ba is a fantastic destination for ecotourism and adventure activities in Northern Viet Nam. Cat Ba National Park, which was established on 31st March 1986, is one of the most ecologically diverse national parks in Viet Nam. The park possesses seven different ecosystems, both underwater and inland. It is home to thirty-two types of mammals, along with seventy bird species, and more than a thousand species of plants, hundreds of which can be used as medicines.\n\nThere are several different hiking and trekking routes through <u>rugged</u> and forested mountains within Cat Ba National Park. These routes are also categorized according to different types of trekking, so travellers don't have to be worried if they don’t have a high level of physical fitness. In addition, travellers can take a side visit to explore the <u>exquisite</u> Trung Trang cave or discover the traditional village of Viet Hal.",
+   "items": [
+    [
+     "Câu 31. Which title best fits the paragraph about Cat Ba Island?",
+     [
+      "\"Cat Ba: An Adventure Travel Paradise\"",
+      "\"Ha Long Bay: A Famous Tourist Destination\"",
+      "\"Cat Ba: History and Culture\"",
+      "\"Special Dishes of Cat Ba\""
+     ],
+     "A"
+    ],
+    [
+     "Câu 32. What does the writer use to show the attractions of Cat Ba Island?",
+     [
+      "numbers",
+      "comparisons",
+      "descriptions",
+      "stories"
+     ],
+     "C"
+    ],
+    [
+     "Câu 33. Which feature is NOT mentioned as part of Cat Ba National Park?",
+     [
+      "hiking routes",
+      "underwater caves",
+      "mammal species",
+      "bird species"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. What does the author suggest about the trekking routes in Cat Ba National Park?",
+     [
+      "They are only for experienced hikers.",
+      "They vary in difficulty levels.",
+      "They are poorly marked.",
+      "They are mainly for professional climbers."
+     ],
+     "B"
+    ],
+    [
+     "Câu 35. The word ‘<u>rugged</u>’ in the passage is CLOSEST in meaning to ___.",
+     [
+      "even",
+      "smooth",
+      "small",
+      "uneven"
+     ],
+     "D"
+    ],
+    [
+     "Câu 36. The word ‘<u>exquisite</u>’ in the passage is CLOSEST in meaning to ___.",
+     [
+      "quiet",
+      "ugly",
+      "plain",
+      "beautiful"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 37–40. Điền câu vào đoạn: Typhoon Yagi in 2024",
+   "instruction": "Chọn cụm từ/câu phù hợp điền vào mỗi chỗ trống trong đoạn văn.",
+   "passage": "**Typhoon Yagi in 2024: The Strongest Storm in Northern Vietnam's History**\n\nIn 2024, Typhoon Yagi (37) ___. The storm brought very strong winds and heavy rain, causing serious damage in many provinces. Coastal areas (38) ___. Inland, strong winds knocked down trees, power lines, and buildings, leaving many people without power and water. Many people were moved to safer areas, while rescue teams worked to help those in need. Local schools, farms, and shops (39) ___. Even though people prepared well, the strength of the storm made it hard to recover. It took months to fix homes and roads, and Typhoon Yagi (40) ___.",
+   "items": [
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "were flooded by big waves, destroying homes, roads, and shops",
+      "is now remembered as one of the worst storms in northern Vietnam’s history",
+      "were badly damaged, and much of the area was heavily affected",
+      "became the strongest storm to ever hit northern Vietnam"
+     ],
+     "D"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "were flooded by big waves, destroying homes, roads, and shops",
+      "is now remembered as one of the worst storms in northern Vietnam’s history",
+      "were badly damaged, and much of the area was heavily affected",
+      "became the strongest storm to ever hit northern Vietnam"
+     ],
+     "A"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "were flooded by big waves, destroying homes, roads, and shops",
+      "is now remembered as one of the worst storms in northern Vietnam’s history",
+      "were badly damaged, and much of the area was heavily affected",
+      "became the strongest storm to ever hit northern Vietnam"
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "were flooded by big waves, destroying homes, roads, and shops",
+      "is now remembered as one of the worst storms in northern Vietnam’s history",
+      "were badly damaged, and much of the area was heavily affected",
+      "became the strongest storm to ever hit northern Vietnam"
+     ],
+     "B"
+    ]
+   ]
+  }
+ ]
+}

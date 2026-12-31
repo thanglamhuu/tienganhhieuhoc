@@ -1,0 +1,386 @@
+{
+ "title": "BT 1. Cho dạng đúng của từ trong ngoặc (phần 2)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1b_1",
+   "sentence": "[gap], the ao dai was frequently worn by both men and women. (tradition)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Traditionally"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 8, bài I Đứng đầu câu trước dấu phẩy để bổ nghĩa cho toàn bộ mệnh đề, cần trạng từ 'traditionally'."
+    }
+   ],
+   "hint": "Vị trí đầu câu, tách biệt với mệnh đề chính bằng dấu phẩy thường cần trạng từ bổ nghĩa cho cả câu.",
+   "translation": "Dịch: Theo truyền thống, áo dài thường được cả nam giới và nữ giới mặc."
+  },
+  {
+   "id": "bt1b_2",
+   "sentence": "What is your [gap] type of clothing? (favor)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "favourite",
+      "favorite"
+     ],
+     "explanation": "Trước danh từ 'type' cần tính từ 'favourite' (Anh) hoặc 'favorite' (Mỹ)."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'type of clothing' cần tính từ chỉ sự yêu thích.",
+   "translation": "Dịch: Loại trang phục yêu thích của bạn là gì?"
+  },
+  {
+   "id": "bt1b_3",
+   "sentence": "They have just [gap] a new style of jeans in the USA (introduction).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "introduced"
+     ],
+     "explanation": "Cấu trúc 'have just + V3/ed' diễn tả hành động vừa mới xảy ra nên dùng 'introduced'."
+    }
+   ],
+   "hint": "Sau trợ động từ 'have just' trong thì hiện tại hoàn thành cần động từ phân từ hai.",
+   "translation": "Dịch: Họ vừa mới giới thiệu một kiểu quần jean mới ở Mỹ."
+  },
+  {
+   "id": "bt1b_4",
+   "sentence": "Some designers have [gap] the ao dai by printing lines of poetry on it. (modern)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "modernized",
+      "modernised"
+     ],
+     "explanation": "Cấu trúc 'have + V3/ed' cần phân từ hai của động từ 'modernize/modernise'."
+    }
+   ],
+   "hint": "Sau trợ động từ 'have' trong thì hiện tại hoàn thành cần động từ phân từ hai.",
+   "translation": "Dịch: Một số nhà thiết kế đã hiện đại hóa áo dài bằng cách in những dòng thơ lên đó."
+  },
+  {
+   "id": "bt1b_5",
+   "sentence": "They had an [gap] day by the river. (enjoy)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "enjoyable"
+     ],
+     "explanation": "Đứng giữa mạo từ 'an' và danh từ 'day' cần tính từ 'enjoyable'."
+    }
+   ],
+   "hint": "Sau mạo từ 'an' và trước danh từ 'day' cần tính từ mang nghĩa tích cực.",
+   "translation": "Dịch: Họ đã có một ngày vui vẻ bên bờ sông."
+  },
+  {
+   "id": "bt1b_6",
+   "sentence": "This book is [gap]. It provides me with valuable information. (use)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "useful"
+     ],
+     "explanation": "Sau 'is' cần tính từ; câu sau nói 'cung cấp thông tin giá trị' nên hợp nhất là 'useful'."
+    }
+   ],
+   "hint": "Sau động từ liên kết 'is' cần tính từ; chú ý nghĩa của câu sau để chọn sắc thái đúng.",
+   "translation": "Dịch: Cuốn sách này rất hữu ích. Nó cung cấp cho tôi nhiều thông tin giá trị."
+  },
+  {
+   "id": "bt1b_7",
+   "sentence": "He has a fine stamp [gap] (collect).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "collection"
+     ],
+     "explanation": "Sau tính từ và danh từ phụ 'stamp' cần danh từ 'collection'."
+    }
+   ],
+   "hint": "Sau cụm tính từ 'a fine stamp' cần danh từ đếm được số ít làm tân ngữ.",
+   "translation": "Dịch: Anh ấy có một bộ sưu tập tem đẹp."
+  },
+  {
+   "id": "bt1b_8",
+   "sentence": "She sings very [gap] (beautiful).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautifully"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi beautiful; bổ nghĩa cho động từ sings cần trạng từ beautifully. Bổ nghĩa cho động từ thường 'sings' dùng trạng từ 'beautifully'."
+    }
+   ],
+   "hint": "Cần trạng từ chỉ thể cách để bổ nghĩa cho động từ 'sings'.",
+   "translation": "Dịch: Cô ấy hát rất hay."
+  },
+  {
+   "id": "bt1b_9",
+   "sentence": "The [gap] language of Vietnam is Vietnamese. (nation)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "national"
+     ],
+     "explanation": "Trước danh từ 'language' cần tính từ 'national'."
+    }
+   ],
+   "hint": "Đứng giữa mạo từ 'The' và danh từ 'language' cần tính từ.",
+   "translation": "Dịch: Ngôn ngữ quốc gia của Việt Nam là tiếng Việt."
+  },
+  {
+   "id": "bt1b_10",
+   "sentence": "Ba has a large [gap] of foreign stamps. (collect)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "collection"
+     ],
+     "explanation": "Cấu trúc 'a large + N + of' cần danh từ 'collection'."
+    }
+   ],
+   "hint": "Sau tính từ 'large' và trước giới từ 'of' cần danh từ chỉ tập hợp.",
+   "translation": "Dịch: Ba có một bộ sưu tập lớn tem nước ngoài."
+  },
+  {
+   "id": "bt1b_11",
+   "sentence": "With the [gap] of the Internet, people can easily get updated news. (develop)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "development"
+     ],
+     "explanation": "Cấu trúc 'the + N + of' cần danh từ 'development'."
+    }
+   ],
+   "hint": "Sau mạo từ 'the' và trước giới từ 'of' cần danh từ.",
+   "translation": "Dịch: Với sự phát triển của Internet, mọi người có thể dễ dàng cập nhật tin tức."
+  },
+  {
+   "id": "bt1b_12",
+   "sentence": "We love to wear [gap] clothes on special occasions. (tradition)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "traditional"
+     ],
+     "explanation": "Bổ nghĩa cho danh từ 'clothes' dùng tính từ 'traditional'."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'clothes' cần tính từ.",
+   "translation": "Dịch: Chúng tôi thích mặc trang phục truyền thống vào những dịp đặc biệt."
+  },
+  {
+   "id": "bt1b_13",
+   "sentence": "We should preserve our [gap] resources. (nature)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "Trước danh từ 'resources' cần tính từ 'natural'."
+    }
+   ],
+   "hint": "Đứng sau tính từ sở hữu 'our' và trước danh từ 'resources' cần tính từ.",
+   "translation": "Dịch: Chúng ta nên bảo tồn các nguồn tài nguyên thiên nhiên."
+  },
+  {
+   "id": "bt1b_14",
+   "sentence": "The Internet has [gap] developed and become part of our everyday life. (increase)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "increasingly"
+     ],
+     "explanation": "Bổ nghĩa cho động từ 'developed' dùng trạng từ 'increasingly'."
+    }
+   ],
+   "hint": "Đứng giữa trợ động từ 'has' và động từ phân từ 'developed' cần trạng từ.",
+   "translation": "Dịch: Internet ngày càng phát triển và trở thành một phần trong cuộc sống hằng ngày của chúng ta."
+  },
+  {
+   "id": "bt1b_15",
+   "sentence": "Wearing casual clothes makes students feel [gap] (comfort).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "comfortable"
+     ],
+     "explanation": "Động từ 'feel' đi với tính từ 'comfortable'."
+    }
+   ],
+   "hint": "Sau động từ chỉ cảm giác 'feel' cần tính từ diễn tả trạng thái của người.",
+   "translation": "Dịch: Mặc trang phục thường ngày giúp học sinh cảm thấy thoải mái."
+  },
+  {
+   "id": "bt1b_16",
+   "sentence": "The ao dai is the [gap] dress of Vietnamese women. (tradition)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "traditional"
+     ],
+     "explanation": "Trước danh từ 'dress' cần tính từ 'traditional'."
+    }
+   ],
+   "hint": "Đứng sau mạo từ xác định 'the' và trước danh từ 'dress' cần tính từ.",
+   "translation": "Dịch: Áo dài là trang phục truyền thống của phụ nữ Việt Nam."
+  },
+  {
+   "id": "bt1b_17",
+   "sentence": "The teacher checks our [gap] every morning. (attend)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "attendance"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi attendant (người phục vụ); \"kiểm tra sĩ số\" phải là attendance. Sau 'our' cần danh từ 'attendance' (sự có mặt/điểm danh)."
+    }
+   ],
+   "hint": "Sau tính từ sở hữu 'our' cần danh từ làm tân ngữ cho động từ 'checks'.",
+   "translation": "Dịch: Giáo viên điểm danh chúng tôi vào mỗi buổi sáng."
+  },
+  {
+   "id": "bt1b_18",
+   "sentence": "English is a [gap] language that everyone should master. (use)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "useful"
+     ],
+     "explanation": "Trước danh từ 'language' cần tính từ 'useful'."
+    }
+   ],
+   "hint": "Đứng giữa mạo từ 'a' và danh từ 'language' cần tính từ.",
+   "translation": "Dịch: Tiếng Anh là một ngôn ngữ hữu ích mà ai cũng nên thông thạo."
+  },
+  {
+   "id": "bt1b_19",
+   "sentence": "It rained [gap] last night. (heavy)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heavily"
+     ],
+     "explanation": "Bổ nghĩa cho động từ 'rained' dùng trạng từ 'heavily'."
+    }
+   ],
+   "hint": "Cần trạng từ chỉ mức độ để bổ nghĩa cho động từ 'rained'.",
+   "translation": "Dịch: Đêm qua trời mưa rất to."
+  },
+  {
+   "id": "bt1b_20",
+   "sentence": "The local market is [gap] for its speciality products, including handicrafts and tropical fruits. (fame)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "famous"
+     ],
+     "explanation": "Cụm tính từ 'be famous for' (nổi tiếng về) dùng 'famous'."
+    }
+   ],
+   "hint": "Sau động từ 'is' và trước giới từ 'for' cần tính từ trong cụm cố định.",
+   "translation": "Dịch: Chợ địa phương nổi tiếng với các đặc sản, bao gồm thủ công mỹ nghệ và trái cây nhiệt đới."
+  },
+  {
+   "id": "bt1b_21",
+   "sentence": "During the peak season, this tourist [gap] always gets crowded with visitors from all around the world. (attract)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "attraction"
+     ],
+     "explanation": "Cụm danh từ 'tourist attraction' (điểm thu hút khách du lịch) dùng 'attraction'."
+    }
+   ],
+   "hint": "Sau cụm tính từ 'this tourist' cần danh từ đếm được số ít làm chủ ngữ.",
+   "translation": "Dịch: Vào mùa cao điểm, điểm du lịch này luôn đông đúc du khách từ khắp nơi trên thế giới."
+  },
+  {
+   "id": "bt1b_22",
+   "sentence": "The [gap] starts at seven. (perform)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "performance"
+     ],
+     "explanation": "Sau 'The' cần danh từ 'performance' (buổi biểu diễn)."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' cần danh từ làm chủ ngữ cho động từ 'starts'.",
+   "translation": "Dịch: Buổi biểu diễn bắt đầu lúc bảy giờ."
+  },
+  {
+   "id": "bt1b_23",
+   "sentence": "She lives in a very [gap] village in Suffolk. (picture)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "picturesque"
+     ],
+     "explanation": "Trước danh từ 'village' cần tính từ 'picturesque' (đẹp như tranh)."
+    }
+   ],
+   "hint": "Đứng giữa 'very' và danh từ 'village' cần tính từ miêu tả vẻ đẹp cổ kính, nên thơ.",
+   "translation": "Dịch: Cô ấy sống ở một ngôi làng rất đẹp như tranh ở Suffolk."
+  },
+  {
+   "id": "bt1b_24",
+   "sentence": "We took a meaningful eco-tour that highlighted the [gap] of protecting endangered species. (important)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "importance"
+     ],
+     "explanation": "Cấu trúc 'the + N + of' cần danh từ 'importance'."
+    }
+   ],
+   "hint": "Sau mạo từ 'the' và trước giới từ 'of' cần danh từ.",
+   "translation": "Dịch: Chúng tôi đã tham gia một chuyến du lịch sinh thái ý nghĩa làm nổi bật tầm quan trọng của việc bảo vệ các loài có nguy cơ tuyệt chủng."
+  },
+  {
+   "id": "bt1b_25",
+   "sentence": "You have the [gap] to travel wherever you like. (free)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "freedom"
+     ],
+     "explanation": "Sau 'the' cần danh từ 'freedom' (sự tự do)."
+    }
+   ],
+   "hint": "Sau mạo từ 'the' và trước động từ nguyên mẫu 'to travel' cần danh từ.",
+   "translation": "Dịch: Bạn có quyền tự do đi du lịch bất cứ nơi nào bạn thích."
+  }
+ ]
+}

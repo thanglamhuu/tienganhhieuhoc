@@ -1,0 +1,510 @@
+{
+ "lesson": "Đề mock số 06",
+ "order": 406,
+ "description": "Đề luyện thi vào 10 form Hà Nội, 40 câu trắc nghiệm (mock test 6).",
+ "source": "100 ĐỀ ÔN THI VÀO 10 HÀ NỘI – 25 ĐỀ MOCK.docx, MOCK TEST 6; đáp án: 25 ĐỀ MOCK KEY.pdf",
+ "notes": [
+  "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
+  "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 6), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Bảng đáp án gốc ghi D (out), nhưng \"watch out collapsed pavement\" sai ngữ pháp (phải là \"watch out for\"); bản gốc Red Cross ghi \"watch for collapsed pavement\" → đúng là C (for)."
+  },
+  "E4": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "6": "⚠️ Đề gốc có A (\"Our cars are faster, but our driving speed has decreased\") và C (\"People had more patience in the past…\") cũng đúng theo bài → sửa A, C thành ý sai để chỉ còn D đúng theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm chính khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "hat<u>s</u>",
+      "talk<u>s</u>",
+      "laugh<u>s</u>",
+      "cringe<u>s</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "c<u>ou</u>nty",
+      "p<u>ou</u>ltry",
+      "m<u>ou</u>ld",
+      "s<u>ou</u>l"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "education",
+      "pigmentation",
+      "television",
+      "comprehension"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "spacious",
+      "dangerous",
+      "famous",
+      "adventurous"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu hoặc đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 5. If you had planned your time efficiently, you ___ to submit the application in time.",
+     [
+      "wouldn’t fail",
+      "wouldn’t have failed",
+      "wouldn’t be failing",
+      "wouldn’t having"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. ___ our culture is considered to be very important.",
+     [
+      "Observing",
+      "Preserving",
+      "Updating",
+      "Traversing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Tom ___ his laundry when the lights in his apartment ___ out.",
+     [
+      "did - went",
+      "had done – went",
+      "was doing - went",
+      "has gone - had gone"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. I will be at the station in a few moments. You should stay ___ you are.",
+     [
+      "what",
+      "who",
+      "where",
+      "which"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. - \"I’m afraid we’re out of coffee. Would tea be fine?\" - “___”",
+     [
+      "No, I won’t.",
+      "Yes, please, that would be great.",
+      "I don t know about that.",
+      "It’s not my favorite."
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. The darker it gets, the more dangerous the road ___.",
+     [
+      "became",
+      "will become",
+      "has become",
+      "becomes"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. The government's latest ___ has significantly impacted the economy, according to experts.",
+     [
+      "decided",
+      "decision",
+      "deciding",
+      "decisiveness"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Despite his efforts, he made ___ progress in solving the complex mathematical problem.",
+     [
+      "many",
+      "a few",
+      "little",
+      "several"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–16. Đọc thông báo",
+   "instruction": "Đọc thông báo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 13. Chỗ trống (13)",
+     [
+      "prominent",
+      "imminent",
+      "opponent",
+      "permanent"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Chỗ trống (14)",
+     [
+      "indicating",
+      "indicates",
+      "indicator",
+      "indicate"
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. Chỗ trống (15)",
+     [
+      "∅",
+      "an",
+      "a",
+      "the"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. Chỗ trống (16)",
+     [
+      "at",
+      "over",
+      "for",
+      "out"
+     ],
+     "C"
+    ]
+   ],
+   "passage": "**WHAT TO DO IN A LANDSLIDE**\n\n1. If you suspect (13) ___ danger, evacuate immediately.\n\nInform affected neighbors if you can, and contact your public works, fire or police department.\n\n2. Listen for unusual sounds that might (14) ___ moving debris, such as trees cracking or boulders knocking together.\n\n3. If you are near (15) ___ stream or channel, be alert for any sudden increase or decrease in water flow and notice whether the water changes from clear to muddy. Such changes may mean there is debris flow activity upstream so be prepared to move quickly.\n\n4. Be especially alert when driving - watch (16) ___ collapsed pavement, mud, fallen rocks and other indications of possible debris flow.\n\n(Adapted from www.redcross.org)"
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn",
+   "instruction": "Sắp xếp các câu a–c thành đoạn văn hợp lý, rồi chọn câu kết phù hợp nhất.",
+   "items": [
+    [
+     "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Even Kent caught a faint glimpse of the colors.\nb. They advised people to look north and use a camera for the best view.\nc. Meteorologists suggested a weaker show might occur on Friday.",
+     [
+      "b-c-a",
+      "b-a-c",
+      "a-c-b",
+      "c-b-a"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
+     [
+      "The weather is expected to be cloudy, which may obstruct the view.",
+      "Many people were excited to witness this breathtaking natural phenomenon.",
+      "This natural phenomenon typically occurs only in polar regions.",
+      "The aurora borealis is caused by solar activity interacting with Earth’s atmosphere."
+     ],
+     "B"
+    ]
+   ],
+   "passage": "On Thursday night, the UK saw a stunning display of the northern lights. The aurora borealis was brightest in Scotland, Northern Ireland, and Northern England. ___"
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "game",
+      "place",
+      "part",
+      "act"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "home-bought",
+      "home-collected",
+      "home-made",
+      "home-removed"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "that",
+      "where",
+      "what",
+      "who"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "resell",
+      "would resell",
+      "resold",
+      "are reselling"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Chỗ trống (23)",
+     [
+      "Since",
+      "However",
+      "Although",
+      "Therefore"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Chỗ trống (24)",
+     [
+      "friends",
+      "preferences",
+      "hobbies",
+      "address"
+     ],
+     "B"
+    ]
+   ],
+   "passage": "Not long ago, open-air markets played an important (19) ___ in the lives of the Vietnamese. Wherever there was open space, the local people could start their own market. There, you could find almost everything from local (20) ___ and home-grown products to those (21) ___ the sellers bought wholesale from somewhere and (22) ___ them for a profit. (23) ___ the locals went there nearly every day, they knew one another, and the sellers even remembered the customers’ (24) ___."
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo",
+   "instruction": "Chọn câu gần nghĩa nhất, câu viết đúng từ gợi ý, và ý đúng của biển báo / thông báo.",
+   "items": [
+    [
+     "Câu 25. It is reported that the police were searching for the criminal.",
+     [
+      "The criminal is reported to be searching for the police.",
+      "The criminal is being reported by the police.",
+      "The criminal is being searched by the police.",
+      "The criminal is reported to have been caught by the police."
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. You won't become successful unless you have self-discipline.",
+     [
+      "If you don’t discipline others, you won’t become successful.",
+      "If you are self-disciplined, you will succeed in life.",
+      "If you should have self-discipline, you will become successful.",
+      "If you discipline yourself, you won't have success."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. If/ Lan/ want/ focus/ her homework/ should/ turn off/ TV.",
+     [
+      "If Lan wants to focus on her homework, she should turns off the TV.",
+      "If Lan wanted to focus on her homework, she should be turning off the TV.",
+      "If Lan wants to focus on her homework, she should turn off the TV.",
+      "If Lan would want to focus on her homework, she should turn off the TV."
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. My dad/ meet/ my mum/ when/ he/ visit/ Hoi An Ancient Town.",
+     [
+      "My dad was meeting my mum when he was visiting Hoi An Ancient Town.",
+      "My dad meets my mum when he visited Hoi An Ancient Town.",
+      "My dad would have met my mum when he had visited Hoi An Ancient Town.",
+      "My dad met my mum when he was visiting Hoi An Ancient Town."
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. What does the sign say?\n[img:/img/ot10t/MK06_29.png]",
+     [
+      "The product can last five days after opening.",
+      "The product should be stored in a refrigerator immediately.",
+      "The product doesn't have to be kept cool.",
+      "Don’t leave the product outside for more than five days."
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. What does the notice say?\n[img:/img/ot10t/MK06_30.png]",
+     [
+      "We prefer you to pay with a credit card or in cash.",
+      "You must have a credit card and a cheque as well as cash.",
+      "You may pay with a credit card, cheque or cash.",
+      "You can only use a credit card to pay."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–36. Đọc hiểu",
+   "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
+   "items": [
+    [
+     "Câu 31. What is the main idea of the reading passage?",
+     [
+      "How we walk now compared to the past",
+      "How technology has changed our lives for the better",
+      "How our current society differs from the past",
+      "How we used to lead better lives in past times"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. Which of the following is NOT mentioned in the text?",
+     [
+      "People in Singapore walk faster than in other cities.",
+      "The speed at which people view art in galleries has decreased.",
+      "The average speed of cars in New York City has increased.",
+      "Written communication on the internet has become more abbreviated."
+     ],
+     "C"
+    ],
+    [
+     "Câu 33. Who is \"One-Minute Bedtime Stories\" written for?",
+     [
+      "the elderly",
+      "teenagers",
+      "people who can’t sleep",
+      "busy parents"
+     ],
+     "D"
+    ],
+    [
+     "Câu 34. The word \"<u>they</u>” in paragraph 3 refers to?",
+     [
+      "lift",
+      "internet pages",
+      "seconds to arrive",
+      "people"
+     ],
+     "D"
+    ],
+    [
+     "Câu 35. The word \"<u>abbreviations</u>” in paragraph 3 is CLOSEST in meaning to ___.",
+     [
+      "shortened words",
+      "informal words",
+      "technical words",
+      "advanced words"
+     ],
+     "A"
+    ],
+    [
+     "Câu 36. Which of the following statements is TRUE according to the passage?",
+     [
+      "Our cars are faster, so we now drive more quickly.",
+      "People like to take their time when they do things nowadays.",
+      "People are more patient now than they were in the past.",
+      "We become stressed when we worry about being on time."
+     ],
+     "D"
+    ]
+   ],
+   "passage": "People in cities around the world walk 10% more quickly than they did twenty years ago. Singapore, a world business centre, is top of the list for fast walkers.\n\nIn the USA there is a book called One-Minute Bedtime Stories for children. These are shorter versions of traditional stories, especially written for busy parents who need to save time.\n\nPeople aren't as patient as they were in the past. If the lift takes more than 15 seconds to arrive, people get very impatient because <u>they</u> think they're wasting time. It's exactly the same when an internet page does not open immediately.\n\nWritten communication on the internet is getting shorter and shorter and using more and more <u>abbreviations</u>, like BFN (bye for now) or NP (no problem). Twitter only allows you to use 140 characters, and now a new social networking site has a limit of just ten words.\n\nEven in our free time we do things in a hurry. Twenty years ago when people went to art galleries they spent ten seconds looking at each picture. Today they spend much less time - just three seconds!\n\nOur cars are faster, but the traffic is worse, so we drive more slowly. The average speed of cars in New York City is 15 km/h. We spend more time than ever sitting in our cars, feeling stressed because we aren't going to arrive on time.\n\n(Adapted from English File, Oxford University Press)"
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 37–40. Điền câu vào đoạn văn",
+   "instruction": "Chọn cụm từ / câu phù hợp nhất cho mỗi chỗ trống trong đoạn văn.",
+   "items": [
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "Known for their fluid, one-take videos with a consistent dance troupe.",
+      "embraced live performance and guest vocalists while maintaining a low-key public image",
+      "The absence of their dance troupe and guest vocalists during concerts has been noted.",
+      "helped them win the Brit Award for Best British Group"
+     ],
+     "B"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "Known for their fluid, one-take videos with a consistent dance troupe.",
+      "embraced live performance and guest vocalists while maintaining a low-key public image",
+      "The absence of their dance troupe and guest vocalists during concerts has been noted.",
+      "helped them win the Brit Award for Best British Group"
+     ],
+     "D"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "Known for their fluid, one-take videos with a consistent dance troupe.",
+      "embraced live performance and guest vocalists while maintaining a low-key public image",
+      "The absence of their dance troupe and guest vocalists during concerts has been noted.",
+      "helped them win the Brit Award for Best British Group"
+     ],
+     "A"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "Known for their fluid, one-take videos with a consistent dance troupe.",
+      "embraced live performance and guest vocalists while maintaining a low-key public image",
+      "The absence of their dance troupe and guest vocalists during concerts has been noted.",
+      "helped them win the Brit Award for Best British Group"
+     ],
+     "C"
+    ]
+   ],
+   "passage": "Jungle, evolving from a two-man project to an acclaimed eight-piece band (37) ___. Their fourth album, Volcano, (38) ___, and they are currently touring arenas with a diverse setlist featuring hits from their career. (39) ___, Jungle's visual elements have played a crucial role in their identity, but their current live performances have shifted focus to the music. (40) ___. Jungle's commitment to showcasing lesser-known rappers and their creative videography is evident in their recordings, but live shows have missed some of these elements, resulting in a solid yet less ambitious performance compared to their innovative studio work."
+  }
+ ]
+}

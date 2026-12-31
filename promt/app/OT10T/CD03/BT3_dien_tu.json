@@ -1,0 +1,243 @@
+{
+ "title": "BT 3. Chia động từ ở thì hiện tại đơn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại đơn).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "She usually [gap] (read) the newspaper in the morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reads"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài III Chủ ngữ 'She' là ngôi thứ ba số ít ở thì hiện tại đơn nên động từ 'read' thêm -s thành 'reads'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít kết hợp với trạng từ chỉ tần suất 'usually' trong câu khẳng định hiện tại đơn.",
+   "translation": "Dịch: Cô ấy thường đọc báo vào buổi sáng."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "I [gap] (not / like) spaghetti.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do not like",
+      "don't like",
+      "don’t like"
+     ],
+     "explanation": "Chủ ngữ 'I' ở câu phủ định thì hiện tại đơn dùng trợ động từ 'do not' hoặc dạng rút gọn 'don’t' cộng động từ nguyên thể 'like'."
+    }
+   ],
+   "hint": "Câu phủ định hiện tại đơn với chủ ngữ 'I' dùng trợ động từ phù hợp kèm động từ nguyên thể.",
+   "translation": "Dịch: Tôi không thích mì Ý."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "We [gap] (enjoy) learning English.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "enjoy"
+     ],
+     "explanation": "Chủ ngữ 'We' là ngôi thứ nhất số nhiều ở thì hiện tại đơn nên giữ nguyên động từ 'enjoy'."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều 'We' trong câu khẳng định hiện tại đơn giữ nguyên dạng động từ.",
+   "translation": "Dịch: Chúng tôi thích học tiếng Anh."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "English [gap] (be) the official language in Australia.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Danh từ chỉ ngôn ngữ 'English' là chủ ngữ số ít ở thì hiện tại đơn nên dùng 'is'."
+    }
+   ],
+   "hint": "Danh từ không đếm được 'English' đóng vai trò chủ ngữ số ít cần dạng to be tương ứng.",
+   "translation": "Dịch: Tiếng Anh là ngôn ngữ chính thức ở Úc."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "My mother usually [gap] (cook) dinner in the evening.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cooks"
+     ],
+     "explanation": "Chủ ngữ 'My mother' là ngôi thứ ba số ít ở thì hiện tại đơn nên động từ 'cook' thêm -s thành 'cooks'."
+    }
+   ],
+   "hint": "Chủ ngữ 'My mother' là số ít và có 'usually' chỉ thói quen ở hiện tại.",
+   "translation": "Dịch: Mẹ tôi thường nấu bữa tối vào buổi tối."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "Tom usually [gap] (drink) coffee.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "drinks"
+     ],
+     "explanation": "Chủ ngữ 'Tom' là ngôi thứ ba số ít ở thì hiện tại đơn nên động từ 'drink' thêm -s thành 'drinks'."
+    }
+   ],
+   "hint": "Chủ ngữ tên riêng số ít 'Tom' với thói quen hiện tại cần chia động từ theo ngôi thứ ba số ít.",
+   "translation": "Dịch: Tom thường uống cà phê."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "In winter, it [gap] (be) cold.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Chủ ngữ 'it' ở thì hiện tại đơn dùng động từ to be là 'is'."
+    }
+   ],
+   "hint": "Chủ ngữ giả 'it' diễn tả thời tiết theo mùa ở hiện tại đơn dùng dạng to be số ít.",
+   "translation": "Dịch: Vào mùa đông, trời lạnh."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "My mother [gap] (always / cook) in the morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "always cooks"
+     ],
+     "explanation": "Trạng từ 'always' đứng trước động từ chính; chủ ngữ 'My mother' số ít nên 'cook' chia thành 'cooks'."
+    }
+   ],
+   "hint": "Trạng từ tần suất 'always' đứng trước động từ thường đã chia theo chủ ngữ số ít.",
+   "translation": "Dịch: Mẹ tôi luôn nấu ăn vào buổi sáng."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "What [gap] (you / usually / do) at weekends?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "do you usually do"
+     ],
+     "explanation": "Câu hỏi thì hiện tại đơn với chủ ngữ 'you' mượn trợ động từ 'do', đặt 'usually' trước động từ nguyên thể 'do'."
+    }
+   ],
+   "hint": "Câu hỏi Wh- ở hiện tại đơn với 'you' đảo trợ động từ lên trước chủ ngữ và giữ trạng từ trước động từ chính.",
+   "translation": "Dịch: Bạn thường làm gì vào cuối tuần?"
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "The lesson [gap] (start) at 9 o’clock every morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "starts"
+     ],
+     "explanation": "Chủ ngữ 'The lesson' là số ít, diễn tả thời khóa biểu cố định nên 'start' thêm -s thành 'starts'."
+    }
+   ],
+   "hint": "Lịch trình cố định 'every morning' với chủ ngữ số ít 'The lesson' dùng thì hiện tại đơn.",
+   "translation": "Dịch: Buổi học bắt đầu lúc 9 giờ mỗi sáng."
+  },
+  {
+   "id": "bt3_11",
+   "sentence": "My brother always [gap] (play) soccer in the stadium.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "plays"
+     ],
+     "explanation": "Chủ ngữ 'My brother' là ngôi thứ ba số ít ở thì hiện tại đơn nên 'play' thêm -s thành 'plays'."
+    }
+   ],
+   "hint": "Chủ ngữ số ít 'My brother' đi với 'always' ở hiện tại đơn cần chia động từ.",
+   "translation": "Dịch: Anh/Em trai tôi luôn chơi bóng đá ở sân vận động."
+  },
+  {
+   "id": "bt3_12",
+   "sentence": "Tet is a festival which often [gap] (occur) in late January or early February.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "occurs"
+     ],
+     "explanation": "'which' thay cho 'a festival' (số ít) nên động từ 'occur' ở thì hiện tại đơn chia thành 'occurs'."
+    }
+   ],
+   "hint": "Đại từ quan hệ 'which' thay cho danh từ số ít 'a festival' kèm trạng từ 'often'.",
+   "translation": "Dịch: Tết là lễ hội thường diễn ra vào cuối tháng Một hoặc đầu tháng Hai."
+  },
+  {
+   "id": "bt3_13",
+   "sentence": "In Vietnam, schools usually [gap] (start) in September.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "start"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi \"starts\", đúng là \"start\" vì chủ ngữ schools số nhiều. Chủ ngữ 'schools' là danh từ số nhiều ở thì hiện tại đơn nên giữ nguyên động từ 'start'."
+    }
+   ],
+   "hint": "Chủ ngữ số nhiều 'schools' với thói quen 'usually' ở hiện tại đơn không thêm đuôi.",
+   "translation": "Dịch: Ở Việt Nam, các trường học thường khai giảng vào tháng Chín."
+  },
+  {
+   "id": "bt3_14",
+   "sentence": "The sun [gap] (rise) in the east and [gap] (set) in the west.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rises"
+     ],
+     "explanation": "Chủ ngữ 'The sun' là số ít, diễn tả chân lý nên 'rise' chia thành 'rises'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "sets"
+     ],
+     "explanation": "Vế sau ngầm hiểu chủ ngữ 'it/the sun' số ít, diễn tả chân lý nên 'set' chia thành 'sets'."
+    }
+   ],
+   "hint": "Sự thật hiển nhiên về thiên văn với hai chủ ngữ số ít nối nhau bằng 'and' cần chia từng động từ.",
+   "translation": "Dịch: Mặt trời mọc ở hướng Đông và lặn ở hướng Tây."
+  },
+  {
+   "id": "bt3_15",
+   "sentence": "The moon [gap] (circle) around the earth.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "circles"
+     ],
+     "explanation": "Chủ ngữ 'The moon' là số ít, diễn tả sự thật hiển nhiên nên 'circle' thêm -s thành 'circles'."
+    }
+   ],
+   "hint": "Chân lý khoa học với chủ ngữ số ít 'The moon' dùng thì hiện tại đơn.",
+   "translation": "Dịch: Mặt trăng quay quanh Trái Đất."
+  }
+ ]
+}

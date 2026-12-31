@@ -1,0 +1,77 @@
+{
+ "title": "Câu 25–28. Đọc hiểu, trả lời câu hỏi: Mang Den Ecotourism Area",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 25. Where is Mang Den Ecotourism Area located?",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is located in Mang Den Ward, Quang Ngai Province, Vietnam.",
+   "acceptedAnswers": [
+    "It is located in Mang Den Ward, Quang Ngai Province, Vietnam.",
+    "is located in Mang Den Ward, Quang Ngai Province, Vietnam.",
+    "It is located in Mang Den Ward, Quang Ngai Province.",
+    "is located in Mang Den Ward, Quang Ngai Province.",
+    "It is in Mang Den Ward, Quang Ngai Province, Vietnam.",
+    "is in Mang Den Ward, Quang Ngai Province, Vietnam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào 10 chính thức – Sở GD&ĐT Quảng Ngãi, năm học 2026–2027 (ngày thi 01/6/2026)\nĐộng từ 'locate' ở dạng bị động 'is located in' diễn tả vị trí địa lý chính xác theo câu đầu đoạn văn. Có thể rút gọn thành 'is in' nếu muốn diễn đạt ngắn gọn hơn.",
+   "hint": "Dùng cấu trúc bị động 'be located in + địa điểm' để trả lời câu hỏi Where.",
+   "translation": "Dịch: Nó nằm ở phường Măng Đen, tỉnh Quảng Ngãi, Việt Nam."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 26. What can tourists visit on the farms?",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They can visit coffee plantations, vegetable gardens and flower farms.",
+   "acceptedAnswers": [
+    "They can visit coffee plantations, vegetable gardens and flower farms.",
+    "can visit coffee plantations, vegetable gardens and flower farms.",
+    "They can visit coffee plantations, vegetable gardens, and flower farms.",
+    "can visit coffee plantations, vegetable gardens, and flower farms."
+   ],
+   "explanation": "Câu trả lời dùng 'They can visit' kèm chuỗi danh từ chỉ nơi chốn nối bằng liên từ 'and'. Trong tiếng Anh chuẩn, dấu phẩy Oxford trước 'and' là tùy chọn nhưng rất phổ biến.",
+   "hint": "Giữ nguyên động từ khuyết thiếu 'can visit' và liệt kê đủ ba địa điểm trong đoạn văn.",
+   "translation": "Dịch: Họ có thể tham quan các đồn điền cà phê, vườn rau và trang trại hoa."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 27. Can visitors take part in many interesting farming activities?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, they can.",
+   "acceptedAnswers": [
+    "Yes, they can.",
+    ", they can."
+   ],
+   "explanation": "Với câu hỏi Yes/No bắt đầu bằng 'Can visitors...', câu trả lời ngắn chuẩn là 'Yes, they can.' để thay thế cho 'visitors'.",
+   "hint": "Dùng câu trả lời ngắn Yes/No với trợ động từ 'can' và đại từ 'they'.",
+   "translation": "Dịch: Vâng, họ có thể."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 28. How can farm tourism bring economic benefits to the local residents?",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It creates more jobs and helps the farmers increase their income.",
+   "acceptedAnswers": [
+    "It creates more jobs and helps the farmers increase their income.",
+    "creates more jobs and helps the farmers increase their income.",
+    "It can create more jobs and help the farmers increase their income.",
+    "can create more jobs and help the farmers increase their income.",
+    "It creates more jobs and helps farmers increase their income.",
+    "creates more jobs and helps farmers increase their income."
+   ],
+   "explanation": "Động từ chia theo chủ ngữ số ít 'It' ở thì hiện tại đơn ('creates', 'helps'). Sau 'helps', có thể dùng động từ nguyên mẫu không 'to' hoặc có 'to' ('increase' / 'to increase').",
+   "hint": "Dùng thì hiện tại đơn với chủ ngữ số ít 'It' để nêu hai lợi ích kinh tế trong bài.",
+   "translation": "Dịch: Nó tạo ra nhiều việc làm hơn và giúp người nông dân tăng thu nhập."
+  }
+ ]
+}

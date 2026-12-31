@@ -1,0 +1,510 @@
+{
+ "lesson": "Đề mock số 05",
+ "order": 405,
+ "description": "Đề luyện thi vào 10 form Hà Nội, 40 câu trắc nghiệm (mock test 5).",
+ "source": "100 ĐỀ ÔN THI VÀO 10 HÀ NỘI – 25 ĐỀ MOCK.docx, MOCK TEST 5; đáp án: 25 ĐỀ MOCK KEY.pdf",
+ "notes": [
+  "Sửa lỗi in / OCR nhỏ trong nguồn: \"the Al and\" → \"the AI and\"; \"quest for Al may\" → \"quest for AI may\"; \"ourcountry\" → \"our country\"; \"helps US to\" → \"helps us to\"; \"help US learn\" → \"help us learn\"; \"Nowadys\" → \"Nowadays\"",
+  "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
+  "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 5), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "5": "⚠️ Đề gốc có phương án A \"activate\" cũng đồng nghĩa với \"stimulate\" (hai đáp án đúng) → đổi A thành \"calm\" để chỉ còn đáp án B (encourage) theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm chính khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "<u>a</u>ncient",
+      "b<u>a</u>sic",
+      "c<u>a</u>mpus",
+      "<u>a</u>gent"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "take<u>s</u>",
+      "breathe<u>s</u>",
+      "stay<u>s</u>",
+      "blow<u>s</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "metro",
+      "pursue",
+      "visit",
+      "carry"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "communal",
+      "density",
+      "performance",
+      "majestic"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu hoặc đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 5. ___ the newest A24 movie? - Not yet. I haven’t had the time.",
+     [
+      "Have you seen",
+      "Are you seeing",
+      "Were you seeing",
+      "Will you see"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. He told me he ___ watch a movie with me after work the next day.",
+     [
+      "did",
+      "will",
+      "would",
+      "had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. My deskmate, ___ pencilcase is always full, lent me an extra pen when mine ran out of ink.",
+     [
+      "whom",
+      "whose",
+      "who",
+      "which"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. The researcher’s ___ to the problem was innovative and effective.",
+     [
+      "approach",
+      "approached",
+      "approaching",
+      "approaches"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. \"Can you help me with this project this weekend?” – “___”",
+     [
+      "\"Sure, I’d be happy to help.\"",
+      "“I need to buy more ink for the printer.”",
+      "“OK! The movie starts at 7 p.m.”",
+      "\"Why don't you tell your professor?”"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. The boss ___ our deadline by a week which means we have more time to reach the quota.",
+     [
+      "pushed back",
+      "pushed away",
+      "pushed over",
+      "pushed forward"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. There were ___ people at the concert than we expected.",
+     [
+      "less",
+      "fewer",
+      "much",
+      "little"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Had we known about the traffic jam, we ___ an earlier departure.",
+     [
+      "plan",
+      "had planned",
+      "would plan",
+      "would have planned"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–16. Đọc thông báo",
+   "instruction": "Đọc thông báo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 13. Chỗ trống (13)",
+     [
+      "posting",
+      "posted",
+      "poster",
+      "post"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Chỗ trống (14)",
+     [
+      "musical",
+      "whimsical",
+      "practical",
+      "ethical"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. Chỗ trống (15)",
+     [
+      "∅",
+      "a",
+      "an",
+      "the"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Chỗ trống (16)",
+     [
+      "into",
+      "for",
+      "at",
+      "around"
+     ],
+     "B"
+    ]
+   ],
+   "passage": "**WHAT TO DO IN A MEDICAL EMERGENCY**\n\nBe prepared to take the following actions:\n\n● Determine the location and quickest route to the nearest emergency department before an emergency happens.\n\n● Keep emergency phone numbers (13) ___ in your home where you can easily access them. Also enter the numbers into your cell phone. These numbers include: fire department, police department, poison control center, ambulance center, your health care provider's phone numbers, contact numbers of neighbors or nearby friends or relatives, and work phone numbers.\n\n● Know at which hospital(s) your provider practices and, if (14) ___, go there in an emergency.\n\n● Wear a medical identification tag if you have (15) ___ chronic condition or look (16) ___ one on a person who has any of the symptoms mentioned.\n\n● Get a personal emergency response system if you're an older adult, especially if you live alone.\n\n(Adapted from https://medlineplus.sov/ency/article/001927.htm)"
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn",
+   "instruction": "Sắp xếp các câu a–c thành đoạn văn hợp lý, rồi chọn câu kết phù hợp nhất.",
+   "items": [
+    [
+     "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Girl Scouts later popularized it and called it “some more,” which turned into \"s’more.”\nb. The s'more first appeared in a 1920s cookbook as a “graham cracker sandwich.”\nc. When it’s toasted to your liking, place it between two pieces of graham cracker with some chocolate.",
+     [
+      "b-c-a",
+      "b-a-c",
+      "a-c-b",
+      "c-b-a"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
+     [
+      "Some people even use a microwave to quickly make s’mores.",
+      "Also, there are even recipes for s’more-flavored ice cream and other desserts.",
+      "This tasty treat remains a favorite at campfires and outdoor gatherings.",
+      "You can add different types of chocolate or using flavored marshmallows."
+     ],
+     "C"
+    ]
+   ],
+   "passage": "S’more is easy to make and brings a sweet, nostalgic touch to any outdoor experience. To make a s'more, take a long stick, put a marshmallow on the end, and roast it over a fire. ___"
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "In reality",
+      "In hindsight",
+      "In case",
+      "In retrospect"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "known",
+      "called",
+      "seen",
+      "accepted"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "reduction",
+      "enforcement",
+      "development",
+      "production"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "powered",
+      "powering",
+      "powers",
+      "power"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. Chỗ trống (23)",
+     [
+      "when",
+      "what",
+      "who",
+      "which"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. Chỗ trống (24)",
+     [
+      "reduce",
+      "restrict",
+      "hinder",
+      "loosen"
+     ],
+     "C"
+    ]
+   ],
+   "passage": "Many people seem to think that the Artifical Intelligence only exists on the digital cloud. (19) ___, the AI and other digital medias take up huge amounts of space (20) ___ as data centers. It is estimated that approximately 7,000 data center have been built or are in (21) ___ all around the world. These centers require much more energy than the average factory. Researchers have found that one ChatGPT request is equivalent to (22) ___ a light bulb for 15 minutes, or talking on the phone for an hour. This much energy requires data servers to run hotter (23) ___ creates negative effects to the surrounding environment. Even Microsoft has expressed worries that their quest for AI may (24) ___ their plan to go carbon negative by 2030."
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo",
+   "instruction": "Chọn câu gần nghĩa nhất, câu viết đúng từ gợi ý, và ý đúng của biển báo / thông báo.",
+   "items": [
+    [
+     "Câu 25. This project accounts for 70% of your final grade. You must pick the topic carefully.",
+     [
+      "This project accounts for 70% of your final grade; however, you must pick the topic carefully.",
+      "Although this project accounts for 70% of your final grade, you must pick the topic carefully.",
+      "This project accounts for 70% of your final grade that you must pick the topic carefully.",
+      "Since this project accounts for 70% of your final grade, you must pick the topic carefully."
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. That picture reminds me of our first family holiday abroad.",
+     [
+      "I think of our first family holiday abroad when I see that picture.",
+      "That is a picture of our first family holiday abroad.",
+      "I think of that picture on our first family holiday abroad.",
+      "That picture was taken on our first family holiday abroad."
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. He/ advise/ his friend/ apologize/ her mistake.",
+     [
+      "He advised his friend apologizing for her mistake.",
+      "He advised his friend to apologize for her mistake.",
+      "He advised his friend that she will apologize for her mistake.",
+      "He advised his friend to have apologized for her mistake."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. We/ hope/ our country/ switch to/ sustainable fossil fuel alternatives/ future.",
+     [
+      "We hope our country would have switched to sustainable fossil fuel alternatives in the future.",
+      "We hope our country would switched to sustainable fossil fuel alternatives in the future.",
+      "We hope our country had switched to sustainable fossil fuel alternatives in the future.",
+      "We hope our country will switch to sustainable fossil fuel alternatives in the future."
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. What does the sign say?\n[img:/img/ot10t/MK05_29.png]",
+     [
+      "You need a special type of ticket if you travel regularly.",
+      "The Super Weekly Saver ticket can help all travellers to save money.",
+      "Cheaper tickets are available for people who travel often.",
+      "You must not buy the ticket if you are a one-time traveller."
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. Students who do not sign up before Friday lunchtime …\n[img:/img/ot10t/MK05_30.png]",
+     [
+      "won’t be able to choose their afternoon activities next week.",
+      "will not be able to do afternoon activities next week.",
+      "will have to work in the afternoons next week.",
+      "will be selected for certain activities next week."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–36. Đọc hiểu",
+   "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
+   "items": [
+    [
+     "Câu 31. What is the best title for the passage?",
+     [
+      "Daily Dangers",
+      "Everything Bad is Good for You",
+      "Too Little Too Much",
+      "Best in Small Doses"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. According to the passage, what are TWO positive effects of sunlight?",
+     [
+      "They can strengthen your bones and immune system.",
+      "They prevent diabetes.",
+      "They can improve problem-solving and critical thinking.",
+      "They are more prone to skin cancer."
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. According to the passage, which of the following is true about spending time in the sun?",
+     [
+      "Wearing sunscreen is unnecessary as long as you are in the sun for less than 15 minutes a day.",
+      "Spending too much time in the sun is beneficial for vitamin D production.",
+      "Spending 15 minutes a day in the sun without sunscreen is considered healthy.",
+      "Sunscreen is not needed if you are only in the sun during midday."
+     ],
+     "C"
+    ],
+    [
+     "Câu 34. The word \"<u>essential</u>\" in paragraph 2 is OPPOSITE in meaning to ___.",
+     [
+      "crucial",
+      "fundamental",
+      "trivial",
+      "necessary"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. The word “<u>stimulate</u>” in paragraph 3 is CLOSEST in meaning to ___.",
+     [
+      "calm",
+      "encourage",
+      "delay",
+      "trigger"
+     ],
+     "B"
+    ],
+    [
+     "Câu 36. Which of the following is NOT mentioned in the passage?",
+     [
+      "Digital games teaches players quick thinking.",
+      "You shouldn’t drink more than three cups of expresso per day.",
+      "Wearing sunscreen has prevented people from getting enough sunlight.",
+      "Coffee can increase your heart rate."
+     ],
+     "D"
+    ]
+   ],
+   "passage": "**COFFEE**\n\nWe all know that a cup of coffee helps to wake you up in the morning, but several studies show that drinking coffee helps to prevent some illnesses like diabetes and Parkinson’s disease. Experts say that you can safely drink three cups of espresso during the day, but if you drink too much coffee it can make you feel anxious or keep you awake at night\n\n**SUNLIGHT**\n\nSpending a long time in the sun is dangerous and can give you skin cancer. But on the other hand, not spending enough time in the sunlight is also bad for you, as it helps us to produce vitamin D. This vitamin is <u>essential</u> for strong bones and a healthy immune system, and it also makes people feel happier. Nowadays many people don’t get enough sunlight because they wear sunscreen all the time, especially on their faces. However, don’t spend too long in the Sun - 15 minutes a day without sunscreen is a healthy amount, and not at midday.\n\n**COMPUTER GAMES**\n\nYou probably worry about how much time you or your children waste playing computer games. But in fact some studies show that these games can help us learn important skills. It seems that computer games <u>stimulate</u> the brain and that people who often play them are probably better at solving problems and making quick decisions. But don't spend too many hours in front of the computer - not more than about two hours a day.\n\n(Adapted from English File, Oxford University Press)"
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 37–40. Điền câu vào đoạn văn",
+   "instruction": "Chọn cụm từ / câu phù hợp nhất cho mỗi chỗ trống trong đoạn văn.",
+   "items": [
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "The Hague's action is expected to inspire similar initiatives worldwide, with proposals also being considered in Toronto, Graz, and Amsterdam.",
+      "the Hague's ban is legally binding and marks the first local legislation of its kind",
+      "which took two years to pass",
+      "This move follows a call from UN Secretary-General Antonio Guterres earlier this year for governments to implement similar bans as those for tobacco."
+     ],
+     "D"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "The Hague's action is expected to inspire similar initiatives worldwide, with proposals also being considered in Toronto, Graz, and Amsterdam.",
+      "the Hague's ban is legally binding and marks the first local legislation of its kind",
+      "which took two years to pass",
+      "This move follows a call from UN Secretary-General Antonio Guterres earlier this year for governments to implement similar bans as those for tobacco."
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "The Hague's action is expected to inspire similar initiatives worldwide, with proposals also being considered in Toronto, Graz, and Amsterdam.",
+      "the Hague's ban is legally binding and marks the first local legislation of its kind",
+      "which took two years to pass",
+      "This move follows a call from UN Secretary-General Antonio Guterres earlier this year for governments to implement similar bans as those for tobacco."
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "The Hague's action is expected to inspire similar initiatives worldwide, with proposals also being considered in Toronto, Graz, and Amsterdam.",
+      "the Hague's ban is legally binding and marks the first local legislation of its kind",
+      "which took two years to pass",
+      "This move follows a call from UN Secretary-General Antonio Guterres earlier this year for governments to implement similar bans as those for tobacco."
+     ],
+     "A"
+    ]
+   ],
+   "passage": "The Hague has made history by becoming the first city globally to pass a law banning advertisements for fossil fuel products and high-carbon services. Effective from the start of next year, this groundbreaking legislation will eliminate all public and private ads for petrol, diesel, aviation, and cruise ships from the city's streets, including billboards and bus shelters. (37) ___. While some cities like Edinburgh have limited high-carbon advertising through voluntary agreements or council motions, (38) ___. It excludes political advertising and general brand promotions but targets ads for high-carbon products and services. The legislation, (39) ___, is seen as a bold step in addressing climate change. Advocates believe it will redirect government resources from combating the effects of fossil fuel advertising to supporting sustainable alternatives like public transport. (40) ___.\n\n(Adapted from \"The Guardian\")"
+  }
+ ]
+}

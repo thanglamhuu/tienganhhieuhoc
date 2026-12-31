@@ -67,12 +67,23 @@ for d in dirs:
         L['readingContent']=th.rstrip()+'\n\n> 📝 Làm như thi thật: chọn đáp án cho tất cả các câu rồi bấm **Nộp bài** ở cuối màn hình. Sau khi nộp, trang báo điểm theo thang '+str(de.get('scale',10))+', đánh dấu câu sai và hiện giải thích từng câu.\n'
         vf=os.path.join(root,d,'gemini','vocab.json')
         if os.path.exists(vf):
-            sid=f'{lid}_vocab'
-            L['vocabSections']=[{'id':sid,'title':'Từ vựng, cụm từ B2+ trong đề','sortOrder':0}]
+            sid=f'{lid}_vocab'; LV=['A1','A2','B1','B2','C1','C2']
+            cf=os.path.join(root,d,'gemini','vocab_cefr.json'); CF=json.load(open(cf,encoding='utf8')) if os.path.exists(cf) else {}
+            def _lv(x):
+                m=_re.search(r'[ABC][12]',str(x or '').upper()); return m.group(0) if m else None
+            W=[]
+            for w in json.load(open(vf,encoding='utf8')):
+                a=_lv(w.get('cefr')); b=CF.get(w['en'].strip().lower())
+                ls=[x for x in (a,b) if x]
+                if not ls: continue
+                lvl=min(ls,key=LV.index)          # lấy cấp thấp hơn của hai lần gán: chỉ giữ từ chắc chắn từ B1 trở lên
+                if LV.index(lvl)<2: continue
+                W.append((w,lvl))
+            L['vocabSections']=[{'id':sid,'title':'Từ vựng, cụm từ B1+ trong đề','sortOrder':0}]
             L['words']=[{'id':f'{lid}w{k}','english':w['en'].strip(),'vietnamese':w['vi'].strip(),'ipa':w.get('ipa','').strip(),
                          'partsOfSpeech':w.get('pos','').strip(),'example':w.get('ex','').strip(),'viexample':w.get('exvi','').strip(),
-                         'explanation':('CEFR '+w['cefr']) if w.get('cefr') else '','sectionId':sid}
-                        for k,w in enumerate(json.load(open(vf,encoding='utf8')),1)]
+                         'difficulty':lvl,'explanation':'','sectionId':sid}
+                        for k,(w,lvl) in enumerate(W,1)]
     n=len(json.dumps(L,ensure_ascii=False).encode('utf8'))
     for s in secs: assert len(json.dumps(s,ensure_ascii=False).encode('utf8'))<900_000,(d,s['title'])
     if cur and size+n>maxmb*1e6: packs.append(cur); cur=[]; size=0

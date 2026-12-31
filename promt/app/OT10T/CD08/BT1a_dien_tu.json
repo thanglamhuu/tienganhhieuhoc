@@ -1,0 +1,385 @@
+{
+ "title": "BT 1. Cho dạng đúng của từ trong ngoặc (phần 1)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1a_1",
+   "sentence": "Most of films are produced for [gap] (entertain).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "entertainment"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 8, bài I Sau giới từ 'for' cần danh từ làm tân ngữ, nên chuyển động từ 'entertain' thành danh từ 'entertainment'."
+    }
+   ],
+   "hint": "Sau giới từ 'for' thường cần một danh từ chỉ mục đích hoặc hoạt động.",
+   "translation": "Dịch: Hầu hết các bộ phim được sản xuất để giải trí."
+  },
+  {
+   "id": "bt1a_2",
+   "sentence": "She made a deep [gap] on the members of her class (impress).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "impression"
+     ],
+     "explanation": "Cấu trúc 'make an impression on sb' yêu cầu danh từ sau tính từ 'deep'."
+    }
+   ],
+   "hint": "Sau tính từ 'deep' cần một danh từ để tạo cụm danh từ.",
+   "translation": "Dịch: Cô ấy đã tạo ấn tượng sâu sắc đối với các thành viên trong lớp."
+  },
+  {
+   "id": "bt1a_3",
+   "sentence": "We enjoyed the [gap] atmosphere in Ha Noi (peace).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "peaceful"
+     ],
+     "explanation": "Trước danh từ 'atmosphere' cần tính từ bổ nghĩa, chuyển 'peace' thành 'peaceful'."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'atmosphere' để miêu tả bầu không khí.",
+   "translation": "Dịch: Chúng tôi đã tận hưởng bầu không khí yên bình ở Hà Nội."
+  },
+  {
+   "id": "bt1a_4",
+   "sentence": "The girls went to see [gap] places in HCM City (fame).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "famous"
+     ],
+     "explanation": "Danh từ 'places' cần tính từ đứng trước bổ nghĩa, chuyển 'fame' thành 'famous'."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'places' để chỉ mức độ nổi tiếng.",
+   "translation": "Dịch: Các cô gái đã đi tham quan những địa điểm nổi tiếng ở TP. Hồ Chí Minh."
+  },
+  {
+   "id": "bt1a_5",
+   "sentence": "In many countries, [gap] is free (educate).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "education"
+     ],
+     "explanation": "Vị trí chủ ngữ trước động từ 'is' cần danh từ không đếm được 'education'."
+    }
+   ],
+   "hint": "Chỗ trống đứng trước động từ 'is' nên cần một danh từ làm chủ ngữ.",
+   "translation": "Dịch: Ở nhiều quốc gia, giáo dục là miễn phí."
+  },
+  {
+   "id": "bt1a_6",
+   "sentence": "The old man walked [gap] to the park (slow).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "slowly"
+     ],
+     "explanation": "Động từ thường 'walked' cần trạng từ chỉ cách thức bổ nghĩa, chuyển 'slow' thành 'slowly'."
+    }
+   ],
+   "hint": "Cần một trạng từ để bổ nghĩa cho cách thức diễn ra động từ 'walked'.",
+   "translation": "Dịch: Ông lão bước chậm rãi vào công viên."
+  },
+  {
+   "id": "bt1a_7",
+   "sentence": "Don’t forget to drive [gap] (care).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "carefully"
+     ],
+     "explanation": "Động từ 'drive' cần trạng từ bổ nghĩa, chuyển danh từ 'care' thành 'carefully'."
+    }
+   ],
+   "hint": "Cần một trạng từ chỉ cách thức bổ nghĩa cho động từ 'drive'.",
+   "translation": "Dịch: Đừng quên lái xe cẩn thận."
+  },
+  {
+   "id": "bt1a_8",
+   "sentence": "That’s [gap]! I’m pleased that you work very hard. (wonder)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "wonderful"
+     ],
+     "explanation": "Sau động từ to be 'is' trong câu cảm thán/nhận xét cần tính từ 'wonderful'."
+    }
+   ],
+   "hint": "Sau động từ liên kết 'That's' (That is) thường dùng tính từ để nhận xét.",
+   "translation": "Dịch: Tuyệt thật đấy! Tôi rất vui vì bạn làm việc rất chăm chỉ."
+  },
+  {
+   "id": "bt1a_9",
+   "sentence": "If we go on littering, the environment will become [gap] polluted. (serious)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "seriously"
+     ],
+     "explanation": "Tính từ/phân từ 'polluted' cần trạng từ mức độ đứng trước bổ nghĩa, chuyển 'serious' thành 'seriously'."
+    }
+   ],
+   "hint": "Cần một trạng từ đứng trước tính từ 'polluted' để nhấn mạnh mức độ.",
+   "translation": "Dịch: Nếu chúng ta tiếp tục xả rác, môi trường sẽ bị ô nhiễm nghiêm trọng."
+  },
+  {
+   "id": "bt1a_10",
+   "sentence": "He is going to [gap] all the bags. (collection)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "collect"
+     ],
+     "explanation": "Cấu trúc thì tương lai gần 'be going to + V' cần động từ 'collect'."
+    }
+   ],
+   "hint": "Sau 'be going to' bắt buộc là động từ nguyên mẫu.",
+   "translation": "Dịch: Anh ấy sắp thu gom tất cả các túi."
+  },
+  {
+   "id": "bt1a_11",
+   "sentence": "If the [gap] continues, what will happen? (pollute)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pollution"
+     ],
+     "explanation": "Cụm chủ ngữ 'the + N' đứng trước động từ 'continues' yêu cầu danh từ 'pollution'."
+    }
+   ],
+   "hint": "Sau mạo từ 'the' và trước động từ 'continues' cần một danh từ làm chủ ngữ.",
+   "translation": "Dịch: Nếu sự ô nhiễm tiếp diễn, chuyện gì sẽ xảy ra?"
+  },
+  {
+   "id": "bt1a_12",
+   "sentence": "Floods and earthquakes are [gap] disasters (nature).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "Trước danh từ 'disasters' cần tính từ chỉ nguồn gốc, chuyển 'nature' thành 'natural'."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'disasters'.",
+   "translation": "Dịch: Lũ lụt và động đất là những thảm họa thiên nhiên."
+  },
+  {
+   "id": "bt1a_13",
+   "sentence": "Leonardo made many scientific [gap] (discover).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "discoveries"
+     ],
+     "explanation": "Sau 'many' và tính từ 'scientific' cần danh từ số nhiều 'discoveries'."
+    }
+   ],
+   "hint": "Sau tính từ 'scientific' và lượng từ 'many' cần danh từ đếm được số nhiều.",
+   "translation": "Dịch: Leonardo đã thực hiện nhiều khám phá khoa học."
+  },
+  {
+   "id": "bt1a_14",
+   "sentence": "It’s advisable that we should eat [gap] food like fruits and vegetables (health).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "healthy"
+     ],
+     "explanation": "Danh từ 'food' cần tính từ bổ nghĩa đứng trước, chuyển 'health' thành 'healthy'."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'food' để chỉ tính chất có lợi cho sức khỏe.",
+   "translation": "Dịch: Chúng ta nên ăn thực phẩm lành mạnh như trái cây và rau củ."
+  },
+  {
+   "id": "bt1a_15",
+   "sentence": "The story about UFOs caught the [gap] of the whole class (imagine).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "imagination"
+     ],
+     "explanation": "Cấu trúc 'the + N + of' cần danh từ 'imagination'."
+    }
+   ],
+   "hint": "Sau mạo từ 'the' và trước 'of the whole class' cần một danh từ.",
+   "translation": "Dịch: Câu chuyện về UFO đã thu hút trí tưởng tượng của cả lớp."
+  },
+  {
+   "id": "bt1a_16",
+   "sentence": "He is a famous [gap] (science).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "scientist"
+     ],
+     "explanation": "Cụm 'a + adj + N' chỉ người cần danh từ 'scientist'."
+    }
+   ],
+   "hint": "Sau 'a famous' cần danh từ chỉ người làm nghề nghiên cứu khoa học.",
+   "translation": "Dịch: Ông ấy là một nhà khoa học nổi tiếng."
+  },
+  {
+   "id": "bt1a_17",
+   "sentence": "People in my village are always [gap] to visitors. (friend)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "friendly"
+     ],
+     "explanation": "Sau to be 'are' cần tính từ 'friendly' (dù có đuôi -ly nhưng là tính từ)."
+    }
+   ],
+   "hint": "Sau động từ 'are' và trạng từ 'always' cần tính từ chỉ tính cách.",
+   "translation": "Dịch: Người dân ở làng tôi luôn thân thiện với du khách."
+  },
+  {
+   "id": "bt1a_18",
+   "sentence": "They [gap] me to their family to Hue last year (invitation).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "invited"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi invite; có \"last year\" nên phải chia quá khứ: invited. Vị trí vị ngữ sau chủ ngữ 'They' cần động từ chia ở thì quá khứ đơn 'invited'."
+    }
+   ],
+   "hint": "Câu thiếu động từ chính và có mốc thời gian quá khứ 'last year'.",
+   "translation": "Dịch: Năm ngoái họ đã mời tôi về thăm gia đình họ ở Huế."
+  },
+  {
+   "id": "bt1a_19",
+   "sentence": "It was an [gap] day (enjoy). We were all happy.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "enjoyable"
+     ],
+     "explanation": "Cụm 'an + adj + N' cần tính từ 'enjoyable' để miêu tả ngày đó."
+    }
+   ],
+   "hint": "Giữa 'an' và danh từ 'day' cần một tính từ bổ nghĩa.",
+   "translation": "Dịch: Đó là một ngày thật thú vị. Tất cả chúng tôi đều vui."
+  },
+  {
+   "id": "bt1a_20",
+   "sentence": "She sings very [gap] (beautiful).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautifully"
+     ],
+     "explanation": "Động từ 'sings' cần trạng từ cách thức bổ nghĩa, chuyển 'beautiful' thành 'beautifully'."
+    }
+   ],
+   "hint": "Cần trạng từ đứng sau động từ 'sings' và trạng từ 'very' để chỉ cách hát.",
+   "translation": "Dịch: Cô ấy hát rất hay."
+  },
+  {
+   "id": "bt1a_21",
+   "sentence": "The accident happens because of driving [gap] (care)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "carelessly"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi carefully; tai nạn xảy ra do lái xe ẩu nên phải là carelessly. Danh động từ 'driving' cần trạng từ 'carelessly' bổ nghĩa để hợp nghĩa với 'accident'."
+    }
+   ],
+   "hint": "Sau danh động từ 'driving' cần trạng từ chỉ nguyên nhân tai nạn.",
+   "translation": "Dịch: Vụ tai nạn xảy ra vì lái xe bất cẩn."
+  },
+  {
+   "id": "bt1a_22",
+   "sentence": "You should [gap] for an hour (relaxation).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "relax"
+     ],
+     "explanation": "Cấu trúc 'should + V' yêu cầu động từ 'relax'."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu 'should' cần động từ nguyên mẫu.",
+   "translation": "Dịch: Bạn nên nghỉ ngơi một tiếng."
+  },
+  {
+   "id": "bt1a_23",
+   "sentence": "Her clothes look very modern and [gap] (fashion).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "fashionable"
+     ],
+     "explanation": "Liên từ 'and' nối hai tính từ đồng đẳng sau 'look', chuyển 'fashion' thành 'fashionable'."
+    }
+   ],
+   "hint": "Sau 'look very modern and' cần một tính từ song song với 'modern'.",
+   "translation": "Dịch: Quần áo của cô ấy trông rất hiện đại và hợp thời trang."
+  },
+  {
+   "id": "bt1a_24",
+   "sentence": "Many designers took [gap] from Viet Nam’s ethnic minorities (inspire).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "inspiration"
+     ],
+     "explanation": "Cụm 'take inspiration from' cần danh từ 'inspiration'."
+    }
+   ],
+   "hint": "Sau ngoại động từ 'took' và trước 'from' cần một danh từ làm tân ngữ.",
+   "translation": "Dịch: Nhiều nhà thiết kế đã lấy cảm hứng từ các dân tộc thiểu số ở Việt Nam."
+  },
+  {
+   "id": "bt1a_25",
+   "sentence": "What a [gap] T-shirt! (color)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "colorful",
+      "colourful"
+     ],
+     "explanation": "Sau 'What a' và trước danh từ 'T-shirt' cần tính từ 'colorful' (hoặc 'colourful' theo Anh-Anh)."
+    }
+   ],
+   "hint": "Trong câu cảm thán 'What a ___ T-shirt!', cần tính từ đứng trước danh từ.",
+   "translation": "Dịch: Chiếc áo phông thật sặc sỡ!"
+  }
+ ]
+}

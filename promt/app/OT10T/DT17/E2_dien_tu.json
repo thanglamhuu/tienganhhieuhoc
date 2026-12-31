@@ -1,0 +1,69 @@
+{
+ "title": "Câu 13–16. Phần II: Biến đổi từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e2_1",
+   "sentence": "Câu 13. We need a good antivirus software to [gap] our computers. (protection)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "protect"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT Đà Nẵng (bản đánh máy) Cấu trúc \"to + V\" diễn tả mục đích (để làm gì), nên cần chuyển danh từ \"protection\" thành động từ \"protect\"."
+    }
+   ],
+   "hint": "Sau \"to\" trong cấu trúc chỉ mục đích cần dùng động từ nguyên thể.",
+   "translation": "Dịch: Chúng ta cần một phần mềm diệt virus tốt để bảo vệ máy tính của mình."
+  },
+  {
+   "id": "e2_2",
+   "sentence": "Câu 14. It is necessary for teenagers to eat fruits and vegetables [gap]. (regular)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "regularly"
+     ],
+     "explanation": "Động từ \"eat\" đã có tân ngữ \"fruits and vegetables\", nên cần trạng từ \"regularly\" để bổ nghĩa cho hành động ăn."
+    }
+   ],
+   "hint": "Cuối mệnh đề đã đủ chủ ngữ, động từ và tân ngữ thì cần trạng từ chỉ cách thức/tần suất.",
+   "translation": "Dịch: Thanh thiếu niên cần ăn trái cây và rau củ một cách thường xuyên."
+  },
+  {
+   "id": "e2_3",
+   "sentence": "Câu 15. Tet is an important [gap] of Vietnamese people. (celebrate)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "celebration"
+     ],
+     "explanation": "Cụm \"an important + N\" đòi hỏi danh từ chỉ sự kiện/lễ hội nên dùng \"celebration\"."
+    }
+   ],
+   "hint": "Sau mạo từ \"an\" và tính từ \"important\" cần một danh từ đếm được số ít.",
+   "translation": "Dịch: Tết là một lễ kỷ niệm quan trọng của người Việt Nam."
+  },
+  {
+   "id": "e2_4",
+   "sentence": "Câu 16. These students come from [gap] countries in Asia. (difference)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "different"
+     ],
+     "explanation": "Danh từ \"difference\" cần chuyển thành tính từ \"different\" để bổ nghĩa cho \"countries\"."
+    }
+   ],
+   "hint": "Trước danh từ số nhiều \"countries\" cần một tính từ.",
+   "translation": "Dịch: Những học sinh này đến từ các quốc gia khác nhau ở châu Á."
+  }
+ ]
+}

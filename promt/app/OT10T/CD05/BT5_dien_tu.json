@@ -1,0 +1,160 @@
+{
+ "title": "BT 5. Điền giới từ chỉ thời gian at / in / on",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền at, in hoặc on vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt5_1",
+   "sentence": "The competition starts [gap] 8 o’clock.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 5, bài V Dùng \"at\" trước giờ cụ thể trên đồng hồ."
+    }
+   ],
+   "hint": "Dấu hiệu là mốc giờ cụ thể trên đồng hồ.",
+   "translation": "Dịch: Cuộc thi bắt đầu lúc 8 giờ."
+  },
+  {
+   "id": "bt5_2",
+   "sentence": "He is sending a voice message [gap] the moment.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng \"at\" trong cụm cố định \"at the moment\" (ngay lúc này)."
+    }
+   ],
+   "hint": "Nhận diện cụm trạng ngữ chỉ thời điểm diễn ra ngay lúc này.",
+   "translation": "Dịch: Anh ấy đang gửi tin nhắn thoại ngay lúc này."
+  },
+  {
+   "id": "bt5_3",
+   "sentence": "My father worked here [gap] the 1990s.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước thập niên (\"the 1990s\")."
+    }
+   ],
+   "hint": "Dấu hiệu là một thập niên kéo dài nhiều năm.",
+   "translation": "Dịch: Bố tôi đã làm việc ở đây vào những năm 1990."
+  },
+  {
+   "id": "bt5_4",
+   "sentence": "Is her birthday [gap] July 20th?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng \"on\" trước ngày tháng cụ thể (\"July 20th\")."
+    }
+   ],
+   "hint": "Chú ý có cả tháng lẫn ngày cụ thể trong năm.",
+   "translation": "Dịch: Sinh nhật của cô ấy có phải vào ngày 20 tháng 7 không?"
+  },
+  {
+   "id": "bt5_5",
+   "sentence": "Was the old temple built [gap] the 19th century?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước thế kỷ (\"the 19th century\")."
+    }
+   ],
+   "hint": "Dấu hiệu là khoảng thời gian dài cỡ thế kỷ.",
+   "translation": "Dịch: Ngôi đền cổ có phải được xây vào thế kỷ 19 không?"
+  },
+  {
+   "id": "bt5_6",
+   "sentence": "John was born [gap] 2008.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước năm."
+    }
+   ],
+   "hint": "Dấu hiệu là một năm dương lịch.",
+   "translation": "Dịch: John sinh năm 2008."
+  },
+  {
+   "id": "bt5_7",
+   "sentence": "Children always get lucky money [gap] Tet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at",
+      "in"
+     ],
+     "explanation": "Chấp nhận cả \"at\" và \"in\" trong bài luyện thi phổ thông: \"at Tet\" phổ biến theo quy tắc dịp lễ, còn \"in\" đôi khi xuất hiện trong tài liệu địa phương."
+    }
+   ],
+   "hint": "Cân nhắc giới từ cho dịp lễ hội truyền thống; lưu ý cách dùng phổ biến ở Việt Nam.",
+   "translation": "Dịch: Trẻ em luôn nhận được tiền lì xì vào dịp Tết."
+  },
+  {
+   "id": "bt5_8",
+   "sentence": "I will finish the project [gap] two weeks.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng \"in\" trước khoảng thời gian để diễn tả sau bao lâu nữa (\"in two weeks\")."
+    }
+   ],
+   "hint": "Dấu hiệu là khoảng thời gian tính từ hiện tại đến lúc hoàn thành trong tương lai.",
+   "translation": "Dịch: Tôi sẽ hoàn thành dự án trong hai tuần nữa."
+  },
+  {
+   "id": "bt5_9",
+   "sentence": "Nam and Phong are reading in the library [gap] present.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng \"at\" trong cụm cố định \"at present\" (hiện tại)."
+    }
+   ],
+   "hint": "Nhớ cụm cố định mang nghĩa \"hiện tại, bây giờ\".",
+   "translation": "Dịch: Nam và Phong hiện đang đọc sách trong thư viện."
+  },
+  {
+   "id": "bt5_10",
+   "sentence": "We have a video conference [gap] the first day of the month.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng \"on\" trước ngày cụ thể trong tháng."
+    }
+   ],
+   "hint": "Dấu hiệu là một ngày cụ thể trong tháng (\"the first day\").",
+   "translation": "Dịch: Chúng tôi có một cuộc họp trực tuyến vào ngày đầu tiên của tháng."
+  }
+ ]
+}

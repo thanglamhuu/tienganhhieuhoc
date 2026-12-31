@@ -1,0 +1,75 @@
+{
+ "title": "Câu 21–24. Đọc hiểu, trả lời câu hỏi: Travelling in the USA",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 21. Why is travelling within the country in the USA popular?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because foreign travel generally takes more time and money.",
+   "acceptedAnswers": [
+    "Because foreign travel generally takes more time and money.",
+    "foreign travel generally takes more time and money.",
+    "Because foreign travel takes more time and money.",
+    "foreign travel takes more time and money."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào 10 chính thức – Sở GD&ĐT Quảng Trị, năm học 2026–2027, mã đề 102\nCâu hỏi Why được trả lời bằng mệnh đề chỉ lý do bắt đầu với Because. Thông tin lấy nguyên văn từ câu thứ ba của đoạn văn.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ nguyên nhân với Because + S + V để nêu lý do trực tiếp từ đoạn văn.",
+   "translation": "Dịch: Vì du lịch nước ngoài thường tốn nhiều thời gian và tiền bạc hơn."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 22. How many Americans travel abroad every year?",
+   "keyword": "",
+   "secondSentenceTemplate": "About ______",
+   "answer": "About 13 million Americans travel abroad every year.",
+   "acceptedAnswers": [
+    "About 13 million Americans travel abroad every year.",
+    "13 million Americans travel abroad every year.",
+    "About 13 million.",
+    "13 million."
+   ],
+   "explanation": "Câu hỏi How many được trả lời bằng số lượng cụ thể kèm danh từ số nhiều và động từ chia ở thì hiện tại đơn. Có thể viết đủ mệnh đề hoặc rút gọn nhưng giữ đúng phần mở đầu cho sẵn.",
+   "hint": "Dùng cấu trúc câu khẳng định ở thì hiện tại đơn (S + V(s/es)) sau cụm số lượng ước chừng About.",
+   "translation": "Dịch: Khoảng 13 triệu người Mỹ đi du lịch nước ngoài mỗi năm."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 23. Do American vacationers often travel by car?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, they do.",
+   "acceptedAnswers": [
+    "Yes, they do.",
+    ", they do."
+   ],
+   "explanation": "Câu hỏi Yes/No bắt đầu bằng Do nên trả lời ngắn gọn bằng Yes, they do. Có thể mở rộng thành câu đầy đủ nếu cần nhưng vẫn bắt đầu bằng Yes.",
+   "hint": "Dùng câu trả lời ngắn Yes/No với trợ động từ do tương ứng với chủ ngữ số nhiều they ở thì hiện tại đơn.",
+   "translation": "Dịch: Có, họ thường đi du lịch bằng ô tô."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 24. What can tourists do if they want to travel faster?",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They can fly to their destination and then rent a car to go around when they get there.",
+   "acceptedAnswers": [
+    "They can fly to their destination and then rent a car to go around when they get there.",
+    "can fly to their destination and then rent a car to go around when they get there.",
+    "They can fly to their destination and then rent a car to go around.",
+    "can fly to their destination and then rent a car to go around.",
+    "They can fly to their destination and then rent a car.",
+    "can fly to their destination and then rent a car."
+   ],
+   "explanation": "Câu hỏi What can tourists do được trả lời bằng cấu trúc S + can + V nguyên mẫu nối các hành động bằng and then. Có thể giữ đầy đủ mệnh đề trạng ngữ chỉ thời gian ở cuối câu.",
+   "hint": "Dùng động từ khuyết thiếu can + động từ nguyên mẫu để diễn tả giải pháp du lịch nhanh được nêu trong đoạn văn.",
+   "translation": "Dịch: Họ có thể bay tới điểm đến rồi thuê ô tô để đi lại khi tới nơi."
+  }
+ ]
+}

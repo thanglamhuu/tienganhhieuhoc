@@ -1,0 +1,181 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. The question is so difficult that he can't answer it.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is such ______",
+   "answer": "It is such a difficult question that he can't answer it.",
+   "acceptedAnswers": [
+    "It is such a difficult question that he can't answer it.",
+    "a difficult question that he can't answer it.",
+    "It is such a difficult question that he cannot answer it.",
+    "a difficult question that he cannot answer it."
+   ],
+   "explanation": "📌 Practice test 4 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 115–119\nCấu trúc 'It is such + a/an + adj + N (số ít) + that + mệnh đề' diễn tả mức độ gây ra kết quả. Với 'question' đếm được số ít nên cần mạo từ 'a'.",
+   "hint": "Chuyển cấu trúc so + adj + that sang such + (a/an) + adj + danh từ đếm được số ít + that.",
+   "translation": "Dịch: Đó là một câu hỏi khó đến mức anh ấy không thể trả lời được."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. It's a pity! There isn't a supermarket in our village.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish there were a supermarket in our village.",
+   "acceptedAnswers": [
+    "I wish there were a supermarket in our village.",
+    "there were a supermarket in our village.",
+    "I wish there was a supermarket in our village.",
+    "there was a supermarket in our village."
+   ],
+   "explanation": "Câu gốc nói về tình huống hiện tại không có siêu thị nên dùng 'I wish + mệnh đề lùi thì'. Trong văn viết chuẩn, 'were' được ưu tiên cho mọi ngôi.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish + S + were/was' để nói về điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước ở làng mình có một siêu thị."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. Despite the bad weather, we went to the station on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although the weather ______",
+   "answer": "Although the weather was bad, we went to the station on time.",
+   "acceptedAnswers": [
+    "Although the weather was bad, we went to the station on time.",
+    "was bad, we went to the station on time."
+   ],
+   "explanation": "'Although' đi với mệnh đề (chủ ngữ + động từ), tương đương với 'Despite/In spite of + cụm danh từ'. Cần chia quá khứ đơn 'was' cho khớp với 'went'.",
+   "hint": "Đưa chủ ngữ 'the weather' lên trước 'Although' và dùng mệnh đề 'S + V' thay cho cụm danh từ.",
+   "translation": "Dịch: Mặc dù thời tiết xấu, chúng tôi vẫn đến nhà ga đúng giờ."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. \"Are you going to Ha Long Bay next Sunday, Peter?\" said Nga.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nga asked ______",
+   "answer": "Nga asked Peter if he was going to Ha Long Bay the following Sunday.",
+   "acceptedAnswers": [
+    "Nga asked Peter if he was going to Ha Long Bay the following Sunday.",
+    "Peter if he was going to Ha Long Bay the following Sunday.",
+    "Nga asked Peter whether he was going to Ha Long Bay the following Sunday.",
+    "Peter whether he was going to Ha Long Bay the following Sunday.",
+    "Nga asked Peter if he was going to Ha Long Bay the next Sunday.",
+    "Peter if he was going to Ha Long Bay the next Sunday.",
+    "Nga asked Peter whether he was going to Ha Long Bay the next Sunday.",
+    "Peter whether he was going to Ha Long Bay the next Sunday."
+   ],
+   "explanation": "Câu hỏi trực tiếp dạng Yes/No đổi sang gián tiếp dùng 'if/whether + S + V' (không đảo ngữ). Thì hiện tại tiếp diễn lùi thành quá khứ tiếp diễn và 'next Sunday' đổi thành 'the following Sunday/the next Sunday'.",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với 'asked + tân ngữ + if/whether', lùi thì và đổi trạng từ thời gian.",
+   "translation": "Dịch: Nga hỏi Peter xem có phải anh ấy sẽ đi vịnh Hạ Long vào Chủ nhật tuần sau không."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. It is nearly two years since she last met her grandparents.",
+   "keyword": "",
+   "secondSentenceTemplate": "She hasn't ______",
+   "answer": "She hasn't met her grandparents for nearly two years.",
+   "acceptedAnswers": [
+    "She hasn't met her grandparents for nearly two years.",
+    "met her grandparents for nearly two years.",
+    "She has not met her grandparents for nearly two years.",
+    "She hasn't seen her grandparents for nearly two years.",
+    "seen her grandparents for nearly two years.",
+    "She has not seen her grandparents for nearly two years."
+   ],
+   "explanation": "Hành động không xảy ra trong một khoảng thời gian kéo dài đến hiện tại dùng 'have/has not + V-ed/P2 + for + khoảng thời gian'. Đổi 'nearly two years' thành 'for nearly two years'.",
+   "hint": "Chuyển 'It is + khoảng thời gian + since + S + V-ed' sang hiện tại hoàn thành phủ định với 'for'.",
+   "translation": "Dịch: Cô ấy đã không gặp ông bà gần hai năm nay."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. Why don't we switch to biogas as a cleaner alternative to burning coal?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest that ______",
+   "answer": "I suggest that we switch to biogas as a cleaner alternative to burning coal.",
+   "acceptedAnswers": [
+    "I suggest that we switch to biogas as a cleaner alternative to burning coal.",
+    "we switch to biogas as a cleaner alternative to burning coal.",
+    "I suggest that we should switch to biogas as a cleaner alternative to burning coal.",
+    "we should switch to biogas as a cleaner alternative to burning coal."
+   ],
+   "explanation": "Sau 'suggest that', động từ thường dùng dạng nguyên mẫu không 'to' (hoặc 'should + V nguyên mẫu') theo thể giả định. Không chia 'switches' hay 'switched'.",
+   "hint": "Dùng mệnh đề gợi ý 'suggest that + S + (should) + V nguyên mẫu'.",
+   "translation": "Dịch: Tôi đề nghị chúng ta chuyển sang dùng khí sinh học như một giải pháp thay thế sạch hơn cho việc đốt than."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. Spending time reading books is very helpful.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is very helpful to spend time reading books.",
+   "acceptedAnswers": [
+    "It is very helpful to spend time reading books.",
+    "very helpful to spend time reading books."
+   ],
+   "explanation": "Cấu trúc 'It is + adj + to-infinitive' giúp câu tự nhiên và nhấn mạnh tính chất của hành động. Giữ nguyên cụm 'spend time reading books' ở phía sau.",
+   "hint": "Dùng chủ ngữ giả 'It is + adj + to V' để thay thế cho danh động từ làm chủ ngữ.",
+   "translation": "Dịch: Dành thời gian đọc sách rất có ích."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. Because the weather is too cold, we have to cancel our picnic.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of the cold weather, we have to cancel our picnic.",
+   "acceptedAnswers": [
+    "Because of the cold weather, we have to cancel our picnic.",
+    "the cold weather, we have to cancel our picnic.",
+    "Because of the too cold weather, we have to cancel our picnic.",
+    "the too cold weather, we have to cancel our picnic."
+   ],
+   "explanation": "'Because of' đi với cụm danh từ (không dùng mệnh đề 'S + V'). Cần sắp xếp tính từ bổ nghĩa đúng trật tự ('the cold weather'), tránh dùng 'too cold' như tính từ ghép trước danh từ.",
+   "hint": "Đổi mệnh đề chỉ nguyên nhân sau 'Because' thành cụm danh từ sau 'Because of'.",
+   "translation": "Dịch: Vì thời tiết lạnh, chúng tôi phải hủy buổi dã ngoại."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. Mount Everest is the highest mountain in the world.",
+   "keyword": "",
+   "secondSentenceTemplate": "No mountain ______",
+   "answer": "No mountain in the world is as high as Mount Everest.",
+   "acceptedAnswers": [
+    "No mountain in the world is as high as Mount Everest.",
+    "in the world is as high as Mount Everest.",
+    "No mountain in the world is higher than Mount Everest.",
+    "in the world is higher than Mount Everest.",
+    "No mountain in the world is so high as Mount Everest.",
+    "in the world is so high as Mount Everest."
+   ],
+   "explanation": "So sánh nhất có thể viết lại bằng 'No + N + V + as/so + adj + as' hoặc so sánh hơn với 'more/adj-er than'. Giữ nguyên mệnh đề phụ/trạng ngữ chỉ nơi chốn 'in the world'.",
+   "hint": "Dùng so sánh bằng phủ định 'not as/so ... as' hoặc so sánh hơn phủ định với 'No mountain'.",
+   "translation": "Dịch: Không ngọn núi nào trên thế giới cao bằng đỉnh Everest."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. If my younger sister doesn't tell us her problems, we can't help her.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless my younger sister tells us her problems, we can't help her.",
+   "acceptedAnswers": [
+    "Unless my younger sister tells us her problems, we can't help her.",
+    "my younger sister tells us her problems, we can't help her.",
+    "Unless my younger sister tells us her problems, we cannot help her.",
+    "my younger sister tells us her problems, we cannot help her."
+   ],
+   "explanation": "'Unless' mang nghĩa 'trừ khi' (đã bao gồm phủ định), nên mệnh đề đi kèm không dùng 'doesn't'. Chia động từ ngôi thứ ba số ít 'tells' ở hiện tại đơn.",
+   "hint": "Thay 'If ... not' bằng 'Unless' và giữ mệnh đề ở dạng khẳng định với thì hiện tại đơn.",
+   "translation": "Dịch: Trừ khi em gái tôi kể cho chúng tôi nghe các vấn đề của nó, chúng tôi mới không thể giúp nó."
+  }
+ ]
+}

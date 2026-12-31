@@ -1,0 +1,47 @@
+{
+ "lesson": "[Quảng Ngãi] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ngãi",
+ "description": "Đề thi chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Quảng Ngãi năm học 2026–2027, ngày thi 01/6/2026 (90 phút): trắc nghiệm, biến đổi từ, điền từ, trả lời câu hỏi, viết lại câu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–12. Ngữ pháp và từ vựng"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 13–16. Biến đổi từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 17–20. Điền từ cho sẵn vào đoạn văn: The benefits of reading"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc điền từ: Teenagers’ lifestyles in urban areas"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 25–28. Đọc hiểu, trả lời câu hỏi: Mang Den Ecotourism Area"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–36. Viết lại câu"
+  }
+ ]
+}

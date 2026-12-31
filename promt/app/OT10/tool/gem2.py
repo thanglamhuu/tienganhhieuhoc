@@ -96,7 +96,7 @@ def cmd_apply(res,dirs):
     R=json.load(open(res,encoding='utf-8-sig'))
     for cd in dirs:
         base=os.path.basename(cd.rstrip('/\\')); d=load(cd); os.makedirs(f'{cd}/gemini',exist_ok=True)
-        mine={k:v for k,v in R.items() if k.split('#')[0]==base and not k.endswith('#v')}
+        mine={k:v for k,v in R.items() if k.split('#')[0]==base and not k.endswith('#v') and not k.endswith('#c')}
         valid={f"{e['id']}.{i}" for e in d['exercises'] for i in range(1,len(e['items'])+1)}
         got={}
         for k in sorted(mine,key=lambda k:('fix' in k,k)):     # job fix ghi đè sau cùng

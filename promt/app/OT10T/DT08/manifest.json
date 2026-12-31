@@ -1,0 +1,57 @@
+{
+ "lesson": "[Khánh Hòa] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Khánh Hòa (mã đề 01)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Khánh Hòa năm học 2026–2027, 32 câu trắc nghiệm + 8 câu tự luận (biến đổi từ, viết lại câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–10. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–12. Sắp xếp câu thành đoạn văn"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–14. Tìm lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–17. Từ đồng nghĩa, trái nghĩa và giao tiếp"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–19. Biển báo và thông báo"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 20–23. Quảng cáo: Volunteer Clean-up Day"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–27. Điền câu vào đoạn: Life in the past"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–32. Đọc hiểu: Protecting our planet"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 33–36. Biến đổi từ"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

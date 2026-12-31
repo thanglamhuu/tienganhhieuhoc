@@ -1,0 +1,881 @@
+{
+ "lesson": "Chuyên đề 9: Câu có chức năng giao tiếp",
+ "order": 9,
+ "description": "Nhờ giúp đỡ, đề nghị giúp, cảm ơn, xin lỗi, thuyết phục, xin phép và cách đáp lại.",
+ "source": "14 CHUYÊN ĐỀ NGỮ PHÁP ÔN VÀO LỚP 10 / PHẦN 2 - BÀI TẬP CÓ ĐÁP ÁN (HOÀN CHỈNH) - GIÁO VIÊN - 2026.docx, Chuyên đề 9 (tr. 67–78); lý thuyết: PHẦN 1 - LÝ THUYẾT TỔNG HỢP (HOÀN CHỈNH - 2026).docx (tr. 40–41)",
+ "notes": [
+  "Bài I câu 25 nguồn không tô đáp án; bài I câu 27–31 và bài V câu 6–9 nguồn tô màu cả khối nên không thấy đáp án: tự giải (I.25 A, I.27 C, I.28 D, I.29 C, I.30 B, I.31 A; V.6 B, V.7 D, V.8 B, V.9 B).",
+  "Bài II nguồn bỏ số câu 14 (giữ số câu gốc).",
+  "Không có bài nào bị bỏ."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài I",
+   "17": "⚠️ Nguồn có cả B (No, I can handle it myself) và D (Yes, that would be very helpful) đều hợp; đổi D thành \"Yes, I shall.\" (sai chức năng) để còn một đáp án, giữ đáp án gốc B.",
+   "22": "⚠️ Nguồn có cả B (Yes, please! Where’s the car park?) và D đều hợp; đổi B thành \"Yes, I can help you.\" (sai vai) để còn một đáp án, giữ đáp án gốc D.",
+   "4": "⚠️ Đáp án gốc in B (Certainly). Trả lời \"Would you mind + V-ing?\" để đồng ý thì dùng **Not at all** (= tôi không phiền), nên sửa đáp án thành D."
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài II"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài III",
+   "4": "⚠️ Nguồn có cả C (Not a big deal) và D (It’s no problem) đều hợp; đổi C thành \"I’m glad to hear that.\" để còn một đáp án, giữ đáp án gốc D.",
+   "12": "⚠️ Nguồn có B (Don’t worry), C (No problem), D (That’s fine) gần như tương đương; đổi C, D thành \"Yes, you did.\" / \"That’s great.\" để còn một đáp án, giữ đáp án gốc B."
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài IV",
+   "3": "⚠️ Nguồn có cả A và C (please join our Save the Planet Club) đều hợp; đổi C thành \"please don’t join…\" để còn một đáp án, giữ đáp án gốc A."
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài V"
+  }
+ },
+ "corrections": {
+  "BT3": {
+   "15": "Why don't you call me? → Why didn't you call me?"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "mcq",
+   "title": "BT 1. Nhờ giúp đỡ, đề nghị giúp đỡ và đáp lại",
+   "instruction": "Chọn câu đáp phù hợp nhất để hoàn thành đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 1. Mai: Do you mind carrying this suitcase for me?\nTom: “___”",
+     [
+      "That would be great!",
+      "Yes, I am.",
+      "Here you are.",
+      "Not at all."
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Ann: Could you show me how to open this gate, please?\nMr Nam: “___”",
+     [
+      "That would be great!",
+      "Certainly.",
+      "Here you are.",
+      "Not at all."
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. A: “___” borrow your pen for a moment?\nB: Certainly. Here you are.",
+     [
+      "Can I",
+      "Can you",
+      "Will you",
+      "Would you mind"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. A: Would you mind telling me the name of the new garbage collector?\nB: “___.” His name is Tuan.",
+     [
+      "That would be great!",
+      "Certainly.",
+      "Here you are.",
+      "Not at all."
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. A: Can you show me where to buy the best fruits and vegetables?\nB: “___”",
+     [
+      "Sure.",
+      "Thank you.",
+      "Here you are.",
+      "Not at all."
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. A: I'm having trouble with this problem. Do you mind explaining it to me?\nB: “___”",
+     [
+      "Of course! I'd be happy to help.",
+      "That's great. Thanks.",
+      "Sure.",
+      "I usually do maths exercises"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. A: I'm having trouble pronouncing this word. Can you help me?\nB: “___”",
+     [
+      "Thank you.",
+      "Here you are.",
+      "Of course! Repeat after me.",
+      "What can I do now?"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. A: I'm having trouble. Can you lend me a hand?\nB: “___”",
+     [
+      "Certainly. What can I do now?",
+      "No, thank you.",
+      "I don't know.",
+      "Not at all."
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. A: I'm looking for the bus stop. Would you mind helping me?\nB: “___”",
+     [
+      "Not at all. Follow me.",
+      "Sure. Thanks for letting me know.",
+      "I'm so glad you like it.",
+      "We can go there by bike."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. A: I'm lost and can't find my way. Can you help me with directions?\nB: “___”",
+     [
+      "Thank you.",
+      "I don't know where you want to go.",
+      "Sure. Follow me.",
+      "See you later."
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. Bill: Could you possibly lend me your calculator, Alice?\nAlice: “___”",
+     [
+      "Not at all.",
+      "You are OK.",
+      "Certainly. Here you are.",
+      "Yes, I am. Go ahead."
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. Duong: “___”\nChau: Yes, sure thing. What is it?",
+     [
+      "Will you help me with my homework?",
+      "Would you like to have some lemonade?",
+      "Do you mind turning down the radio?",
+      "Can I have a look at your new poster?"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. The librarian: Will you be quiet, boys?\nTim and Jack: ___",
+     [
+      "No, that’s OK.",
+      "You are welcome.",
+      "It’s very nice of you to say so.",
+      "Yes, of course. We’re sorry."
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. Phuong: Would you mind giving me further information about the course?\nLan: “___”",
+     [
+      "That’s totally correct.",
+      "No problem. I’ll send you an email.",
+      "Don't mention it.",
+      "Yes, I would."
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. Khanh: Can you tell me where to buy these souvenirs?\nChi: ___",
+     [
+      "Sure. I’ll take you there.",
+      "I’m afraid I don’t.",
+      "OK. Thank you.",
+      "No worries."
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. A: Would you like to have a coffee?\nB: “___”",
+     [
+      "Yes, please. That would be great!",
+      "Yes, I am.",
+      "Here you are.",
+      "Not at all."
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. A: Shall I take care of these flies?\nB: “___”",
+     [
+      "See you later.",
+      "No, I can handle it myself.",
+      "Here you are.",
+      "Yes, I shall."
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. A: Would you like to have another piece of cake?\nB: “___”",
+     [
+      "Here you are.",
+      "No, thanks. I’m full.",
+      "Yes, I'd like some water.",
+      "Not at all."
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. A: Would you like me to help you with this?\nB: “___“",
+     [
+      "Yes, you would.",
+      "No, I can’t help you.",
+      "That would be very kind of you!",
+      "Sorry, I can’t."
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. A: Will I carry the box for you?\nB: “___ “",
+     [
+      "Yes, you can.",
+      "That's so kind of you.",
+      "Not at all.",
+      "Sorry, I can’t."
+     ],
+     "B"
+    ],
+    [
+     "Câu 21. A: Would you like to drink some tea?\nB: “___ “",
+     [
+      "Sorry, I can’t.",
+      "Yes, I do.",
+      "Of course not.",
+      "That would be great, thanks!"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. A: \"You seem lost. Can I help you find your way?\"\nB: \"___\"",
+     [
+      "Not at all.",
+      "Yes, I can help you.",
+      "I'm sorry I don't know.",
+      "No worries. I know what to do."
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. A: \"Your car has a flat tire. Need help changing it?\"\nB: \"___\"",
+     [
+      "Don't do it next time. I'll show you.",
+      "Not at all.",
+      "Sure. Let's take a look at the tire together.",
+      "Yes, you can."
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. A: \"Do you need help setting up for the party?\"\nB: \"___\"",
+     [
+      "It's alright. I'll set up for the party later.",
+      "I'm so glad you like the party. Come here.",
+      "Yes, please! I need some help with the decorations.",
+      "Not at all. Follow me and I'll show you."
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. A: \"I'm heading to the grocery store. Can I pick up anything for you?\"\nB: \"___\"",
+     [
+      "Thanks. I need a loaf of bread.",
+      "Not at all.",
+      "Yes, you can.",
+      "Don't worry about it."
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. A: \"Do you need help carrying those groceries?\"\nB: \"___\"",
+     [
+      "That's very kind of you!",
+      "Of course! I’d be happy to help.",
+      "Not at all.",
+      "I don't know if I need it."
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. Nhi and Binh are having coffee together:\nNhi: “Do you know where the nearest community center is?”\nBinh: “___”",
+     [
+      "Never minds. I won’t bother with it.",
+      "No, do you think I will show you that?",
+      "Yes, it's just a few blocks away on Main Street.",
+      "Sorry, can you please go another way."
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. Huy and Jolie are new neighbors:\nHuy: “I'm new to the area. ___ how to join the local clubs?”\nJolie: “Of course, you need to click this website and fill in your information.”",
+     [
+      "Should I move my house",
+      "Do you think I should",
+      "Could I find out information",
+      "Can you please show me"
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. Alice and Charles are discussing their housing issues:\nAlice: Do you know a good plumber in the area?\nCharles: “___. They're local and have always done great work for me.”",
+     [
+      "I am sorry, I don’t know about that",
+      "Yes, actually! My neighbor is a great plumber",
+      "Absolutely, I recommend Mike's Plumbing",
+      "Sure! The nearest store is just two blocks away"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. Katy is talking to her neighbor:\nKaty: “I'm looking for a gym studio. ___”\nAnnie: “Yes, there's “California Fitness & Yoga” in Vincom Xuan Khanh that I've heard great things about.”",
+     [
+      "Can you tell me where it's located?",
+      "Do you know any good ones nearby?",
+      "Do you want a good gym in the area?",
+      "Can you tell me where the nearest gym is?"
+     ],
+     "B"
+    ],
+    [
+     "Câu 31. Aaron is finding a place where he can read books:\nAaron: “Can you tell me where the nearest library is located?”\nA Vietnamese: “___”",
+     [
+      "Sure! It is located on Hoa Binh Street.",
+      "Sorry! The library closes at 4.30 pm.",
+      "Of course! Reading books is a great hobby.",
+      "Why don’t you use Google Map?"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Cảm ơn và đáp lại",
+   "instruction": "Chọn câu đáp phù hợp nhất để hoàn thành đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 1. Lisa: ___ for showing me around the Temple of Literature.\nNam: No problem. It's my pleasure.",
+     [
+      "Thank you very much",
+      "Would you mind",
+      "I thank",
+      "Can I thank you"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Tom: Thanks a lot for inviting me to join your trip to visit ancient streets.\nLan: ___. I'm glad you like the trip.",
+     [
+      "Welcome to ancient streets",
+      "You're welcome",
+      "That would be great, thanks!",
+      "You make me welcome"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Anna: ___ for telling me the history of the temple. It's really interesting.\nTam: No problem. Glad you like it.",
+     [
+      "Would you mind",
+      "Can I thank",
+      "Thanks a lot",
+      "Would you like"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Mai: Thank you very much for showing around the castle. I like it very much.\nJohn: ___. It was my pleasure.",
+     [
+      "Sure",
+      "No way",
+      "You're the problem",
+      "No problem"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Lan: Mark, I really like the tour of London you recommended. ___.\nMark: No problem. Glad you enjoyed it.",
+     [
+      "Thank you very much",
+      "You’re welcome.",
+      "I want you to thank",
+      "I may want to thank"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Bill: Thank you for introducing me to the most memorable museum, Nam.\nNam: ___",
+     [
+      "Are you sure?",
+      "It’s very convenient to get to it.",
+      "You’re welcome.",
+      "Sure."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Tom: ___\nLan: You are welcome.",
+     [
+      "I’m sorry for not sending the poster of Ha Noi sooner.",
+      "Thank you for sending me the poster of Ha Noi.",
+      "The poster of Ha Noi is so impressive.",
+      "Would you like to see the poster of Ha Noi?"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. Lyn: ___\nMi: No problem.",
+     [
+      "Thank you for introducing me the Exhibition“Remembering Viet Nam”.",
+      "Would you like to see the Exhibition “Remembering Viet Nam”?",
+      "Have you seen the Exhibition “Remembering Viet Nam’’?",
+      "I really like the Exhibition “Remembering Viet Nam”."
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Anna: ___ for telling me the history of the temple.\nTam: No problem. Glad you like it.",
+     [
+      "Would you like",
+      "Can I thank",
+      "Thanks a lot",
+      "Thanking you a lot"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Mai: Thank you very much for showing around the castle. I like it much.\nJohn: ___ It was my pleasure.",
+     [
+      "Not a problem",
+      "No way",
+      "You're the problem",
+      "Thank you."
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. Lisa:___ for showing me around. I enjoy it very much.\nNam: No problem. It's my pleasure.",
+     [
+      "Thank you very much",
+      "Thanks you very much",
+      "Would you mind if I thank",
+      "Can I thank you"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Ann is thanking Lisa for fixing her laptop.\n- Ann: “It’s very kind of you to help me. Thank you.”\n- Lisa: “___.”",
+     [
+      "So do I",
+      "You’re welcome",
+      "Yes, please",
+      "Here you are"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Kate: “___”\nGuide:My pleasure.",
+     [
+      "Can I thank you very much for showing us around Angkor Wat?",
+      "May I show you around Angkor Wat?",
+      "I want to show you around Angkor Wat.",
+      "Thanks a lot for showing us around Angkor Wat."
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. Alice: Thanks a lot for telling us about life in the countryside.\nMi:“___.”",
+     [
+      "So do I",
+      "You’re welcome",
+      "Yes, please",
+      "Here you are"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. You:“___”\nVillage Head: You're welcome.",
+     [
+      "Would you like to showme around the craft workshop?",
+      "Can you show me around the craft workshop?",
+      "I can show you around the craft workshop.",
+      "Thank you very much for showing me around the craft workshop."
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. You: Thanks a lot for lending me an interesting book.\nYour friend:“___.”",
+     [
+      "So do I",
+      "No problem",
+      "Yes, please",
+      "Here you are"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Xin lỗi và đáp lại",
+   "instruction": "Chọn câu đáp phù hợp nhất để hoàn thành đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 1. Lan: I'm sorry I forgot to pick up your book from the library.\nLinda: “___”",
+     [
+      "No worries. I'll find another book to read.",
+      "Of course’ I'd be happy to help.",
+      "That's fine. Don't mention it.",
+      "I don't know what to do with you."
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Anna and Mike are getting off the bus during a trip.\nAnna: \"You stepped on my foot while getting off the bus!\"\nMike: \"___. I didn’t see you there.\"",
+     [
+      "No problem.",
+      "It’s fine.",
+      "I’m terribly sorry about that.",
+      "That’s wonderful."
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Anna and Mike were sightseeing\nAnna: \"You lost our guidebook!\"\nMike: \"___. I’ll buy a new one at the next stop.\"",
+     [
+      "I apologize for losing it.",
+      "That’s exciting.",
+      "Don’t worry about it.",
+      "No, I didn’t."
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Anna and Mike are heading to the beach.\nMike: \"I forgot to pack the sunscreen for our beach trip.\"\nAnna: \"___. I’ll find a shop nearby to get one.\"",
+     [
+      "That’s awesome!",
+      "I’m sorry, I forgot.",
+      "I’m glad to hear that.",
+      "It’s no problem."
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Tom: I'm sorry for accidentally deleting your favourite playlist.\nBill: “___”",
+     [
+      "Sure. What are you trying to do?",
+      "No worries. I'll buy another album.",
+      "You may play the list again next time.",
+      "Don't worry about it, I can create a new one."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Anna and Mike are discussing their recent trip to Paris.\nAnna: \"You missed the train yesterday, didn’t you?\"\nMike: \"___. I didn't hear the announcement clearly.\"",
+     [
+      "I’m really sorry about that.",
+      "Not a big deal.",
+      "That sounds fun.",
+      "I can believe it."
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Anna and Mike just arrived at their destination.\nAnna: \"You accidentally took my luggage at the airport!\"\nMike: \"___. I’ll return it to you immediately.\"",
+     [
+      "That’s great!",
+      "Don’t worry, it’s fine.",
+      "Oh no, I apologize",
+      "What a relief!"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Nam: I apologise for accidentally spilling coffee on your shirt.\nPeter: “___”",
+     [
+      "I'm sorry I don't know what to do with it.",
+      "No worries. I know what to do.",
+      "It's alright, accidents happen.",
+      "You can wash your shirt easily."
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Anna and Mike got lost while trying to find a museum during their trip.\nMike: \"We got lost on the way to the museum.\"\nAnna: \"___. We can use google map to find out the way.\"",
+     [
+      "I apologize for that.",
+      "It was a great trip.",
+      "You are useless",
+      "No worries."
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Anna and Mike are at the airport.\nAnna: \"I think we missed our flight!\"\nMike: \"___. I should have checked the time earlier.\"",
+     [
+      "That’s right",
+      "That’s awesome!",
+      "No problem.",
+      "Oops, my mistake"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. Lan: I apologise for borrowing your headphones without asking.\nMarry:“___”",
+     [
+      "Don't do it next time. I'll lend you mine.",
+      "That's okay. Just remember to ask next time.",
+      "Sure. Let's take a look at the instructions together.",
+      "Not at all. I'll borrow one from my brother."
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Anna and Mike are about to attend an event.\nMike: \"Did you forget to bring the tickets?\"\nAnna: \"___. I’ll go back and get them now.\"",
+     [
+      "Haizz, it is boring",
+      "Don’t worry",
+      "Yes, you did.",
+      "That’s great."
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Lan: Oops, my mistake, Dad. I've just broken the dish.\nDad: “___”",
+     [
+      "It's alright. Be careful next time.",
+      "Not at all. Follow me and I'll show you.",
+      "I'm so glad you like the dish.",
+      "Sure. Thanks for letting me know."
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. Anna and Mike are preparing for a trip, but Mike forgot to book the hotel.\nAnna: \"Did you forget to book the hotel for our trip?\"\nMike: \"___. I’ll take care of it right away.\"",
+     [
+      "I’m really sorry.",
+      "Thank you.",
+      "No problem.",
+      "That’s fine."
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. Anna was waiting for Mike at the airport.\nMike: \"I forgot to tell you that our flight was delayed.\"\nAnna: \"___ I was waiting for hours.\"",
+     [
+      "It doesn’t matter.",
+      "That’s great news!",
+      "No worries, it’s fine.",
+      "Oh no! Why didn’t you call me?"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Thuyết phục và đáp lại",
+   "instruction": "Chọn câu đáp phù hợp nhất để hoàn thành đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 1. Lisa: Nam, have you watched the documentary about the Nile?\nNam: Not yet. I don't feel like watching it.\nLisa: ___ You will like it\nNam: OK, I'll think about that.",
+     [
+      "Why don't you give it a go?",
+      "I don't believe it.",
+      "Do you like it?",
+      "I can't understand it."
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Liam: Khanh, have you read the book about the outer space?\nKhanh: Not yet. I'm not really interested in reading.\nLiam: Come on. This book is really interesting. I'm sure you will like it.\nKhanh: OK. ___",
+     [
+      "I want to spend time thinking.",
+      "I'll think about that.",
+      "I'll never read it.",
+      "I can't say I'll like it."
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Anna: Tam, I know that you also care about the environment, so ___. We'll do lots of things that are good for our environment.\nTam: Thank you. I'm really happy to be part of the club.",
+     [
+      "do you want to join our Save the Planet Club",
+      "I apologize for joining us",
+      "please don’t join our Save the Planet Club",
+      "you feel like joining"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Mi: Have you read this book about the Solar System?\nTom: Not yet. I don't feel like reading it.\nMi: Why don't you give it a go? You will like it.\nTom: OK, “___”",
+     [
+      "Sorry I can’t.",
+      "I'll think about that.",
+      "I'll never do that.",
+      "I apologize for that."
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Mai: John, how would you feel about joining a running race to raise money to grow more trees in our area?\nJohn: Raise money to grow more trees?\nMai: Yes, your participation would really help out.\nJohn: Alright. ___",
+     [
+      "It is an expensive running race.",
+      "We organise running races.",
+      "Many people want to join the race.",
+      "I'll join the running race."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. You persuade your friend to watch a movie about planet Earth.\nYou: Have you watched a movie about planet Earth?\nYour friend: Not yet. I don't feel like watching it.\nYou: ___ You will like it.\nYour friend: OK, I'll think about that.",
+     [
+      "Do you mind watching it?",
+      "Why don't you give it a go?",
+      "Can you watch it",
+      "Would you like that?"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Lan: Mark, how would you feel about bringing your own shopping bag insteadof using too many plastic bags from the supermarket?\nMark: But plastic bags are very convenient!\nLan: I know, but they are bad for the environment.\nMark: Alright ___ next time when I go shopping in the supermarket.",
+     [
+      "I'll bring my own shopping bag",
+      "I'll still use plastic bags",
+      "I prefer to use plastic bags",
+      "Why not use my own bag"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Lan: How would you feel about contributing to the fund to protect our wildlife?\nLocal resident: Contribute to a fund?\nLan: “___”\nLocal resident: Alright. I'll make a contribution.",
+     [
+      "Yes, let’s contribute all of it.",
+      "Thank for your contribution.",
+      "That’s very kind of you to make a contribution.",
+      "Yes, your contribution would really help us out."
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. You persuade local people to contribute to a fund to build a nature reserve.\nYou: How would you feel about contributing to a fund to build a nature reserve?\nLocal resident: Contribute to a fund?\nYou: Yes, your contribution would really help us out.\nLocal resident: “___”",
+     [
+      "That’s kind of you to do so.",
+      "Thank for your contribution.",
+      "Alright. I'll make a contribution.",
+      "I apologize for that."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT5",
+   "kind": "mcq",
+   "title": "BT 5. Xin phép và đáp lại",
+   "instruction": "Chọn câu đáp phù hợp nhất để hoàn thành đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 1. A: Excuse me, can I take a photo of this monument?\nB: “___”",
+     [
+      "Yes, you can. You can take a look at this one.",
+      "Sure, go ahead! Feel free to capture the moment.",
+      "No, you can't. It's difficult for me to answer.",
+      "Great, thanks!"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. A: May I borrow your pen for a moment?\nB: “___”",
+     [
+      "Of course, here you go.",
+      "Yes, you may.",
+      "No, you may not. I need it.",
+      "Sure. I will give it back."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. A: Would it be okay if I used your computer to quickly check my email?\nB: “___”",
+     [
+      "Great, thanks!",
+      "Yes, you would.",
+      "I don't know anything.",
+      "No problem at all."
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. A: Is it alright if I open the window to let in some fresh air?\nB: “___”",
+     [
+      "Yes, it is.",
+      "No, it isn't. It's cold in here.",
+      "Absolutely! Let’s enjoy the breeze.",
+      "Great, thanks."
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. A: Do you mind if I turn off the lights? It's a bit too bright.\nB: “___”",
+     [
+      "No, I don't like it.",
+      "Yes, I do.",
+      "Not at all. Go ahead.",
+      "I don't see the lights."
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Anne:___, Mum?\nAnne's Mum: No, dear, you can't. It's late now.",
+     [
+      "Would you watch a horror film",
+      "Can I watch a horror film",
+      "Why not watch a horror film",
+      "Will you watch a horror film"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Tourist: May we come in and have a look around the temple?\nGuard:___ It's very dark inside.",
+     [
+      "Thank you very much.",
+      "Yes, you will.",
+      "You’re welcome.",
+      "Sure. But be careful."
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. You ask your friend for permission to borrow a book on the Galápagos Islands.\nYou:___ your book on the Galápagos Islands?\nFriend: Sure, but please take good care of it and return it to me soon.",
+     [
+      "Do you mind if I",
+      "May I borrow",
+      "Why don’t we borrow",
+      "Would you like me to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. You ask your teacher for permission to submit your project after the deadline.\nYou:“___”\nTeacher: No, I'm sorry, you can't. I can't give you an extension.",
+     [
+      "Would you like me to submit my project after the deadline?",
+      "Can I submit my project after the deadline?",
+      "Why don’t I submit my project after the deadline?",
+      "Thank you for letting me submit my project after the deadline."
+     ],
+     "B"
+    ]
+   ]
+  }
+ ]
+}

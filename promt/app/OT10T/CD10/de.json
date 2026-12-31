@@ -1,0 +1,519 @@
+{
+ "lesson": "Chuyên đề 10: Đọc hiểu điền từ",
+ "order": 10,
+ "description": "Đọc đoạn văn, thông báo, quảng cáo và chọn từ/cụm từ đúng cho mỗi chỗ trống.",
+ "source": "14 CHUYÊN ĐỀ NGỮ PHÁP ÔN VÀO LỚP 10 / PHẦN 2 - BÀI TẬP CÓ ĐÁP ÁN (HOÀN CHỈNH) - GIÁO VIÊN - 2026.docx, Chuyên đề 10 (tr. 79–82); lý thuyết: PHẦN 1 - LÝ THUYẾT TỔNG HỢP (HOÀN CHỈNH - 2026).docx (tr. 42–44)",
+ "notes": [
+  "Mỗi passage là một exercise (8 passage × 5 câu). Không có bài nào bị bỏ.",
+  "Hai passage ví dụ trong phần lý thuyết (Spring Fair, Culture Shock) không đưa vào bài tập; nội dung chiến thuật đưa vào ly_thuyet.md."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 1"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 2"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 3",
+   "3": "⚠️ Nguồn bị mất số (3) ở chỗ trống và thiếu \"to\" (\"travel ___ up 300 km/h\"); đã ghi lại thành \"travel (3) ___ up to 300 km/h\", đáp án at (at up to 300 km/h)."
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 4",
+   "2": "⚠️ Đáp án gốc B (without); người có học \"ngoài sức lực này\" vẫn còn trí óc → A. with (\"with this strength\")."
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 5"
+  },
+  "BT6": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 6"
+  },
+  "BT7": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 7",
+   "4": "⚠️ Đáp án gốc in C (on). Cụm tự nhiên là **behind the camera** (đứng sau ống kính, tức là chụp ảnh), nên sửa đáp án thành D."
+  },
+  "BT8": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 8",
+   "4": "⚠️ Đáp án gốc A (the); \"work well in ___ team environment\" là môi trường nhóm nói chung, lần đầu nhắc → C. a."
+  }
+ },
+ "corrections": {
+  "BT4": {
+   "1": "Đoạn văn: \"An educated man can only utilize his bodily strength\" → \"An uneducated man…\" (ý đối lập với câu sau); \"must also again an education\" → \"gain\"."
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "mcq",
+   "title": "BT 1. Đọc điền từ: Newquay",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "Newquay is a small town on the Atlantic coast in the south of England. It has great beaches and is the best place to surf in (1) ___ UK. There are lots of other things to do as well. (2) ___ you like water sports, you can go kayaking, water-skiing or coasteering. Coasteering is different because it is rock climbing, jumping into the sea and swimming in the same activity, but you should always go (3) ___ a special instructor.\n\nIf you like animals, you can also visit the Blue Reef Aquarium and see lots of different fish and even sharks. You can also go horse riding on the beach or (4) ___ Newquay Zoo. There are lots of other (5) ___ too like mini golf and bowling. Come and see for yourself!",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "If",
+      "Although",
+      "Unless",
+      "So"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "for",
+      "in",
+      "with",
+      "by"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "attract",
+      "visit",
+      "change",
+      "go"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "community",
+      "centre",
+      "sightseeing",
+      "attractions"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. Đọc điền từ: Talent show",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "We're excited to announce our upcoming talent show (1) ___ for Friday, March 25th, at 6 p.m in the school auditorium!\n\nWhether you are (2) ___ at singing, dancing, comedy, or any other talent, this is your chance to shine. Sign (3) ___ with Mrs. Johnson in the main office by March 15th to secure your spot.\n\nInvite your friends (4) ___ family to support you as you showcase your skills on stage. Let's (5) ___ this year's talent show the most memorable!",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "went",
+      "scheduled",
+      "visited",
+      "came"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "ambitious",
+      "good",
+      "bad",
+      "kind"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "on",
+      "from",
+      "up",
+      "by"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "but",
+      "so",
+      "for",
+      "and"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "make",
+      "made",
+      "to make",
+      "making"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. Đọc điền từ: The English Channel",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "**The English Channel**\n\nEngineers have been dreaming of an underwater link between Britain and France since 1802. Finally in 1994 the Channel Tunnel (nicknamed “The Chunnel” by the English) was (1) ___ opened.\n\nThis fifteen billion dollar project took seven years to (2) ___. It is about 50 km long and built 45 metres under the seabed. The trains which go through the Chunnel can travel (3) ___ up to 300 km/h due to the advanced electrical system.\n\nThe journey from London to Paris via the Chunnel takes just three hours. They don’t need to book in (4) ___, as trains depart every few minutes.\n\nHowever, while on the train, there isn’t much to do and many blame the Chunnel for this. (5) ___ the ferries, there is no duty-free shopping, no videogame or refreshment stand. As a result, many would find the Chunnel unappealing and would take the ferry instead.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "officially",
+      "regularly",
+      "correctly",
+      "typically"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "perform",
+      "achieve",
+      "deal with",
+      "complete"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "by",
+      "at",
+      "on",
+      "with"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "advance",
+      "time",
+      "ahead",
+      "future"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "Opposite",
+      "Not alike",
+      "Unlike",
+      "Dissimilar"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Đọc điền từ: Why all men should study",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "All men should study, we have to study to (1) ___ our knowledge and develop our intelligence. An uneducated man can only utilize his bodily strength to work and live. An educated man, (2) ___ this strength, still has the faculty of his intelligent brain and good reflection. This intelligence and thought enable him to help his physical strength to act more quickly (3) ___ cleverly.\n\nIn a same profession or work, the educated man differs (4) ___ the uneducated considerably. Therefore, intellectual workers have to study, this is a matter of course but manual workers must also gain an education.\n\nIn civilized countries compulsory education has been applied. Everyone must spend seven or eight years to study. From ploughmen to laborers in these (5) ___, no one is unable to read a book or a paper fluently.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "attract",
+      "visit",
+      "widen",
+      "educate"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "with",
+      "without",
+      "about",
+      "no"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "yet",
+      "and",
+      "but",
+      "so"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "than",
+      "with",
+      "from",
+      "apart"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "subjects",
+      "centres",
+      "fields",
+      "nations"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT5",
+   "kind": "mcq",
+   "title": "BT 5. Đọc điền từ: Reducing pollution",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "Everyone wants to reduce pollution. It's complicated problem because much pollution is caused by things that benefit people. For example, exhaust (1) ___ automobiles causes a large percentage of all air pollution. But the automobile (2) ___ transportation for millions of people. Factories (3) ___ much of the material that pollutes air and water, but factories give employment to a large number of people.\n\nThus, to end or greatly reduce pollution immediately, people would have to stop using many things that benefit them. Pollution can be gradually reduced in several ways. Scientists (4) ___ engineers can work to find ways to lessen the amount of pollution that such things as automobiles and factories cause. Government can pass and enforce laws (5) ___ require businesses and individuals to stop, or cut down on certain polluting activities.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "from",
+      "to",
+      "on",
+      "for"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "carries",
+      "takes",
+      "affords",
+      "provides"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "offer",
+      "bring",
+      "discharge",
+      "cause"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "or",
+      "and",
+      "so",
+      "but"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "who",
+      "where",
+      "that",
+      "what"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT6",
+   "kind": "mcq",
+   "title": "BT 6. Đọc điền từ: Waiting for the bus",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "When the weather is cold, it is not very much fun to (1) ___ a bus. People have to stand at a bus-stop for minutes or even hours. They talk about the bus (2) ___ complain about the weather. Most of them feel cold. Some have to drink coffee to stay warm.\n\nTraveling by buses (3) ___ pollution, but people often would rather drive their cars. Many people are not used to the bus schedules, and they do not like to wait.\n\nOn the other hand, many people have been taking the bus every day (4) ___ many years. They are used to it. They say the bus has been coming on time every day, and they have never been late for work. In (5) ___, they do not need a parking place in all that time. Buses are very convenient when you are used to them.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "find out",
+      "look for",
+      "stand for",
+      "wait for"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "for",
+      "and",
+      "so",
+      "yet"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "cuts",
+      "reduces",
+      "stops",
+      "eliminates"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "to",
+      "on",
+      "since",
+      "for"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "beginning",
+      "last",
+      "addition",
+      "conclusion"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT7",
+   "kind": "mcq",
+   "title": "BT 7. Đọc điền từ: Moon Photography Club",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "**MOON PHOTOGRAPHY CLUB**\n\nAre you passionate about capturing the beauty of (1) ___ world around you?\n\nDo you enjoy exploring different angles through your lens?\n\nThen our Club is a perfect place for you!\n\nWe meet (2) ___ Saturday morning at Luke's house. After capturing breathtaking shots, we gather around Luke's computer to (3) ___ and talk about each other's work.\n\nJoining our photography club is not just about honing your skills (4) ___ the camera; it's also about building lasting friendships and connecting with like-minded individuals who share your passion.\n\nSo why wait? Dial Luke on 07784930324 to express your (5) ___ and reserve your spot in our next meeting. Don't forget to invite a friend along for the adventure!",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "a",
+      "any",
+      "an",
+      "the"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "in",
+      "by",
+      "some",
+      "every"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "buy",
+      "admire",
+      "apologise",
+      "pay"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "in front of",
+      "above",
+      "on",
+      "behind"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "interest",
+      "attraction",
+      "comment",
+      "happiness"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT8",
+   "kind": "mcq",
+   "title": "BT 8. Đọc điền từ: Teenagers Wanted!",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "**Teenagers Wanted!**\n\nAre you a motivated teenager looking (1) ___ an exciting opportunity to gain valuable work experience and earn some extra cash? We have the perfect job for you.\n\nPosition: Teenage Superstars (2) ___: 10 Brick Lane\n\nHours: Flexible, Part-time Salary: Competitive\n\nRequirements:\n\nAge: 14-18 years old\n\nPunctual, (3) ___, and customer-service oriented.\n\nStrong communication skills.\n\nAbility to work well in (4) ___ team environment.\n\nTo apply, please send your resume (5) ___ a brief cover letter to helenpt@superstars.com.\n\nApplication deadline is June 15.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "at",
+      "up",
+      "after",
+      "for"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "Location",
+      "Job",
+      "Skills",
+      "Time"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "rely",
+      "reliable",
+      "reliance",
+      "reliability"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "the",
+      "an",
+      "a",
+      "(no article)"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5)",
+     [
+      "yet",
+      "and",
+      "but",
+      "so"
+     ],
+     "B"
+    ]
+   ]
+  }
+ ]
+}

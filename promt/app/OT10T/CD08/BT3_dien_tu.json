@@ -1,0 +1,384 @@
+{
+ "title": "BT 3. Cho dạng đúng của từ trong ngoặc (chủ đề thành phố, cộng đồng)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt3_1",
+   "sentence": "The local [gap] bakes delicious bread in his small shop. (ART)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "artisan"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 8, bài III Cần danh từ chỉ người làm nghề thủ công/bánh mì để làm chủ ngữ số ít hợp với động từ 'bakes'."
+    }
+   ],
+   "hint": "Sau tính từ 'local' và trước động từ 'bakes' cần một danh từ chỉ người làm nghề.",
+   "translation": "Dịch: Người thợ thủ công ở địa phương nướng những ổ bánh mì thơm ngon trong tiệm nhỏ của ông ấy."
+  },
+  {
+   "id": "bt3_2",
+   "sentence": "The [gap] who lives nearby is always willing to lend a hand. (ELECTRIC)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "electrician"
+     ],
+     "explanation": "Cần danh từ chỉ nghề nghiệp liên quan đến điện để làm chủ ngữ cho động từ 'is'."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' và trước mệnh đề quan hệ 'who lives nearby' cần danh từ chỉ người.",
+   "translation": "Dịch: Người thợ điện sống gần đây luôn sẵn lòng giúp đỡ."
+  },
+  {
+   "id": "bt3_3",
+   "sentence": "The [gap] of freshly cut grass fills the air on summer days. (FRAGRANT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "fragrance"
+     ],
+     "explanation": "Cần danh từ chỉ mùi hương để làm chủ ngữ số ít cho động từ 'fills'."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' và trước giới từ 'of' cần một danh từ làm chủ ngữ.",
+   "translation": "Dịch: Hương thơm của cỏ mới cắt lan tỏa trong không khí vào những ngày hè."
+  },
+  {
+   "id": "bt3_4",
+   "sentence": "The garbage [gap] works hard to keep our town clean and tidy. (COLLECT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "collector"
+     ],
+     "explanation": "Cần danh từ chỉ người thu gom rác để tạo cụm danh từ chỉ nghề nghiệp."
+    }
+   ],
+   "hint": "Cụm 'garbage ___' đứng trước động từ 'works' cần danh từ chỉ người làm công việc thu gom.",
+   "translation": "Dịch: Người thu gom rác làm việc chăm chỉ để giữ cho thị trấn của chúng ta sạch sẽ và gọn gàng."
+  },
+  {
+   "id": "bt3_5",
+   "sentence": "The [gap] of our town is its delicious homemade bread. (SPECIAL)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "speciality"
+     ],
+     "explanation": "Cần danh từ chỉ đặc sản địa phương để làm chủ ngữ số ít cho động từ 'is'."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' và trước 'of our town' cần danh từ chỉ đặc sản.",
+   "translation": "Dịch: Đặc sản của thị trấn chúng ta là món bánh mì tự làm thơm ngon."
+  },
+  {
+   "id": "bt3_6",
+   "sentence": "The local park is a tourist [gap] with a beautiful lake. (ATTRACT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "attraction"
+     ],
+     "explanation": "Cần danh từ để tạo cụm 'tourist attraction' (điểm thu hút khách du lịch)."
+    }
+   ],
+   "hint": "Cụm danh từ ghép 'tourist ___' sau mạo từ 'a' cần một danh từ đếm được số ít.",
+   "translation": "Dịch: Công viên địa phương là một điểm thu hút khách du lịch với hồ nước đẹp."
+  },
+  {
+   "id": "bt3_7",
+   "sentence": "The [gap] town hall building is a historic landmark in our community. (ORIGIN)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "original"
+     ],
+     "explanation": "Cần tính từ có nghĩa 'nguyên bản, ban đầu' để bổ nghĩa cho 'town hall building'."
+    }
+   ],
+   "hint": "Đứng giữa 'The' và cụm danh từ 'town hall building' cần một tính từ bổ nghĩa.",
+   "translation": "Dịch: Tòa thị chính nguyên bản là một di tích lịch sử trong cộng đồng chúng ta."
+  },
+  {
+   "id": "bt3_8",
+   "sentence": "The local council has a [gap] to organize the town's events. (FUNCTIONAL)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "function"
+     ],
+     "explanation": "Cần danh từ 'function' (chức năng, nhiệm vụ) vì đứng sau mạo từ 'a'."
+    }
+   ],
+   "hint": "Sau mạo từ 'a' cần một danh từ đếm được số ít chỉ nhiệm vụ hoặc vai trò.",
+   "translation": "Dịch: Hội đồng địa phương có chức năng tổ chức các sự kiện của thị trấn."
+  },
+  {
+   "id": "bt3_9",
+   "sentence": "The [gap] tourist information office helps visitors with their queries. (LOCALLY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "local"
+     ],
+     "explanation": "Cần tính từ 'local' (địa phương) để bổ nghĩa cho danh từ ghép 'tourist information office'."
+    }
+   ],
+   "hint": "Đứng trước cụm danh từ 'tourist information office' cần một tính từ, không dùng trạng từ.",
+   "translation": "Dịch: Văn phòng thông tin du lịch địa phương giúp du khách giải đáp các thắc mắc."
+  },
+  {
+   "id": "bt3_10",
+   "sentence": "The downtown area is always [gap] with people during the weekends. (CROWD)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "crowded"
+     ],
+     "explanation": "Cần tính từ 'crowded' (đông đúc) để tạo cấu trúc 'be crowded with' (đông nghịt)."
+    }
+   ],
+   "hint": "Sau động từ liên kết 'is' và trạng từ 'always' cần tính từ đi với giới từ 'with'.",
+   "translation": "Dịch: Khu vực trung tâm thành phố luôn đông đúc người vào dịp cuối tuần."
+  },
+  {
+   "id": "bt3_11",
+   "sentence": "The city's public transportation system is very [gap], making it easy for residents to get around. (RELY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reliable"
+     ],
+     "explanation": "Cần tính từ khẳng định 'reliable' (đáng tin cậy) sau động từ 'is' và trạng từ 'very'."
+    }
+   ],
+   "hint": "Sau 'is very' và vế sau khen ngợi 'making it easy...' cần tính từ mang nghĩa tích cực.",
+   "translation": "Dịch: Hệ thống giao thông công cộng của thành phố rất đáng tin cậy, giúp cư dân đi lại dễ dàng."
+  },
+  {
+   "id": "bt3_12",
+   "sentence": "The bus service in the city can be quite [gap], often arriving late or not at all. (RELY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "unreliable"
+     ],
+     "explanation": "Cần tính từ phủ định 'unreliable' (không đáng tin cậy) để phù hợp với ngữ cảnh trễ hoặc không chạy."
+    }
+   ],
+   "hint": "Dấu hiệu 'arriving late or not at all' cho thấy cần tính từ mang nghĩa phủ định.",
+   "translation": "Dịch: Dịch vụ xe buýt trong thành phố có thể khá thiếu ổn định, thường đến trễ hoặc không có chuyến."
+  },
+  {
+   "id": "bt3_13",
+   "sentence": "The new skyscraper is being built on a large [gap] site in the heart of the city. (CONSTRUCT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "construction"
+     ],
+     "explanation": "Cần danh từ 'construction' để tạo cụm 'construction site' (công trường xây dựng)."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'site' cần danh từ làm định ngữ tạo cụm từ cố định.",
+   "translation": "Dịch: Tòa nhà chọc trời mới đang được xây dựng trên một công trường lớn ở trung tâm thành phố."
+  },
+  {
+   "id": "bt3_14",
+   "sentence": "Many people suffer from [gap] eyes due to the high levels of pollution in the city. (ITCH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "itchy"
+     ],
+     "explanation": "Cần tính từ 'itchy' (ngứa) để bổ nghĩa cho danh từ 'eyes'."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'eyes' cần tính từ chỉ cảm giác khó chịu.",
+   "translation": "Dịch: Nhiều người bị ngứa mắt do mức độ ô nhiễm cao trong thành phố."
+  },
+  {
+   "id": "bt3_15",
+   "sentence": "The construction site makes the area very [gap]. (DUST)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "dusty"
+     ],
+     "explanation": "Cần tính từ 'dusty' (nhiều bụi) theo cấu trúc 'make + O + adj'."
+    }
+   ],
+   "hint": "Sau động từ 'makes' + tân ngữ 'the area' + 'very' cần tính từ miêu tả trạng thái.",
+   "translation": "Dịch: Công trường xây dựng khiến khu vực này rất nhiều bụi."
+  },
+  {
+   "id": "bt3_16",
+   "sentence": "Living in the city center can be a bit [gap], but the convenience is worth it. (PRICE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pricey"
+     ],
+     "explanation": "Cần tính từ 'pricey' (đắt đỏ) phù hợp với sắc thái thân mật của 'a bit'."
+    }
+   ],
+   "hint": "Sau 'can be a bit' cần tính từ chỉ mức giá cao trong khẩu ngữ.",
+   "translation": "Dịch: Sống ở trung tâm thành phố có thể hơi đắt đỏ, nhưng sự tiện nghi thì xứng đáng."
+  },
+  {
+   "id": "bt3_17",
+   "sentence": "The downtown area is always [gap], with street performers and bustling markets. (LIVE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "lively"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi liveable; \"with street performers and bustling markets\" là sôi động → lively. Cần tính từ 'lively' (sôi động, nhộn nhịp) để miêu tả khu trung tâm."
+    }
+   ],
+   "hint": "Sau 'is always' và gợi ý 'bustling markets' cần tính từ có nghĩa nhộn nhịp, sinh động.",
+   "translation": "Dịch: Khu trung tâm thành phố luôn nhộn nhịp, với nghệ sĩ đường phố và những khu chợ tấp nập."
+  },
+  {
+   "id": "bt3_18",
+   "sentence": "The small park near my apartment is a [gap] place to relax and read a book. (PEACE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "peaceful"
+     ],
+     "explanation": "Cần tính từ 'peaceful' (yên bình) để bổ nghĩa cho 'place'."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'place' và gắn với 'relax and read a book' cần tính từ phù hợp.",
+   "translation": "Dịch: Công viên nhỏ gần căn hộ của tôi là một nơi yên bình để thư giãn và đọc sách."
+  },
+  {
+   "id": "bt3_19",
+   "sentence": "The city's [gap] has grown rapidly over the past decade, leading to increased demand for housing. (POPULATE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "population"
+     ],
+     "explanation": "Cần danh từ 'population' (dân số) để làm chủ ngữ cho động từ 'has grown'."
+    }
+   ],
+   "hint": "Sau sở hữu cách 'city's' và trước 'has grown' cần danh từ số ít làm chủ ngữ.",
+   "translation": "Dịch: Dân số thành phố đã tăng nhanh trong thập kỷ qua, dẫn đến nhu cầu nhà ở tăng cao."
+  },
+  {
+   "id": "bt3_20",
+   "sentence": "Many residents are concerned about their [gap] due to the recent increase in crime rates. (SAFE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "safety"
+     ],
+     "explanation": "Cần danh từ 'safety' (sự an toàn) sau tính từ sở hữu 'their'."
+    }
+   ],
+   "hint": "Sau tính từ sở hữu 'their' cần một danh từ trừu tượng.",
+   "translation": "Dịch: Nhiều cư dân lo ngại về sự an toàn của họ do tỷ lệ tội phạm tăng gần đây."
+  },
+  {
+   "id": "bt3_21",
+   "sentence": "With so many restaurants, you can [gap] find a place to eat that suits your taste. (EASY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "easily"
+     ],
+     "explanation": "Cần trạng từ 'easily' (dễ dàng) để bổ nghĩa cho động từ 'find'."
+    }
+   ],
+   "hint": "Đứng giữa trợ động từ 'can' và động từ thường 'find' cần trạng từ thể cách.",
+   "translation": "Dịch: Với nhiều nhà hàng như vậy, bạn có thể dễ dàng tìm được nơi ăn uống hợp khẩu vị."
+  },
+  {
+   "id": "bt3_22",
+   "sentence": "The [gap] site near my house is active now, with the constant noise of machinery and workers. (CONSTRUCT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "construction"
+     ],
+     "explanation": "Cần danh từ 'construction' để tạo cụm 'construction site' (công trường xây dựng)."
+    }
+   ],
+   "hint": "Đứng giữa mạo từ 'The' và danh từ 'site' cần danh từ làm định ngữ.",
+   "translation": "Dịch: Công trường xây dựng gần nhà tôi hiện đang hoạt động, với tiếng ồn liên tục của máy móc và công nhân."
+  },
+  {
+   "id": "bt3_23",
+   "sentence": "The dust from the construction site made my eyes [gap] and irritated. (ITCH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "itchy"
+     ],
+     "explanation": "Cần tính từ 'itchy' (ngứa) song hành với tính từ 'irritated' sau 'made + O'."
+    }
+   ],
+   "hint": "Sau cấu trúc 'made my eyes' và nối với 'and irritated' cần tính từ chỉ cảm giác.",
+   "translation": "Dịch: Bụi từ công trường xây dựng làm mắt tôi bị ngứa và kích ứng."
+  },
+  {
+   "id": "bt3_24",
+   "sentence": "We spent the evening at the new [gap] centre, enjoying games, movies, and live performances. (ENTERTAIN)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "entertainment"
+     ],
+     "explanation": "Cần danh từ 'entertainment' để tạo cụm 'entertainment centre' (trung tâm giải trí)."
+    }
+   ],
+   "hint": "Đứng giữa 'new' và 'centre' cần danh từ tạo cụm danh từ chỉ khu vui chơi.",
+   "translation": "Dịch: Chúng tôi đã dành buổi tối ở trung tâm giải trí mới, thưởng thức trò chơi, phim ảnh và biểu diễn trực tiếp."
+  },
+  {
+   "id": "bt3_25",
+   "sentence": "They wore traditional costumes during the festival to [gap] their heritage. (CELEBRATION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "celebrate"
+     ],
+     "explanation": "Cần động từ nguyên mẫu 'celebrate' (kỷ niệm, ăn mừng) sau 'to' chỉ mục đích."
+    }
+   ],
+   "hint": "Sau giới từ chỉ mục đích 'to' cần động từ nguyên mẫu.",
+   "translation": "Dịch: Họ mặc trang phục truyền thống trong lễ hội để tôn vinh di sản của mình."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "So sánh cách đọc nguyên âm \"u\" trong bốn từ, chú ý một từ có âm đôi/nguyên âm dài khác biệt.",
+  "explain": "Âm gạch chân trong **reduce** đọc là /uː/ (hoặc /juː/ trong *re-*, phần *u* là /uː/), khác với âm /ʌ/ ở **number**, **summer** và **product**. Vì vậy đáp án khác biệt là **A**.",
+  "vi": "reduce (giảm bớt), number (số lượng), summer (mùa hè), product (sản phẩm)."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đếm số âm tiết và xác định trọng âm chính của từng danh từ hai âm tiết.",
+  "explain": "**canteen** có trọng âm rơi vào âm tiết thứ hai (/kænˈtiːn/), trong khi **tablet** (/ˈtæb.lət/), **model** (/ˈmɒd.əl/) và **landscape** (/ˈlænd.skeɪp/) có trọng âm rơi vào âm tiết thứ nhất. Do đó **B** khác biệt.",
+  "vi": "tablet (máy tính bảng), canteen (căng tin), model (mô hình), landscape (phong cảnh)."
+ }
+]

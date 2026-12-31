@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng lời chào hỏi hiện tại của Mai, sau đó Lan trả lời, cuối cùng là lời chúc.",
+  "explain": "Mai mở đầu bằng câu hỏi **b**, Lan đáp lại việc đang làm ở **a**, rồi Mai chúc thi tốt ở **c**. Các thứ tự **A** và **B** đặt lời chúc trước câu hỏi/trả lời nên thiếu logic.",
+  "vi": "Mai: Chào, bây giờ cậu đang làm gì thế? Lan: Mình đang ôn tập cho bài kiểm tra tiếng Anh. Mai: Chúc may mắn! Mình hy vọng cậu sẽ làm tốt bài kiểm tra."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Hỏi thăm sức khỏe trước, nêu triệu chứng đau răng, đưa lời khuyên đi nha sĩ rồi cảm ơn.",
+  "explain": "Hoa hỏi thăm ở **b**, Nam nêu triệu chứng ở **c**, Hoa khuyên đi nha sĩ ở **a**, và Nam cảm ơn ở **d**. **B** và **C** đảo lộn quan hệ hỏi – đáp – khuyên – cảm ơn.",
+  "vi": "Hoa: Cậu trông không khỏe. Cậu bị sao thế, Nam? Nam: Mình bị đau răng dữ dội. Hoa: Mình nghĩ cậu nên đi khám nha sĩ. Nam: Cảm ơn. Mình sẽ làm vậy."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi về sự phụ thuộc thiết bị điện tử, giải thích lý do, phản biện mặt lợi ích rồi kết luận cân bằng.",
+  "explain": "Ben đặt câu hỏi ở **b**, Tom đồng tình và giải thích ở **d**, Ben bổ sung mặt tích cực ở **a**, và Tom chốt giải pháp ở **c**. **A** đưa phản biện trước lời giải thích, còn **C** không mở đầu bằng câu hỏi.",
+  "vi": "Ben: Cậu có nghĩ học sinh phụ thuộc quá nhiều vào thiết bị điện tử không? Tom: Đúng vậy, chúng dành nhiều thời gian chơi game hoặc dùng mạng xã hội. Ben: Đúng thế, nhưng thiết bị cũng có thể hữu ích cho việc học. Tom: Mình đồng ý, nên chúng ta cần dùng chúng một cách thông minh và cân bằng."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Nêu chuyến đi vừa kết thúc trước, hỏi hoạt động đã làm, kể hoạt động, hỏi cảm nhận rồi trả lời cảm nhận.",
+  "explain": "David báo tin vừa đi tour sinh thái ở **b**, Jane hỏi hoạt động ở **e**, David kể việc đi bộ trong rừng ở **a**, Jane hỏi cảm nhận ở **d**, và David trả lời ở **c**. **B** và **C** phá vỡ trình tự hỏi – kể – đánh giá.",
+  "vi": "David: Mình vừa đi tour sinh thái đầu tiên ở vườn quốc gia về. Jane: Thật sao? Cậu đã làm gì ở đó? David: Bọn mình đi bộ xuyên rừng và học cách bảo vệ động vật hoang dã. Jane: Nghe thú vị đấy! Cậu có thích trải nghiệm đó không? David: Có, nó đơn giản nhưng ý nghĩa, và mình học được nhiều điều."
+ }
+]

@@ -1,0 +1,100 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 36. It’s a pity that I don’t have time to take some extra courses.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had time to take some extra courses.",
+   "acceptedAnswers": [
+    "I wish I had time to take some extra courses.",
+    "I had time to take some extra courses.",
+    "I wish that I had time to take some extra courses.",
+    "that I had time to take some extra courses.",
+    "I wish I could have time to take some extra courses.",
+    "I could have time to take some extra courses."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2026–2027 – Sở GD&ĐT Hà Tĩnh (đề chính thức, mã đề 02)\nCâu gốc dùng thì hiện tại đơn nên khi viết lại với 'I wish' ta lùi thì về quá khứ đơn (had). Có thể thêm 'that' hoặc dùng 'could' (ít tự nhiên hơn với 'have time' nhưng vẫn chấp nhận trong luyện thi).",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại với wish + S + V-ed/cột 2 để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước mình có thời gian để tham gia một vài khóa học thêm."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 37. It took him two days to finish the report.",
+   "keyword": "",
+   "secondSentenceTemplate": "He spent ______",
+   "answer": "He spent two days finishing the report.",
+   "acceptedAnswers": [
+    "He spent two days finishing the report.",
+    "two days finishing the report."
+   ],
+   "explanation": "'It took him two days to finish' tương đương với 'He spent two days finishing'. Lưu ý giữ nguyên thì quá khứ đơn 'spent'.",
+   "hint": "Chuyển đổi từ cấu trúc 'It takes/took + O + time + to V' sang 'S + spend/spent + time + V-ing'.",
+   "translation": "Dịch: Anh ấy đã dành hai ngày để hoàn thành báo cáo."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 38. The store near my house is more crowded than this shopping mall.",
+   "keyword": "",
+   "secondSentenceTemplate": "This shopping mall isn’t ______",
+   "answer": "This shopping mall isn’t as crowded as the store near my house.",
+   "acceptedAnswers": [
+    "This shopping mall isn’t as crowded as the store near my house.",
+    "as crowded as the store near my house.",
+    "This shopping mall isn't as crowded as the store near my house.",
+    "This shopping mall isn’t so crowded as the store near my house.",
+    "so crowded as the store near my house.",
+    "This shopping mall isn't so crowded as the store near my house."
+   ],
+   "explanation": "Cửa hàng đông hơn trung tâm thương mại nghĩa là trung tâm thương mại không đông bằng cửa hàng. Dùng 'isn't as/so crowded as' để giữ đúng nghĩa và thì hiện tại đơn.",
+   "hint": "Chuyển so sánh hơn (more + adj + than) sang so sánh không bằng phủ định (not as/so + adj + as) và đảo vị trí hai vế.",
+   "translation": "Dịch: Trung tâm thương mại này không đông đúc bằng cửa hàng gần nhà tôi."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 39. “The cleaners are working on the ground floor now,” said the boy.",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy said that ______",
+   "answer": "The boy said that the cleaners were working on the ground floor then.",
+   "acceptedAnswers": [
+    "The boy said that the cleaners were working on the ground floor then.",
+    "the cleaners were working on the ground floor then.",
+    "The boy said that the cleaners were working on the ground floor at that time.",
+    "the cleaners were working on the ground floor at that time.",
+    "The boy said that the cleaners were working on the ground floor at that moment.",
+    "the cleaners were working on the ground floor at that moment."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ nên 'are working' đổi thành 'were working'. Trạng từ chỉ thời gian 'now' chuyển thành 'then', 'at that time' hoặc 'at that moment'.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi 'now' thành 'then/at that time/at that moment'.",
+   "translation": "Dịch: Cậu bé nói rằng lúc đó các nhân viên dọn dẹp đang làm việc ở tầng trệt."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 40. Everyone stood up when she walked into the room.",
+   "keyword": "",
+   "secondSentenceTemplate": "Everyone rose ______",
+   "answer": "Everyone rose when she walked into the room.",
+   "acceptedAnswers": [
+    "Everyone rose when she walked into the room.",
+    "when she walked into the room.",
+    "Everyone rose to their feet when she walked into the room.",
+    "to their feet when she walked into the room.",
+    "Everyone rose to his feet when she walked into the room.",
+    "to his feet when she walked into the room.",
+    "Everyone rose up when she walked into the room.",
+    "up when she walked into the room."
+   ],
+   "explanation": "'Rise' (quá khứ 'rose') là nội động từ mang nghĩa đứng dậy, thường dùng 'rose to one's feet' trong văn cảnh trang trọng. Với chủ ngữ 'Everyone', 'their feet' là lựa chọn chuẩn xác nhất trong tiếng Anh hiện đại.",
+   "hint": "Thay cụm động từ 'stood up' bằng động từ 'rose' (quá khứ của 'rise') và giữ nguyên mệnh đề thời gian phía sau.",
+   "translation": "Dịch: Mọi người đều đứng dậy khi cô ấy bước vào phòng."
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dấu hiệu 'last month' chỉ thời điểm đã kết thúc trong quá khứ.",
+  "explain": [
+   "Dùng thì quá khứ đơn vì có trạng từ 'last month' chỉ mốc thời gian đã qua."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đã bắt đầu năm học mới vào tháng trước."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dấu hiệu 'next summer' và câu hỏi đuôi 'won't she?' gợi ý dự đoán/ý định ở tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn vì có 'next summer' và phù hợp với câu hỏi đuôi 'won't she?'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy sẽ đi thăm Đà Lạt vào mùa hè tới, phải không?"
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Trạng từ 'ever' trong câu hỏi trải nghiệm thường đi với thì hoàn thành.",
+  "explain": [
+   "Dùng thì hiện tại hoàn thành dạng câu hỏi vì có 'ever' hỏi về trải nghiệm tính đến hiện tại."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn đã bao giờ xem phim kinh dị chưa?"
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Trạng từ 'now' báo hiệu hành động đang diễn ra tại thời điểm nói.",
+  "explain": [
+   "Dùng thì hiện tại tiếp diễn vì có 'now' chỉ hành động đang xảy ra lúc này."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bố mẹ tôi đang xem TV ở phòng khách bây giờ."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "'this morning' ở đây chỉ khoảng thời gian đã qua trong ngày (nếu nói vào buổi chiều/tối).",
+  "explain": [
+   "Dùng thì quá khứ đơn vì mốc 'this morning' trong ngữ cảnh đã kết thúc; lưu ý nếu còn là buổi sáng có thể cân nhắc hiện tại hoàn thành."
+  ],
+  "alt": [
+   [
+    "has received"
+   ]
+  ],
+  "vi": "Cô ấy đã nhận được thư của bạn qua thư sáng nay."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Cụm 'a few minutes ago' là dấu hiệu điển hình của quá khứ đơn.",
+  "explain": [
+   "Dùng thì quá khứ đơn vì có 'a few minutes ago' chỉ thời điểm đã qua."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ đã đưa cho tôi lá thư cách đây vài phút."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Câu hỏi đuôi 'won't you?' cho biết mệnh đề chính dùng trợ động từ tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn để đồng bộ với câu hỏi đuôi 'won't you?'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn sẽ làm việc nhà, phải không?"
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Giới từ 'for' + khoảng thời gian kéo dài đến hiện tại là dấu hiệu của thì hoàn thành.",
+  "explain": [
+   "Dùng thì hiện tại hoàn thành vì 'for 7 years' diễn tả hành động kéo dài từ quá khứ đến hiện tại."
+  ],
+  "alt": [
+   [
+    "have been learning"
+   ]
+  ],
+  "vi": "Chúng tôi đã học tiếng Anh được 7 năm."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Hai hành động đan xen trong quá khứ: một hành động đang diễn ra thì hành động khác xen vào ('when I arrived').",
+  "explain": [
+   "Dùng thì quá khứ tiếp diễn vì hành động nấu ăn đang diễn ra khi hành động 'arrived' xen vào."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy đang nấu bữa tối khi tôi đến."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Cụm 'every day' chỉ thói quen lặp lại hằng ngày.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'every day' diễn tả thói quen; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Em gái nhỏ của tôi uống sữa mỗi ngày."
+ },
+ {
+  "n": 11,
+  "check": "",
+  "hint": "Giờ cụ thể trong quá khứ ('at 7 o'clock last night') gợi ý hành động đang diễn ra tại thời điểm đó.",
+  "explain": [
+   "Dùng thì quá khứ tiếp diễn vì có mốc giờ cụ thể trong quá khứ 'at 7 o'clock last night'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đang làm bài tập về nhà lúc 7 giờ tối qua."
+ },
+ {
+  "n": 12,
+  "check": "",
+  "hint": "Cụm 'at the moment' báo hiệu hành động đang xảy ra ngay lúc này.",
+  "explain": [
+   "Dùng thì hiện tại tiếp diễn vì 'at the moment' chỉ hành động đang diễn ra."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy đang ôn thi vào lúc này."
+ },
+ {
+  "n": 13,
+  "check": "",
+  "hint": "Trạng từ tần suất 'sometimes' chỉ mức độ thường xuyên của thói quen.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'sometimes' diễn tả thói quen; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bác sĩ thỉnh thoảng về nhà muộn."
+ },
+ {
+  "n": 14,
+  "check": "",
+  "hint": "Sau 'thinks that' và trạng từ 'tonight', câu diễn tả dự đoán về tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn vì diễn tả dự đoán kèm 'tonight'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh ấy nghĩ rằng tối nay trời sẽ mưa."
+ },
+ {
+  "n": 15,
+  "check": "",
+  "hint": "Trạng từ 'usually' và 'in the morning' chỉ thói quen lặp lại.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'usually' diễn tả thói quen; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Cô ấy thường đọc báo vào buổi sáng."
+ },
+ {
+  "n": 16,
+  "check": "",
+  "hint": "Trạng từ 'usually' chỉ thói quen hằng ngày.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'usually' diễn tả thói quen; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Mẹ tôi thường nấu bữa tối vào buổi tối."
+ },
+ {
+  "n": 17,
+  "check": "",
+  "hint": "Hành động dài đang xảy ra trong quá khứ bị một hành động ngắn cắt ngang sau 'when'.",
+  "explain": [
+   "Chỗ trống 1 dùng quá khứ tiếp diễn cho hành động đang đọc sách.",
+   "Chỗ trống 2 dùng quá khứ đơn cho hành động chuông reo xen vào."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Tôi đang đọc sách thì điện thoại reo."
+ },
+ {
+  "n": 18,
+  "check": "",
+  "hint": "Trạng từ 'always' đứng trước động từ thường trong câu chỉ thói quen.",
+  "explain": [
+   "Dùng thì hiện tại đơn với 'always' đứng trước động từ chính chia theo chủ ngữ số ít."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Mẹ tôi luôn nấu ăn vào buổi sáng."
+ },
+ {
+  "n": 19,
+  "check": "",
+  "hint": "Lịch trình cố định lặp lại 'every morning'.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì diễn tả lịch học lặp lại hằng ngày; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Buổi học bắt đầu lúc 9 giờ mỗi sáng."
+ },
+ {
+  "n": 20,
+  "check": "",
+  "hint": "Trạng từ 'always' chỉ thói quen lặp lại.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'always' chỉ thói quen; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh trai tôi luôn chơi bóng đá ở sân vận động."
+ },
+ {
+  "n": 21,
+  "check": "",
+  "hint": "Trạng từ 'usually' diễn tả quy luật/thói quen hằng năm.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'usually' chỉ thói quen; chủ ngữ số nhiều giữ nguyên động từ."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ở Việt Nam, các trường học thường khai giảng vào tháng Chín."
+ },
+ {
+  "n": 22,
+  "check": "",
+  "hint": "Chân lý khoa học, sự thật hiển nhiên luôn đúng.",
+  "explain": [
+   "Chỗ trống 1 dùng hiện tại đơn vì diễn tả sự thật hiển nhiên với chủ ngữ số ít.",
+   "Chỗ trống 2 dùng hiện tại đơn nối bằng 'and', chia theo chủ ngữ số ít."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Mặt trời mọc ở hướng Đông và lặn ở hướng Tây."
+ },
+ {
+  "n": 23,
+  "check": "",
+  "hint": "Sự thật hiển nhiên trong tự nhiên.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì diễn tả chân lý khoa học; chủ ngữ số ít thêm -s."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Mặt trăng quay quanh Trái Đất."
+ },
+ {
+  "n": 24,
+  "check": "",
+  "hint": "Cụm 'all afternoon yesterday' nhấn mạnh quá trình kéo dài suốt một khoảng thời gian trong quá khứ.",
+  "explain": [
+   "Dùng thì quá khứ tiếp diễn vì 'all afternoon yesterday' nhấn mạnh hành động đang diễn ra liên tục."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ đã chơi bóng đá suốt chiều hôm qua."
+ },
+ {
+  "n": 25,
+  "check": "",
+  "hint": "Câu hỏi đuôi 'won't he?' phản ánh thì của mệnh đề chính.",
+  "explain": [
+   "Dùng thì tương lai đơn để phù hợp với câu hỏi đuôi 'won't he?'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Nam sẽ nấu bữa tối tối nay, phải không?"
+ },
+ {
+  "n": 26,
+  "check": "",
+  "hint": "Động từ 'promises' thường dẫn dắt lời hứa/dự định ở tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn vì diễn tả lời hứa cho kết quả trong tương lai."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh ấy hứa rằng anh ấy sẽ đỗ kỳ thi."
+ },
+ {
+  "n": 27,
+  "check": "",
+  "hint": "Câu hỏi có 'ever' đi với 'to + địa điểm' hỏi về trải nghiệm đã từng đến đâu.",
+  "explain": [
+   "Dùng thì hiện tại hoàn thành dạng câu hỏi vì có 'ever' hỏi về trải nghiệm tính đến nay."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn đã từng đến Tokyo chưa?"
+ },
+ {
+  "n": 28,
+  "check": "",
+  "hint": "Câu hỏi đuôi khẳng định 'will you?' cho biết mệnh đề chính ở thể phủ định tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn phủ định để tương ứng với câu hỏi đuôi 'will you?'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bạn sẽ không đi dự tiệc tối nay, phải không?"
+ },
+ {
+  "n": 29,
+  "check": "",
+  "hint": "Cụm 'five years ago' chỉ mốc thời gian đã qua.",
+  "explain": [
+   "Dùng thì quá khứ đơn vì có 'five years ago'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chú của anh ấy đã dạy tiếng Anh ở trường chúng tôi 5 năm trước."
+ },
+ {
+  "n": 30,
+  "check": "",
+  "hint": "Liên từ 'since' + mệnh đề quá khứ đơn là dấu hiệu của thì hoàn thành.",
+  "explain": [
+   "Dùng thì hiện tại hoàn thành vì có 'since we last met' chỉ trạng thái kéo dài đến hiện tại."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi đã bận rộn kể từ lần cuối chúng ta gặp nhau."
+ },
+ {
+  "n": 31,
+  "check": "",
+  "hint": "Sau 'promise', hành động sắp tới thường dùng trợ động từ tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn vì diễn tả lời hứa sẽ đến sớm."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi hứa sẽ đến sớm."
+ },
+ {
+  "n": 32,
+  "check": "",
+  "hint": "Cấu trúc 'so ... that' kể lại một tình huống trong quá khứ: một việc đang diễn ra và việc kia xảy ra ở quá khứ.",
+  "explain": [
+   "Chỗ trống 1 dùng quá khứ tiếp diễn vì hành động cười đang diễn ra mạnh.",
+   "Chỗ trống 2 dùng quá khứ đơn phủ định để kể sự việc trong quá khứ."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Họ cười to đến mức không để ý tới tôi."
+ },
+ {
+  "n": 33,
+  "check": "",
+  "hint": "Hành động đang diễn ra ('drive') thì bị hành động khác ('saw') cắt ngang qua 'when'.",
+  "explain": [
+   "Dùng thì quá khứ tiếp diễn vì hành động lái xe đang diễn ra khi nhìn thấy con nai."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đang lái xe xuyên qua vùng núi thì nhìn thấy một con nai."
+ },
+ {
+  "n": 34,
+  "check": "",
+  "hint": "Cụm 'twice a week' chỉ tần suất lặp lại.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'twice a week' chỉ thói quen; chủ ngữ 'We' giữ nguyên động từ."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đi bơi hai lần một tuần."
+ },
+ {
+  "n": 35,
+  "check": "",
+  "hint": "Cụm 'twice a week' chỉ thói quen; chú ý ngôi của chủ ngữ.",
+  "explain": [
+   "Dùng thì hiện tại đơn vì 'twice a week' chỉ thói quen; chủ ngữ số ít 'My brother' đổi thành 'goes'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anh trai tôi đi bơi hai lần một tuần."
+ },
+ {
+  "n": 36,
+  "check": "",
+  "hint": "Trạng từ 'already' thường xuất hiện trong thì hoàn thành.",
+  "explain": [
+   "Dùng thì hiện tại hoàn thành vì có 'already' chỉ việc đã hoàn tất liên quan đến hiện tại."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ đã hoàn thành xong công việc của mình."
+ },
+ {
+  "n": 37,
+  "check": "",
+  "hint": "Cụm 'right now' chỉ hành động diễn ra ngay lúc nói.",
+  "explain": [
+   "Dùng thì hiện tại tiếp diễn vì 'right now' báo hiệu hành động đang xảy ra."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ đang chơi bóng đá ở công viên ngay lúc này."
+ },
+ {
+  "n": 38,
+  "check": "",
+  "hint": "Lời hứa 'I promise' hướng tới nỗ lực trong tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn vì diễn tả lời hứa học chăm hơn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi hứa tôi sẽ học chăm chỉ hơn."
+ },
+ {
+  "n": 39,
+  "check": "",
+  "hint": "Câu hỏi đuôi 'won't we?' đi kèm mệnh đề chính ở tương lai.",
+  "explain": [
+   "Dùng thì tương lai đơn để đồng bộ với câu hỏi đuôi 'won't we?'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng ta sẽ ăn tối ở ngoài, phải không?"
+ },
+ {
+  "n": 40,
+  "check": "",
+  "hint": "Trạng từ 'now' báo hiệu hành động đang diễn ra.",
+  "explain": [
+   "Dùng thì hiện tại tiếp diễn vì có 'now' chỉ hành động đang xảy ra lúc này."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bố tôi đang tưới hoa trong vườn bây giờ."
+ }
+]

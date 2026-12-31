@@ -1,0 +1,109 @@
+{
+ "title": "BT 8. Câu hỏi gián tiếp: sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ thành câu hỏi gián tiếp hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt8_1",
+   "number": 1,
+   "firstSentence": "whether / had been /I / she / asked / on time",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I asked whether she had been on time.",
+   "acceptedAnswers": [
+    "I asked whether she had been on time.",
+    "asked whether she had been on time.",
+    "I asked if she had been on time.",
+    "asked if she had been on time."
+   ],
+   "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài IV.1\nĐộng từ tường thuật ở quá khứ (asked) đi kèm whether/if và mệnh đề trần thuật lùi thì quá khứ hoàn thành (had been). Không đảo ngữ trợ động từ như câu hỏi trực tiếp.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp Yes/No: S + asked + if/whether + S + V (lùi thì).",
+   "translation": "Dịch: Tôi đã hỏi liệu cô ấy có đến đúng giờ hay không."
+  },
+  {
+   "id": "bt8_2",
+   "number": 2,
+   "firstSentence": "over there / The teacher / if / was / on the table / my book / asked",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher ______",
+   "answer": "The teacher asked if my book was on the table over there.",
+   "acceptedAnswers": [
+    "The teacher asked if my book was on the table over there.",
+    "asked if my book was on the table over there.",
+    "The teacher asked whether my book was on the table over there.",
+    "asked whether my book was on the table over there."
+   ],
+   "explanation": "Sau asked if/whether là mệnh đề khẳng định theo trật tự S + V, không đảo was lên trước my book. Cụm chỉ nơi chốn đặt ở cuối câu cho tự nhiên.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp: The teacher + asked + if/whether + chủ ngữ + động từ to be + trạng từ chỉ nơi chốn.",
+   "translation": "Dịch: Giáo viên đã hỏi liệu quyển sách của tôi có ở trên bàn đằng kia không."
+  },
+  {
+   "id": "bt8_3",
+   "number": 3,
+   "firstSentence": "us/ if / She / we / had told / the truth / asked",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She asked us if we had told the truth.",
+   "acceptedAnswers": [
+    "She asked us if we had told the truth.",
+    "asked us if we had told the truth.",
+    "She asked us whether we had told the truth.",
+    "asked us whether we had told the truth."
+   ],
+   "explanation": "Động từ asked có tân ngữ us đứng ngay sau, tiếp theo là if/whether và mệnh đề lùi thì quá khứ hoàn thành (had told). Giữ trật tự chủ ngữ - động từ.",
+   "hint": "Dùng cấu trúc hỏi gián tiếp có tân ngữ: S + asked + tân ngữ + if/whether + S + V (lùi thì).",
+   "translation": "Dịch: Cô ấy đã hỏi chúng tôi liệu chúng tôi có nói thật hay không."
+  },
+  {
+   "id": "bt8_4",
+   "number": 4,
+   "firstSentence": "to start / asked / He / the time / if / was / it / the concert",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He asked if it was the time to start the concert.",
+   "acceptedAnswers": [
+    "He asked if it was the time to start the concert.",
+    "asked if it was the time to start the concert.",
+    "He asked whether it was the time to start the concert.",
+    "asked whether it was the time to start the concert."
+   ],
+   "explanation": "Mệnh đề gián tiếp giữ trật tự it was sau if/whether. Trong tiếng Anh chuẩn, 'time to start' tự nhiên hơn 'the time to start' khi nói đã đến lúc bắt đầu buổi hòa nhạc.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp với if/whether và mệnh đề trần thuật, lưu ý cụm danh từ chỉ thời điểm bắt đầu.",
+   "translation": "Dịch: Anh ấy đã hỏi liệu đã đến lúc bắt đầu buổi hòa nhạc chưa."
+  },
+  {
+   "id": "bt8_5",
+   "number": 5,
+   "firstSentence": "whether / we / asked / had seen / He / his pen",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He asked whether we had seen his pen.",
+   "acceptedAnswers": [
+    "He asked whether we had seen his pen.",
+    "asked whether we had seen his pen.",
+    "He asked if we had seen his pen.",
+    "asked if we had seen his pen."
+   ],
+   "explanation": "Sau whether là mệnh đề we had seen giữ nguyên trật tự xuôi, đã lùi thì từ quá khứ đơn sang quá khứ hoàn thành. Tân ngữ his pen đặt sau động từ.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp: S + asked + whether/if + S + had + V3/ed + tân ngữ.",
+   "translation": "Dịch: Anh ấy đã hỏi liệu chúng tôi có nhìn thấy cây bút của anh ấy không."
+  },
+  {
+   "id": "bt8_6",
+   "number": 6,
+   "firstSentence": "all of our friends / invite / we / would / to the party / asked / Mai / whether",
+   "keyword": "",
+   "secondSentenceTemplate": "Mai ______",
+   "answer": "Mai asked whether we would invite all of our friends to the party.",
+   "acceptedAnswers": [
+    "Mai asked whether we would invite all of our friends to the party.",
+    "asked whether we would invite all of our friends to the party.",
+    "Mai asked if we would invite all of our friends to the party.",
+    "asked if we would invite all of our friends to the party."
+   ],
+   "explanation": "Will được lùi thành would sau asked whether và đứng trước động từ nguyên mẫu invite. Các cụm tân ngữ và nơi chốn xếp theo thứ tự tân ngữ rồi đến nơi chốn.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp với động từ khuyết thiếu lùi thì: S + asked + whether/if + S + would + V nguyên mẫu.",
+   "translation": "Dịch: Mai đã hỏi liệu chúng tôi có mời tất cả bạn bè đến bữa tiệc hay không."
+  }
+ ]
+}

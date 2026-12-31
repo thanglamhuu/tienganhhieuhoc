@@ -1,0 +1,160 @@
+{
+ "title": "BT 2. Điền and, but, so, or, because",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền and, but, so, or hoặc because vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "Olivia was very happy [gap] she passed her examination.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài II Vế sau nêu nguyên nhân khiến Olivia vui nên dùng liên từ chỉ lý do."
+    }
+   ],
+   "hint": "Xác định vế sau có phải là lý do giải thích cho cảm xúc ở vế trước hay không.",
+   "translation": "Dịch: Olivia rất vui vì cô ấy đã vượt qua kỳ thi."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "He didn’t study [gap] he failed the history exam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Không học bài dẫn đến kết quả là trượt môn lịch sử nên dùng liên từ chỉ kết quả."
+    }
+   ],
+   "hint": "Xem vế sau có phải là kết quả trực tiếp của hành động ở vế trước hay không.",
+   "translation": "Dịch: Anh ấy đã không học bài nên anh ấy đã trượt kỳ thi lịch sử."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "My mother usually gets home at 5 o’clock [gap] then she cooks dinner.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "and"
+     ],
+     "explanation": "Hai mệnh đề liệt kê hai hành động nối tiếp nhau trong ngày nên dùng liên từ nối."
+    }
+   ],
+   "hint": "Chú ý hai hành động xảy ra nối tiếp nhau theo trình tự thời gian.",
+   "translation": "Dịch: Mẹ tôi thường về nhà lúc 5 giờ và sau đó nấu bữa tối."
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "I was late for class this morning [gap] the bus was late.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Xe buýt đến muộn là lý do giải thích việc đi học trễ nên dùng liên từ chỉ nguyên nhân."
+    }
+   ],
+   "hint": "Tìm xem vế sau đưa ra nguyên nhân cho việc đi học muộn ở vế trước.",
+   "translation": "Dịch: Sáng nay tôi đi học muộn vì xe buýt đến muộn."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "We went to Jane’s house [gap] she was out.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Đến nhà Jane nhưng cô ấy lại đi vắng thể hiện sự tương phản nên dùng liên từ đối lập."
+    }
+   ],
+   "hint": "Đối chiếu ý định đến thăm với thực tế người đó không có nhà.",
+   "translation": "Dịch: Chúng tôi đã đến nhà Jane nhưng cô ấy lại đi vắng."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "We can go to the pool [gap] we can go horse-riding, whichever you prefer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "or"
+     ],
+     "explanation": "Hai mệnh đề đưa ra hai khả năng để chọn lựa nên dùng liên từ chỉ sự lựa chọn."
+    }
+   ],
+   "hint": "Dựa vào cụm \"whichever you prefer\" để nhận biết mối quan hệ giữa hai lựa chọn.",
+   "translation": "Dịch: Chúng ta có thể đi bơi hoặc đi cưỡi ngựa, tùy bạn thích cái nào."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "She is studying very hard [gap] she wants to be a doctor.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "Vế sau nêu lý do khiến cô ấy học rất chăm chỉ nên dùng liên từ chỉ nguyên nhân."
+    }
+   ],
+   "hint": "Xét xem mục tiêu trở thành bác sĩ giải thích lý do cho việc học chăm chỉ.",
+   "translation": "Dịch: Cô ấy đang học rất chăm chỉ vì cô ấy muốn trở thành bác sĩ."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "Carol studied hard for the maths test [gap] she couldn’t get a good mark.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "but"
+     ],
+     "explanation": "Học chăm nhưng không đạt điểm cao là hai ý trái ngược nhau nên dùng liên từ tương phản."
+    }
+   ],
+   "hint": "So sánh nỗ lực ôn tập với kết quả điểm số trái ngược ở vế sau.",
+   "translation": "Dịch: Carol đã học chăm cho bài kiểm tra toán nhưng cô ấy không thể đạt điểm cao."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "The floor was wet and slippery [gap] Mason almost fell.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "and",
+      "so"
+     ],
+     "explanation": "Nền nhà ướt và trơn là nguyên nhân dẫn đến kết quả Mason suýt ngã, nên liên từ chỉ kết quả 'so' phù hợp; 'and' chỉ nối ý bổ sung nên không chuẩn."
+    }
+   ],
+   "hint": "Chú ý vế thứ hai diễn tả hệ quả xảy ra do nền nhà ướt và trơn.",
+   "translation": "Dịch: Sàn nhà ướt và trơn trượt nên Mason suýt ngã."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "Mike ate healthy food [gap] did regular exercises to keep fit.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "and"
+     ],
+     "explanation": "Liên từ nối hai hành động cùng bổ sung cho việc giữ dáng của Mike."
+    }
+   ],
+   "hint": "Nhìn vào hai cụm động từ song song chỉ thói quen giữ dáng của Mike.",
+   "translation": "Dịch: Mike ăn thực phẩm lành mạnh và tập thể dục đều đặn để giữ dáng."
+  }
+ ]
+}

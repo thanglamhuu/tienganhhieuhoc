@@ -1,0 +1,351 @@
+{
+ "title": "BT 7. Điền giới từ chỉ nơi chốn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền giới từ chỉ nơi chốn thích hợp (at, on, in, behind, in front of, next to, between…).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt7_1",
+   "sentence": "She is waiting [gap] the bus stop.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 5, bài VII — ⚠️ Đáp án gốc ghi \"for\", đúng là \"at\": wait at the bus stop (chỉ nơi chờ); wait for + người/vật được chờ. Dùng 'at' trước các địa điểm được xem như một điểm cụ thể như trạm xe buýt (the bus stop)."
+    }
+   ],
+   "hint": "Dùng giới từ chỉ một điểm cụ thể, cố định trên bản đồ hoặc tuyến đường.",
+   "translation": "Dịch: Cô ấy đang đợi ở trạm xe buýt."
+  },
+  {
+   "id": "bt7_2",
+   "sentence": "The keys are [gap] the drawer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' để chỉ vật nằm bên trong một không gian kín như ngăn kéo (the drawer)."
+    }
+   ],
+   "hint": "Vật nằm bên trong một không gian khép kín có thành bao quanh.",
+   "translation": "Dịch: Chìa khóa ở trong ngăn kéo."
+  },
+  {
+   "id": "bt7_3",
+   "sentence": "We live [gap] a small village near the coast.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trước tên các khu vực, vùng miền hoặc nơi cư trú có phạm vi rộng như ngôi làng (a small village)."
+    }
+   ],
+   "hint": "Dùng giới từ chỉ khu vực rộng, có ranh giới bao quanh.",
+   "translation": "Dịch: Chúng tôi sống ở một ngôi làng nhỏ gần bờ biển."
+  },
+  {
+   "id": "bt7_4",
+   "sentence": "I left my book [gap] the chair.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' để chỉ đồ vật nằm tiếp xúc trên bề mặt của chiếc ghế (the chair)."
+    }
+   ],
+   "hint": "Vật tiếp xúc trực tiếp với bề mặt nằm ngang phía trên.",
+   "translation": "Dịch: Tôi để quên quyển sách trên ghế."
+  },
+  {
+   "id": "bt7_5",
+   "sentence": "He stood [gap] the door, waiting for her.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "next to",
+      "at",
+      "behind",
+      "in front of"
+     ],
+     "explanation": "Các đáp án 'next to', 'at', 'behind', 'in front of' đều đúng ngữ pháp và hợp nghĩa tùy vị trí đứng so với cánh cửa."
+    }
+   ],
+   "hint": "Cân nhắc vị trí tương đối so với cánh cửa trong ngữ cảnh chờ đợi.",
+   "translation": "Dịch: Anh ấy đứng cạnh cửa, đợi cô ấy."
+  },
+  {
+   "id": "bt7_6",
+   "sentence": "The restaurant is [gap] the corner of the street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Cụm 'at the corner of the street' chỉ điểm góc phố; trong giao tiếp cũng thường gặp 'on the corner of the street'."
+    }
+   ],
+   "hint": "Chú ý cụm cố định chỉ vị trí giao nhau của đường phố.",
+   "translation": "Dịch: Nhà hàng nằm ở góc đường."
+  },
+  {
+   "id": "bt7_7",
+   "sentence": "There is a beautiful park [gap] the city center.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' vì công viên nằm bên trong khu vực trung tâm thành phố (the city center)."
+    }
+   ],
+   "hint": "Địa điểm nằm trong phạm vi bao quanh của khu vực trung tâm.",
+   "translation": "Dịch: Có một công viên đẹp ở trung tâm thành phố."
+  },
+  {
+   "id": "bt7_8",
+   "sentence": "My office is located [gap] the second floor of the building.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' trước số tầng (the second floor) để chỉ vị trí trên mặt sàn của tầng đó."
+    }
+   ],
+   "hint": "Dùng giới từ chỉ tầng lầu trong tòa nhà.",
+   "translation": "Dịch: Văn phòng của tôi nằm ở tầng hai của tòa nhà."
+  },
+  {
+   "id": "bt7_9",
+   "sentence": "The bank is [gap] the supermarket and the post office.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "between"
+     ],
+     "explanation": "Dùng 'between' vì phía sau có hai địa điểm riêng biệt nối với nhau bằng 'and'."
+    }
+   ],
+   "hint": "Dấu hiệu có hai vật thể/địa điểm nối nhau bằng 'and'.",
+   "translation": "Dịch: Ngân hàng nằm giữa siêu thị và bưu điện."
+  },
+  {
+   "id": "bt7_10",
+   "sentence": "The dog is hiding [gap] the bushes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "behind",
+      "in"
+     ],
+     "explanation": "'behind' nhấn mạnh vị trí khuất ở phía sau bụi cây, còn 'in' nhấn mạnh ở lọt bên trong tán bụi."
+    }
+   ],
+   "hint": "Con vật trốn ở phía sau hoặc lẩn vào bên trong bụi cây rậm.",
+   "translation": "Dịch: Con chó đang trốn sau bụi cây."
+  },
+  {
+   "id": "bt7_11",
+   "sentence": "The school is [gap] the main road.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' để chỉ vị trí nằm dọc theo hoặc tiếp giáp với con đường (the main road)."
+    }
+   ],
+   "hint": "Công trình nằm dọc theo tuyến đường.",
+   "translation": "Dịch: Trường học nằm trên con đường chính."
+  },
+  {
+   "id": "bt7_12",
+   "sentence": "The post office is [gap] the library.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "next to",
+      "opposite",
+      "behind",
+      "near"
+     ],
+     "explanation": "Cả 4 đáp án đều đúng ngữ pháp và hợp nghĩa tùy sơ đồ thực tế giữa bưu điện và thư viện."
+    }
+   ],
+   "hint": "Chọn giới từ chỉ vị trí tương đối giữa hai công trình.",
+   "translation": "Dịch: Bưu điện ở cạnh thư viện."
+  },
+  {
+   "id": "bt7_13",
+   "sentence": "I found my glasses [gap] the kitchen counter.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' vì kính đặt tiếp xúc trên bề mặt quầy bếp (the kitchen counter)."
+    }
+   ],
+   "hint": "Kính nằm trên mặt phẳng của quầy bếp.",
+   "translation": "Dịch: Tôi tìm thấy kính của mình trên quầy bếp."
+  },
+  {
+   "id": "bt7_14",
+   "sentence": "The kids are playing [gap] the playground.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in",
+      "at",
+      "on"
+     ],
+     "explanation": "'in/at/on the playground' đều có thể dùng tùy sắc thái: 'in' (trong khuôn viên), 'at' (tại địa điểm), 'on' (trên sân chơi)."
+    }
+   ],
+   "hint": "Khu vui chơi có thể được xem là khu vực, địa điểm hoặc mặt bằng.",
+   "translation": "Dịch: Bọn trẻ đang chơi ở sân chơi."
+  },
+  {
+   "id": "bt7_15",
+   "sentence": "He is standing [gap] the corner of the room.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Trong tiếng Anh chuẩn, vị trí góc bên trong căn phòng thường dùng 'in the corner of the room' hơn 'at'."
+    }
+   ],
+   "hint": "Góc trong phòng là phần không gian khép kín bên trong căn phòng.",
+   "translation": "Dịch: Anh ấy đang đứng ở góc phòng."
+  },
+  {
+   "id": "bt7_16",
+   "sentence": "I live [gap] 123 Main Street.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước địa chỉ đầy đủ có số nhà cụ thể (123 Main Street)."
+    }
+   ],
+   "hint": "Dấu hiệu có số nhà đi kèm tên đường cụ thể.",
+   "translation": "Dịch: Tôi sống ở số 123 đường Main."
+  },
+  {
+   "id": "bt7_17",
+   "sentence": "The bakery is [gap] the bookstore.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "next to",
+      "opposite",
+      "behind",
+      "near"
+     ],
+     "explanation": "Các đáp án 'next to', 'opposite', 'behind', 'near' đều hợp lý về ngữ pháp và nghĩa."
+    }
+   ],
+   "hint": "Xác định mối quan hệ vị trí giữa hai cửa hàng.",
+   "translation": "Dịch: Tiệm bánh nằm cạnh hiệu sách."
+  },
+  {
+   "id": "bt7_18",
+   "sentence": "The plane is flying [gap] the clouds.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "over"
+     ],
+     "explanation": "Dùng 'over' để chỉ vị trí cao hơn, phủ qua phía trên lớp mây (the clouds)."
+    }
+   ],
+   "hint": "Chuyển động hoặc vị trí ở độ cao lớn hơn tầng mây.",
+   "translation": "Dịch: Máy bay đang bay phía trên những đám mây."
+  },
+  {
+   "id": "bt7_19",
+   "sentence": "He parked his car [gap] the garage.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' vì gara là không gian khép kín chứa xe (the garage)."
+    }
+   ],
+   "hint": "Xe được đưa vào bên trong không gian có mái che và tường bao.",
+   "translation": "Dịch: Anh ấy đỗ xe trong gara."
+  },
+  {
+   "id": "bt7_20",
+   "sentence": "We put the books [gap] the shelf.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' vì sách nằm trên bề mặt của kệ sách (the shelf)."
+    }
+   ],
+   "hint": "Sách được đặt tiếp xúc trên mặt giá đỡ.",
+   "translation": "Dịch: Chúng tôi đặt sách lên kệ."
+  },
+  {
+   "id": "bt7_21",
+   "sentence": "The cat jumped [gap] the fence.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "over"
+     ],
+     "explanation": "Dùng 'over' để diễn tả hành động nhảy vượt qua phía trên hàng rào (the fence)."
+    }
+   ],
+   "hint": "Chuyển động vòng qua phía trên từ bên này sang bên kia.",
+   "translation": "Dịch: Con mèo nhảy qua hàng rào."
+  },
+  {
+   "id": "bt7_22",
+   "sentence": "They are sitting [gap] the table, having dinner.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "around"
+     ],
+     "explanation": "Dùng 'around' để chỉ nhiều người ngồi quây quần xung quanh bàn (the table)."
+    }
+   ],
+   "hint": "Nhiều người quây quần ở các phía xung quanh bàn ăn.",
+   "translation": "Dịch: Họ đang ngồi quanh bàn ăn tối."
+  }
+ ]
+}

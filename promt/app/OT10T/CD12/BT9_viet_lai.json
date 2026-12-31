@@ -1,0 +1,807 @@
+{
+ "title": "BT 9. Câu hỏi gián tiếp: chuyển câu hỏi Yes/No sang gián tiếp",
+ "type": "key_word_transformation",
+ "instruction": "Chuyển câu hỏi sang câu gián tiếp, bắt đầu bằng phần cho sẵn (dùng if/whether, lùi thì, đổi đại từ và trạng từ).",
+ "questions": [
+  {
+   "id": "bt9_1",
+   "number": 1,
+   "firstSentence": "\"Do you like pizza?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I liked pizza.",
+   "acceptedAnswers": [
+    "He asked if I liked pizza.",
+    "if I liked pizza.",
+    "He asked me if I liked pizza.",
+    "me if I liked pizza.",
+    "He asked whether I liked pizza.",
+    "whether I liked pizza.",
+    "He asked me whether I liked pizza.",
+    "me whether I liked pizza."
+   ],
+   "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài IV.2\nChuyển câu hỏi đảo Do thành mệnh đề khẳng định sau if/whether và lùi like thành liked. Có thể thêm tân ngữ me sau asked.",
+   "hint": "Dùng câu hỏi gián tiếp Yes/No với if/whether, lùi thì hiện tại đơn về quá khứ đơn và giữ trật tự câu khẳng định.",
+   "translation": "Dịch: Anh ấy hỏi liệu tôi có thích pizza không."
+  },
+  {
+   "id": "bt9_2",
+   "number": 2,
+   "firstSentence": "\"Will you go to the party tomorrow?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I would go to the party the next day.",
+   "acceptedAnswers": [
+    "She asked if I would go to the party the next day.",
+    "if I would go to the party the next day.",
+    "She asked me if I would go to the party the next day.",
+    "me if I would go to the party the next day.",
+    "She asked if I would go to the party the following day.",
+    "if I would go to the party the following day.",
+    "She asked me if I would go to the party the following day.",
+    "me if I would go to the party the following day.",
+    "She asked whether I would go to the party the next day.",
+    "whether I would go to the party the next day.",
+    "She asked me whether I would go to the party the next day.",
+    "me whether I would go to the party the next day.",
+    "She asked whether I would go to the party the following day.",
+    "whether I would go to the party the following day.",
+    "She asked me whether I would go to the party the following day.",
+    "me whether I would go to the party the following day."
+   ],
+   "explanation": "Câu hỏi tương lai đơn trực tiếp khi tường thuật sẽ lùi will thành would và đổi trạng từ chỉ thời gian. Có thể thêm tân ngữ me sau asked.",
+   "hint": "Dùng if/whether, chuyển will thành would, đổi trật tự chủ ngữ-động từ và đổi tomorrow thành the next/following day.",
+   "translation": "Dịch: Cô ấy hỏi liệu ngày hôm sau tôi có đi dự tiệc không."
+  },
+  {
+   "id": "bt9_3",
+   "number": 3,
+   "firstSentence": "\"Are they playing football now?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom asked ______",
+   "answer": "Tom asked if they were playing football then.",
+   "acceptedAnswers": [
+    "Tom asked if they were playing football then.",
+    "if they were playing football then.",
+    "Tom asked whether they were playing football then.",
+    "whether they were playing football then."
+   ],
+   "explanation": "Đảo Are they thành they were sau if/whether và đổi now thành then để phù hợp ngữ cảnh tường thuật quá khứ.",
+   "hint": "Dùng if/whether, lùi thì hiện tại tiếp diễn về quá khứ tiếp diễn và đổi now thành then.",
+   "translation": "Dịch: Tom hỏi liệu lúc đó họ có đang chơi bóng đá không."
+  },
+  {
+   "id": "bt9_4",
+   "number": 4,
+   "firstSentence": "\"Can you help me with my homework?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I could help her with her homework.",
+   "acceptedAnswers": [
+    "She asked if I could help her with her homework.",
+    "if I could help her with her homework.",
+    "She asked me if I could help her with her homework.",
+    "me if I could help her with her homework.",
+    "She asked whether I could help her with her homework.",
+    "whether I could help her with her homework.",
+    "She asked me whether I could help her with her homework.",
+    "me whether I could help her with her homework."
+   ],
+   "explanation": "Chuyển can you thành if/whether I could và đổi me/my thành her để khớp ngôi của chủ ngữ She.",
+   "hint": "Dùng if/whether, lùi can thành could, đổi đại từ nhân xưng/sở hữu theo người nói và giữ trật tự khẳng định.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có thể giúp cô ấy làm bài tập về nhà không."
+  },
+  {
+   "id": "bt9_5",
+   "number": 5,
+   "firstSentence": "\"Do you live near the school?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I lived near the school.",
+   "acceptedAnswers": [
+    "He asked if I lived near the school.",
+    "if I lived near the school.",
+    "He asked me if I lived near the school.",
+    "me if I lived near the school.",
+    "He asked whether I lived near the school.",
+    "whether I lived near the school.",
+    "He asked me whether I lived near the school.",
+    "me whether I lived near the school."
+   ],
+   "explanation": "Trong câu hỏi gián tiếp không dùng đảo ngữ do/does/did mà lùi động từ chính về quá khứ đơn.",
+   "hint": "Dùng if/whether, bỏ trợ động từ do và lùi live thành lived theo trật tự câu khẳng định.",
+   "translation": "Dịch: Anh ấy hỏi liệu tôi có sống gần trường không."
+  },
+  {
+   "id": "bt9_6",
+   "number": 6,
+   "firstSentence": "\"Will it rain today?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if it would rain that day.",
+   "acceptedAnswers": [
+    "She asked if it would rain that day.",
+    "if it would rain that day.",
+    "She asked whether it would rain that day.",
+    "whether it would rain that day."
+   ],
+   "explanation": "Đưa chủ ngữ it lên trước would rain sau if/whether và chuyển today sang that day.",
+   "hint": "Dùng if/whether, lùi will thành would và đổi today thành that day.",
+   "translation": "Dịch: Cô ấy hỏi liệu hôm đó trời có mưa không."
+  },
+  {
+   "id": "bt9_7",
+   "number": 7,
+   "firstSentence": "\"Is he coming to the meeting this afternoon?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked ______",
+   "answer": "They asked if he was coming to the meeting that afternoon.",
+   "acceptedAnswers": [
+    "They asked if he was coming to the meeting that afternoon.",
+    "if he was coming to the meeting that afternoon.",
+    "They asked whether he was coming to the meeting that afternoon.",
+    "whether he was coming to the meeting that afternoon."
+   ],
+   "explanation": "Chuyển câu hỏi hiện tại tiếp diễn thành quá khứ tiếp diễn không đảo ngữ và đổi cụm chỉ thời gian tương ứng.",
+   "hint": "Dùng if/whether, lùi is coming thành was coming và đổi this afternoon thành that afternoon.",
+   "translation": "Dịch: Họ hỏi liệu chiều hôm đó anh ấy có đến dự họp không."
+  },
+  {
+   "id": "bt9_8",
+   "number": 8,
+   "firstSentence": "\"Do you know the answer to the question?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "My teacher asked me ______",
+   "answer": "My teacher asked me if I knew the answer to the question.",
+   "acceptedAnswers": [
+    "My teacher asked me if I knew the answer to the question.",
+    "if I knew the answer to the question.",
+    "My teacher asked me whether I knew the answer to the question.",
+    "whether I knew the answer to the question."
+   ],
+   "explanation": "Giữ nguyên cụm tân ngữ me, nối bằng if/whether và lùi động từ know về quá khứ knew.",
+   "hint": "Sau asked me dùng if/whether, bỏ do và lùi know thành knew theo trật tự khẳng định.",
+   "translation": "Dịch: Thầy/Cô giáo của tôi hỏi liệu tôi có biết câu trả lời cho câu hỏi đó không."
+  },
+  {
+   "id": "bt9_9",
+   "number": 9,
+   "firstSentence": "\"Can you meet me at 5 PM?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I could meet him at 5 PM.",
+   "acceptedAnswers": [
+    "He asked me if I could meet him at 5 PM.",
+    "if I could meet him at 5 PM.",
+    "He asked me whether I could meet him at 5 PM.",
+    "whether I could meet him at 5 PM."
+   ],
+   "explanation": "Chuyển can you meet me thành if/whether I could meet him để đúng ngôi và thì tường thuật.",
+   "hint": "Sau asked me dùng if/whether, lùi can thành could và đổi me thành him.",
+   "translation": "Dịch: Anh ấy hỏi liệu tôi có thể gặp anh ấy lúc 5 giờ chiều không."
+  },
+  {
+   "id": "bt9_10",
+   "number": 10,
+   "firstSentence": "\"Will you be free next weekend?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked me ______",
+   "answer": "She asked me if I would be free the following weekend.",
+   "acceptedAnswers": [
+    "She asked me if I would be free the following weekend.",
+    "if I would be free the following weekend.",
+    "She asked me if I would be free the next weekend.",
+    "if I would be free the next weekend.",
+    "She asked me whether I would be free the following weekend.",
+    "whether I would be free the following weekend.",
+    "She asked me whether I would be free the next weekend.",
+    "whether I would be free the next weekend."
+   ],
+   "explanation": "Giữ trật tự khẳng định sau if/whether, đổi will thành would và chuyển trạng từ thời gian sang ngữ cảnh gián tiếp.",
+   "hint": "Sau asked me dùng if/whether, lùi will be thành would be và đổi next weekend thành the following/next weekend.",
+   "translation": "Dịch: Cô ấy hỏi liệu cuối tuần sau tôi có rảnh không."
+  },
+  {
+   "id": "bt9_11",
+   "number": 11,
+   "firstSentence": "\"Are you going to the library now?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I was going to the library then.",
+   "acceptedAnswers": [
+    "He asked me if I was going to the library then.",
+    "if I was going to the library then.",
+    "He asked me whether I was going to the library then.",
+    "whether I was going to the library then."
+   ],
+   "explanation": "Chuyển are you going thành I was going sau if/whether và đổi now thành then.",
+   "hint": "Sau asked me dùng if/whether, lùi are going thành was going và đổi now thành then.",
+   "translation": "Dịch: Anh ấy hỏi liệu lúc đó tôi có đang đi thư viện không."
+  },
+  {
+   "id": "bt9_12",
+   "number": 12,
+   "firstSentence": "\"Can you speak English?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked ______",
+   "answer": "They asked if I could speak English.",
+   "acceptedAnswers": [
+    "They asked if I could speak English.",
+    "if I could speak English.",
+    "They asked me if I could speak English.",
+    "me if I could speak English.",
+    "They asked whether I could speak English.",
+    "whether I could speak English.",
+    "They asked me whether I could speak English.",
+    "me whether I could speak English."
+   ],
+   "explanation": "Đưa I lên trước could speak sau if/whether. Có thể thêm tân ngữ me sau asked.",
+   "hint": "Dùng if/whether, lùi can thành could và giữ trật tự chủ ngữ-động từ.",
+   "translation": "Dịch: Họ hỏi liệu tôi có biết nói tiếng Anh không."
+  },
+  {
+   "id": "bt9_13",
+   "number": 13,
+   "firstSentence": "\"Do you want some coffee?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked me ______",
+   "answer": "She asked me if I wanted some coffee.",
+   "acceptedAnswers": [
+    "She asked me if I wanted some coffee.",
+    "if I wanted some coffee.",
+    "She asked me whether I wanted some coffee.",
+    "whether I wanted some coffee."
+   ],
+   "explanation": "Chuyển câu hỏi Yes/No ở hiện tại đơn thành mệnh đề khẳng định lùi thì quá khứ đơn.",
+   "hint": "Sau asked me dùng if/whether, bỏ do và lùi want thành wanted.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có muốn uống chút cà phê không."
+  },
+  {
+   "id": "bt9_14",
+   "number": 14,
+   "firstSentence": "\"Will you visit your grandmother next month?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I would visit my grandmother the following month.",
+   "acceptedAnswers": [
+    "He asked me if I would visit my grandmother the following month.",
+    "if I would visit my grandmother the following month.",
+    "He asked me if I would visit my grandmother the next month.",
+    "if I would visit my grandmother the next month.",
+    "He asked me whether I would visit my grandmother the following month.",
+    "whether I would visit my grandmother the following month.",
+    "He asked me whether I would visit my grandmother the next month.",
+    "whether I would visit my grandmother the next month."
+   ],
+   "explanation": "Lùi thì tương lai đơn sang would + V, đổi sở hữu cách và trạng từ chỉ thời gian. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi will thành would, đổi your thành my và đổi next month thành the following/next month.",
+   "translation": "Dịch: Anh ấy hỏi liệu tháng sau tôi có về thăm bà ngoại không."
+  },
+  {
+   "id": "bt9_15",
+   "number": 15,
+   "firstSentence": "\"Is she studying in the library?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked ______",
+   "answer": "They asked if she was studying in the library.",
+   "acceptedAnswers": [
+    "They asked if she was studying in the library.",
+    "if she was studying in the library.",
+    "They asked whether she was studying in the library.",
+    "whether she was studying in the library."
+   ],
+   "explanation": "Đảo she was thành if/whether she was studying và giữ nguyên cụm nơi chốn.",
+   "hint": "Dùng if/whether, lùi is studying thành was studying và giữ trật tự khẳng định.",
+   "translation": "Dịch: Họ hỏi liệu cô ấy có đang học trong thư viện không."
+  },
+  {
+   "id": "bt9_16",
+   "number": 16,
+   "firstSentence": "\"Can you swim?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I could swim.",
+   "acceptedAnswers": [
+    "She asked if I could swim.",
+    "if I could swim.",
+    "She asked me if I could swim.",
+    "me if I could swim.",
+    "She asked whether I could swim.",
+    "whether I could swim.",
+    "She asked me whether I could swim.",
+    "me whether I could swim."
+   ],
+   "explanation": "Chuyển can you swim thành if/whether I could swim. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi can thành could và giữ trật tự câu khẳng định.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có biết bơi không."
+  },
+  {
+   "id": "bt9_17",
+   "number": 17,
+   "firstSentence": "\"Do you have any pets?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I had any pets.",
+   "acceptedAnswers": [
+    "He asked if I had any pets.",
+    "if I had any pets.",
+    "He asked me if I had any pets.",
+    "me if I had any pets.",
+    "He asked whether I had any pets.",
+    "whether I had any pets.",
+    "He asked me whether I had any pets.",
+    "me whether I had any pets."
+   ],
+   "explanation": "Chuyển câu hỏi có do thành mệnh đề tường thuật với động từ quá khứ had. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+   "translation": "Dịch: Anh ấy hỏi liệu tôi có nuôi thú cưng nào không."
+  },
+  {
+   "id": "bt9_18",
+   "number": 18,
+   "firstSentence": "\"Will you travel to Hanoi next week?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I would travel to Hanoi the following week.",
+   "acceptedAnswers": [
+    "She asked if I would travel to Hanoi the following week.",
+    "if I would travel to Hanoi the following week.",
+    "She asked me if I would travel to Hanoi the following week.",
+    "me if I would travel to Hanoi the following week.",
+    "She asked if I would travel to Hanoi the next week.",
+    "if I would travel to Hanoi the next week.",
+    "She asked me if I would travel to Hanoi the next week.",
+    "me if I would travel to Hanoi the next week.",
+    "She asked whether I would travel to Hanoi the following week.",
+    "whether I would travel to Hanoi the following week.",
+    "She asked me whether I would travel to Hanoi the following week.",
+    "me whether I would travel to Hanoi the following week.",
+    "She asked whether I would travel to Hanoi the next week.",
+    "whether I would travel to Hanoi the next week.",
+    "She asked me whether I would travel to Hanoi the next week.",
+    "me whether I would travel to Hanoi the next week."
+   ],
+   "explanation": "Lùi will travel thành would travel sau if/whether và chuyển next week sang ngữ cảnh gián tiếp. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi will thành would và đổi next week thành the following/next week.",
+   "translation": "Dịch: Cô ấy hỏi liệu tuần sau tôi có đi du lịch Hà Nội không."
+  },
+  {
+   "id": "bt9_19",
+   "number": 19,
+   "firstSentence": "\"Are they watching a movie now?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if they were watching a movie then.",
+   "acceptedAnswers": [
+    "He asked me if they were watching a movie then.",
+    "if they were watching a movie then.",
+    "He asked me whether they were watching a movie then.",
+    "whether they were watching a movie then."
+   ],
+   "explanation": "Chuyển are they watching thành they were watching sau if/whether và đổi now thành then.",
+   "hint": "Sau asked me dùng if/whether, lùi are watching thành were watching và đổi now thành then.",
+   "translation": "Dịch: Anh ấy hỏi liệu lúc đó họ có đang xem phim không."
+  },
+  {
+   "id": "bt9_20",
+   "number": 20,
+   "firstSentence": "\"Do you need any help with your bags?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I needed any help with my bags.",
+   "acceptedAnswers": [
+    "She asked if I needed any help with my bags.",
+    "if I needed any help with my bags.",
+    "She asked me if I needed any help with my bags.",
+    "me if I needed any help with my bags.",
+    "She asked whether I needed any help with my bags.",
+    "whether I needed any help with my bags.",
+    "She asked me whether I needed any help with my bags.",
+    "me whether I needed any help with my bags."
+   ],
+   "explanation": "Chuyển câu hỏi hiện tại đơn thành mệnh đề khẳng định lùi thì quá khứ đơn và đổi tính từ sở hữu. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, bỏ do, lùi need thành needed và đổi your thành my.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có cần giúp gì với đống hành lý không."
+  },
+  {
+   "id": "bt9_21",
+   "number": 21,
+   "firstSentence": "\"Will you go to the park tomorrow morning?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I would go to the park the next morning.",
+   "acceptedAnswers": [
+    "He asked if I would go to the park the next morning.",
+    "if I would go to the park the next morning.",
+    "He asked me if I would go to the park the next morning.",
+    "me if I would go to the park the next morning.",
+    "He asked if I would go to the park the following morning.",
+    "if I would go to the park the following morning.",
+    "He asked me if I would go to the park the following morning.",
+    "me if I would go to the park the following morning.",
+    "He asked whether I would go to the park the next morning.",
+    "whether I would go to the park the next morning.",
+    "He asked me whether I would go to the park the next morning.",
+    "me whether I would go to the park the next morning.",
+    "He asked whether I would go to the park the following morning.",
+    "whether I would go to the park the following morning.",
+    "He asked me whether I would go to the park the following morning.",
+    "me whether I would go to the park the following morning."
+   ],
+   "explanation": "Lùi will go thành would go và đổi cụm thời gian sang the next/following morning. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi will thành would và đổi tomorrow morning thành the next/following morning.",
+   "translation": "Dịch: Anh ấy hỏi liệu sáng hôm sau tôi có ra công viên không."
+  },
+  {
+   "id": "bt9_22",
+   "number": 22,
+   "firstSentence": "\"Can you come to my party this weekend?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I could come to her party that weekend.",
+   "acceptedAnswers": [
+    "She asked if I could come to her party that weekend.",
+    "if I could come to her party that weekend.",
+    "She asked me if I could come to her party that weekend.",
+    "me if I could come to her party that weekend.",
+    "She asked whether I could come to her party that weekend.",
+    "whether I could come to her party that weekend.",
+    "She asked me whether I could come to her party that weekend.",
+    "me whether I could come to her party that weekend."
+   ],
+   "explanation": "Lùi động từ khuyết thiếu can sang could, đổi đại từ sở hữu và cụm chỉ thời gian theo ngữ cảnh tường thuật.",
+   "hint": "Dùng if/whether, lùi can thành could, đổi my thành her và this weekend thành that weekend.",
+   "translation": "Dịch: Cô ấy hỏi liệu cuối tuần đó tôi có thể đến dự tiệc của cô ấy không."
+  },
+  {
+   "id": "bt9_23",
+   "number": 23,
+   "firstSentence": "\"Do you have a pencil?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked ______",
+   "answer": "The teacher asked if I had a pencil.",
+   "acceptedAnswers": [
+    "The teacher asked if I had a pencil.",
+    "if I had a pencil.",
+    "The teacher asked whether I had a pencil.",
+    "whether I had a pencil."
+   ],
+   "explanation": "Chuyển câu hỏi Yes/No ở hiện tại đơn thành mệnh đề lùi thì quá khứ đơn. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+   "translation": "Dịch: Giáo viên hỏi liệu tôi có bút chì không."
+  },
+  {
+   "id": "bt9_24",
+   "number": 24,
+   "firstSentence": "\"Will you finish your homework tonight?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I would finish my homework that night.",
+   "acceptedAnswers": [
+    "He asked if I would finish my homework that night.",
+    "if I would finish my homework that night.",
+    "He asked me if I would finish my homework that night.",
+    "me if I would finish my homework that night.",
+    "He asked whether I would finish my homework that night.",
+    "whether I would finish my homework that night.",
+    "He asked me whether I would finish my homework that night.",
+    "me whether I would finish my homework that night."
+   ],
+   "explanation": "Lùi will finish thành would finish sau if/whether, đổi sở hữu cách và chuyển tonight thành that night.",
+   "hint": "Dùng if/whether, lùi will thành would, đổi your thành my và tonight thành that night.",
+   "translation": "Dịch: Anh ấy hỏi liệu tối hôm đó tôi có làm xong bài tập về nhà không."
+  },
+  {
+   "id": "bt9_25",
+   "number": 25,
+   "firstSentence": "\"Are you playing a game?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I was playing a game.",
+   "acceptedAnswers": [
+    "She asked if I was playing a game.",
+    "if I was playing a game.",
+    "She asked me if I was playing a game.",
+    "me if I was playing a game.",
+    "She asked whether I was playing a game.",
+    "whether I was playing a game.",
+    "She asked me whether I was playing a game.",
+    "me whether I was playing a game."
+   ],
+   "explanation": "Đưa I lên trước was playing sau if/whether. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi are playing thành was playing và giữ trật tự khẳng định.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có đang chơi trò chơi không."
+  },
+  {
+   "id": "bt9_26",
+   "number": 26,
+   "firstSentence": "\"Can you join us for lunch?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked ______",
+   "answer": "They asked if I could join them for lunch.",
+   "acceptedAnswers": [
+    "They asked if I could join them for lunch.",
+    "if I could join them for lunch.",
+    "They asked me if I could join them for lunch.",
+    "me if I could join them for lunch.",
+    "They asked whether I could join them for lunch.",
+    "whether I could join them for lunch.",
+    "They asked me whether I could join them for lunch.",
+    "me whether I could join them for lunch."
+   ],
+   "explanation": "Chuyển can you join us thành if/whether I could join them theo ngôi của chủ ngữ They. Có thể thêm me sau asked.",
+   "hint": "Dùng if/whether, lùi can thành could và đổi us thành them.",
+   "translation": "Dịch: Họ hỏi liệu tôi có thể cùng họ ăn trưa không."
+  },
+  {
+   "id": "bt9_27",
+   "number": 27,
+   "firstSentence": "\"Do you need a ride to school tomorrow?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I needed a ride to school the next day.",
+   "acceptedAnswers": [
+    "He asked if I needed a ride to school the next day.",
+    "if I needed a ride to school the next day.",
+    "He asked me if I needed a ride to school the next day.",
+    "me if I needed a ride to school the next day.",
+    "He asked if I needed a ride to school the following day.",
+    "if I needed a ride to school the following day.",
+    "He asked me if I needed a ride to school the following day.",
+    "me if I needed a ride to school the following day.",
+    "He asked whether I needed a ride to school the next day.",
+    "whether I needed a ride to school the next day.",
+    "He asked me whether I needed a ride to school the next day.",
+    "me whether I needed a ride to school the next day.",
+    "He asked whether I needed a ride to school the following day.",
+    "whether I needed a ride to school the following day.",
+    "He asked me whether I needed a ride to school the following day.",
+    "me whether I needed a ride to school the following day."
+   ],
+   "explanation": "Chuyển câu hỏi hiện tại đơn thành mệnh đề lùi thì quá khứ đơn và đổi tomorrow sang ngữ cảnh gián tiếp.",
+   "hint": "Dùng if/whether, bỏ do, lùi need thành needed và đổi tomorrow thành the next/following day.",
+   "translation": "Dịch: Anh ấy hỏi liệu ngày hôm sau tôi có cần đi nhờ xe đến trường không."
+  },
+  {
+   "id": "bt9_28",
+   "number": 28,
+   "firstSentence": "\"Will you help me clean the house this afternoon?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I would help her clean the house that afternoon.",
+   "acceptedAnswers": [
+    "She asked if I would help her clean the house that afternoon.",
+    "if I would help her clean the house that afternoon.",
+    "She asked me if I would help her clean the house that afternoon.",
+    "me if I would help her clean the house that afternoon.",
+    "She asked whether I would help her clean the house that afternoon.",
+    "whether I would help her clean the house that afternoon.",
+    "She asked me whether I would help her clean the house that afternoon.",
+    "me whether I would help her clean the house that afternoon."
+   ],
+   "explanation": "Lùi will help thành would help, đổi đại từ nhân xưng và cụm thời gian theo ngữ cảnh tường thuật.",
+   "hint": "Dùng if/whether, lùi will thành would, đổi me thành her và this afternoon thành that afternoon.",
+   "translation": "Dịch: Cô ấy hỏi liệu chiều hôm đó tôi có giúp cô ấy dọn nhà không."
+  },
+  {
+   "id": "bt9_29",
+   "number": 29,
+   "firstSentence": "\"Are you going to the concert tonight?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked if I was going to the concert that night.",
+   "acceptedAnswers": [
+    "He asked if I was going to the concert that night.",
+    "if I was going to the concert that night.",
+    "He asked me if I was going to the concert that night.",
+    "me if I was going to the concert that night.",
+    "He asked whether I was going to the concert that night.",
+    "whether I was going to the concert that night.",
+    "He asked me whether I was going to the concert that night.",
+    "me whether I was going to the concert that night."
+   ],
+   "explanation": "Chuyển are you going thành I was going sau if/whether và đổi tonight thành that night.",
+   "hint": "Dùng if/whether, lùi are going thành was going và đổi tonight thành that night.",
+   "translation": "Dịch: Anh ấy hỏi liệu tối hôm đó tôi có đi xem hòa nhạc không."
+  },
+  {
+   "id": "bt9_30",
+   "number": 30,
+   "firstSentence": "\"Can you finish this report by tomorrow?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked if I could finish the report by the next day.",
+   "acceptedAnswers": [
+    "She asked if I could finish the report by the next day.",
+    "if I could finish the report by the next day.",
+    "She asked me if I could finish the report by the next day.",
+    "me if I could finish the report by the next day.",
+    "She asked if I could finish the report by the following day.",
+    "if I could finish the report by the following day.",
+    "She asked me if I could finish the report by the following day.",
+    "me if I could finish the report by the following day.",
+    "She asked whether I could finish the report by the next day.",
+    "whether I could finish the report by the next day.",
+    "She asked me whether I could finish the report by the next day.",
+    "me whether I could finish the report by the next day.",
+    "She asked whether I could finish the report by the following day.",
+    "whether I could finish the report by the following day.",
+    "She asked me whether I could finish the report by the following day.",
+    "me whether I could finish the report by the following day."
+   ],
+   "explanation": "Lùi can finish thành could finish sau if/whether và chuyển tomorrow thành the next/following day.",
+   "hint": "Dùng if/whether, lùi can thành could và đổi tomorrow thành the next/following day.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có thể hoàn thành báo cáo trước ngày hôm sau không."
+  },
+  {
+   "id": "bt9_31",
+   "number": 31,
+   "firstSentence": "“Have you cleaned your shoes?”",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked him ______",
+   "answer": "She asked him if he had cleaned his shoes.",
+   "acceptedAnswers": [
+    "She asked him if he had cleaned his shoes.",
+    "if he had cleaned his shoes.",
+    "She asked him whether he had cleaned his shoes.",
+    "whether he had cleaned his shoes."
+   ],
+   "explanation": "Chuyển Have you cleaned your shoes thành he had cleaned his shoes sau if/whether.",
+   "hint": "Dùng if/whether, lùi thì hiện tại hoàn thành về quá khứ hoàn thành và đổi your thành his.",
+   "translation": "Dịch: Cô ấy hỏi anh ấy xem anh ấy đã đánh giày chưa."
+  },
+  {
+   "id": "bt9_32",
+   "number": 32,
+   "firstSentence": "“Can you swim fast?”",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked me ______",
+   "answer": "She asked me if I could swim fast.",
+   "acceptedAnswers": [
+    "She asked me if I could swim fast.",
+    "if I could swim fast.",
+    "She asked me whether I could swim fast.",
+    "whether I could swim fast."
+   ],
+   "explanation": "Đưa I lên trước could swim fast sau if/whether.",
+   "hint": "Dùng if/whether, lùi can thành could và giữ trật tự chủ ngữ-động từ.",
+   "translation": "Dịch: Cô ấy hỏi liệu tôi có thể bơi nhanh không."
+  },
+  {
+   "id": "bt9_33",
+   "number": 33,
+   "firstSentence": "“Are you listening to us?”",
+   "keyword": "",
+   "secondSentenceTemplate": "We asked him ______",
+   "answer": "We asked him if he was listening to us.",
+   "acceptedAnswers": [
+    "We asked him if he was listening to us.",
+    "if he was listening to us.",
+    "We asked him whether he was listening to us.",
+    "whether he was listening to us."
+   ],
+   "explanation": "Đổi ngôi you thành he và lùi thì hiện tại tiếp diễn sang quá khứ tiếp diễn.",
+   "hint": "Dùng if/whether, lùi are listening thành was listening và giữ nguyên đại từ tân ngữ us.",
+   "translation": "Dịch: Chúng tôi hỏi anh ấy xem anh ấy có đang nghe chúng tôi nói không."
+  },
+  {
+   "id": "bt9_34",
+   "number": 34,
+   "firstSentence": "“Do you have a bicycle?”",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I had a bicycle.",
+   "acceptedAnswers": [
+    "He asked me if I had a bicycle.",
+    "if I had a bicycle.",
+    "He asked me whether I had a bicycle.",
+    "whether I had a bicycle."
+   ],
+   "explanation": "Chuyển câu hỏi có do thành mệnh đề khẳng định lùi thì quá khứ đơn.",
+   "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+   "translation": "Dịch: Anh ấy hỏi liệu tôi có xe đạp không."
+  },
+  {
+   "id": "bt9_35",
+   "number": 35,
+   "firstSentence": "“Are you in a hurry?”",
+   "keyword": "",
+   "secondSentenceTemplate": "I asked my father ______",
+   "answer": "I asked my father if he was in a hurry.",
+   "acceptedAnswers": [
+    "I asked my father if he was in a hurry.",
+    "if he was in a hurry.",
+    "I asked my father whether he was in a hurry.",
+    "whether he was in a hurry."
+   ],
+   "explanation": "Đưa chủ ngữ he lên trước was in a hurry sau if/whether.",
+   "hint": "Dùng if/whether, đổi you thành he và lùi am/is/are thành was.",
+   "translation": "Dịch: Tôi hỏi bố xem bố có đang vội không."
+  },
+  {
+   "id": "bt9_36",
+   "number": 36,
+   "firstSentence": "“Is the gate of the national park near the bus stop?”",
+   "keyword": "",
+   "secondSentenceTemplate": "The man asked me ______",
+   "answer": "The man asked me if the gate of the national park was near the bus stop.",
+   "acceptedAnswers": [
+    "The man asked me if the gate of the national park was near the bus stop.",
+    "if the gate of the national park was near the bus stop.",
+    "The man asked me whether the gate of the national park was near the bus stop.",
+    "whether the gate of the national park was near the bus stop."
+   ],
+   "explanation": "Đưa tobe was ra sau toàn bộ cụm danh từ the gate of the national park.",
+   "hint": "Dùng if/whether, lùi is thành was và giữ nguyên cụm chủ ngữ dài.",
+   "translation": "Dịch: Người đàn ông hỏi tôi liệu cổng vườn quốc gia có gần trạm xe buýt không."
+  },
+  {
+   "id": "bt9_37",
+   "number": 37,
+   "firstSentence": "“Is the teacher going to talk about the field trip?”",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack asked me ______",
+   "answer": "Jack asked me if the teacher was going to talk about the field trip.",
+   "acceptedAnswers": [
+    "Jack asked me if the teacher was going to talk about the field trip.",
+    "if the teacher was going to talk about the field trip.",
+    "Jack asked me whether the teacher was going to talk about the field trip.",
+    "whether the teacher was going to talk about the field trip."
+   ],
+   "explanation": "Chuyển cấu trúc dự định be going to thành was going to sau chủ ngữ the teacher.",
+   "hint": "Dùng if/whether và lùi is going to thành was going to.",
+   "translation": "Dịch: Jack hỏi tôi liệu giáo viên có định nói về chuyến đi thực tế không."
+  },
+  {
+   "id": "bt9_38",
+   "number": 38,
+   "firstSentence": "\"Are you still in the office?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "I asked my mum ______",
+   "answer": "I asked my mum if she was still in the office.",
+   "acceptedAnswers": [
+    "I asked my mum if she was still in the office.",
+    "if she was still in the office.",
+    "I asked my mum whether she was still in the office.",
+    "whether she was still in the office."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi \"if I was still in the office\"; \"you\" (mẹ) phải đổi thành \"she\": I asked my mum if she was still in the office.\nĐưa she lên trước was still in the office sau if/whether.",
+   "hint": "Dùng if/whether, đổi you thành she và lùi are thành was.",
+   "translation": "Dịch: Tôi hỏi mẹ xem mẹ vẫn còn ở văn phòng à."
+  },
+  {
+   "id": "bt9_39",
+   "number": 39,
+   "firstSentence": "\"Do you have to book the room in advance?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Mark asked me ______",
+   "answer": "Mark asked me if I had to book the room in advance.",
+   "acceptedAnswers": [
+    "Mark asked me if I had to book the room in advance.",
+    "if I had to book the room in advance.",
+    "Mark asked me whether I had to book the room in advance.",
+    "whether I had to book the room in advance."
+   ],
+   "explanation": "Chuyển Do you have to book thành I had to book sau if/whether.",
+   "hint": "Dùng if/whether, bỏ do và lùi have to thành had to.",
+   "translation": "Dịch: Mark hỏi tôi liệu có phải đặt phòng trước không."
+  },
+  {
+   "id": "bt9_40",
+   "number": 40,
+   "firstSentence": "\"Are you fond of climbing the mountains?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan asked Tom ______",
+   "answer": "Lan asked Tom if he was fond of climbing the mountains.",
+   "acceptedAnswers": [
+    "Lan asked Tom if he was fond of climbing the mountains.",
+    "if he was fond of climbing the mountains.",
+    "Lan asked Tom whether he was fond of climbing the mountains.",
+    "whether he was fond of climbing the mountains."
+   ],
+   "explanation": "Giữ nguyên cụm tính từ be fond of + V-ing và lùi động từ tobe sang quá khứ đơn.",
+   "hint": "Dùng if/whether, đổi you thành he và lùi are thành was.",
+   "translation": "Dịch: Lan hỏi Tom xem cậu ấy có thích leo núi không."
+  }
+ ]
+}

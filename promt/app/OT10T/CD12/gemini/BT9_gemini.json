@@ -1,0 +1,468 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng câu hỏi gián tiếp Yes/No với if/whether, lùi thì hiện tại đơn về quá khứ đơn và giữ trật tự câu khẳng định.",
+  "explain": "Chuyển câu hỏi đảo Do thành mệnh đề khẳng định sau if/whether và lùi like thành liked. Có thể thêm tân ngữ me sau asked.",
+  "alt": [
+   "He asked me if I liked pizza.",
+   "He asked whether I liked pizza.",
+   "He asked me whether I liked pizza."
+  ],
+  "vi": "Anh ấy hỏi liệu tôi có thích pizza không."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng if/whether, chuyển will thành would, đổi trật tự chủ ngữ-động từ và đổi tomorrow thành the next/following day.",
+  "explain": "Câu hỏi tương lai đơn trực tiếp khi tường thuật sẽ lùi will thành would và đổi trạng từ chỉ thời gian. Có thể thêm tân ngữ me sau asked.",
+  "alt": [
+   "She asked me if I would go to the party the next day.",
+   "She asked if I would go to the party the following day.",
+   "She asked me if I would go to the party the following day.",
+   "She asked whether I would go to the party the next day.",
+   "She asked me whether I would go to the party the next day.",
+   "She asked whether I would go to the party the following day.",
+   "She asked me whether I would go to the party the following day."
+  ],
+  "vi": "Cô ấy hỏi liệu ngày hôm sau tôi có đi dự tiệc không."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng if/whether, lùi thì hiện tại tiếp diễn về quá khứ tiếp diễn và đổi now thành then.",
+  "explain": "Đảo Are they thành they were sau if/whether và đổi now thành then để phù hợp ngữ cảnh tường thuật quá khứ.",
+  "alt": [
+   "Tom asked whether they were playing football then."
+  ],
+  "vi": "Tom hỏi liệu lúc đó họ có đang chơi bóng đá không."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could, đổi đại từ nhân xưng/sở hữu theo người nói và giữ trật tự khẳng định.",
+  "explain": "Chuyển can you thành if/whether I could và đổi me/my thành her để khớp ngôi của chủ ngữ She.",
+  "alt": [
+   "She asked me if I could help her with her homework.",
+   "She asked whether I could help her with her homework.",
+   "She asked me whether I could help her with her homework."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có thể giúp cô ấy làm bài tập về nhà không."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ trợ động từ do và lùi live thành lived theo trật tự câu khẳng định.",
+  "explain": "Trong câu hỏi gián tiếp không dùng đảo ngữ do/does/did mà lùi động từ chính về quá khứ đơn.",
+  "alt": [
+   "He asked me if I lived near the school.",
+   "He asked whether I lived near the school.",
+   "He asked me whether I lived near the school."
+  ],
+  "vi": "Anh ấy hỏi liệu tôi có sống gần trường không."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would và đổi today thành that day.",
+  "explain": "Đưa chủ ngữ it lên trước would rain sau if/whether và chuyển today sang that day.",
+  "alt": [
+   "She asked whether it would rain that day."
+  ],
+  "vi": "Cô ấy hỏi liệu hôm đó trời có mưa không."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Dùng if/whether, lùi is coming thành was coming và đổi this afternoon thành that afternoon.",
+  "explain": "Chuyển câu hỏi hiện tại tiếp diễn thành quá khứ tiếp diễn không đảo ngữ và đổi cụm chỉ thời gian tương ứng.",
+  "alt": [
+   "They asked whether he was coming to the meeting that afternoon."
+  ],
+  "vi": "Họ hỏi liệu chiều hôm đó anh ấy có đến dự họp không."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, bỏ do và lùi know thành knew theo trật tự khẳng định.",
+  "explain": "Giữ nguyên cụm tân ngữ me, nối bằng if/whether và lùi động từ know về quá khứ knew.",
+  "alt": [
+   "My teacher asked me whether I knew the answer to the question."
+  ],
+  "vi": "Thầy/Cô giáo của tôi hỏi liệu tôi có biết câu trả lời cho câu hỏi đó không."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, lùi can thành could và đổi me thành him.",
+  "explain": "Chuyển can you meet me thành if/whether I could meet him để đúng ngôi và thì tường thuật.",
+  "alt": [
+   "He asked me whether I could meet him at 5 PM."
+  ],
+  "vi": "Anh ấy hỏi liệu tôi có thể gặp anh ấy lúc 5 giờ chiều không."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, lùi will be thành would be và đổi next weekend thành the following/next weekend.",
+  "explain": "Giữ trật tự khẳng định sau if/whether, đổi will thành would và chuyển trạng từ thời gian sang ngữ cảnh gián tiếp.",
+  "alt": [
+   "She asked me if I would be free the next weekend.",
+   "She asked me whether I would be free the following weekend.",
+   "She asked me whether I would be free the next weekend."
+  ],
+  "vi": "Cô ấy hỏi liệu cuối tuần sau tôi có rảnh không."
+ },
+ {
+  "n": 11,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, lùi are going thành was going và đổi now thành then.",
+  "explain": "Chuyển are you going thành I was going sau if/whether và đổi now thành then.",
+  "alt": [
+   "He asked me whether I was going to the library then."
+  ],
+  "vi": "Anh ấy hỏi liệu lúc đó tôi có đang đi thư viện không."
+ },
+ {
+  "n": 12,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could và giữ trật tự chủ ngữ-động từ.",
+  "explain": "Đưa I lên trước could speak sau if/whether. Có thể thêm tân ngữ me sau asked.",
+  "alt": [
+   "They asked me if I could speak English.",
+   "They asked whether I could speak English.",
+   "They asked me whether I could speak English."
+  ],
+  "vi": "Họ hỏi liệu tôi có biết nói tiếng Anh không."
+ },
+ {
+  "n": 13,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, bỏ do và lùi want thành wanted.",
+  "explain": "Chuyển câu hỏi Yes/No ở hiện tại đơn thành mệnh đề khẳng định lùi thì quá khứ đơn.",
+  "alt": [
+   "She asked me whether I wanted some coffee."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có muốn uống chút cà phê không."
+ },
+ {
+  "n": 14,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would, đổi your thành my và đổi next month thành the following/next month.",
+  "explain": "Lùi thì tương lai đơn sang would + V, đổi sở hữu cách và trạng từ chỉ thời gian. Có thể thêm me sau asked.",
+  "alt": [
+   "He asked me if I would visit my grandmother the following month.",
+   "He asked if I would visit my grandmother the next month.",
+   "He asked me if I would visit my grandmother the next month.",
+   "He asked whether I would visit my grandmother the following month.",
+   "He asked me whether I would visit my grandmother the following month.",
+   "He asked whether I would visit my grandmother the next month.",
+   "He asked me whether I would visit my grandmother the next month."
+  ],
+  "vi": "Anh ấy hỏi liệu tháng sau tôi có về thăm bà ngoại không."
+ },
+ {
+  "n": 15,
+  "check": "",
+  "hint": "Dùng if/whether, lùi is studying thành was studying và giữ trật tự khẳng định.",
+  "explain": "Đảo she was thành if/whether she was studying và giữ nguyên cụm nơi chốn.",
+  "alt": [
+   "They asked whether she was studying in the library."
+  ],
+  "vi": "Họ hỏi liệu cô ấy có đang học trong thư viện không."
+ },
+ {
+  "n": 16,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could và giữ trật tự câu khẳng định.",
+  "explain": "Chuyển can you swim thành if/whether I could swim. Có thể thêm me sau asked.",
+  "alt": [
+   "She asked me if I could swim.",
+   "She asked whether I could swim.",
+   "She asked me whether I could swim."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có biết bơi không."
+ },
+ {
+  "n": 17,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+  "explain": "Chuyển câu hỏi có do thành mệnh đề tường thuật với động từ quá khứ had. Có thể thêm me sau asked.",
+  "alt": [
+   "He asked me if I had any pets.",
+   "He asked whether I had any pets.",
+   "He asked me whether I had any pets."
+  ],
+  "vi": "Anh ấy hỏi liệu tôi có nuôi thú cưng nào không."
+ },
+ {
+  "n": 18,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would và đổi next week thành the following/next week.",
+  "explain": "Lùi will travel thành would travel sau if/whether và chuyển next week sang ngữ cảnh gián tiếp. Có thể thêm me sau asked.",
+  "alt": [
+   "She asked me if I would travel to Hanoi the following week.",
+   "She asked if I would travel to Hanoi the next week.",
+   "She asked me if I would travel to Hanoi the next week.",
+   "She asked whether I would travel to Hanoi the following week.",
+   "She asked me whether I would travel to Hanoi the following week.",
+   "She asked whether I would travel to Hanoi the next week.",
+   "She asked me whether I would travel to Hanoi the next week."
+  ],
+  "vi": "Cô ấy hỏi liệu tuần sau tôi có đi du lịch Hà Nội không."
+ },
+ {
+  "n": 19,
+  "check": "",
+  "hint": "Sau asked me dùng if/whether, lùi are watching thành were watching và đổi now thành then.",
+  "explain": "Chuyển are they watching thành they were watching sau if/whether và đổi now thành then.",
+  "alt": [
+   "He asked me whether they were watching a movie then."
+  ],
+  "vi": "Anh ấy hỏi liệu lúc đó họ có đang xem phim không."
+ },
+ {
+  "n": 20,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do, lùi need thành needed và đổi your thành my.",
+  "explain": "Chuyển câu hỏi hiện tại đơn thành mệnh đề khẳng định lùi thì quá khứ đơn và đổi tính từ sở hữu. Có thể thêm me sau asked.",
+  "alt": [
+   "She asked me if I needed any help with my bags.",
+   "She asked whether I needed any help with my bags.",
+   "She asked me whether I needed any help with my bags."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có cần giúp gì với đống hành lý không."
+ },
+ {
+  "n": 21,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would và đổi tomorrow morning thành the next/following morning.",
+  "explain": "Lùi will go thành would go và đổi cụm thời gian sang the next/following morning. Có thể thêm me sau asked.",
+  "alt": [
+   "He asked me if I would go to the park the next morning.",
+   "He asked if I would go to the park the following morning.",
+   "He asked me if I would go to the park the following morning.",
+   "He asked whether I would go to the park the next morning.",
+   "He asked me whether I would go to the park the next morning.",
+   "He asked whether I would go to the park the following morning.",
+   "He asked me whether I would go to the park the following morning."
+  ],
+  "vi": "Anh ấy hỏi liệu sáng hôm sau tôi có ra công viên không."
+ },
+ {
+  "n": 22,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could, đổi my thành her và this weekend thành that weekend.",
+  "explain": "Lùi động từ khuyết thiếu can sang could, đổi đại từ sở hữu và cụm chỉ thời gian theo ngữ cảnh tường thuật.",
+  "alt": [
+   "She asked me if I could come to her party that weekend.",
+   "She asked whether I could come to her party that weekend.",
+   "She asked me whether I could come to her party that weekend."
+  ],
+  "vi": "Cô ấy hỏi liệu cuối tuần đó tôi có thể đến dự tiệc của cô ấy không."
+ },
+ {
+  "n": 23,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+  "explain": "Chuyển câu hỏi Yes/No ở hiện tại đơn thành mệnh đề lùi thì quá khứ đơn. Có thể thêm me sau asked.",
+  "alt": [
+   "The teacher asked me if I had a pencil.",
+   "The teacher asked whether I had a pencil.",
+   "The teacher asked me whether I had a pencil."
+  ],
+  "vi": "Giáo viên hỏi liệu tôi có bút chì không."
+ },
+ {
+  "n": 24,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would, đổi your thành my và tonight thành that night.",
+  "explain": "Lùi will finish thành would finish sau if/whether, đổi sở hữu cách và chuyển tonight thành that night.",
+  "alt": [
+   "He asked me if I would finish my homework that night.",
+   "He asked whether I would finish my homework that night.",
+   "He asked me whether I would finish my homework that night."
+  ],
+  "vi": "Anh ấy hỏi liệu tối hôm đó tôi có làm xong bài tập về nhà không."
+ },
+ {
+  "n": 25,
+  "check": "",
+  "hint": "Dùng if/whether, lùi are playing thành was playing và giữ trật tự khẳng định.",
+  "explain": "Đưa I lên trước was playing sau if/whether. Có thể thêm me sau asked.",
+  "alt": [
+   "She asked me if I was playing a game.",
+   "She asked whether I was playing a game.",
+   "She asked me whether I was playing a game."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có đang chơi trò chơi không."
+ },
+ {
+  "n": 26,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could và đổi us thành them.",
+  "explain": "Chuyển can you join us thành if/whether I could join them theo ngôi của chủ ngữ They. Có thể thêm me sau asked.",
+  "alt": [
+   "They asked me if I could join them for lunch.",
+   "They asked whether I could join them for lunch.",
+   "They asked me whether I could join them for lunch."
+  ],
+  "vi": "Họ hỏi liệu tôi có thể cùng họ ăn trưa không."
+ },
+ {
+  "n": 27,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do, lùi need thành needed và đổi tomorrow thành the next/following day.",
+  "explain": "Chuyển câu hỏi hiện tại đơn thành mệnh đề lùi thì quá khứ đơn và đổi tomorrow sang ngữ cảnh gián tiếp.",
+  "alt": [
+   "He asked me if I needed a ride to school the next day.",
+   "He asked if I needed a ride to school the following day.",
+   "He asked me if I needed a ride to school the following day.",
+   "He asked whether I needed a ride to school the next day.",
+   "He asked me whether I needed a ride to school the next day.",
+   "He asked whether I needed a ride to school the following day.",
+   "He asked me whether I needed a ride to school the following day."
+  ],
+  "vi": "Anh ấy hỏi liệu ngày hôm sau tôi có cần đi nhờ xe đến trường không."
+ },
+ {
+  "n": 28,
+  "check": "",
+  "hint": "Dùng if/whether, lùi will thành would, đổi me thành her và this afternoon thành that afternoon.",
+  "explain": "Lùi will help thành would help, đổi đại từ nhân xưng và cụm thời gian theo ngữ cảnh tường thuật.",
+  "alt": [
+   "She asked me if I would help her clean the house that afternoon.",
+   "She asked whether I would help her clean the house that afternoon.",
+   "She asked me whether I would help her clean the house that afternoon."
+  ],
+  "vi": "Cô ấy hỏi liệu chiều hôm đó tôi có giúp cô ấy dọn nhà không."
+ },
+ {
+  "n": 29,
+  "check": "",
+  "hint": "Dùng if/whether, lùi are going thành was going và đổi tonight thành that night.",
+  "explain": "Chuyển are you going thành I was going sau if/whether và đổi tonight thành that night.",
+  "alt": [
+   "He asked me if I was going to the concert that night.",
+   "He asked whether I was going to the concert that night.",
+   "He asked me whether I was going to the concert that night."
+  ],
+  "vi": "Anh ấy hỏi liệu tối hôm đó tôi có đi xem hòa nhạc không."
+ },
+ {
+  "n": 30,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could và đổi tomorrow thành the next/following day.",
+  "explain": "Lùi can finish thành could finish sau if/whether và chuyển tomorrow thành the next/following day.",
+  "alt": [
+   "She asked me if I could finish the report by the next day.",
+   "She asked if I could finish the report by the following day.",
+   "She asked me if I could finish the report by the following day.",
+   "She asked whether I could finish the report by the next day.",
+   "She asked me whether I could finish the report by the next day.",
+   "She asked whether I could finish the report by the following day.",
+   "She asked me whether I could finish the report by the following day."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có thể hoàn thành báo cáo trước ngày hôm sau không."
+ },
+ {
+  "n": 31,
+  "check": "",
+  "hint": "Dùng if/whether, lùi thì hiện tại hoàn thành về quá khứ hoàn thành và đổi your thành his.",
+  "explain": "Chuyển Have you cleaned your shoes thành he had cleaned his shoes sau if/whether.",
+  "alt": [
+   "She asked him whether he had cleaned his shoes."
+  ],
+  "vi": "Cô ấy hỏi anh ấy xem anh ấy đã đánh giày chưa."
+ },
+ {
+  "n": 32,
+  "check": "",
+  "hint": "Dùng if/whether, lùi can thành could và giữ trật tự chủ ngữ-động từ.",
+  "explain": "Đưa I lên trước could swim fast sau if/whether.",
+  "alt": [
+   "She asked me whether I could swim fast."
+  ],
+  "vi": "Cô ấy hỏi liệu tôi có thể bơi nhanh không."
+ },
+ {
+  "n": 33,
+  "check": "",
+  "hint": "Dùng if/whether, lùi are listening thành was listening và giữ nguyên đại từ tân ngữ us.",
+  "explain": "Đổi ngôi you thành he và lùi thì hiện tại tiếp diễn sang quá khứ tiếp diễn.",
+  "alt": [
+   "We asked him whether he was listening to us."
+  ],
+  "vi": "Chúng tôi hỏi anh ấy xem anh ấy có đang nghe chúng tôi nói không."
+ },
+ {
+  "n": 34,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do và lùi have thành had theo trật tự khẳng định.",
+  "explain": "Chuyển câu hỏi có do thành mệnh đề khẳng định lùi thì quá khứ đơn.",
+  "alt": [
+   "He asked me whether I had a bicycle."
+  ],
+  "vi": "Anh ấy hỏi liệu tôi có xe đạp không."
+ },
+ {
+  "n": 35,
+  "check": "",
+  "hint": "Dùng if/whether, đổi you thành he và lùi am/is/are thành was.",
+  "explain": "Đưa chủ ngữ he lên trước was in a hurry sau if/whether.",
+  "alt": [
+   "I asked my father whether he was in a hurry."
+  ],
+  "vi": "Tôi hỏi bố xem bố có đang vội không."
+ },
+ {
+  "n": 36,
+  "check": "",
+  "hint": "Dùng if/whether, lùi is thành was và giữ nguyên cụm chủ ngữ dài.",
+  "explain": "Đưa tobe was ra sau toàn bộ cụm danh từ the gate of the national park.",
+  "alt": [
+   "The man asked me whether the gate of the national park was near the bus stop."
+  ],
+  "vi": "Người đàn ông hỏi tôi liệu cổng vườn quốc gia có gần trạm xe buýt không."
+ },
+ {
+  "n": 37,
+  "check": "",
+  "hint": "Dùng if/whether và lùi is going to thành was going to.",
+  "explain": "Chuyển cấu trúc dự định be going to thành was going to sau chủ ngữ the teacher.",
+  "alt": [
+   "Jack asked me whether the teacher was going to talk about the field trip."
+  ],
+  "vi": "Jack hỏi tôi liệu giáo viên có định nói về chuyến đi thực tế không."
+ },
+ {
+  "n": 38,
+  "check": "",
+  "hint": "Dùng if/whether, đổi you thành she và lùi are thành was.",
+  "explain": "Đưa she lên trước was still in the office sau if/whether.",
+  "alt": [
+   "I asked my mum whether she was still in the office."
+  ],
+  "vi": "Tôi hỏi mẹ xem mẹ vẫn còn ở văn phòng à."
+ },
+ {
+  "n": 39,
+  "check": "",
+  "hint": "Dùng if/whether, bỏ do và lùi have to thành had to.",
+  "explain": "Chuyển Do you have to book thành I had to book sau if/whether.",
+  "alt": [
+   "Mark asked me whether I had to book the room in advance."
+  ],
+  "vi": "Mark hỏi tôi liệu có phải đặt phòng trước không."
+ },
+ {
+  "n": 40,
+  "check": "",
+  "hint": "Dùng if/whether, đổi you thành he và lùi are thành was.",
+  "explain": "Giữ nguyên cụm tính từ be fond of + V-ing và lùi động từ tobe sang quá khứ đơn.",
+  "alt": [
+   "Lan asked Tom whether he was fond of climbing the mountains."
+  ],
+  "vi": "Lan hỏi Tom xem cậu ấy có thích leo núi không."
+ }
+]

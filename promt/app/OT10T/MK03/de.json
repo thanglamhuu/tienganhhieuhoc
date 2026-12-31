@@ -1,0 +1,513 @@
+{
+ "lesson": "Đề mock số 03",
+ "order": 403,
+ "description": "Đề luyện thi vào 10 form Hà Nội, 40 câu trắc nghiệm (mock test 3).",
+ "source": "100 ĐỀ ÔN THI VÀO 10 HÀ NỘI – 25 ĐỀ MOCK.docx, MOCK TEST 3; đáp án: 25 ĐỀ MOCK KEY.pdf",
+ "notes": [
+  "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
+  "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 3), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Giữ đáp án KEY (B), nhưng A \"Benefits of a resilient circular food system\" cũng bao quát cả 3 đoạn; phân vân.",
+   "5": "⚠️ Giữ KEY (A. discover); \"unlock benefits\" = mở ra/khai thác lợi ích, C \"open\" cũng có thể bị chọn."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections": {
+  "E7": {
+   "3": "Phương án gốc ghi \"million\", bài đọc ghi \"2.8 billion tons\" → sửa \"million\" thành \"billion\"."
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm chính khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "adven<u>t</u>ure",
+      "educa<u>t</u>ion",
+      "jurisdic<u>t</u>ion",
+      "qualifica<u>t</u>ion"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+     [
+      "<u>a</u>llegiance",
+      "<u>a</u>esthetic",
+      "<u>a</u>dvantage",
+      "b<u>a</u>nana"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "replace",
+      "lifestyle",
+      "campus",
+      "promise"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác với các từ còn lại.",
+     [
+      "occupy",
+      "religious",
+      "dependent",
+      "concentric"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu hoặc đoạn hội thoại.",
+   "items": [
+    [
+     "Câu 5. I can’t understand how your father managed to ___ that man. He had deceived all the rest of us.",
+     [
+      "see off",
+      "see through",
+      "see to",
+      "see out"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. An artist does ___ tasks, such as painting or making music.",
+     [
+      "create",
+      "creative",
+      "creation",
+      "creator"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. We ___ each other since we ___ middle school in 2024.",
+     [
+      "haven’t met - left",
+      "meet – left",
+      "met - have left",
+      "haven’t meet – left"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. He didn’t tell me the reason ___ he came late.",
+     [
+      "when",
+      "for which",
+      "why",
+      "Both B and C"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Minh and Jack are doing their homework in a self-study room.\nMinh: \"Jack, can you give me the textbook?\"\nJack: “___”\nMinh: “Can you pass me the textbook next to you?”",
+     [
+      "What?",
+      "I’m coming.",
+      "Never mind.",
+      "Sorry?"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. My mother asked ___ I planned to go climbing in the summer.",
+     [
+      "which",
+      "if",
+      "unless",
+      "what"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. John takes actions ___ in this turn with ___ mistakes than he did in the previous one.",
+     [
+      "more careful/ more",
+      "more careful/ fewer",
+      "more carefully/ less",
+      "more carefully/ fewer"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Among its ___ other uses, fresh water is required by humans for drinking and agriculture.",
+     [
+      "many",
+      "more",
+      "less",
+      "each"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–16. Đọc thông báo",
+   "instruction": "Đọc thông báo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 13. Chỗ trống (13)",
+     [
+      "furnished",
+      "provided",
+      "covered",
+      "delivered"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Chỗ trống (14)",
+     [
+      "of",
+      "off",
+      "from",
+      "about"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. Chỗ trống (15)",
+     [
+      "décor",
+      "decorated",
+      "decorative",
+      "decorating"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. Chỗ trống (16)",
+     [
+      "the",
+      "an",
+      "a",
+      "∅"
+     ],
+     "C"
+    ]
+   ],
+   "passage": "**COMMUNITY CLEAN-UP DAY**\n\n1. Join us for Community Clean-Up Day on Saturday, October 14th, from 9 a.m. to 1 p.m. at Central Park. Supplies will be (13) ___.\n\n2. Bring your friends and family! Everyone is welcome to participate, regardless (14) ___ age or ability.\n\n3. Help improve our neighborhood by picking up litter, planting flowers, and (15) ___ local spaces.\n\n4. Refreshments provided! Enjoy free snacks and drinks for all volunteers. Let’s work together to create (16) ___ cleaner, greener community!"
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn",
+   "instruction": "Sắp xếp các câu a–c thành đoạn văn hợp lý, rồi chọn câu kết phù hợp nhất.",
+   "items": [
+    [
+     "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Over the years, I've been lucky enough to visit Paris several times, and each experience has only increased my love for its rich history and lively culture.\nb. As I explored its galleries, I realized just how much I’ve learned about art and history since my very first trip.\nc. The Louvre Museum, known for its incredible artworks, was definitely a highlight of my visits.",
+     [
+      "b-c-a",
+      "b-a-c",
+      "a-c-b",
+      "c-a-b"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
+     [
+      "Paris is also famous for its cozy cafes, where you can enjoy coffee and pastries.",
+      "The vibrant street art scene adds a modern touch to the city’s classic charm.",
+      "Exploring the museums offers a peaceful escape from the city's hustle and bustle.",
+      "Paris remains a magical destination that has left a lasting impression on my memories."
+     ],
+     "D"
+    ]
+   ],
+   "passage": "I recently took a trip to the enchanting city of Paris, a place that truly has a special spot in my heart. Last summer, I checked out the famous Eiffel Tower and strolled through the delightful streets of Montmartre, soaking in the stunning views and artistic vibe. ___"
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "10-minute",
+      "10 minutes",
+      "ten-minutes",
+      "ten of minute"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "catch the eye",
+      "take notice",
+      "draw attention",
+      "pay attention"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "where",
+      "when",
+      "that",
+      "which"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "but",
+      "yet",
+      "although",
+      "as"
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. Chỗ trống (23)",
+     [
+      "risen",
+      "rose",
+      "arose",
+      "rise"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. Chỗ trống (24)",
+     [
+      "sense of relief",
+      "state of relief",
+      "state of worry",
+      "feeling of fear"
+     ],
+     "A"
+    ]
+   ],
+   "passage": "I’ve had many great moments in class but perhaps the best one took place in my English class about a month ago. I had a (19) ___ presentation and I felt pretty confident. 30 minutes before my presentation, I decided to incorporate an actor for visual appeal, to correspond with my presentation. I felt even more confident, assure that I would (20) ___ and keep the audience engaged.\n\nWhen my presentation started, I gave a signal to my actor, (21) ___ led me to drop my 8 notecards all over the floor. I was aware that the time was ticking, so I quickly grabbed all the notecards off the floor. I became overwhelmed with embarrassment, listening to the echoing laughter of the audience (22) ___ I tried to rearrange the cards. The cards in my hand then became extremely restraining. My anxiety levels (23) ___, and the disorganized cards just added stress to my emotions. I placed the cards down, and felt a great (24) ___. My words, my explanations, my connections all flowed out my mouth with harmony, and I felt more natural and free as I presented my topic."
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo",
+   "instruction": "Chọn câu gần nghĩa nhất, câu viết đúng từ gợi ý, và ý đúng của biển báo / thông báo.",
+   "items": [
+    [
+     "Câu 25. Jim: “Why don’t you call a taxi to the ceremony?”",
+     [
+      "Jim hoped that I went to the ceremony by taxi.",
+      "Jim asked why I didn’t call a taxi to the ceremony.",
+      "Jim asked for a taxi to the ceremony.",
+      "Jim suggested that I should call a taxi to the ceremony."
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. John decided to stop playing chess because of his headache.",
+     [
+      "John decided to take up playing chess because of his headache.",
+      "John decided to give up playing chess because of his headache.",
+      "John decided to put up with playing chess because of his headache.",
+      "John decided to cut down on playing chess because of his headache."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. There/ some/ difference/ vocabulary/ American English/ British English.",
+     [
+      "There are some differences in vocabulary of American English and British English.",
+      "There are some differences in vocabulary between American English and British English.",
+      "There are some differences from vocabulary in American English and British English.",
+      "There are some differences from vocabulary of American English and British English."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. You/ should/ sleep early,/ eat/ healthy diet/ do/ physical exercise/ regularly.",
+     [
+      "You should sleeps early, eats a healthy diet and does physical exercise regularly.",
+      "You should sleep early, eat a healthy diet, do physical exercise regularly.",
+      "You should sleep early, eat a healthy diet and do physical exercise regularly.",
+      "You should sleep early, eat healthy diet, and do physical exercise regularly."
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. What does the notice say?\n[img:/img/ot10t/MK03_29.png]",
+     [
+      "There were problems building the library, so it is not open until next March.",
+      "The library won’t open until next March due to problems in the building.",
+      "The library will close next March because of problems in the building.",
+      "The library is open until next March due to problems in the building"
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. What does the sign say?\n[img:/img/ot10t/MK03_30.png]",
+     [
+      "Children can bring all their toys.",
+      "Children can bring home all the toys.",
+      "Running in Kid’s Zone is hazardous.",
+      "Running in Kid’s Zone is forbidden."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–36. Đọc hiểu",
+   "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
+   "items": [
+    [
+     "Câu 31. What is the main idea of the reading passage?",
+     [
+      "Benefits of a resilient circular food system",
+      "Benefits of food waste to the economy",
+      "Actions that people should take to prevent food waste",
+      "Effects of food waste on the global food consumption"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. According to paragraph 1, which of the following is NOT the benefit of food waste?",
+     [
+      "Encouraging economic development",
+      "Creating environmentally friendly jobs",
+      "Causing food insecurity",
+      "Protecting the Earth"
+     ],
+     "C"
+    ],
+    [
+     "Câu 33. How much food waste is not recycled and captured each year?",
+     [
+      "150 tons",
+      "2.8 billion tons",
+      "98% of 2.8 billion tons",
+      "2% of 2.8 billion tons"
+     ],
+     "C"
+    ],
+    [
+     "Câu 34. What can circular practices do to help the food economy?",
+     [
+      "Increasing carbon footprint for food",
+      "Reducing waste and creating values",
+      "Damaging food distribution",
+      "Using more non-renewable inputs"
+     ],
+     "B"
+    ],
+    [
+     "Câu 35. The word \"unlock” in paragraph 2 is CLOSEST in meaning to ___.",
+     [
+      "discover",
+      "limit",
+      "open",
+      "strain"
+     ],
+     "A"
+    ],
+    [
+     "Câu 36. The word \"support” in paragraph 3 is OPPOSITE in meaning to ___.",
+     [
+      "back",
+      "assist",
+      "sustain",
+      "reject"
+     ],
+     "D"
+    ]
+   ],
+   "passage": "At the World Cities Summit, Resilient Cities Network today released a white paper, titled \"Urban Eats: How Cities Leverage Opportunities to Build Resilient Food Systems through Circular Pathways\". The report argues that food waste presents an untapped business opportunity that can unlock multiple benefits, such as economic growth and green jobs, improved food security and a healthier planet. Globally, 150 million urban residents are food insecure, while cities generate over 2.8 billion tons of organic waste each year. Only 2% of this waste is captured and recycled to contribute to reduced emissions and increased employment, while also recapturing nutrients for growing food.\n\n“Given that cities will consume 80% of the world's food in 2050 while food insecurity continues to rise, it is clear that action must begin there,” said Lauren Sorkin, Executive Director of the Resilient Cities Network. \"By advancing circular practices that both reduce waste and create value from waste, we can <u>unlock </u>multiple resilience benefits, such as reducing carbon footprint of food, improving food distribution, breaking the dependence on non-renewable inputs in food production, generating jobs and boosting food supply efficiency.”\n\nA circular food economy, which builds resilience, would help deliver an adequate food supply to meet global nutritional needs, and <u>support</u> regenerative practices based on reduced waste, recovering nutrients and addressing pollution in the food system.\n\n(Adapted from https://resilientcitiesnetwork.org)"
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 37–40. Điền câu vào đoạn văn",
+   "instruction": "Chọn cụm từ / câu phù hợp nhất cho mỗi chỗ trống trong đoạn văn.",
+   "items": [
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "As children grow, peer influence becomes more significant, but ongoing support from parents can encourage a broader diet throughout childhood and adolescence.",
+      "by offering a variety of foods, especially during toddler years",
+      "A study examining eating habits from toddlers to teenagers found that food pickiness remains relatively stable, peaking at age seven.",
+      "such as family meal dynamics and the foods available at home"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "As children grow, peer influence becomes more significant, but ongoing support from parents can encourage a broader diet throughout childhood and adolescence.",
+      "by offering a variety of foods, especially during toddler years",
+      "A study examining eating habits from toddlers to teenagers found that food pickiness remains relatively stable, peaking at age seven.",
+      "such as family meal dynamics and the foods available at home"
+     ],
+     "D"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "As children grow, peer influence becomes more significant, but ongoing support from parents can encourage a broader diet throughout childhood and adolescence.",
+      "by offering a variety of foods, especially during toddler years",
+      "A study examining eating habits from toddlers to teenagers found that food pickiness remains relatively stable, peaking at age seven.",
+      "such as family meal dynamics and the foods available at home"
+     ],
+     "B"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "As children grow, peer influence becomes more significant, but ongoing support from parents can encourage a broader diet throughout childhood and adolescence.",
+      "by offering a variety of foods, especially during toddler years",
+      "A study examining eating habits from toddlers to teenagers found that food pickiness remains relatively stable, peaking at age seven.",
+      "such as family meal dynamics and the foods available at home"
+     ],
+     "A"
+    ]
+   ],
+   "passage": "Fussy eating in children is largely influenced by genetics rather than parenting, according to recent research. (37) ___. Genetic variation accounted for a significant portion of this behavior, explaining up to 74% of differences in pickiness as children aged. Dr. Zeynep Nas, a behavioural geneticist, emphasizes that food preferences stem from our genetic makeup, though environmental factors also play a role, (38) ___. Analysis of twins revealed that identical twins shared more similar eating habits than non-identical twins, underscoring the genetic link. While genetics is important, parents can still influence their children's diets (39) ___. (40) ___."
+  }
+ ]
+}

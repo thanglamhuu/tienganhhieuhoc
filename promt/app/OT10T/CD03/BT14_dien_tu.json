@@ -1,0 +1,301 @@
+{
+ "title": "BT 14. Chia động từ: quá khứ đơn hay hiện tại hoàn thành",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chia động từ trong ngoặc ở thì quá khứ đơn hoặc hiện tại hoàn thành.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt14_1",
+   "sentence": "[gap] Tim [gap] (finish) his work yet?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Has"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XIV Chủ ngữ số ít 'Tim' trong câu hỏi thì hiện tại hoàn thành dùng trợ động từ 'Has' đứng đầu câu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Động từ chính 'finish' chia ở dạng phân từ II là 'finished'."
+    }
+   ],
+   "hint": "Câu hỏi có trạng từ 'yet' ở cuối thường báo hiệu thì liên quan đến kết quả ở hiện tại.",
+   "translation": "Dịch: Tim đã hoàn thành công việc của mình chưa?"
+  },
+  {
+   "id": "bt14_2",
+   "sentence": "[gap] he [gap] (finish) it yesterday?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did"
+     ],
+     "explanation": "Câu hỏi ở thì quá khứ đơn dùng trợ động từ 'Did' đứng đầu câu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "finish"
+     ],
+     "explanation": "Sau trợ động từ 'Did', động từ chính giữ ở dạng nguyên thể không 'to'."
+    }
+   ],
+   "hint": "Dấu hiệu 'yesterday' chỉ thời điểm đã kết thúc trong quá khứ.",
+   "translation": "Dịch: Hôm qua anh ấy đã hoàn thành nó phải không?"
+  },
+  {
+   "id": "bt14_3",
+   "sentence": "They [gap] (just / go) out.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have just gone"
+     ],
+     "explanation": "Hành động vừa mới xảy ra và có liên quan đến hiện tại dùng thì hiện tại hoàn thành với 'have just gone'."
+    }
+   ],
+   "hint": "Trạng từ 'just' đứng giữa trợ động từ và động từ chính thường đi với thì diễn tả hành động vừa mới xảy ra.",
+   "translation": "Dịch: Họ vừa mới ra ngoài."
+  },
+  {
+   "id": "bt14_4",
+   "sentence": "They [gap] (go) out a minute ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "went"
+     ],
+     "explanation": "Hành động xảy ra tại một thời điểm xác định trong quá khứ dùng thì quá khứ đơn ('went')."
+    }
+   ],
+   "hint": "Cụm từ 'a minute ago' xác định rõ thời điểm xảy ra trong quá khứ.",
+   "translation": "Dịch: Họ đã ra ngoài cách đây một phút."
+  },
+  {
+   "id": "bt14_5",
+   "sentence": "[gap] Ann [gap] (study) yesterday afternoon?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did"
+     ],
+     "explanation": "Câu hỏi ở thì quá khứ đơn dùng trợ động từ 'Did' ở đầu câu."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "study"
+     ],
+     "explanation": "Động từ 'study' giữ dạng nguyên thể sau 'Did'."
+    }
+   ],
+   "hint": "Cụm 'yesterday afternoon' thuộc về quá khứ đã chấm dứt.",
+   "translation": "Dịch: Chiều hôm qua Ann có học bài không?"
+  },
+  {
+   "id": "bt14_6",
+   "sentence": "[gap] you [gap] (send) the letters yet?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Have"
+     ],
+     "explanation": "Chủ ngữ 'you' trong câu hỏi hiện tại hoàn thành dùng 'Have'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "sent"
+     ],
+     "explanation": "Động từ bất quy tắc 'send' ở dạng phân từ II là 'sent'."
+    }
+   ],
+   "hint": "Trạng từ 'yet' ở cuối câu hỏi gợi ý thì hiện tại hoàn thành.",
+   "translation": "Dịch: Bạn đã gửi những lá thư chưa?"
+  },
+  {
+   "id": "bt14_7",
+   "sentence": "[gap] she [gap] (call) him a week ago?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did"
+     ],
+     "explanation": "Câu hỏi quá khứ đơn dùng 'Did' đứng trước chủ ngữ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "call"
+     ],
+     "explanation": "Động từ 'call' giữ nguyên mẫu sau 'Did'."
+    }
+   ],
+   "hint": "Cụm 'a week ago' là dấu hiệu đặc trưng của quá khứ đơn.",
+   "translation": "Dịch: Một tuần trước cô ấy có gọi cho anh ấy không?"
+  },
+  {
+   "id": "bt14_8",
+   "sentence": "They [gap] (not / see) the film yet.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "haven’t seen",
+      "haven't seen",
+      "have not seen"
+     ],
+     "explanation": "Chủ ngữ số nhiều 'They' ở thể phủ định hiện tại hoàn thành dùng 'haven’t seen' hoặc 'have not seen'."
+    }
+   ],
+   "hint": "Câu phủ định có 'yet' ở cuối thường dùng thì hiện tại hoàn thành.",
+   "translation": "Dịch: Họ vẫn chưa xem bộ phim đó."
+  },
+  {
+   "id": "bt14_9",
+   "sentence": "The train [gap] (just / arrive).",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has just arrived"
+     ],
+     "explanation": "Chủ ngữ số ít 'The train' dùng thì hiện tại hoàn thành với 'has just arrived'."
+    }
+   ],
+   "hint": "Dấu hiệu 'just' cho thấy sự việc vừa xảy ra liên quan đến hiện tại.",
+   "translation": "Dịch: Tàu vừa mới tới."
+  },
+  {
+   "id": "bt14_10",
+   "sentence": "[gap] you and Tom [gap] (enjoy) the party last night?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Did"
+     ],
+     "explanation": "Câu hỏi quá khứ đơn dùng 'Did' cho mọi chủ ngữ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "enjoy"
+     ],
+     "explanation": "Động từ 'enjoy' giữ dạng nguyên thể sau 'Did'."
+    }
+   ],
+   "hint": "Cụm 'last night' chỉ thời điểm quá khứ xác định.",
+   "translation": "Dịch: Tối qua bạn và Tom có thích bữa tiệc không?"
+  },
+  {
+   "id": "bt14_11",
+   "sentence": "[gap] you [gap] (not / finish) school last year?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Didn’t",
+      "Didn't"
+     ],
+     "explanation": "⚠️ Đáp án gốc ghi \"Did … finish\", nhưng gợi ý là (not / finish) nên đúng là \"Didn’t … finish\". Câu hỏi phủ định ở thì quá khứ đơn dùng 'Didn’t' (hoặc 'Did not')."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "finish"
+     ],
+     "explanation": "Sau trợ động từ phủ định quá khứ, động từ 'finish' giữ nguyên mẫu."
+    }
+   ],
+   "hint": "Có 'last year' (quá khứ) và dạng phủ định trong câu hỏi.",
+   "translation": "Dịch: Năm ngoái bạn đã không hoàn thành việc học à?"
+  },
+  {
+   "id": "bt14_12",
+   "sentence": "I [gap] (lose) my dictionary. I can’t find it anywhere.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have lost"
+     ],
+     "explanation": "Hành động xảy ra trong quá khứ nhưng kết quả còn ảnh hưởng rõ ở hiện tại dùng 'have lost'."
+    }
+   ],
+   "hint": "Vế sau 'I can’t find it anywhere' nêu kết quả hiện tại của hành động trước đó.",
+   "translation": "Dịch: Tôi đã làm mất cuốn từ điển rồi. Tôi không thể tìm thấy nó ở đâu cả."
+  },
+  {
+   "id": "bt14_13",
+   "sentence": "His hair looks short. He [gap] (have) a haircut.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has had"
+     ],
+     "explanation": "Chủ ngữ 'He' với hành động vừa mới tác động đến hiện tại dùng hiện tại hoàn thành 'has had'."
+    }
+   ],
+   "hint": "Vế trước 'His hair looks short' là bằng chứng/kết quả ở hiện tại.",
+   "translation": "Dịch: Tóc anh ấy trông ngắn nhỉ. Anh ấy vừa cắt tóc."
+  },
+  {
+   "id": "bt14_14",
+   "sentence": "When [gap] (he / give up) smoking?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "did he give up"
+     ],
+     "explanation": "Hỏi thời điểm đã qua dùng 'did he give up' (động từ nguyên thể sau 'did')."
+    }
+   ],
+   "hint": "Câu hỏi bắt đầu bằng 'When' để hỏi mốc thời gian thường dùng thì quá khứ đơn.",
+   "translation": "Dịch: Anh ấy đã bỏ thuốc lá khi nào?"
+  },
+  {
+   "id": "bt14_15",
+   "sentence": "Jane [gap] (buy) her car two weeks ago.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "bought"
+     ],
+     "explanation": "Hành động mua xe xảy ra cách đây hai tuần dùng thì quá khứ đơn 'bought'."
+    }
+   ],
+   "hint": "Cụm 'two weeks ago' xác định thời điểm hoàn tất trong quá khứ.",
+   "translation": "Dịch: Jane đã mua chiếc xe của cô ấy cách đây hai tuần."
+  },
+  {
+   "id": "bt14_16",
+   "sentence": "My bicycle isn’t here. Somebody [gap] (take) it.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "has taken"
+     ],
+     "explanation": "Đại từ bất định 'Somebody' chia số ít, kết quả còn ở hiện tại nên dùng 'has taken'."
+    }
+   ],
+   "hint": "Vế trước 'My bicycle isn’t here' cho thấy kết quả hiện tại.",
+   "translation": "Dịch: Xe đạp của tôi không có ở đây. Ai đó đã lấy nó rồi."
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "title": "BT 11. Mệnh đề quan hệ: nối câu với who / which",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu bằng who hoặc which, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "bt11_1",
+   "number": 1,
+   "firstSentence": "I gave you the book. It had many interesting drawings. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "The book ______",
+   "answer": "The book which I gave you had many interesting drawings.",
+   "acceptedAnswers": [
+    "The book which I gave you had many interesting drawings.",
+    "which I gave you had many interesting drawings.",
+    "The book that I gave you had many interesting drawings.",
+    "that I gave you had many interesting drawings.",
+    "The book I gave you had many interesting drawings.",
+    "I gave you had many interesting drawings."
+   ],
+   "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài V.1\nDanh từ 'the book' làm tân ngữ trong mệnh đề quan hệ nên có thể dùng 'which', 'that' hoặc lược bỏ. Giữ nguyên thì quá khứ đơn ở mệnh đề chính.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ quan hệ chỉ vật (hoặc lược bỏ khi làm tân ngữ) để nối hai câu.",
+   "translation": "Dịch: Quyển sách mà tôi đã đưa cho bạn có nhiều bức vẽ thú vị."
+  },
+  {
+   "id": "bt11_2",
+   "number": 2,
+   "firstSentence": "I am reading a book at the moment. It is interesting. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "The book ______",
+   "answer": "The book which I am reading at the moment is interesting.",
+   "acceptedAnswers": [
+    "The book which I am reading at the moment is interesting.",
+    "which I am reading at the moment is interesting.",
+    "The book that I am reading at the moment is interesting.",
+    "that I am reading at the moment is interesting.",
+    "The book I am reading at the moment is interesting.",
+    "I am reading at the moment is interesting."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định thay thế cho 'a book' làm tân ngữ nên dùng 'which', 'that' hoặc rút gọn bằng cách lược bỏ đại từ quan hệ. Động từ chính chia ở hiện tại tiếp diễn theo ngữ cảnh.",
+   "hint": "Dùng mệnh đề quan hệ chỉ vật bổ nghĩa cho 'the book' ở vị trí tân ngữ, giữ thì hiện tại tiếp diễn.",
+   "translation": "Dịch: Quyển sách mà tôi đang đọc lúc này rất thú vị."
+  },
+  {
+   "id": "bt11_3",
+   "number": 3,
+   "firstSentence": "Tet is a traditional festival. It is held all over Vietnam. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tet is a traditional festival ______",
+   "answer": "Tet is a traditional festival which is held all over Vietnam.",
+   "acceptedAnswers": [
+    "Tet is a traditional festival which is held all over Vietnam.",
+    "which is held all over Vietnam.",
+    "Tet is a traditional festival that is held all over Vietnam.",
+    "that is held all over Vietnam."
+   ],
+   "explanation": "Cụm 'a traditional festival' là danh từ chỉ vật đóng vai trò chủ ngữ của mệnh đề bị động 'is held'. Có thể dùng 'which' hoặc 'that' trong mệnh đề quan hệ xác định.",
+   "hint": "Nối mệnh đề bị động chỉ lễ hội bằng đại từ quan hệ chỉ vật sau 'a traditional festival'.",
+   "translation": "Dịch: Tết là một lễ hội truyền thống được tổ chức trên khắp Việt Nam."
+  },
+  {
+   "id": "bt11_4",
+   "number": 4,
+   "firstSentence": "The cakes are very delicious. I bought them yesterday. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "The cakes ______",
+   "answer": "The cakes which I bought yesterday are very delicious.",
+   "acceptedAnswers": [
+    "The cakes which I bought yesterday are very delicious.",
+    "which I bought yesterday are very delicious.",
+    "The cakes that I bought yesterday are very delicious.",
+    "that I bought yesterday are very delicious.",
+    "The cakes I bought yesterday are very delicious.",
+    "I bought yesterday are very delicious."
+   ],
+   "explanation": "'The cakes' đóng vai trò tân ngữ của 'bought' nên cho phép dùng 'which', 'that' hoặc lược bỏ đại từ quan hệ. Động từ chính của câu giữ nguyên thì hiện tại đơn.",
+   "hint": "Dùng mệnh đề quan hệ xác định chỉ vật (có thể lược bỏ đại từ) để gộp thông tin mua bánh vào chủ ngữ.",
+   "translation": "Dịch: Những chiếc bánh mà tôi mua hôm qua rất ngon."
+  },
+  {
+   "id": "bt11_5",
+   "number": 5,
+   "firstSentence": "I was waiting for a man. He helped a lot when I was in Ha Noi. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "I was waiting for a man ______",
+   "answer": "I was waiting for a man who helped a lot when I was in Ha Noi.",
+   "acceptedAnswers": [
+    "I was waiting for a man who helped a lot when I was in Ha Noi.",
+    "who helped a lot when I was in Ha Noi.",
+    "I was waiting for a man that helped a lot when I was in Ha Noi.",
+    "that helped a lot when I was in Ha Noi."
+   ],
+   "explanation": "Danh từ chỉ người 'a man' đứng làm chủ ngữ cho hành động 'helped', nên dùng 'who' hoặc 'that'. Không thể lược bỏ đại từ quan hệ trong trường hợp này.",
+   "hint": "Dùng đại từ quan hệ chỉ người làm chủ ngữ ngay sau 'a man'.",
+   "translation": "Dịch: Tôi đang đợi một người đàn ông đã giúp đỡ rất nhiều khi tôi ở Hà Nội."
+  },
+  {
+   "id": "bt11_6",
+   "number": 6,
+   "firstSentence": "The girl is now in hospital. She was injured in the accident. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl who was injured in the accident is now in hospital.",
+   "acceptedAnswers": [
+    "The girl who was injured in the accident is now in hospital.",
+    "who was injured in the accident is now in hospital.",
+    "The girl that was injured in the accident is now in hospital.",
+    "that was injured in the accident is now in hospital."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định giải thích cho 'The girl' ở vị trí chủ ngữ nên dùng 'who' hoặc 'that'. Phần vị ngữ chính 'is now in hospital' đặt ở cuối câu.",
+   "hint": "Chèn mệnh đề quan hệ bị động chỉ người ngay sau 'The girl' trước động từ 'is'.",
+   "translation": "Dịch: Cô gái bị thương trong vụ tai nạn hiện đang ở bệnh viện."
+  },
+  {
+   "id": "bt11_7",
+   "number": 7,
+   "firstSentence": "Nam is a good student. He always gets good grades. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam is a good student ______",
+   "answer": "Nam is a good student who always gets good grades.",
+   "acceptedAnswers": [
+    "Nam is a good student who always gets good grades.",
+    "who always gets good grades.",
+    "Nam is a good student that always gets good grades.",
+    "that always gets good grades."
+   ],
+   "explanation": "Trong văn luyện thi lớp 10 đại trà, mệnh đề quan hệ xác định sau danh từ chỉ người dùng 'who' hoặc 'that'. Giữ nguyên thì hiện tại đơn của động từ 'gets'.",
+   "hint": "Dùng mệnh đề quan hệ chỉ người làm chủ ngữ nối trực tiếp sau 'a good student'.",
+   "translation": "Dịch: Nam là một học sinh giỏi luôn đạt điểm cao."
+  },
+  {
+   "id": "bt11_8",
+   "number": 8,
+   "firstSentence": "Tet is a festival. It often occurs in late January or early February. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tet is a festival ______",
+   "answer": "Tet is a festival which often occurs in late January or early February.",
+   "acceptedAnswers": [
+    "Tet is a festival which often occurs in late January or early February.",
+    "which often occurs in late January or early February.",
+    "Tet is a festival that often occurs in late January or early February.",
+    "that often occurs in late January or early February."
+   ],
+   "explanation": "Danh từ chỉ vật 'a festival' làm chủ ngữ của 'occurs', nên dùng 'which' hoặc 'that'. Không lược bỏ đại từ quan hệ khi nó giữ chức năng chủ ngữ.",
+   "hint": "Dùng đại từ quan hệ chỉ vật làm chủ ngữ ngay sau 'a festival'.",
+   "translation": "Dịch: Tết là một lễ hội thường diễn ra vào cuối tháng Một hoặc đầu tháng Hai."
+  },
+  {
+   "id": "bt11_9",
+   "number": 9,
+   "firstSentence": "Easter is a joyful festival. It happens in late March or early April. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "Easter is a joyful festival ______",
+   "answer": "Easter is a joyful festival which happens in late March or early April.",
+   "acceptedAnswers": [
+    "Easter is a joyful festival which happens in late March or early April.",
+    "which happens in late March or early April.",
+    "Easter is a joyful festival that happens in late March or early April.",
+    "that happens in late March or early April."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định bổ sung thông tin cho 'a joyful festival' với đại từ 'which' hoặc 'that'. Động từ 'happens' giữ nguyên chia theo ngôi thứ ba số ít.",
+   "hint": "Nối mệnh đề chỉ thời điểm diễn ra lễ hội bằng đại từ quan hệ chỉ vật.",
+   "translation": "Dịch: Lễ Phục sinh là một lễ hội vui tươi diễn ra vào cuối tháng Ba hoặc đầu tháng Tư."
+  },
+  {
+   "id": "bt11_10",
+   "number": 10,
+   "firstSentence": "The man is wearing a T-shirt. He is my uncle. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who is wearing a T-shirt is my uncle.",
+   "acceptedAnswers": [
+    "The man who is wearing a T-shirt is my uncle.",
+    "who is wearing a T-shirt is my uncle.",
+    "The man that is wearing a T-shirt is my uncle.",
+    "that is wearing a T-shirt is my uncle."
+   ],
+   "explanation": "'The man' là chủ ngữ của mệnh đề quan hệ 'is wearing a T-shirt' nên dùng 'who' hoặc 'that'. Động từ chính của câu là 'is my uncle'.",
+   "hint": "Đặt mệnh đề quan hệ chỉ người ngay sau 'The man' rồi hoàn tất mệnh đề chính.",
+   "translation": "Dịch: Người đàn ông đang mặc áo phông là chú của tôi."
+  },
+  {
+   "id": "bt11_11",
+   "number": 11,
+   "firstSentence": "I like reading magazines. Magazines tell about different festivals in the world. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "I like reading magazines ______",
+   "answer": "I like reading magazines which tell about different festivals in the world.",
+   "acceptedAnswers": [
+    "I like reading magazines which tell about different festivals in the world.",
+    "which tell about different festivals in the world.",
+    "I like reading magazines that tell about different festivals in the world.",
+    "that tell about different festivals in the world."
+   ],
+   "explanation": "Danh từ số nhiều 'magazines' làm chủ ngữ cho 'tell', nên dùng 'which' hoặc 'that' để thay thế. Giữ nguyên cấu trúc hiện tại đơn của câu.",
+   "hint": "Thay 'Magazines' lặp lại bằng đại từ quan hệ chỉ vật sau 'magazines'.",
+   "translation": "Dịch: Tôi thích đọc các tạp chí nói về những lễ hội khác nhau trên thế giới."
+  },
+  {
+   "id": "bt11_12",
+   "number": 12,
+   "firstSentence": "The woman is standing near the table. She is my new English teacher. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman ______",
+   "answer": "The woman who is standing near the table is my new English teacher.",
+   "acceptedAnswers": [
+    "The woman who is standing near the table is my new English teacher.",
+    "who is standing near the table is my new English teacher.",
+    "The woman that is standing near the table is my new English teacher.",
+    "that is standing near the table is my new English teacher."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định thay thế cho 'She' bằng 'who' hoặc 'that'. Phần vị ngữ chính 'is my new English teacher' đứng sau mệnh đề quan hệ.",
+   "hint": "Dùng mệnh đề quan hệ chỉ người ngay sau 'The woman' trước động từ 'is'.",
+   "translation": "Dịch: Người phụ nữ đang đứng gần cái bàn là giáo viên tiếng Anh mới của tôi."
+  },
+  {
+   "id": "bt11_13",
+   "number": 13,
+   "firstSentence": "The bus goes to the airport. It runs every half hour. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "The bus ______",
+   "answer": "The bus which goes to the airport runs every half hour.",
+   "acceptedAnswers": [
+    "The bus which goes to the airport runs every half hour.",
+    "which goes to the airport runs every half hour.",
+    "The bus that goes to the airport runs every half hour.",
+    "that goes to the airport runs every half hour."
+   ],
+   "explanation": "'The bus' làm chủ ngữ của mệnh đề quan hệ 'runs every half hour' nên dùng 'which' hoặc 'that'. Động từ chính của câu là 'goes to the airport'.",
+   "hint": "Nối mệnh đề chỉ tần suất chạy xe buýt bằng đại từ quan hệ chỉ vật ngay sau 'The bus'.",
+   "translation": "Dịch: Xe buýt đi ra sân bay chạy cứ nửa tiếng một chuyến."
+  },
+  {
+   "id": "bt11_14",
+   "number": 14,
+   "firstSentence": "The girl is happy. She won the race. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl who won the race is happy.",
+   "acceptedAnswers": [
+    "The girl who won the race is happy.",
+    "who won the race is happy.",
+    "The girl that won the race is happy.",
+    "that won the race is happy."
+   ],
+   "explanation": "Đại từ quan hệ 'who' hoặc 'that' thay thế cho 'She' làm chủ ngữ của 'won the race'. Giữ nguyên thì quá khứ đơn trong mệnh đề quan hệ.",
+   "hint": "Chèn mệnh đề quan hệ chỉ người vào sau 'The girl' trước 'is happy'.",
+   "translation": "Dịch: Cô gái đã thắng cuộc đua đang rất vui."
+  },
+  {
+   "id": "bt11_15",
+   "number": 15,
+   "firstSentence": "The student is from China. He sits next to me. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The student ______",
+   "answer": "The student who sits next to me is from China.",
+   "acceptedAnswers": [
+    "The student who sits next to me is from China.",
+    "who sits next to me is from China.",
+    "The student that sits next to me is from China.",
+    "that sits next to me is from China."
+   ],
+   "explanation": "'The student' là chủ ngữ của 'sits next to me' nên dùng 'who' hoặc 'that'. Mệnh đề chính giữ nguyên 'is from China'.",
+   "hint": "Dùng mệnh đề quan hệ chỉ người sau 'The student' để gộp thông tin ngồi cạnh.",
+   "translation": "Dịch: Học sinh ngồi cạnh tôi đến từ Trung Quốc."
+  },
+  {
+   "id": "bt11_16",
+   "number": 16,
+   "firstSentence": "The woman was polite. She answered the phone. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman ______",
+   "answer": "The woman who answered the phone was polite.",
+   "acceptedAnswers": [
+    "The woman who answered the phone was polite.",
+    "who answered the phone was polite.",
+    "The woman that answered the phone was polite.",
+    "that answered the phone was polite."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định dùng 'who' hoặc 'that' để thay thế 'She' ở vị trí chủ ngữ. Động từ chính của câu là 'was polite'.",
+   "hint": "Nối mệnh đề chỉ hành động trả lời điện thoại ngay sau 'The woman'.",
+   "translation": "Dịch: Người phụ nữ trả lời điện thoại rất lịch sự."
+  },
+  {
+   "id": "bt11_17",
+   "number": 17,
+   "firstSentence": "The student is in my class. He is walking with Ann. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The student ______",
+   "answer": "The student who is walking with Ann is in my class.",
+   "acceptedAnswers": [
+    "The student who is walking with Ann is in my class.",
+    "who is walking with Ann is in my class.",
+    "The student that is walking with Ann is in my class.",
+    "that is walking with Ann is in my class."
+   ],
+   "explanation": "'The student' làm chủ ngữ cho 'is walking with Ann', nên dùng 'who' hoặc 'that'. Phần còn lại của câu chính giữ nguyên.",
+   "hint": "Đặt mệnh đề quan hệ chỉ người ngay sau 'The student' trước 'is in my class'.",
+   "translation": "Dịch: Học sinh đang đi cùng Ann học cùng lớp với tôi."
+  },
+  {
+   "id": "bt11_18",
+   "number": 18,
+   "firstSentence": "The police caught the thief. He stole the money. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The police caught the thief ______",
+   "answer": "The police caught the thief who stole the money.",
+   "acceptedAnswers": [
+    "The police caught the thief who stole the money.",
+    "who stole the money.",
+    "The police caught the thief that stole the money.",
+    "that stole the money."
+   ],
+   "explanation": "Danh từ chỉ người 'the thief' làm chủ ngữ của 'stole the money' nên dùng 'who' hoặc 'that'. Câu giữ nguyên cấu trúc mệnh đề chính ở đầu.",
+   "hint": "Dùng đại từ quan hệ chỉ người làm chủ ngữ ngay sau 'the thief'.",
+   "translation": "Dịch: Cảnh sát đã bắt kẻ trộm đã lấy cắp số tiền đó."
+  },
+  {
+   "id": "bt11_19",
+   "number": 19,
+   "firstSentence": "This is the astronaut. He flew into space in 1968. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "This is the astronaut ______",
+   "answer": "This is the astronaut who flew into space in 1968.",
+   "acceptedAnswers": [
+    "This is the astronaut who flew into space in 1968.",
+    "who flew into space in 1968.",
+    "This is the astronaut that flew into space in 1968.",
+    "that flew into space in 1968."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định thay thế cho 'He' bằng 'who' hoặc 'that'. Giữ nguyên thì quá khứ đơn 'flew into space in 1968'.",
+   "hint": "Nối mệnh đề chỉ sự kiện năm 1968 bằng đại từ quan hệ chỉ người sau 'the astronaut'.",
+   "translation": "Dịch: Đây là nhà du hành vũ trụ đã bay vào không gian năm 1968."
+  },
+  {
+   "id": "bt11_20",
+   "number": 20,
+   "firstSentence": "I like the songs. They tell about life in the country. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "I like the songs ______",
+   "answer": "I like the songs which tell about life in the country.",
+   "acceptedAnswers": [
+    "I like the songs which tell about life in the country.",
+    "which tell about life in the country.",
+    "I like the songs that tell about life in the country.",
+    "that tell about life in the country."
+   ],
+   "explanation": "Danh từ chỉ vật 'the songs' là chủ ngữ của 'tell about life in the country', dùng 'which' hoặc 'that'. Không lược bỏ đại từ quan hệ khi làm chủ ngữ.",
+   "hint": "Thay 'They' bằng đại từ quan hệ chỉ vật ngay sau 'the songs'.",
+   "translation": "Dịch: Tôi thích những bài hát nói về cuộc sống ở vùng quê."
+  },
+  {
+   "id": "bt11_21",
+   "number": 21,
+   "firstSentence": "The book was written by a famous author. It became a best seller. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "The book ______",
+   "answer": "The book which was written by a famous author became a best seller.",
+   "acceptedAnswers": [
+    "The book which was written by a famous author became a best seller.",
+    "which was written by a famous author became a best seller.",
+    "The book that was written by a famous author became a best seller.",
+    "that was written by a famous author became a best seller."
+   ],
+   "explanation": "'The book' làm chủ ngữ cho mệnh đề bị động 'was written by a famous author' nên dùng 'which' hoặc 'that'. Động từ chính của câu là 'became a best seller'.",
+   "hint": "Chèn mệnh đề quan hệ bị động chỉ vật sau 'The book' trước 'became a best seller'.",
+   "translation": "Dịch: Quyển sách được viết bởi một tác giả nổi tiếng đã trở thành sách bán chạy."
+  },
+  {
+   "id": "bt11_22",
+   "number": 22,
+   "firstSentence": "We visited the people. They are homeless after the flood. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "We visited the people ______",
+   "answer": "We visited the people who are homeless after the flood.",
+   "acceptedAnswers": [
+    "We visited the people who are homeless after the flood.",
+    "who are homeless after the flood.",
+    "We visited the people that are homeless after the flood.",
+    "that are homeless after the flood."
+   ],
+   "explanation": "Danh từ chỉ người 'the people' đóng vai trò chủ ngữ của 'are homeless after the flood', nên dùng 'who' hoặc 'that'. Giữ nguyên thì hiện tại đơn.",
+   "hint": "Dùng đại từ quan hệ chỉ người làm chủ ngữ ngay sau 'the people'.",
+   "translation": "Dịch: Chúng tôi đã đến thăm những người mất nhà cửa sau trận lũ."
+  },
+  {
+   "id": "bt11_23",
+   "number": 23,
+   "firstSentence": "The boy is the travel agent. He is checking the tickets. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy ______",
+   "answer": "The boy who is checking the tickets is the travel agent.",
+   "acceptedAnswers": [
+    "The boy who is checking the tickets is the travel agent.",
+    "who is checking the tickets is the travel agent.",
+    "The boy that is checking the tickets is the travel agent.",
+    "that is checking the tickets is the travel agent."
+   ],
+   "explanation": "'The boy' làm chủ ngữ của 'is checking the tickets' nên dùng 'who' hoặc 'that'. Mệnh đề chính hoàn tất ở cuối câu.",
+   "hint": "Nối mệnh đề quan hệ chỉ người sau 'The boy' rồi kết thúc bằng 'is the travel agent'.",
+   "translation": "Dịch: Cậu bé đang kiểm tra vé là nhân viên đại lý du lịch."
+  },
+  {
+   "id": "bt11_24",
+   "number": 24,
+   "firstSentence": "The girl is Jane. She is the president of the club. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl who is the president of the club is Jane.",
+   "acceptedAnswers": [
+    "The girl who is the president of the club is Jane.",
+    "who is the president of the club is Jane.",
+    "The girl that is the president of the club is Jane.",
+    "that is the president of the club is Jane."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định dùng 'who' hoặc 'that' để thay thế 'She' làm chủ ngữ của 'is the president of the club'. Động từ chính giữ nguyên 'is Jane'.",
+   "hint": "Đặt mệnh đề quan hệ chỉ người sau 'The girl' trước 'is Jane'.",
+   "translation": "Dịch: Cô gái là chủ tịch câu lạc bộ chính là Jane."
+  },
+  {
+   "id": "bt11_25",
+   "number": 25,
+   "firstSentence": "The man is a famous actor. You met him at the party last night. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who you met at the party last night is a famous actor.",
+   "acceptedAnswers": [
+    "The man who you met at the party last night is a famous actor.",
+    "who you met at the party last night is a famous actor.",
+    "The man that you met at the party last night is a famous actor.",
+    "that you met at the party last night is a famous actor.",
+    "The man whom you met at the party last night is a famous actor.",
+    "whom you met at the party last night is a famous actor.",
+    "The man you met at the party last night is a famous actor.",
+    "you met at the party last night is a famous actor."
+   ],
+   "explanation": "'The man' là tân ngữ của 'met' nên có thể dùng 'who', 'whom', 'that' hoặc lược bỏ đại từ quan hệ. Mệnh đề chính 'is a famous actor' đặt ở cuối câu.",
+   "hint": "Dùng đại từ quan hệ chỉ người ở vị trí tân ngữ (hoặc lược bỏ) để gộp câu gặp gỡ tối qua.",
+   "translation": "Dịch: Người đàn ông mà bạn đã gặp ở bữa tiệc tối qua là một diễn viên nổi tiếng."
+  }
+ ]
+}

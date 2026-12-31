@@ -1,0 +1,47 @@
+{
+ "lesson": "Chuyên đề 10: Đọc hiểu điền từ",
+ "description": "Đọc đoạn văn, thông báo, quảng cáo và chọn từ/cụm từ đúng cho mỗi chỗ trống.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Đọc điền từ: Newquay"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. Đọc điền từ: Talent show"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Đọc điền từ: The English Channel"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Đọc điền từ: Why all men should study"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Đọc điền từ: Reducing pollution"
+  },
+  {
+   "file": "BT6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 6. Đọc điền từ: Waiting for the bus"
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Đọc điền từ: Moon Photography Club"
+  },
+  {
+   "file": "BT8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 8. Đọc điền từ: Teenagers Wanted!"
+  }
+ ]
+}

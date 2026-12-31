@@ -1,0 +1,83 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Brenda doesn't have her own locker at school, and she really wants to have one.",
+   "keyword": "",
+   "secondSentenceTemplate": "Brenda wishes she ______",
+   "answer": "Brenda wishes she had her own locker at school.",
+   "acceptedAnswers": [
+    "Brenda wishes she had her own locker at school.",
+    "had her own locker at school.",
+    "Brenda wishes she had her own locker.",
+    "had her own locker.",
+    "Brenda wishes she had a locker of her own at school.",
+    "had a locker of her own at school.",
+    "Brenda wishes she could have her own locker at school.",
+    "could have her own locker at school."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 TP.HCM năm học 2026–2027 (bản đánh máy lại, ảnh không có phần đầu đề của Sở)\nCâu gốc nói về tình huống hiện tại nên dùng cấu trúc wish + S + past simple (had) hoặc could have. Các đáp án cho sẵn đều đúng ngữ pháp và sát nghĩa.",
+   "hint": "Dùng câu ước ở hiện tại với wish + S + V2/ed (hoặc could + V) để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Brenda ước cô ấy có tủ đồ riêng ở trường."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 38. It doesn't matter to Lucie to help her friends with exercises after class.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lucie doesn't mind ______",
+   "answer": "Lucie doesn't mind helping her friends with exercises after class.",
+   "acceptedAnswers": [
+    "Lucie doesn't mind helping her friends with exercises after class.",
+    "helping her friends with exercises after class.",
+    "Lucie does not mind helping her friends with exercises after class.",
+    "Lucie doesn't mind helping her friends with their exercises after class.",
+    "helping her friends with their exercises after class.",
+    "Lucie does not mind helping her friends with their exercises after class."
+   ],
+   "explanation": "'It doesn't matter to someone to do something' tương đương với 'not mind doing something'. Đáp án giữ đúng động từ V-ing và bổ ngữ sau đó.",
+   "hint": "Dùng cấu trúc mind + V-ing để diễn tả việc không ngại làm gì.",
+   "translation": "Dịch: Lucie không ngại giúp các bạn làm bài tập sau giờ học."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 39. There are no roses left in the shop.",
+   "keyword": "",
+   "secondSentenceTemplate": "The shop has run ______",
+   "answer": "The shop has run out of roses.",
+   "acceptedAnswers": [
+    "The shop has run out of roses.",
+    "out of roses.",
+    "The shop has run out of roses now.",
+    "out of roses now."
+   ],
+   "explanation": "'There are no ... left' chuyển sang thì hiện tại hoàn thành với 'run out of' cho thấy nguồn cung đã cạn. Các đáp án cho sẵn đều chuẩn xác.",
+   "hint": "Dùng cụm động từ run out of + N để diễn tả tình trạng hết sạch thứ gì.",
+   "translation": "Dịch: Cửa hàng đã hết sạch hoa hồng."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Despite the practicality of the project, nobody wanted to carry it out.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the project was practical, nobody wanted to carry it out.",
+   "acceptedAnswers": [
+    "Although the project was practical, nobody wanted to carry it out.",
+    "the project was practical, nobody wanted to carry it out.",
+    "Although the project was practical, no one wanted to carry it out.",
+    "the project was practical, no one wanted to carry it out.",
+    "Although the project was very practical, nobody wanted to carry it out.",
+    "the project was very practical, nobody wanted to carry it out."
+   ],
+   "explanation": "Danh từ 'the practicality of the project' được chuyển thành mệnh đề 'the project was practical' sau Although. Vế sau giữ nguyên sắc thái tương phản.",
+   "hint": "Dùng liên từ Although + S + V (mệnh đề nhượng bộ) thay cho giới từ Despite + cụm danh từ.",
+   "translation": "Dịch: Mặc dù dự án có tính thực tế, không ai muốn thực hiện nó."
+  }
+ ]
+}

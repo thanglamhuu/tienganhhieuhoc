@@ -1,0 +1,32 @@
+{
+ "lesson": "Chuyên đề 7: Cụm động từ",
+ "description": "Các cụm động từ thông dụng (carry out, cut down on, find out, get on with, hand down…) qua trắc nghiệm và điền từ.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn đáp án đúng (cụm động từ)"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Hoàn thành câu với cụm động từ cho sẵn"
+  },
+  {
+   "file": "BT3_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 3. Hoàn thành câu với cụm động từ cho sẵn"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn đáp án đúng (cụm động từ) (phần 1)"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Chọn đáp án đúng (cụm động từ) (phần 2)"
+  }
+ ]
+}

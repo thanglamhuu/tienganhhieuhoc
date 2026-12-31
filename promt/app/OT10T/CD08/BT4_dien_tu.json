@@ -1,0 +1,505 @@
+{
+ "title": "BT 4. Cho dạng đúng của từ trong ngoặc (sức khỏe, văn hóa, cảm xúc)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt4_1",
+   "sentence": "Eating a balanced diet is a great [gap] for maintaining good health. (ACCOMPLISH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "accomplishment"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 8, bài IV Cấu trúc \"a + tính từ + danh từ\" đòi hỏi danh từ ở đây, nên chuyển động từ ACCOMPLISH thành danh từ đếm được accomplishment."
+    }
+   ],
+   "hint": "Sau cụm mạo từ và tính từ \"a great\" thường cần một danh từ đếm được số ít.",
+   "translation": "Dịch: Ăn uống cân bằng là một thành tựu tuyệt vời để duy trì sức khỏe tốt."
+  },
+  {
+   "id": "bt4_2",
+   "sentence": "Taking [gap] vitamins can help supplement your daily nutrition. (ADDITION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "additional"
+     ],
+     "explanation": "Trước danh từ số nhiều vitamins cần tính từ để chỉ mức độ bổ sung, nên dùng additional."
+    }
+   ],
+   "hint": "Vị trí đứng trước danh từ \"vitamins\" cần một tính từ bổ nghĩa.",
+   "translation": "Dịch: Uống thêm vitamin có thể giúp bổ sung dinh dưỡng hằng ngày cho bạn."
+  },
+  {
+   "id": "bt4_3",
+   "sentence": "Worrying about my health can cause a lot of [gap], so I try to stay calm. (ANXIOUS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "anxiety",
+      "anxieties"
+     ],
+     "explanation": "Sau a lot of là danh từ; chuyển tính từ ANXIOUS thành danh từ không đếm được anxiety hoặc số nhiều anxieties."
+    }
+   ],
+   "hint": "Sau cụm \"a lot of\" cần một danh từ chỉ trạng thái cảm xúc.",
+   "translation": "Dịch: Lo lắng về sức khỏe có thể gây ra nhiều bất an, vì vậy tôi cố gắng giữ bình tĩnh."
+  },
+  {
+   "id": "bt4_4",
+   "sentence": "The doctor assigned me a special exercise routine to improve my [gap] health. (PHYSICALLY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "physical"
+     ],
+     "explanation": "Dù từ gốc là trạng từ PHYSICALLY, vị trí trước danh từ health yêu cầu tính từ physical."
+    }
+   ],
+   "hint": "Trước danh từ \"health\" cần tính từ chứ không phải trạng từ.",
+   "translation": "Dịch: Bác sĩ giao cho tôi một bài tập đặc biệt để cải thiện sức khỏe thể chất."
+  },
+  {
+   "id": "bt4_5",
+   "sentence": "[gap] foods are bad for my health, so I try to eat healthy snacks. (FAT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Fatty"
+     ],
+     "explanation": "Tính từ fatty bổ nghĩa cho danh từ foods để chỉ thực phẩm nhiều chất béo; viết hoa đầu câu thành Fatty."
+    }
+   ],
+   "hint": "Đứng đầu câu làm chủ ngữ cho danh từ \"foods\", cần tính từ chỉ đặc điểm.",
+   "translation": "Dịch: Thực phẩm nhiều dầu mỡ có hại cho sức khỏe, nên tôi cố gắng ăn vặt lành mạnh."
+  },
+  {
+   "id": "bt4_6",
+   "sentence": "The [gap] amount of sleep I need is 7-8 hours to feel rested. (MINIMIZE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "minimum"
+     ],
+     "explanation": "Cần tính từ đứng trước danh từ amount để diễn đạt mức tối thiểu, nên dùng minimum thay vì động từ MINIMIZE."
+    }
+   ],
+   "hint": "Sau mạo từ \"The\" và trước danh từ \"amount\" cần tính từ chỉ mức giới hạn.",
+   "translation": "Dịch: Lượng giấc ngủ tối thiểu tôi cần là 7–8 tiếng để cảm thấy được nghỉ ngơi."
+  },
+  {
+   "id": "bt4_7",
+   "sentence": "Exercising [gap] helps me release endorphins and feel happy. (PHYSIC)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "physically"
+     ],
+     "explanation": "Trạng từ physically bổ nghĩa cho động từ exercising, chỉ cách thức vận động về mặt thể chất."
+    }
+   ],
+   "hint": "Động từ \"Exercising\" cần một trạng từ đi kèm để chỉ cách thức.",
+   "translation": "Dịch: Tập thể dục giúp tôi giải phóng endorphin và cảm thấy vui vẻ."
+  },
+  {
+   "id": "bt4_8",
+   "sentence": "Prioritizing self-care is essential for maintaining good [gap] health. (MENTALLY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "mental"
+     ],
+     "explanation": "Vị trí bổ nghĩa trực tiếp cho danh từ health cần tính từ mental, không dùng trạng từ MENTALLY."
+    }
+   ],
+   "hint": "Trước danh từ \"health\" cần tính từ chỉ khía cạnh tinh thần.",
+   "translation": "Dịch: Ưu tiên chăm sóc bản thân rất cần thiết để duy trì sức khỏe tinh thần tốt."
+  },
+  {
+   "id": "bt4_9",
+   "sentence": "It's a [gap] to floss regularly to keep my teeth and gums healthy. (PRIORITIZE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "priority"
+     ],
+     "explanation": "Sau mạo từ a cần danh từ priority để diễn đạt \"một việc ưu tiên\", chuyển từ động từ PRIORITIZE."
+    }
+   ],
+   "hint": "Sau \"It's a\" cần một danh từ đếm được số ít.",
+   "translation": "Dịch: Dùng chỉ nha khoa đều đặn là một ưu tiên để giữ răng và nướu khỏe mạnh."
+  },
+  {
+   "id": "bt4_10",
+   "sentence": "A [gap] lifestyle includes getting enough physical activity. (HEALTH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "healthy"
+     ],
+     "explanation": "Tính từ healthy bổ nghĩa cho lifestyle để chỉ lối sống lành mạnh."
+    }
+   ],
+   "hint": "Trước danh từ \"lifestyle\" cần tính từ mang nghĩa tích cực, tốt cho sức khỏe.",
+   "translation": "Dịch: Một lối sống lành mạnh bao gồm việc vận động thể chất đầy đủ."
+  },
+  {
+   "id": "bt4_11",
+   "sentence": "I [gap] getting enough sleep to ensure I'm mentally sharp for work. (PRIORITY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "prioritize"
+     ],
+     "explanation": "Câu thiếu vị ngữ sau chủ ngữ I, nên chuyển danh từ PRIORITY thành động từ prioritize."
+    }
+   ],
+   "hint": "Sau chủ ngữ \"I\" ở thì hiện tại đơn cần một động từ chính.",
+   "translation": "Dịch: Tôi ưu tiên ngủ đủ giấc để đảm bảo đầu óc minh mẫn khi làm việc."
+  },
+  {
+   "id": "bt4_12",
+   "sentence": "Her grandmother made a significant [gap] to the local museum by donating old photographs. (CONTRIBUTE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "contribution"
+     ],
+     "explanation": "Cụm \"make a + tính từ + danh từ\" cần danh từ contribution để chỉ sự đóng góp."
+    }
+   ],
+   "hint": "Sau cụm \"a significant\" cần danh từ đếm được số ít làm tân ngữ cho \"made\".",
+   "translation": "Dịch: Bà của cô ấy đã đóng góp đáng kể cho bảo tàng địa phương bằng cách tặng các bức ảnh cũ."
+  },
+  {
+   "id": "bt4_13",
+   "sentence": "[gap], the story is about a young girl who finds a hidden treasure. (BASIC)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Basically"
+     ],
+     "explanation": "Trạng từ Basically đứng đầu câu để tóm lược ý chính một cách cơ bản."
+    }
+   ],
+   "hint": "Đứng đầu câu, tách biệt bằng dấu phẩy, cần trạng từ nhận định cả mệnh đề.",
+   "translation": "Dịch: Về cơ bản, câu chuyện kể về một cô gái trẻ tìm thấy kho báu giấu kín."
+  },
+  {
+   "id": "bt4_14",
+   "sentence": "They visited several [gap] sites during their trip to Rome. (HISTORY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "historical"
+     ],
+     "explanation": "Tính từ historical dùng cho địa điểm, công trình có giá trị lịch sử; phân biệt với historic (mang tính bước ngoặt)."
+    }
+   ],
+   "hint": "Trước danh từ \"sites\" (di tích/địa điểm) cần tính từ thuộc về lịch sử.",
+   "translation": "Dịch: Họ đã thăm vài địa điểm mang tính lịch sử trong chuyến đi Rome."
+  },
+  {
+   "id": "bt4_15",
+   "sentence": "The [gap] of the old town has not changed much over the years. (APPEAR)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "appearance"
+     ],
+     "explanation": "Cấu trúc \"The + danh từ + of\" yêu cầu danh từ appearance để chỉ diện mạo của thị trấn."
+    }
+   ],
+   "hint": "Sau mạo từ \"The\" và trước giới từ \"of\" cần một danh từ.",
+   "translation": "Dịch: Diện mạo của thị trấn cổ không thay đổi nhiều qua năm tháng."
+  },
+  {
+   "id": "bt4_16",
+   "sentence": "The villagers built strong fences for the [gap] of their homes and crops. (PROTECT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "protection"
+     ],
+     "explanation": "Sau mạo từ xác định the trong cụm \"for the ... of\" cần danh từ protection."
+    }
+   ],
+   "hint": "Sau giới từ \"the\" và trước \"of\" cần danh từ chỉ hành động bảo vệ.",
+   "translation": "Dịch: Dân làng dựng hàng rào chắc chắn để bảo vệ nhà cửa và mùa màng."
+  },
+  {
+   "id": "bt4_17",
+   "sentence": "They wore [gap] costumes during the festival to celebrate their heritage. (TRADITION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "traditional"
+     ],
+     "explanation": "Tính từ traditional bổ nghĩa cho costumes để chỉ trang phục truyền thống."
+    }
+   ],
+   "hint": "Trước danh từ \"costumes\" cần tính từ chỉ nét văn hóa lâu đời.",
+   "translation": "Dịch: Họ mặc trang phục truyền thống trong lễ hội để tôn vinh di sản của mình."
+  },
+  {
+   "id": "bt4_18",
+   "sentence": "The region is very [gap] with many high peaks and deep valleys. (MOUNTAIN)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "mountainous"
+     ],
+     "explanation": "Sau \"is very\" cần tính từ mountainous để chỉ vùng có nhiều núi."
+    }
+   ],
+   "hint": "Sau động từ liên kết \"is\" và trạng từ \"very\" cần tính từ miêu tả địa hình.",
+   "translation": "Dịch: Vùng này rất nhiều đồi núi với nhiều đỉnh cao và thung lũng sâu."
+  },
+  {
+   "id": "bt4_19",
+   "sentence": "They took part in [gap] activities to learn about the local history. (CULTURE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cultural"
+     ],
+     "explanation": "Tính từ cultural bổ nghĩa cho activities để chỉ các hoạt động văn hóa."
+    }
+   ],
+   "hint": "Trước danh từ \"activities\" cần tính từ thuộc lĩnh vực văn hóa.",
+   "translation": "Dịch: Họ tham gia các hoạt động văn hóa để tìm hiểu lịch sử địa phương."
+  },
+  {
+   "id": "bt4_20",
+   "sentence": "The old stories and customs keep the history of the village [gap]. (LIVELY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "alive"
+     ],
+     "explanation": "Sau \"keep the history ...\" cần tính từ vị ngữ alive (còn sống, còn tồn tại), không dùng LIVELY."
+    }
+   ],
+   "hint": "Cấu trúc \"keep + tân ngữ + tính từ\" yêu cầu tính từ vị ngữ chỉ trạng thái tồn tại.",
+   "translation": "Dịch: Những câu chuyện và phong tục xưa giữ cho lịch sử ngôi làng luôn sống động."
+  },
+  {
+   "id": "bt4_21",
+   "sentence": "The breathtaking view from the mountaintop was truly [gap]; it left me in awe of the beauty of nature. (AMAZE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "amazing"
+     ],
+     "explanation": "Tính từ đuôi -ing amazing dùng để miêu tả sự vật/cảnh tượng gây ấn tượng mạnh."
+    }
+   ],
+   "hint": "Sau trạng từ \"truly\" miêu tả sự vật (\"the view\"), cần tính từ gây cảm xúc.",
+   "translation": "Dịch: Khung cảnh ngoạn mục từ đỉnh núi thực sự tuyệt vời; nó khiến tôi choáng ngợp trước vẻ đẹp thiên nhiên."
+  },
+  {
+   "id": "bt4_22",
+   "sentence": "The doctor was unable to offer him immediate help, so he felt [gap] and frustrated. (HELP)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "helpless"
+     ],
+     "explanation": "Song hành với tính từ frustrated là tính từ helpless để diễn đạt cảm giác không thể tự cứu/không có trợ giúp."
+    }
+   ],
+   "hint": "Sau \"felt\" nối với \"and frustrated\" (tính từ tiêu cực), cần tính từ mang nghĩa bất lực.",
+   "translation": "Dịch: Bác sĩ không thể giúp anh ấy ngay lập tức, nên anh ấy cảm thấy bất lực và bực bội."
+  },
+  {
+   "id": "bt4_23",
+   "sentence": "Forgetting my lines during the school play made me so [gap]. (EMBARRASS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "embarrassed"
+     ],
+     "explanation": "Tính từ embarrassed diễn tả cảm xúc xấu hổ, ngượng ngùng của chủ thể me."
+    }
+   ],
+   "hint": "Sau \"made me so\" diễn tả cảm xúc của người nói, cần tính từ đuôi -ed.",
+   "translation": "Dịch: Quên lời thoại trong vở kịch ở trường khiến tôi vô cùng xấu hổ."
+  },
+  {
+   "id": "bt4_24",
+   "sentence": "I find it easier to [gap] language patterns by practising speaking with native speakers. (MEMORY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "memorize"
+     ],
+     "explanation": "Cấu trúc \"be + adj + to V\" đòi hỏi động từ memorize (ghi nhớ), chuyển từ danh từ MEMORY."
+    }
+   ],
+   "hint": "Sau \"to\" trong cấu trúc \"easier to + V\" cần động từ nguyên mẫu.",
+   "translation": "Dịch: Tôi thấy dễ ghi nhớ mẫu ngôn ngữ hơn khi luyện nói với người bản xứ."
+  },
+  {
+   "id": "bt4_25",
+   "sentence": "Lan prefers to use her [gap] email for communication. (PERSON)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "personal"
+     ],
+     "explanation": "Tính từ personal bổ nghĩa cho email để chỉ email cá nhân."
+    }
+   ],
+   "hint": "Sau tính từ sở hữu \"her\" và trước danh từ \"email\" cần tính từ chỉ tính riêng tư.",
+   "translation": "Dịch: Lan thích dùng email cá nhân để liên lạc."
+  },
+  {
+   "id": "bt4_26",
+   "sentence": "In the supermarket, you can find [gap] fruits such as apples, bananas, and oranges. (VARY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "various"
+     ],
+     "explanation": "Tính từ various bổ nghĩa cho fruits để chỉ nhiều loại trái cây khác nhau."
+    }
+   ],
+   "hint": "Trước danh từ số nhiều \"fruits\" cần tính từ mang nghĩa đa dạng.",
+   "translation": "Dịch: Trong siêu thị, bạn có thể tìm thấy nhiều loại trái cây như táo, chuối và cam."
+  },
+  {
+   "id": "bt4_27",
+   "sentence": "My sister stayed up late watching an [gap] version of her favourite movie. (EXTEND)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "extended"
+     ],
+     "explanation": "Quá khứ phân từ extended đóng vai trò tính từ, chỉ phiên bản được kéo dài thời lượng."
+    }
+   ],
+   "hint": "Trước danh từ \"version\" cần tính từ phân từ chỉ bản được kéo dài.",
+   "translation": "Dịch: Chị tôi thức khuya xem bản kéo dài của bộ phim yêu thích."
+  },
+  {
+   "id": "bt4_28",
+   "sentence": "Elderly people may become [gap] on others for assistance with daily tasks. (DEPEND)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "dependent"
+     ],
+     "explanation": "Cụm \"be/become dependent on\" yêu cầu tính từ dependent để chỉ sự phụ thuộc."
+    }
+   ],
+   "hint": "Sau động từ liên kết \"become\" và trước giới từ \"on\" cần tính từ.",
+   "translation": "Dịch: Người cao tuổi có thể trở nên phụ thuộc vào người khác để hỗ trợ các công việc hằng ngày."
+  },
+  {
+   "id": "bt4_29",
+   "sentence": "Our company has a [gap] meeting room where important discussions take place. (PRIVACY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "private"
+     ],
+     "explanation": "Tính từ private bổ nghĩa cho meeting room để chỉ phòng họp riêng tư, không dùng danh từ PRIVACY."
+    }
+   ],
+   "hint": "Trước cụm danh từ \"meeting room\" cần tính từ chỉ tính riêng tư.",
+   "translation": "Dịch: Công ty chúng tôi có một phòng họp riêng tư nơi diễn ra các thảo luận quan trọng."
+  },
+  {
+   "id": "bt4_30",
+   "sentence": "I feel happy when I have the [gap] to express myself through art. (FREE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "freedom"
+     ],
+     "explanation": "Sau mạo từ xác định the cần danh từ freedom để chỉ quyền tự do."
+    }
+   ],
+   "hint": "Sau mạo từ \"the\" và trước động từ nguyên mẫu \"to express\" cần danh từ.",
+   "translation": "Dịch: Tôi cảm thấy vui khi có tự do thể hiện bản thân qua hội họa."
+  },
+  {
+   "id": "bt4_31",
+   "sentence": "The [gap] between summer and winter is the temperature. Summer is hot, and winter is cold. (DIFFER)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "difference"
+     ],
+     "explanation": "Cấu trúc \"The + danh từ + between A and B\" cần danh từ difference."
+    }
+   ],
+   "hint": "Sau mạo từ \"The\" và trước cụm \"between summer and winter\" cần danh từ.",
+   "translation": "Dịch: Sự khác biệt giữa mùa hè và mùa đông là nhiệt độ. Mùa hè nóng, còn mùa đông lạnh."
+  },
+  {
+   "id": "bt4_32",
+   "sentence": "Playing video games is a popular form of [gap] among teenagers nowadays. (ENTERTAIN)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "entertainment"
+     ],
+     "explanation": "Sau giới từ of cần danh từ entertainment để chỉ hình thức giải trí."
+    }
+   ],
+   "hint": "Sau giới từ \"of\" cần danh từ chỉ hoạt động giải trí.",
+   "translation": "Dịch: Chơi trò chơi điện tử là một hình thức giải trí phổ biến ở thanh thiếu niên ngày nay."
+  },
+  {
+   "id": "bt4_33",
+   "sentence": "She is fluent in three languages, which allows her to easily [gap] with people from different countries. (COMMUNICATION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "communicate"
+     ],
+     "explanation": "Cấu trúc \"to + (adv) + V\" cần động từ communicate, chuyển từ danh từ COMMUNICATION."
+    }
+   ],
+   "hint": "Sau \"to easily\" cần động từ nguyên mẫu chỉ hành động trao đổi.",
+   "translation": "Dịch: Cô ấy thông thạo ba ngôn ngữ, điều này giúp cô ấy dễ dàng giao tiếp với mọi người từ các quốc gia khác nhau."
+  }
+ ]
+}

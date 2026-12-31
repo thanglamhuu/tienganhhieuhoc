@@ -1,0 +1,47 @@
+{
+ "lesson": "[Ninh Bình] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Ninh Bình",
+ "description": "Đề thi chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh (chung) tỉnh Ninh Bình năm học 2026–2027 (60 phút): 30 câu trắc nghiệm, sắp xếp từ, hoàn thành câu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–12. Ngữ pháp và từ vựng"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–16. Đọc điền từ: City Sightseeing Adventure"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Biển báo và thông báo"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–23. Đọc hiểu: English – the international language of science"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–28. Đọc hiểu: The North American Odyssey"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–30. Sắp xếp câu thành đoạn văn / thư"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–33. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 34–36. Hoàn thành câu (không quá 5 từ)"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 37. I started using this social media app three months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "I have ______",
+   "answer": "I have used this social media app for three months.",
+   "acceptedAnswers": [
+    "I have used this social media app for three months.",
+    "used this social media app for three months.",
+    "I have been using this social media app for three months.",
+    "been using this social media app for three months.",
+    "I have used this social media app for 3 months.",
+    "used this social media app for 3 months.",
+    "I have been using this social media app for 3 months.",
+    "been using this social media app for 3 months."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2026–2027, Sở GD&ĐT Khánh Hòa (đề chính thức, mã đề 01)\nCấu trúc \"S + started + V-ing + time ago\" chuyển sang \"S + have/has + V3/ed (hoặc been V-ing) + for + khoảng thời gian\". Cả hai dạng hoàn thành và hoàn thành tiếp diễn đều tự nhiên với động từ \"use\".",
+   "hint": "Dùng thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với \"for + khoảng thời gian\" để diễn tả hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại.",
+   "translation": "Dịch: Tôi đã sử dụng ứng dụng mạng xã hội này được ba tháng."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 38. It's a pity I don't have a map of the city.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had a map of the city.",
+   "acceptedAnswers": [
+    "I wish I had a map of the city.",
+    "I had a map of the city.",
+    "I wish that I had a map of the city.",
+    "that I had a map of the city."
+   ],
+   "explanation": "Câu gốc nói về sự tiếc nuối ở hiện tại (\"don't have\"), nên khi viết lại với \"I wish\" ta lùi thì về quá khứ đơn (\"had\"). Có thể giữ hoặc lược \"that\" đều đúng ngữ pháp.",
+   "hint": "Dùng câu điều ước ở hiện tại với \"I wish (that) + S + V2/ed\" để diễn tả điều không có thật hoặc trái với hiện tại.",
+   "translation": "Dịch: Tôi ước mình có một bản đồ của thành phố."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 39. \"Why don't we visit the Royal Citadel first?\" Quang said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Quang suggested ______",
+   "answer": "Quang suggested visiting the Royal Citadel first.",
+   "acceptedAnswers": [
+    "Quang suggested visiting the Royal Citadel first.",
+    "visiting the Royal Citadel first.",
+    "Quang suggested that we should visit the Royal Citadel first.",
+    "that we should visit the Royal Citadel first.",
+    "Quang suggested that we visit the Royal Citadel first.",
+    "that we visit the Royal Citadel first.",
+    "Quang suggested we should visit the Royal Citadel first.",
+    "we should visit the Royal Citadel first.",
+    "Quang suggested we visit the Royal Citadel first.",
+    "we visit the Royal Citadel first."
+   ],
+   "explanation": "Câu gợi ý \"Why don't we + V...?\" chuyển sang câu tường thuật với \"suggest\" bằng danh động từ (V-ing) hoặc mệnh đề giả định dùng động từ nguyên mẫu (có thể thêm \"should\"). Trong chương trình phổ thông, dạng \"visited\" thường bị coi là không chuẩn.",
+   "hint": "Dùng cấu trúc \"suggest + V-ing\" hoặc \"suggest (that) + S + (should) + V nguyên mẫu\" để tường thuật lời gợi ý.",
+   "translation": "Dịch: Quang gợi ý nên tham quan Hoàng thành trước."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Her voice was so quiet that we could hardly hear her.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She has such a quiet voice that we could hardly hear her.",
+   "acceptedAnswers": [
+    "She has such a quiet voice that we could hardly hear her.",
+    "such a quiet voice that we could hardly hear her.",
+    "She has a voice so quiet that we could hardly hear her.",
+    "a voice so quiet that we could hardly hear her."
+   ],
+   "explanation": "Đổi \"Her voice was so quiet\" thành cụm danh từ làm tân ngữ \"has such a quiet voice\", giữ nguyên mệnh đề \"that\" chỉ kết quả. Để sát nghĩa và đúng thì với câu gốc, nên giữ \"could hardly hear her\".",
+   "hint": "Chuyển mệnh đề trạng ngữ chỉ kết quả sang cấu trúc \"such + (a/an) + adj + noun + that + S + V\".",
+   "translation": "Dịch: Cô ấy có giọng nói nhỏ đến mức chúng tôi hầu như không thể nghe thấy cô ấy."
+  }
+ ]
+}

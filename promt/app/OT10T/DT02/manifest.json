@@ -1,0 +1,42 @@
+{
+ "lesson": "[TP.HCM] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT TP.HCM",
+ "description": "Đề tuyển sinh vào lớp 10 môn Tiếng Anh TP.HCM năm học 2026–2027 (bản đánh máy lại), 40 câu: trắc nghiệm, đúng/sai, biến đổi từ, điền cụm từ, viết lại câu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–14. Chọn đáp án đúng (ngữ âm, từ vựng, ngữ pháp, giao tiếp)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Biển báo và thông báo"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–22. Đọc điền từ: Deepfake technology"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: Cliff Trail – the hike of a lifetime"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–34. Biến đổi từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 35–36. Điền cụm từ: habit"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

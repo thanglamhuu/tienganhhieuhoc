@@ -1,0 +1,556 @@
+{
+ "lesson": "Đề khảo sát THCS & THPT Nguyễn Siêu (Cầu Giấy) 2026–2027 – đề 1",
+ "order": 206,
+ "description": "Đề 40 câu trắc nghiệm theo form tuyển sinh vào 10 Hà Nội (60 phút).",
+ "source": "ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 44-49",
+ "notes": [
+  "Đề khảo sát (đề tham khảo) của Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), không phải đề của Sở; không gắn nhãn.",
+  "Đề không theo đúng thứ tự form Hà Nội: 1–2 phát âm, 3–7 đọc hiểu, 8–9 biển báo, 10–11 trọng âm, 12–19 câu đơn, 20–24 quảng cáo, 25–28 câu gần nghĩa/dựng câu, 29–32 điền cụm từ, 33–36 đọc điền từ, 37–38 sắp xếp, 39–40 tìm lỗi sai; chia exercise theo đầu mục thật.",
+  "Đáp án lấy theo bảng HƯỚNG DẪN CHẤM (tr. 49); đã tự giải lại toàn bộ.",
+  "⚠️ Sửa câu 22 (B thay D); câu 18 đổi phương án C cho khỏi hai đáp án đúng.",
+  "Sửa lỗi chữ của đề: die → the (câu 3), Fanning → Farming, In dial way → In this way, bỏ cụm lặp ở câu 37; bỏ watermark “ĐỀ THAM KHẢO” ở câu 7."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E2": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E3": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E4": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E5": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "7": "⚠️ Đề gốc có cả B (invented) và C (created) đều đúng; giữ đáp án gốc B, đổi phương án C “created” thành “located”."
+  },
+  "E6": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "3": "⚠️ Đáp án gốc ghi D (all), đúng là B (each) vì sau chỗ trống là danh từ số ít “student's”."
+  },
+  "E7": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E8": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E9": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E10": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E11": {
+   "1": "📌 Đề khảo sát Trường THCS và THPT Nguyễn Siêu (Cầu Giấy), đề 1 – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  }
+ },
+ "corrections": {
+  "E5": {
+   "7": "phương án C: created → located"
+  },
+  "E2": {
+   "0": "passage: Fanning → Farming, In dial way → In this way; câu 3: die → the"
+  },
+  "E10": {
+   "0": "bỏ cụm lặp “it was a beautiful” trong đoạn mở"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–2. Phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. ",
+     [
+      "purpo<u>s</u>e",
+      "surpri<u>s</u>e",
+      "cour<u>s</u>e",
+      "practi<u>s</u>e"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. ",
+     [
+      "c<u>o</u>mfortable",
+      "p<u>o</u>pular",
+      "h<u>o</u>liday",
+      "pr<u>o</u>blem"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 3–7. Đọc hiểu: Countryside living",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
+   "passage": "Living in the countryside is a calm and peaceful way of life, surrounded by nature’s beauty. It’s a place away from the busy city, where things are simpler and more relaxing. In the countryside, people often know each other well and help one another. The scenery is lovely, with big fields, rolling hills and rivers that wind through the land. Breathing in the fresh air feels great and seeing colorful flowers and green fields is <u>**fascinating**</u>. Animals, like cows, chickens and horses, are a common sight in the countryside. Farming is important here, as people grow crops and raise animals for their livelihood. The countryside also offers enjoyable activities, such as walking along peaceful roads, fishing in nearby lakes or going for hikes in beautiful places. Community events and festivals bring people together, where <u>**they**</u> celebrate traditions, show off local crafts and enjoy tasty food. In this way, countryside life is a peaceful and close-knit way of living, where nature’s beauty and a sense of community are cherished.",
+   "items": [
+    [
+     "Câu 3. Which of the following could be the best title for the passage?",
+     [
+      "The Ways for Helping Countryside People",
+      "The Barriers of Living in Countryside",
+      "The Peaceful Ways of Life in Cities",
+      "The Charms of Countryside Living"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. According to the passage, people in the countryside often ___.",
+     [
+      "know cities well",
+      "go to busy cities",
+      "need bigger fields",
+      "help one another"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. The word “<u>fascinating</u>” in the passage is closest in meaning to ___.",
+     [
+      "surprising",
+      "interesting",
+      "tiring",
+      "shocking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. The word “<u>they</u>” in the passage refers to ___.",
+     [
+      "festivals",
+      "events",
+      "people",
+      "places"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. According to the passage, which of the following is NOT mentioned as an enjoyable activity in the countryside?",
+     [
+      "Walking along peaceful roads",
+      "Fishing in nearby lakes",
+      "Going for hikes",
+      "Raising animals"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 8–9. Biển báo, thông báo",
+   "instruction": "Chọn câu trả lời / ý nghĩa đúng của biển báo, thông báo.",
+   "items": [
+    [
+     "Câu 8. Thanh: \"What does this sign say, Emma?\" – Emma: \"___\"\n[img:/img/ot10t/KS06_8.png]",
+     [
+      "Candidates will design their future in 300 words.",
+      "Candidates will write about their future city within 300 words.",
+      "Candidates will talk about their city in the future in 5 hours.",
+      "Candidates will create their future city within 300 minutes."
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. What does this sign say?\n[img:/img/ot10t/KS06_9.png]",
+     [
+      "The product can last five days after opening.",
+      "The product should be stored in a refrigerator immediately.",
+      "The product doesn't have to be kept cool.",
+      "The product should be taken out of the fridge after five days."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 10–11. Trọng âm",
+   "instruction": "Chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 10. ",
+     [
+      "limitation",
+      "activity",
+      "emotional",
+      "environment"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. ",
+     [
+      "pollution",
+      "unlucky",
+      "volunteer",
+      "historic"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 12–19. Hoàn thành câu",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 12. My father ___ come to pick us up. He will let me know for sure later.",
+     [
+      "need",
+      "would",
+      "might",
+      "must"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. It was impossible for her to tell the truth so she had to ___ a story.",
+     [
+      "lie",
+      "invent",
+      "manage",
+      "combine"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. The children had ___ argument about what game to play.",
+     [
+      "the",
+      "a",
+      "an",
+      "no article"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. Many of the ___ for that movie were filmed here in this mountainous area.",
+     [
+      "scenes",
+      "sights",
+      "scenery",
+      "views"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. I will lend you my laptop ___ you promise to take good care of it.",
+     [
+      "unless",
+      "when",
+      "if",
+      "where"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. What time is the flight ___ to arrive?",
+     [
+      "due",
+      "thought",
+      "plan",
+      "bound"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Charles Dickens ___ many wonderful characters in his novels.",
+     [
+      "uncovered",
+      "invented",
+      "located",
+      "discovered"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. Andrea had a ___ in her hair yesterday.",
+     [
+      "bow yellow nice",
+      "bow nice yellow",
+      "yellow nice bow",
+      "nice yellow bow"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 20–24. Đọc điền từ: Intensive English Course",
+   "instruction": "Đọc quảng cáo và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "**INTENSIVE ENGLISH COURSE**\n\n**Location**: Bibury School, Malvern School, Trent College\n\n**Dates**: 30th June–25th August 2024\n\n**Ages**: 7–18 years old\n\n**Overview**:\n\nWelcome to our Intensive English Programme - the perfect choice for students looking to achieve specific language learning goals and (20) ___ rapid progress in their English proficiency! Our Intensive English Programme offers an additional 12 hours of English language instruction per week on top of our regular (21) ___ English course. These extra classes are held in small groups of three or four, allowing for a personalised learning experience that is tailored to (22) ___ student's individual needs.\n\n**Highlights**:\n\n* Residential accommodation\n* Full-board\n* 12 hours of intensive English (23) ___ small groups\n* A variety of indoor and outdoor (24) ___.\n* Two excursions per week",
+   "items": [
+    [
+     "Câu 20. ",
+     [
+      "finish",
+      "work",
+      "make",
+      "run"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. ",
+     [
+      "15 hours",
+      "15's hour",
+      "15-hour",
+      "15-hours"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. ",
+     [
+      "both",
+      "each",
+      "none",
+      "all"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. ",
+     [
+      "in",
+      "under",
+      "along",
+      "up"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. ",
+     [
+      "possibilities",
+      "difficulties",
+      "activities",
+      "abilities"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 25–28. Câu gần nghĩa, câu dựng từ gợi ý",
+   "instruction": "Chọn câu gần nghĩa nhất với câu gốc hoặc câu được viết đúng từ các từ gợi ý.",
+   "items": [
+    [
+     "Câu 25. She works all day, so she doesn't have time to play with her children.",
+     [
+      "If she works all day, she won't have time to play with her children.",
+      "She would have had time to play with her children if she didn't work all day.",
+      "If she didn't work all day, she would have time to play with her children.",
+      "She would have time to play with her children if she hadn't worked all day."
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. It takes my mum 20 minutes to get to work on foot.",
+     [
+      "My mum leaves the house at six twenty and goes to work.",
+      "My mum generally spends twenty minutes walking to work.",
+      "Twenty minutes is long enough for my mum to drive to work.",
+      "My mum wastes 20 minutes on the way to her work."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. not / forget / post / letter / give / you",
+     [
+      "Don't forget to post the letter I gave you.",
+      "Don't forget posting the letter I gave to you.",
+      "Don't forget and post the letter I gave you.",
+      "You don't forget to post the letter for you."
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. people / friendly / food / good",
+     [
+      "The people was friendly and the food were good.",
+      "The people are friendly and the food was good.",
+      "The people were friendly and the food was good.",
+      "The people were friendly but the food is good."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 29–32. Điền cụm từ vào đoạn: Antarctica",
+   "instruction": "Chọn cụm từ phù hợp điền vào mỗi chỗ trống trong đoạn văn.",
+   "passage": "**Antarctica**\n\nAntarctica is the coldest, emptiest, and driest place on Earth. Ninety-nine percent of Antarctica is covered by ice about 5 metres thick. The coldest temperature ever recorded on Earth was minus 89.2 degrees Celsius, registered on July 21, 1983, at Antarctica’s Vostok station. This continent is dry, windy, and very cold. Winds in some places (29) ___. There is an area called Dry Valleys that has not had rain for more than a million years!\n\nThe existence of Antarctica was completely unknown until the continent (30) ___. Antarctica doesn't have a government and belongs to no country. It is the only place in the world that (31) ___. There are 30 various countries that operate 80 research stations located around the continent. In summer, more than 4000 scientists from all over the world work in research stations. Tourists arrive here, too. More than 56,000 people (32) ___.",
+   "items": [
+    [
+     "Câu 29. Chỗ trống (29)",
+     [
+      "was first discovered in 1820.",
+      "is not ruled by any nation.",
+      "travelled to Antarctica during the 2018-2019 season.",
+      "can reach 320 km/h."
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. Chỗ trống (30)",
+     [
+      "was first discovered in 1820.",
+      "is not ruled by any nation.",
+      "travelled to Antarctica during the 2018-2019 season.",
+      "can reach 320 km/h."
+     ],
+     "A"
+    ],
+    [
+     "Câu 31. Chỗ trống (31)",
+     [
+      "was first discovered in 1820.",
+      "is not ruled by any nation.",
+      "travelled to Antarctica during the 2018-2019 season.",
+      "can reach 320 km/h."
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. Chỗ trống (32)",
+     [
+      "was first discovered in 1820.",
+      "is not ruled by any nation.",
+      "travelled to Antarctica during the 2018-2019 season.",
+      "can reach 320 km/h."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Câu 33–36. Đọc điền từ: London’s parks",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi chỗ trống.",
+   "passage": "London is famous (33) ___ its parks and gardens. Some of them belong to the Crown, but they are all open to the public, and the entrance is free of charge. In St James's Park, you can watch and feed swans, ducks, geese, and other water birds. Hyde Park (34) ___ to be a hunting ground and is still popular with horse riders.\n\nThose who like a good argument should go to the Speakers' Corner to listen to individuals (35) ___ speeches on various subjects. Regent's Park now houses London Zoo and open-air theatre where Shakespeare's plays are staged in summer. Not all the parks are in the city centre. Greenwich and Richmond are located in the suburbs. All these areas of green give the city dwellers an excellent (36) ___ to enjoy some peace away from traffic and crowded streets.",
+   "items": [
+    [
+     "Câu 33. ",
+     [
+      "by",
+      "for",
+      "from",
+      "with"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. ",
+     [
+      "should",
+      "ought",
+      "used",
+      "have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. ",
+     [
+      "doing",
+      "giving",
+      "taking",
+      "talking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 36. ",
+     [
+      "chance",
+      "knowledge",
+      "account",
+      "source"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Câu 37–38. Sắp xếp câu thành đoạn văn",
+   "instruction": "Chọn cách sắp xếp đúng các câu và câu kết phù hợp cho đoạn văn.",
+   "passage": "Last Sunday, Harry and his sister Emma went for a walk up a mountain near their house because it was a beautiful sunny day. ___ Dad picked Emma up and carried her down the hill.",
+   "items": [
+    [
+     "Câu 37. Put the sentences (a–d) in the correct order, then fill in the blank to make a logical text.\na. As they were walking down the mountain, Emma fell over and hurt her foot.\nb. After lunch, they decided to go home.\nc. At the top of the mountain, they ate their picnic, which was sandwiches, cake and lemonade.\nd. On the way up, they sang songs together and they were very happy.",
+     [
+      "a-d-c-b",
+      "d-a-c-b",
+      "d-c-b-a",
+      "b-a-d-c"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. Choose the sentence that can end the text (in Question 37) most appropriately.",
+     [
+      "After two hours, it began to get dark and the children were very afraid.",
+      "When they got home, everyone was very tired but happy.",
+      "Then they heard the sound of people talking and saw torch lights coming up the mountain.",
+      "Jack looked at Harry and the he looked at Emma."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "mcq",
+   "title": "Câu 39–40. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 39. Thu Hien <u>has</u> played <u>a saxophone</u> <u>since</u> she <u>was</u> only 10 years old.",
+     [
+      "has",
+      "was",
+      "a saxophone",
+      "since"
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. I haven't made <u>in</u> my mind <u>yet</u> on how <u>to celebrate</u> <u>my parents'</u> wedding anniversary.",
+     [
+      "yet",
+      "in",
+      "my parents'",
+      "to celebrate"
+     ],
+     "B"
+    ]
+   ]
+  }
+ ]
+}

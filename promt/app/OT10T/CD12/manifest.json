@@ -1,0 +1,77 @@
+{
+ "lesson": "Chuyên đề 12: Chuyển đổi câu",
+ "description": "So sánh kép, câu điều kiện loại 1, câu ước ở hiện tại, câu hỏi gián tiếp Yes/No, mệnh đề quan hệ who/which, mệnh đề trạng ngữ.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. So sánh kép: viết dạng đúng của tính từ trong ngoặc"
+  },
+  {
+   "file": "BT2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 2. So sánh kép: chọn đáp án đúng"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. So sánh kép: chọn câu gần nghĩa nhất"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Câu điều kiện loại 1: chia động từ trong ngoặc"
+  },
+  {
+   "file": "BT5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 5. Câu điều kiện loại 1: chọn câu gần nghĩa nhất"
+  },
+  {
+   "file": "BT6_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 6. Câu ước ở hiện tại: viết lại câu với \"wish\""
+  },
+  {
+   "file": "BT7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 7. Câu ước ở hiện tại: chọn câu gần nghĩa nhất"
+  },
+  {
+   "file": "BT8_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 8. Câu hỏi gián tiếp: sắp xếp từ thành câu"
+  },
+  {
+   "file": "BT9_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 9. Câu hỏi gián tiếp: chuyển câu hỏi Yes/No sang gián tiếp"
+  },
+  {
+   "file": "BT10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 10. Câu hỏi gián tiếp: chọn câu gần nghĩa nhất"
+  },
+  {
+   "file": "BT11_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 11. Mệnh đề quan hệ: nối câu với who / which"
+  },
+  {
+   "file": "BT12_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 12. Mệnh đề quan hệ: chọn câu gần nghĩa nhất"
+  },
+  {
+   "file": "BT13_viet_lai.json",
+   "type": "keyword",
+   "title": "BT 13. Mệnh đề trạng ngữ: nối câu với từ cho sẵn"
+  },
+  {
+   "file": "BT14_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 14. Mệnh đề trạng ngữ: chọn câu gần nghĩa nhất"
+  }
+ ]
+}

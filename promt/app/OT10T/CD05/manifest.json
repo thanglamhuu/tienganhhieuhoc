@@ -1,0 +1,52 @@
+{
+ "lesson": "Chuyên đề 5: Giới từ",
+ "description": "Giới từ chỉ thời gian (at, on, in, since, for, by…) và nơi chốn (at, on, in, next to, between, opposite…).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 1. Chọn giới từ đúng trong ngoặc"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Điền giới từ chỉ thời gian at / in / on"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn giới từ đúng trong ngoặc"
+  },
+  {
+   "file": "BT4_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 4. Điền giới từ chỉ nơi chốn at / in / on"
+  },
+  {
+   "file": "BT5_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 5. Điền giới từ chỉ thời gian at / in / on"
+  },
+  {
+   "file": "BT6_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 6. Điền at, on, in, by, for, since"
+  },
+  {
+   "file": "BT7_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 7. Điền giới từ chỉ nơi chốn"
+  },
+  {
+   "file": "BT8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 8. Chọn giới từ đúng"
+  },
+  {
+   "file": "BT9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 9. Chọn giới từ đúng"
+  }
+ ]
+}

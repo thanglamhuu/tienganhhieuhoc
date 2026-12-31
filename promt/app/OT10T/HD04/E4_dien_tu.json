@@ -1,0 +1,85 @@
+{
+ "title": "Câu 16–20. Cho dạng đúng của từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e4_1",
+   "sentence": "Câu 16. She is always very [gap] when driving in bad weather. (CARE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "careful"
+     ],
+     "explanation": "📌 Practice test 4 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 115–119 Sau \"is very\" cần tính từ chỉ tính cách/thái độ của người lái xe; \"careful\" (cẩn thận) phù hợp ngữ cảnh thời tiết xấu."
+    }
+   ],
+   "hint": "Sau động từ to be (is) và trạng từ chỉ mức độ (very) cần một tính từ.",
+   "translation": "Dịch: Cô ấy luôn rất cẩn thận khi lái xe trong thời tiết xấu."
+  },
+  {
+   "id": "e4_2",
+   "sentence": "Câu 17. [gap], he arrived just in time for the meeting. (LUCK)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Luckily"
+     ],
+     "explanation": "Đầu câu có dấu phẩy cần trạng từ bổ nghĩa cho toàn bộ mệnh đề; \"Luckily\" (may mắn thay) diễn tả sự việc thuận lợi."
+    }
+   ],
+   "hint": "Từ đứng đầu câu, tách biệt bằng dấu phẩy và bổ nghĩa cho cả mệnh đề thường là trạng từ.",
+   "translation": "Dịch: May mắn thay, anh ấy đã đến kịp giờ họp."
+  },
+  {
+   "id": "e4_3",
+   "sentence": "Câu 18. There is a big [gap] between the two brands in terms of quality. (COMPARE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "comparison"
+     ],
+     "explanation": "Cụm \"a big ___\" đòi hỏi danh từ số ít; \"comparison\" (sự so sánh) đúng cấu trúc \"comparison between A and B\"."
+    }
+   ],
+   "hint": "Sau mạo từ \"a\" và tính từ \"big\" cần một danh từ đếm được số ít.",
+   "translation": "Dịch: Có một sự so sánh lớn giữa hai thương hiệu về mặt chất lượng."
+  },
+  {
+   "id": "e4_4",
+   "sentence": "Câu 19. It is [gap] to interrupt someone when they are speaking. (POLITE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "impolite"
+     ],
+     "explanation": "Sau \"It is\" cần tính từ; hành động ngắt lời người khác mang nghĩa phủ định nên dùng tiền tố trái nghĩa \"impolite\" (bất lịch sự)."
+    }
+   ],
+   "hint": "Cấu trúc \"It is + adj + to V\" cần tính từ mang nghĩa trái ngược với phép lịch sự khi ngắt lời.",
+   "translation": "Dịch: Thật bất lịch sự khi ngắt lời người khác lúc họ đang nói."
+  },
+  {
+   "id": "e4_5",
+   "sentence": "Câu 20. The invention of the telephone was [gap] as a major breakthrough in communication technology. (RECOGNITION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "recognized",
+      "recognised"
+     ],
+     "explanation": "Câu mang nghĩa bị động (\"was ___ as\") nên cần quá khứ phân từ \"recognized/recognised\" (được công nhận)."
+    }
+   ],
+   "hint": "Cấu trúc bị động \"was + V3/ed + as\" đòi hỏi quá khứ phân từ.",
+   "translation": "Dịch: Phát minh ra điện thoại đã được công nhận là một bước đột phá lớn trong công nghệ truyền thông."
+  }
+ ]
+}

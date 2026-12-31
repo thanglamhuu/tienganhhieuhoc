@@ -1,0 +1,178 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. Nobody in my family is as tall as my brother.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother is ______",
+   "answer": "My brother is the tallest person in my family.",
+   "acceptedAnswers": [
+    "My brother is the tallest person in my family.",
+    "the tallest person in my family.",
+    "My brother is the tallest in my family.",
+    "the tallest in my family.",
+    "My brother is the tallest member of my family.",
+    "the tallest member of my family."
+   ],
+   "explanation": "📌 Practice test 1 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 103–107\nCâu gốc dùng so sánh bằng phủ định (not as tall as) để diễn đạt ý cao nhất. Khi chuyển sang so sánh nhất, ta dùng 'the tallest' kèm 'person/member in/of my family'.",
+   "hint": "Dùng so sánh nhất với tính từ dài/ngắn (the + adj-est) kết hợp danh từ chỉ người trong gia đình.",
+   "translation": "Dịch: Anh/em trai tôi là người cao nhất trong gia đình tôi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. My mother said: \"I am going to meet my old teacher.\"",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother told me ______",
+   "answer": "My mother told me that she was going to meet her old teacher.",
+   "acceptedAnswers": [
+    "My mother told me that she was going to meet her old teacher.",
+    "that she was going to meet her old teacher.",
+    "My mother told me she was going to meet her old teacher.",
+    "she was going to meet her old teacher."
+   ],
+   "explanation": "Động từ tường thuật 'told me' yêu cầu lùi thì từ 'am going to' thành 'was going to'. Đại từ 'I' và 'my' đổi thành 'she' và 'her' để phù hợp với chủ ngữ 'My mother'.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp với 'tell somebody (that)', lùi thì và đổi đại từ/tính từ sở hữu.",
+   "translation": "Dịch: Mẹ tôi bảo với tôi rằng mẹ sắp đi gặp cô/thầy giáo cũ của mẹ."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. Lan was cleaning the house when her mother came home.",
+   "keyword": "",
+   "secondSentenceTemplate": "While ______",
+   "answer": "While Lan was cleaning the house, her mother came home.",
+   "acceptedAnswers": [
+    "While Lan was cleaning the house, her mother came home.",
+    "Lan was cleaning the house, her mother came home."
+   ],
+   "explanation": "'While' đứng đầu mệnh đề quá khứ tiếp diễn (was cleaning) để nêu hành động nền đang diễn ra. Mệnh đề còn lại dùng quá khứ đơn (came home) cho hành động xen vào.",
+   "hint": "Dùng liên từ 'While' trước mệnh đề diễn tả hành động đang xảy ra ở quá khứ tiếp diễn.",
+   "translation": "Dịch: Trong khi Lan đang dọn nhà thì mẹ cô ấy về đến nhà."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. It has been five years since I last spoke to her.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't spoken to her for five years.",
+   "acceptedAnswers": [
+    "I haven't spoken to her for five years.",
+    "spoken to her for five years.",
+    "I have not spoken to her for five years.",
+    "I haven't talked to her for five years.",
+    "talked to her for five years.",
+    "I have not talked to her for five years."
+   ],
+   "explanation": "Cấu trúc 'It has been + thời gian + since + S + V-ed' tương đương 'S + haven't/hasn't + V3/ed + for + thời gian'. Động từ 'speak' chuyển thành quá khứ phân từ 'spoken'.",
+   "hint": "Chuyển sang hiện tại hoàn thành phủ định với 'have/has not + V3/ed + for + khoảng thời gian'.",
+   "translation": "Dịch: Tôi đã không nói chuyện với cô ấy được năm năm rồi."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. We are far away from each other, but we always keep in touch.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although we are far away from each other, we always keep in touch.",
+   "acceptedAnswers": [
+    "Although we are far away from each other, we always keep in touch.",
+    "we are far away from each other, we always keep in touch."
+   ],
+   "explanation": "'Although' thay thế 'but' để nối hai mệnh đề mang nghĩa tương phản mà không dùng thêm 'but' trong cùng câu. Cả hai mệnh đề giữ nguyên thì hiện tại đơn.",
+   "hint": "Dùng liên từ nhượng bộ 'Although' trước mệnh đề đầy đủ (chủ ngữ + động từ).",
+   "translation": "Dịch: Mặc dù chúng tôi ở xa nhau nhưng chúng tôi luôn giữ liên lạc."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. My parents will not feel happy if I do not try more.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless I ______",
+   "answer": "Unless I try more, my parents will not feel happy.",
+   "acceptedAnswers": [
+    "Unless I try more, my parents will not feel happy.",
+    "try more, my parents will not feel happy.",
+    "Unless I try more, my parents won't feel happy.",
+    "try more, my parents won't feel happy."
+   ],
+   "explanation": "'Unless' đã mang nghĩa phủ định nên mệnh đề theo sau 'Unless I' dùng thể khẳng định ở hiện tại đơn ('try more'). Mệnh đề chính giữ nguyên 'will not / won't feel happy'.",
+   "hint": "Dùng 'Unless' (= if ... not) trong câu điều kiện loại 1 để diễn đạt điều kiện phủ định.",
+   "translation": "Dịch: Trừ khi tôi cố gắng hơn, bố mẹ tôi sẽ không cảm thấy vui."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. Tuan often takes care of his little sister after school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tuan often looks ______",
+   "answer": "Tuan often looks after his little sister after school.",
+   "acceptedAnswers": [
+    "Tuan often looks after his little sister after school.",
+    "after his little sister after school."
+   ],
+   "explanation": "'Look after' là cụm động từ phổ biến có nghĩa là chăm sóc, tương đương 'take care of'. Giữ nguyên thì hiện tại đơn và trạng từ tần suất 'often'.",
+   "hint": "Dùng cụm động từ (phrasal verb) 'look after' đồng nghĩa với 'take care of'.",
+   "translation": "Dịch: Tuấn thường chăm sóc em gái sau giờ học."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. Outdoor activities are often more interesting than indoor ones.",
+   "keyword": "",
+   "secondSentenceTemplate": "Indoor activities are not ______",
+   "answer": "Indoor activities are not often as interesting as outdoor ones.",
+   "acceptedAnswers": [
+    "Indoor activities are not often as interesting as outdoor ones.",
+    "often as interesting as outdoor ones.",
+    "Indoor activities aren't often as interesting as outdoor ones.",
+    "Indoor activities are not often so interesting as outdoor ones.",
+    "often so interesting as outdoor ones.",
+    "Indoor activities aren't often so interesting as outdoor ones.",
+    "Indoor activities are not as interesting as outdoor ones.",
+    "as interesting as outdoor ones.",
+    "Indoor activities aren't as interesting as outdoor ones."
+   ],
+   "explanation": "Khi đảo vị trí hai chủ ngữ, 'more interesting than' đổi thành 'not as/so interesting as'. Trạng từ tần suất 'often' đứng trước 'as/so interesting as' (hoặc có thể lược bỏ trong một số cách viết tự nhiên).",
+   "hint": "Chuyển so sánh hơn sang so sánh không bằng phủ định: 'not as/so + adj + as'.",
+   "translation": "Dịch: Các hoạt động trong nhà thường không thú vị bằng các hoạt động ngoài trời."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. My son is a big fan of detective stories.",
+   "keyword": "",
+   "secondSentenceTemplate": "My son is keen ______",
+   "answer": "My son is keen on detective stories.",
+   "acceptedAnswers": [
+    "My son is keen on detective stories.",
+    "on detective stories."
+   ],
+   "explanation": "Cấu trúc 'be keen on' diễn đạt sự yêu thích, hứng thú với điều gì, tương đương 'be a big fan of'. Theo sau là danh từ 'detective stories'.",
+   "hint": "Dùng tính từ ghép + giới từ 'be keen on + N/V-ing' tương đương 'be a big fan of'.",
+   "translation": "Dịch: Con trai tôi rất thích truyện trinh thám."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. I often spend 15 minutes walking in the park every morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "It often ______",
+   "answer": "It often takes me 15 minutes to walk in the park every morning.",
+   "acceptedAnswers": [
+    "It often takes me 15 minutes to walk in the park every morning.",
+    "takes me 15 minutes to walk in the park every morning.",
+    "It often takes me fifteen minutes to walk in the park every morning.",
+    "takes me fifteen minutes to walk in the park every morning."
+   ],
+   "explanation": "Cấu trúc 'S + spend + thời gian + V-ing' viết lại thành 'It + takes + tân ngữ + thời gian + to V'. Ở thì hiện tại đơn với 'It', động từ chia là 'takes'.",
+   "hint": "Chuyển 'spend + time + V-ing' sang 'It takes + (someone) + time + to V'.",
+   "translation": "Dịch: Tôi thường mất 15 phút để đi bộ trong công viên mỗi sáng."
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "title": "BT 1. Hoàn thành câu với động từ cho sẵn (V-ing / to V)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Dùng các động từ trong khung, viết ở dạng V-ing hoặc to V (có câu dùng được cả hai) để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "Do you fancy [gap] out this evening?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 4, bài I Động từ 'fancy' trong tiếng Anh thường đi trực tiếp với V-ing để diễn tả thích làm gì ngay lúc đó."
+    }
+   ],
+   "hint": "Sau động từ chỉ sở thích 'fancy', dùng danh động từ thêm -ing.",
+   "translation": "Dịch: Tối nay bạn có hứng đi chơi không?"
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "I like [gap] tennis at the weekend.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "playing",
+      "to play"
+     ],
+     "explanation": "'Like' chấp nhận cả V-ing (thói quen, sở thích chung) và to V (lựa chọn hoặc thói quen) trong chương trình phổ thông."
+    }
+   ],
+   "hint": "Động từ 'like' có thể đi với cả hai dạng động từ khi nói về sở thích chung.",
+   "translation": "Dịch: Tôi thích chơi quần vợt vào cuối tuần."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "Jim enjoys [gap] photos of himself and his friends.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "taking"
+     ],
+     "explanation": "'Enjoy' luôn theo sau bởi V-ing, không dùng to V."
+    }
+   ],
+   "hint": "Sau động từ 'enjoy', luôn dùng dạng V-ing.",
+   "translation": "Dịch: Jim thích chụp ảnh bản thân và bạn bè."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "Ann’s father doesn’t like [gap] ice hockey on TV.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "watching",
+      "to watch"
+     ],
+     "explanation": "Sau 'like' có thể dùng V-ing (nhấn mạnh sở thích/thói quen xem trên TV); 'to watch' cũng chấp nhận được trong ngữ cảnh này."
+    }
+   ],
+   "hint": "Xét cấu trúc của 'like' sau trợ động từ phủ định trong câu.",
+   "translation": "Dịch: Bố của Ann không thích xem khúc côn cầu trên băng trên TV."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "My mother hates [gap], so we eat out very often.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cooking",
+      "to cook"
+     ],
+     "explanation": "'Hate' dùng được cả V-ing lẫn to V trong câu này mà không làm thay đổi ý chính."
+    }
+   ],
+   "hint": "Động từ 'hate' đi được với cả hai dạng khi diễn tả sự ghét làm gì nói chung.",
+   "translation": "Dịch: Mẹ tôi rất ghét nấu ăn, nên chúng tôi đi ăn ngoài rất thường xuyên."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "Do you like [gap] pottery?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "making",
+      "to make"
+     ],
+     "explanation": "'Like' đi được với cả V-ing và to V khi hỏi về sở thích làm gốm."
+    }
+   ],
+   "hint": "Động từ 'like' trong câu hỏi sở thích cho phép hai dạng động từ.",
+   "translation": "Dịch: Bạn có thích làm đồ gốm không?"
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "She dislikes [gap] her room every day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "tidying"
+     ],
+     "explanation": "'Dislike' luôn đi với V-ing, không đi với to V."
+    }
+   ],
+   "hint": "Sau động từ 'dislike', chỉ dùng danh động từ thêm -ing.",
+   "translation": "Dịch: Cô ấy không thích dọn phòng mỗi ngày."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "My niece loves [gap] adventure books.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reading",
+      "to read"
+     ],
+     "explanation": "'Love' dùng được cả V-ing và to V để diễn tả niềm yêu thích đọc sách phiêu lưu."
+    }
+   ],
+   "hint": "Động từ 'love' đi được với cả hai dạng khi nói về sở thích đọc sách.",
+   "translation": "Dịch: Cháu gái tôi rất thích đọc sách phiêu lưu."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "I can’t stand [gap] for buses in the rain.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Cụm 'can't stand' (không chịu nổi) bắt buộc đi với V-ing."
+    }
+   ],
+   "hint": "Thành ngữ 'can't stand' luôn đi với danh động từ thêm -ing.",
+   "translation": "Dịch: Tôi không chịu nổi việc đứng đợi xe buýt dưới trời mưa."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "They detest [gap], so they usually travel by train or coach.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "flying"
+     ],
+     "explanation": "'Detest' (cực kỳ ghét) luôn đi với V-ing, không dùng to V."
+    }
+   ],
+   "hint": "Sau động từ 'detest', dùng dạng V-ing.",
+   "translation": "Dịch: Họ rất ghét đi máy bay, nên thường đi tàu hỏa hoặc xe khách."
+  }
+ ]
+}

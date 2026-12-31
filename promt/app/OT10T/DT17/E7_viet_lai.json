@@ -1,0 +1,47 @@
+{
+ "title": "Câu 33–34. Phần VII: Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. \"Do you like playing the guitar, son?\" asked Mrs. Kim.\n→ Mrs. Kim asked her son ___ playing the guitar.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mrs. Kim asked her son ______",
+   "answer": "Mrs. Kim asked her son if he liked playing the guitar.",
+   "acceptedAnswers": [
+    "Mrs. Kim asked her son if he liked playing the guitar.",
+    "if he liked playing the guitar.",
+    "Mrs. Kim asked her son whether he liked playing the guitar.",
+    "whether he liked playing the guitar.",
+    "Mrs. Kim asked her son whether or not he liked playing the guitar.",
+    "whether or not he liked playing the guitar."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT Đà Nẵng (bản đánh máy)\nKhi chuyển câu hỏi Yes/No sang lời nói gián tiếp, ta dùng 'if' hoặc 'whether' (có thể thêm 'or not'), đổi 'you' thành 'he' và lùi thì từ hiện tại đơn ('like') sang quá khứ đơn ('liked').",
+   "hint": "Dùng câu gián tiếp dạng Yes/No với if/whether, lùi thì động từ và đổi đại từ nhân xưng.",
+   "translation": "Dịch: Bà Kim hỏi con trai mình liệu cậu có thích chơi đàn ghi-ta không."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. Despite her contribution to the project, she received no recognition from her boss.\n→ Although she ___, she received no recognition from her boss.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although she ______",
+   "answer": "Although she contributed to the project, she received no recognition from her boss.",
+   "acceptedAnswers": [
+    "Although she contributed to the project, she received no recognition from her boss.",
+    "contributed to the project, she received no recognition from her boss.",
+    "Although she had contributed to the project, she received no recognition from her boss.",
+    "had contributed to the project, she received no recognition from her boss.",
+    "Although she made a contribution to the project, she received no recognition from her boss.",
+    "made a contribution to the project, she received no recognition from her boss.",
+    "Although she had made a contribution to the project, she received no recognition from her boss.",
+    "had made a contribution to the project, she received no recognition from her boss."
+   ],
+   "explanation": "'Despite + danh từ/cụm danh từ' tương đương với 'Although + mệnh đề'. Ta biến danh từ 'contribution' thành động từ 'contributed' (hoặc cụm 'made a contribution') và giữ nguyên sắc thái quá khứ.",
+   "hint": "Chuyển cụm danh từ chỉ sự nhượng bộ sau 'Despite' thành mệnh đề trạng ngữ chỉ sự nhượng bộ với 'Although + S + V'.",
+   "translation": "Dịch: Mặc dù cô ấy đã đóng góp cho dự án, cô ấy vẫn không nhận được sự ghi nhận từ sếp."
+  }
+ ]
+}

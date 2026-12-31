@@ -11,7 +11,7 @@ def digest(d):
     h=hashlib.md5(open(os.path.join(root,d,'de.json'),'rb').read())
     g=os.path.join(root,d,'gemini')
     for f in sorted(os.listdir(g)):
-        if f.endswith('_gemini.json') or f=='vocab.json': h.update(open(os.path.join(g,f),'rb').read())
+        if f.endswith('_gemini.json') or f in('vocab.json','vocab_cefr.json'): h.update(open(os.path.join(g,f),'rb').read())
     return h.hexdigest()
 review={}; ready=[]; waiting=[]
 for d in sorted(os.listdir(root)):
@@ -19,7 +19,7 @@ for d in sorted(os.listdir(root)):
     g=os.path.join(root,d,'gemini')
     miss=J(g+'/_missing.json',None); mm=J(g+'/_mismatch.json',{}); db=J(g+'/_doubt.json',[])
     if miss is None or miss: waiting.append(d); continue
-    if not d.startswith('CD') and not os.path.exists(g+'/vocab.json'): waiting.append(d); continue
+    if not d.startswith('CD') and not (os.path.exists(g+'/vocab.json') and os.path.exists(g+'/vocab_cefr.json')): waiting.append(d); continue
     if mm or db: review[d]={'mismatch':mm,'doubt':db}; continue
     dg=digest(d)
     if pub.get(d)==dg: continue

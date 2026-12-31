@@ -1,0 +1,3223 @@
+{
+ "lesson": "Chuyên đề 12: Chuyển đổi câu",
+ "order": 12,
+ "description": "So sánh kép, câu điều kiện loại 1, câu ước ở hiện tại, câu hỏi gián tiếp Yes/No, mệnh đề quan hệ who/which, mệnh đề trạng ngữ.",
+ "source": "14 CHUYÊN ĐỀ NGỮ PHÁP ÔN VÀO LỚP 10 / PHẦN 2 - BÀI TẬP CÓ ĐÁP ÁN (HOÀN CHỈNH) - GIÁO VIÊN - 2026.docx, Chuyên đề 12 (tr. 90–130); lý thuyết: PHẦN 1 - LÝ THUYẾT TỔNG HỢP (HOÀN CHỈNH - 2026).docx (tr. 51–59)",
+ "notes": [
+  "Chuyên đề có 6 phần I–VI, mỗi phần 2–3 bài nhỏ; mỗi bài nhỏ là một exercise BT1–BT14 theo thứ tự nguồn.",
+  "Bài viết lại câu (rewrite): phần đầu cho sẵn lấy từ đề (nếu có) hoặc từ đầu câu đáp án; đã thêm biến thể if/whether, who/which/that.",
+  "Bài II.2 (câu điều kiện) nguồn soạn khá lỏng (đáp án đúng nhất nhưng không hoàn toàn đồng nghĩa, ví dụ will → might); giữ nguyên đáp án gốc.",
+  "Không có bài nào bị bỏ."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài I.1"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài I.2"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài I.3"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài II.1"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài II.2"
+  },
+  "BT6": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài III.1",
+   "19": "⚠️ Đáp án gốc ghi \"he had a job at the moment\"; câu gốc là \"doesn’t have a good job\" nên đáp án đúng: he had a good job at the moment."
+  },
+  "BT7": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài III.2",
+   "3": "⚠️ Nguồn có cả A (could travel) và D (were able to travel) đều đúng; đổi D thành \"I wish I am able to…\" (sai thì) để còn một đáp án, giữ đáp án gốc A.",
+   "4": "⚠️ Nguồn có cả A (could speak) và D (spoke) đều đúng; đổi A thành \"I wish I can speak…\" (sai thì) để còn một đáp án, giữ đáp án gốc D."
+  },
+  "BT8": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài IV.1"
+  },
+  "BT9": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài IV.2",
+   "38": "⚠️ Đáp án gốc ghi \"if I was still in the office\"; \"you\" (mẹ) phải đổi thành \"she\": I asked my mum if she was still in the office."
+  },
+  "BT10": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài IV.3",
+   "6": "⚠️ Nguồn có cả B (was going to rain) và C (would rain the next day) đều chấp nhận được; đổi C thành \"…if it will rain…\" (không lùi thì) để còn một đáp án, giữ đáp án gốc B.",
+   "7": "⚠️ Nguồn có cả B (wondered whether I would come with them) và D đều chấp nhận được; đổi B thành \"…with us…\" (sai đại từ) để còn một đáp án, giữ đáp án gốc D.",
+   "27": "⚠️ Nguồn có cả B và C (was going to rain) đều đúng; đổi C thành \"…it is going to rain…\" (không lùi thì) để còn một đáp án, giữ đáp án gốc B."
+  },
+  "BT11": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài V.1"
+  },
+  "BT12": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài V.2",
+   "28": "⚠️ Nguồn in trùng phương án B và D; sửa D thành \"…recipes which they have been passed down…\" (thừa đại từ) cho khác nhau.",
+   "4": "⚠️ Nguồn có cả B (which features) và D (that features) đều đúng; đổi D thành \"…menu who features…\" (sai đại từ) để còn một đáp án, giữ đáp án gốc B."
+  },
+  "BT13": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài VI.1"
+  },
+  "BT14": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài VI.2"
+  }
+ },
+ "corrections": {
+  "BT11": {
+   "3": "It is held in all over Vietnam → It is held all over Vietnam",
+   "19": "He flewn into space → He flew into space"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "fill",
+   "title": "BT 1. So sánh kép: viết dạng đúng của tính từ trong ngoặc",
+   "instruction": "Viết dạng so sánh hơn đúng của từ trong ngoặc (cấu trúc The + so sánh hơn…, the + so sánh hơn…).",
+   "items": [
+    [
+     "The ___ (tall) the building, the ___ (beautiful) the view.",
+     [
+      "taller",
+      "more beautiful"
+     ]
+    ],
+    [
+     "The ___ (long) the day, the ___ (tired) I feel.",
+     [
+      "longer",
+      "more tired"
+     ]
+    ],
+    [
+     "The ___ (rich) the person, the ___ (much) they spend.",
+     [
+      "richer",
+      "more"
+     ]
+    ],
+    [
+     "The ___ (fast) the car, the ___ (dangerous) it is to drive.",
+     [
+      "faster",
+      "more dangerous"
+     ]
+    ],
+    [
+     "The ___ (young) you start saving, the ___ (good) your future will be.",
+     [
+      "younger",
+      "better"
+     ]
+    ],
+    [
+     "The ___ (difficult) the exam, the ___ (happy) I am when I pass it.",
+     [
+      "more difficult",
+      "happier"
+     ]
+    ],
+    [
+     "The ___ (high) the temperature, the ___ (bad) I feel.",
+     [
+      "higher",
+      "worse"
+     ]
+    ],
+    [
+     "The ___ (bright) the light, the ___ (easy) it is to see.",
+     [
+      "brighter",
+      "easier"
+     ]
+    ],
+    [
+     "The ___ (strong) the wind, the ___ (cold) it feels.",
+     [
+      "stronger",
+      "colder"
+     ]
+    ],
+    [
+     "The ___ (more) you practice, the ___ (good) you become.",
+     [
+      "more",
+      "better"
+     ]
+    ],
+    [
+     "The ___ (close) you live to work, the ___ (little) commuting time you spend.",
+     [
+      "closer",
+      "less"
+     ]
+    ],
+    [
+     "The ___ (interesting) the movie, the ___ (much) I enjoy it.",
+     [
+      "more interesting",
+      "more"
+     ]
+    ],
+    [
+     "The ___ (rainy) it is, the ___ (wet) the roads become.",
+     [
+      "rainier",
+      "wetter"
+     ]
+    ],
+    [
+     "The ___ (delicious) the food, the ___ (much) I eat.",
+     [
+      "more delicious",
+      "more"
+     ]
+    ],
+    [
+     "The ___ (heavy) the suitcase, the ___ (difficult) it is to carry.",
+     [
+      "heavier",
+      "more difficult"
+     ]
+    ],
+    [
+     "The ___ (early) you arrive, the ___ (good) your seat will be.",
+     [
+      "earlier",
+      "better"
+     ]
+    ],
+    [
+     "The ___ (warm) the weather, the ___ (many) people go to the beach.",
+     [
+      "warmer",
+      "more"
+     ]
+    ],
+    [
+     "The ___ (expensive) the gadget, the ___ (high) its quality.",
+     [
+      "more expensive",
+      "higher"
+     ]
+    ],
+    [
+     "The ___ (friendly) the people, the ___ (enjoyable) the trip.",
+     [
+      "friendlier",
+      "more enjoyable"
+     ]
+    ],
+    [
+     "The ___ (clean) the water, the ___ (safe) it is to drink.",
+     [
+      "cleaner",
+      "safer"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "mcq",
+   "title": "BT 2. So sánh kép: chọn đáp án đúng",
+   "instruction": "Chọn đáp án đúng điền vào chỗ trống.",
+   "items": [
+    [
+     "Câu 1. ___ your shoes are, the longer you can walk without feeling tired.",
+     [
+      "The comfortable",
+      "The more comfortable",
+      "More comfortable",
+      "Comfortable"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The ___ the movie, the more people want to watch it.",
+     [
+      "more famous",
+      "famouser",
+      "famous",
+      "more"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. The ___ you study, the ___ you will understand the material.",
+     [
+      "harder, more",
+      "hard, much",
+      "more hard, more",
+      "harder, most"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. The ___ the weather gets, the ___ I want to stay indoors.",
+     [
+      "more cold, less",
+      "colder, more",
+      "cold, more",
+      "more cold, more"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. The ___ you exercise, the ___ you will feel.",
+     [
+      "more, good",
+      "more, better",
+      "much, good",
+      "many, better"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. The ___ you eat unhealthy food, the ___ your health becomes.",
+     [
+      "more, worse",
+      "more, bad",
+      "many, worse",
+      "much, worse"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The ___ the movie is, the ___ I am to recommend it.",
+     [
+      "better, more likely",
+      "good, more likely",
+      "best, likely",
+      "good, likely"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. The ___ you save your money, the ___ you will have for the future.",
+     [
+      "more, much",
+      "much, more",
+      "more, more",
+      "many, more"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "mcq",
+   "title": "BT 3. So sánh kép: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. If we start walking early, we will reach the destination faster.",
+     [
+      "The later we start walking, the slower we will reach the destination.",
+      "The earlier we start walking, the slower we will reach the destination.",
+      "The earlier we start walking, the faster we will reach the destination.",
+      "The faster we walk, the earlier we will reach the destination."
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. As you eat more healthy food, you will feel better.",
+     [
+      "The healthier food you eat, the better you will feel.",
+      "The less healthy food you eat, the better you will feel.",
+      "The better you feel, the less healthy food you will eat.",
+      "The more you eat, the better you will feel."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. If you practice more, you will become more skillful.",
+     [
+      "The more you practice, the less skillful you will become.",
+      "The more skillful you become, the less you practice.",
+      "The more you practice, the more skillful you will become.",
+      "The less you practice, the more skillful you will become."
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. If you spend more time studying, your results will improve.",
+     [
+      "The more time you spend studying, the worse your results will be.",
+      "The more time you spend studying, the better your results will be.",
+      "The better your results, the less time you spend studying.",
+      "The less time you study, the better your results will be."
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. As you get older, you need less sleep.",
+     [
+      "The younger you are, the more sleep you need.",
+      "The older you get, the more sleep you need.",
+      "The older you get, the less sleep you need.",
+      "The older you get, the harder it is to sleep."
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. If you work hard, you will achieve more.",
+     [
+      "The harder you work, the more you will achieve.",
+      "The less you work, the more you will achieve.",
+      "The more you work, the less you will achieve.",
+      "The more you achieve, the harder you need to work."
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. As you read more, your vocabulary will expand.",
+     [
+      "The more you read, the less your vocabulary will grow.",
+      "The less you read, the larger your vocabulary will grow.",
+      "The more you read, the more your vocabulary will expand.",
+      "The more you expand your vocabulary, the less you read."
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. If you save more money, you can invest more.",
+     [
+      "The more money you save, the more you can invest.",
+      "The more you save, the less you can invest.",
+      "The less you save, the more you can invest.",
+      "The more you invest, the less you need to save."
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. As the competition becomes tougher, companies need to innovate more.",
+     [
+      "The tougher the competition, the more companies need to innovate.",
+      "The tougher the competition, the less companies need to innovate.",
+      "The more companies innovate, the tougher the competition becomes.",
+      "The tougher the innovation, the more companies need to compete."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. If the climate gets warmer, polar ice will melt faster.",
+     [
+      "The warmer the climate gets, the slower polar ice will melt.",
+      "The warmer the climate gets, the faster polar ice will melt.",
+      "The colder the climate, the faster the ice will melt.",
+      "The faster the ice melts, the colder the climate gets."
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. As the population grows, the demand for resources increases.",
+     [
+      "The smaller the population, the higher the demand for resources.",
+      "The higher the demand for resources, the smaller the population.",
+      "The larger the population, the higher the demand for resources.",
+      "The larger the population, the lower the demand for resources."
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. If you buy a more expensive car, the insurance cost will be higher.",
+     [
+      "The more expensive the car, the lower the insurance cost.",
+      "The cheaper the car, the higher the insurance cost.",
+      "The more expensive the car, the higher the insurance cost.",
+      "The more expensive the insurance, the cheaper the car."
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. If you exercise more regularly, you will improve your health.",
+     [
+      "The more regularly you exercise, the worse your health becomes.",
+      "The more regularly you exercise, the better your health will become.",
+      "The more you exercise, the less your health improves.",
+      "The less you exercise, the better your health becomes."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. As you study more languages, you find it easier to learn new ones.",
+     [
+      "The more languages you study, the harder it is to learn new ones.",
+      "The fewer languages you study, the easier it is to learn new ones.",
+      "The more languages you study, the easier it is to learn new ones.",
+      "The more you study, the less languages you will learn."
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. As your experience increases, you become more confident.",
+     [
+      "The more experience you have, the less confident you become.",
+      "The more experience you have, the more confident you become.",
+      "The less experience you have, the more confident you become.",
+      "The more confident you are, the less experience you need."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. If the altitude increases, the temperature will become colder.",
+     [
+      "The higher the altitude, the warmer it gets.",
+      "The lower the altitude, the colder it gets.",
+      "The higher the altitude, the colder it gets.",
+      "The lower the altitude, the colder it becomes."
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. If the problem is more complex, it will take more time to solve.",
+     [
+      "The simpler the problem, the more time it takes to solve.",
+      "The more complex the problem, the less time it takes to solve.",
+      "The more complex the problem, the more time it takes to solve.",
+      "The simpler the problem, the longer it takes to solve."
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. As you use more technology, you become more dependent on it.",
+     [
+      "The more you use technology, the less dependent you become on it.",
+      "The more you use technology, the more dependent you become on it.",
+      "The less you use technology, the more dependent you become on it.",
+      "The more dependent you are on technology, the less you use it."
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. If you travel more, you will gain more experience.",
+     [
+      "The more you travel, the more experience you gain.",
+      "The more you travel, the less experience you gain.",
+      "The more experience you gain, the less you travel.",
+      "The less you travel, the more experience you gain."
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. If you put more effort into something, it will be more rewarding.",
+     [
+      "The more effort you put into something, the less rewarding it is.",
+      "The less effort you put into something, the more rewarding it is.",
+      "The more effort you put into something, the more rewarding it is.",
+      "The more rewarding something is, the less effort you need to put in."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "fill",
+   "title": "BT 4. Câu điều kiện loại 1: chia động từ trong ngoặc",
+   "instruction": "Chia động từ trong ngoặc (If + hiện tại đơn, S + will/can/may/should + V).",
+   "items": [
+    [
+     "If Sarah ___ (study) hard, she ___ (get) good grades.",
+     [
+      "studies",
+      "will get"
+     ]
+    ],
+    [
+     "If you ___ (not go) to bed early, you ___ (feel) tired tomorrow.",
+     [
+      "don't go/do not go",
+      "will feel/can feel"
+     ]
+    ],
+    [
+     "If Tom ___ (exercise) regularly, he ___ (stay) healthy.",
+     [
+      "exercises",
+      "will stay"
+     ]
+    ],
+    [
+     "If we ___ (help) our parents, they ___ (be) happy.",
+     [
+      "help",
+      "will be"
+     ]
+    ],
+    [
+     "If I ___ (save) money, I ___ (buy) a new phone.",
+     [
+      "save",
+      "will buy/can buy"
+     ]
+    ],
+    [
+     "If your friends ___ (talk) to you, you ___ (listen) to them.",
+     [
+      "talk",
+      "should listen"
+     ]
+    ],
+    [
+     "If everyone ___ (respect) each other, the world ___ (become) a better place.",
+     [
+      "respects",
+      "will become"
+     ]
+    ],
+    [
+     "If Linda ___ (learn) how to cook, she ___ (be) more independent.",
+     [
+      "learns",
+      "will be/may be"
+     ]
+    ],
+    [
+     "If they ___ (practice) public speaking, they ___ (become) more confident.",
+     [
+      "practice",
+      "will become/may become"
+     ]
+    ],
+    [
+     "If we ___ (try) new things, we ___ (discover) our hidden talents.",
+     [
+      "try",
+      "will discover/can discover"
+     ]
+    ],
+    [
+     "If Peter ___ (pay) attention in class, he ___ (understand) the lesson better.",
+     [
+      "pays",
+      "will understand/can understand"
+     ]
+    ],
+    [
+     "If you ___ (not do) your homework, the teacher ___ (be) disappointed.",
+     [
+      "don't do/do not do",
+      "will be"
+     ]
+    ],
+    [
+     "If we ___ (ask) questions, the teacher ___ (explain) more clearly.",
+     [
+      "ask",
+      "will explain"
+     ]
+    ],
+    [
+     "If you ___ (revise) before the exam, you ___ (pass) easily.",
+     [
+      "revise",
+      "will pass/can pass"
+     ]
+    ],
+    [
+     "If I ___ (join) a study group, I ___ (learn) faster.",
+     [
+      "join",
+      "will learn/can learn"
+     ]
+    ],
+    [
+     "If students ___ (study) every day, they ___ (not have) to cram for exams.",
+     [
+      "study",
+      "won't have/will not have"
+     ]
+    ],
+    [
+     "If you ___ (not listen) carefully, you ___ (not know) what to do in the test.",
+     [
+      "don't listen/do not listen",
+      "won't know/will not know"
+     ]
+    ],
+    [
+     "If we ___ (prepare) well, we ___ (be) more confident during the exam.",
+     [
+      "prepare",
+      "will be"
+     ]
+    ],
+    [
+     "If she ___ (memorize) the vocabulary, she ___ (improve) her English quickly.",
+     [
+      "memorizes",
+      "will improve/can improve"
+     ]
+    ],
+    [
+     "If they ___ (focus) on their weak points, they ___ (be) ready for the test.",
+     [
+      "focus",
+      "will be"
+     ]
+    ],
+    [
+     "If we ___ (recycle) plastic, we ___ (help) protect the environment.",
+     [
+      "recycle",
+      "will help/can help"
+     ]
+    ],
+    [
+     "If you ___ (use) less water, you ___ (save) resources for the future.",
+     [
+      "use",
+      "will save/can save"
+     ]
+    ],
+    [
+     "If people ___ (plant) more trees, they ___ (reduce) air pollution.",
+     [
+      "plant",
+      "will reduce/can reduce"
+     ]
+    ],
+    [
+     "If they ___ (turn off) the lights when not needed, they ___ (save) electricity.",
+     [
+      "turn off",
+      "will save/can save"
+     ]
+    ],
+    [
+     "If I ___ (bring) reusable bags, I ___ (not use) plastic ones.",
+     [
+      "bring",
+      "won't use/will not use"
+     ]
+    ],
+    [
+     "If you ___ (bike) to school, you ___ (reduce) your carbon footprint.",
+     [
+      "bike",
+      "will reduce/can reduce"
+     ]
+    ],
+    [
+     "If we ___ (not protect) the forests, animals ___ (lose) their homes.",
+     [
+      "don't protect/do not protect",
+      "will lose"
+     ]
+    ],
+    [
+     "If you ___ (reuse) your old clothes, you ___ (produce) less waste.",
+     [
+      "reuse",
+      "will produce/can produce"
+     ]
+    ],
+    [
+     "If people ___ (stop) littering, the streets ___ (be) cleaner.",
+     [
+      "stop",
+      "will be"
+     ]
+    ],
+    [
+     "If students ___ (learn) about the environment, they ___ (make) better choices in the future.",
+     [
+      "learn",
+      "will make/may make/can make"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT5",
+   "kind": "mcq",
+   "title": "BT 5. Câu điều kiện loại 1: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. Studying hard will help you pass the exam.",
+     [
+      "If you don’t study hard, you will pass the exam.",
+      "If you study hard, you might pass the exam.",
+      "If you study hard, you must pass the exam.",
+      "If you study hard, you will fail the exam."
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Rain tomorrow will lead to the cancellation of the picnic.",
+     [
+      "If it doesn’t rain, we will cancel the picnic.",
+      "If it rains tomorrow, we might cancel the picnic.",
+      "If it rains tomorrow, we will have the picnic.",
+      "If it rains tomorrow, we should go to the beach."
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Not hurrying will result in missing the bus.",
+     [
+      "If you hurry, you will miss the bus.",
+      "If you hurry, you can catch the bus.",
+      "If you don’t hurry, you might catch the bus.",
+      "If you don’t hurry, you must catch the bus."
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Feeling unwell suggests seeing a doctor.",
+     [
+      "If you feel unwell, you might not see a doctor.",
+      "If you don’t feel unwell, you should see a doctor.",
+      "If you feel unwell, you must see a doctor.",
+      "If you feel unwell, you will not see a doctor."
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Studying medicine can lead to becoming a doctor.",
+     [
+      "If she doesn’t study medicine, she must become a doctor.",
+      "If she studies medicine, she might not become a doctor.",
+      "If she studies medicine, she might become a doctor.",
+      "If she studies medicine, she will not become a doctor."
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Eating too much junk food will cause weight gain.",
+     [
+      "If you eat junk food, you must gain weight.",
+      "If you eat too much junk food, you might gain weight.",
+      "If you don’t eat junk food, you will gain weight.",
+      "If you eat healthy food, you will gain weight."
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Finishing the project on time will result in receiving a bonus.",
+     [
+      "If they don’t finish the project, they must receive a bonus.",
+      "If they finish the project late, they will receive a bonus.",
+      "If they finish the project on time, they might receive a bonus.",
+      "If they finish the project on time, they won’t receive a bonus."
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Not wearing a coat can lead to catching a cold.",
+     [
+      "If you wear a coat, you will catch a cold.",
+      "If you don’t wear a coat, you might catch a cold.",
+      "If you wear a coat, you must catch a cold.",
+      "If you don’t wear a coat, you shouldn’t catch a cold."
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Practicing every day will improve skills.",
+     [
+      "If he practices every day, he will fail.",
+      "If he doesn’t practice, he won’t improve his skills.",
+      "If he practices every day, he must improve his skills.",
+      "If he practices every day, he may not improve his skills."
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Receiving an invitation will mean definitely attending the party.",
+     [
+      "If they don’t invite us, we might go to the party.",
+      "If they invite us, we won’t go to the party.",
+      "If they invite us, we will go to the party.",
+      "If they invite us, we will consider going to the party."
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. Taking the train will ensure you arrive on time.",
+     [
+      "If you take the bus, you will arrive on time.",
+      "If you don’t take the train, you will arrive late.",
+      "If you take the train, you might arrive late.",
+      "If you take the train, you must not arrive on time."
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Not studying for the test will likely result in her failure.",
+     [
+      "If she studies, she will not pass the test.",
+      "If she doesn’t study, she might fail the test.",
+      "If she studies hard, she will fail the test.",
+      "If she studies, she must not pass the test."
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Watering the plants will make them grow better.",
+     [
+      "If you don’t water the plants, they will grow better.",
+      "If you water the plants, they might not grow.",
+      "If you water the plants, they must grow better.",
+      "If you don’t water the plants, they will not grow."
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. Canceling the meeting will require rescheduling.",
+     [
+      "If the meeting is not canceled, we will reschedule it.",
+      "If the meeting is canceled, we might not reschedule it.",
+      "If the meeting is canceled, we must reschedule it.",
+      "If the meeting is canceled, we won’t reschedule it."
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. Seeing the doctor will likely make you feel better.",
+     [
+      "If you don’t see the doctor, you will feel better.",
+      "If you see the doctor, you might feel better.",
+      "If you see the doctor, you must feel better.",
+      "If you see the doctor, you will not feel better."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Arriving early will allow you to help with the setup.",
+     [
+      "If you arrive late, you must help with the setup.",
+      "If you arrive early, you should help with the setup.",
+      "If you don’t arrive early, you can help with the setup.",
+      "If you arrive early, you will not help with the setup."
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. Driving carefully will help avoid accidents.",
+     [
+      "If he drives carelessly, he must avoid accidents.",
+      "If he drives carefully, he might avoid accidents.",
+      "If he doesn’t drive carefully, he will avoid accidents.",
+      "If he drives carefully, he will not avoid accidents."
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Studying together will lead to better understanding of the material.",
+     [
+      "If they don’t study together, they might understand the material better.",
+      "If they study together, they must not understand the material better.",
+      "If they study together, they won’t understand the material better.",
+      "If they study together, they will understand the material better."
+     ],
+     "D"
+    ],
+    [
+     "Câu 19. Choosing the right option will lead to success in the test.",
+     [
+      "If you choose the wrong option, you will succeed in the test.",
+      "If you don’t choose the right option, you will not fail the test.",
+      "If you choose the right option, you might succeed in the test.",
+      "If you don’t choose the right option, you might succeed in the test."
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Studying abroad will provide her with valuable experience.",
+     [
+      "If she doesn’t study abroad, she won’t gain valuable experience.",
+      "If she studies abroad, she must not gain valuable experience.",
+      "If she studies abroad, she might not gain valuable experience.",
+      "If she studies abroad, she will not gain valuable experience."
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Exercising regularly will improve your health.",
+     [
+      "If you don’t exercise regularly, your health will improve.",
+      "If you exercise regularly, you might improve your health.",
+      "If you exercise regularly, you must improve your health.",
+      "If you exercise regularly, your health will not improve."
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. Following the instructions will help you complete the task.",
+     [
+      "If you don’t follow the instructions, you might complete the task.",
+      "If you follow the instructions, you will likely complete the task.",
+      "If you follow the instructions, you won’t complete the task.",
+      "If you follow the instructions, you should not complete the task."
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. Learning a new language can open up career opportunities.",
+     [
+      "If you don’t learn a new language, you must have career opportunities.",
+      "If you learn a new language, you might not have career opportunities.",
+      "If you learn a new language, you will open up career opportunities.",
+      "If you learn a new language, you won’t have career opportunities."
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. Attending workshops will enhance your skills.",
+     [
+      "If you don’t attend workshops, your skills will enhance.",
+      "If you attend workshops, you might enhance your skills.",
+      "If you attend workshops, you must enhance your skills.",
+      "If you attend workshops, your skills will not enhance."
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. Saving money can lead to financial stability.",
+     [
+      "If you don’t save money, you will have financial stability.",
+      "If you save money, you might not have financial stability.",
+      "If you save money, you must achieve financial stability.",
+      "If you save money, you will likely achieve financial stability."
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. Volunteering in your community will enrich your life.",
+     [
+      "If you don’t volunteer, your life will not be enriched.",
+      "If you volunteer, you might enrich your life.",
+      "If you volunteer, you must enrich your life.",
+      "If you volunteer, your life will not be enriched."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. Drinking enough water will keep you hydrated.",
+     [
+      "If you don’t drink enough water, you will stay hydrated.",
+      "If you drink enough water, you might not stay hydrated.",
+      "If you drink enough water, you must stay hydrated.",
+      "If you drink enough water, you will stay hydrated."
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. Traveling can broaden your perspective.",
+     [
+      "If you don’t travel, your perspective will broaden.",
+      "If you travel, you might not broaden your perspective.",
+      "If you travel, you will broaden your perspective.",
+      "If you travel, your perspective won’t broaden."
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. Using a planner will help you manage your time effectively.",
+     [
+      "If you don’t use a planner, you might manage your time effectively.",
+      "If you use a planner, you will likely manage your time effectively.",
+      "If you use a planner, you won’t manage your time effectively.",
+      "If you use a planner, you must manage your time effectively."
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. Networking with professionals can lead to job opportunities.",
+     [
+      "If you don’t network, you will have job opportunities.",
+      "If you network with professionals, you might not find job opportunities.",
+      "If you network with professionals, you must find job opportunities.",
+      "If you network with professionals, you will likely find job opportunities."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT6",
+   "kind": "rewrite",
+   "title": "BT 6. Câu ước ở hiện tại: viết lại câu với \"wish\"",
+   "instruction": "Viết lại câu với wish, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "The weather isn’t nice today.",
+     "I wish",
+     [
+      "I wish the weather was nice today.",
+      "I wish the weather were nice today."
+     ]
+    ],
+    [
+     "I have to do a lot of homework today.",
+     "I wish",
+     [
+      "I wish I didn't have to do a lot of homework today."
+     ]
+    ],
+    [
+     "My father isn’t here to help me now.",
+     "I wish",
+     [
+      "I wish my father was here to help me now.",
+      "I wish my father were here to help me now."
+     ]
+    ],
+    [
+     "We live in a small house.",
+     "I wish",
+     [
+      "I wish I lived in a big house.",
+      "I wish I didn't live in a small house.",
+      "I wish we lived in a big house.",
+      "I wish we didn't live in a small house."
+     ]
+    ],
+    [
+     "It’s a pity that I don’t have a longer vacation.",
+     "I wish",
+     [
+      "I wish I had a longer vacation."
+     ]
+    ],
+    [
+     "Linda can’t go to the cinema with her friends.",
+     "Linda wishes",
+     [
+      "Linda wishes she could go to the cinema with her friends."
+     ]
+    ],
+    [
+     "I’m sorry that there aren’t any apples in the fridge.",
+     "I wish",
+     [
+      "I wish there were some apples in the fridge."
+     ]
+    ],
+    [
+     "He’s sorry that he can’t swim as fast as his father.",
+     "He wishes",
+     [
+      "He wishes he could swim as fast as his father."
+     ]
+    ],
+    [
+     "We can’t go out tonight.",
+     "I wish",
+     [
+      "I wish we could go out tonight."
+     ]
+    ],
+    [
+     "What a pity! He can’t come here with us now.",
+     "I wish",
+     [
+      "I wish he could come here with us now."
+     ]
+    ],
+    [
+     "Lan is sorry that she can’t go to the movie tonight.",
+     "Lan wishes",
+     [
+      "Lan wishes she could go to the movie tonight."
+     ]
+    ],
+    [
+     "I’m sorry that I don’t know how to use an Ipad.",
+     "I wish",
+     [
+      "I wish I knew how to use an Ipad."
+     ]
+    ],
+    [
+     "I am not tall enough to play basketball.",
+     "I wish",
+     [
+      "I wish I was tall enough to play basketball.",
+      "I wish I were tall enough to play basketball."
+     ]
+    ],
+    [
+     "He doesn’t help his mother with housework.",
+     "I wish",
+     [
+      "I wish he helped his mother with housework."
+     ]
+    ],
+    [
+     "I’m sorry that I don’t have enough money to help you.",
+     "I wish",
+     [
+      "I wish I had enough money to help you."
+     ]
+    ],
+    [
+     "My brother is too short to play basketball.",
+     "I wish",
+     [
+      "I wish my brother was tall enough to play basketball.",
+      "I wish my brother were tall enough to play basketball."
+     ]
+    ],
+    [
+     "My grandmother doesn’t stay with me.",
+     "I wish",
+     [
+      "I wish my grandmother stayed with me."
+     ]
+    ],
+    [
+     "He is sorry that he can’t swim very well.",
+     "I wish",
+     [
+      "I wish he could swim very well."
+     ]
+    ],
+    [
+     "It’s a pity that my brother doesn’t have a good job at the moment.",
+     "My brother wishes",
+     [
+      "My brother wishes he had a good job at the moment."
+     ]
+    ],
+    [
+     "I don’t know how to speak French.",
+     "I wish",
+     [
+      "I wish I knew how to speak French."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT7",
+   "kind": "mcq",
+   "title": "BT 7. Câu ước ở hiện tại: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. It’s a pity. My best friend can’t come to my party tonight.",
+     [
+      "I wish my best friend can not come to my party tonight.",
+      "I wish my best friend would not come to my party tonight.",
+      "I wish my best friend had come to my party tonight.",
+      "I wish my best friend could come to my party tonight."
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. It’s a pity that I don’t have more time to study for my exams.",
+     [
+      "I wish I can have more time to study for my exams.",
+      "I wish I had more time to study for my exams.",
+      "I wish I would not study more effectively if I had more time.",
+      "I wish I had been studying for my exams earlier."
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. It’s unfortunate that I can’t travel more often.",
+     [
+      "I wish I could travel more often.",
+      "I wish I had traveled more often.",
+      "I wish I will travel more often.",
+      "I wish I am able to travel more often."
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. I regret that I don’t speak another language fluently.",
+     [
+      "I wish I can speak another language fluently.",
+      "I wish I had spoken another language fluently.",
+      "I wish I would have learned another language.",
+      "I wish I spoke another language fluently."
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. I can’t find a job that I truly enjoy now.",
+     [
+      "I wish I can find a job that I truly enjoy now.",
+      "I wish I had found a job that I truly enjoy now.",
+      "I wish I would find a job that I truly enjoy now.",
+      "I wish I could find a job that I truly enjoy now."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. It’s a pity that I am not able to attend the conference.",
+     [
+      "I wish I could not attend the conference.",
+      "I wish I had attended the conference.",
+      "I wish I would attend the conference.",
+      "I wish I were able to attend the conference."
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. It’s disappointing that I don’t have enough experience in my field.",
+     [
+      "I wish I had more experience in my field.",
+      "I wish I could have had more experience in my field.",
+      "I wish I had been having more experience in my field.",
+      "I wish I would not have more experience in my field."
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. It’s unfortunate that I can't spend more time with my friends.",
+     [
+      "I wish I could spend more time with my friends.",
+      "I wish I had spent more time with my friends.",
+      "I wish I would not spend more time with my friends.",
+      "I wish I can’t spend more time with my friends."
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. It’s unfortunate that I don’t enjoy reading as much as I used to.",
+     [
+      "I wish I enjoyed reading as much as I used to.",
+      "I wish I could not enjoy reading as much as I used to.",
+      "I wish I would not enjoy reading as much as I used to.",
+      "I wish I had enjoyed reading as much as I used to."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. She is sorry that she doesn’t have any musical instruments.",
+     [
+      "She wishes she had had some musical instruments.",
+      "She wishes she doesn’t have some musical instruments.",
+      "She wishes she had some musical instruments.",
+      "She wishes she would not have some musical instruments."
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. It’s unfortunate that I can’t find the motivation to exercise regularly.",
+     [
+      "I wish I could find the motivation to exercise regularly.",
+      "I wish I had found the motivation to exercise regularly.",
+      "I wish I would have found the motivation to exercise regularly.",
+      "I wish I were finding the motivation to exercise regularly."
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. It’s disappointing that I don’t possess the skills for that task.",
+     [
+      "I wish I had the skills for that task.",
+      "I wish I could have had the skills for that task.",
+      "I wish I would not develop the skills for that task.",
+      "I wish I had been able to learn the skills for that task."
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. I feel regret that I don’t spend enough time with my family.",
+     [
+      "I wish I spend more time with my family.",
+      "I wish I could spend more time with my family.",
+      "I wish I will spend more time with my family.",
+      "I wish I had spent more time with my family."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. It would be better if I didn’t have so many assignments.",
+     [
+      "I wish I didn’t have so many assignments.",
+      "I wish I could have finished my assignments earlier.",
+      "I wish I had so many assignments.",
+      "I wish I had not been so lazy with my assignments."
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. It’s disappointing that I can't attend the concert tonight.",
+     [
+      "I wish I could attend the concert tonight.",
+      "I wish I had attended the concert tonight.",
+      "I wish I would attend the concert tonight.",
+      "I wish I had been able to attend the concert tonight."
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. I feel bad that I don’t exercise regularly.",
+     [
+      "I wish I exercise regularly.",
+      "I wish I could exercise regularly.",
+      "I wish I had exercised regularly.",
+      "I wish I will exercise regularly."
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. It’s unfortunate I can’t attend the concert tonight.",
+     [
+      "I wish I attend the concert tonight.",
+      "I wish I could attend the concert tonight.",
+      "I wish I had attended the concert tonight.",
+      "I wish I will attend the concert tonight."
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. I feel that understanding the lecture better would be helpful.",
+     [
+      "I wish I understood the lecture better.",
+      "I wish I can understand the lecture better.",
+      "I wish I had understood the lecture better.",
+      "I wish I would have had a clearer understanding of the lecture."
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. It would be nice to be able to communicate with more people.",
+     [
+      "I wish I could communicate with more people.",
+      "I wish I had communicated with more people.",
+      "I wish I would communicate with more people.",
+      "I wish I were communicating with more people."
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. It would be nice not to feel nervous before presentations.",
+     [
+      "I wish I were so nervous before presentations.",
+      "I wish I didn’t feel nervous before presentations.",
+      "I wish I could overcome my nerves before presentations.",
+      "I wish I had been less nervous before presentations."
+     ],
+     "B"
+    ],
+    [
+     "Câu 21. It’s too bad I can’t attend the meeting tomorrow.",
+     [
+      "I wish I attend the meeting tomorrow.",
+      "I wish I could attend the meeting tomorrow.",
+      "I wish I had attended the meeting tomorrow.",
+      "I wish I will attend the meeting tomorrow."
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. It’s unfortunate that I can’t finish this project on time.",
+     [
+      "I wish I can finish this project on time.",
+      "I wish I finished this project on time.",
+      "I wish I could finish this project on time.",
+      "I wish I had finished this project on time."
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. It’s a pity that I don’t have the energy to exercise regularly.",
+     [
+      "I wish I could exercise regularly if I had the energy.",
+      "I wish I had the energy to exercise regularly.",
+      "I wish I had been exercising regularly.",
+      "I wish I would have had the energy to exercise regularly."
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. Attending more cultural events in my city would be enjoyable.",
+     [
+      "I wish I could attend more cultural events in my city.",
+      "I wish I had attended more cultural events in my city.",
+      "I wish I would not make time to attend more cultural events in my city.",
+      "I wish I had known about more cultural events in my city."
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. I feel that having a mentor would be beneficial for my career.",
+     [
+      "I wish I had a mentor to guide me in my career.",
+      "I wish I could have had a mentor earlier.",
+      "I wish I would not have a mentor sooner.",
+      "I wish I didn’t have a mentor."
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. It would be great to live in a more peaceful environment.",
+     [
+      "I wish I lived in a more peaceful environment.",
+      "I wish I can live in a more peaceful environment.",
+      "I wish I had lived in a more peaceful environment.",
+      "I wish I will live in a more peaceful environment."
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. I can’t take better care of my health now.",
+     [
+      "I wish I had taken better care of my health.",
+      "I wish I could take better care of my health now.",
+      "I wish I can take better care of my health.",
+      "I wish I am taking better care of my health."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. It would be nice to have more time for hobbies.",
+     [
+      "I wish I had been making time for hobbies.",
+      "I wish I could have more time for hobbies.",
+      "I wish I would make time for hobbies.",
+      "I wish I didn’t have more time for hobbies."
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. It’s a pity that I don’t have a more active social life.",
+     [
+      "I wish I would not have a more active social life.",
+      "I wish I had a more active social life.",
+      "I wish I am not having a more active social life.",
+      "I wish I could have been having a more active social life."
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. It would be better to relax more during the weekends.",
+     [
+      "I wish I could relax more during the weekends.",
+      "I wish I had relaxed more during the weekends.",
+      "I wish I can take time to relax more during the weekends.",
+      "I wish I didn’t have so much time to relax during the weekends."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT8",
+   "kind": "rewrite",
+   "title": "BT 8. Câu hỏi gián tiếp: sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ thành câu hỏi gián tiếp hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "whether / had been /I / she / asked / on time",
+     "I",
+     [
+      "I asked whether she had been on time.",
+      "I asked if she had been on time."
+     ]
+    ],
+    [
+     "over there / The teacher / if / was / on the table / my book / asked",
+     "The teacher",
+     [
+      "The teacher asked if my book was on the table over there.",
+      "The teacher asked whether my book was on the table over there."
+     ]
+    ],
+    [
+     "us/ if / She / we / had told / the truth / asked",
+     "She",
+     [
+      "She asked us if we had told the truth.",
+      "She asked us whether we had told the truth."
+     ]
+    ],
+    [
+     "to start / asked / He / the time / if / was / it / the concert",
+     "He",
+     [
+      "He asked if it was the time to start the concert.",
+      "He asked whether it was the time to start the concert."
+     ]
+    ],
+    [
+     "whether / we / asked / had seen / He / his pen",
+     "He",
+     [
+      "He asked whether we had seen his pen.",
+      "He asked if we had seen his pen."
+     ]
+    ],
+    [
+     "all of our friends / invite / we / would / to the party / asked / Mai / whether",
+     "Mai",
+     [
+      "Mai asked whether we would invite all of our friends to the party.",
+      "Mai asked if we would invite all of our friends to the party."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT9",
+   "kind": "rewrite",
+   "title": "BT 9. Câu hỏi gián tiếp: chuyển câu hỏi Yes/No sang gián tiếp",
+   "instruction": "Chuyển câu hỏi sang câu gián tiếp, bắt đầu bằng phần cho sẵn (dùng if/whether, lùi thì, đổi đại từ và trạng từ).",
+   "items": [
+    [
+     "\"Do you like pizza?\"",
+     "He asked",
+     [
+      "He asked if I liked pizza.",
+      "He asked me if I liked pizza.",
+      "He asked whether I liked pizza.",
+      "He asked me whether I liked pizza."
+     ]
+    ],
+    [
+     "\"Will you go to the party tomorrow?\"",
+     "She asked",
+     [
+      "She asked if I would go to the party the next day.",
+      "She asked me if I would go to the party the next day.",
+      "She asked if I would go to the party the following day.",
+      "She asked me if I would go to the party the following day.",
+      "She asked whether I would go to the party the next day.",
+      "She asked me whether I would go to the party the next day.",
+      "She asked whether I would go to the party the following day.",
+      "She asked me whether I would go to the party the following day."
+     ]
+    ],
+    [
+     "\"Are they playing football now?\"",
+     "Tom asked",
+     [
+      "Tom asked if they were playing football then.",
+      "Tom asked whether they were playing football then."
+     ]
+    ],
+    [
+     "\"Can you help me with my homework?\"",
+     "She asked",
+     [
+      "She asked if I could help her with her homework.",
+      "She asked me if I could help her with her homework.",
+      "She asked whether I could help her with her homework.",
+      "She asked me whether I could help her with her homework."
+     ]
+    ],
+    [
+     "\"Do you live near the school?\"",
+     "He asked",
+     [
+      "He asked if I lived near the school.",
+      "He asked me if I lived near the school.",
+      "He asked whether I lived near the school.",
+      "He asked me whether I lived near the school."
+     ]
+    ],
+    [
+     "\"Will it rain today?\"",
+     "She asked",
+     [
+      "She asked if it would rain that day.",
+      "She asked whether it would rain that day."
+     ]
+    ],
+    [
+     "\"Is he coming to the meeting this afternoon?\"",
+     "They asked",
+     [
+      "They asked if he was coming to the meeting that afternoon.",
+      "They asked whether he was coming to the meeting that afternoon."
+     ]
+    ],
+    [
+     "\"Do you know the answer to the question?\"",
+     "My teacher asked me",
+     [
+      "My teacher asked me if I knew the answer to the question.",
+      "My teacher asked me whether I knew the answer to the question."
+     ]
+    ],
+    [
+     "\"Can you meet me at 5 PM?\"",
+     "He asked me",
+     [
+      "He asked me if I could meet him at 5 PM.",
+      "He asked me whether I could meet him at 5 PM."
+     ]
+    ],
+    [
+     "\"Will you be free next weekend?\"",
+     "She asked me",
+     [
+      "She asked me if I would be free the following weekend.",
+      "She asked me if I would be free the next weekend.",
+      "She asked me whether I would be free the following weekend.",
+      "She asked me whether I would be free the next weekend."
+     ]
+    ],
+    [
+     "\"Are you going to the library now?\"",
+     "He asked me",
+     [
+      "He asked me if I was going to the library then.",
+      "He asked me whether I was going to the library then."
+     ]
+    ],
+    [
+     "\"Can you speak English?\"",
+     "They asked",
+     [
+      "They asked if I could speak English.",
+      "They asked me if I could speak English.",
+      "They asked whether I could speak English.",
+      "They asked me whether I could speak English."
+     ]
+    ],
+    [
+     "\"Do you want some coffee?\"",
+     "She asked me",
+     [
+      "She asked me if I wanted some coffee.",
+      "She asked me whether I wanted some coffee."
+     ]
+    ],
+    [
+     "\"Will you visit your grandmother next month?\"",
+     "He asked me",
+     [
+      "He asked me if I would visit my grandmother the following month.",
+      "He asked me if I would visit my grandmother the next month.",
+      "He asked me whether I would visit my grandmother the following month.",
+      "He asked me whether I would visit my grandmother the next month."
+     ]
+    ],
+    [
+     "\"Is she studying in the library?\"",
+     "They asked",
+     [
+      "They asked if she was studying in the library.",
+      "They asked whether she was studying in the library."
+     ]
+    ],
+    [
+     "\"Can you swim?\"",
+     "She asked",
+     [
+      "She asked if I could swim.",
+      "She asked me if I could swim.",
+      "She asked whether I could swim.",
+      "She asked me whether I could swim."
+     ]
+    ],
+    [
+     "\"Do you have any pets?\"",
+     "He asked",
+     [
+      "He asked if I had any pets.",
+      "He asked me if I had any pets.",
+      "He asked whether I had any pets.",
+      "He asked me whether I had any pets."
+     ]
+    ],
+    [
+     "\"Will you travel to Hanoi next week?\"",
+     "She asked",
+     [
+      "She asked if I would travel to Hanoi the following week.",
+      "She asked me if I would travel to Hanoi the following week.",
+      "She asked if I would travel to Hanoi the next week.",
+      "She asked me if I would travel to Hanoi the next week.",
+      "She asked whether I would travel to Hanoi the following week.",
+      "She asked me whether I would travel to Hanoi the following week.",
+      "She asked whether I would travel to Hanoi the next week.",
+      "She asked me whether I would travel to Hanoi the next week."
+     ]
+    ],
+    [
+     "\"Are they watching a movie now?\"",
+     "He asked me",
+     [
+      "He asked me if they were watching a movie then.",
+      "He asked me whether they were watching a movie then."
+     ]
+    ],
+    [
+     "\"Do you need any help with your bags?\"",
+     "She asked",
+     [
+      "She asked if I needed any help with my bags.",
+      "She asked me if I needed any help with my bags.",
+      "She asked whether I needed any help with my bags.",
+      "She asked me whether I needed any help with my bags."
+     ]
+    ],
+    [
+     "\"Will you go to the park tomorrow morning?\"",
+     "He asked",
+     [
+      "He asked if I would go to the park the next morning.",
+      "He asked me if I would go to the park the next morning.",
+      "He asked if I would go to the park the following morning.",
+      "He asked me if I would go to the park the following morning.",
+      "He asked whether I would go to the park the next morning.",
+      "He asked me whether I would go to the park the next morning.",
+      "He asked whether I would go to the park the following morning.",
+      "He asked me whether I would go to the park the following morning."
+     ]
+    ],
+    [
+     "\"Can you come to my party this weekend?\"",
+     "She asked",
+     [
+      "She asked if I could come to her party that weekend.",
+      "She asked me if I could come to her party that weekend.",
+      "She asked whether I could come to her party that weekend.",
+      "She asked me whether I could come to her party that weekend."
+     ]
+    ],
+    [
+     "\"Do you have a pencil?\"",
+     "The teacher asked",
+     [
+      "The teacher asked if I had a pencil.",
+      "The teacher asked whether I had a pencil."
+     ]
+    ],
+    [
+     "\"Will you finish your homework tonight?\"",
+     "He asked",
+     [
+      "He asked if I would finish my homework that night.",
+      "He asked me if I would finish my homework that night.",
+      "He asked whether I would finish my homework that night.",
+      "He asked me whether I would finish my homework that night."
+     ]
+    ],
+    [
+     "\"Are you playing a game?\"",
+     "She asked",
+     [
+      "She asked if I was playing a game.",
+      "She asked me if I was playing a game.",
+      "She asked whether I was playing a game.",
+      "She asked me whether I was playing a game."
+     ]
+    ],
+    [
+     "\"Can you join us for lunch?\"",
+     "They asked",
+     [
+      "They asked if I could join them for lunch.",
+      "They asked me if I could join them for lunch.",
+      "They asked whether I could join them for lunch.",
+      "They asked me whether I could join them for lunch."
+     ]
+    ],
+    [
+     "\"Do you need a ride to school tomorrow?\"",
+     "He asked",
+     [
+      "He asked if I needed a ride to school the next day.",
+      "He asked me if I needed a ride to school the next day.",
+      "He asked if I needed a ride to school the following day.",
+      "He asked me if I needed a ride to school the following day.",
+      "He asked whether I needed a ride to school the next day.",
+      "He asked me whether I needed a ride to school the next day.",
+      "He asked whether I needed a ride to school the following day.",
+      "He asked me whether I needed a ride to school the following day."
+     ]
+    ],
+    [
+     "\"Will you help me clean the house this afternoon?\"",
+     "She asked",
+     [
+      "She asked if I would help her clean the house that afternoon.",
+      "She asked me if I would help her clean the house that afternoon.",
+      "She asked whether I would help her clean the house that afternoon.",
+      "She asked me whether I would help her clean the house that afternoon."
+     ]
+    ],
+    [
+     "\"Are you going to the concert tonight?\"",
+     "He asked",
+     [
+      "He asked if I was going to the concert that night.",
+      "He asked me if I was going to the concert that night.",
+      "He asked whether I was going to the concert that night.",
+      "He asked me whether I was going to the concert that night."
+     ]
+    ],
+    [
+     "\"Can you finish this report by tomorrow?\"",
+     "She asked",
+     [
+      "She asked if I could finish the report by the next day.",
+      "She asked me if I could finish the report by the next day.",
+      "She asked if I could finish the report by the following day.",
+      "She asked me if I could finish the report by the following day.",
+      "She asked whether I could finish the report by the next day.",
+      "She asked me whether I could finish the report by the next day.",
+      "She asked whether I could finish the report by the following day.",
+      "She asked me whether I could finish the report by the following day."
+     ]
+    ],
+    [
+     "“Have you cleaned your shoes?”",
+     "She asked him",
+     [
+      "She asked him if he had cleaned his shoes.",
+      "She asked him whether he had cleaned his shoes."
+     ]
+    ],
+    [
+     "“Can you swim fast?”",
+     "She asked me",
+     [
+      "She asked me if I could swim fast.",
+      "She asked me whether I could swim fast."
+     ]
+    ],
+    [
+     "“Are you listening to us?”",
+     "We asked him",
+     [
+      "We asked him if he was listening to us.",
+      "We asked him whether he was listening to us."
+     ]
+    ],
+    [
+     "“Do you have a bicycle?”",
+     "He asked me",
+     [
+      "He asked me if I had a bicycle.",
+      "He asked me whether I had a bicycle."
+     ]
+    ],
+    [
+     "“Are you in a hurry?”",
+     "I asked my father",
+     [
+      "I asked my father if he was in a hurry.",
+      "I asked my father whether he was in a hurry."
+     ]
+    ],
+    [
+     "“Is the gate of the national park near the bus stop?”",
+     "The man asked me",
+     [
+      "The man asked me if the gate of the national park was near the bus stop.",
+      "The man asked me whether the gate of the national park was near the bus stop."
+     ]
+    ],
+    [
+     "“Is the teacher going to talk about the field trip?”",
+     "Jack asked me",
+     [
+      "Jack asked me if the teacher was going to talk about the field trip.",
+      "Jack asked me whether the teacher was going to talk about the field trip."
+     ]
+    ],
+    [
+     "\"Are you still in the office?\"",
+     "I asked my mum",
+     [
+      "I asked my mum if she was still in the office.",
+      "I asked my mum whether she was still in the office."
+     ]
+    ],
+    [
+     "\"Do you have to book the room in advance?\"",
+     "Mark asked me",
+     [
+      "Mark asked me if I had to book the room in advance.",
+      "Mark asked me whether I had to book the room in advance."
+     ]
+    ],
+    [
+     "\"Are you fond of climbing the mountains?\"",
+     "Lan asked Tom",
+     [
+      "Lan asked Tom if he was fond of climbing the mountains.",
+      "Lan asked Tom whether he was fond of climbing the mountains."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT10",
+   "kind": "mcq",
+   "title": "BT 10. Câu hỏi gián tiếp: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. Tom: “Are you going to the party tonight?”",
+     [
+      "Tom asked if I was going to the party that night.",
+      "Tom asked whether I would go to the party that night.",
+      "Tom wondered if I am going to the party this evening.",
+      "Tom wanted to know that I was going to the party tonight."
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Sophia: “Will they announce the results tomorrow?”",
+     [
+      "Sophia wondered whether they announce the results tomorrow.",
+      "Sophia asked if they will have announced the results by tomorrow.",
+      "Sophia asked if they would announce the results the next day.",
+      "Sophia asked whether they announced the results that day."
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Mark: “Will you help me with my project tomorrow?”",
+     [
+      "Mark asked whether I helped him with his project.",
+      "Mark wondered if you will help him with his project tomorrow.",
+      "Mark inquired if I helped him with his project that day.",
+      "Mark asked if I would help him with his project the next day."
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Sarah: “Can you speak French fluently?”",
+     [
+      "Sarah asked if you could speak French fluently.",
+      "Sarah asked me whether I could speak French fluently.",
+      "Sarah wanted to know if she can speak French fluently.",
+      "Sarah wondered whether I spoke French fluently."
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Patricia: “Can you help me with my math homework later?”",
+     [
+      "Patricia wondered whether you would help with her math homework later.",
+      "Patricia asked if I could help her with her math homework later.",
+      "Patricia wanted to know if I helped her with her math homework then.",
+      "Patricia asked whether I can help her with her math homework."
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. Emma: “Is it going to rain tomorrow?”",
+     [
+      "Emma wondered whether it will rain the following day.",
+      "Emma asked if it was going to rain the next day.",
+      "Emma wanted to know if it will rain the next day.",
+      "Emma asked whether it would rain that day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Jack: “Are you coming with us to the concert?”",
+     [
+      "Jack asked if I was coming with us to the concert.",
+      "Jack wondered whether I would come with us to the concert.",
+      "Jack wanted to know if you was coming to the concert with us.",
+      "Jack asked whether I was coming with them to the concert."
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. Rachel: “Do you like chocolate cake?”",
+     [
+      "Rachel wondered if you like chocolate cake.",
+      "Rachel wanted to know whether I liked chocolate cake.",
+      "Rachel asked me if he liked chocolate cake.",
+      "Rachel asked me whether I like chocolate cake."
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Ben: “Will they join us for dinner tomorrow?”",
+     [
+      "Ben wanted to know if you would be joining us for dinner that night.",
+      "Ben wondered whether they will join us for dinner tomorrow.",
+      "Ben asked whether they joined us for dinner that evening.",
+      "Ben asked if they would join us for dinner the next day."
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Karen: “Are they planning to attend the conference?”",
+     [
+      "Karen asked if they were planning to attend the conference.",
+      "Karen wondered whether they plan to attend the conference.",
+      "Karen wanted to know if they had planned to attend the conference.",
+      "Karen asked whether they would plan to attend the conference."
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. David: “Are you excited about the trip next week?”",
+     [
+      "David asked whether you was excited about the trip next week.",
+      "David wondered whether I am excited about the trip next week.",
+      "David wanted to know if I was excited about the trip that week.",
+      "David asked if I was excited about the trip the following week."
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Mia: “Can you finish this by tomorrow?”",
+     [
+      "Mia asked whether you can finish this by tomorrow.",
+      "Mia asked if I could finish that by the next day.",
+      "Mia wanted to know whether you could finish that by the next day.",
+      "Mia wondered that I could finish that by the following day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Michael: “Can you remember where I put my glasses?”",
+     [
+      "Michael wanted to know if I could remember where he puts his glasses.",
+      "Michael wondered whether he remembered where he had put his glasses.",
+      "Michael asked me if I could remember where he put his glasses.",
+      "Michael asked whether I remembered where he had placed his glasses."
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. Sophie: “Do you understand this lesson?”",
+     [
+      "Sophie asked me whether I was understanding that lesson.",
+      "Sophie wanted to know whether she understood that lesson.",
+      "Sophie wondered whether she understood that lesson.",
+      "Sophie asked me if I understood that lesson."
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. Chris: “Is she coming to the meeting later?”",
+     [
+      "Chris wanted to know whether he is coming to the meeting.",
+      "Chris asked if she was coming to the meeting later.",
+      "Chris wondered whether she would come to the meeting then.",
+      "Chris asked whether she came to the meeting that day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Tina: “Will you be there on time for the presentation?”",
+     [
+      "Tina asked if I would be there on time for the presentation.",
+      "Tina wanted to know whether I was there on time for the presentation.",
+      "Tina wondered whether I will be there on time for the presentation.",
+      "Tina asked whether I was there on time for the presentation."
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. Paul: “Do you have a minute to talk?”",
+     [
+      "Paul asked me if I have a minute to talk.",
+      "Paul wondered whether he had a minute to talk.",
+      "Paul wanted to know if I had a minute to talk.",
+      "Paul asked whether I had minutes to talk."
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. Angela: “Can you lend me your pen in class?”",
+     [
+      "Angela asked if I could lend her my pen in class.",
+      "Angela asked whether you could lend her my pen in class.",
+      "Angela wondered if I can lend her my pen in class.",
+      "Angela asked whether I was lending her my pen in class."
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. Samantha: “Will you be joining us for lunch tomorrow?”",
+     [
+      "Samantha wanted to know whether I am joining her for lunch tomorrow.",
+      "Samantha asked if I would be joining her for lunch the next day.",
+      "Samantha asked whether I would join her for lunch tomorrow.",
+      "Samantha wondered if I would have joined her for lunch the following day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. Julia: “Are they still open at this hour?”",
+     [
+      "Julia asked if they were still open at that hour.",
+      "Julia wanted to know whether we are still open at that hour.",
+      "Julia wondered whether they will still be open at that hour.",
+      "Julia asked whether they had been open at that hour."
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Richard: “Will you join us for the hike this weekend?”",
+     [
+      "Richard asked if I would join them for the hike that weekend.",
+      "Richard wondered whether he was joining them for the hike this weekend.",
+      "Richard wanted to know if he joined them for the hike this weekend.",
+      "Richard asked whether I was joining them for the hike next weekend."
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Gary: “Are you interested in the job opportunity?”",
+     [
+      "Gary asked if I was interested in the job opportunity.",
+      "Gary wondered whether I am interested in the job opportunity.",
+      "Gary wanted to know if you were interested in the job opportunity.",
+      "Gary asked whether I had been interested in the job opportunity."
+     ],
+     "A"
+    ],
+    [
+     "Câu 23. Michelle: “Are you aware of the new regulations in the office?”",
+     [
+      "Michelle asked whether I am aware of the new regulations in the office.",
+      "Michelle asked whether I will be aware of the new regulations in the office.",
+      "Michelle asked if I was aware of the new regulations in the office.",
+      "Michelle wondered if you are aware of the new regulations at work."
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. Clara: “Is this your first visit to this city?”",
+     [
+      "Clara asked whether this is my first visit to that city.",
+      "Clara wondered whether it is my first visit to this city.",
+      "Clara wanted to know if I had been to this city for the first time.",
+      "Clara asked if it was my first visit to that city."
+     ],
+     "D"
+    ],
+    [
+     "Câu 25. Kevin: “Can we start the meeting now?”",
+     [
+      "Kevin wondered whether we can start the meeting now.",
+      "Kevin asked if we could start the meeting then.",
+      "Kevin wanted to know if he could start the meeting at that time.",
+      "Kevin asked whether he can start the meeting now."
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Lisa: “Is this your first time at the event?”",
+     [
+      "Lisa asked if it is your first time at the event.",
+      "Lisa wanted to know whether it is my first time here at the event.",
+      "Lisa wondered whether it was my first time at the event.",
+      "Lisa asked whether it had been my first time there at the event."
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. Frank: “Do you think it will rain later this evening?”",
+     [
+      "Frank wondered whether I think it will rain later this evening.",
+      "Frank asked if I thought it would rain later that evening.",
+      "Frank wanted to know if I thought it is going to rain later that evening.",
+      "Frank asked whether I had thought it would rain later that evening."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. Alice: “Can you tell me the time right now?”",
+     [
+      "Alice asked if I could tell me the time then.",
+      "Alice wondered whether I can tell her the time now.",
+      "Alice wanted to know if I could tell her the time at that moment.",
+      "Alice asked whether I told her the time then."
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. Clara: “Will you stay for dessert after dinner?”",
+     [
+      "Clara asked if I would stay for dessert after dinner.",
+      "Clara wanted to know whether I am staying for dessert after dinner.",
+      "Clara wondered if I will stay for dessert that night.",
+      "Clara asked whether she was staying for dessert that night."
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. Jeremy: “Do you think we should leave early for the airport?”",
+     [
+      "Jeremy wanted to know if I think we should leave early for the airport.",
+      "Jeremy wondered whether I would think we should leave early for the airport.",
+      "Jeremy asked whether I thought we should leave early for the airport.",
+      "Jeremy asked if I thought I could leave early for the airport."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT11",
+   "kind": "rewrite",
+   "title": "BT 11. Mệnh đề quan hệ: nối câu với who / which",
+   "instruction": "Nối hai câu bằng who hoặc which, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "I gave you the book. It had many interesting drawings. (which)",
+     "The book",
+     [
+      "The book which I gave you had many interesting drawings.",
+      "The book that I gave you had many interesting drawings.",
+      "The book I gave you had many interesting drawings."
+     ]
+    ],
+    [
+     "I am reading a book at the moment. It is interesting. (which)",
+     "The book",
+     [
+      "The book which I am reading at the moment is interesting.",
+      "The book that I am reading at the moment is interesting.",
+      "The book I am reading at the moment is interesting."
+     ]
+    ],
+    [
+     "Tet is a traditional festival. It is held all over Vietnam. (which)",
+     "Tet is a traditional festival",
+     [
+      "Tet is a traditional festival which is held all over Vietnam.",
+      "Tet is a traditional festival that is held all over Vietnam."
+     ]
+    ],
+    [
+     "The cakes are very delicious. I bought them yesterday. (which)",
+     "The cakes",
+     [
+      "The cakes which I bought yesterday are very delicious.",
+      "The cakes that I bought yesterday are very delicious.",
+      "The cakes I bought yesterday are very delicious."
+     ]
+    ],
+    [
+     "I was waiting for a man. He helped a lot when I was in Ha Noi. (who)",
+     "I was waiting for a man",
+     [
+      "I was waiting for a man who helped a lot when I was in Ha Noi.",
+      "I was waiting for a man that helped a lot when I was in Ha Noi."
+     ]
+    ],
+    [
+     "The girl is now in hospital. She was injured in the accident. (who)",
+     "The girl",
+     [
+      "The girl who was injured in the accident is now in hospital.",
+      "The girl that was injured in the accident is now in hospital."
+     ]
+    ],
+    [
+     "Nam is a good student. He always gets good grades. (who)",
+     "Nam is a good student",
+     [
+      "Nam is a good student who always gets good grades.",
+      "Nam is a good student that always gets good grades."
+     ]
+    ],
+    [
+     "Tet is a festival. It often occurs in late January or early February. (which)",
+     "Tet is a festival",
+     [
+      "Tet is a festival which often occurs in late January or early February.",
+      "Tet is a festival that often occurs in late January or early February."
+     ]
+    ],
+    [
+     "Easter is a joyful festival. It happens in late March or early April. (which)",
+     "Easter is a joyful festival",
+     [
+      "Easter is a joyful festival which happens in late March or early April.",
+      "Easter is a joyful festival that happens in late March or early April."
+     ]
+    ],
+    [
+     "The man is wearing a T-shirt. He is my uncle. (who)",
+     "The man",
+     [
+      "The man who is wearing a T-shirt is my uncle.",
+      "The man that is wearing a T-shirt is my uncle."
+     ]
+    ],
+    [
+     "I like reading magazines. Magazines tell about different festivals in the world. (which)",
+     "I like reading magazines",
+     [
+      "I like reading magazines which tell about different festivals in the world.",
+      "I like reading magazines that tell about different festivals in the world."
+     ]
+    ],
+    [
+     "The woman is standing near the table. She is my new English teacher. (who)",
+     "The woman",
+     [
+      "The woman who is standing near the table is my new English teacher.",
+      "The woman that is standing near the table is my new English teacher."
+     ]
+    ],
+    [
+     "The bus goes to the airport. It runs every half hour. (which)",
+     "The bus",
+     [
+      "The bus which goes to the airport runs every half hour.",
+      "The bus that goes to the airport runs every half hour."
+     ]
+    ],
+    [
+     "The girl is happy. She won the race. (who)",
+     "The girl",
+     [
+      "The girl who won the race is happy.",
+      "The girl that won the race is happy."
+     ]
+    ],
+    [
+     "The student is from China. He sits next to me. (who)",
+     "The student",
+     [
+      "The student who sits next to me is from China.",
+      "The student that sits next to me is from China."
+     ]
+    ],
+    [
+     "The woman was polite. She answered the phone. (who)",
+     "The woman",
+     [
+      "The woman who answered the phone was polite.",
+      "The woman that answered the phone was polite."
+     ]
+    ],
+    [
+     "The student is in my class. He is walking with Ann. (who)",
+     "The student",
+     [
+      "The student who is walking with Ann is in my class.",
+      "The student that is walking with Ann is in my class."
+     ]
+    ],
+    [
+     "The police caught the thief. He stole the money. (who)",
+     "The police caught the thief",
+     [
+      "The police caught the thief who stole the money.",
+      "The police caught the thief that stole the money."
+     ]
+    ],
+    [
+     "This is the astronaut. He flew into space in 1968. (who)",
+     "This is the astronaut",
+     [
+      "This is the astronaut who flew into space in 1968.",
+      "This is the astronaut that flew into space in 1968."
+     ]
+    ],
+    [
+     "I like the songs. They tell about life in the country. (which)",
+     "I like the songs",
+     [
+      "I like the songs which tell about life in the country.",
+      "I like the songs that tell about life in the country."
+     ]
+    ],
+    [
+     "The book was written by a famous author. It became a best seller. (which)",
+     "The book",
+     [
+      "The book which was written by a famous author became a best seller.",
+      "The book that was written by a famous author became a best seller."
+     ]
+    ],
+    [
+     "We visited the people. They are homeless after the flood. (who)",
+     "We visited the people",
+     [
+      "We visited the people who are homeless after the flood.",
+      "We visited the people that are homeless after the flood."
+     ]
+    ],
+    [
+     "The boy is the travel agent. He is checking the tickets. (who)",
+     "The boy",
+     [
+      "The boy who is checking the tickets is the travel agent.",
+      "The boy that is checking the tickets is the travel agent."
+     ]
+    ],
+    [
+     "The girl is Jane. She is the president of the club. (who)",
+     "The girl",
+     [
+      "The girl who is the president of the club is Jane.",
+      "The girl that is the president of the club is Jane."
+     ]
+    ],
+    [
+     "The man is a famous actor. You met him at the party last night. (who)",
+     "The man",
+     [
+      "The man who you met at the party last night is a famous actor.",
+      "The man that you met at the party last night is a famous actor.",
+      "The man whom you met at the party last night is a famous actor.",
+      "The man you met at the party last night is a famous actor."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT12",
+   "kind": "mcq",
+   "title": "BT 12. Mệnh đề quan hệ: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. The novel received critical acclaim. It was published last year.",
+     [
+      "The novel which it was published last year received critical acclaim.",
+      "The novel who received critical acclaim was published last year.",
+      "The novel which received critical acclaim was published last year.",
+      "The novel received critical acclaim which was published last year."
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. The scientist discovered a new species. She won a prestigious award.",
+     [
+      "The scientist who she won a prestigious award discovered a new species.",
+      "The scientist which discovered a new species, won a prestigious award.",
+      "The scientist who discovered a new species won a prestigious award.",
+      "The scientist discovered a new species, which she won a prestigious award."
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. The documentary explores climate change. It was nominated for an Oscar.",
+     [
+      "The documentary explores climate change was nominated for an Oscar.",
+      "The documentary which was nominated for an Oscar explores climate change.",
+      "The documentary that explores climate change, which was nominated for an Oscar.",
+      "The documentary who explores climate change was nominated for an Oscar."
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The chef prepared a special menu. It features seasonal ingredients.",
+     [
+      "The chef, who features seasonal ingredients, prepared a special menu.",
+      "The chef prepared a special menu which features seasonal ingredients.",
+      "The chef, which prepared a special menu, features seasonal ingredients.",
+      "The chef prepared a special menu who features seasonal ingredients."
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. The theories were groundbreaking. They changed the field of psychology.",
+     [
+      "The theories which changed the field of psychology were groundbreaking.",
+      "The theories who changed the field of psychology were groundbreaking.",
+      "The theories which they were groundbreaking changed the field of psychology.",
+      "The theories, changed the field of psychology, were groundbreaking."
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. The musician released an album. It features collaborations with several artists.",
+     [
+      "The musician features collaborations with several artists released an album.",
+      "The musician released an album which features collaborations with several artists.",
+      "The musician, who released an album, features collaborations with several artists.",
+      "The musician which features collaborations with several artists released an album."
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. The research paper provided valuable insights. It was published in a leading journal.",
+     [
+      "The research paper which provided valuable insights was published in a leading journal.",
+      "The research paper it was published in a leading journal provided valuable insights.",
+      "The research paper provided valuable insights which were published in a leading journal.",
+      "The research paper who provided valuable insights was published in a leading journal."
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. The festival celebrates local culture. It attracts thousands of visitors.",
+     [
+      "The festival who attracts thousands of visitors celebrates local culture.",
+      "The festival, who celebrates local culture, attracts thousands of visitors.",
+      "The festival which celebrates local culture attracts thousands of visitors.",
+      "The festival attracts thousands of visitors, which celebrates local culture."
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. The technology has revolutionized communication. It was developed by a start up.",
+     [
+      "The technology which was developed by a start up, it has revolutionized communication.",
+      "The technology, who has revolutionized communication, was developed by a start up.",
+      "The technology, which has revolutionized communication, was developed by a start up.",
+      "The technology has revolutionized communication, which was developed by a start up."
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. The conference gathered experts from various fields. It aimed to address global challenges.",
+     [
+      "The conference which gathered experts from various fields, it aimed to address global challenges.",
+      "The conference, who aimed to address global challenges, gathered experts from various fields.",
+      "The conference aimed to address global challenges, which gathered experts from various fields.",
+      "The conference, which gathered experts from various fields, aimed to address global challenges."
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. The athlete broke a world record. She trained for years to achieve it.",
+     [
+      "The athlete who trained for years to achieve it broke a world record.",
+      "The athlete, which broke a world record, trained for years to achieve it.",
+      "The athlete who broke a world record trained for years to achieve it.",
+      "The athlete broke a world record, which she trained for years to achieve."
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. The technology has improved efficiency. It is used in various industries.",
+     [
+      "The technology which is used in various industries, it has improved efficiency.",
+      "The technology, which improved efficiency, is used in various industries.",
+      "The technology, which has improved efficiency, is used in various industries.",
+      "The technology has improved efficiency, which is used in various industries."
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. The chef created a new dish. It has become a signature item at the restaurant.",
+     [
+      "The chef, who created a new dish, has become a signature item at the restaurant.",
+      "The chef created a new dish which has become a signature item at the restaurant.",
+      "The chef, which has become a signature item at the restaurant, created a new dish.",
+      "The chef created a new dish, who has become a signature item at the restaurant."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. The scientist conducted groundbreaking research. It could lead to new treatments.",
+     [
+      "The scientist conducted groundbreaking research which could lead to new treatments.",
+      "The scientist who could lead to new treatments conducted groundbreaking research.",
+      "The scientist conducted groundbreaking research, which it could lead to new treatments.",
+      "The scientist, who conducted groundbreaking research, could lead to new treatments."
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. The teacher assigned a challenging task. It promotes critical thinking skills.",
+     [
+      "The teacher assigned a challenging task, it promotes critical thinking skills.",
+      "The teacher who promotes critical thinking skills assigned a challenging task.",
+      "The teacher assigned a challenging task which promotes critical thinking skills.",
+      "The teacher who assigned a challenging task promotes critical thinking skills."
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. The exhibition features local artists. It runs for a month.",
+     [
+      "The exhibition, who runs for a month, features local artists.",
+      "The exhibition which it runs for a month features local artists.",
+      "The exhibition which features local artists runs for a month.",
+      "The exhibition features local artists, which runs for a month."
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. The scientist conducted an experiment. It led to significant discoveries.",
+     [
+      "The scientist who led to significant discoveries conducted an experiment.",
+      "The scientist which conducted an experiment led to significant discoveries.",
+      "The scientist who conducted an experiment led to significant discoveries.",
+      "The scientist conducted an experiment which led to significant discoveries."
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. The artist painted a mural. It reflects the community's history.",
+     [
+      "The artist painted a mural which reflects the community's history.",
+      "The artist who reflects the community's history painted a mural.",
+      "The artist painted a mural who reflects the community's history.",
+      "The artist painted a mural which it reflects the community's history."
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. The athlete won a gold medal. She competed in the Olympics.",
+     [
+      "The athlete who competed in the Olympics won a gold medal.",
+      "The athlete which won a gold medal competed in the Olympics.",
+      "The athlete, who she won a gold medal, competed in the Olympics.",
+      "The athlete won a gold medal, which competed in the Olympics."
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. The festival attracts visitors. It showcases local traditions.",
+     [
+      "The festival which showcases local traditions attracts visitors.",
+      "The festival it attracts visitors showcases local traditions.",
+      "The festival showcases local traditions which attract visitors.",
+      "The festival attracts visitors, who showcases local traditions."
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. The company launched a new product. It aims to meet customer demands.",
+     [
+      "The company which launched a new product aims to meet customer demands.",
+      "The company which it aims to meet customer demands launched a new product.",
+      "The company who aims to meet customer demands launched a new product.",
+      "The company launched a new product which aims to meet customer demands."
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. The historian wrote a book. It explores ancient civilizations.",
+     [
+      "The historian who explores ancient civilizations wrote a book.",
+      "The historian which wrote a book explores ancient civilizations.",
+      "The historian who wrote a book explores ancient civilizations.",
+      "The historian wrote a book which explores ancient civilizations."
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. The artist created a sculpture. It was inspired by nature.",
+     [
+      "The artist who was inspired by nature created a sculpture.",
+      "The artist created a sculpture which was inspired by nature.",
+      "The artist who created a sculpture was inspired by nature.",
+      "The artist which it was inspired by nature created a sculpture."
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. The festival includes various performances. They celebrate cultural diversity.",
+     [
+      "The festival includes various performances which celebrate cultural diversity.",
+      "The festival that celebrates cultural diversity includes various performances.",
+      "The festival includes various performances who celebrate cultural diversity.",
+      "The festival, which includes various performances, celebrate cultural diversity."
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. The smartphone features advanced technology. It has changed the way we communicate.",
+     [
+      "The smartphone, which has changed the way we communicate, features advanced technology.",
+      "The smartphone that features advanced technology, it has changed the way we communicate.",
+      "The smartphone features advanced technology which it has changed the way we communicate.",
+      "The smartphone features advanced technology, who has changed the way we communicate."
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. The lecture covered various topics. It attracted a large audience.",
+     [
+      "The lecture which it attracted a large audience covered various topics.",
+      "The lecture, who covered various topics, attracted a large audience.",
+      "The lecture which covered various topics attracted a large audience.",
+      "The lecture covered various topics, which attracted a large audience."
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. The teacher assigned a project. It encourages teamwork and creativity.",
+     [
+      "The teacher who encourages teamwork and creativity assigned a project.",
+      "The teacher assigned a project which encourages teamwork and creativity.",
+      "The teacher, who assigned a project, encourages teamwork and creativity.",
+      "The teacher assigned a project, who encourages teamwork and creativity."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. The chef showcased traditional recipes. They have been passed down through generations.",
+     [
+      "The chef showcased traditional recipes which have been passed down through generations.",
+      "The chef showcased traditional recipes who have been passed down through generations.",
+      "The chef, who has been passed down through generations, showcased traditional recipes.",
+      "The chef showcased traditional recipes which they have been passed down through generations."
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. The software provides useful tools. It enhances productivity.",
+     [
+      "The software which enhances productivity, it provides useful tools.",
+      "The software which provides useful tools enhances productivity.",
+      "The software who enhances productivity provides useful tools.",
+      "The software enhances productivity, which provides useful tools."
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. The documentary explores cultural heritage. It received several awards.",
+     [
+      "The documentary which received several awards, it explores cultural heritage.",
+      "The documentary who explores cultural heritage received several awards.",
+      "The documentary which explores cultural heritage received several awards.",
+      "The documentary explores cultural heritage, which received several awards."
+     ],
+     "C"
+    ],
+    [
+     "Câu 31. The athlete set a new record. She trained tirelessly for the competition.",
+     [
+      "The athlete who trained tirelessly for the competition, she set a new record.",
+      "The athlete, which set a new record, trained tirelessly for the competition.",
+      "The athlete who set a new record trained tirelessly for the competition.",
+      "The athlete trained tirelessly for the competition, which set a new record."
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. The exhibit showcases local artists. It reflects the community's creativity.",
+     [
+      "The exhibit, which reflects the community's creativity, showcases local artists.",
+      "The exhibit who showcases local artists reflects the community's creativity.",
+      "The exhibit showcases local artists, who reflects the community's creativity.",
+      "The exhibit showcases local artists which reflects the community's creativity."
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. The engineer designed a bridge. It connects two major cities.",
+     [
+      "The engineer that connects two major cities designed a bridge.",
+      "The engineer who designed a bridge connects two major cities.",
+      "The engineer, who designed a bridge, connects two major cities.",
+      "The engineer designed a bridge which connects two major cities."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT13",
+   "kind": "rewrite",
+   "title": "BT 13. Mệnh đề trạng ngữ: nối câu với từ cho sẵn",
+   "instruction": "Nối hai câu bằng từ trong ngoặc, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "He stopped the car. The traffic lights turned red. (because)",
+     "He",
+     [
+      "He stopped the car because the traffic lights turned red."
+     ]
+    ],
+    [
+     "Jane didn't join our programme. She had to take a summer course. (as)",
+     "Jane",
+     [
+      "Jane didn't join our programme as she had to take a summer course."
+     ]
+    ],
+    [
+     "He behaved very rudely. Everyone dislikes him. (since)",
+     "Since",
+     [
+      "Since he behaved very rudely, everyone dislikes him."
+     ]
+    ],
+    [
+     "They like doing something useful. They do volunteer work. (because)",
+     "Because",
+     [
+      "Because they like doing something useful, they do volunteer work."
+     ]
+    ],
+    [
+     "I won't be able to attend the meeting. I'll be on holiday with my family. (since)",
+     "I",
+     [
+      "I won't be able to attend the meeting since I'll be on holiday with my family."
+     ]
+    ],
+    [
+     "It was raining heavily. We decided to stay home and watch TV. (as)",
+     "As",
+     [
+      "As it was raining heavily, we decided to stay home and watch TV."
+     ]
+    ],
+    [
+     "He wants to get fit. He's training hard. (because)",
+     "Because",
+     [
+      "Because he wants to get fit, he's training hard."
+     ]
+    ],
+    [
+     "Sally was ill. She didn't go to school yesterday. (since)",
+     "Since",
+     [
+      "Since Sally was ill, she didn't go to school yesterday."
+     ]
+    ],
+    [
+     "It's expensive. I really want that new phone. (although)",
+     "I",
+     [
+      "I really want that new phone although it's expensive."
+     ]
+    ],
+    [
+     "She studied hard. She didn't pass the test. (though)",
+     "Though",
+     [
+      "Though she studied hard, she didn't pass the test."
+     ]
+    ],
+    [
+     "I'm tired. I want to finish this book. (but)",
+     "I'm",
+     [
+      "I'm tired, but I want to finish this book."
+     ]
+    ],
+    [
+     "It's early. We should start preparing for the party. (but)",
+     "It's",
+     [
+      "It's early, but we should start preparing for the party."
+     ]
+    ],
+    [
+     "He's not the tallest. He's the fastest runner on the team. (even though)",
+     "Even though",
+     [
+      "Even though he's not the tallest, he's the fastest runner on the team."
+     ]
+    ],
+    [
+     "She missed the train. She arrived at the station just in time for the next one. (although)",
+     "Although",
+     [
+      "Although she missed the train, she arrived at the station just in time for the next one."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT14",
+   "kind": "mcq",
+   "title": "BT 14. Mệnh đề trạng ngữ: chọn câu gần nghĩa nhất",
+   "instruction": "Chọn câu có nghĩa gần nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 1. I will finish my homework, and I want to watch the movie later.",
+     [
+      "I will finish my homework until I want to watch the movie later.",
+      "I will finish my homework before I watch the movie.",
+      "I will finish my homework so that I can watch the movie later.",
+      "I will finish my homework while I want to watch the movie later."
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. He didn’t attend the meeting. He had a family emergency.",
+     [
+      "He didn’t attend the meeting until he had a family emergency.",
+      "Although he had a family emergency, he didn’t attend the meeting.",
+      "He didn’t attend the meeting because he had a family emergency.",
+      "He had a family emergency, but he didn’t attend the meeting."
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. I arrive at the station. I’ll call you right after that.",
+     [
+      "I’ll call you until I arrive at the station.",
+      "I’ll call you, but I arrive at the station.",
+      "I’ll call you before I arrive at the station.",
+      "I’ll call you as soon as I arrive at the station."
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. She failed the exam. She studied hard.",
+     [
+      "Although she studied hard, she failed the exam.",
+      "She failed the exam because she studied hard.",
+      "She studied hard so she failed the exam.",
+      "She failed the exam if she studied hard."
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. He left early. He wanted to avoid traffic.",
+     [
+      "He left early so that he wanted to avoid traffic.",
+      "He left early although he could avoid traffic.",
+      "He left early even though he wanted to avoid traffic.",
+      "He left early because he wanted to avoid traffic."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. We will go hiking. It stops raining.",
+     [
+      "We will go hiking after it stops raining.",
+      "We will go hiking before it stops raining.",
+      "We will go hiking unless it stops raining.",
+      "We will go hiking although it stops raining."
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. She accepted the job offer. The salary was not appealing.",
+     [
+      "She accepted the job offer because the salary was not appealing.",
+      "Although the salary was not appealing, she accepted the job offer.",
+      "She accepted the job offer unless the salary was appealing.",
+      "She accepted the job offer so the salary would be appealing."
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. I was late. I missed the bus.",
+     [
+      "I was late because I missed the bus.",
+      "I missed the bus even though I was late.",
+      "I was late but I missed the bus.",
+      "I missed the bus until I was late."
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. She has traveled extensively. She understands different cultures.",
+     [
+      "She has traveled extensively until she understands different cultures.",
+      "Although she has traveled extensively, she does not understand different cultures.",
+      "She understands different cultures when she has traveled extensively.",
+      "She understands different cultures because she has traveled extensively."
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. We can go out for dinner. It’s not raining now.",
+     [
+      "We can go out for dinner until it’s not raining now.",
+      "We can go out for dinner because it’s not raining now.",
+      "We can go out for dinner unless it’s raining now.",
+      "We can go out for dinner as soon as it’s not raining now."
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. He was not feeling well. He attended the meeting.",
+     [
+      "He attended the meeting because he was not feeling well.",
+      "Although he was not feeling well, he attended the meeting.",
+      "He attended the meeting even if he was not feeling well.",
+      "He was not feeling well, so he attended the meeting."
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. She has been practicing piano. She hopes to perform at the concert.",
+     [
+      "She hopes to perform at the concert even though she has been practicing piano.",
+      "She has been practicing piano so that she can perform at the concert.",
+      "She hopes to perform at the concert but she has been practicing piano.",
+      "She has been practicing piano unless she hopes to perform at the concert."
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. He has been exercising regularly. He feels more energetic.",
+     [
+      "He feels more energetic as soon as he has been exercising regularly.",
+      "He has been exercising regularly, so he feels more energetic.",
+      "He has been exercising regularly unless he feels more energetic.",
+      "He feels more energetic if he has been exercising regularly."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. He continues to learn English. He wants to study abroad.",
+     [
+      "He continues to learn English so that he can study abroad.",
+      "He continues to learn English unless he wants to study abroad.",
+      "He wants to study abroad while he continues to learn English.",
+      "Although he continues to learn English, he does not want to study abroad."
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. I will start exercising regularly. I want to improve my health.",
+     [
+      "I will start exercising regularly so that I can’t improve my health.",
+      "I will start exercising regularly because I want to improve my health.",
+      "I will start exercising regularly until I want to improve my health.",
+      "I will start exercising regularly even though I want to improve my health."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. She will succeed. She puts in a lot of effort.",
+     [
+      "She will succeed although she puts in a lot of effort.",
+      "She will succeed as long as she puts in a lot of effort.",
+      "She puts in a lot of effort but she will succeed.",
+      "She will succeed even if she doesn’t put in a lot of effort."
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. They arrived late. The traffic was heavy.",
+     [
+      "They arrived late because the traffic was heavy.",
+      "They arrived late but the traffic was heavy.",
+      "They arrived late unless the traffic was heavy.",
+      "Although the traffic was heavy, they arrived late."
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. He may not pass the exam. He doesn’t study.",
+     [
+      "He may not pass the exam unless he studies.",
+      "He doesn’t study, but he may not pass the exam.",
+      "He may pass the exam even though he studies.",
+      "He doesn’t study if he may pass the exam."
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. The concert was postponed. It was raining heavily.",
+     [
+      "The concert was postponed unless it was raining heavily.",
+      "The concert was postponed because it was raining heavily.",
+      "The concert was postponed although it was raining heavily.",
+      "The concert was postponed so it was raining heavily."
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. I will go to bed early. I feel tired.",
+     [
+      "I will go to bed early unless I feel tired.",
+      "I will go to bed early although I feel tired.",
+      "I will go to bed early because I feel tired.",
+      "I will go to bed early even if I feel tired."
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. The team won the championship. They worked hard all season.",
+     [
+      "The team won the championship even though they worked hard all season.",
+      "The team worked hard all season because they won the championship.",
+      "The team won the championship as a result of working hard all season.",
+      "The team won the championship unless they worked hard all season."
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. The athlete trained rigorously. She wanted to win the championship.",
+     [
+      "The athlete trained rigorously until she wanted to win the championship.",
+      "The athlete trained rigorously even though she wanted to win the championship.",
+      "The athlete trained rigorously in order to win the championship.",
+      "The athlete trained rigorously while she wanted to win the championship."
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. We’ll go for a walk. It stops snowing.",
+     [
+      "We’ll go for a walk if it stops snowing.",
+      "We’ll go for a walk until it stops snowing.",
+      "We’ll go for a walk although it stops snowing.",
+      "We’ll go for a walk unless it stops snowing."
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. He received a scholarship. His grades were exceptional.",
+     [
+      "He received a scholarship because his grades were exceptional.",
+      "He received a scholarship although his grades were exceptional.",
+      "He received a scholarship unless his grades were exceptional.",
+      "He received a scholarship if his grades were exceptional."
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. I will study abroad. I want to experience a new culture.",
+     [
+      "I will study abroad so that I can experience a new culture.",
+      "I will study abroad unless I want to experience a new culture.",
+      "I want to experience a new culture, so I will not study abroad.",
+      "I will study abroad even if I want to experience a new culture."
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. The presentation was successful. The team worked collaboratively.",
+     [
+      "The presentation was successful unless the team worked collaboratively.",
+      "The presentation was successful because the team worked collaboratively.",
+      "The presentation was successful although the team worked collaboratively.",
+      "The team worked collaboratively, but the presentation was successful."
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. She spoke softly. She didn’t want to disturb anyone.",
+     [
+      "She spoke softly although she didn’t want to disturb anyone.",
+      "She spoke softly because she didn’t want to disturb anyone.",
+      "She didn’t want to disturb anyone even if she spoke softly.",
+      "She spoke softly while she didn’t want to disturb anyone."
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. The manager was pleased. The project was completed on time.",
+     [
+      "The project was completed on time unless the manager was pleased.",
+      "The manager was pleased because the project was completed on time.",
+      "Although the project was completed on time, the manager was not pleased.",
+      "The manager was pleased even if the project was not completed on time."
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. I will visit the museum. I finish my work.",
+     [
+      "I will visit the museum unless I finish my work.",
+      "I will visit the museum while I finish my work.",
+      "I will visit the museum when I finish my work.",
+      "I will visit the museum until I finish my work."
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. She will join the club. She has more free time.",
+     [
+      "She will join the club but she has more free time.",
+      "She will join the club if she has more free time.",
+      "She will join the club unless she has more free time.",
+      "She will join the club so that she has more free time."
+     ],
+     "B"
+    ]
+   ]
+  }
+ ]
+}

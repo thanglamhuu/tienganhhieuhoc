@@ -1,0 +1,449 @@
+{
+ "title": "BT 1. So sánh kép: viết dạng đúng của tính từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng so sánh hơn đúng của từ trong ngoặc (cấu trúc The + so sánh hơn…, the + so sánh hơn…).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt1_1",
+   "sentence": "The [gap] (tall) the building, the [gap] (beautiful) the view.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "taller"
+     ],
+     "explanation": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 12, bài I.1 'Tall' là tính từ ngắn một âm tiết nên dạng so sánh hơn là 'taller'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more beautiful"
+     ],
+     "explanation": "'Beautiful' là tính từ dài nên dạng so sánh hơn là 'more beautiful'."
+    }
+   ],
+   "hint": "Dùng cấu trúc so sánh kép 'the + so sánh hơn' với tính từ ngắn ở vế đầu và tính từ dài ở vế sau.",
+   "translation": "Dịch: Tòa nhà càng cao thì khung cảnh càng đẹp."
+  },
+  {
+   "id": "bt1_2",
+   "sentence": "The [gap] (long) the day, the [gap] (tired) I feel.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "longer"
+     ],
+     "explanation": "'Long' là tính từ ngắn nên chuyển thành 'longer'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more tired"
+     ],
+     "explanation": "'Tired' là tính từ dài theo quy tắc so sánh kép nên dùng 'more tired'."
+    }
+   ],
+   "hint": "Áp dụng cấu trúc so sánh kép 'the + so sánh hơn' cho cả tính từ ngắn và tính từ phân từ.",
+   "translation": "Dịch: Ngày càng dài thì tôi càng cảm thấy mệt."
+  },
+  {
+   "id": "bt1_3",
+   "sentence": "The [gap] (rich) the person, the [gap] (much) they spend.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "richer"
+     ],
+     "explanation": "'Rich' là tính từ ngắn nên dạng so sánh hơn là 'richer'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "'Much' có dạng so sánh hơn bất quy tắc là 'more'."
+    }
+   ],
+   "hint": "Nhớ dạng so sánh hơn bất quy tắc của lượng từ ở vế thứ hai trong cấu trúc so sánh kép.",
+   "translation": "Dịch: Người càng giàu thì họ càng tiêu nhiều tiền."
+  },
+  {
+   "id": "bt1_4",
+   "sentence": "The [gap] (fast) the car, the [gap] (dangerous) it is to drive.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "faster"
+     ],
+     "explanation": "'Fast' là tính từ ngắn nên dạng so sánh hơn là 'faster'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more dangerous"
+     ],
+     "explanation": "'Dangerous' là tính từ dài nên dạng so sánh hơn là 'more dangerous'."
+    }
+   ],
+   "hint": "Phân biệt tính từ ngắn và tính từ dài để đặt đúng dạng so sánh hơn sau 'the'.",
+   "translation": "Dịch: Xe chạy càng nhanh thì lái càng nguy hiểm."
+  },
+  {
+   "id": "bt1_5",
+   "sentence": "The [gap] (young) you start saving, the [gap] (good) your future will be.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "younger"
+     ],
+     "explanation": "'Young' là tính từ ngắn nên dạng so sánh hơn là 'younger'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "'Good' có dạng so sánh hơn bất quy tắc là 'better'."
+    }
+   ],
+   "hint": "Vế đầu dùng so sánh hơn của tính từ ngắn, vế sau dùng dạng bất quy tắc của 'good'.",
+   "translation": "Dịch: Bạn bắt đầu tiết kiệm càng sớm thì tương lai của bạn càng tốt."
+  },
+  {
+   "id": "bt1_6",
+   "sentence": "The [gap] (difficult) the exam, the [gap] (happy) I am when I pass it.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more difficult"
+     ],
+     "explanation": "'Difficult' là tính từ dài nên dạng so sánh hơn là 'more difficult'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "happier"
+     ],
+     "explanation": "'Happy' đổi 'y' thành 'i' và thêm '-er' thành 'happier'."
+    }
+   ],
+   "hint": "Vế đầu là tính từ dài, vế sau là tính từ hai âm tiết tận cùng bằng 'y'.",
+   "translation": "Dịch: Kỳ thi càng khó thì tôi càng vui khi đỗ."
+  },
+  {
+   "id": "bt1_7",
+   "sentence": "The [gap] (high) the temperature, the [gap] (bad) I feel.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "higher"
+     ],
+     "explanation": "'High' là tính từ ngắn nên dạng so sánh hơn là 'higher'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "worse"
+     ],
+     "explanation": "'Bad' có dạng so sánh hơn bất quy tắc là 'worse'."
+    }
+   ],
+   "hint": "Cả hai vế đều theo mẫu 'the + so sánh hơn', lưu ý dạng bất quy tắc của 'bad'.",
+   "translation": "Dịch: Nhiệt độ càng cao thì tôi càng cảm thấy khó chịu."
+  },
+  {
+   "id": "bt1_8",
+   "sentence": "The [gap] (bright) the light, the [gap] (easy) it is to see.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "brighter"
+     ],
+     "explanation": "'Bright' là tính từ ngắn nên dạng so sánh hơn là 'brighter'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "easier"
+     ],
+     "explanation": "'Easy' đổi 'y' thành 'i' rồi thêm '-er' thành 'easier'."
+    }
+   ],
+   "hint": "Cả hai tính từ đều ngắn; chú ý quy tắc đổi 'y' khi thêm '-er' ở vế sau.",
+   "translation": "Dịch: Ánh sáng càng mạnh thì càng dễ nhìn."
+  },
+  {
+   "id": "bt1_9",
+   "sentence": "The [gap] (strong) the wind, the [gap] (cold) it feels.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stronger"
+     ],
+     "explanation": "'Strong' là tính từ ngắn nên dạng so sánh hơn là 'stronger'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "colder"
+     ],
+     "explanation": "'Cold' là tính từ ngắn nên dạng so sánh hơn là 'colder'."
+    }
+   ],
+   "hint": "Hai tính từ ngắn một âm tiết chỉ cần thêm đuôi so sánh hơn sau 'the'.",
+   "translation": "Dịch: Gió càng mạnh thì cảm giác càng lạnh."
+  },
+  {
+   "id": "bt1_10",
+   "sentence": "The [gap] (more) you practice, the [gap] (good) you become.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "Dạng so sánh hơn của 'more' (từ 'much/many') trong cấu trúc so sánh kép là 'more'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "'Good' có dạng so sánh hơn bất quy tắc là 'better'."
+    }
+   ],
+   "hint": "Cả hai chỗ trống đều dùng dạng so sánh hơn bất quy tắc trong cấu trúc 'the ..., the ...'.",
+   "translation": "Dịch: Bạn luyện tập càng nhiều thì bạn càng giỏi."
+  },
+  {
+   "id": "bt1_11",
+   "sentence": "The [gap] (close) you live to work, the [gap] (little) commuting time you spend.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "closer"
+     ],
+     "explanation": "'Close' thêm '-r' thành 'closer' trong so sánh hơn."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "less"
+     ],
+     "explanation": "'Little' có dạng so sánh hơn bất quy tắc là 'less'."
+    }
+   ],
+   "hint": "Vế đầu dùng so sánh hơn của từ ngắn, vế sau dùng dạng bất quy tắc của lượng từ chỉ mức độ ít.",
+   "translation": "Dịch: Bạn sống càng gần chỗ làm thì thời gian đi lại càng ít."
+  },
+  {
+   "id": "bt1_12",
+   "sentence": "The [gap] (interesting) the movie, the [gap] (much) I enjoy it.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more interesting"
+     ],
+     "explanation": "'Interesting' là tính từ dài nên dạng so sánh hơn là 'more interesting'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "'Much' có dạng so sánh hơn bất quy tắc là 'more'."
+    }
+   ],
+   "hint": "Vế đầu là tính từ dài, vế sau là lượng từ bất quy tắc chỉ mức độ nhiều.",
+   "translation": "Dịch: Bộ phim càng hay thì tôi càng thích."
+  },
+  {
+   "id": "bt1_13",
+   "sentence": "The [gap] (rainy) it is, the [gap] (wet) the roads become.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "rainier"
+     ],
+     "explanation": "'Rainy' đổi 'y' thành 'i' và thêm '-er' thành 'rainier'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "wetter"
+     ],
+     "explanation": "'Wet' gấp đôi phụ âm cuối 't' trước khi thêm '-er' thành 'wetter'."
+    }
+   ],
+   "hint": "Cả hai vế đều là tính từ ngắn; chú ý quy tắc biến đổi chữ cái cuối trước khi thêm '-er'.",
+   "translation": "Dịch: Trời càng mưa thì đường càng ướt."
+  },
+  {
+   "id": "bt1_14",
+   "sentence": "The [gap] (delicious) the food, the [gap] (much) I eat.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more delicious"
+     ],
+     "explanation": "'Delicious' là tính từ dài nên dạng so sánh hơn là 'more delicious'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "'Much' có dạng so sánh hơn bất quy tắc là 'more'."
+    }
+   ],
+   "hint": "Áp dụng 'more + tính từ dài' ở vế đầu và dạng so sánh hơn bất quy tắc ở vế sau.",
+   "translation": "Dịch: Món ăn càng ngon thì tôi càng ăn nhiều."
+  },
+  {
+   "id": "bt1_15",
+   "sentence": "The [gap] (heavy) the suitcase, the [gap] (difficult) it is to carry.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heavier"
+     ],
+     "explanation": "'Heavy' đổi 'y' thành 'i' và thêm '-er' thành 'heavier'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more difficult"
+     ],
+     "explanation": "'Difficult' là tính từ dài nên dạng so sánh hơn là 'more difficult'."
+    }
+   ],
+   "hint": "So sánh độ dài/ngắn của hai tính từ để chọn '-er' hay 'more'.",
+   "translation": "Dịch: Va-li càng nặng thì càng khó mang."
+  },
+  {
+   "id": "bt1_16",
+   "sentence": "The [gap] (early) you arrive, the [gap] (good) your seat will be.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "earlier"
+     ],
+     "explanation": "'Early' đổi 'y' thành 'i' và thêm '-er' thành 'earlier'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "'Good' có dạng so sánh hơn bất quy tắc là 'better'."
+    }
+   ],
+   "hint": "Vế đầu đổi đuôi tính từ/trạng từ ngắn, vế sau dùng dạng so sánh hơn bất quy tắc.",
+   "translation": "Dịch: Bạn đến càng sớm thì chỗ ngồi của bạn càng đẹp."
+  },
+  {
+   "id": "bt1_17",
+   "sentence": "The [gap] (warm) the weather, the [gap] (many) people go to the beach.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "warmer"
+     ],
+     "explanation": "'Warm' là tính từ ngắn nên dạng so sánh hơn là 'warmer'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "'Many' có dạng so sánh hơn bất quy tắc là 'more'."
+    }
+   ],
+   "hint": "Vế đầu là tính từ ngắn, vế sau dùng dạng so sánh hơn bất quy tắc của lượng từ đếm được.",
+   "translation": "Dịch: Thời tiết càng ấm thì càng có nhiều người ra biển."
+  },
+  {
+   "id": "bt1_18",
+   "sentence": "The [gap] (expensive) the gadget, the [gap] (high) its quality.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "more expensive"
+     ],
+     "explanation": "'Expensive' là tính từ dài nên dạng so sánh hơn là 'more expensive'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "higher"
+     ],
+     "explanation": "'High' là tính từ ngắn nên dạng so sánh hơn là 'higher'."
+    }
+   ],
+   "hint": "Đối chiếu quy tắc so sánh hơn cho tính từ dài và tính từ ngắn trong cấu trúc 'the ..., the ...'.",
+   "translation": "Dịch: Thiết bị càng đắt thì chất lượng càng cao."
+  },
+  {
+   "id": "bt1_19",
+   "sentence": "The [gap] (friendly) the people, the [gap] (enjoyable) the trip.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "friendlier"
+     ],
+     "explanation": "'Friendly' đổi 'y' thành 'i' và thêm '-er' thành 'friendlier'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "more enjoyable"
+     ],
+     "explanation": "'Enjoyable' là tính từ dài nên dạng so sánh hơn là 'more enjoyable'."
+    }
+   ],
+   "hint": "Vế đầu là tính từ hai âm tiết tận cùng bằng 'y', vế sau là tính từ dài.",
+   "translation": "Dịch: Người dân càng thân thiện thì chuyến đi càng thú vị."
+  },
+  {
+   "id": "bt1_20",
+   "sentence": "The [gap] (clean) the water, the [gap] (safe) it is to drink.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cleaner"
+     ],
+     "explanation": "'Clean' là tính từ ngắn nên dạng so sánh hơn là 'cleaner'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "safer"
+     ],
+     "explanation": "'Safe' là tính từ ngắn kết thúc bằng 'e' nên thêm '-r' thành 'safer'."
+    }
+   ],
+   "hint": "Cả hai tính từ đều ngắn một âm tiết nên thêm đuôi so sánh hơn vào sau từ gốc.",
+   "translation": "Dịch: Nước càng sạch thì uống càng an toàn."
+  }
+ ]
+}

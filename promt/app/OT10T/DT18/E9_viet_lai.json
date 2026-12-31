@@ -1,0 +1,77 @@
+{
+ "title": "Câu 31–34. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 31. We don't look after our forests and seas, so we're losing lots of wild animals and plants.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because we don't look after our forests and seas, we're losing lots of wild animals and plants.",
+   "acceptedAnswers": [
+    "Because we don't look after our forests and seas, we're losing lots of wild animals and plants.",
+    "we don't look after our forests and seas, we're losing lots of wild animals and plants.",
+    "Because we do not look after our forests and seas, we're losing lots of wild animals and plants.",
+    "we do not look after our forests and seas, we're losing lots of wild animals and plants.",
+    "Because we do not look after our forests and seas, we are losing lots of wild animals and plants.",
+    "we do not look after our forests and seas, we are losing lots of wild animals and plants.",
+    "Because we don't look after our forests and seas, we are losing lots of wild animals and plants.",
+    "we don't look after our forests and seas, we are losing lots of wild animals and plants."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT thành phố Đồng Nai (đề chính thức)\nLiên từ \"so\" (kết quả) được chuyển sang \"Because\" (nguyên nhân) đặt ở đầu câu. Giữ nguyên thì hiện tại đơn và hiện tại tiếp diễn của hai mệnh đề.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ nguyên nhân với Because + S + V, bỏ liên từ kết quả so ở mệnh đề còn lại.",
+   "translation": "Dịch: Vì chúng ta không bảo vệ rừng và biển nên chúng ta đang mất đi nhiều loài động vật và thực vật hoang dã."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 32. Making a good career choice is not easy.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is difficult ______",
+   "answer": "It is difficult to make a good career choice.",
+   "acceptedAnswers": [
+    "It is difficult to make a good career choice.",
+    "to make a good career choice."
+   ],
+   "explanation": "Cụm danh động từ \"Making a good career choice\" được chuyển thành \"to make a good career choice\" sau chủ ngữ giả \"It\". Tính từ \"difficult\" thay cho \"not easy\" để giữ nguyên sắc thái nghĩa.",
+   "hint": "Dùng cấu trúc chủ ngữ giả It is difficult + to + V để thay thế danh động từ làm chủ ngữ.",
+   "translation": "Dịch: Thật khó để đưa ra một lựa chọn nghề nghiệp đúng đắn."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 33. \"We will visit Bu Gia Map National Park tomorrow,\" said the students.",
+   "keyword": "",
+   "secondSentenceTemplate": "The students said that ______",
+   "answer": "The students said that they would visit Bu Gia Map National Park the next day.",
+   "acceptedAnswers": [
+    "The students said that they would visit Bu Gia Map National Park the next day.",
+    "they would visit Bu Gia Map National Park the next day.",
+    "The students said that they would visit Bu Gia Map National Park the following day.",
+    "they would visit Bu Gia Map National Park the following day.",
+    "The students said that they would visit Bu Gia Map National Park the day after.",
+    "they would visit Bu Gia Map National Park the day after."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ (\"said\"), ta lùi thì \"will visit\" thành \"would visit\" và đổi \"we\" thành \"they\". Trạng từ \"tomorrow\" đổi thành \"the next day\", \"the following day\" hoặc \"the day after\".",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: lùi thì will thành would, đổi đại từ và trạng từ chỉ thời gian tomorrow.",
+   "translation": "Dịch: Các học sinh nói rằng họ sẽ thăm Vườn quốc gia Bù Gia Mập vào ngày hôm sau."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 34. Dan loves to create new things in his free time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Dan is fond ______",
+   "answer": "Dan is fond of creating new things in his free time.",
+   "acceptedAnswers": [
+    "Dan is fond of creating new things in his free time.",
+    "of creating new things in his free time."
+   ],
+   "explanation": "Cấu trúc \"love to V\" được viết lại bằng \"be fond of + V-ing\". Động từ \"create\" chuyển thành danh động từ \"creating\" sau giới từ \"of\".",
+   "hint": "Dùng cấu trúc tính từ + giới từ be fond of + V-ing để diễn tả sở thích tương đương love + to V.",
+   "translation": "Dịch: Dan thích tạo ra những thứ mới mẻ vào thời gian rảnh."
+  }
+ ]
+}

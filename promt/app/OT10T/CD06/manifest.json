@@ -1,0 +1,27 @@
+{
+ "lesson": "Chuyên đề 6: Liên từ",
+ "description": "Liên từ kết hợp (and, but, or, so), liên từ tương quan (both…and, so…that, such…that) và liên từ phụ thuộc (because, although, while, until, as soon as…).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "BT1_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 1. Điền and, but, so, or, because"
+  },
+  {
+   "file": "BT2_dien_tu.json",
+   "type": "wordbank",
+   "title": "BT 2. Điền and, but, so, or, because"
+  },
+  {
+   "file": "BT3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 3. Chọn liên từ đúng (phần 1)"
+  },
+  {
+   "file": "BT4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "BT 4. Chọn liên từ đúng (phần 2)"
+  }
+ ]
+}

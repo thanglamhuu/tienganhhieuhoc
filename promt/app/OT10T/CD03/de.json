@@ -1,0 +1,4152 @@
+{
+ "lesson": "Chuyên đề 3: Thì của động từ",
+ "order": 3,
+ "description": "Hiện tại đơn, hiện tại tiếp diễn, hiện tại hoàn thành, quá khứ đơn, quá khứ tiếp diễn và tương lai đơn: chia động từ và trắc nghiệm.",
+ "source": "rich/cd_baitap.txt (14 chuyên đề ôn vào 10 – phần đáp án bài tập), trang 9–30",
+ "notes": [
+  "Lấy đủ 24 bài của chuyên đề; bài XXIV (sách in nhầm là XXIII) có 70 câu nên tách đôi.",
+  "Đánh số lại liên tục trong mỗi bài: bài IV sách nhảy từ câu 9 sang 20; bài XV thiếu câu 12; bài IX in lặp câu 13 (đã bỏ bản lặp).",
+  "Bài XIII và XX: ô từ cho sẵn đưa vào passage.",
+  "Câu điền có dạng phủ định: chấp nhận cả dạng viết tắt và đầy đủ (won’t / will not…).",
+  "Bài XXIII câu \"We (learn) … for 7 years\": chấp nhận have learnt / have learned."
+ ],
+ "item_notes": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài I"
+  },
+  "BT2": {
+   "19": "⚠️ Đáp án gốc ghi \"sings\", đúng là \"sing\" vì chủ ngữ Birds số nhiều.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài II"
+  },
+  "BT3": {
+   "13": "⚠️ Đáp án gốc ghi \"starts\", đúng là \"start\" vì chủ ngữ schools số nhiều.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài III"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài IV"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài V"
+  },
+  "BT6": {
+   "2": "⚠️ Đáp án gốc ghi C (are needing), đúng là A (need): need là động từ chỉ trạng thái, không dùng ở thì tiếp diễn.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài VI"
+  },
+  "BT7": {
+   "20": "⚠️ Đáp án gốc in sai chính tả \"has writen\" → \"has written\".",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài VII"
+  },
+  "BT8": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài VIII"
+  },
+  "BT9": {
+   "5": "⚠️ Đề gốc có 2 phương án trùng (B và D đều là Have / have) → sửa D thành Had / had.",
+   "34": "⚠️ Phương án gốc C \"has been\" cũng đúng (has been on a diet lately) → sửa C thành \"was going\" để chỉ còn đáp án A.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài IX"
+  },
+  "BT10": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài X"
+  },
+  "BT11": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XI"
+  },
+  "BT12": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XII"
+  },
+  "BT13": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XIII"
+  },
+  "BT14": {
+   "11": "⚠️ Đáp án gốc ghi \"Did … finish\", nhưng gợi ý là (not / finish) nên đúng là \"Didn’t … finish\".",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XIV"
+  },
+  "BT15": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XV"
+  },
+  "BT16": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XVI"
+  },
+  "BT17": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XVII"
+  },
+  "BT18": {
+   "35": "⚠️ Đề gốc có 2 phương án trùng (C, D đều là were going) → sửa D thành goes.",
+   "37": "⚠️ Đề gốc có 2 phương án trùng (C, D đều là are you doing) → sửa D thành do you do.",
+   "39": "⚠️ Đề gốc có 2 phương án trùng (A, D đều là is sending) → sửa D thành sends.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XVIII"
+  },
+  "BT19": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XIX"
+  },
+  "BT20": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XX"
+  },
+  "BT21": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XXI"
+  },
+  "BT22": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XXII"
+  },
+  "BT23": {
+   "21": "⚠️ Đáp án gốc ghi \"starts\", đúng là \"start\" vì chủ ngữ schools số nhiều.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XXIII"
+  },
+  "BT24": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XXIV (sách in nhầm là XXIII)"
+  },
+  "BT25": {
+   "8": "⚠️ Đề gốc có phương án trùng (A, B đều là was going; C, D đều là were going) → sửa A thành is going, D thành goes.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 3, bài XXIV (sách in nhầm là XXIII)",
+   "18": "⚠️ Đề gốc in phương án \"going to have\" (thiếu are) và đáp án A (will have). Đã có dấu hiệu chuẩn bị trước (đã mua đồ ăn) nên dùng **be going to**: sửa phương án thành \"are going to have\", đáp án C."
+  }
+ },
+ "corrections": {
+  "BT4": {
+   "10": "form → from"
+  },
+  "BT9": {
+   "30": "Gerorge → George"
+  },
+  "BT21": {
+   "3": "What you ___ (you/ do) → What ___ (you/ do): bỏ chữ \"you\" thừa"
+  },
+  "BT23": {
+   "17": "(rang) → (ring)"
+  },
+  "BT22": {
+   "2": "will equip → will be equipped (câu bị động), sửa chính tả equiped → equipped"
+  }
+ },
+ "exercises": [
+  {
+   "id": "BT1",
+   "kind": "fill",
+   "title": "BT 1. Chia động từ ở thì hiện tại đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại đơn).",
+   "items": [
+    [
+     "We sometimes ___ books. (read)",
+     [
+      "read"
+     ]
+    ],
+    [
+     "Emily usually ___ to the disco. (go)",
+     [
+      "goes"
+     ]
+    ],
+    [
+     "It often ___ on Sundays. (rain)",
+     [
+      "rains"
+     ]
+    ],
+    [
+     "Pete and his sister often ___ the family's car. (wash)",
+     [
+      "wash"
+     ]
+    ],
+    [
+     "I always ___ to the bus stop. (hurry)",
+     [
+      "hurry"
+     ]
+    ],
+    [
+     "I ___ lemonade very much. (like)",
+     [
+      "like"
+     ]
+    ],
+    [
+     "The girls always ___ to pop music. (listen)",
+     [
+      "listen"
+     ]
+    ],
+    [
+     "Janet never ___ jeans. (wear)",
+     [
+      "wears"
+     ]
+    ],
+    [
+     "Mr Smith ___ Spanish and French. (teach)",
+     [
+      "teaches"
+     ]
+    ],
+    [
+     "Mary often ___ her homework after school. (do)",
+     [
+      "does"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT2",
+   "kind": "fill",
+   "title": "BT 2. Chia động từ ở thì hiện tại đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại đơn).",
+   "items": [
+    [
+     "My mother ___ (cook) dinner every evening.",
+     [
+      "cooks"
+     ]
+    ],
+    [
+     "Tom usually ___ (go) to school by bus.",
+     [
+      "goes"
+     ]
+    ],
+    [
+     "We always ___ (enjoy) our holidays in the mountains.",
+     [
+      "enjoy"
+     ]
+    ],
+    [
+     "Cats ___ (sleep) a lot during the day.",
+     [
+      "sleep"
+     ]
+    ],
+    [
+     "She ___ (study) English on Mondays and Thursdays.",
+     [
+      "studies"
+     ]
+    ],
+    [
+     "They ___ (play) football every Sunday.",
+     [
+      "play"
+     ]
+    ],
+    [
+     "Peter often ___ (visit) his grandparents on weekends.",
+     [
+      "visits"
+     ]
+    ],
+    [
+     "The sun ___ (rise) in the east.",
+     [
+      "rises"
+     ]
+    ],
+    [
+     "He usually ___ (drink) coffee in the morning.",
+     [
+      "drinks"
+     ]
+    ],
+    [
+     "It always ___ (rain) a lot in April.",
+     [
+      "rains"
+     ]
+    ],
+    [
+     "He rarely ___ (eat) fast food.",
+     [
+      "eats"
+     ]
+    ],
+    [
+     "The train ___ (leave) at 9 o'clock every morning.",
+     [
+      "leaves"
+     ]
+    ],
+    [
+     "She ___ (work) as a teacher at this school.",
+     [
+      "works"
+     ]
+    ],
+    [
+     "Dogs ___ (bark) when they see strangers.",
+     [
+      "bark"
+     ]
+    ],
+    [
+     "It always ___ (snow) in December here.",
+     [
+      "snows"
+     ]
+    ],
+    [
+     "My sister ___ (play) the piano every evening.",
+     [
+      "plays"
+     ]
+    ],
+    [
+     "The shop ___ (open) at 9 a.m. and closes at 6 p.m. every day.",
+     [
+      "opens"
+     ]
+    ],
+    [
+     "He usually ___ (take) the bus to work, but today he's walking.",
+     [
+      "takes"
+     ]
+    ],
+    [
+     "Birds ___ (sing) in the morning.",
+     [
+      "sing"
+     ]
+    ],
+    [
+     "She ___ (go) to the gym three times a week.",
+     [
+      "goes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT3",
+   "kind": "fill",
+   "title": "BT 3. Chia động từ ở thì hiện tại đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại đơn).",
+   "items": [
+    [
+     "She usually ___ (read) the newspaper in the morning.",
+     [
+      "reads"
+     ]
+    ],
+    [
+     "I ___ (not / like) spaghetti.",
+     [
+      "do not like/don’t like"
+     ]
+    ],
+    [
+     "We ___ (enjoy) learning English.",
+     [
+      "enjoy"
+     ]
+    ],
+    [
+     "English ___ (be) the official language in Australia.",
+     [
+      "is"
+     ]
+    ],
+    [
+     "My mother usually ___ (cook) dinner in the evening.",
+     [
+      "cooks"
+     ]
+    ],
+    [
+     "Tom usually ___ (drink) coffee.",
+     [
+      "drinks"
+     ]
+    ],
+    [
+     "In winter, it ___ (be) cold.",
+     [
+      "is"
+     ]
+    ],
+    [
+     "My mother ___ (always / cook) in the morning.",
+     [
+      "always cooks"
+     ]
+    ],
+    [
+     "What ___ (you / usually / do) at weekends?",
+     [
+      "do you usually do"
+     ]
+    ],
+    [
+     "The lesson ___ (start) at 9 o’clock every morning.",
+     [
+      "starts"
+     ]
+    ],
+    [
+     "My brother always ___ (play) soccer in the stadium.",
+     [
+      "plays"
+     ]
+    ],
+    [
+     "Tet is a festival which often ___ (occur) in late January or early February.",
+     [
+      "occurs"
+     ]
+    ],
+    [
+     "In Vietnam, schools usually ___ (start) in September.",
+     [
+      "start"
+     ]
+    ],
+    [
+     "The sun ___ (rise) in the east and ___ (set) in the west.",
+     [
+      "rises",
+      "sets"
+     ]
+    ],
+    [
+     "The moon ___ (circle) around the earth.",
+     [
+      "circles"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT4",
+   "kind": "mcq",
+   "title": "BT 4. Chọn đáp án đúng (hiện tại đơn)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. My grandfather always ___ tea in the morning.",
+     [
+      "drink",
+      "drinks",
+      "to drink",
+      "drinking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Phong ___ making models. This is the one that he made yesterday.",
+     [
+      "adores",
+      "to adore",
+      "is adoring",
+      "adore"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Mai often ___ her homework after dinner.",
+     [
+      "to do",
+      "doing",
+      "do",
+      "does"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Hoa ___ learning English grammar. She thinks it’s very difficult.",
+     [
+      "dislike",
+      "don’t dislike",
+      "will dislike",
+      "dislikes"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. I like cartoons, but I don’t ___ them much.",
+     [
+      "watch",
+      "to watch",
+      "watches",
+      "watching"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. ___ collecting stamps?",
+     [
+      "Do you like",
+      "Do you likes",
+      "Does you like",
+      "Are you like"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Nam ___ to join our table tennis club.",
+     [
+      "wants",
+      "want",
+      "will want",
+      "to want"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. My mother usually ___ to work by car.",
+     [
+      "go",
+      "to go",
+      "going",
+      "goes"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Miss Sarah ___ an English teacher at our school.",
+     [
+      "to be",
+      "being",
+      "is",
+      "are"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Cuong and Minh ___ their bicycles to school from Monday to Friday.",
+     [
+      "ride",
+      "rides",
+      "is riding",
+      "are riding"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. School ___ at 4.30 p.m every day.",
+     [
+      "finishes",
+      "are finishing",
+      "is finishing",
+      "finish"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. My mother ___ my breakfast every morning.",
+     [
+      "cook",
+      "cooks",
+      "is cooking",
+      "cooking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. They don’t ___ basketball every day.",
+     [
+      "plays",
+      "play",
+      "playing",
+      "are playing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. She ___ in Bangkok.",
+     [
+      "is live",
+      "live",
+      "lives",
+      "living"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. Mr Bay ___ his car every weekend.",
+     [
+      "washes",
+      "wash",
+      "is wash",
+      "washing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. They ___ TV every night.",
+     [
+      "watch",
+      "watching",
+      "are watch",
+      "watches"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. ___ he watch cartoons before he goes to school?",
+     [
+      "Is",
+      "Are",
+      "Do",
+      "Does"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. I ___ to school at 7:30.",
+     [
+      "am go",
+      "goes",
+      "go",
+      "Going"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. She often ___ a book before going to bed.",
+     [
+      "read",
+      "reads",
+      "is read",
+      "reading"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. He ___ go to school on Sundays.",
+     [
+      "isn’t",
+      "aren’t",
+      "don’t",
+      "doesn’t"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "BT5",
+   "kind": "fill",
+   "title": "BT 5. Chia động từ ở thì hiện tại tiếp diễn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại tiếp diễn).",
+   "items": [
+    [
+     "Look! The car (go) ___ so fast.",
+     [
+      "is going"
+     ]
+    ],
+    [
+     "Listen! Someone (cry) ___ in the next room.",
+     [
+      "is crying"
+     ]
+    ],
+    [
+     "(your brother/ sit) ___ over there at present?",
+     [
+      "Is your brother sitting"
+     ]
+    ],
+    [
+     "Now they (try) ___ to pass the examination.",
+     [
+      "are trying"
+     ]
+    ],
+    [
+     "It’s 12 o’clock, and my parents (cook) ___ lunch in the kitchen.",
+     [
+      "are cooking"
+     ]
+    ],
+    [
+     "Keep silent! You (talk) ___ so loudly.",
+     [
+      "are talking"
+     ]
+    ],
+    [
+     "I (not stay) ___ at home at the moment.",
+     [
+      "am not staying"
+     ]
+    ],
+    [
+     "Now she (lie) ___ to her mother about her bad marks.",
+     [
+      "is lying"
+     ]
+    ],
+    [
+     "At present they (travel) ___ to New York.",
+     [
+      "are travelling"
+     ]
+    ],
+    [
+     "He (not work) ___ in his office now.",
+     [
+      "is not working/isn’t working"
+     ]
+    ],
+    [
+     "Look! The cat (play) ___ with a ball of yarn.",
+     [
+      "is playing"
+     ]
+    ],
+    [
+     "We (study) ___ English at the moment.",
+     [
+      "are studying"
+     ]
+    ],
+    [
+     "He (watch) ___ a movie in the living room.",
+     [
+      "is watching"
+     ]
+    ],
+    [
+     "They (not listen) ___ to music right now.",
+     [
+      "are not listening/aren’t listening"
+     ]
+    ],
+    [
+     "My mom (cook) ___ dinner in the kitchen.",
+     [
+      "is cooking"
+     ]
+    ],
+    [
+     "She (not wear) ___ a jacket because it’s warm outside.",
+     [
+      "is not wearing/isn’t wearing"
+     ]
+    ],
+    [
+     "What (you do) ___ in the living room now?",
+     [
+      "are you doing"
+     ]
+    ],
+    [
+     "The children (run) ___ around the playground now.",
+     [
+      "are running"
+     ]
+    ],
+    [
+     "She (watch) ___ TV at the moment.",
+     [
+      "is watching"
+     ]
+    ],
+    [
+     "It (rain) ___ outside now, so don’t forget your umbrella.",
+     [
+      "is raining"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT6",
+   "kind": "mcq",
+   "title": "BT 6. Chọn đáp án đúng (hiện tại tiếp diễn)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. What ___ Kelvin doing? – He ___ at my desk.",
+     [
+      "do – does",
+      "is – sits",
+      "does – sits",
+      "is – is sitting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. We ___ a plan to reduce the use of water for the toilet.",
+     [
+      "need",
+      "are need",
+      "are needing",
+      "needs"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Scientists ___ a new vaccine against skin cancer.",
+     [
+      "develops",
+      "are develop",
+      "are developing",
+      "developing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. We ___ about how much our consumption of energy is.",
+     [
+      "talks",
+      "talking",
+      "are talking",
+      "talked"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Why ___ the company ___ for new sources of drinking water?",
+     [
+      "does – looking",
+      "do – look",
+      "is – looking",
+      "is – looks"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. The changing lifestyle of modern man ___ our environment.",
+     [
+      "polluting",
+      "are polluting",
+      "don’t pollute",
+      "is polluting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. Now we ___ for a cheap, clean and efficient energy source.",
+     [
+      "look",
+      "are looking",
+      "looks",
+      "is looking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. Now scientists ___ new energy sources to protect the environment.",
+     [
+      "develop",
+      "develops",
+      "are developing",
+      "is developing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. I ___ for a present but I can’t find anything good.",
+     [
+      "am look",
+      "am looking",
+      "look",
+      "is looking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Do you want to play football? - Not now. I ___ dinner.",
+     [
+      "am having",
+      "have",
+      "to have",
+      "has"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. Where ___? – I ___ my lessons in the study.",
+     [
+      "are you – am preparing",
+      "you are – am preparing",
+      "are you – prepares",
+      "you are – prepare"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Please don't make so much noise. The baby ___ in the room.",
+     [
+      "sleep",
+      "am sleeping",
+      "are sleeping",
+      "is sleeping"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. My classmates ___ football in the playground at the moment.",
+     [
+      "am playing",
+      "is playing",
+      "playing",
+      "are playing"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. My father ___ with my mom in the garden now. They look happy.",
+     [
+      "working",
+      "is working",
+      "are working",
+      "works"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. They ___ research on new battery systems now.",
+     [
+      "does",
+      "are doing",
+      "are do",
+      "are"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. It's 10 o'clock now and I ___ a book.",
+     [
+      "are reading",
+      "reads",
+      "am reading",
+      "is reading"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. Look! The train ___",
+     [
+      "come",
+      "is coming",
+      "am coming",
+      "coming"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Can you be quieter? I ___ to concentrate",
+     [
+      "am trying",
+      "try",
+      "is trying",
+      "are trying"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. He ___ a motorcycle to the centre now.",
+     [
+      "rides",
+      "ride",
+      "is riding",
+      "are riding"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. We ___ a project of science at present.",
+     [
+      "is doing",
+      "are doing",
+      "do",
+      "does"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT7",
+   "kind": "fill",
+   "title": "BT 7. Chia động từ ở thì hiện tại hoàn thành",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại hoàn thành).",
+   "items": [
+    [
+     "She ___ (read) three books this week.",
+     [
+      "has read"
+     ]
+    ],
+    [
+     "I ___ (not eat) sushi before.",
+     [
+      "have not eaten/haven’t eaten"
+     ]
+    ],
+    [
+     "They ___ (live) in this city since 2010.",
+     [
+      "have lived"
+     ]
+    ],
+    [
+     "He ___ (just finish) his homework.",
+     [
+      "has just finished"
+     ]
+    ],
+    [
+     "We ___ (not visit) Paris yet.",
+     [
+      "have not visited/haven’t visited"
+     ]
+    ],
+    [
+     "She ___ (travel) to many countries in her life.",
+     [
+      "has travelled"
+     ]
+    ],
+    [
+     "Tom and Alice ___ (be) married for ten years.",
+     [
+      "have been"
+     ]
+    ],
+    [
+     "He ___ (not see) that movie before.",
+     [
+      "has not seen/hasn’t seen"
+     ]
+    ],
+    [
+     "We ___ (not finish) our project yet.",
+     [
+      "have not finished/haven’t finished"
+     ]
+    ],
+    [
+     "She ___ (already eat) lunch.",
+     [
+      "has already eaten"
+     ]
+    ],
+    [
+     "She ___ (already do) her work, hasn’t she?",
+     [
+      "has already done"
+     ]
+    ],
+    [
+     "We ___ (not finish) our work yet.",
+     [
+      "have not finished/haven’t finished"
+     ]
+    ],
+    [
+     "He ___ (visit) many countries in his lifetime.",
+     [
+      "has visited"
+     ]
+    ],
+    [
+     "They ___ (live) in this city since 2015.",
+     [
+      "have lived"
+     ]
+    ],
+    [
+     "I ___ (not see) that movie before.",
+     [
+      "have not seen/haven’t seen"
+     ]
+    ],
+    [
+     "She ___ (eat) sushi many times.",
+     [
+      "has eaten"
+     ]
+    ],
+    [
+     "He ___ (already complete) the project.",
+     [
+      "has already completed"
+     ]
+    ],
+    [
+     "They ___ (not arrive) at the airport yet.",
+     [
+      "have not arrived/haven’t arrived"
+     ]
+    ],
+    [
+     "We ___ (not start) the meeting yet.",
+     [
+      "have not started/haven’t started"
+     ]
+    ],
+    [
+     "She ___ (write) five emails today.",
+     [
+      "has written"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT8",
+   "kind": "fill",
+   "title": "BT 8. Chia động từ ở thì hiện tại hoàn thành",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì hiện tại hoàn thành).",
+   "items": [
+    [
+     "(you/ever/win) ___ a lottery?",
+     [
+      "Have you ever won"
+     ]
+    ],
+    [
+     "We (see) ___ this film many times.",
+     [
+      "have seen"
+     ]
+    ],
+    [
+     "(you/ever/sing) ___ Karaoke?",
+     [
+      "Have you ever sung"
+     ]
+    ],
+    [
+     "She (visit) ___ Phu Quoc three times.",
+     [
+      "has visited"
+     ]
+    ],
+    [
+     "I (be) ___ to Thailand twice.",
+     [
+      "have been"
+     ]
+    ],
+    [
+     "He (finish) ___ the project, hasn’t he?",
+     [
+      "has finished"
+     ]
+    ],
+    [
+     "They ___ (just/ go) out.",
+     [
+      "have just gone"
+     ]
+    ],
+    [
+     "This is the first time I ___ (try) this kind of food.",
+     [
+      "have tried"
+     ]
+    ],
+    [
+     "___ you ___ (send) the letters yet?",
+     [
+      "Have",
+      "sent"
+     ]
+    ],
+    [
+     "They ___ (not/ see) the film yet.",
+     [
+      "have not seen/haven’t seen"
+     ]
+    ],
+    [
+     "The train ___ (just / arrive).",
+     [
+      "has just arrived"
+     ]
+    ],
+    [
+     "___ you ___ (ever / be) in a TV studio?",
+     [
+      "Have",
+      "ever been"
+     ]
+    ],
+    [
+     "I ___ (lose) my dictionary. I can’t find it anywhere.",
+     [
+      "have lost"
+     ]
+    ],
+    [
+     "You (see) ___ Avengers: Endgame, haven’t you?",
+     [
+      "have seen"
+     ]
+    ],
+    [
+     "We (live) ___ in Long An for 15 years.",
+     [
+      "have lived"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT9",
+   "kind": "mcq",
+   "title": "BT 9. Chọn đáp án đúng (hiện tại hoàn thành)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. It’s a great movie. I have ___ that movie many times.",
+     [
+      "saw",
+      "seen",
+      "see",
+      "seeing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Eve and Rob ___ Vietnam many times.",
+     [
+      "have been",
+      "been to",
+      "have been to",
+      "are"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Have you ___ really strange or interesting food?",
+     [
+      "ever eaten",
+      "never eaten",
+      "ate",
+      "ever ate"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. I’ve cleaned the kitchen, but I ___ the living room yet.",
+     [
+      "haven’t clean",
+      "haven’t cleaned",
+      "have cleaned",
+      "has not cleaned"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Taylor: ___ your brother talked to you yet? Susan: Yes, he ___",
+     [
+      "Has / did",
+      "Have / have",
+      "Has / has",
+      "Had / had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. E: Have you ever seen a ghost? F: Yes, I ___",
+     [
+      "have",
+      "ever",
+      "never",
+      "already"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. My family and I ___ to many different countries around the world.",
+     [
+      "have flown",
+      "has flown",
+      "flown",
+      "are flying"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. A: ___ your teacher graded the tests? B: Yes, she ___",
+     [
+      "Has / has",
+      "Has / have",
+      "Have / graded",
+      "Have / has"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. My sister ___ ridden a bicycle before.",
+     [
+      "never",
+      "has never",
+      "has ever",
+      "have never"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Ben has a car, and he ___ to the beach many times.",
+     [
+      "have drive",
+      "has driven",
+      "has drove",
+      "have driven"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. A: ___ you talked to Mr. Potter? B: No, I ___",
+     [
+      "Had / haven’t",
+      "Have / haven’t",
+      "Have / didn’t",
+      "Has / didn’t"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. A: Have you ___ your homework? B: Yes, I ___.",
+     [
+      "done / do",
+      "did / did",
+      "done / have",
+      "do / have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. I’m sorry, but I ___ finished my homework yet.",
+     [
+      "have",
+      "hasn’t",
+      "haven’t",
+      "has"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. My parents ___ in Tan An city for 15 years.",
+     [
+      "have lived",
+      "has lived",
+      "lives",
+      "are living"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. A: ___ you finished your lunch yet? B: Yes, I ___",
+     [
+      "Has / has",
+      "Has / have",
+      "Have / have",
+      "Has / had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. ___ you ___ answering all the questions yet?",
+     [
+      "Are / finished",
+      "Do / finish",
+      "Have / finished",
+      "Has / finished"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. Joe ___ his pajamas and brushed his teeth. He can go to bed now.",
+     [
+      "have worn",
+      "has worn",
+      "haven’t worn",
+      "hasn’t worn"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Our neighbor ___ me an invitation card for her wedding party.",
+     [
+      "have given",
+      "haven’t given",
+      "has given",
+      "hasn’t given"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Peter and Lisa ___ played tic-tac-toe recently.",
+     [
+      "have",
+      "has",
+      "haven’t",
+      "hasn’t"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. Look at that naughty girl! She has ___ pushed her friend.",
+     [
+      "just",
+      "already",
+      "yet",
+      "ago"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Sam is on a Europe tour now. He ___ to twelve different cities up to now.",
+     [
+      "have gone",
+      "have been",
+      "has gone",
+      "has been"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. Sue is running back home because it ___ started raining heavily.",
+     [
+      "have",
+      "has",
+      "haven’t",
+      "hasn’t"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. My aunt, Liz ___ twelve novels since the summer holiday started.",
+     [
+      "have read",
+      "has read",
+      "is reading",
+      "will read"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. Oh god! I ___ lost my way. I have got a map, but I ___ understood it yet.",
+     [
+      "has / hasn’t",
+      "hasn’t / has",
+      "have / haven’t",
+      "haven’t / have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. Mary and Bob ___ slept yet. They are awake.",
+     [
+      "hasn’t",
+      "has",
+      "haven’t",
+      "have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. My cousin, Kevin is sad because he has just ___ the water bottle.",
+     [
+      "broken",
+      "broke",
+      "break",
+      "breaked"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. Gary: I ___ seen you for a long time? Where have you ___? Ann: On holiday in Turkey.",
+     [
+      "have / been",
+      "haven’t / been",
+      "have / gone",
+      "haven’t / gone"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. Mr. Hill ___ anything yet. He is still surfing the internet on his phone.",
+     [
+      "hasn’t eaten",
+      "has eaten",
+      "haven’t eaten",
+      "have eaten"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. Now that the hosts of the party ___, the band can start playing.",
+     [
+      "hasn’t come",
+      "haven’t come",
+      "has come",
+      "have come"
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. George and his sister are not at home now. They have ___ out.",
+     [
+      "run",
+      "left",
+      "been",
+      "gone"
+     ],
+     "D"
+    ],
+    [
+     "Câu 31. My best friend, Sara ___ a lot of trees recently. She loves nature so much.",
+     [
+      "plants",
+      "is planting",
+      "has planted",
+      "will plant"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. Lawrence ___ his lunch yet because he doesn’t like spinach at all.",
+     [
+      "haven’t eaten",
+      "hasn’t eaten",
+      "doesn’t eat",
+      "won’t eat"
+     ],
+     "B"
+    ],
+    [
+     "Câu 33. I ___ just ___ a hotdog from the fast food restaurant around the corner.",
+     [
+      "have / bought",
+      "haven’t / bought",
+      "has / bought",
+      "hasn’t / bought"
+     ],
+     "A"
+    ],
+    [
+     "Câu 34. Mr. Lewis ___ on a strict diet lately. He only eats salad for lunch every day.",
+     [
+      "has gone",
+      "have gone",
+      "was going",
+      "have been"
+     ],
+     "A"
+    ],
+    [
+     "Câu 35. The Harrisons ___ in this small cottage for about ten years.",
+     [
+      "are living",
+      "have lived",
+      "has lived",
+      "lives"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT10",
+   "kind": "fill",
+   "title": "BT 10. Chia động từ ở thì quá khứ đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì quá khứ đơn).",
+   "items": [
+    [
+     "I (not be) ___ very happy yesterday.",
+     [
+      "wasn’t/was not"
+     ]
+    ],
+    [
+     "The people in the café (not be) ___ friendly when I was there yesterday.",
+     [
+      "weren’t/were not"
+     ]
+    ],
+    [
+     "I (leave) ___ my school bag at school this morning.",
+     [
+      "left"
+     ]
+    ],
+    [
+     "It (be) ___ a great film in 2001.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "Our teacher (tell) ___ us to be quiet yesterday.",
+     [
+      "told"
+     ]
+    ],
+    [
+     "I went to the shop but I (not have) ___ any money.",
+     [
+      "didn’t have/did not have"
+     ]
+    ],
+    [
+     "Susan (not know) ___ about the exam and she did very badly.",
+     [
+      "didn’t know/did not know"
+     ]
+    ],
+    [
+     "I (buy) ___ a ticket for the football match yesterday.",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "My brother (be) ___ sick last week.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "We (not/ go) ___ to school yesterday.",
+     [
+      "didn’t go/did not go"
+     ]
+    ],
+    [
+     "My father (come) ___ home late last night.",
+     [
+      "came"
+     ]
+    ],
+    [
+     "He (stay) ___ in Ho Chi Minh City in 2020.",
+     [
+      "stayed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT11",
+   "kind": "fill",
+   "title": "BT 11. Chia động từ ở thì quá khứ đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì quá khứ đơn).",
+   "items": [
+    [
+     "Last year, I ___ (travel) to France.",
+     [
+      "travelled"
+     ]
+    ],
+    [
+     "They ___ (watch) a movie yesterday evening.",
+     [
+      "watched"
+     ]
+    ],
+    [
+     "She ___ (buy) a new car last month.",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "We ___ (visit) the museum two days ago.",
+     [
+      "visited"
+     ]
+    ],
+    [
+     "He ___ (study) English when he was a child.",
+     [
+      "studied"
+     ]
+    ],
+    [
+     "Tom ___ (play) football with his friends yesterday.",
+     [
+      "played"
+     ]
+    ],
+    [
+     "They ___ (have) dinner at a restaurant last night.",
+     [
+      "had"
+     ]
+    ],
+    [
+     "She ___ (clean) her room this morning.",
+     [
+      "cleaned"
+     ]
+    ],
+    [
+     "Last summer, we ___ (go) to the beach every weekend.",
+     [
+      "went"
+     ]
+    ],
+    [
+     "He ___ (finish) his homework before dinner last night.",
+     [
+      "finished"
+     ]
+    ],
+    [
+     "They ___ (visit) their grandparents last weekend.",
+     [
+      "visited"
+     ]
+    ],
+    [
+     "She ___ (dance) at the party yesterday.",
+     [
+      "danced"
+     ]
+    ],
+    [
+     "He ___ (not/ finish) his homework last night.",
+     [
+      "didn’t finish/did not finish"
+     ]
+    ],
+    [
+     "We ___ (play) football with our friends last Sunday.",
+     [
+      "played"
+     ]
+    ],
+    [
+     "Tom ___ (buy) a new car last month.",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "I ___ (read) a fascinating book last night.",
+     [
+      "read"
+     ]
+    ],
+    [
+     "They ___ (travel) to Japan two years ago.",
+     [
+      "travelled"
+     ]
+    ],
+    [
+     "She ___ (cook) dinner for her family yesterday.",
+     [
+      "cooked"
+     ]
+    ],
+    [
+     "He ___ (visit) Paris during his vacation last summer.",
+     [
+      "visited"
+     ]
+    ],
+    [
+     "We ___ (watch) a movie together last Friday.",
+     [
+      "watched"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT12",
+   "kind": "fill",
+   "title": "BT 12. Chia động từ ở thì quá khứ đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì quá khứ đơn).",
+   "items": [
+    [
+     "France ___ (play) very well in the last World Cup.",
+     [
+      "played"
+     ]
+    ],
+    [
+     "They ___ (be) very happy when they got the scholarship.",
+     [
+      "were"
+     ]
+    ],
+    [
+     "I ___ (call) you four times last night but you were out.",
+     [
+      "called"
+     ]
+    ],
+    [
+     "We ___ (have) a great holiday last summer.",
+     [
+      "had"
+     ]
+    ],
+    [
+     "They ___ (go) out a minute ago.",
+     [
+      "went"
+     ]
+    ],
+    [
+     "She ___ (be/not) home last weekend.",
+     [
+      "wasn’t/was not"
+     ]
+    ],
+    [
+     "When we were on holiday, the weather ___ (be) terrible.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "When he lived in Manchester, he (work) ___ in a bank.",
+     [
+      "worked"
+     ]
+    ],
+    [
+     "I (meet) ___ Arthur 3 weeks ago.",
+     [
+      "met"
+     ]
+    ],
+    [
+     "Last month I (be) ___ in the hospital for ten days.",
+     [
+      "was"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT13",
+   "kind": "fill",
+   "title": "BT 13. Hoàn thành câu với động từ cho sẵn (quá khứ đơn)",
+   "instruction": "Dùng các động từ trong khung, chia ở thì quá khứ đơn để hoàn thành câu.",
+   "passage": "**Từ cho sẵn:** begin, buy, eat, get up, play, take, visit, walk, watch, write",
+   "items": [
+    [
+     "My brother ___ TV all day yesterday.",
+     [
+      "watched"
+     ]
+    ],
+    [
+     "We ___ to school last week.",
+     [
+      "walked"
+     ]
+    ],
+    [
+     "Mr. Pike ___ a big hamburger for breakfast this morning.",
+     [
+      "ate"
+     ]
+    ],
+    [
+     "Mary ___ her grandparents last summer.",
+     [
+      "visited"
+     ]
+    ],
+    [
+     "Peter ___ me a letter two days ago.",
+     [
+      "wrote"
+     ]
+    ],
+    [
+     "John ___ chess with his friend last night.",
+     [
+      "played"
+     ]
+    ],
+    [
+     "Mr. Smith ___ a new house last month.",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "The tennis match ___ at half past nine.",
+     [
+      "began"
+     ]
+    ],
+    [
+     "Julia ___ some photos yesterday.",
+     [
+      "took"
+     ]
+    ],
+    [
+     "Vinh ___ late this morning.",
+     [
+      "got up"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT14",
+   "kind": "fill",
+   "title": "BT 14. Chia động từ: quá khứ đơn hay hiện tại hoàn thành",
+   "instruction": "Chia động từ trong ngoặc ở thì quá khứ đơn hoặc hiện tại hoàn thành.",
+   "items": [
+    [
+     "___ Tim ___ (finish) his work yet?",
+     [
+      "Has",
+      "finished"
+     ]
+    ],
+    [
+     "___ he ___ (finish) it yesterday?",
+     [
+      "Did",
+      "finish"
+     ]
+    ],
+    [
+     "They ___ (just / go) out.",
+     [
+      "have just gone"
+     ]
+    ],
+    [
+     "They ___ (go) out a minute ago.",
+     [
+      "went"
+     ]
+    ],
+    [
+     "___ Ann ___ (study) yesterday afternoon?",
+     [
+      "Did",
+      "study"
+     ]
+    ],
+    [
+     "___ you ___ (send) the letters yet?",
+     [
+      "Have",
+      "sent"
+     ]
+    ],
+    [
+     "___ she ___ (call) him a week ago?",
+     [
+      "Did",
+      "call"
+     ]
+    ],
+    [
+     "They ___ (not / see) the film yet.",
+     [
+      "haven’t seen/have not seen"
+     ]
+    ],
+    [
+     "The train ___ (just / arrive).",
+     [
+      "has just arrived"
+     ]
+    ],
+    [
+     "___ you and Tom ___ (enjoy) the party last night?",
+     [
+      "Did",
+      "enjoy"
+     ]
+    ],
+    [
+     "___ you ___ (not / finish) school last year?",
+     [
+      "Didn’t",
+      "finish"
+     ]
+    ],
+    [
+     "I ___ (lose) my dictionary. I can’t find it anywhere.",
+     [
+      "have lost"
+     ]
+    ],
+    [
+     "His hair looks short. He ___ (have) a haircut.",
+     [
+      "has had"
+     ]
+    ],
+    [
+     "When ___ (he / give up) smoking?",
+     [
+      "did he give up"
+     ]
+    ],
+    [
+     "Jane ___ (buy) her car two weeks ago.",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "My bicycle isn’t here. Somebody ___ (take) it.",
+     [
+      "has taken"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT15",
+   "kind": "mcq",
+   "title": "BT 15. Chọn đáp án đúng (quá khứ đơn – hiện tại hoàn thành)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. Tom can't go to school today because he ___ just ___ his leg.",
+     [
+      "was – breaking",
+      "will – break",
+      "has – broken",
+      "have – broken"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Christine ___ at that company since she was graduated from university.",
+     [
+      "has worked",
+      "was working",
+      "worked",
+      "is working"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Tina and John ___ in London for 2 years. Then they moved to New York.",
+     [
+      "has been",
+      "are",
+      "will be",
+      "were"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Jane ___ her exam results yet, so she is feeling very anxious.",
+     [
+      "hasn't received",
+      "received",
+      "didn't receive",
+      "hasn't receive"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. I ___ a party last weekend, and I really enjoyed it.",
+     [
+      "have",
+      "have had",
+      "had",
+      "is having"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. She has cooked dinner for us every evening since we ___ in together.",
+     [
+      "moved",
+      "have moved",
+      "move",
+      "are moving"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. We ___ a final decision on the vacation destination yet.",
+     [
+      "have made",
+      "made",
+      "haven't made",
+      "didn't make"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. I ___ that series several times, and it never fails to entertain me.",
+     [
+      "have watched",
+      "had watched",
+      "watch",
+      "will watch"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. My brother ___ playing the piano last night.",
+     [
+      "practising",
+      "has practised",
+      "is practising",
+      "practiced"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. My daughter ___ on stage last Monday, and it was such a memorable moment.",
+     [
+      "has performed",
+      "performed",
+      "was performing",
+      "have performed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. ___ you ever ___ any of these famous specialty dishes?",
+     [
+      "Have – try",
+      "Did – try",
+      "Will – try",
+      "Have – tried"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Jenny ___ a member of the basketball team since the beginning of the season.",
+     [
+      "has been",
+      "have been",
+      "is",
+      "will be"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. Last summer vacation, they ___ a tropical island and immediately fell in love with this place.",
+     [
+      "have visited",
+      "were visiting",
+      "visited",
+      "would visit"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. The company ___ recently ___ its operations to new international markets.",
+     [
+      "has – expanded",
+      "will – expand",
+      "had – expanded",
+      "was – expanding"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. This is the first time I ___ ever ___ to such a beautiful village.",
+     [
+      "have – came",
+      "was – coming",
+      "have – come",
+      "did – come"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT16",
+   "kind": "fill",
+   "title": "BT 16. Chia động từ ở thì quá khứ tiếp diễn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì quá khứ tiếp diễn).",
+   "items": [
+    [
+     "I ___ (not listen) when you gave the presentation.",
+     [
+      "wasn’t listening/was not listening"
+     ]
+    ],
+    [
+     "The young teenager ___ (surf) when a shark attacked her.",
+     [
+      "was surfing"
+     ]
+    ],
+    [
+     "Where ___ (you, go) at 7.30 last night?",
+     [
+      "were you going"
+     ]
+    ],
+    [
+     "People appreciated what we ___ (suffer) at that time.",
+     [
+      "were suffering"
+     ]
+    ],
+    [
+     "While the workers ___ (save) others, they also had to consider their own lives.",
+     [
+      "were saving"
+     ]
+    ],
+    [
+     "You didn’t know what ___ (happen) with us this time last week.",
+     [
+      "was happening"
+     ]
+    ],
+    [
+     "As Jimmy ___ (sleep) in his tent at the base camp, a loud bang woke him up.",
+     [
+      "was sleeping"
+     ]
+    ],
+    [
+     "What ___ (they, do) when the fire broke out?",
+     [
+      "were they doing"
+     ]
+    ],
+    [
+     "While we ___ (help) the victims, the ground started to tremble again.",
+     [
+      "were helping"
+     ]
+    ],
+    [
+     "The children were making a snowman while it ___ (snow) outside.",
+     [
+      "was snowing"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT17",
+   "kind": "fill",
+   "title": "BT 17. Chia động từ: quá khứ tiếp diễn hay quá khứ đơn",
+   "instruction": "Chia động từ trong ngoặc ở thì quá khứ tiếp diễn hoặc quá khứ đơn.",
+   "items": [
+    [
+     "Anna called for Simpson but he ___ (hear) nothing.",
+     [
+      "heard"
+     ]
+    ],
+    [
+     "When we ___ (arrive) at the forest, it ___ (get) dark.",
+     [
+      "arrived",
+      "was getting"
+     ]
+    ],
+    [
+     "As we ___ (clean) up the lawn, I suddenly heard a little yelp.",
+     [
+      "were cleaning"
+     ]
+    ],
+    [
+     "Sarah ___ (lie) in her bed listening to music when the bell (ring) ___.",
+     [
+      "was lying",
+      "rang"
+     ]
+    ],
+    [
+     "She ___ (go) to check who it was, but there ___ (be) no one.",
+     [
+      "went",
+      "was"
+     ]
+    ],
+    [
+     "Some kids ___ (play) in the streets making noise at that time.",
+     [
+      "were playing"
+     ]
+    ],
+    [
+     "She ___ (close) the door behind her and ___ (go) back to her room.",
+     [
+      "closed",
+      "went"
+     ]
+    ],
+    [
+     "What ___ (they, do) at 9pm last night? It was really noisy.",
+     [
+      "were they doing"
+     ]
+    ],
+    [
+     "As they ___ (go) down a mountain ridge, a landslide ___ (happen).",
+     [
+      "were going",
+      "happened"
+     ]
+    ],
+    [
+     "The accident occurred while they ___ (climb) up the mountain.",
+     [
+      "were climbing"
+     ]
+    ],
+    [
+     "When I ___ (be) on the way home, it ___ (start) raining.",
+     [
+      "was",
+      "started"
+     ]
+    ],
+    [
+     "They ___ (get) close to the bottom of the mountain when Simpson suddenly ___ (slip).",
+     [
+      "were getting",
+      "slipped"
+     ]
+    ],
+    [
+     "While Steven and Rachel ___ (sail) around the Canary Islands, their boat ___ (sink).",
+     [
+      "were sailing",
+      "sank"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT18",
+   "kind": "mcq",
+   "title": "BT 18. Chọn đáp án đúng (quá khứ tiếp diễn – quá khứ đơn)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. Sarah ___ a book while her brother was doing his homework.",
+     [
+      "was reading",
+      "is reading",
+      "reads",
+      "will read"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. I ___ a new book about world history at the bookstore yesterday.",
+     [
+      "buy",
+      "will buy",
+      "was buying",
+      "bought"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Hoa ___ English grammar all morning to improve her skills.",
+     [
+      "study",
+      "was studying",
+      "was study",
+      "studying"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. We ___ in the park when it suddenly started raining.",
+     [
+      "were walking",
+      "are walking",
+      "walk",
+      "will walk"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. My mom ___ dinner at seven o'clock yesterday evening.",
+     [
+      "were cooking",
+      "cooked",
+      "is cooking",
+      "was cooking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. We were having a barbecue when the neighbours ___ over.",
+     [
+      "were coming",
+      "came",
+      "come",
+      "corned"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. The chef was cooking dinner while the waiter ___ the tables.",
+     [
+      "sets",
+      "will set",
+      "is setting",
+      "was setting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. We were hiking in the mountains when we ___ a deer.",
+     [
+      "spotted",
+      "spot",
+      "were spotting",
+      "are spotting"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. I ___ on the couch and watching my favourite TV show on Netflix right now.",
+     [
+      "sat",
+      "am sitting",
+      "was sitting",
+      "sit"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Our team ___ hard all week because we had an important match.",
+     [
+      "was training",
+      "train",
+      "will train",
+      "is training"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. My friends ___ around the world for years because they wanted to experience different cultures.",
+     [
+      "are travelling",
+      "will travel",
+      "were travelling",
+      "travel"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. Kevin ___ for his final exams in his bedroom at 2 p.m. yesterday.",
+     [
+      "was studying",
+      "is studying",
+      "studied",
+      "studies"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. They were watching a movie when the power ___ out.",
+     [
+      "were going",
+      "was going",
+      "went",
+      "goes"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. Lan ___ at a local animal shelter three years ago.",
+     [
+      "volunteered",
+      "will volunteer",
+      "volunteering",
+      "volunteers"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. ___ Lisa and Rose ___ for groceries at the supermarket when you met them?",
+     [
+      "Was – shopping",
+      "Were – shopping",
+      "Are – shopping",
+      "Do – shop"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. At 7:00 yesterday, I ___ to the market.",
+     [
+      "go",
+      "went",
+      "was going",
+      "goes"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. While I ___ TV, the phone rang.",
+     [
+      "watched",
+      "was watching",
+      "watch",
+      "watches"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. She ___ a letter when the power went out.",
+     [
+      "wrote",
+      "writes",
+      "was writing",
+      "writing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. They ___ football when it started to rain.",
+     [
+      "played",
+      "were playing",
+      "plays",
+      "play"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. They ___ at the cafe when I saw them.",
+     [
+      "sit",
+      "sat",
+      "were sitting",
+      "sitting"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. At this time last night, I ___ a movie with my friends.",
+     [
+      "watch",
+      "watches",
+      "watched",
+      "was watching"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. While we ___ dinner, the guests arrived.",
+     [
+      "had",
+      "were having",
+      "have",
+      "having"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. She ___ when I called her last night.",
+     [
+      "sleep",
+      "slept",
+      "was sleeping",
+      "sleeps"
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. They ___ in the park when it started to snow.",
+     [
+      "walked",
+      "walking",
+      "were walking",
+      "walk"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. While I ___ to music, my brother was studying.",
+     [
+      "listened",
+      "was listening",
+      "listen",
+      "have listened"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. He ___ his bike when he fell off.",
+     [
+      "rode",
+      "was riding",
+      "rides",
+      "riding"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. I ___ a documentary on TV when suddenly we ___ all the power.",
+     [
+      "was watching – lost",
+      "watched – lost",
+      "was watching – were losing",
+      "watched – were losing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. When he ___ a suitcase, he dropped it on his foot.",
+     [
+      "was carrying",
+      "carried",
+      "had carried",
+      "is carrying"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. What ___ at this time yesterday? - I was asleep.",
+     [
+      "were you doing",
+      "did you do",
+      "do you do",
+      "would you do"
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. How fast ___ when the accident happened?",
+     [
+      "were you driving",
+      "did you drive",
+      "would you drive",
+      "were you driven"
+     ],
+     "A"
+    ],
+    [
+     "Câu 31. They ___ on the lake when it started to rain so they went home.",
+     [
+      "fished",
+      "fishing",
+      "were fishing",
+      "are fishing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. Her dad found some money while he ___ her suitcase.",
+     [
+      "packing",
+      "package",
+      "are packing",
+      "was packing"
+     ],
+     "D"
+    ],
+    [
+     "Câu 33. Your brother ___ in Myanma when he met his girlfriend.",
+     [
+      "study",
+      "was studying",
+      "were study",
+      "was study"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. His grandma tried cake for the first time while she ___ in China.",
+     [
+      "staying",
+      "is staying",
+      "is stayed",
+      "was staying"
+     ],
+     "D"
+    ],
+    [
+     "Câu 35. Her mom ___ in the park when she saw a tree.",
+     [
+      "was going",
+      "is going",
+      "were going",
+      "goes"
+     ],
+     "A"
+    ],
+    [
+     "Câu 36. ___ it ___ when I woke up this morning?",
+     [
+      "Is ... raining",
+      "Was ... raining",
+      "Is ... rain",
+      "Were ... raining"
+     ],
+     "B"
+    ],
+    [
+     "Câu 37. What ___ when his mother came?",
+     [
+      "were you doing",
+      "was you doing",
+      "are you doing",
+      "do you do"
+     ],
+     "A"
+    ],
+    [
+     "Câu 38. What did you watch on TV while you ___ dinner last night?",
+     [
+      "were having",
+      "was having",
+      "are having",
+      "had"
+     ],
+     "A"
+    ],
+    [
+     "Câu 39. The policeman ___ his letter in the post office at that time.",
+     [
+      "is sending",
+      "was sending",
+      "sending",
+      "sends"
+     ],
+     "B"
+    ],
+    [
+     "Câu 40. It ___ and cloudy when I left Ireland.",
+     [
+      "was rain",
+      "was raining",
+      "is raining",
+      "raining"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "BT19",
+   "kind": "fill",
+   "title": "BT 19. Chia động từ ở thì tương lai đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì tương lai đơn).",
+   "items": [
+    [
+     "Tomorrow, she ___ (go) to the dentist.",
+     [
+      "will go"
+     ]
+    ],
+    [
+     "We ___ (have) a party next Saturday.",
+     [
+      "will have"
+     ]
+    ],
+    [
+     "He ___ (meet) his friends later.",
+     [
+      "will meet"
+     ]
+    ],
+    [
+     "I ___ (finish) this book by tonight.",
+     [
+      "will finish"
+     ]
+    ],
+    [
+     "They ___ (visit) their grandparents next weekend.",
+     [
+      "will visit"
+     ]
+    ],
+    [
+     "She ___ (start) her new job next month.",
+     [
+      "will start"
+     ]
+    ],
+    [
+     "We ___ (travel) to Italy next year.",
+     [
+      "will travel"
+     ]
+    ],
+    [
+     "He ___ (buy) a new car soon.",
+     [
+      "will buy"
+     ]
+    ],
+    [
+     "They ___ (not come) to the party tomorrow.",
+     [
+      "won’t come/will not come"
+     ]
+    ],
+    [
+     "She ___ (move) to a new apartment next week.",
+     [
+      "will move"
+     ]
+    ],
+    [
+     "She ___ (travel) to Europe next summer.",
+     [
+      "will travel"
+     ]
+    ],
+    [
+     "We ___ (have) a picnic in the park tomorrow.",
+     [
+      "will have"
+     ]
+    ],
+    [
+     "He ___ (start) his new job next month.",
+     [
+      "will start"
+     ]
+    ],
+    [
+     "They ___ (visit) their relatives next weekend.",
+     [
+      "will visit"
+     ]
+    ],
+    [
+     "I ___ (meet) my friends for lunch later.",
+     [
+      "will meet"
+     ]
+    ],
+    [
+     "She ___ (move) to a new apartment next year.",
+     [
+      "will move"
+     ]
+    ],
+    [
+     "They ___ (go) on vacation next month.",
+     [
+      "will go"
+     ]
+    ],
+    [
+     "He ___ (buy) a new car soon.",
+     [
+      "will buy"
+     ]
+    ],
+    [
+     "We ___ (not see) each other again after this.",
+     [
+      "won’t see/will not see"
+     ]
+    ],
+    [
+     "She ___ (graduate) from university in two years.",
+     [
+      "will graduate"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT20",
+   "kind": "fill",
+   "title": "BT 20. Dự đoán tương lai với will",
+   "instruction": "Dùng will + động từ trong khung để đưa ra dự đoán về năm 2040.",
+   "passage": "**Từ cho sẵn:** be, do, drive, go, grow, listen, live, speak, wear, win\n\n**In the year 2040…**",
+   "items": [
+    [
+     "People ___ on Mars.",
+     [
+      "will live"
+     ]
+    ],
+    [
+     "We ___ flying cars.",
+     [
+      "will drive"
+     ]
+    ],
+    [
+     "People ___ computers in their clothes.",
+     [
+      "will wear"
+     ]
+    ],
+    [
+     "Robots ___ all our housework.",
+     [
+      "will do"
+     ]
+    ],
+    [
+     "Families ___ food in their house.",
+     [
+      "will grow"
+     ]
+    ],
+    [
+     "The world ___ a clean and happy place.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "We ___ every language in the world using special computers.",
+     [
+      "will speak"
+     ]
+    ],
+    [
+     "The USA ___ the football world cup.",
+     [
+      "will win"
+     ]
+    ],
+    [
+     "Young people ___ to strange music.",
+     [
+      "will listen"
+     ]
+    ],
+    [
+     "Some people ___ to the Moon for their holidays.",
+     [
+      "will go"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT21",
+   "kind": "fill",
+   "title": "BT 21. Chia động từ ở thì tương lai đơn",
+   "instruction": "Điền dạng đúng của động từ trong ngoặc (thì tương lai đơn).",
+   "items": [
+    [
+     "He ___ (finish) his studies in August next year.",
+     [
+      "will finish"
+     ]
+    ],
+    [
+     "In the future, more and more people ___ (use) renewable energy.",
+     [
+      "will use"
+     ]
+    ],
+    [
+     "What ___ (you/ do) when you grow up?",
+     [
+      "will you do"
+     ]
+    ],
+    [
+     "It ___ (be) fun to go in a driverless car.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "How many students ___ (attend) the competition tomorrow?",
+     [
+      "will attend"
+     ]
+    ],
+    [
+     "In the next 50 years, people ___ (travel) by normal cars to work.",
+     [
+      "will travel"
+     ]
+    ],
+    [
+     "___ (she/ come) to Mai's birthday party next Friday?",
+     [
+      "Will she come"
+     ]
+    ],
+    [
+     "I don't think I ___ (get) the scholarship this year.",
+     [
+      "will get"
+     ]
+    ],
+    [
+     "I don't think he ___ (win) the next election.",
+     [
+      "will win"
+     ]
+    ],
+    [
+     "I'm sure they ___ (not score) another goal.",
+     [
+      "won’t score/will not score"
+     ]
+    ],
+    [
+     "The airport ___ (be) busy in August.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "___ (it/ snow) this year?",
+     [
+      "Will it snow"
+     ]
+    ],
+    [
+     "___ (you/ be able) to find a good job when you leave school?",
+     [
+      "Will you be able"
+     ]
+    ],
+    [
+     "Who do you think ___ (win) the next World Cup?",
+     [
+      "will win"
+     ]
+    ],
+    [
+     "Remind me of my visit to the dentist tomorrow. I hope I ___ (not forget) it.",
+     [
+      "won’t forget/will not forget"
+     ]
+    ],
+    [
+     "The bus is late. I have a feeling. It ___ (not arrive) before 5 o'clock.",
+     [
+      "won’t arrive/will not arrive"
+     ]
+    ],
+    [
+     "Let's purchase at the supermarket. Coke ___ (be) cheaper.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "Jane knows Maths well. She ___ (help) you.",
+     [
+      "will help"
+     ]
+    ],
+    [
+     "I don't think that we ___ (have) a barbecue today.",
+     [
+      "will have"
+     ]
+    ],
+    [
+     "In 2300, the world ___ (be) full of robots.",
+     [
+      "will be"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT22",
+   "kind": "mcq",
+   "title": "BT 22. Chọn đáp án đúng (tương lai đơn)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. We ___ driverless cars in the future.",
+     [
+      "will soon have",
+      "soon will have",
+      "have soon",
+      "soon have"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. People ___ with wheels and wings some day in the future.",
+     [
+      "have equipped",
+      "equip",
+      "will be equipped",
+      "equipped"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. I don't think she ___ the final test next week.",
+     [
+      "pass",
+      "will pass",
+      "passes",
+      "is passing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. They ___ a new autopilot model in the next meeting.",
+     [
+      "introduced",
+      "introduce",
+      "introducing",
+      "will introduce"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. My father ___ an electric car next month.",
+     [
+      "bought",
+      "buys",
+      "has bought",
+      "will buy"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. We ___ probably travel to the moon in twenty years.",
+     [
+      "do",
+      "did",
+      "are",
+      "will"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. We ___ know our exam results in two days.",
+     [
+      "be",
+      "did",
+      "will",
+      "do"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. People ___ much faster thanks to super cars in ten years.",
+     [
+      "travel",
+      "travels",
+      "will travel",
+      "travelled"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. I'm afraid I ___ able to attend your workshop tomorrow.",
+     [
+      "won't be",
+      "isn't",
+      "wasn't",
+      "weren't"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. She (visit) ___ Da Lat next summer, won’t she?",
+     [
+      "will visit",
+      "is visiting",
+      "visits",
+      "visited"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "BT23",
+   "kind": "fill",
+   "title": "BT 23. Chia động từ ở thì thích hợp (tổng hợp)",
+   "instruction": "Chia động từ trong ngoặc ở thì thích hợp.",
+   "items": [
+    [
+     "We (start) ___ our new school year last month.",
+     [
+      "started"
+     ]
+    ],
+    [
+     "She (visit) ___ Da Lat next summer, won’t she?",
+     [
+      "will visit"
+     ]
+    ],
+    [
+     "(you/ever/ watch) ___ horror movies?",
+     [
+      "Have you ever watched"
+     ]
+    ],
+    [
+     "My parents (watch) ___ TV in the living room now.",
+     [
+      "are watching"
+     ]
+    ],
+    [
+     "She (receive) ___ her pen pal’s letter this morning.",
+     [
+      "received"
+     ]
+    ],
+    [
+     "They (give) ___ me the letter a few minutes ago.",
+     [
+      "gave"
+     ]
+    ],
+    [
+     "You (do) ___ the housework, won’t you?",
+     [
+      "will do"
+     ]
+    ],
+    [
+     "We (learn) ___ English for 7 years.",
+     [
+      "have learnt/have learned"
+     ]
+    ],
+    [
+     "She ___ (cook) dinner when I arrived.",
+     [
+      "was cooking"
+     ]
+    ],
+    [
+     "My little sister (drink) ___ milk every day.",
+     [
+      "drinks"
+     ]
+    ],
+    [
+     "We (do) ___ our homework at 7 o’clock last night.",
+     [
+      "were doing"
+     ]
+    ],
+    [
+     "She ___ (study) for her exams at the moment.",
+     [
+      "is studying"
+     ]
+    ],
+    [
+     "The doctor sometimes (return) ___ home late.",
+     [
+      "returns"
+     ]
+    ],
+    [
+     "He thinks that it (rain) ___ tonight.",
+     [
+      "will rain"
+     ]
+    ],
+    [
+     "She usually ___ (read) the newspaper in the morning.",
+     [
+      "reads"
+     ]
+    ],
+    [
+     "My mother usually ___ (cook) dinner in the evening.",
+     [
+      "cooks"
+     ]
+    ],
+    [
+     "I ___ (read) a book when the phone ___ (ring).",
+     [
+      "was reading",
+      "rang"
+     ]
+    ],
+    [
+     "My mother ___ (always / cook) in the morning.",
+     [
+      "always cooks"
+     ]
+    ],
+    [
+     "The lesson ___ (start) at 9 o’clock every morning.",
+     [
+      "starts"
+     ]
+    ],
+    [
+     "My brother always ___ (play) soccer in the stadium.",
+     [
+      "plays"
+     ]
+    ],
+    [
+     "In Vietnam, schools usually ___ (start) in September.",
+     [
+      "start"
+     ]
+    ],
+    [
+     "The sun ___ (rise) in the east and ___ (set) in the west.",
+     [
+      "rises",
+      "sets"
+     ]
+    ],
+    [
+     "The moon ___ (circle) around the earth.",
+     [
+      "circles"
+     ]
+    ],
+    [
+     "They ___ (play) soccer all afternoon yesterday.",
+     [
+      "were playing"
+     ]
+    ],
+    [
+     "Nam (cook) ___ dinner tonight, won’t he?",
+     [
+      "will cook"
+     ]
+    ],
+    [
+     "He promises that he (pass) ___ the exam.",
+     [
+      "will pass"
+     ]
+    ],
+    [
+     "(you/ever/ be) ___ to Tokyo?",
+     [
+      "Have you ever been"
+     ]
+    ],
+    [
+     "You (not/ go) ___ to the party tonight, will you?",
+     [
+      "will not go/won’t go"
+     ]
+    ],
+    [
+     "His uncle (teach) ___ English in our school five years ago.",
+     [
+      "taught"
+     ]
+    ],
+    [
+     "I (be) ___ busy since we last met.",
+     [
+      "have been"
+     ]
+    ],
+    [
+     "We promise we (come) ___ soon.",
+     [
+      "will come"
+     ]
+    ],
+    [
+     "They ___ (laugh) so hard that they (not/notice) ___ me.",
+     [
+      "were laughing",
+      "didn’t notice/did not notice"
+     ]
+    ],
+    [
+     "We ___ (drive) through the mountains when we saw a deer.",
+     [
+      "were driving"
+     ]
+    ],
+    [
+     "We (go) ___ swimming twice a week.",
+     [
+      "go"
+     ]
+    ],
+    [
+     "My brother (go) ___ swimming twice a week.",
+     [
+      "goes"
+     ]
+    ],
+    [
+     "They (already / finish) ___ their work.",
+     [
+      "have already finished"
+     ]
+    ],
+    [
+     "They ___ (play) soccer in the park right now.",
+     [
+      "are playing"
+     ]
+    ],
+    [
+     "I promise I (learn) ___ harder.",
+     [
+      "will learn"
+     ]
+    ],
+    [
+     "We (have) ___ dinner out, won’t we?",
+     [
+      "will have"
+     ]
+    ],
+    [
+     "My father (water) ___ the flowers in the garden now.",
+     [
+      "is watering"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "BT24",
+   "kind": "mcq",
+   "title": "BT 24. Chọn đáp án đúng (tổng hợp các thì) (phần 1)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 1. We ___ very busy last week.",
+     [
+      "was",
+      "am",
+      "were",
+      "will be"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. I ___ her recently. The last time we met was at a party.",
+     [
+      "have seen",
+      "haven’t seen",
+      "didn’t see",
+      "saw"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. In 2012, they ___ their project for street children.",
+     [
+      "start",
+      "are starting",
+      "started",
+      "have started"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. We ___ very early this morning.",
+     [
+      "will leave",
+      "leave",
+      "have left",
+      "left"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. She ___ because she’s late for her class.",
+     [
+      "runs",
+      "ran",
+      "is running",
+      "has ran"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. I ___ that book already. It’s really fantastic.",
+     [
+      "read",
+      "have read",
+      "am reading",
+      "will read"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. He ___ you as soon as he’s on the bus.",
+     [
+      "will call",
+      "calls",
+      "called",
+      "is calling"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Sometimes I ___ up the streets of my neighborhood for volunteer service.",
+     [
+      "clean",
+      "am cleaning",
+      "have cleaned",
+      "will clean"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. I live in New York, but I ___ the Statue of Liberty.",
+     [
+      "never visits",
+      "have never visited",
+      "never visited",
+      "will never visit"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. I ___ my favourite song when I turned on the radio yesterday.",
+     [
+      "hear",
+      "heard",
+      "am hearing",
+      "will hear"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. His father ___ complete silence when he ___.",
+     [
+      "wants / is working",
+      "is wanting / is working",
+      "had wanted / was working",
+      "has wanted / worked"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Usually, he ___ to work by car, but today he ___ to work.",
+     [
+      "goes / walks",
+      "is going / is walking",
+      "is going / walks",
+      "goes / is walking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. We ___ each other for over fifteen years. We still get together once a week.",
+     [
+      "know",
+      "has known",
+      "have known",
+      "will know"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. He ___ the same car for more than ten years.",
+     [
+      "has",
+      "will have",
+      "has had",
+      "had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. I ___ to visit you yesterday, but you ___ at home.",
+     [
+      "had come – were not",
+      "was coming – have not been",
+      "came – were not",
+      "have come – are not"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. I ___ TV when the electricity ___ out.",
+     [
+      "was watching – went",
+      "have watched – goes",
+      "watched – was going",
+      "will be watching – is going"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. Wait a minute. I ___ this box for you.",
+     [
+      "carry",
+      "will carry",
+      "am carrying",
+      "have carried"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. For several years his ambition ___ to be a pilot.",
+     [
+      "is",
+      "has been",
+      "was",
+      "had been"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. I ___ to the market with my mother yesterday.",
+     [
+      "go",
+      "went",
+      "have gone",
+      "was going"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. We ___ what to do with the money yet.",
+     [
+      "not decide",
+      "haven’t decided",
+      "didn’t decide",
+      "hadn’t decided"
+     ],
+     "B"
+    ],
+    [
+     "Câu 21. I have never played badminton before. This is the first time I ___ to play.",
+     [
+      "try",
+      "tried",
+      "have tried",
+      "am trying"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. We ___ to the beach every day when we were on holiday.",
+     [
+      "went",
+      "go",
+      "were going",
+      "used to going"
+     ],
+     "A"
+    ],
+    [
+     "Câu 23. While mom was watching TV, I ___ my homework.",
+     [
+      "am doing",
+      "was doing",
+      "had done",
+      "has done"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. We ___ know our exam results in two days.",
+     [
+      "be",
+      "did",
+      "will",
+      "do"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. They don’t ___ basketball every day.",
+     [
+      "plays",
+      "play",
+      "playing",
+      "are playing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. They were watching a movie when the power ___ out.",
+     [
+      "were going",
+      "was going",
+      "went",
+      "goes"
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. His father ___ twenty short stories so far.",
+     [
+      "has written",
+      "writes",
+      "wrote",
+      "write"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. Hoa ___ English grammar all morning to improve her skills.",
+     [
+      "study",
+      "was studying",
+      "was study",
+      "studying"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. The boys broke a window while they ___ football.",
+     [
+      "played",
+      "were playing",
+      "had played",
+      "are playing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. Don’t worry! I’ll give her this message as soon as she ___.",
+     [
+      "has returned",
+      "will return",
+      "returned",
+      "returns"
+     ],
+     "D"
+    ],
+    [
+     "Câu 31. Henry ___ into the restaurant when the writer was having dinner.",
+     [
+      "was going",
+      "went",
+      "has gone",
+      "did go"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. Mr Bay ___ his car every weekend.",
+     [
+      "washes",
+      "wash",
+      "is wash",
+      "washing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. They ___ TV every night.",
+     [
+      "watch",
+      "watching",
+      "are watch",
+      "watches"
+     ],
+     "A"
+    ],
+    [
+     "Câu 34. She has cooked dinner for us every evening since we ___ in together.",
+     [
+      "moved",
+      "have moved",
+      "move",
+      "are moving"
+     ],
+     "A"
+    ],
+    [
+     "Câu 35. We ___ a final decision on the vacation destination yet.",
+     [
+      "hasn’t made",
+      "don’t made",
+      "haven't made",
+      "didn't make"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "BT25",
+   "kind": "mcq",
+   "title": "BT 25. Chọn đáp án đúng (tổng hợp các thì) (phần 2)",
+   "instruction": "Chọn đáp án đúng A, B, C hoặc D.",
+   "items": [
+    [
+     "Câu 36. Leon never ___ about it, but he was once a world champion skier.",
+     [
+      "talks",
+      "was talking",
+      "is talking",
+      "talk"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. What have you been doing?- I ___ for you for two hours.",
+     [
+      "waited",
+      "am waiting",
+      "have waited",
+      "has waited"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. When I last saw him, he ___ in London.",
+     [
+      "has lived",
+      "is living",
+      "was living",
+      "has been living"
+     ],
+     "C"
+    ],
+    [
+     "Câu 39. Look at those black clouds in the sky. I think it ___.",
+     [
+      "is going to rain",
+      "going to rain",
+      "will rain",
+      "is raining"
+     ],
+     "A"
+    ],
+    [
+     "Câu 40. Nam has lived with his grandparents since he ___ a little boy.",
+     [
+      "is",
+      "was",
+      "has been",
+      "had been"
+     ],
+     "B"
+    ],
+    [
+     "Câu 41. We had just got out of the car when it ___ to set fire.",
+     [
+      "was beginning",
+      "began",
+      "had begun",
+      "has begun"
+     ],
+     "B"
+    ],
+    [
+     "Câu 42. That is the first time I ___ such a beautiful girl.",
+     [
+      "has ever seen",
+      "ever saw",
+      "have ever seen",
+      "ever see"
+     ],
+     "C"
+    ],
+    [
+     "Câu 43. Her mom ___ in the park when she saw a tree.",
+     [
+      "is going",
+      "was going",
+      "were going",
+      "goes"
+     ],
+     "B"
+    ],
+    [
+     "Câu 44. We ___ probably travel to the moon in twenty years.",
+     [
+      "do",
+      "did",
+      "are",
+      "will"
+     ],
+     "D"
+    ],
+    [
+     "Câu 45. He will take the dog out for a walk as soon as he ___ dinner.",
+     [
+      "finish",
+      "finishes",
+      "will finish",
+      "finishing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 46. His grandma tried cake for the first time while she ___ in China.",
+     [
+      "staying",
+      "is staying",
+      "is stayed",
+      "was staying"
+     ],
+     "D"
+    ],
+    [
+     "Câu 47. My father ___ with my mom in the garden now. They look happy.",
+     [
+      "working",
+      "is working",
+      "are working",
+      "works"
+     ],
+     "B"
+    ],
+    [
+     "Câu 48. Melanie ___ her hand. It’s bleeding heavily",
+     [
+      "has cut",
+      "is cutting",
+      "cut",
+      "cuts"
+     ],
+     "A"
+    ],
+    [
+     "Câu 49. I hope you’ll remember to call me when you ___ in Paris.",
+     [
+      "are arriving",
+      "will be arriving",
+      "will arrive",
+      "arrive"
+     ],
+     "D"
+    ],
+    [
+     "Câu 50. They ___ at the cafe when I saw them.",
+     [
+      "sit",
+      "sat",
+      "were sitting",
+      "sitting"
+     ],
+     "C"
+    ],
+    [
+     "Câu 51. Look! The train ___",
+     [
+      "come",
+      "is coming",
+      "am coming",
+      "coming"
+     ],
+     "B"
+    ],
+    [
+     "Câu 52. I’ll come and see you before I ___ for the States.",
+     [
+      "leave",
+      "will leave",
+      "have left",
+      "shall leave"
+     ],
+     "A"
+    ],
+    [
+     "Câu 53. The Browns have bought a lot of food and drink. They ___ a party tonight.",
+     [
+      "will have",
+      "have",
+      "are going to have",
+      "had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 54. He fell down when he ___ towards the church.",
+     [
+      "run",
+      "runs",
+      "was running",
+      "had run"
+     ],
+     "C"
+    ],
+    [
+     "Câu 55. As soon as you ___ all your homework, you will be allowed to go out.",
+     [
+      "are doing",
+      "had done",
+      "did",
+      "have done"
+     ],
+     "D"
+    ],
+    [
+     "Câu 56. Can you keep calm for a moment? You ___ noise in class!",
+     [
+      "are always made",
+      "always make",
+      "have always made",
+      "are always making"
+     ],
+     "D"
+    ],
+    [
+     "Câu 57. My brother ___ his driving test when he was 18.",
+     [
+      "has passed",
+      "passes",
+      "was passing",
+      "passed"
+     ],
+     "D"
+    ],
+    [
+     "Câu 58. She is very absent-minded: she ___ her cellphone three times!",
+     [
+      "has lost",
+      "loses",
+      "was losing",
+      "had lost"
+     ],
+     "A"
+    ],
+    [
+     "Câu 59. It's 10 o'clock now and I ___ a book.",
+     [
+      "are reading",
+      "reads",
+      "am reading",
+      "is reading"
+     ],
+     "C"
+    ],
+    [
+     "Câu 60. My favourite team ___ 15 games so far this season, and will probably win the championship.",
+     [
+      "are winning",
+      "won",
+      "has won",
+      "will win"
+     ],
+     "C"
+    ],
+    [
+     "Câu 61. It is blowing so hard. We ___ such a terrible storm.",
+     [
+      "have never known",
+      "have never been knowing",
+      "never know",
+      "had never known"
+     ],
+     "A"
+    ],
+    [
+     "Câu 62. Our industrial output ___ from $2 million in 2002 to $4 million this year.",
+     [
+      "rises",
+      "has risen",
+      "was rising",
+      "rose"
+     ],
+     "B"
+    ],
+    [
+     "Câu 63. The boat was sailing north when a terrible storm ___.",
+     [
+      "had broken",
+      "broke",
+      "would break",
+      "was breaking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 64. Mrs. Black’s son ___ in hospital ever since he fell off his bicycle last week.",
+     [
+      "was",
+      "is",
+      "was being",
+      "has been"
+     ],
+     "D"
+    ],
+    [
+     "Câu 65. The price of houses ___ dramatically in recent years.",
+     [
+      "has risen",
+      "was raising",
+      "rose",
+      "raises"
+     ],
+     "A"
+    ],
+    [
+     "Câu 66. My mother ___ my breakfast every morning.",
+     [
+      "cook",
+      "cooks",
+      "is cooking",
+      "cooking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 67. She ___ in Bangkok.",
+     [
+      "is live",
+      "live",
+      "lives",
+      "living"
+     ],
+     "C"
+    ],
+    [
+     "Câu 68. They ___ research on new battery systems now.",
+     [
+      "does",
+      "are doing",
+      "are do",
+      "are"
+     ],
+     "B"
+    ],
+    [
+     "Câu 69. Sam is on a Europe tour now. He ___ to twelve different cities up to now.",
+     [
+      "have gone",
+      "have been",
+      "has gone",
+      "has been"
+     ],
+     "D"
+    ],
+    [
+     "Câu 70. Christine ___ at that company since she was graduated from university.",
+     [
+      "has worked",
+      "was working",
+      "worked",
+      "is working"
+     ],
+     "A"
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "BT25": {
+   "18": {
+    "answer": "C",
+    "explain": "Đã mua sẵn nhiều đồ ăn thức uống → bữa tiệc là **kế hoạch đã chuẩn bị**, dùng **be going to + V**: *are going to have*. *will have* dùng cho quyết định tức thời; *have* (hiện tại đơn) và *had* (quá khứ) không hợp với *tonight*."
+   },
+   "34": {
+    "hint": "Phân biệt \"đã đi đến và đã về\" với \"đã đi và chưa về\"; chủ ngữ He số ít."
+   }
+  },
+  "BT22": {
+   "2": {
+    "explain": "Dấu hiệu **some day in the future** → thì tương lai đơn. Con người **được trang bị** bánh xe và cánh nên dùng bị động: **will be + V3** → *will be equipped*. *have equipped* là hiện tại hoàn thành chủ động; *equip / equipped* không có *will* nên không chỉ tương lai."
+   }
+  },
+  "BT9": {
+   "21": {
+    "hint": "Cụm up to now báo hiệu hiện tại hoàn thành; chú ý nghĩa \"đã từng đến\" hay \"đã đi chưa về\"."
+   }
+  }
+ }
+}

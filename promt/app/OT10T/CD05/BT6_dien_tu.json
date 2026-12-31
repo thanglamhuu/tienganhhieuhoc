@@ -1,0 +1,365 @@
+{
+ "title": "BT 6. Điền at, on, in, by, for, since",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền một trong các giới từ at, on, in, by, for, since vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt6_1",
+   "sentence": "We will meet [gap] 5 PM today.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 5, bài VI Dùng 'at' trước giờ cụ thể như '5 PM'."
+    }
+   ],
+   "hint": "Nhìn mốc giờ cụ thể đứng ngay sau chỗ trống để chọn giới từ chỉ thời gian.",
+   "translation": "Dịch: Chúng tôi sẽ gặp nhau lúc 5 giờ chiều hôm nay."
+  },
+  {
+   "id": "bt6_2",
+   "sentence": "She was born [gap] April 1990.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trước tháng và năm ('April 1990')."
+    }
+   ],
+   "hint": "Xác định cụm thời gian gồm tháng và năm để chọn giới từ bao quát.",
+   "translation": "Dịch: Cô ấy sinh vào tháng 4 năm 1990."
+  },
+  {
+   "id": "bt6_3",
+   "sentence": "They got married [gap] the 15th of June.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' trước ngày cụ thể trong tháng."
+    }
+   ],
+   "hint": "Chú ý ngày cụ thể trong tháng ('the 15th of June').",
+   "translation": "Dịch: Họ kết hôn vào ngày 15 tháng 6."
+  },
+  {
+   "id": "bt6_4",
+   "sentence": "The store opens [gap] the morning and closes [gap] the evening.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trong cụm cố định 'in the morning'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trong cụm cố định 'in the evening'."
+    }
+   ],
+   "hint": "Nhớ quy tắc cố định với các buổi trong ngày ('the morning', 'the evening').",
+   "translation": "Dịch: Cửa hàng mở cửa vào buổi sáng và đóng cửa vào buổi tối."
+  },
+  {
+   "id": "bt6_5",
+   "sentence": "I’ve lived in this city [gap] 2010.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "Dùng 'since' trước mốc thời gian bắt đầu trong quá khứ (2010)."
+    }
+   ],
+   "hint": "Thì hiện tại hoàn thành đi kèm mốc thời gian bắt đầu ('2010').",
+   "translation": "Dịch: Tôi đã sống ở thành phố này từ năm 2010."
+  },
+  {
+   "id": "bt6_6",
+   "sentence": "He finished his homework [gap] 10 minutes.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' để diễn tả khoảng thời gian cần thiết để hoàn thành việc gì ('in 10 minutes')."
+    }
+   ],
+   "hint": "Xét nghĩa hoàn tất hành động sau một khoảng thời gian ngắn ('10 minutes').",
+   "translation": "Dịch: Anh ấy đã làm xong bài tập về nhà trong 10 phút."
+  },
+  {
+   "id": "bt6_7",
+   "sentence": "I usually go for a walk [gap] the afternoon.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trong cụm cố định 'in the afternoon'."
+    }
+   ],
+   "hint": "Áp dụng quy tắc giới từ cho cụm 'the afternoon'.",
+   "translation": "Dịch: Tôi thường đi dạo vào buổi chiều."
+  },
+  {
+   "id": "bt6_8",
+   "sentence": "The train leaves [gap] noon tomorrow.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước thời điểm cố định 'noon' (giữa trưa)."
+    }
+   ],
+   "hint": "Xem 'noon' như một thời điểm xác định trong ngày.",
+   "translation": "Dịch: Tàu rời ga lúc giữa trưa ngày mai."
+  },
+  {
+   "id": "bt6_9",
+   "sentence": "She has worked for that company [gap] three years.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Dùng 'for' trước khoảng thời gian kéo dài ('three years')."
+    }
+   ],
+   "hint": "Nhận diện độ dài thời gian ('three years') kết hợp hiện tại hoàn thành.",
+   "translation": "Dịch: Cô ấy đã làm việc cho công ty đó được ba năm."
+  },
+  {
+   "id": "bt6_10",
+   "sentence": "They will stay here [gap] Friday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng 'on' trước thứ trong tuần ('Friday')."
+    }
+   ],
+   "hint": "Nhìn thứ trong tuần ('Friday') đứng sau chỗ trống.",
+   "translation": "Dịch: Họ sẽ ở lại đây vào thứ Sáu."
+  },
+  {
+   "id": "bt6_11",
+   "sentence": "The movie starts [gap] midnight.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước thời điểm cố định 'midnight' (nửa đêm)."
+    }
+   ],
+   "hint": "Xem 'midnight' như một mốc thời gian cụ thể.",
+   "translation": "Dịch: Bộ phim bắt đầu lúc nửa đêm."
+  },
+  {
+   "id": "bt6_12",
+   "sentence": "She will come back [gap] a week.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' để chỉ sau một khoảng thời gian nữa trong tương lai ('in a week')."
+    }
+   ],
+   "hint": "Cụm 'a week' ở tương lai chỉ khoảng thời gian nữa mới xảy ra.",
+   "translation": "Dịch: Cô ấy sẽ quay lại sau một tuần nữa."
+  },
+  {
+   "id": "bt6_13",
+   "sentence": "We haven't seen each other [gap] last Christmas.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "Dùng 'since' trước mốc thời gian xác định 'last Christmas'."
+    }
+   ],
+   "hint": "Dấu hiệu thì hiện tại hoàn thành phủ định kèm mốc lễ ('last Christmas').",
+   "translation": "Dịch: Chúng tôi chưa gặp nhau kể từ Giáng sinh năm ngoái."
+  },
+  {
+   "id": "bt6_14",
+   "sentence": "The festival lasts [gap] three days.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Dùng 'for' để chỉ khoảng thời gian sự kiện kéo dài ('three days')."
+    }
+   ],
+   "hint": "Động từ 'lasts' đi với độ dài thời gian ('three days').",
+   "translation": "Dịch: Lễ hội kéo dài trong ba ngày."
+  },
+  {
+   "id": "bt6_15",
+   "sentence": "The concert ended [gap] 11 PM last night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at",
+      "by"
+     ],
+     "explanation": "'at' chỉ thời điểm kết thúc cụ thể lúc 11 giờ tối, còn 'by' nhấn mạnh kết thúc không muộn hơn 11 giờ tối."
+    }
+   ],
+   "hint": "Cân nhắc giữa thời điểm kết thúc chính xác và mốc hạn chót ('11 PM').",
+   "translation": "Dịch: Buổi hòa nhạc kết thúc lúc 11 giờ tối qua."
+  },
+  {
+   "id": "bt6_16",
+   "sentence": "I like to get up early [gap] the weekends.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on",
+      "at"
+     ],
+     "explanation": "Tiếng Anh-Mỹ thường dùng 'on the weekends', còn tiếng Anh-Anh hay dùng 'at the weekends' (đều đúng trong đề thi)."
+    }
+   ],
+   "hint": "Cụm 'the weekends' có thể dùng theo hai thói quen giới từ phổ biến.",
+   "translation": "Dịch: Tôi thích dậy sớm vào cuối tuần."
+  },
+  {
+   "id": "bt6_17",
+   "sentence": "He will return [gap] the end of this month.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trong cụm cố định 'at the end of this month' (vào cuối tháng này)."
+    }
+   ],
+   "hint": "Nhận diện thành ngữ chỉ thời điểm cuối của một giai đoạn ('the end of...').",
+   "translation": "Dịch: Anh ấy sẽ trở về vào cuối tháng này."
+  },
+  {
+   "id": "bt6_18",
+   "sentence": "We need to submit the report [gap] next Monday.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on",
+      "by"
+     ],
+     "explanation": "'on' gợi ngày nộp, còn 'by' nhấn mạnh hạn chót phải nộp trước hoặc đúng thứ Hai tới (trong văn nói chuẩn thường lược giới từ trước 'next Monday')."
+    }
+   ],
+   "hint": "Xét xem câu nói về ngày nộp hay hạn chót nộp ('next Monday').",
+   "translation": "Dịch: Chúng ta cần nộp báo cáo vào thứ Hai tới."
+  },
+  {
+   "id": "bt6_19",
+   "sentence": "He goes jogging [gap] sunrise every day.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước các thời điểm cố định như 'sunrise' (bình minh)."
+    }
+   ],
+   "hint": "Hiện tượng thiên nhiên gắn với một thời điểm cố định trong ngày ('sunrise').",
+   "translation": "Dịch: Anh ấy chạy bộ lúc bình minh mỗi ngày."
+  },
+  {
+   "id": "bt6_20",
+   "sentence": "We arrived [gap] time to catch the last bus.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on",
+      "in"
+     ],
+     "explanation": "'on time' là đúng giờ/kịp giờ theo lịch, còn 'in time' là đủ thời gian để làm gì ('in time to catch...')."
+    }
+   ],
+   "hint": "Phân biệt sắc thái kịp giờ so với lịch trình và đủ giờ cho mục đích.",
+   "translation": "Dịch: Chúng tôi đã đến kịp giờ để bắt chuyến xe buýt cuối."
+  },
+  {
+   "id": "bt6_21",
+   "sentence": "They have been working on this project [gap] over a year.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Dùng 'for' trước khoảng thời gian kéo dài ('over a year')."
+    }
+   ],
+   "hint": "Cụm 'over a year' biểu thị độ dài thời gian trong hiện tại hoàn thành tiếp diễn.",
+   "translation": "Dịch: Họ đã làm việc cho dự án này được hơn một năm."
+  },
+  {
+   "id": "bt6_22",
+   "sentence": "I usually have coffee [gap] the afternoon break.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước sự kiện/khoảng thời gian cụ thể như 'the afternoon break' (giờ nghỉ chiều)."
+    }
+   ],
+   "hint": "Chỗ trống đứng trước một khoảng nghỉ ngắn xác định ('the afternoon break').",
+   "translation": "Dịch: Tôi thường uống cà phê vào giờ nghỉ buổi chiều."
+  },
+  {
+   "id": "bt6_23",
+   "sentence": "The package will be delivered [gap] 5 days.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' để chỉ sau 5 ngày nữa bưu kiện sẽ được giao."
+    }
+   ],
+   "hint": "Câu bị động tương lai kèm khoảng thời gian ('5 days').",
+   "translation": "Dịch: Bưu kiện sẽ được giao trong vòng 5 ngày."
+  }
+ ]
+}

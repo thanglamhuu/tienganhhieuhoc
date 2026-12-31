@@ -1,0 +1,166 @@
+{
+ "title": "BT 2. Điền giới từ chỉ thời gian at / in / on",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền at, in hoặc on vào chỗ trống.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "bt2_1",
+   "sentence": "We always go on holiday [gap] summer.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 5, bài II Dùng giới từ 'in' trước các mùa trong năm như summer."
+    }
+   ],
+   "hint": "Nhìn cụm từ chỉ mùa trong năm đứng sau chỗ trống.",
+   "translation": "Dịch: Chúng tôi luôn đi nghỉ mát vào mùa hè."
+  },
+  {
+   "id": "bt2_2",
+   "sentence": "My mother usually goes shopping [gap] Friday morning.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng giới từ 'on' trước ngày cụ thể hoặc thứ kèm buổi (Friday morning)."
+    }
+   ],
+   "hint": "Chú ý có tên thứ cụ thể đi kèm buổi trong ngày.",
+   "translation": "Dịch: Mẹ tôi thường đi mua sắm vào sáng thứ Sáu."
+  },
+  {
+   "id": "bt2_3",
+   "sentence": "I always do my homework [gap] the evening.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng giới từ 'in' với cụm 'the evening' để chỉ buổi tối."
+    }
+   ],
+   "hint": "Xác định quy tắc giới từ cho các buổi trong ngày có mạo từ 'the'.",
+   "translation": "Dịch: Tôi luôn làm bài tập về nhà vào buổi tối."
+  },
+  {
+   "id": "bt2_4",
+   "sentence": "The circus usually comes to our town [gap] spring.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng giới từ 'in' trước tên các mùa trong năm như spring."
+    }
+   ],
+   "hint": "Nhận diện từ chỉ mùa đứng ngay sau chỗ trống.",
+   "translation": "Dịch: Rạp xiếc thường đến thị trấn của chúng tôi vào mùa xuân."
+  },
+  {
+   "id": "bt2_5",
+   "sentence": "Sophia's birthday is [gap] May 16th.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dùng giới từ 'on' trước ngày tháng cụ thể (May 16th)."
+    }
+   ],
+   "hint": "Chú ý có cả tháng và ngày cụ thể đứng sau chỗ trống.",
+   "translation": "Dịch: Sinh nhật của Sophia là vào ngày 16 tháng Năm."
+  },
+  {
+   "id": "bt2_6",
+   "sentence": "I usually get up [gap] seven o'clock.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng giới từ 'at' trước giờ cụ thể như seven o'clock."
+    }
+   ],
+   "hint": "Quan sát mốc giờ cụ thể trên đồng hồ đứng sau chỗ trống.",
+   "translation": "Dịch: Tôi thường thức dậy lúc bảy giờ."
+  },
+  {
+   "id": "bt2_7",
+   "sentence": "My favourite television programme begins [gap] 6:30 [gap] the evening.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng 'at' trước mốc giờ cụ thể 6:30."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng 'in' trước cụm chỉ buổi 'the evening'."
+    }
+   ],
+   "hint": "Chỗ trống thứ nhất đứng trước giờ cụ thể, chỗ trống thứ hai đứng trước 'the evening'.",
+   "translation": "Dịch: Chương trình truyền hình yêu thích của tôi bắt đầu lúc 6 giờ 30 tối."
+  },
+  {
+   "id": "bt2_8",
+   "sentence": "Sometimes it snows [gap] winter",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng giới từ 'in' trước các mùa trong năm như winter."
+    }
+   ],
+   "hint": "Nhận diện từ chỉ mùa trong năm ở cuối câu.",
+   "translation": "Dịch: Thỉnh thoảng tuyết rơi vào mùa đông."
+  },
+  {
+   "id": "bt2_9",
+   "sentence": "My friend's birthday is [gap] June.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Dùng giới từ 'in' trước tên tháng như June."
+    }
+   ],
+   "hint": "Chú ý chỉ có tên tháng đứng sau chỗ trống, không có ngày cụ thể.",
+   "translation": "Dịch: Sinh nhật của bạn tôi là vào tháng Sáu."
+  },
+  {
+   "id": "bt2_10",
+   "sentence": "Some birds and animals come out [gap] night.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Dùng giới từ 'at' trong cụm cố định 'at night'."
+    }
+   ],
+   "hint": "Nhớ cụm cố định chỉ thời điểm ban đêm không có mạo từ.",
+   "translation": "Dịch: Một số loài chim và động vật xuất hiện vào ban đêm."
+  }
+ ]
+}
