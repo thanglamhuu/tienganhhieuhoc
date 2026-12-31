@@ -461,13 +461,21 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
     if (y) yearCounts[y] = (yearCounts[y] || 0) + 1;
   });
   const hasYears = Object.keys(yearCounts).length > 0;
+  // Bài không ghi năm trong tiêu đề (đề luyện, đề mock, sách…) gom vào thẻ "Đề luyện"
+  const NO_YEAR = "none";
+  const noYearCount = lessons.filter((l) => !lessonYear(l.title)).length;
+  if (hasYears && noYearCount) yearCounts[NO_YEAR] = noYearCount;
   const yearChips = hasYears
-    ? Array.from(new Set(["2021", "2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts)])).sort((a, b) => b.localeCompare(a))
+    ? [
+        ...Array.from(new Set(["2021", "2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts).filter((y) => y !== NO_YEAR)])).sort((a, b) => b.localeCompare(a)),
+        ...(noYearCount ? [NO_YEAR] : []),
+      ]
     : [];
+  const yearLabel = (y: string) => (y === NO_YEAR ? "Đề luyện" : y);
   const shownLessons = lessons
     .map((lesson, idx) => ({ lesson, idx }))
     .filter(({ lesson }) => {
-      if (yearFilter && lessonYear(lesson.title) !== yearFilter) return false;
+      if (yearFilter && lessonYear(lesson.title) !== (yearFilter === NO_YEAR ? "" : yearFilter)) return false;
       if (!queryWords.length) return true;
       const t = normVi(`${lesson.title} ${lesson.description || ""}`);
       return queryWords.every((w) => t.includes(w));
@@ -751,7 +759,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
                       : "bg-white border-slate-200 text-slate-300 cursor-not-allowed"
                 }`}
               >
-                {y || "Tất cả"}
+                {y ? yearLabel(y) : "Tất cả"}
                 <span className={`ml-1 text-xs ${active ? "text-emerald-100" : "text-slate-400"}`}>{n}</span>
               </button>
             );
@@ -779,7 +787,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
 
       {lessons.length > 0 && shownLessons.length === 0 ? (
         <div className="text-center py-8 text-sm text-slate-500">
-          Không có bài nào khớp{lessonQuery.trim() ? ` "${lessonQuery}"` : ""}{yearFilter ? ` trong năm ${yearFilter}` : ""}.
+          Không có bài nào khớp{lessonQuery.trim() ? ` "${lessonQuery}"` : ""}{yearFilter ? (yearFilter === NO_YEAR ? " trong nhóm đề luyện" : ` trong năm ${yearFilter}`) : ""}.
         </div>
       ) : lessons.length === 0 ? (
         <div className="text-center py-12 bg-white rounded-2xl border border-dashed border-slate-300">

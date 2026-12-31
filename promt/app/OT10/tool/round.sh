@@ -24,7 +24,7 @@ EX=$(echo "$NEW" | tr ',' '\n' | grep -v '^CD' | grep -v '^HD' | paste -sd, || t
 CD=$(echo "$NEW" | tr ',' '\n' | grep '^CD' | paste -sd, || true)
 rm -f _gem/pk_round_*.json _gem/pkcd_round_*.json
 for d in ${NEW//,/ }; do [[ $d == HD* ]] && continue; python -X utf8 ../OT10/tool/build.py $d >/dev/null 2>&1 || echo "BUILDFAIL $d"; done
-[ -n "$EX" ] && python -X utf8 ../OT10/tool/pack.py . KH261231133000 "$T" "$D" _gem/pk_round 8 "$EX"
+[ -n "$EX" ] && python -X utf8 ../OT10/tool/pack.py . KH261231133000 "$T" "$D" _gem/pk_round 0.6 "$EX"
 [ -n "$CD" ] && python -X utf8 ../OT10/tool/pack.py . X X X _gem/pkcd_round 8 "$CD" && python -X utf8 ../OT10/tool/retarget.py _gem/pkcd_round_1.json _gem/pkcd_round_ot10.json KH261229191515 38 "HN - "
 echo "NEW_EXAM=$EX"
 echo "NEW_CD=$CD"
