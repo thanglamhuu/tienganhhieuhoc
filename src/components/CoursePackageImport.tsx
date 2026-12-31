@@ -19,9 +19,9 @@ export async function importCoursePackage(pkg: any, uid: string, onProgress: (ms
   const { id: _courseId, ...course } = pkg.course;
   const courseRef = doc(db, "courses", courseId);
   const exists = (await getDoc(courseRef)).exists();
-  // Khóa đã có thì giữ người tạo, danh sách thành viên và trạng thái ẩn/hiện hiện tại.
-  if (exists) delete course.isHidden;
-  await setDoc(courseRef, exists ? course : { inboxMembers: [], ...course, createdAt: now, createdBy: uid }, { merge: true });
+  // Khóa đã có thì giữ người tạo, danh sách thành viên và chế độ hiển thị, thứ tự hiện tại.
+  if (exists) for (const k of ["isHidden", "isPrivate", "inboxMembers", "viewerEmails", "order"]) delete course[k];
+  await setDoc(courseRef, exists ? course : { inboxMembers: [], viewerEmails: [], isPrivate: false, ...course, createdAt: now, createdBy: uid }, { merge: true });
 
   for (let i = 0; i < pkg.lessons.length; i++) {
     const { words, vocabSections, quizSections, ...lesson } = pkg.lessons[i];

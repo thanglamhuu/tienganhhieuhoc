@@ -38,6 +38,17 @@ service cloud.firestore {
       return isAdminEmail();
     }
 
+    // Khóa riêng tư: chỉ giáo viên và email trong viewerEmails đọc được.
+    function canReadCourse(course) {
+      return course.get('isPrivate', false) == false
+        || (isAuthenticated() && request.auth.token.get('email', '').lower() in course.get('viewerEmails', []))
+        || isTeacher();
+    }
+
+    function canReadCourseId(courseId) {
+      return canReadCourse(get(/databases/$(database)/documents/courses/$(courseId)).data);
+    }
+
     // Rules
     match /users/{userId} {
       allow read: if isOwner(userId) || isTeacher();
@@ -90,25 +101,29 @@ service cloud.firestore {
     }
 
     match /courses/{courseId} {
-      allow read: if true;
+      allow get: if resource == null || canReadCourse(resource.data);
+      // Học viên phải lọc theo isPrivate == false hoặc viewerEmails (xem src/utils/courses.ts).
+      allow list: if resource.data.isPrivate == false
+        || (isAuthenticated() && request.auth.token.email.lower() in resource.data.viewerEmails)
+        || isTeacher();
       allow write: if isTeacher();
 
       match /lessons/{lessonId} {
-        allow read: if true;
+        allow read: if canReadCourseId(courseId);
         allow write: if isTeacher();
 
         match /words/{wordId} {
-          allow read: if true;
+          allow read: if canReadCourseId(courseId);
           allow write: if isTeacher();
         }
 
         match /vocabSections/{vocabSectionId} {
-          allow read: if true;
+          allow read: if canReadCourseId(courseId);
           allow write: if isTeacher();
         }
 
         match /quizSections/{quizId} {
-          allow read: if true;
+          allow read: if canReadCourseId(courseId);
           allow write: if isTeacher();
         }
       }

@@ -166,7 +166,10 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
       const trimmedNewCourseId = editCourseId.trim();
       if (trimmedNewCourseId !== courseId) {
         // 1. Write course details to new Course ID
+        // Giữ nguyên thứ tự, chế độ riêng tư và danh sách email của khóa cũ.
+        const { id: _oldId, ...courseData } = course;
         await setDoc(doc(db, "courses", trimmedNewCourseId), {
+          ...courseData,
           title: editCourseTitle.trim(),
           description: editCourseDesc.trim(),
           thumbnail: formatThumbnailUrl(editCourseThumb.trim()),

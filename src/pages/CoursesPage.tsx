@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Book, Plus, Loader2, MoreVertical, EyeOff, Lock } from 'lucide-react';
-import { collection, query, orderBy, getDocs, doc, setDoc } from 'firebase/firestore';
+import { Book, Plus, Loader2, MoreVertical, EyeOff, Lock, KeyRound, Settings } from 'lucide-react';
+import { doc, setDoc } from 'firebase/firestore';
 import { db } from '../firebase';
 import { UserProfile, Course } from '../types';
 import CoursePackageImport from '../components/CoursePackageImport';
 import CourseConfigModal from '../components/CourseConfigModal';
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
+import { fetchVisibleCourses } from "../utils/courses";
 
 export default function CoursesPage({ user }: { user: UserProfile | null }) {
   const [courses, setCourses] = useState<Course[]>([]);
@@ -20,10 +21,7 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
 
   const fetchCourses = async () => {
     try {
-      const q = query(collection(db, 'courses'), orderBy('createdAt', 'desc'));
-      const snapshot = await getDocs(q);
-      const data = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course));
-      setCourses(data);
+      setCourses(await fetchVisibleCourses(user));
     } catch (e) {
       console.error(e);
     } finally {
@@ -33,7 +31,7 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
 
   useEffect(() => {
     fetchCourses();
-  }, []);
+  }, [user?.email, user?.role]);
 
   const handleAddCourse = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -52,6 +50,8 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
         title: newTitle.trim(),
         description: newDesc.trim(),
         isHidden: false,
+        isPrivate: false,
+        viewerEmails: [],
         accessMode: 'free',
         inboxMembers: [],
         createdAt: new Date().toISOString(),
@@ -66,8 +66,6 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
     }
   };
 
-  const displayedCourses = isTeacher ? courses : courses.filter(c => !c.isHidden);
-
   if (loading) return <div className="flex justify-center p-12"><Loader2 className="animate-spin text-emerald-600" size={32} /></div>;
 
   return (
@@ -78,6 +76,12 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
         </h1>
         {isTeacher && (
           <div className="flex flex-wrap items-center justify-end gap-2">
+          <Link
+            to="/admin/courses"
+            className="flex items-center gap-1 border border-slate-600 text-slate-300 px-4 py-2 rounded-lg hover:bg-slate-800 transition font-medium text-sm"
+          >
+            <Settings size={18} /> Cài đặt khoá học
+          </Link>
           <CoursePackageImport user={user} onDone={fetchCourses} />
           <button 
             onClick={() => setIsAdding(!isAdding)}
@@ -107,14 +111,14 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
         </form>
       )}
 
-      {displayedCourses.length === 0 ? (
+      {courses.length === 0 ? (
         <div className="text-center py-12 bg-white rounded-2xl border border-slate-200">
           <Book className="mx-auto h-12 w-12 text-slate-300" />
           <h3 className="mt-2 text-sm font-medium text-slate-900">Chưa có khoá học nào</h3>
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {displayedCourses.map(course => (
+          {courses.map(course => (
             <div key={course.id} className="relative group/card h-full">
               <Link to={`/courses/${course.id}`} className="block h-full">
                 <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition h-full flex flex-col relative overflow-hidden">
@@ -123,6 +127,11 @@ export default function CoursesPage({ user }: { user: UserProfile | null }) {
                     {course.isHidden && (
                       <span className="inline-flex items-center gap-1 bg-amber-500/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm backdrop-blur-xs">
                         <EyeOff size={11} /> Ẩn
+                      </span>
+                    )}
+                    {!course.isHidden && course.isPrivate && (
+                      <span className="inline-flex items-center gap-1 bg-blue-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">
+                        <KeyRound size={11} /> Riêng tư
                       </span>
                     )}
                     {course.accessMode === 'inbox' && (

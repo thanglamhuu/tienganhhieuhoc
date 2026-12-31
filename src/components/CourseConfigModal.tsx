@@ -4,6 +4,7 @@ import {
   Settings,
   Eye,
   EyeOff,
+  KeyRound,
   Unlock,
   Lock,
   Plus,
@@ -17,6 +18,14 @@ import {
 import { doc, updateDoc, collection, getDocs, writeBatch } from "firebase/firestore";
 import { db } from "../firebase";
 import { Course, InboxMember } from "../types";
+import VisibilityPicker from "./VisibilityPicker";
+import {
+  CourseVisibility,
+  getVisibility,
+  isMemberExpired,
+  toViewerEmails,
+  visibilityFields,
+} from "../utils/courses";
 
 interface CourseConfigModalProps {
   course: Course;
@@ -31,9 +40,9 @@ export default function CourseConfigModal({
   onClose,
   onUpdated,
 }: CourseConfigModalProps) {
-  const [isHidden, setIsHidden] = useState<boolean>(course.isHidden ?? false);
+  const [visibility, setVisibility] = useState<CourseVisibility>(getVisibility(course));
   const [accessMode, setAccessMode] = useState<"free" | "inbox">(course.accessMode ?? "free");
-  const [applyToAllLessons, setApplyToAllLessons] = useState<boolean>(true);
+  const [applyToAllLessons, setApplyToAllLessons] = useState<boolean>(false);
   const [inboxMembers, setInboxMembers] = useState<InboxMember[]>(course.inboxMembers ?? []);
 
   // New member form states
@@ -48,13 +57,11 @@ export default function CourseConfigModal({
   const [message, setMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
   useEffect(() => {
-    setIsHidden(course.isHidden ?? false);
+    setVisibility(getVisibility(course));
     setAccessMode(course.accessMode ?? "free");
     setInboxMembers(course.inboxMembers ?? []);
     setMessage(null);
   }, [course]);
-
-  if (!isOpen) return null;
 
   const calculateExpiresAt = (duration: "1_year" | "5_years" | "lifetime"): string | null => {
     if (duration === "lifetime") return null;
@@ -101,11 +108,6 @@ export default function CourseConfigModal({
     setInboxMembers((prev) => prev.filter((m) => m.email !== emailToRemove));
   };
 
-  const isMemberExpired = (member: InboxMember) => {
-    if (!member.expiresAt) return false;
-    return new Date(member.expiresAt).getTime() < Date.now();
-  };
-
   const filteredMembers = useMemo(() => {
     return inboxMembers.filter((m) => {
       const matchSearch = m.email.toLowerCase().includes(searchTerm.trim().toLowerCase());
@@ -124,9 +126,10 @@ export default function CourseConfigModal({
     try {
       // 1. Update course doc
       await updateDoc(doc(db, "courses", course.id), {
-        isHidden,
+        ...visibilityFields(visibility),
         accessMode,
         inboxMembers,
+        viewerEmails: toViewerEmails(inboxMembers),
       });
 
       // 2. If applyToAllLessons is checked, update all lessons in this course
@@ -152,6 +155,12 @@ export default function CourseConfigModal({
     }
   };
 
+  // Chỉ đồng bộ xuống bài học khi thật sự đổi chế độ, để không ghi đè bài mở miễn phí riêng lẻ.
+  const changeAccessMode = (mode: "free" | "inbox") => {
+    setAccessMode(mode);
+    setApplyToAllLessons(mode !== (course.accessMode ?? "free"));
+  };
+
   const formatDate = (dateStr?: string | null) => {
     if (!dateStr) return "Vĩnh viễn";
     try {
@@ -165,6 +174,8 @@ export default function CourseConfigModal({
       return dateStr;
     }
   };
+
+  if (!isOpen) return null;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/80 backdrop-blur-sm animate-fadeIn">
@@ -209,45 +220,22 @@ export default function CourseConfigModal({
 
           {/* 1. Trạng thái Ẩn / Hiện */}
           <div className="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-4 sm:p-5 space-y-3">
-            <div className="flex items-center justify-between">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                  {isHidden ? <EyeOff size={16} className="text-amber-400" /> : <Eye size={16} className="text-emerald-400" />}
+                  {visibility === "hidden" ? <EyeOff size={16} className="text-amber-400" /> : visibility === "private" ? <KeyRound size={16} className="text-blue-400" /> : <Eye size={16} className="text-emerald-400" />}
                   <span>Chế độ hiển thị khoá học</span>
                 </h3>
                 <p className="text-xs text-slate-400 mt-0.5">
-                  {isHidden
+                  {visibility === "hidden"
                     ? "Đang ẨN: Chỉ Admin và Giáo viên mới thấy khoá học này trên danh sách."
-                    : "Đang HIỆN: Tất cả học viên đều nhìn thấy khoá học này."}
+                    : visibility === "private"
+                    ? "RIÊNG TƯ: Chỉ các email còn hạn trong danh sách bên dưới mới thấy và mở được khoá học."
+                    : "CÔNG KHAI: Tất cả học viên đều nhìn thấy khoá học này."}
                 </p>
               </div>
 
-              <div className="flex items-center bg-slate-900 border border-slate-800 rounded-xl p-1 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => setIsHidden(false)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1.5 ${
-                    !isHidden
-                      ? "bg-emerald-600 text-white shadow"
-                      : "text-slate-400 hover:text-slate-200"
-                  }`}
-                >
-                  <Eye size={14} />
-                  <span>Hiện</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setIsHidden(true)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1.5 ${
-                    isHidden
-                      ? "bg-amber-600 text-white shadow"
-                      : "text-slate-400 hover:text-slate-200"
-                  }`}
-                >
-                  <EyeOff size={14} />
-                  <span>Ẩn</span>
-                </button>
-              </div>
+              <VisibilityPicker value={visibility} onChange={setVisibility} />
             </div>
           </div>
 
@@ -271,7 +259,7 @@ export default function CourseConfigModal({
               <div className="flex items-center bg-slate-900 border border-slate-800 rounded-xl p-1 shrink-0 self-start sm:self-auto">
                 <button
                   type="button"
-                  onClick={() => setAccessMode("free")}
+                  onClick={() => changeAccessMode("free")}
                   className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1.5 ${
                     accessMode === "free"
                       ? "bg-emerald-600 text-white shadow"
@@ -283,7 +271,7 @@ export default function CourseConfigModal({
                 </button>
                 <button
                   type="button"
-                  onClick={() => setAccessMode("inbox")}
+                  onClick={() => changeAccessMode("inbox")}
                   className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center gap-1.5 ${
                     accessMode === "inbox"
                       ? "bg-amber-600 text-white shadow"
@@ -319,10 +307,10 @@ export default function CourseConfigModal({
               <div>
                 <h3 className="text-sm font-bold text-white flex items-center gap-2">
                   <ShieldCheck size={16} className="text-blue-400" />
-                  <span>Danh sách email được xem bài Inbox ({inboxMembers.length})</span>
+                  <span>Danh sách email được xem ({inboxMembers.length})</span>
                 </h3>
                 <p className="text-xs text-slate-400 mt-0.5">
-                  Các email trong danh sách này sẽ mở khoá được các bài học ở chế độ Inbox khi còn hạn.
+                  Khi còn hạn, các email này thấy được khoá học Riêng tư và mở được bài học Inbox.
                 </p>
               </div>
             </div>

@@ -67,6 +67,12 @@ export interface Course {
   description?: string;
   thumbnail?: string;
   isHidden?: boolean;
+  /** Riêng tư: chỉ email trong inboxMembers còn hạn mới thấy và mở được. */
+  isPrivate?: boolean;
+  /** Email của inboxMembers dạng phẳng, dùng cho firestore.rules. */
+  viewerEmails?: string[];
+  /** Vị trí trong danh sách khóa học. */
+  order?: number;
   accessMode?: "free" | "inbox";
   inboxMembers?: InboxMember[];
   createdAt: string;

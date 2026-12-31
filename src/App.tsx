@@ -29,6 +29,7 @@ import {
   ShieldAlert,
   User,
   MessageSquare,
+  Settings,
 } from "lucide-react";
 import AuthModal from "./components/AuthModal";
 import { downloadBackup, restoreFirestore } from "./utils/backupRestore";
@@ -36,6 +37,8 @@ import { ZALO_GROUP_URL } from "./utils/settings";
 
 import DashboardPage from "./pages/DashboardPage";
 import CoursesPage from "./pages/CoursesPage";
+import CourseSettingsPage from "./pages/CourseSettingsPage";
+import CourseGate from "./components/CourseGate";
 import CourseDetailsPage from "./pages/CourseDetailsPage";
 import LessonPage from "./pages/LessonPage";
 import FlashcardPage from "./pages/FlashcardPage";
@@ -311,6 +314,14 @@ function AppContent() {
                       {isTeacherRole(user.role) && (
                         <>
                           <Link
+                            to="/admin/courses"
+                            onClick={() => setIsUserMenuOpen(false)}
+                            className="w-full text-left block px-4 py-2 text-sm text-blue-300 hover:bg-slate-800/60 flex items-center gap-2 transition"
+                          >
+                            <Settings size={16} className="text-blue-300" /> Cài đặt khoá học
+                          </Link>
+
+                          <Link
                             to="/admin/feedbacks"
                             onClick={() => setIsUserMenuOpen(false)}
                             className="w-full text-left block px-4 py-2 text-sm text-emerald-400 hover:bg-slate-800/60 flex items-center gap-2 transition"
@@ -421,6 +432,13 @@ function AppContent() {
                   {isTeacherRole(user.role) && (
                     <>
                       <Link
+                        to="/admin/courses"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="block px-3 py-2 rounded-md text-base font-medium text-blue-300 hover:text-blue-200 hover:bg-slate-800/50 flex items-center gap-2"
+                      >
+                        <Settings size={18} /> Cài đặt khoá học
+                      </Link>
+                      <Link
                         to="/admin/feedbacks"
                         onClick={() => setIsMobileMenuOpen(false)}
                         className="block px-3 py-2 rounded-md text-base font-medium text-emerald-400 hover:text-emerald-300 hover:bg-slate-800/50 flex items-center gap-2"
@@ -492,27 +510,27 @@ function AppContent() {
           <Route path="/courses" element={<CoursesPage user={user} />} />
           <Route
             path="/courses/:courseId"
-            element={<CourseDetailsPage user={user} />}
+            element={<CourseGate user={user}><CourseDetailsPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/spelling"
-            element={<SpellingTestPage user={user} mode="course" />}
+            element={<CourseGate user={user}><SpellingTestPage user={user} mode="course" /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId"
-            element={<LessonPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} />}
+            element={<CourseGate user={user}><LessonPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/import"
-            element={<ImportWordsPage user={user} />}
+            element={<CourseGate user={user}><ImportWordsPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/flashcards"
-            element={<FlashcardPage user={user} />}
+            element={<CourseGate user={user}><FlashcardPage user={user} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/lessons/:lessonId/spelling"
-            element={<SpellingTestPage user={user} />}
+            element={<CourseGate user={user}><SpellingTestPage user={user} /></CourseGate>}
           />
           <Route path="/practice" element={<PracticePage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} />} />
           <Route
@@ -539,6 +557,10 @@ function AppContent() {
           <Route
             path="/leaderboard"
             element={<LeaderboardPage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} />}
+          />
+          <Route
+            path="/admin/courses"
+            element={isTeacherRole(user?.role) ? <CourseSettingsPage user={user} /> : <Navigate to="/" />}
           />
           <Route
             path="/admin/feedbacks"
