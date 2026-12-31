@@ -2,15 +2,26 @@ import React, { useState } from "react";
 import { Lightbulb, Languages } from "lucide-react";
 
 /** Bỏ thẻ <u>…</u> khỏi chuỗi (dùng cho đọc to, so sánh). */
-export const stripInlineTags = (text: string) => (text || "").replace(/<\/?u>/gi, "");
+export const stripInlineTags = (text: string) => (text || "").replace(/<\/?u>/gi, "").replace(/\[img:[^\]]+\]/gi, "");
 
 /** Hiện chuỗi văn bản, phần nằm trong <u>…</u> được gạch chân (dùng cho bài ngữ âm). */
 export default function RichInline({ text }: { text: string }) {
-  if (!text || !/<u>/i.test(text)) return <>{text}</>;
-  const parts = text.split(/(<u>[\s\S]*?<\/u>)/gi);
+  if (!text || !/<u>|\[img:/i.test(text)) return <>{text}</>;
+  const parts = text.split(/(<u>[\s\S]*?<\/u>|\[img:[^\]]+\])/gi);
   return (
     <>
       {parts.map((part, i) => {
+        const im = part.match(/^\[img:([^\]]+)\]$/i);
+        if (im)
+          return (
+            <img
+              key={i}
+              src={im[1].trim()}
+              alt=""
+              loading="lazy"
+              className="block my-2 max-h-64 max-w-full rounded-lg border border-slate-200 bg-white"
+            />
+          );
         const m = part.match(/^<u>([\s\S]*?)<\/u>$/i);
         return m ? (
           <u key={i} className="decoration-2 underline-offset-4 decoration-purple-600">
