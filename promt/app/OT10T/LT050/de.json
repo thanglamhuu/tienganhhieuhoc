@@ -27,7 +27,9 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 050"
   },
   "E8": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 050"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 050",
+   "2": "⚠️ Đề gốc có phương án B “because teenagers don’t want to talk to their parents.” cũng khớp ý bài (“dislike being questioned… unwilling to talk”); đã sửa B thành “…are too busy with their school work.” để chỉ còn đáp án C.",
+   "5": "⚠️ Đề gốc có phương án C “activities” cũng hợp ngữ cảnh (hành vi bất thường liên quan đến ma túy, rượu…); đã sửa thành “appearance” để chỉ còn đáp án B."
   },
   "E9": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 050"
@@ -36,7 +38,12 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 050"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E8": {
+   "2": "B: because teenagers don't want to talk to their parents. → because teenagers are too busy with their school work. (tránh hai đáp án cùng đúng)",
+   "5": "C: activities → appearance (tránh hai đáp án cùng đúng)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -366,7 +373,7 @@
      "Câu 27. Why do adults sometimes find teenagers difficult to talk to?",
      [
       "because most teenagers are quiet.",
-      "because teenagers don't want to talk to their parents.",
+      "because teenagers are too busy with their school work.",
       "because teenagers think adults are not honest.",
       "because most teenagers hate adults."
      ],
@@ -397,7 +404,7 @@
      [
       "feeling",
       "manners",
-      "activities",
+      "appearance",
       "reaction"
      ],
      "B"
@@ -520,5 +527,19 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "2": {
+    "answer": "C",
+    "hint": "Đọc câu cuối đoạn 1: thanh thiếu niên sẵn lòng nói chuyện hơn khi họ tin điều gì về những câu hỏi của người lớn?",
+    "explain": "Đoạn 1: *Young people are usually more willing to talk if they believe that questions are asked out of real interest and not because people are trying to check up on them* → các em khó nói chuyện vì nghĩ người lớn hỏi **không thật lòng** (chỉ để kiểm tra) – phương án C. A, D không được nhắc tới; B (bận việc học) không có trong bài."
+   },
+   "5": {
+    "answer": "B",
+    "hint": "“behavior” là cách một người cư xử, hành xử. Tìm từ cũng chỉ cách cư xử của con người.",
+    "explain": "**behavior** = cách cư xử, hành vi → gần nghĩa nhất là **manners** (cách cư xử, thái độ). *feeling* (cảm xúc), *appearance* (vẻ bề ngoài), *reaction* (phản ứng với một tác động) không đồng nghĩa."
+   }
+  }
+ }
 }

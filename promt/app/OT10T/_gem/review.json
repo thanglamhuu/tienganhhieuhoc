@@ -1,1 +1,283 @@
-{}
+{
+ "LT014": {
+  "leak": [
+   "014\\E9_trac_nghiem.csv 4 LEAK communities | Đọc câu chứa từ gạch chân và câu ngay sau đó ('As these communities proliferated...')."
+  ]
+ },
+ "LT026": {
+  "leak": [
+   "026\\E9_trac_nghiem.csv 1 LEAK since | Phân biệt since và for với thì hiện tại hoàn thành: từ nào đi với mốc thời gian, từ nào đi với khoảng thời gian?",
+   "026\\E9_trac_nghiem.csv 3 LEAK such | Nhìn cụm **many students** đứng sau từ cần sửa để phân biệt **such** và **so**."
+  ]
+ },
+ "LT042": {
+  "leak": [
+   "042\\E3_trac_nghiem.csv 8 LEAK effective | Xác định từ loại cần điền trước danh từ *way* và phân biệt nghĩa của *effective* với *affective*."
+  ]
+ },
+ "LT056": {
+  "mismatch": {
+   "E2.2": {
+    "key": "C",
+    "gemini": "A",
+    "check": "",
+    "q": "Câu 4. ",
+    "opts": [
+     "cooperative",
+     "administrative",
+     "insignificant",
+     "alternatively"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT057": {
+  "leak": [
+   "057\\E8_trac_nghiem.csv 2 LEAK career | Đọc câu chứa từ 'it' ở đoạn 2: 'They tell you how to choose a career and how to succeed in it.'"
+  ]
+ },
+ "LT058": {
+  "mismatch": {
+   "E1.2": {
+    "key": "A",
+    "gemini": "D",
+    "check": "",
+    "q": "Câu 2. ",
+    "opts": [
+     "v<u>o</u>lcano",
+     "l<u>o</u>cate",
+     "comp<u>o</u>se",
+     "enr<u>o</u>ll"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT059": {
+  "mismatch": {
+   "E3.2": {
+    "key": "A",
+    "gemini": "D",
+    "check": "",
+    "q": "Câu 6. The twins look so ___ their father.",
+    "opts": [
+     "like",
+     "likely",
+     "likeable",
+     "alike"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT061": {
+  "mismatch": {
+   "E3.5": {
+    "key": "D",
+    "gemini": "C",
+    "check": "",
+    "q": "Câu 9. He doesn’t drive so ___ his father does.",
+    "opts": [
+     "carefully than",
+     "the most carefully",
+     "as carefully as",
+     "carefully as"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT063": {
+  "mismatch": {
+   "E9.4": {
+    "key": "B",
+    "gemini": "C",
+    "check": "",
+    "q": "Câu 34. The teacher <u>is telling</u> the pupils <u>what</u> <u>to use</u> the new <u>equipment.</u>",
+    "opts": [
+     "is telling",
+     "what",
+     "to use",
+     "equipment."
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT065": {
+  "mismatch": {
+   "E9.4": {
+    "key": "B",
+    "gemini": "A",
+    "check": "",
+    "q": "Câu 34. I wish that I <u>hadn’t</u> made <u>too</u> <u>many</u> mistakes in my <u>essay</u>.",
+    "opts": [
+     "hadn’t",
+     "too",
+     "many",
+     "essay"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT066": {
+  "mismatch": {
+   "E2.2": {
+    "key": "A",
+    "gemini": "C",
+    "check": "",
+    "q": "Câu 4. ",
+    "opts": [
+     "effective",
+     "beautiful",
+     "interesting",
+     "dangerous"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT067": {
+  "mismatch": {
+   "E7.5": {
+    "key": "D",
+    "gemini": "C",
+    "check": "",
+    "q": "Câu 25. Chỗ trống (25)",
+    "opts": [
+     "caused",
+     "added",
+     "provided",
+     "influenced"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT069": {
+  "mismatch": {
+   "E9.3": {
+    "key": "D",
+    "gemini": "A",
+    "check": "",
+    "q": "Câu 33. <u>On</u> winter day, we <u>all</u> used to sit <u>around</u> the fire and <u>told</u> stories.",
+    "opts": [
+     "On",
+     "all",
+     "around",
+     "told"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT070": {
+  "mismatch": {
+   "E8.5": {
+    "key": "A",
+    "gemini": "B",
+    "check": "",
+    "q": "Câu 30. Which of the following is NOT TRUE according to the passage?",
+    "opts": [
+     "You shouldn’t bring someone who hasn’t been invited along with you to a party.",
+     "You should help your host with the wash-up or clean-up.",
+     "You shouldn’t be very clearly different from everyone at the party.",
+     "You shouldn’t leave without showing your gratitude to your host."
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT071": {
+  "mismatch": {
+   "E5.2": {
+    "key": "D",
+    "gemini": "C",
+    "check": "Lỗi đề mục đồng nghĩa: không có phương án nào đồng nghĩa với majority; C (minority) là từ trái nghĩa.",
+    "q": "Câu 18. Young women are in the <u>majority</u> in the fashion industry.",
+    "opts": [
+     "opposition",
+     "support",
+     "minority",
+     "superiority"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT073": {
+  "leak": [
+   "073\\E8_trac_nghiem.csv 3 LEAK a language | Đọc trọn câu ở đoạn 3: 'it takes years to learn a language so that you can use it fluently and confidently.'"
+  ]
+ },
+ "LT074": {
+  "mismatch": {
+   "E8.5": {
+    "key": "A",
+    "gemini": "D",
+    "check": "Đoạn văn không nêu rõ động cơ của Timmy, chỉ có câu 'Let's follow him!'; đáp án D là suy đoán hợp lý nhất trong bối cảnh truyện.",
+    "q": "Câu 30. Timmy followed Fido because he wanted to ___.",
+    "opts": [
+     "look for more tea leaves",
+     "be ahead of Mr Allan",
+     "run so that he could keep fit",
+     "play with him"
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT077": {
+  "mismatch": {
+   "E10.5": {
+    "key": "C",
+    "gemini": "D",
+    "check": "",
+    "q": "Câu 39. We do all of our homework. We can’t play.",
+    "opts": [
+     "Unless we do all of our homework, we can play.",
+     "If we do all of our homework, we can play.",
+     "Because we do all of our homework, we can’t play.",
+     "We can’t play, yet we do all of our homework."
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "LT080": {
+  "mismatch": {
+   "E8.2": {
+    "key": "A",
+    "gemini": "C",
+    "check": "",
+    "q": "Câu 27. It can be known that Francis Bacon was famous for ___.",
+    "opts": [
+     "inventing the scientific method",
+     "his books",
+     "his essays",
+     "being a member of parliament."
+    ]
+   }
+  },
+  "doubt": []
+ },
+ "TT29": {
+  "mismatch": {
+   "E6.3": {
+    "key": "C",
+    "gemini": "A",
+    "check": "",
+    "q": "Câu 17. a. Let’s remember to ask about discounts and warranties before purchasing.\nb. Yes! I think I'll go with a new laptop for both work and travel.\nc. Great ",
+    "opts": [
+     "d-b-c-e-a",
+     "c-d-e-a-b",
+     "d-b-c-a-e",
+     "c-a-d-e-b"
+    ]
+   }
+  },
+  "doubt": []
+ }
+}

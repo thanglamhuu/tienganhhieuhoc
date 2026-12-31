@@ -12,8 +12,8 @@
   const q = sel => document.querySelector(sel);
   const ensureTemp = async () => {
     for (let k = 0; k < 20; k++) {
-      if (q('[aria-label="Turn off temporary chat"]')) return true;
-      const b = q('[aria-label="Turn on temporary chat"]'); if (b) { b.click(); await S(1500); continue; }
+      if (q('[aria-label="Turn off temporary chat"],[aria-label="Tắt cuộc trò chuyện tạm thời"]')) return true;
+      const b = q('[aria-label="Turn on temporary chat"],[aria-label="Bật cuộc trò chuyện tạm thời"]'); if (b) { b.click(); await S(1500); continue; }
       await S(500);
     }
     throw 'temp chat not on';
@@ -21,15 +21,15 @@
   const ensureMode = async () => {
     const m = window.__grMode || 'Neon';
     for (let k = 0; k < 6; k++) {
-      const p = q('[aria-label^="Open mode picker"]');
+      const p = q('[aria-label^="Open mode picker"],[aria-label^="Mở công cụ chọn chế độ"]');
       if (p && p.getAttribute('aria-label').includes(m)) return true;
-      if (p) { p.click(); await S(1000); const it = [...document.querySelectorAll('button,[role=menuitem],[role=menuitemradio]')].find(e => e.offsetParent && e.innerText.includes(m) && !/mode picker/.test(e.getAttribute('aria-label') || '')); if (it) it.click(); }
+      if (p) { p.click(); await S(1000); const it = [...document.querySelectorAll('button,[role=menuitem],[role=menuitemradio]')].find(e => e.offsetParent && e.innerText.includes(m) && !/mode picker|chọn chế độ/.test(e.getAttribute('aria-label') || '')); if (it) it.click(); }
       await S(1000);
     }
     throw 'mode not set';
   };
-  const newChat = async () => { const b = [...document.querySelectorAll('a,button')].find(e => (e.getAttribute('aria-label') || '') === 'New chat'); if (b) b.click(); await S(2500); await ensureTemp(); await ensureMode(); };
-  const busy = () => !!q('[aria-label="Stop response"]') || [...document.querySelectorAll('button')].some(b => /^Stop/i.test(b.getAttribute('aria-label') || ''));
+  const newChat = async () => { const b = [...document.querySelectorAll('a,button')].find(e => (e.getAttribute('aria-label') || '') === 'New chat' || (e.getAttribute('aria-label') || '') === 'Cuộc trò chuyện mới'); if (b) b.click(); await S(2500); await ensureTemp(); await ensureMode(); };
+  const busy = () => !!q('[aria-label="Stop response"],[aria-label="Dừng phản hồi"]') || [...document.querySelectorAll('button')].some(b => /^(Stop|Dừng)/i.test(b.getAttribute('aria-label') || ''));
   const lastResp = () => { const r = [...document.querySelectorAll('model-response')].pop(); return r ? r : null; };
   const extract = r => { if (!r) return ''; const codes = [...r.querySelectorAll('pre code, code-block code')]; let t = codes.map(c => c.innerText).sort((a, b) => b.length - a.length)[0] || ''; if (!t) { const m = r.innerText.match(/\[[\s\S]*\]/); t = m ? m[0] : ''; } return t.trim(); };
   const okJson = t => { try { const v = JSON.parse(t); return Array.isArray(v) && v.length > 0; } catch (e) { return false; } };
@@ -38,10 +38,10 @@
     const ed = q('.ql-editor'); if (!ed) throw 'no editor';
     ed.focus(); document.execCommand('selectAll'); document.execCommand('insertText', false, prompt); await S(1200);
     if (ed.innerText.length < prompt.length * 0.9) throw 'paste short ' + ed.innerText.length + '/' + prompt.length;
-    if (!q('[aria-label="Turn off temporary chat"]')) throw 'temp off before send';
-    if (!(q('[aria-label^="Open mode picker"]')?.getAttribute('aria-label') || '').includes(window.__grMode || 'Neon')) throw 'mode wrong before send';
+    if (!q('[aria-label="Turn off temporary chat"],[aria-label="Tắt cuộc trò chuyện tạm thời"]')) throw 'temp off before send';
+    if (!(q('[aria-label^="Open mode picker"],[aria-label^="Mở công cụ chọn chế độ"]')?.getAttribute('aria-label') || '').includes(window.__grMode || 'Neon')) throw 'mode wrong before send';
     const prev = lastResp();
-    const send = q('[aria-label="Send message"]'); if (!send) throw 'no send'; send.click();
+    const send = q('[aria-label="Send message"],[aria-label="Gửi tin nhắn"]'); if (!send) throw 'no send'; send.click();
     const t0 = Date.now(); let last = '', stable = 0;
     while (Date.now() - t0 < 600000) {
       await S(2000);

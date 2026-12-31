@@ -20,7 +20,8 @@
    "8": "📌 Practice Test 005 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E5": {
-   "19": "📌 Practice Test 005 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
+   "19": "📌 Practice Test 005 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
+   "20": "⚠️ Phương án A gốc “Yes, give me some” thiếu lịch sự và D “No, please” cũng là cách đáp không chuẩn, nên hai phương án đều gây tranh cãi; đã sửa A thành “Yes, please.” (cách nhận lời chuẩn), giữ đáp án A."
   },
   "E6": {
    "21": "📌 Practice Test 005 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -39,7 +40,11 @@
    "33": "📌 Practice Test 005 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E5": {
+   "20": "A: Yes, give me some → Yes, please."
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -272,7 +277,7 @@
     [
      "Câu 20. Peter: “Would you like some more tea?\" ~ John: \" ___\"",
      [
-      "Yes, give me some",
+      "Yes, please.",
       "Yes, you would",
       "No, I won't",
       "No, please"
@@ -523,5 +528,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "A",
+    "hint": "Đáp lời mời đồ ăn, thức uống “Would you like…?”: nhận lời thì nói mẫu câu lịch sự nào, từ chối thì nói mẫu nào?",
+    "explain": "Nhận lời mời lịch sự: **Yes, please.** (từ chối thì nói *No, thanks / No, thank you*, không nói *No, please*). *Yes, you would* và *No, I won't* dùng trợ động từ sai chủ ngữ, sai nghĩa của lời mời."
+   }
+  }
+ }
 }

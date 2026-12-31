@@ -364,7 +364,7 @@
   {
    "id": "E8",
    "kind": "mcq",
-   "title": "Câu 26–30. Đọc hiểu: How-to books",
+   "title": "Câu 26–30. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn câu trả lời đúng cho mỗi câu hỏi.",
    "passage": "Books which give instructions on how to do things are very popular in the United States today. Thousands of these How-to books are useful. In fact, there are about four thousand books with titles that begin with the words “How to”. One book may tell you how to earn more money. Another may tell you how to save or spend it and another may explain how to give your money away.\n\nMany How-to books give advice on careers. They tell you how to choose a career and how to succeed in <u>it</u>. If you fail; however, you can buy the book “How to Turn Failure into Success”. If you would like to become very rich, you can buy the book “How to Make a Millionaire”. If you never make any money at all, you may need a book called “How to Live on Nothing”.\n\nOne of the most popular types of books is one that helps you with personal problems. If you want to have a better love of life, you can read “How to Succeed in Love every Minute of Your Life”. If you are tired of books on happiness, you may prefer books which give <u>step-by-step</u> instructions on how to redecorate or enlarge a house.\n\nWhy have How-to books become so popular? Probably because life has become so complex. Today people have far more free time to use, more choices to make, and more problems to solve. How-to books help people deal with modern life.",
    "items": [
@@ -544,5 +544,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "2": {
+    "answer": "D",
+    "explain": "Đại từ **it** thay thế cho danh từ số ít **career** ngay trước đó trong cùng mệnh đề. **Advice**, **How-to books** và **instruction** không phù hợp về nghĩa hoặc ngữ pháp số ít.",
+    "hint": "Tìm danh từ số ít đứng trước *it* trong cùng câu ở đoạn 2 mà người ta có thể 'thành công trong' nó."
+   }
+  }
+ }
 }

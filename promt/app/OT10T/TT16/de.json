@@ -27,7 +27,8 @@
    "2": "⚠️ Đề gốc có A và D trùng nhau (b-d-c-a); đã đổi D thành \"d-b-a-c\"."
   },
   "E7": {
-   "1": "📌 Practice Test 16 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+   "1": "📌 Practice Test 16 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
+   "2": "⚠️ Đề gốc có phương án A “and” cũng hợp ngữ pháp và nghĩa; đã đổi thành “but” để chỉ còn “or” đúng."
   },
   "E8": {
    "1": "📌 Practice Test 16 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
@@ -48,7 +49,11 @@
    "1": "📌 Practice Test 16 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E7": {
+   "2": "A. and → but (đề gốc “and” cũng hợp nghĩa “French, Spanish and German speakers”; sửa phương án nhiễu để còn một đáp án đúng)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -288,7 +293,7 @@
     [
      "Câu 19. Chỗ trống (19)",
      [
-      "and",
+      "but",
       "or",
       "with",
       "nor"
@@ -557,5 +562,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E7": {
+   "2": {
+    "answer": "B",
+    "hint": "Bảo tàng cần người nói *một trong* các ngôn ngữ được nêu – chọn liên từ dùng để nêu các lựa chọn trong câu khẳng định.",
+    "explain": "*We need French, Spanish **or** German speakers*: chỉ cần nói được một trong các thứ tiếng là đủ, nên dùng **or**. **but** (nhưng) và **with** (cùng với) không nối danh sách; **nor** chỉ dùng trong câu phủ định (*neither … nor*)."
+   }
+  },
+  "E8": {
+   "2": {
+    "answer": "C",
+    "hint": "Sau chỗ trống là cụm danh từ đếm được số ít *important factor*, được nhắc lần đầu; chú ý âm đầu của từ *important*.",
+    "explain": "*International travel and tourism are … **an** important factor in the balance of payments*: danh từ đếm được số ít, nêu lần đầu → mạo từ bất định; *important* bắt đầu bằng nguyên âm /ɪ/ nên dùng **an**, không dùng *a*. **the** dùng cho đối tượng đã xác định; danh từ đếm được số ít không thể để Ø."
+   }
+  }
+ }
 }

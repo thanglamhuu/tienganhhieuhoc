@@ -363,7 +363,7 @@
   {
    "id": "E8",
    "kind": "mcq",
-   "title": "Câu 27–30. Đọc hiểu: Colour me Healthy",
+   "title": "Câu 27–30. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "Different colours can affect us in many different ways; that’s according to Verity Allen. In her new series ‘Colour me Healthy’, Verity looks at the ways that colours can influence how hard we work and the choices we make. They can even change our emotions and even influence how healthy we are.\n\n‘Have you ever noticed how people always use the same colours for the same things?’ says Verity. ‘Our toothpaste is always white or blue or maybe red. It’s never green. Why not? For some reason we think that blue and white is clean, while we think of green products as being a bit disgusting. It’s the same for businesses. We respect a company which writes its name in blue or black, but we don’t respect one that uses pink or orange. People who design new products can use these ideas to influence what we buy.’\n\nDuring this four-part series, Verity studies eight different colours, two colours in each programme. She meets people who work in all aspects of the colour industry, from people who design food packets, to people who name the colours of lipsticks. Some of the people she meets clearly have very little scientific knowledge to support their ideas, such as the American ‘Colour Doctor’ who believes that serious diseases can be cured by the use of coloured lights. However, she also interviews real scientists who are studying the effects of green and red lights on mice, with some surprising results.\n\nOverall, it’s an interesting show, and anyone who watches it will probably find out something new. But because Verity goes out of her way to be polite to everyone she meets on the series, it’s up to the viewers to make their own decisions about how much they should believe.",
    "items": [
@@ -525,5 +525,19 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E9": {
+   "1": {
+    "answer": "C",
+    "hint": "Xét giới từ đứng trước cụm chỉ thời gian: *a long time* là một mốc hay một khoảng thời gian? Với thì hiện tại hoàn thành, mỗi loại đi với giới từ nào?",
+    "explain": "*a long time* là **khoảng thời gian** nên dùng **for**: *I haven't heard from Maria **for** a long time.* → lỗi ở **since**. *haven't heard from* (không nhận được tin của ai) và *a long (time)* đều đúng."
+   },
+   "3": {
+    "answer": "A",
+    "explain": "Trước **many/much/few/little** + danh từ phải dùng **so** (**so many students... that**), không dùng **such**. Các phần **students**, **he**, **their** đều đúng.",
+    "hint": "Xem cấu trúc '… ___ many + danh từ + that …' (quá… đến nỗi): từ đứng trước *many/much* khác với từ đứng trước cụm (tính từ +) danh từ."
+   }
+  }
+ }
 }

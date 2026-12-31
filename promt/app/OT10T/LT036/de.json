@@ -14,7 +14,8 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 036"
   },
   "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 036"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 036",
+   "2": "⚠️ Đáp án ghi nhầm C (bring), đúng là A (to bring): cấu trúc get somebody to do something."
   },
   "E4": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 036 KEY không tô đáp án câu này – đáp án tự giải.",
@@ -121,7 +122,7 @@
       "bring",
       "bringing"
      ],
-     "C"
+     "A"
     ],
     [
      "Câu 7. He spoke in ___that we couldn't hear him.",
@@ -523,5 +524,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "A",
+    "hint": "Cấu trúc nhờ ai làm gì với “get” khác với “have/make”: sau tân ngữ của “get” động từ có dạng nào?",
+    "explain": "Cấu trúc **get somebody to do something** (nhờ/thuyết phục ai làm gì) → *Let’s get her* **to bring** *us some water*. Dạng nguyên mẫu không *to* (*bring*) dùng với *have/make/let somebody do*; *brings* chia thì và *bringing* là V-ing đều sai sau *get her*."
+   }
+  }
+ }
 }

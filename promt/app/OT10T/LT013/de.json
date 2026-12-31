@@ -35,8 +35,9 @@
    "25": "📌 Practice Test 013 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E9": {
-   "29": "📌 Practice Test 013 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
-   "30": "⚠️ Đáp án gốc ghi C, đúng là D: bài nói người dân phải lên thị trấn mua những thứ không có ở cửa hàng làng, nên “People can buy anything from the village shops” là câu sai; C (nhiều người thích sống ở nông thôn) khớp với câu đầu bài."
+   "29": "📌 Practice Test 013 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Phương án B gốc “a tower” (tháp của nhà thờ) cũng nhìn thấy được từ xa nên gây tranh cãi; đã sửa thành “a castle” để chỉ còn đáp án A.",
+   "30": "⚠️ Đáp án gốc ghi C, đúng là D: bài nói người dân phải lên thị trấn mua những thứ không có ở cửa hàng làng, nên “People can buy anything from the village shops” là câu sai; C (nhiều người thích sống ở nông thôn) khớp với câu đầu bài.",
+   "32": "⚠️ Phương án C gốc “Things in an English village” cũng bao quát được bài nên gây tranh cãi với key A; đã sửa thành “Shops in an English village” để chỉ còn đáp án A."
   },
   "E10": {
    "33": "📌 Practice Test 013 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -49,6 +50,10 @@
   },
   "E5": {
    "19": "you’re night → you’re right; luggage. Madam → luggage, Madam"
+  },
+  "E9": {
+   "29": "B: a tower → a castle",
+   "32": "C: Things in an English village → Shops in an English village"
   }
  },
  "exercises": [
@@ -400,7 +405,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 29–32. Đọc hiểu: An English village",
+   "title": "Câu 29–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "The country is more beautiful than a town and pleasant to live in. Many people think so and go to the country for the summer holidays though they can not live there all the year round. Some have a cottage built in a village so that they can go there whenever they can find the time. Almost every village has a church, the round or square tower of which can be seen from many miles around. Surrounding the church is the churchyard where people are buried.\n\nThe Village green is a wide stretch of grass. Houses or cottages are built round <u>it</u>. Country life is now fairly comfortable and many villages have the water brought through pipes into house.\n\nMost villages are so close to some small towns that people can go there to buy what they can't find in the village shops.",
    "items": [
@@ -408,7 +413,7 @@
      "Câu 29. What can be easily seen in most villages?",
      [
       "a church",
-      "a tower",
+      "a castle",
       "a shop",
       "a cottage"
      ],
@@ -439,7 +444,7 @@
      [
       "The English countryside",
       "Advantages of country life",
-      "Things in an English village",
+      "Shops in an English village",
       "Summer holidays in England"
      ],
      "A"
@@ -534,5 +539,19 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E9": {
+   "1": {
+    "answer": "A",
+    "hint": "Tìm câu nói về thứ mà “almost every village has” và có thể nhìn thấy từ rất xa.",
+    "explain": "*Almost every village has **a church**, the round or square tower of which can be seen from many miles around* → hầu như làng nào cũng có nhà thờ, tháp nhà thờ nhìn thấy từ xa nhiều dặm. *A castle* không được nhắc; cửa hàng và nhà tranh không được mô tả là dễ thấy."
+   },
+   "4": {
+    "answer": "A",
+    "hint": "Chọn tiêu đề bao quát được nội dung cả ba đoạn, không chỉ một chi tiết.",
+    "explain": "Bài nói chung về vùng nông thôn nước Anh: vì sao người ta thích về quê, làng quê có nhà thờ, bãi cỏ chung, nước máy, gần thị trấn → **The English countryside**. *Advantages of country life* chỉ là ý câu đầu; *Shops in an English village* và *Summer holidays in England* chỉ là chi tiết nhỏ."
+   }
+  }
+ }
 }

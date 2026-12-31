@@ -38,7 +38,11 @@
    "33": "📌 Practice Test 025 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E10": {
+   "34": "A, B: last week . He → last week. He (thừa dấu cách, thiếu dấu chấm cuối)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -453,8 +457,8 @@
     [
      "Câu 34. The doctor about whom I told you last week is working here.",
      [
-      "I told you about the doctor last week . He is working here",
-      "I told you the doctor last week . He is working here.",
+      "I told you about the doctor last week. He is working here.",
+      "I told you the doctor last week. He is working here.",
       "The doctor about that I told you last week is working here.",
       "The doctor whom I told you last week is working here."
      ],
@@ -522,5 +526,19 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E10": {
+   "1": {
+    "answer": "A",
+    "hint": "Xác định quan hệ giữa “ăn nhiều” và “không giữ được dáng”: nguyên nhân – kết quả hay tương phản?",
+    "explain": "Ăn nhiều là **nguyên nhân** khiến không giữ được dáng → **Due to eating a lot, I cannot keep fit.** (*due to + V-ing/N* = do, vì). B *Although* chỉ sự tương phản, không hợp lý; C thêm ý *càng… càng…* không có trong câu gốc; D sai nghĩa."
+   },
+   "2": {
+    "answer": "A",
+    "hint": "Câu gốc có “about whom”. Kiểm tra xem giới từ about có còn được giữ không, và “that” có đứng sau giới từ được không.",
+    "explain": "*The doctor about whom I told you…* = *I told you **about** the doctor last week. He is working here.* → A. B mất giới từ *about* (tell sb about sb); C sai vì không dùng *that* sau giới từ; D cũng mất *about* (phải là *whom I told you about*)."
+   }
+  }
+ }
 }

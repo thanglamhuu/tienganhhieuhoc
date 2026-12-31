@@ -369,7 +369,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 26–31. Đọc hiểu: How People Spend Their Free Time",
+   "title": "Câu 26–31. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
    "passage": "**How People Spend Their Free Time**\n\nPeople around the world spend their free time in many different ways. Some enjoy outdoor activities like hiking, biking, or playing sports, while others prefer indoor activities such as reading, watching movies, or playing video games. The way people choose to spend their leisure time often depends on their interests, personality, and cultural background.\n\nMany individuals use their free time to socialize with family and friends. They might go out for dinner, attend social events, or simply relax and talk. Spending time with loved ones can strengthen relationships and improve mental well-being. Some people, however, prefer solitude and engage in hobbies like painting, writing, or gardening to **<u>unwind</u>** and express themselves.\n\nTechnology has changed how people enjoy their leisure time. Streaming services, social media, and online gaming have made entertainment more accessible. While some argue that too much screen time can be harmful, others believe that digital activities can be educational and engaging. The key is to find a balance between online and offline activities.\n\nVolunteering is another way people choose to spend their free time. Many individuals participate in charity work, environmental projects, or community service to help others and make a positive impact. Not only does volunteering benefit society, but it also provides a sense of fulfillment and purpose for those who take part.",
    "items": [
@@ -557,5 +557,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "2": {
+    "answer": "D",
+    "hint": "So sánh câu trước (hiện tại mới chỉ gửi rô-bốt) với câu sau (tương lai con người có thể tự đến) – hai ý này quan hệ bổ sung hay đối lập?",
+    "explain": "Câu trước: *Right now, we've sent robots and rovers* (hiện giờ mới chỉ gửi rô-bốt); câu sau: *in the future, people might actually go to Mars* → hai ý **đối lập** (hiện tại chỉ máy móc ↔ tương lai là con người), nên dùng **But**. *So* (kết quả), *If* (điều kiện, cần mệnh đề chính đi kèm) không hợp; *And* chỉ bổ sung, làm mất ý tương phản."
+   }
+  }
+ }
 }

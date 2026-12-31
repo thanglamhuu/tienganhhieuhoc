@@ -35,7 +35,8 @@
   },
   "E8": {
    "1": "📌 Practice Test 080 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021) ⚠️ KEY gốc tô C, đúng là B: Bacon học ở Đại học Cambridge (có học vấn tốt); C sai vì ông làm cho đại sứ Anh, không phải đại sứ Pháp.",
-   "4": "⚠️ KEY gốc tô C, đúng là A: inductive reasoning (quy nạp) là rút ra quy luật chung từ các sự kiện cụ thể – đúng với mô tả trong bài (quan sát → tìm nguyên nhân → thí nghiệm cho cùng kết quả)."
+   "4": "⚠️ KEY gốc tô C, đúng là A: inductive reasoning (quy nạp) là rút ra quy luật chung từ các sự kiện cụ thể – đúng với mô tả trong bài (quan sát → tìm nguyên nhân → thí nghiệm cho cùng kết quả).",
+   "2": "⚠️ Đề gốc có B *his books*, C *his essays* cũng có cơ sở trong bài (*One of Bacon's best known books was his Essays*), gây nhiều đáp án; đã đổi B → *his novels*, C → *his poems* để chỉ còn A."
   },
   "E9": {
    "1": "📌 Practice Test 080 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
@@ -53,6 +54,9 @@
   },
   "E6": {
    "2": "The boy on the soccer team were → The boys on the soccer team were; went o eat → went to eat"
+  },
+  "E8": {
+   "2": "B: his books → his novels; C: his essays → his poems"
   }
  },
  "exercises": [
@@ -384,8 +388,8 @@
      "Câu 27. It can be known that Francis Bacon was famous for ___.",
      [
       "inventing the scientific method",
-      "his books",
-      "his essays",
+      "his novels",
+      "his poems",
       "being a member of parliament."
      ],
      "A"
@@ -538,5 +542,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "2": {
+    "answer": "A",
+    "hint": "Đọc câu cuối đoạn 1 và câu cuối đoạn 2: đóng góp nào của Bacon được nhắc tới như điều mà các nhà khoa học còn dùng đến ngày nay?",
+    "explain": "Bài viết nêu tư tưởng của Bacon về cách nghiên cứu tự nhiên đã mang lại *the scientific method*, phương pháp *used by all the scientists today* → **A**. Bài không nói ông viết tiểu thuyết hay thơ; việc vào nghị viện chỉ là một chi tiết tiểu sử."
+   }
+  }
+ }
 }

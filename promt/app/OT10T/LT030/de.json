@@ -12,7 +12,8 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 030 ⚠️ Đáp án gốc ghi C, đúng là A vì festival nhấn âm 1, ba từ còn lại (attendance, appliance, material) nhấn âm 2."
   },
   "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 030"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 030",
+   "2": "⚠️ Đề gốc có phương án B “go” (giữ nguyên thì, có thể chấp nhận khi nói về thói quen còn đúng); đã sửa thành “goes” để chỉ còn đáp án lùi thì “went”."
   },
   "E4": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 030"
@@ -37,7 +38,11 @@
    "3": "⚠️ Phương án B gốc in “I have had a holiday at the sea for a long time.” (sai nghĩa); KEY chọn B nên sửa thành “I haven’t had …”."
   }
  },
- "corrections": {},
+ "corrections": {
+  "E3": {
+   "2": "B: go → goes (tránh hai đáp án cùng chấp nhận được)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -115,7 +120,7 @@
      "Câu 6. He asked me if I___ to school by bicycle every day.",
      [
       "am going",
-      "go",
+      "goes",
       "was going",
       "went"
      ],
@@ -521,5 +526,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "D",
+    "hint": "Đây là câu hỏi Yes/No tường thuật với động từ dẫn ở quá khứ (asked). Nhớ quy tắc lùi thì: hiện tại đơn lùi về thì nào?",
+    "explain": "Câu trực tiếp: *“Do you go to school by bicycle every day?”* → tường thuật với **asked** phải lùi thì: hiện tại đơn → quá khứ đơn → *He asked me if I* **went** *to school by bicycle every day*. *am going* chưa lùi thì, *goes* sai cả thì lẫn hòa hợp chủ ngữ với *I*, *was going* là quá khứ tiếp diễn, không hợp với thói quen *every day*."
+   }
+  },
+  "E7": {
+   "6": {
+    "answer": "A",
+    "hint": "Chỗ trống đứng trước tính từ chỉ cảm xúc “proud”. Động từ nối nào thường đi với tính từ cảm xúc để diễn tả “cảm thấy”?",
+    "explain": "Cụm quen thuộc **feel proud** (cảm thấy tự hào): *it is the whole school that* **feels** *proud, not only the players*. *gets proud* không tự nhiên trong tiếng Anh; *comes* và *turns* không đi với *proud* theo nghĩa này."
+   }
+  }
+ }
 }

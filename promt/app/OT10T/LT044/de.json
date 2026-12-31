@@ -33,13 +33,18 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 044"
   },
   "E10": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 044"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 044",
+   "2": "⚠️ Đề gốc có phương án C “Sandy said that his father is in hospital.” (không lùi thì, có thể chấp nhận khi sự việc vẫn đúng); đã sửa thành “…had been in hospital.” để chỉ còn đáp án B."
   },
   "E11": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 044"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E10": {
+   "2": "C: his father is in hospital → his father had been in hospital (tránh hai đáp án cùng chấp nhận được)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -476,7 +481,7 @@
      [
       "Sandy said that my father is in hospital.",
       "Sandy said that his father was in hospital.",
-      "Sandy said that his father is in hospital.",
+      "Sandy said that his father had been in hospital.",
       "Sandy said that my father was in hospital."
      ],
      "B"
@@ -531,5 +536,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "3": {
+    "answer": "C",
+    "hint": "Đoạn 3 mở đầu bằng “The custom of shaking hands is not a universal one.” Xem các nước được nhắc tới chào nhau bằng cách nào.",
+    "explain": "Đoạn 3: *The custom of shaking hands is not a universal one* – ở phương Đông người ta chắp tay, ở Pháp hôn má, ở một số đảo Nam Thái Bình Dương cọ mũi → ở một số nước, bắt tay **được thay bằng phong tục khác** (C). A sai vì ban đầu bắt tay có mục đích thực tế (cho thấy không cầm vũ khí) chứ không phải để chào hỏi; B sai vì ngày nay vẫn phổ biến; D không được nhắc tới."
+   }
+  },
+  "E10": {
+   "2": {
+    "answer": "B",
+    "hint": "Khi chuyển sang câu tường thuật với “said”: đổi đại từ sở hữu theo người nói và lùi thì động từ.",
+    "explain": "Câu tường thuật với **said** phải đổi *My* → **his** (theo các phương án của đề) và lùi thì *is* → **was**: *Sandy said that his father was in hospital*. A và D giữ nguyên *my* nên sai ngôi; C dùng *had been* (đã từng nằm viện) làm sai nghĩa câu gốc."
+   }
+  }
+ }
 }

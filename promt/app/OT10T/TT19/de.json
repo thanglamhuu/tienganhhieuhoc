@@ -556,5 +556,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E13": {
+   "2": {
+    "answer": "D",
+    "hint": "Xác định câu nào là nguyên nhân, câu nào là kết quả: trời mưa nhiều tuần dẫn đến thời tiết tệ, hay ngược lại?",
+    "explain": "Mưa suốt nhiều tuần là **nguyên nhân** khiến thời tiết tệ → dùng **as** (= because): *The weather is terrible **as** it has been raining for weeks*. A dùng *so … that* biến mưa thành kết quả của thời tiết tệ (đảo quan hệ nhân quả); B đổi nghĩa (*it's terrible* chỉ chung chung); C mất ý thời tiết tệ."
+   }
+  }
+ }
 }

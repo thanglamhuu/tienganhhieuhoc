@@ -32,7 +32,8 @@
    "23": "📌 Practice Test 021 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E8": {
-   "25": "📌 Practice Test 021 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
+   "25": "📌 Practice Test 021 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
+   "28": "⚠️ Phương án B gốc “equipment” cũng hợp nghĩa (modern equipment) nên gây tranh cãi với key A; đã sửa thành “equipments” (sai vì equipment không đếm được) để chỉ còn đáp án A. Sửa lỗi in “with the net of” → “with the help of”."
   },
   "E9": {
    "29": "📌 Practice Test 021 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Đáp án gốc ghi C (calculate), đúng là B (explain): “figure out what the object is” = hiểu / giải thích được vật thể là gì."
@@ -42,7 +43,11 @@
    "36": "⚠️ Đáp án gốc ghi C (football is not as popular as basketball – ngược nghĩa), đúng là A: In Vietnam, basketball is not as popular as football."
   }
  },
- "corrections": {},
+ "corrections": {
+  "E8": {
+   "28": "with the net of modern → with the help of modern; B: equipment → equipments"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -345,7 +350,7 @@
    "kind": "mcq",
    "title": "Câu 25–28. Đọc điền từ: A health check",
    "instruction": "Đọc đoạn văn và chọn đáp án phù hợp cho mỗi chỗ trống.",
-   "passage": "There have been concerns about health problem in the area recently as the last reported to cause the pollution. To stay from worries, we decided (25) ___ a health check with the local doctor. We phoned to (26) ___ an arrangement at 9 o'clock the next morning, the doctor welcomed us (27) ___ the door with a lovely smile. After filling necessary forms, we were given different tests. All the tests were done very quickly with the net of modern (28) ___ .As she did the checks, the doctor said that a lot of people were worried about air pollution and came to help for health checks like us.",
+   "passage": "There have been concerns about health problem in the area recently as the last reported to cause the pollution. To stay from worries, we decided (25) ___ a health check with the local doctor. We phoned to (26) ___ an arrangement at 9 o'clock the next morning, the doctor welcomed us (27) ___ the door with a lovely smile. After filling necessary forms, we were given different tests. All the tests were done very quickly with the help of modern (28) ___ .As she did the checks, the doctor said that a lot of people were worried about air pollution and came to help for health checks like us.",
    "items": [
     [
      "Câu 25. ",
@@ -381,7 +386,7 @@
      "Câu 28. ",
      [
       "tools",
-      "equipment",
+      "equipments",
       "work",
       "materials"
      ],
@@ -526,5 +531,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "C",
+    "hint": "Đây là câu tường thuật ở quá khứ (I asked…). Việc mượn xe xảy ra trước lúc hỏi: thì của động từ đó đã lùi đúng chưa?",
+    "explain": "Câu tường thuật với *asked* phải lùi thì: việc mượn xe xảy ra trước thời điểm hỏi (*the night before*) → **borrowed → had borrowed**. *him*, *whose* (của ai) và *the night before* (= last night khi tường thuật) đều đúng."
+   }
+  },
+  "E8": {
+   "4": {
+    "answer": "A",
+    "hint": "Chỗ trống cần danh từ chỉ thứ bác sĩ dùng để làm xét nghiệm; kiểm tra cả nghĩa lẫn dạng số ít/số nhiều của từng phương án.",
+    "explain": "*with the help of modern **tools*** = nhờ các dụng cụ hiện đại. **Equipments** sai vì *equipment* là danh từ không đếm được, không thêm -s; *work* (công việc) và *materials* (vật liệu) không hợp nghĩa làm xét nghiệm."
+   }
+  }
+ }
 }

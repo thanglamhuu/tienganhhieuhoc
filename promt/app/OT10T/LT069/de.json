@@ -37,7 +37,8 @@
    "1": "📌 Practice Test 069 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
   },
   "E9": {
-   "1": "📌 Practice Test 069 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
+   "1": "📌 Practice Test 069 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)",
+   "3": "⚠️ Đề gốc ghi *On winter day* (thiếu mạo từ/số nhiều) tạo thêm lỗi ở A ngoài lỗi *told*; đã sửa thành *On winter days* để chỉ còn một lỗi (told → tell)."
   },
   "E10": {
    "1": "📌 Practice Test 069 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
@@ -53,6 +54,9 @@
   },
   "E10": {
    "6": "The door is too busy → The doctor is too busy"
+  },
+  "E9": {
+   "3": "On winter day → On winter days"
   }
  },
  "exercises": [
@@ -449,7 +453,7 @@
      "C"
     ],
     [
-     "Câu 33. <u>On</u> winter day, we <u>all</u> used to sit <u>around</u> the fire and <u>told</u> stories.",
+     "Câu 33. <u>On</u> winter days, we <u>all</u> used to sit <u>around</u> the fire and <u>told</u> stories.",
      [
       "On",
       "all",
@@ -538,5 +542,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E9": {
+   "3": {
+    "answer": "D",
+    "hint": "Xét cấu trúc *used to + V*: các động từ nối với nhau bằng *and* sau *used to* phải cùng dạng.",
+    "explain": "*used to + V nguyên mẫu*: *we all used to sit around the fire and **tell** stories* (*sit* và *tell* song song) → lỗi ở **told** (D). *On winter days*, *all*, *around* đều đúng."
+   }
+  }
+ }
 }

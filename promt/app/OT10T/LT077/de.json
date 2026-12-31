@@ -539,5 +539,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E10": {
+   "5": {
+    "answer": "C",
+    "hint": "Xác định quan hệ giữa hai câu: câu đầu là lý do hay là điều kiện của câu sau? Cả hai câu đều ở hiện tại đơn, nêu sự việc thật.",
+    "explain": "Hai câu nêu sự thật: chúng tôi phải làm hết bài tập → nên không chơi được → quan hệ nguyên nhân – kết quả: *Because we do all of our homework, we can't play.* A, B đổi thành câu điều kiện, làm sai nghĩa gốc; D dùng *yet* (tương phản) sai quan hệ → **C**."
+   }
+  }
+ }
 }

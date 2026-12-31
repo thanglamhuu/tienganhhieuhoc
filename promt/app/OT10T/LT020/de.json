@@ -30,7 +30,7 @@
    "21": "📌 Practice Test 020 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E8": {
-   "23": "📌 Practice Test 020 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
+   "23": "📌 Practice Test 020 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Phương án C gốc “popping up” cũng đúng ngữ pháp (see + O + V-ing) nên gây tranh cãi với key A; đã sửa thành “pops up” để chỉ còn đáp án A."
   },
   "E9": {
    "28": "📌 Practice Test 020 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Đáp án gốc ghi B (are traditional meals of the US people), đúng là D: bài nói đồ ăn nhanh lan rộng qua châu Âu, Nga, Trung Quốc; không nói đó là bữa ăn truyền thống của Mỹ.",
@@ -46,6 +46,9 @@
   },
   "E10": {
    "34": "It is s id → It is said"
+  },
+  "E8": {
+   "23": "C: popping up → pops up"
   }
  },
  "exercises": [
@@ -337,7 +340,7 @@
      [
       "pop up",
       "to pop up",
-      "popping up",
+      "pops up",
       "popped up"
      ],
      "A"
@@ -387,7 +390,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 28–32. Đọc hiểu: American food",
+   "title": "Câu 28–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "American foods began to affect the rest of the world. American emphasis on convenient and rapid consumption is best represented in fast foods such as hamburgers, French fries, and soft drinks. By the 1960s and 1970s fast foods became one of America's strongest exports as franchises for McDonald's and Burger King spread through Europe and other parts of the world, including Russia and China. Traditional meals cooked at home and consumed at a leisurely pace gave way to quick lunches and dinners eaten on the run as other countries imitated American cultural patterns.\n\nBy the late 20th century Americans had become more conscious of their diets, eating more poultry, fish and vegetables, and fewer eggs and less beef. Cooks began to rediscover many world cuisines in forms closer to their original. In California, chefs combined fresh fruits and vegetables available with ingredients and spices borrowed from immigrant kitchens to create an innovative cooking style that was lighter than traditional French, but more interesting and varied than typical American <u>cuisine</u>. Along with the state's wines, California cuisine took its place among the acknowledged forms of fine dining.",
    "items": [
@@ -531,5 +534,28 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "C",
+    "hint": "Từ chối lời mời một cách lịch sự: cần tỏ ý tiếc và nói rõ là mình không thể đến.",
+    "explain": "**I'm afraid I can't.** = Tiếc là mình không đến được – cách từ chối lời mời lịch sự, chuẩn mực. *Certainly not* quá thô lỗ; *Unfortunately not* và *I hope not* dùng để trả lời câu hỏi Yes/No về thông tin, không dùng đáp lời mời."
+   }
+  },
+  "E8": {
+   "1": {
+    "answer": "A",
+    "hint": "Sau động từ tri giác “see + tân ngữ”, động từ tiếp theo ở dạng nào? Hành động bật lên của máy nướng bánh mì diễn ra trọn vẹn, rất nhanh.",
+    "explain": "**see + O + V nguyên mẫu (không to)** diễn tả chứng kiến trọn hành động: *the first time you saw a toaster **pop up** by itself*. *to pop up* sai vì sau see + O không dùng to; *pops up* và *popped up* là động từ đã chia, không đứng sau see + O."
+   }
+  },
+  "E10": {
+   "6": {
+    "answer": "A",
+    "hint": "Unless = If … not. Đổi “difficult” sang cách nói phủ định tương đương, rồi kiểm tra mệnh đề chính có giữ nguyên nghĩa không.",
+    "explain": "*If the homework is difficult* = *If the homework is **not easy*** = **Unless the homework is easy**, mệnh đề chính giữ nguyên *I will ask you for help* → A. B ngược nghĩa (không khó mới nhờ); C đổi mệnh đề chính sang phủ định nên sai nghĩa; D phủ định kép *Unless … isn't* sai."
+   }
+  }
+ }
 }

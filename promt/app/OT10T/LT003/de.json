@@ -20,7 +20,7 @@
    "8": "📌 Practice Test 003 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E5": {
-   "19": "📌 Practice Test 003 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Giữ đáp án gốc D (Yes, I think so.); A “Yes, I do actually.” cũng có thể chấp nhận khi đáp “Don’t you agree?”."
+   "19": "📌 Practice Test 003 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Giữ đáp án gốc D (Yes, I think so.); A “Yes, I do actually.” cũng có thể chấp nhận khi đáp “Don’t you agree?”. ⚠️ Phương án A gốc “Yes, I do actually.” cũng là câu đồng tình hợp lý với “Don't you agree?”; đã sửa thành “Yes, I don't actually.” để chỉ còn đáp án D."
   },
   "E6": {
    "21": "📌 Practice Test 003 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -38,7 +38,11 @@
    "33": "📌 Practice Test 003 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E5": {
+   "19": "A: Yes, I do actually. → Yes, I don't actually. (để chỉ còn một đáp án đúng)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -261,7 +265,7 @@
     [
      "Câu 19. Anne: \"I think that's worth celebrating. Don't you agree, Charlie?\"\nCharlie: \" ___ \"",
      [
-      "Yes, I do actually.",
+      "Yes, I don't actually.",
       "No, I agree.",
       "Nevermind.",
       "Yes, I think so."
@@ -522,5 +526,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "1": {
+    "answer": "D",
+    "hint": "Charlie cần đồng tình với Anne. Loại câu tự mâu thuẫn giữa Yes/No và phần sau, và câu dùng để đáp lời xin lỗi.",
+    "explain": "**Yes, I think so.** = Ừ, mình cũng nghĩ vậy – đồng tình với ý Anne. *Yes, I don't actually* và *No, I agree* tự mâu thuẫn (Yes đi với phủ định, No đi với đồng ý); *Nevermind* (Không sao đâu) dùng để đáp lời xin lỗi."
+   }
+  }
+ }
 }

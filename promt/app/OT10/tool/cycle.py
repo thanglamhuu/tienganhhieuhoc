@@ -13,6 +13,9 @@ def digest(d):
     for f in sorted(os.listdir(g)):
         if f.endswith('_gemini.json') or f in('vocab.json','vocab_cefr.json'): h.update(open(os.path.join(g,f),'rb').read())
     return h.hexdigest()
+if len(sys.argv)>2 and sys.argv[2]=='mark':   # sau khi nhập thành công: python cycle.py <root> mark ID,ID (chỉ ghi dấu, không chạy lại vòng build)
+    for d in sys.argv[3].split(','): pub[d]=digest(d)
+    json.dump(pub,open(pub_f,'w',encoding='utf8'),indent=1); print('marked',sys.argv[3]); sys.exit(0)
 review={}; ready=[]; waiting=[]
 for d in sorted(os.listdir(root)):
     if not os.path.exists(os.path.join(root,d,'de.json')) or not os.path.isdir(os.path.join(root,d,'gemini')): continue

@@ -531,5 +531,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "4": {
+    "answer": "A",
+    "hint": "“traffic” là danh từ đếm được hay không đếm được? Chọn từ chỉ lượng đi được với loại danh từ đó.",
+    "explain": "**traffic** là danh từ không đếm được → **the amount of traffic** (lượng xe cộ lưu thông). *The number of* chỉ đi với danh từ đếm được số nhiều; *quantity* thường dùng cho hàng hóa, vật chất; *bulk* = phần lớn, khối lớn, không hợp."
+   }
+  },
+  "E9": {
+   "2": {
+    "answer": "D",
+    "hint": "Tìm câu nói doanh số trứng giảm mạnh và xem “this knowledge” ở đầu câu đó chỉ điều gì.",
+    "explain": "*This knowledge has driven egg sales to plummet in recent years* – *this knowledge* là việc trứng chứa nhiều cholesterol, một nguyên nhân chính gây bệnh tim → doanh số thay đổi vì **lo ngại về cholesterol**. Bài không nhắc giá tăng hay sản lượng giảm; chế độ ăn của gà chỉ nói đến khi giới thiệu trứng “designer”."
+   }
+  }
+ }
 }

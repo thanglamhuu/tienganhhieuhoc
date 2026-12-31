@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Tìm câu chào và hỏi thăm buổi phỏng vấn mở đầu (a), sau đó là phản hồi của Lisa (c) và lời chúc của John (b).",
+  "explain": "Trình tự **a-c-b** tự nhiên nhất: John chào và hỏi kết quả phỏng vấn (**a**), Lisa trả lời (**c**), rồi John chúc may mắn (**b**). Các thứ tự khác bị đảo lộn lời chào hoặc lời chúc.",
+  "vi": "Chào buổi sáng, Lisa! Buổi phỏng vấn thế nào rồi? - Chào John! Khá ổn! Lúc đầu tớ hơi lo, nhưng tớ nghĩ mình đã trả lời tự tin hầu hết các câu hỏi. - Nghe tuyệt thật đấy! Chúc cậu may mắn với kết quả nhé!"
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng câu hỏi mời đồ uống (d), tiếp theo là ý kiến chung (a), gợi ý cụ thể (c) và lựa chọn cuối (b).",
+  "explain": "Trình tự **d-a-c-b** hợp lý: hỏi muốn uống gì (**d**), đáp lại miễn đồ nóng là được (**a**), nêu các lựa chọn (**c**), rồi chốt chọn trà (**b**). Các phương án khác không mở đầu bằng câu hỏi.",
+  "vi": "Bạn muốn uống gì? - Tớ sao cũng được, miễn là đồ nóng. - Tớ có pha trà tươi, nhưng cậu cũng có thể uống cà phê hoặc sô-cô-la nóng. - Trà thì tuyệt quá, cảm ơn nhé."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Mở đầu bằng việc kể lại hội thảo (c), hỏi chủ đề thú vị nhất (b), nêu phiên năng lượng mặt trời (a), rồi hỏi về người quen (e) và trả lời (d).",
+  "explain": "Trình tự **c-b-a-e-d** mạch lạc theo từng ý hỏi-đáp: giới thiệu hội thảo (**c**), hỏi chủ đề hay nhất (**b**), kể về năng lượng mặt trời (**a**), hỏi kết nối bạn bè (**e**), trả lời (**d**). Các thứ tự khác đứt gãy liên kết tham chiếu.",
+  "vi": "Tuần trước tớ tham dự một hội thảo về năng lượng tái tạo. Thật sự mở mang tầm mắt. - Tuyệt thật! Chủ đề thú vị nhất được thảo luận là gì? - Có một phiên về đổi mới năng lượng mặt trời làm tớ choáng ngợp. Những tiến bộ về hiệu suất thật đáng kinh ngạc. - Tớ hình dung được! Cậu có gặp ai thú vị ở hội thảo không? - Có, tớ kết nối được vài người rất hay. Tớ thậm chí còn trao đổi với vài chuyên gia trong ngành về cơ hội hợp tác."
+ }
+]

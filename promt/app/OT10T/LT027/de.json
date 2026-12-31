@@ -19,7 +19,8 @@
   },
   "E4": {
    "15": "📌 Practice Test 027 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
-   "16": "⚠️ Giữ đáp án gốc B (Surely, they shouldn’t.); C “Yes, I share your opinion.” cũng thể hiện sự đồng ý và hợp ngữ cảnh."
+   "16": "⚠️ Giữ đáp án gốc B (Surely, they shouldn’t.); C “Yes, I share your opinion.” cũng thể hiện sự đồng ý và hợp ngữ cảnh.",
+   "2": "⚠️ Đề gốc có phương án C “Yes, I share your opinion.” cũng là lời đồng tình đúng như B, nên đã sửa C thành “Yes, I think they should.” để chỉ còn một đáp án."
   },
   "E5": {
    "17": "📌 Practice Test 027 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -44,6 +45,9 @@
  "corrections": {
   "E10": {
    "39": "didn’t tried → didn’t try"
+  },
+  "E4": {
+   "2": "C: Yes, I share your opinion. → Yes, I think they should. (tránh hai đáp án cùng đúng)"
   }
  },
  "exercises": [
@@ -232,7 +236,7 @@
      [
       "You are wrong.",
       "Surely, they shouldn’t.",
-      "Yes, I share your opinion.",
+      "Yes, I think they should.",
       "I don’t quite agree with you."
      ],
      "B"
@@ -529,5 +533,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu sau của Kathy (“It may harm their mental health”) ủng hộ hay phản đối ý của Sarah? Chọn câu đáp cùng chiều với lời giải thích đó.",
+    "explain": "Kathy nói tiếp *It may harm their mental health* → Kathy **đồng ý** rằng trẻ không nên thức khuya chơi game. **Surely, they shouldn’t.** (Chắc chắn là không nên rồi) là lời đồng tình đúng. *You are wrong* và *I don’t quite agree with you* là phản đối; *Yes, I think they should* lại cho rằng trẻ nên làm vậy, mâu thuẫn với câu sau."
+   }
+  },
+  "E6": {
+   "1": {
+    "answer": "A",
+    "hint": "Từ gạch chân mang nghĩa “gây ấn tượng, khiến ai chú ý”. Tìm từ mang nghĩa ngược lại: không để ý, bỏ qua. Các từ còn lại đều mang nghĩa tác động tích cực.",
+    "explain": "**impress** = gây ấn tượng, làm ai chú ý/để tâm. Trái nghĩa gần nhất là **neglect** (bỏ mặc, không để ý tới). *encourage* (khuyến khích), *motivate* (thúc đẩy), *touch* (làm cảm động) đều là tác động tích cực, gần nghĩa với *impress* chứ không trái nghĩa."
+   }
+  }
+ }
 }

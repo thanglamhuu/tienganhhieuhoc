@@ -40,7 +40,7 @@
   },
   "E10": {
    "33": "📌 Practice Test 009 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
-   "34": "⚠️ Giữ đáp án gốc D; cấu trúc chuẩn là “He was believed to have won …” (hành động thắng xảy ra trước) – không có phương án nào hoàn toàn đúng, D gần nhất về thì của “believed”."
+   "34": "⚠️ Giữ đáp án gốc D; cấu trúc chuẩn là “He was believed to have won …” (hành động thắng xảy ra trước) – không có phương án nào hoàn toàn đúng, D gần nhất về thì của “believed”. ⚠️ Đã sửa D thành “He was believed to have won …” cho đúng chuẩn; C sai thì (is believed) so với câu gốc (believed)."
   },
   "E11": {
    "37": "📌 Practice Test 009 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -58,6 +58,9 @@
   },
   "E9": {
    "32": "It is started → It is stated; a lot fitter (thiếu “a”); tách dòng hướng dẫn phần câu gần nghĩa bị dính vào phương án D"
+  },
+  "E10": {
+   "34": "D: He was believed to win → He was believed to have won"
   }
  },
  "exercises": [
@@ -399,7 +402,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 28–32. Đọc hiểu: Getting fit by jogging",
+   "title": "Câu 28–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "My first piece of advice to people who want to start getting fit is don’t buy an exercise bike. Typically, people who buy them use them for a week or so and then forget about them. There are effective if they are used regularly but you need to be determined. Most people will find it much easier to go for a gentle jog around the park.\n\nAs well as being easy to do, jogging is also relatively cheap compared to most other sports. You don’t need to buy expensive clothes if you’re just going running around the park or on the beach. The main thing is that they’re comfortable, and that they keep you warm in the winter and cool in the summer. There is one piece of equipment, however, that you will have to spend time and money on, and that’s your running shoes. Remember that you are not looking for a fashion item, but for something that will support your feet and protect you from injury. They can be expensive, but if they are good quality they will last you a long time. It’s always best to get expert advice, and the best place for that is a sports shop.\n\nAs for the actual jogging, the secret is to start gently, and not to do much at the beginning – especially if you haven’t had any exercise for a long time. Try a mixture of walking and running for ten minutes about three times a week at first. Once you are happy doing that you can then start to increase the amount you do gradually. After a few months you should hope to be able to run at reasonable speed for twenty minutes three or four times a week. It’s important that you feel comfortable with whatever you do. If you do, you’ll start to enjoy it and will probably keep doing it. If it makes you feel uncomfortable, you’ll probably stop after a short time and return to your bad habits. In any case, training too hard is not very effective. Research has shown that somebody who exercise for twice as long as or twice as hard as another person doesn’t automatically become twice as fit.\n\n(Source: Solutions intermediate student’s book)",
    "items": [
@@ -477,7 +480,7 @@
       "He is believed that he won a lot of money on the lottery.",
       "He won a lot of money on the lottery, it is believed.",
       "He is believed to have won a lot of money on the lottery.",
-      "He was believed to win a lot of money on the lottery."
+      "He was believed to have won a lot of money on the lottery."
      ],
      "D"
     ],
@@ -551,5 +554,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E10": {
+   "2": {
+    "answer": "D",
+    "hint": "Câu gốc ở quá khứ (believed) và việc trúng số xảy ra trước lúc mọi người tin. Kiểm tra thì của động từ tường thuật và dạng nguyên mẫu đi sau.",
+    "explain": "Bị động với động từ tường thuật: *People believed (that) S + V* → **S + was believed + to have V3** khi hành động xảy ra trước → **He was believed to have won…** A sai cấu trúc (*He is believed that*); B đổi sang hiện tại *it is believed*; C dùng *is believed*, sai thì so với *believed* ở câu gốc."
+   }
+  }
+ }
 }

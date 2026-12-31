@@ -534,5 +534,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "3": {
+    "answer": "D",
+    "explain": "Đại từ **it** thay thế cho danh từ số ít **a language** đứng ngay trước đó trong cùng mệnh đề mục đích. **English** là tên riêng cụ thể hơn, còn **the service** và **the Internet** không hợp ngữ cảnh sử dụng ngôn ngữ lưu loát.",
+    "hint": "Đọc câu chứa *it* ở đoạn 3: tìm danh từ số ít đứng ngay trước đó, là thứ người ta mất nhiều năm mới học được để dùng lưu loát."
+   }
+  }
+ }
 }

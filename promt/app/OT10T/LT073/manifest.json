@@ -1,0 +1,57 @@
+{
+ "lesson": "Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 073",
+ "description": "Đề luyện số 73 trong bộ 80 đề ôn thi vào lớp 10 THPT (2020–2021): 40 câu trắc nghiệm A–D (ngữ âm, từ vựng – ngữ pháp, giao tiếp, đồng/trái nghĩa, đọc điền từ, đọc hiểu, tìm lỗi sai, viết lại câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Giao tiếp"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Từ đồng nghĩa"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–20. Từ trái nghĩa"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–25. Đọc điền từ: Karate"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc hiểu: English and the Internet"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–34. Tìm lỗi sai"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 35–40. Câu gần nghĩa"
+  }
+ ]
+}

@@ -10,7 +10,7 @@ D="Đề thi tuyển sinh vào 10 các tỉnh 2026–2027 và hơn 180 đề luy
 CL=$(powershell -NoProfile -Command "(Get-Clipboard -Raw).Length")
 if [ "${CL:-0}" -lt 100000 ] 2>/dev/null; then echo "clipboard chỉ có $CL ký tự: chưa bấm GR EXPORT, giữ nguyên res_all.json"; exit 1; fi
 powershell -NoProfile -File ../OT10/tool/grsave.ps1 | grep -E "^saved" || { echo "grsave lỗi"; exit 1; }
-DIRS=$(ls -d [A-Z][A-Z][0-9][0-9])
+DIRS=$(ls -d [A-Z][A-Z][0-9][0-9] [A-Z][A-Z][0-9][0-9][0-9] 2>/dev/null)
 python -X utf8 ../OT10/tool/vocab.py apply _gem/res_all.json $DIRS
 python -X utf8 ../OT10/tool/vocab.py capply _gem/res_all.json $DIRS
 python -X utf8 ../OT10/tool/vocab.py cjobs _gem/b_cefr_round.json $DIRS

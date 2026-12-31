@@ -36,7 +36,8 @@
    "29": "📌 Practice Test 011 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E10": {
-   "33": "📌 Practice Test 011 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
+   "33": "📌 Practice Test 011 – Bộ 80 đề luyện vào 10 (form Hà Nội)",
+   "39": "⚠️ Phương án B gốc thừa “it” (…too expensive for me to buy it); đã bỏ “it” cho đúng cấu trúc too… to, giữ đáp án B."
   }
  },
  "corrections": {
@@ -45,6 +46,9 @@
   },
   "E5": {
    "19": "Yes, lets! → Yes, let’s!"
+  },
+  "E10": {
+   "39": "B: …for me to buy it. → …for me to buy."
   }
  },
  "exercises": [
@@ -396,7 +400,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 29–32. Đọc hiểu: How to learn English effectively",
+   "title": "Câu 29–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "English is one of the most popular languages in the world. It comes second in the number of speakers after Chinese. In Vietnam, more and more people are studying English and they consider it a key to success. However, not everyone knows how to learn English effectively.\n\nThe best way to improve the four skills: speaking, listening, reading, and writing is to practice regularly. You should make use of every opportunity to speak English with friends in class or at English speaking clubs or ourselves in front of the mirror. Learning by heart all the words does not help much if you do not read a lot because you will easily forget what you have learnt. Reading books, listening to radio and watching films are better ways to <u>memorize</u> words. Besides. English learners should not be so shy because making mistakes is unavoidable in learning foreign languages. Practicing speaking a lot is a good way to correct your mistakes.",
    "items": [
@@ -508,7 +512,7 @@
      "Câu 39. The dictionary was so expensive that I didn't buy it.",
      [
       "The dictionary was enough expensive for me to buy.",
-      "The dictionary was too expensive for me to buy it.",
+      "The dictionary was too expensive for me to buy.",
       "It was an expensive dictionary so that meant I didn't buy.",
       "It was so an expensive dictionary that I didn't buy it."
      ],
@@ -526,5 +530,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E10": {
+   "7": {
+    "answer": "B",
+    "hint": "Câu gốc “so… that… not” có thể viết lại bằng “too… (for sb) to V”. Kiểm tra vị trí của enough/so và xem có thừa tân ngữ không.",
+    "explain": "**too + adj + (for sb) + to V** = quá… đến nỗi không thể: *The dictionary was too expensive for me to buy.* (không lặp *it* vì chủ ngữ chính là tân ngữ của *buy*). A sai vị trí *enough* (phải là *expensive enough*) và sai nghĩa; C lủng củng, thiếu tân ngữ; D sai trật tự (phải là *such an expensive dictionary* hoặc *so expensive a dictionary*)."
+   }
+  }
+ }
 }

@@ -12,7 +12,8 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 046"
   },
   "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 046"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 046",
+   "7": "⚠️ Đề gốc có phương án A “how we did” (không lùi thì quá khứ đơn, thường được chấp nhận); đã sửa thành “how we do” để chỉ còn đáp án D."
   },
   "E4": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 046"
@@ -39,7 +40,11 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 046"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E3": {
+   "7": "A: how we did → how we do (tránh hai đáp án cùng chấp nhận được)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -166,7 +171,7 @@
     [
      "Câu 11. Our teacher asked us___in the previous examination.",
      [
-      "how we did",
+      "how we do",
       "how did we",
       "how had we done",
       "how we had done"
@@ -531,5 +536,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "2": {
+    "answer": "D",
+    "hint": "Đọc to từng từ, chú ý chữ “t” đứng trước “u” trong một từ: nó có giữ âm /t/ không?",
+    "explain": "Chữ **t** trong **punctual** /ˈpʌŋktʃuəl/ đọc là /tʃ/ (t + u → /tʃ/), còn *imitate* /ˈɪmɪteɪt/, *versatile* /ˈvɜːsətaɪl/, *satellite* /ˈsætəlaɪt/ đều đọc /t/."
+   }
+  },
+  "E3": {
+   "7": {
+    "answer": "D",
+    "hint": "Câu hỏi gián tiếp: trật tự từ là chủ ngữ trước động từ. Hành động làm bài xảy ra trước lúc thầy hỏi (asked) nên lùi thì quá khứ đơn về thì nào?",
+    "explain": "Câu trực tiếp: *“How did you do in the previous examination?”* → câu hỏi gián tiếp giữ trật tự **how + S + V** (loại *how did we*, *how had we done*) và lùi thì quá khứ đơn → quá khứ hoàn thành: *Our teacher asked us* **how we had done** *in the previous examination*. *how we do* chưa lùi thì."
+   }
+  }
+ }
 }

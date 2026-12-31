@@ -18,7 +18,8 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 033"
   },
   "E5": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 033"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 033",
+   "2": "⚠️ Phương án B gốc là \"container\" (nghĩa đồ chứa) không khớp nghĩa \"gói dịch vụ\" trong câu; đã đổi thành \"deal\"."
   },
   "E6": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 033"
@@ -36,7 +37,11 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 033"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E5": {
+   "2": "B. container → deal (package ở đây là gói dịch vụ trọn gói)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -250,7 +255,7 @@
      "Câu 18. It isn't necessary to bring skis as they are included in the <u>package</u>.",
      [
       "bus",
-      "container",
+      "deal",
       "room",
       "table"
      ],
@@ -520,5 +525,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "B",
+    "hint": "Ván trượt đã \"được bao gồm\" trong thứ gì khi đặt chuyến đi? Nghĩ đến nghĩa của package trong du lịch, rồi tìm từ chỉ một thỏa thuận/gói mua trọn.",
+    "explain": "Đáp án B (deal). Trong câu, package là gói dịch vụ trọn gói (package holiday): đã trả gồm cả thuê ván trượt nên không cần mang theo. \"deal\" (thỏa thuận, gói ưu đãi) gần nghĩa nhất. bus (xe buýt), room (phòng), table (bàn) không mang nghĩa này."
+   }
+  }
+ }
 }

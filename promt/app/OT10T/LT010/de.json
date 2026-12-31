@@ -388,7 +388,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 29–32. Đọc hiểu: The shortage of clean water",
+   "title": "Câu 29–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "One of the most urgent environmental problems in the world today is the shortage of clean water. Having clean drinking water is a basic human right. However, acid rain, industrial pollution and garbage have made many sources of water undrinkable.\n\nLakes, reservoirs and even entire seas have become vast pools of poison. Lake Baikal in Russia is one of the largest lakes in the world. It contains a rich variety of animals and plants, including 1,300 rare species that do not exist anywhere else in the world. Yet, they are being destroyed by the massive volumes of industrial effluent which pour into the lake every day. Even though laws have been made, the governments do not have the power to enforce <u>them</u>. Most industries simply ignore the regulations. The Mediterranean Sea occupies 1% of the world's water surface, but it is the dumping ground for 50% of all <u>marine</u> pollution. Almost sixteen countries regularly throw industrial wastes a few miles offshore.\n\nWater is free to everyone. A few years ago people thought that the supply of clean water in the world was limitless. Today, many water supplies have been ruined by pollution and sewage. Clean water is now scarce, and we are at last beginning to respect it. What should we do to save this precious source?",
    "items": [
@@ -522,5 +522,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E9": {
+   "3": {
+    "answer": "C",
+    "hint": "Xem động từ đứng ngay trước “them”: thứ gì có thể được enforce (thi hành)? Tìm danh từ số nhiều hợp nghĩa ở vế trước trong cùng câu.",
+    "explain": "Đại từ **them** thay cho danh từ số nhiều **laws** ở vế trước (*Even though laws have been made, the governments do not have the power to enforce them* – thực thi luật). **Plants**, **governments** và **animals** không hợp nghĩa với hành động *enforce*."
+   }
+  }
+ }
 }

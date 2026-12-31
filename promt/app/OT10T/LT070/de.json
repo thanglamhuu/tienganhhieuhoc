@@ -35,7 +35,8 @@
   "E8": {
    "1": "📌 Practice Test 070 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)",
    "2": "⚠️ KEY gốc tô C (you will feel uncomfortable), đúng là A: bài viết “You will stick out like a sore thumb” – thành ngữ nghĩa là rất nổi bật, ai cũng để ý.",
-   "4": "⚠️ KEY gốc tô A (make friends), đúng là C: break the ice = phá vỡ sự ngại ngùng, làm mọi người thấy thoải mái khi mới gặp."
+   "4": "⚠️ KEY gốc tô A (make friends), đúng là C: break the ice = phá vỡ sự ngại ngùng, làm mọi người thấy thoải mái khi mới gặp.",
+   "5": "⚠️ Phương án B gốc (*You should help…*) cũng có thể bị coi là không đúng vì bài chỉ gợi ý *may… offer*, *could even offer*; đã sửa B thành *You can offer to help…* để chỉ còn A."
   },
   "E9": {
    "1": "📌 Practice Test 070 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
@@ -47,6 +48,9 @@
  "corrections": {
   "E3": {
    "8": "A: Athough → Although; B: ecause → Because"
+  },
+  "E8": {
+   "5": "B: You should help your host with the wash-up or clean-up. → You can offer to help your host with the wash-up or clean-up."
   }
  },
  "exercises": [
@@ -408,7 +412,7 @@
      "Câu 30. Which of the following is NOT TRUE according to the passage?",
      [
       "You shouldn’t bring someone who hasn’t been invited along with you to a party.",
-      "You should help your host with the wash-up or clean-up.",
+      "You can offer to help your host with the wash-up or clean-up.",
       "You shouldn’t be very clearly different from everyone at the party.",
       "You shouldn’t leave without showing your gratitude to your host."
      ],
@@ -532,5 +536,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "5": {
+    "answer": "A",
+    "hint": "Đối chiếu từng phương án với lời khuyên trong bài; chú ý phương án nói một điều tuyệt đối trong khi bài lại cho phép nếu có điều kiện.",
+    "explain": "Bài viết: muốn dẫn theo người không được mời thì *you should ask for permission first* → vẫn được dẫn nếu xin phép, nên A (không được dẫn) là KHÔNG ĐÚNG. B (đề nghị giúp rửa bát/dọn dẹp), C (*stick out like a sore thumb* khi ăn mặc khác hẳn mọi người), D (*remember to thank your host*) đều đúng với bài."
+   }
+  }
+ }
 }

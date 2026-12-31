@@ -369,7 +369,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 26–31. Đọc hiểu: Traditional Customs Around the World",
+   "title": "Câu 26–31. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn câu trả lời đúng.",
    "passage": "**Traditional Customs Around the World**\n\nTraditional customs are an essential part of cultural heritage, passed down from generation to generation. These customs reflect the values, beliefs, and practices of a community, shaping their way of life. Whether it is a religious ceremony, a festive celebration, or a daily routine, traditional customs help maintain cultural identity and strengthen social bonds. Many customs have deep historical roots and are carefully preserved despite modernization.\n\nOne well-known tradition is Japan’s tea ceremony, which is more than just drinking tea. It is a carefully practiced ritual that emphasizes harmony, respect, purity, and tranquility. Every movement, from preparing the tea to serving it, follows a specific etiquette. Guests are expected to appreciate the beauty of the utensils and the calm atmosphere. This custom has been an important part of Japanese culture for centuries.\n\nAnother **<u>fascinating</u>** tradition is the Day of the Dead in Mexico. Unlike many cultures that view death with sadness, Mexicans celebrate it with joy and remembrance. Families create colorful altars with candles, flowers, and food offerings to honor their deceased loved ones. Parades, music, and traditional skull decorations fill the streets, making this a unique and vibrant custom.\n\nNot all customs are about celebrations; some involve daily practices. In India, it is common for people to greet others by joining their hands and saying “Namaste.” This gesture is a sign of respect and goodwill. Similarly, in many Middle Eastern countries, removing shoes before entering a home is a common practice, symbolizing cleanliness and politeness. Such customs may seem simple, but they hold deep cultural significance and promote respect among individuals.",
    "items": [
@@ -557,5 +557,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E7": {
+   "2": {
+    "answer": "B",
+    "hint": "Chỗ trống đứng trước danh từ *skills* nên cần một từ làm bổ ngữ chỉ loại kỹ năng; xét xem dạng nào của động từ *weave* có thể đứng trước danh từ với nghĩa “nghề/hoạt động”.",
+    "explain": "**Weaving** đóng vai trò định ngữ chỉ loại kỹ năng (**weaving skills** - kỹ năng dệt), đồng nhất với *weaving workshop*. **Woven** là quá khứ phân từ (đã dệt), **weave** là động từ nguyên mẫu, **wove** là quá khứ đơn."
+   }
+  }
+ }
 }

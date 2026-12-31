@@ -24,7 +24,8 @@
    "1": "📌 Practice Test 071 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
   },
   "E5": {
-   "1": "📌 Practice Test 071 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
+   "1": "📌 Practice Test 071 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)",
+   "2": "⚠️ Phương án D gốc *superiority* (sự vượt trội) không đồng nghĩa với *majority*, đề không có đáp án đúng; đã đổi thành *greater number*."
   },
   "E6": {
    "1": "📌 Practice Test 071 – Bộ 80 đề tiếng Anh vào 10 (bộ đề ôn thi vào 10 THPT 2020–2021)"
@@ -44,7 +45,7 @@
  },
  "corrections": {
   "E5": {
-   "2": "Young woman are → Young women are"
+   "2": "Young woman are → Young women are; D: superiority → greater number"
   }
  },
  "exercises": [
@@ -262,7 +263,7 @@
       "opposition",
       "support",
       "minority",
-      "superiority"
+      "greater number"
      ],
      "D"
     ]
@@ -358,7 +359,7 @@
   {
    "id": "E8",
    "kind": "mcq",
-   "title": "Câu 26–30. Đọc hiểu: Alternative sources of energy",
+   "title": "Câu 26–30. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn câu trả lời đúng cho mỗi câu hỏi.",
    "passage": "The search for alternative sources of energy has led in various directions. Many communities are burning garbage and other biological waste products to produce electricity. Converting waste products to gases or oil is also an efficient way to dispose of wastes.\n\nExperimental work is being done to derive <u>synthetic fuels</u> from coal, oil shale and coal tars. But to date, that process has proven expensive. Other experiments are underway to harness power with giant windmills. Geothermal power, heat from the earth, is also being tested.\n\nSome experts expect utility companies to revive hydroelectric power derived from streams and rivers. Fifty years ago, hydroelectric power provided one third of the electricity used in the US, but today <u>it</u> supplies only 4 percent. The oceans are another potential source of energy. Scientists are studying ways to convert the energy of ocean currents, tides, and waves to electricity. Experiments are also underway to make use of temperature differences in ocean water to produce energy.",
    "items": [
@@ -530,5 +531,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "D",
+    "hint": "*be in the majority* nói về số lượng so với tổng thể; loại từ trái nghĩa và các từ chỉ thái độ ủng hộ/phản đối.",
+    "explain": "*majority* = phần lớn, đa số ≈ **greater number** (số đông hơn): phụ nữ trẻ chiếm đa số trong ngành thời trang. *minority* (thiểu số) là trái nghĩa; *opposition*/*support* chỉ sự phản đối/ủng hộ → **D**."
+   }
+  }
+ }
 }

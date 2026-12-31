@@ -33,7 +33,7 @@
    "25": "📌 Practice Test 023 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
   },
   "E9": {
-   "29": "📌 Practice Test 023 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
+   "29": "📌 Practice Test 023 – Bộ 80 đề luyện vào 10 (form Hà Nội) ⚠️ Phương án D gốc “An accidental invention” cũng khái quát được bài (câu mở đầu: happened quite by accident) nên gây tranh cãi với key A; đã sửa thành “The invention of the telephone” để chỉ còn đáp án A."
   },
   "E10": {
    "33": "📌 Practice Test 023 – Bộ 80 đề luyện vào 10 (form Hà Nội)"
@@ -42,6 +42,9 @@
  "corrections": {
   "E3": {
    "7": "Helen Killer → Helen Keller"
+  },
+  "E9": {
+   "29": "D: An accidental invention → The invention of the telephone"
   }
  },
  "exercises": [
@@ -393,7 +396,7 @@
   {
    "id": "E9",
    "kind": "mcq",
-   "title": "Câu 29–32. Đọc hiểu: The invention of the phonograph",
+   "title": "Câu 29–32. Đọc hiểu",
    "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
    "passage": "The invention of the phonograph happened quite by accident. Thomas Edison moved to Menlo Park, New Jersey in 1876, where he established an industrial research laboratory. There, Edison was working on a carbon telephone transmitter to improve the existing Bell telephone system.\n\nIn that laboratory a year later, Edison invented the phonograph while he was trying to improve a telegraph repeater. He attached a telephone diaphragm to the needle in the telegraph repeater; in this way, he was able to reproduce a recording that could be played back. After he made some improvements to the machine, he tested it. He recited “Mary Had a Little Lamb” into the machine and played his voice back to a very surprised audience.",
    "items": [
@@ -403,7 +406,7 @@
       "Thomas Edison’s invention.",
       "Improvements in telephone and telegraph",
       "The History of Menlo Park",
-      "An accidental invention"
+      "The invention of the telephone"
      ],
      "A"
     ],
@@ -527,5 +530,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E8": {
+   "1": {
+    "answer": "C",
+    "hint": "“tips” là danh từ đếm được số nhiều và trước chỗ trống đã có “a”. Ghép “a” với từng phương án xem cụm nào đúng.",
+    "explain": "**a few + danh từ đếm được số nhiều** = một vài: *Here are a few tips*. *a little* đi với danh từ không đếm được; *several* không đứng sau *a*; *a lot* phải có *of* (*a lot of tips*)."
+   }
+  },
+  "E9": {
+   "1": {
+    "answer": "A",
+    "hint": "Tiêu đề phải bao quát toàn bài: bài kể về ai, làm ra cái gì, ở đâu. Loại tiêu đề chỉ nói một chi tiết phụ hoặc sai thông tin.",
+    "explain": "Cả bài kể việc **Thomas Edison** phát minh ra máy hát (phonograph) tại phòng thí nghiệm ở Menlo Park → **Thomas Edison's invention**. B chỉ là việc Edison đang làm dở; C chỉ là địa điểm; D sai vì bài nói về máy hát, không phải điện thoại."
+   }
+  }
+ }
 }

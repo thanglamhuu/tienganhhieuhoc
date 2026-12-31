@@ -12,7 +12,8 @@
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 045"
   },
   "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 045"
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 045",
+   "8": "⚠️ Đáp án ghi nhầm B (such – that), đúng là C (so – that): so + little/few/much/many + N + that + mệnh đề."
   },
   "E4": {
    "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 045"
@@ -182,7 +183,7 @@
       "so – that",
       "so – as"
      ],
-     "B"
+     "C"
     ],
     [
      "Câu 13. I know why you can’t read that sign; it is because of your eyes. I think they need___.",
@@ -532,5 +533,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "8": {
+    "answer": "C",
+    "hint": "Trước chỗ trống thứ nhất là “little + danh từ không đếm được”, sau chỗ trống thứ hai là một mệnh đề kết quả. Nhớ cấu trúc dùng với much/many/little/few.",
+    "explain": "Với **little/few/much/many + N**, ta dùng **so … that** chứ không dùng *such … that*: *I have* **so** *little free time* **that** *I probably won’t be able to attend the meeting*. *such – that* đi với (a/an) + tính từ + danh từ (*such a busy day that…*); *too – for* không nối mệnh đề; *so – as* sai cấu trúc."
+   }
+  }
+ }
 }
