@@ -4,6 +4,7 @@ python pack.py <root> <courseId> <title> <desc> <outPrefix> [maxMB] [ID,ID,...] 
   - id bài học cố định ghi ở <root>/lesson_ids.txt (ID BHxxxx); bài mới được cấp id mới
   - ghi <outPrefix>_1.json, _2.json … (mỗi gói ≤ maxMB, mặc định 8)"""
 import json,sys,os,csv,glob,datetime,io
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from tags import tag as qtag
 root,cid,title,desc,outp=sys.argv[1:6]; maxmb=float(sys.argv[6]) if len(sys.argv)>6 else 8
 idf=os.path.join(root,'lesson_ids.txt')
 ids=dict(l.split() for l in open(idf,encoding='utf8') if l.strip()) if os.path.exists(idf) else {}
@@ -49,6 +50,13 @@ for d in dirs:
         if e['type']=='csv': s=csv_section(p,lid,exid.lower(),exs.get(exid,{}))
         else: s=json.load(open(p,encoding='utf8'))
         s['title']=e['title']; s['id']=f'{lid}_{exid.lower()}'
+        if not d.startswith('CD'):   # thẻ dạng bài cho từng câu
+            ex=exs.get(exid,{}); k=ex.get('kind','mcq'); items=ex.get('items',[])
+            for qi,q in enumerate(s.get('questions',[])):
+                it=items[qi] if qi<len(items) else None
+                txt=(it[0] if it else q.get('question') or q.get('originalSentence') or '')
+                q['tags']=[qtag(ex.get('title',e['title']),k,txt,(it[1] if it and k=='mcq' else ()))]
+            s['tags']=sorted({t for q in s.get('questions',[]) for t in q.get('tags',[])})
         secs.append(s)
     L={'id':lid,'title':man['lesson'],'description':man.get('description',''),'readingContent':th,'order':i,
        'accessType':'free','thumbnail':'','readingAudioUrl':'','readingVideoUrl':'','readingImageUrl':'',

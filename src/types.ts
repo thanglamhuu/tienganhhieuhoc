@@ -153,6 +153,8 @@ export interface InlineChoiceSegment {
 }
 
 export interface QuizQuestion {
+  /** Thẻ dạng bài (Phát âm, Trọng âm, Giao tiếp, Đọc hiểu, Viết lại câu, Word form…) để lọc sau này */
+  tags?: string[];
   id: string;
   question: string;
   options: string[];
@@ -259,6 +261,8 @@ export interface ParagraphSegment {
 }
 
 export interface QuizSection {
+  /** Các thẻ dạng bài có trong phần này */
+  tags?: string[];
   id: string;
   lessonId: string;
   title: string;
