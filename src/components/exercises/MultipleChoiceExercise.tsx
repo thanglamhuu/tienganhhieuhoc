@@ -21,6 +21,8 @@ export interface MultipleChoiceExerciseProps {
   pronounceQuestion?: boolean;
   pronounceAnswer?: boolean;
   onRefresh?: () => void;
+  /** Chế độ bài thi: undefined = bình thường; false = đang làm (giấu đúng/sai); true = đã nộp */
+  examSubmitted?: boolean;
 }
 
 export default function MultipleChoiceExercise({
@@ -34,7 +36,9 @@ export default function MultipleChoiceExercise({
   pronounceQuestion,
   pronounceAnswer,
   onRefresh,
+  examSubmitted,
 }: MultipleChoiceExerciseProps) {
+  const examMode = examSubmitted !== undefined;
   const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
   const [isRedoMode, setIsRedoMode] = useState(false);
   const [redoActiveIdx, setRedoActiveIdx] = useState(0);
@@ -152,6 +156,13 @@ export default function MultipleChoiceExercise({
   };
 
   const handleOptionSelect = async (qIdx: number, oIdx: number) => {
+    if (examMode) {
+      if (examSubmitted) return;
+      const upd = { ...quizAnswers, [qIdx]: oIdx };
+      setQuizAnswers(upd);
+      onAnswersChange(quiz.id, upd);
+      return;
+    }
     if (!user) {
       onRequireAuth?.();
       return;
@@ -322,7 +333,7 @@ export default function MultipleChoiceExercise({
       )}
 
       {/* Score and Redo Buttons */}
-      {answeredCount > 0 && (
+      {answeredCount > 0 && !examMode && (
         <div className="flex flex-wrap items-center justify-between gap-3 p-4 bg-slate-50 rounded-xl border border-slate-200">
           <div className="text-slate-700 text-sm font-medium">
             Trắc nghiệm đúng:{" "}
@@ -521,14 +532,21 @@ export default function MultipleChoiceExercise({
         <div className="space-y-3.5 animate-fadeIn">
           {quiz.questions.map((question, qIdx) => {
             const selectedAnswer = quizAnswers[qIdx];
-            const hasAnswered = selectedAnswer !== undefined;
+            const hasAnswered = examMode ? !!examSubmitted : selectedAnswer !== undefined;
+            const numbered = /^\s*Câu\s*\d+/i.test(question.question || "");
+            const examWrong = examMode && examSubmitted && selectedAnswer !== question.correctAnswerIndex;
 
             return (
-              <div key={question.id} className="space-y-1.5">
+              <div key={question.id} id={`q-${question.id}`} className={`space-y-1.5 ${examWrong ? "border-l-4 border-red-400 pl-2 -ml-1 rounded-sm" : ""}`}>
                 <div className="flex justify-between items-start">
                   <p className="font-bold text-slate-800 leading-relaxed font-sans text-sm sm:text-base whitespace-pre-line">
-                    Câu {qIdx + 1}{question.question ? ": " : ""}
+                    {numbered ? null : <>Câu {qIdx + 1}{question.question ? ": " : ""}</>}
                     {question.question ? <RichInline text={question.question} /> : null}
+                    {examWrong && (
+                      <span className="ml-2 text-xs font-bold text-red-600 bg-red-50 border border-red-200 rounded px-1.5 py-0.5 align-middle">
+                        {selectedAnswer === undefined ? "Chưa làm" : "Sai"}
+                      </span>
+                    )}
                   </p>
                   {isTeacherRole(user?.role) && (
                     <button
@@ -550,6 +568,12 @@ export default function MultipleChoiceExercise({
                     let badgeClass =
                       "inline-block w-5 h-5 rounded-full bg-slate-100 text-slate-500 text-[10px] text-center leading-5 mr-2 font-bold uppercase";
 
+                    if (examMode && !examSubmitted && oIdx === selectedAnswer) {
+                      btnClass =
+                        "p-2 px-2.5 text-left border border-purple-500 rounded-xl bg-purple-50 text-purple-800 shadow-sm font-bold transition text-sm cursor-pointer";
+                      badgeClass =
+                        "inline-block w-5 h-5 rounded-full bg-purple-500 text-white text-[10px] text-center leading-5 mr-2 font-bold uppercase";
+                    }
                     if (hasAnswered) {
                       if (oIdx === question.correctAnswerIndex) {
                         btnClass =
@@ -591,7 +615,7 @@ export default function MultipleChoiceExercise({
               </div>
             );
           })}
-          {Object.keys(quizAnswers).length === quiz.questions.length && quiz.questions.length > 0 && (
+          {!examMode && Object.keys(quizAnswers).length === quiz.questions.length && quiz.questions.length > 0 && (
             <CongratulationBanner
               scorePercent={Math.round(
                 (quiz.questions.filter((q, idx) => quizAnswers[idx] === q.correctAnswerIndex).length /

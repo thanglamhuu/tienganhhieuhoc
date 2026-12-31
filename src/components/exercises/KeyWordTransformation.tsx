@@ -18,6 +18,8 @@ export interface KeyWordTransformationProps {
   onAnswersChange?: (quizId: string, answers: Record<string, string>) => void;
   onRequireAuth?: () => void;
   onRefresh?: () => void;
+  /** Chế độ bài thi: undefined = bình thường; false = đang làm (ẩn nút kiểm tra); true = đã nộp (hiện kết quả) */
+  examSubmitted?: boolean;
 }
 
 export default function KeyWordTransformation({
@@ -29,7 +31,9 @@ export default function KeyWordTransformation({
   onAnswersChange,
   onRequireAuth,
   onRefresh,
+  examSubmitted,
 }: KeyWordTransformationProps) {
+  const examMode = examSubmitted !== undefined;
   const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers || {});
   const [isSubmitted, setIsSubmitted] = useState(false);
 
@@ -261,7 +265,13 @@ export default function KeyWordTransformation({
     onSubmit: handleSubmit,
     onReset: handleReset,
     isSubmitted,
+    disabled: examMode,
   });
+
+  useEffect(() => {
+    if (examSubmitted === undefined) return;
+    setIsSubmitted(examSubmitted);
+  }, [examSubmitted]);
 
   return (
     <div ref={containerRef} data-exercise-container="true" className="transition-all duration-300">
@@ -433,7 +443,7 @@ export default function KeyWordTransformation({
       </div>
 
       {/* Footer Controls */}
-      {isSubmitted && (
+      {isSubmitted && !examMode && (
         <div className="px-6 pt-2">
           <CongratulationBanner
             scorePercent={totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0}
@@ -442,7 +452,7 @@ export default function KeyWordTransformation({
           />
         </div>
       )}
-      <div className="px-6 py-4 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
+      {!examMode && <div className="px-6 py-4 bg-slate-50 border-t border-slate-150 flex justify-between items-center gap-4 flex-wrap">
         <div>
           {isSubmitted && (
             <p className="text-sm font-semibold text-slate-700">
@@ -478,7 +488,7 @@ export default function KeyWordTransformation({
             </button>
           )}
         </div>
-      </div>
+      </div>}
 
       {/* TEACHER CONFIGURATION MODAL */}
       {showEditModal && (

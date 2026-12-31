@@ -1,5 +1,5 @@
 """Đóng gói khóa học để nhập bằng nút "Nhập gói khóa học" (CoursePackageImport) trên trang Khoá học.
-python pack.py <root> <courseId> <title> <desc> <outPrefix> [maxMB]
+python pack.py <root> <courseId> <title> <desc> <outPrefix> [maxMB] [ID,ID,...]   (chỉ đóng các ID này; thứ tự vẫn tính trên toàn bộ bài)
   - đọc mọi <root>/<ID>/ có manifest.json (đã build), sắp theo "order" trong de.json
   - id bài học cố định ghi ở <root>/lesson_ids.txt (ID BHxxxx); bài mới được cấp id mới
   - ghi <outPrefix>_1.json, _2.json … (mỗi gói ≤ maxMB, mặc định 8)"""
@@ -7,12 +7,15 @@ import json,sys,os,csv,glob,datetime,io
 root,cid,title,desc,outp=sys.argv[1:6]; maxmb=float(sys.argv[6]) if len(sys.argv)>6 else 8
 idf=os.path.join(root,'lesson_ids.txt')
 ids=dict(l.split() for l in open(idf,encoding='utf8') if l.strip()) if os.path.exists(idf) else {}
-dirs=[d for d in sorted(os.listdir(root)) if os.path.exists(os.path.join(root,d,'manifest.json'))]
-info={d:json.load(open(os.path.join(root,d,'de.json'),encoding='utf8')) for d in dirs}
-dirs.sort(key=lambda d:(info[d].get('order',9999),d))
+alld=[d for d in sorted(os.listdir(root)) if os.path.exists(os.path.join(root,d,'de.json'))]
+info={d:json.load(open(os.path.join(root,d,'de.json'),encoding='utf8')) for d in alld}
+alld.sort(key=lambda d:(info[d].get('order',9999),d))
+only=set(sys.argv[7].split(',')) if len(sys.argv)>7 else None
+dirs=[d for d in alld if os.path.exists(os.path.join(root,d,'manifest.json')) and (not only or d in only)]
+ordx={d:i for i,d in enumerate(alld)}
 base=datetime.datetime(2026,12,31,12,0,0)
 used=set(ids.values()); k=0
-for d in dirs:
+for d in alld:
     if d not in ids:
         while True:
             k+=1; nid='BH'+(base+datetime.timedelta(seconds=k)).strftime('%y%m%d%H%M%S')
@@ -35,7 +38,8 @@ def csv_section(path,lid,sec,ex):
     if ins: s['instruction']=ins
     return s
 packs=[];cur=[];size=0
-for i,d in enumerate(dirs):
+for d in dirs:
+    i=ordx[d]
     man=json.load(open(os.path.join(root,d,'manifest.json'),encoding='utf8')); de=info[d]; lid=ids[d]
     exs={e['id']:e for e in de['exercises']}
     th=open(os.path.join(root,d,man.get('theory','ly_thuyet.md')),encoding='utf8').read()
@@ -49,6 +53,17 @@ for i,d in enumerate(dirs):
     L={'id':lid,'title':man['lesson'],'description':man.get('description',''),'readingContent':th,'order':i,
        'accessType':'free','thumbnail':'','readingAudioUrl':'','readingVideoUrl':'','readingImageUrl':'',
        'createdAt':(base+datetime.timedelta(minutes=i)).isoformat()+'Z','quizSections':secs}
+    if not d.startswith('CD'):   # đề thi: một bài = một đề, nộp bài mới chấm; từ vựng B2+ ở đầu bài
+        L['exam']={'scale':de.get('scale',10)}
+        L['readingContent']=th.rstrip()+'\n\n> 📝 Làm như thi thật: chọn đáp án cho tất cả các câu rồi bấm **Nộp bài** ở cuối màn hình. Sau khi nộp, trang báo điểm theo thang '+str(de.get('scale',10))+', đánh dấu câu sai và hiện giải thích từng câu.\n'
+        vf=os.path.join(root,d,'gemini','vocab.json')
+        if os.path.exists(vf):
+            sid=f'{lid}_vocab'
+            L['vocabSections']=[{'id':sid,'title':'Từ vựng, cụm từ B2+ trong đề','sortOrder':0}]
+            L['words']=[{'id':f'{lid}w{k}','english':w['en'].strip(),'vietnamese':w['vi'].strip(),'ipa':w.get('ipa','').strip(),
+                         'partsOfSpeech':w.get('pos','').strip(),'example':w.get('ex','').strip(),'viexample':w.get('exvi','').strip(),
+                         'explanation':('CEFR '+w['cefr']) if w.get('cefr') else '','sectionId':sid}
+                        for k,w in enumerate(json.load(open(vf,encoding='utf8')),1)]
     n=len(json.dumps(L,ensure_ascii=False).encode('utf8'))
     for s in secs: assert len(json.dumps(s,ensure_ascii=False).encode('utf8'))<900_000,(d,s['title'])
     if cur and size+n>maxmb*1e6: packs.append(cur); cur=[]; size=0

@@ -60,6 +60,8 @@ export interface WordBankGapFillExerciseProps {
   onAnswersChange?: (quizId: string, answers: Record<string, string>) => void;
   onRequireAuth?: () => void;
   onRefresh?: () => void;
+  /** Chế độ bài thi: undefined = bình thường; false = đang làm (ẩn nút kiểm tra); true = đã nộp (hiện kết quả) */
+  examSubmitted?: boolean;
 }
 
 export default function WordBankGapFillExercise({
@@ -71,7 +73,9 @@ export default function WordBankGapFillExercise({
   onAnswersChange,
   onRequireAuth,
   onRefresh,
+  examSubmitted,
 }: WordBankGapFillExerciseProps) {
+  const examMode = examSubmitted !== undefined;
   const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers || {});
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [showAnswers, setShowAnswers] = useState(false);
@@ -396,7 +400,14 @@ export default function WordBankGapFillExercise({
     onSubmit: handleSubmit,
     onReset: handleReset,
     isSubmitted,
+    disabled: examMode,
   });
+
+  useEffect(() => {
+    if (examSubmitted === undefined) return;
+    setIsSubmitted(examSubmitted);
+    setShowAnswers(examSubmitted);
+  }, [examSubmitted]);
 
   return (
     <div ref={containerRef} data-exercise-container="true" id={`wordbank-exercise-${quiz.id}`} className="space-y-1">
@@ -649,14 +660,14 @@ export default function WordBankGapFillExercise({
       )}
 
       {/* Control Buttons */}
-      {isSubmitted && (
+      {isSubmitted && !examMode && (
         <CongratulationBanner
           scorePercent={totalGapsCount > 0 ? Math.round((correctGapsCount / totalGapsCount) * 100) : 0}
           correctCount={correctGapsCount}
           totalCount={totalGapsCount}
         />
       )}
-      <div className="flex items-center gap-3 pt-3">
+      {!examMode && <div className="flex items-center gap-3 pt-3">
         {!isSubmitted ? (
           <button
             onClick={handleSubmit}
@@ -696,7 +707,7 @@ export default function WordBankGapFillExercise({
             / {totalGapsCount} (gaps)
           </div>
         )}
-      </div>
+      </div>}
 
       {/* Teacher Edit Modal */}
       {showEditModal && (

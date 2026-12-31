@@ -66,6 +66,7 @@ import PictureExercise, { SectionMedia, isPictureType, pictureStats } from "../c
 import { isCorrectAnswer } from "../utils/quizHelpers";
 import { trackOpenLesson } from "../utils/analytics";
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
+import ExamSubmitBar, { ExamSectionResult, examQuestionLabel } from "../components/exercises/ExamSubmitBar";
 
 const getRandom3Char = () => {
   const chars = "abcdefghijklmnopqrstuvwxyz0123456789";
@@ -613,6 +614,13 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
   const [fillInAnswers, setFillInAnswers] = useState<
     Record<string, Record<string, string>>
   >({});
+
+  // Bài học dạng đề thi: nộp bài mới chấm
+  const [examSubmitted, setExamSubmitted] = useState(false);
+  const [examRound, setExamRound] = useState(0);
+  useEffect(() => {
+    setExamSubmitted(!!lessonId && localStorage.getItem(`examSubmitted_${lessonId}`) === "1");
+  }, [lessonId]);
 
   // Word Info Modal State
   const [selectedWord, setSelectedWord] = useState<Word | null>(null);
@@ -1224,6 +1232,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     if (collapsedSections[id] !== undefined) {
       return collapsedSections[id];
     }
+    if (lesson?.exam && quizSections.some((q) => q.id === id)) return false;
     return true;
   };
 
@@ -1693,6 +1702,48 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
     }
   }
 
+  const examResults: ExamSectionResult[] = lesson?.exam
+    ? quizSections.map((quiz) => {
+        const st = getQuizCorrectCount(quiz, quizAnswers, scrambledAnswers, inlineChoiceAnswers, fillInAnswers);
+        const isMcq = !quiz.type || quiz.type === "imported" || quiz.type === "manual";
+        const qa = quizAnswers[quiz.id] || {};
+        const L = "ABCDEFGH";
+        const wrong = isMcq
+          ? (quiz.questions || [])
+              .map((q, i) => ({ q, i }))
+              .filter(({ q, i }) => qa[i] !== q.correctAnswerIndex)
+              .map(({ q, i }) => ({
+                id: q.id,
+                label: examQuestionLabel(q.question, i),
+                yours: qa[i] !== undefined ? L[qa[i]] : undefined,
+                right: L[q.correctAnswerIndex] || "",
+              }))
+          : [];
+        const answered = isMcq
+          ? Object.keys(qa).length
+          : Object.values(fillInAnswers[quiz.id] || {}).filter((v) => String(v || "").trim()).length;
+        return { quiz, correct: st.correct, total: st.total, answered, wrong };
+      })
+    : [];
+
+  const submitExam = () => {
+    setExamSubmitted(true);
+    if (lessonId) localStorage.setItem(`examSubmitted_${lessonId}`, "1");
+  };
+
+  const retryExam = () => {
+    const ids = new Set(quizSections.map((q) => q.id));
+    const strip = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).filter(([k]) => !ids.has(k)));
+    const q2 = strip(quizAnswers), f2 = strip(fillInAnswers);
+    setQuizAnswers(q2);
+    setFillInAnswers(f2);
+    saveLessonProgress(q2, scrambledAnswers, inlineChoiceAnswers, f2);
+    setExamSubmitted(false);
+    if (lessonId) localStorage.removeItem(`examSubmitted_${lessonId}`);
+    setExamRound((r) => r + 1);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   if (!hasAccess) {
     return (
       <InboxPlz
@@ -1745,7 +1796,8 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
         const renderQuizCard = (quiz: QuizSection) => (
           <div
             key={quiz.id}
-            className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden"
+            id={`quiz-${quiz.id}`}
+            className="bg-white rounded-xl border border-slate-800 shadow-sm overflow-hidden scroll-mt-20"
           >
             <div
               className="py-2 px-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-1 cursor-pointer"
@@ -1903,6 +1955,7 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                 )}
                 
                 {(() => {
+                  if (lesson?.exam && !examSubmitted) return null;
                   const stats = getQuizCorrectCount(quiz, quizAnswers, scrambledAnswers, inlineChoiceAnswers, fillInAnswers);
                   const isDone = stats.correct === stats.total && stats.total > 0;
                   return (
@@ -2035,6 +2088,8 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   />
                 ) : quiz.type === "word_bank_gap_fill" ? (
                   <WordBankGapFillExercise
+                    key={`${quiz.id}_${examRound}`}
+                    examSubmitted={lesson?.exam ? examSubmitted : undefined}
                     quiz={quiz}
                     user={user}
                     courseId={courseId}
@@ -2103,6 +2158,8 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   />
                 ) : quiz.type === "key_word_transformation" ? (
                   <KeyWordTransformation
+                    key={`${quiz.id}_${examRound}`}
+                    examSubmitted={lesson?.exam ? examSubmitted : undefined}
                     quiz={quiz}
                     user={user}
                     courseId={courseId}
@@ -2171,6 +2228,8 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
                   />
                 ) : (
                   <MultipleChoiceExercise
+                    key={`${quiz.id}_${examRound}`}
+                    examSubmitted={lesson?.exam ? examSubmitted : undefined}
                     quiz={quiz}
                     user={user}
                     courseId={courseId}
@@ -2385,6 +2444,16 @@ export default function LessonPage({ user, onRequireAuth }: { user: UserProfile 
             </div>
           </div>
         )}
+
+      {lesson?.exam && examResults.length > 0 && (
+        <ExamSubmitBar
+          results={examResults}
+          scale={lesson.exam.scale || 10}
+          submitted={examSubmitted}
+          onSubmit={submitExam}
+          onRetry={retryExam}
+        />
+      )}
 
       {/* COLLAPSE ALL SECTIONS */}
       <button

@@ -92,6 +92,8 @@ export interface Lesson {
   readingAudioUrl?: string;
   readingImageUrl?: string;
   readingTitle?: string;
+  /** Bài học là một đề thi: nộp bài mới chấm, điểm theo thang `scale` (mặc định 10) */
+  exam?: { scale?: number; minutes?: number };
   vocabularyTitle?: string;
   sentencesTitle?: string;
   sentencesConfig?: {

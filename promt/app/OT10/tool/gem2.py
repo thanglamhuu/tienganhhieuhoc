@@ -73,7 +73,7 @@ def chunks(cd,only=None,mode='blind'):
     jobs=[]
     for n,c in enumerate(out,1):
         body={'mcq':MCQFIX if mode=='fix' else MCQ,'fill':FILL,'rewrite':REW}[c['kind']]
-        jid=f"{base}#{'fix' if mode=='fix' else ''}{n}"
+        jid=f"{base}#{('fix'+os.environ.get('ROUND','')+'_') if mode=='fix' else ''}{n}"
         jobs.append({'id':jid,'prompt':HEAD.format(lesson=d['lesson'])+body+"\n"+"\n".join(c['lines'])})
     return jobs
 def cmd_jobs(out,dirs,mode='blind'):
@@ -96,17 +96,17 @@ def cmd_apply(res,dirs):
     R=json.load(open(res,encoding='utf-8-sig'))
     for cd in dirs:
         base=os.path.basename(cd.rstrip('/\\')); d=load(cd); os.makedirs(f'{cd}/gemini',exist_ok=True)
-        mine={k:v for k,v in R.items() if k.split('#')[0]==base}
+        mine={k:v for k,v in R.items() if k.split('#')[0]==base and not k.endswith('#v')}
         valid={f"{e['id']}.{i}" for e in d['exercises'] for i in range(1,len(e['items'])+1)}
         got={}
         for k in sorted(mine,key=lambda k:('fix' in k,k)):     # job fix ghi đè sau cùng
             try: arr=json.loads(mine[k])
             except Exception as e: print(base,k,'JSON lỗi',e); continue
             for x in arr:
-                n=str(x.get('n'))
+                x['_job']=k; n=str(x.get('n'))
                 if n not in valid and re.match(r'^E\d',n) and 'BT'+n[1:] in valid: n='BT'+n[1:]
                 if n in valid and (n not in got or 'fix' in k): got[n]=x
-        mm={}; miss=[]
+        mm={}; miss=[]; doubt=[]
         notes=d.get('item_notes',{})
         for ex in d['exercises']:
             arr=[]
@@ -114,17 +114,27 @@ def cmd_apply(res,dirs):
                 nid=f"{ex['id']}.{i}"; x=got.get(nid)
                 if not x: miss.append(nid); continue
                 x=dict(x); x['n']=i
+                ov=d.get('gem_override',{}).get(ex['id'],{}).get(str(i))
+                if ov: x.update(ov)
+                elif re.search(r'Theo đáp án đã cho|tuy nhiên|Tuy nhiên', str(x.get('explain',''))) and 'fix' in str(x.get('_job','')): doubt.append(nid)
                 if ex['kind']=='mcq':
                     a=it[2]; ga=(x.get('answer') or '').strip()[:1].upper()
                     if ga!=a and str(i) not in notes.get(ex['id'],{}): mm[nid]={'key':a,'gemini':ga,'check':x.get('check',''),'q':it[0][:160],'opts':it[1]}
                     x['answer']=ga or a
-                arr.append(x)
+                x.pop('_job',None); arr.append(x)
             if len(arr)==len(ex['items']):
                 json.dump(arr,open(f"{cd}/gemini/{ex['id']}_gemini.json",'w',encoding='utf8'),ensure_ascii=False,indent=1)
         json.dump(mm,open(f'{cd}/gemini/_mismatch.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
         json.dump(miss,open(f'{cd}/gemini/_missing.json','w',encoding='utf8'),ensure_ascii=False)
         checks={k:v.get('check') for k,v in got.items() if v.get('check')}
         json.dump(checks,open(f'{cd}/gemini/_checks.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+        json.dump(doubt,open(f'{cd}/gemini/_doubt.json','w',encoding='utf8'),ensure_ascii=False)
+        rdp=f'{cd}/gemini/_redo.json'
+        if os.path.exists(rdp):
+            fixed={str(x.get('n')) for k in mine if '#fix' in k for x in (json.loads(mine[k]) if mine[k] else [])}
+            rd=[r for r in json.load(open(rdp,encoding='utf8')) if r not in fixed]
+            json.dump(rd,open(rdp,'w',encoding='utf8'))
+        print(f"{base}: nghi ngờ {doubt}" if doubt else '',end='')
         print(f"{base}: {len(got)} câu có kết quả, thiếu {len(miss)}{(' '+','.join(miss[:8])) if miss else ''}, lệch {len(mm)}, check {len(checks)}")
 if __name__=='__main__':
     c=sys.argv[1]
