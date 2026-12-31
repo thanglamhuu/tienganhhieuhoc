@@ -462,7 +462,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   });
   const hasYears = Object.keys(yearCounts).length > 0;
   const yearChips = hasYears
-    ? Array.from(new Set(["2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts)])).sort((a, b) => b.localeCompare(a))
+    ? Array.from(new Set(["2021", "2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts)])).sort((a, b) => b.localeCompare(a))
     : [];
   const shownLessons = lessons
     .map((lesson, idx) => ({ lesson, idx }))
