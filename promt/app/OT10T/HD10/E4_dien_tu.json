@@ -1,0 +1,85 @@
+{
+ "title": "Câu 16–20. Cho dạng đúng của từ trong ngoặc",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e4_1",
+   "sentence": "Câu 16. Reading books regularly can improve your [gap] skills. (READ)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "reading"
+     ],
+     "explanation": "📌 Practice test 10 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 139–143 Trước danh từ 'skills' cần một danh từ/danh động từ tạo thành cụm danh từ chỉ kỹ năng đọc (reading skills)."
+    }
+   ],
+   "hint": "Cần một danh từ ghép hoặc danh động từ đứng trước danh từ 'skills' để chỉ loại kỹ năng.",
+   "translation": "Dịch: Đọc sách thường xuyên có thể cải thiện kỹ năng đọc của bạn."
+  },
+  {
+   "id": "e4_2",
+   "sentence": "Câu 17. The students were [gap] when their trip was canceled due to the storm. (DISAPPOINT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "disappointed"
+     ],
+     "explanation": "Chủ ngữ 'The students' là người nhận cảm xúc nên dùng tính từ phân từ quá khứ 'disappointed' sau 'were'."
+    }
+   ],
+   "hint": "Sau động từ liên kết 'were' chỉ cảm xúc của người, dùng tính từ đuôi -ed.",
+   "translation": "Dịch: Các học sinh đã rất thất vọng khi chuyến đi bị hủy do bão."
+  },
+  {
+   "id": "e4_3",
+   "sentence": "Câu 18. Recycling is an important step in protecting the [gap]. (ENVIRONMENTAL)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "environment"
+     ],
+     "explanation": "Sau 'the' cần danh từ 'environment' để chỉ môi trường tự nhiên cần được bảo vệ."
+    }
+   ],
+   "hint": "Sau mạo từ xác định 'the' cần một danh từ chỉ đối tượng được bảo vệ.",
+   "translation": "Dịch: Tái chế là một bước quan trọng trong việc bảo vệ môi trường."
+  },
+  {
+   "id": "e4_4",
+   "sentence": "Câu 19. The [gap] of the festival attracted many visitors from around the country. (ORGANIZE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "organization",
+      "organisation"
+     ],
+     "explanation": "Cấu trúc 'The + N + of + N' yêu cầu danh từ 'organization' (hoặc 'organisation' theo Anh-Anh)."
+    }
+   ],
+   "hint": "Sau mạo từ 'The' và trước giới từ 'of' cần danh từ chỉ sự kiện hoặc công tác tổ chức.",
+   "translation": "Dịch: Việc tổ chức lễ hội đã thu hút nhiều du khách từ khắp cả nước."
+  },
+  {
+   "id": "e4_5",
+   "sentence": "Câu 20. She performed so [gap] that the audience gave her a standing ovation. (BEAUTY)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautifully"
+     ],
+     "explanation": "Động từ thường 'performed' cần trạng từ 'beautifully' để diễn tả cách biểu diễn hay, đẹp mắt."
+    }
+   ],
+   "hint": "Sau 'so' và động từ thường 'performed', dùng trạng từ để bổ nghĩa cho cách thức biểu diễn.",
+   "translation": "Dịch: Cô ấy biểu diễn hay đến mức khán giả đã đứng dậy vỗ tay tán thưởng."
+  }
+ ]
+}

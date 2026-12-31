@@ -1,0 +1,42 @@
+{
+ "lesson": "Đề ôn tập số 10 – Sách Hướng dẫn ôn tập thi vào 10 (NXBGD)",
+ "description": "Practice test 10 (PHẦN B. ĐỀ ÔN LUYỆN) trong sách Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh theo CT GDPT 2018 – NXB Giáo dục Việt Nam.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Ngữ âm: phát âm phần gạch chân"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Ngữ âm: trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–15. Ngữ pháp và từ vựng"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 16–20. Cho dạng đúng của từ trong ngoặc"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Điền từ trong khung vào đoạn văn: E-waste"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Teamwork and communication skills"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–45. Viết lại câu cùng nghĩa"
+  }
+ ]
+}

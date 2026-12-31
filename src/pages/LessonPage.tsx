@@ -553,7 +553,7 @@ const calculateDetailedSectionBreakdown = (
   });
 };
 
-const getQuizCorrectCount = (
+export const getQuizCorrectCount = (
   quiz: QuizSection,
   qAns: Record<string, Record<number, number>>,
   sAns: Record<string, Record<string, boolean>>,

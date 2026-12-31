@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Sắp xếp chuỗi sự kiện theo trình tự thời gian: háo hức ban đầu -> phát hiện quên bản đồ -> đến làng và gặp sự cố.",
+  "explain": "Câu **b** nêu tâm trạng háo hức trước chuyến đi, **c** nêu sự cố quên bản đồ ngay khi rời thành phố, rồi **a** là kết quả khi tới làng (căn cứ: *\"I was excited...\"*, *\"The moment I left...\"*, *\"After a long journey...\"*). Các thứ tự **A**, **B**, **C** làm đứt mạch nguyên nhân - kết quả. Chọn **D**.",
+  "vi": "Tôi rất háo hức được ngắm những ngôi nhà truyền thống và cảnh đẹp. Ngay khi rời thành phố, tôi nhận ra mình đã để quên bản đồ ở khách sạn. Sau một hành trình dài, tôi cuối cùng cũng tới ngôi làng, nhưng thật bất ngờ là mọi thứ đều đóng cửa vì lễ hội địa phương."
+ },
+ {
+  "n": 2,
+  "answer": "D",
+  "check": "",
+  "hint": "Đối chiếu với chi tiết 'everything was closed' ở câu (a) để chọn câu kết hợp logic nhất.",
+  "explain": "Vì mọi thứ ở làng đều đóng cửa do lễ hội nên kết cục hợp lý nhất là phải quay về thành phố mà chưa xem được gì (**D**). **A** và **C** mâu thuẫn với việc mọi thứ đóng cửa, còn **B** không giải quyết được vấn đề đóng cửa. Chọn **D**.",
+  "vi": "Thật không may, tôi đã phải quay trở lại thành phố mà không xem được gì cả."
+ }
+]

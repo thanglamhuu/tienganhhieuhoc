@@ -511,5 +511,15 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "3": {
+    "answer": "C",
+    "hint": "Football ở đây là quả bóng — danh từ đếm được số ít, chưa xác định cụ thể.",
+    "explain": "Trong câu *Players should bring ___ football and sports shoes*, **football** nghĩa là **quả bóng** (danh từ đếm được, số ít, nhắc lần đầu, không xác định) nên cần mạo từ **a** → *a football*. **the** dùng khi đã xác định quả bóng nào; **an** đứng trước âm nguyên âm, mà *football* bắt đầu bằng phụ âm /f/; **Ø** không được vì danh từ đếm được số ít không thể đứng trơ (chỉ bỏ mạo từ khi *football* là tên môn thể thao, như *play football*).",
+    "vi": "Người chơi nên mang một quả bóng và giày thể thao đến mỗi buổi tập."
+   }
+  }
+ }
 }

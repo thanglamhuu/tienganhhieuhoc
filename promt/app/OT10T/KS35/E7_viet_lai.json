@@ -1,0 +1,81 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The doctor advised my uncle to stop smoking.",
+   "keyword": "",
+   "secondSentenceTemplate": "The doctor suggested ______",
+   "answer": "The doctor suggested that my uncle should stop smoking.",
+   "acceptedAnswers": [
+    "The doctor suggested that my uncle should stop smoking.",
+    "that my uncle should stop smoking.",
+    "The doctor suggested that my uncle stop smoking.",
+    "that my uncle stop smoking.",
+    "The doctor suggested my uncle should stop smoking.",
+    "my uncle should stop smoking.",
+    "The doctor suggested my uncle stop smoking.",
+    "my uncle stop smoking."
+   ],
+   "explanation": "📌 Practice Test 17 – phần II “18 đề năm học 2026–2027”, tài liệu đề mẫu các phường Hà Nội 2026–2027\nĐộng từ 'suggest' không đi trực tiếp với 'tân ngữ + to V' như 'advise', mà thường dùng mệnh đề 'that + S + (should) + V nguyên thể'. Lưu ý các dạng 'my uncle should stop...' trong đáp án mẫu mang tính khẩu ngữ/biến thể, chuẩn ngữ pháp thi đại trà là mệnh đề có 'that'.",
+   "hint": "Dùng cấu trúc 'suggest + that + S + (should) + V_inf' hoặc 'suggest + V-ing' (nếu không cần nêu rõ chủ ngữ, nhưng ở đây có tân ngữ 'my uncle').",
+   "translation": "Dịch: Bác sĩ đề nghị rằng chú tôi nên bỏ hút thuốc."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The fact that Jamie completed the marathon impressed everyone.",
+   "keyword": "",
+   "secondSentenceTemplate": "Everyone was impressed by ______",
+   "answer": "Everyone was impressed by Jamie's completion of the marathon.",
+   "acceptedAnswers": [
+    "Everyone was impressed by Jamie's completion of the marathon.",
+    "Jamie's completion of the marathon.",
+    "Everyone was impressed by the fact that Jamie completed the marathon.",
+    "the fact that Jamie completed the marathon."
+   ],
+   "explanation": "Cấu trúc 'be impressed by' đứng sau giới từ 'by' nên cần danh từ, cụm danh từ sở hữu cách hoặc 'the fact that + mệnh đề'. Cả hai đáp án đều giữ đúng nghĩa gốc và ngữ pháp chuẩn.",
+   "hint": "Chuyển câu chủ động sang bị động với 'be impressed by + cụm danh từ / V-ing / the fact that...'.",
+   "translation": "Dịch: Mọi người đều ấn tượng trước việc Jamie đã hoàn thành cuộc chạy marathon."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 39. We attended the tree planting ceremony although the weather was awful.",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite the awful weather, we attended the tree planting ceremony.",
+   "acceptedAnswers": [
+    "Despite the awful weather, we attended the tree planting ceremony.",
+    "the awful weather, we attended the tree planting ceremony.",
+    "Despite the fact that the weather was awful, we attended the tree planting ceremony.",
+    "the fact that the weather was awful, we attended the tree planting ceremony."
+   ],
+   "explanation": "Giới từ 'Despite' không đi trực tiếp với mệnh đề chủ-vị mà cần cụm danh từ ('the awful weather') hoặc 'the fact that + mệnh đề'. Giữ nguyên thì quá khứ đơn ở mệnh đề chính để bảo toàn nghĩa.",
+   "hint": "Thay mệnh đề nhượng bộ 'although + S + V' bằng 'Despite + cụm danh từ / V-ing / the fact that + mệnh đề'.",
+   "translation": "Dịch: Bất chấp thời tiết tệ, chúng tôi vẫn tham dự lễ trồng cây."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 40. We bought this house; then we renovated it.",
+   "keyword": "",
+   "secondSentenceTemplate": "After ______",
+   "answer": "After buying this house, we renovated it.",
+   "acceptedAnswers": [
+    "After buying this house, we renovated it.",
+    "buying this house, we renovated it.",
+    "After we bought this house, we renovated it.",
+    "we bought this house, we renovated it.",
+    "After we had bought this house, we renovated it.",
+    "we had bought this house, we renovated it."
+   ],
+   "explanation": "Khi hai hành động có cùng chủ ngữ 'we', 'After' có thể rút gọn thành 'After + V-ing' hoặc giữ mệnh đề đầy đủ 'After + S + V'. Dùng quá khứ hoàn thành ('had bought') nhấn mạnh hành động mua nhà xảy ra trước khi sửa chữa.",
+   "hint": "Dùng liên từ 'After' kết hợp với V-ing (khi hai vế cùng chủ ngữ) hoặc mệnh đề quá khứ đơn / quá khứ hoàn thành.",
+   "translation": "Dịch: Sau khi mua ngôi nhà này, chúng tôi đã sửa chữa lại nó."
+  }
+ ]
+}

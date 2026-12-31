@@ -1,0 +1,173 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. My father started working in this company 3 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father has ______",
+   "answer": "My father has worked in this company for 3 years.",
+   "acceptedAnswers": [
+    "My father has worked in this company for 3 years.",
+    "worked in this company for 3 years.",
+    "My father has been working in this company for 3 years.",
+    "been working in this company for 3 years.",
+    "My father has worked in this company for three years.",
+    "worked in this company for three years.",
+    "My father has been working in this company for three years.",
+    "been working in this company for three years."
+   ],
+   "explanation": "📌 Practice test 10 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 139–143\nChuyển từ \"S + started + V-ing/to V + thời gian ago\" sang \"S + has/have + V3/ed (hoặc been V-ing) + for + khoảng thời gian\". Đáp án đã cho đủ các dạng đúng và tự nhiên.",
+   "hint": "Dùng thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với \"for\" để diễn tả hành động bắt đầu ở quá khứ và kéo dài đến hiện tại.",
+   "translation": "Dịch: Bố tôi đã làm việc ở công ty này được 3 năm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. My mother was cooking dinner when the strange man came.",
+   "keyword": "",
+   "secondSentenceTemplate": "While ______",
+   "answer": "While my mother was cooking dinner, the strange man came.",
+   "acceptedAnswers": [
+    "While my mother was cooking dinner, the strange man came.",
+    "my mother was cooking dinner, the strange man came."
+   ],
+   "explanation": "Cấu trúc \"While + S + was/were + V-ing, S + V2/ed\" diễn tả một hành động kéo dài thì có hành động khác xen vào. Khi viết lại cần giữ đúng chủ ngữ \"my mother\" thay vì đại từ \"she\".",
+   "hint": "Dùng liên từ \"While\" trước mệnh đề chỉ hành động đang diễn ra ở quá khứ tiếp diễn, mệnh đề còn lại chia quá khứ đơn.",
+   "translation": "Dịch: Trong khi mẹ tôi đang nấu bữa tối thì người đàn ông lạ mặt đến."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. The movie was so boring that I fell asleep.",
+   "keyword": "",
+   "secondSentenceTemplate": "The movie was too ______",
+   "answer": "The movie was too boring for me to stay awake.",
+   "acceptedAnswers": [
+    "The movie was too boring for me to stay awake.",
+    "boring for me to stay awake.",
+    "The movie was too boring for me to keep awake.",
+    "boring for me to keep awake.",
+    "The movie was too boring for me to watch.",
+    "boring for me to watch."
+   ],
+   "explanation": "⚠️ Answer keys ghi “It was such a boring movie that I fell asleep.” – không khớp phần đầu “The movie was too” cho trong đề; đáp án theo phần đầu: “The movie was too boring for me to stay awake.”\nCấu trúc \"too + tính từ + (for somebody) + to V\" mang nghĩa quá đến mức không thể làm gì. Các đáp án gợi ý đều hợp nghĩa ngữ cảnh, dù trong đề thi lớp 10 \"for me to watch\" ít tự nhiên hơn \"to stay/keep awake\".",
+   "hint": "Chuyển cấu trúc \"so + adj + that\" sang \"too + adj + (for + O) + to V\" với ý phủ định tương đương.",
+   "translation": "Dịch: Bộ phim quá chán đến mức tôi không thể giữ tỉnh táo."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. If you don't water the plants, they will die.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you water the plants, they will die.",
+   "acceptedAnswers": [
+    "Unless you water the plants, they will die.",
+    "you water the plants, they will die."
+   ],
+   "explanation": "\"Unless\" có nghĩa là \"trừ khi\" (tương đương \"If ... not\"), nên mệnh đề sau \"Unless\" chia khẳng định \"you water\". Mệnh đề chính \"they will die\" giữ nguyên.",
+   "hint": "Thay mệnh đề điều kiện phủ định \"If ... not\" bằng \"Unless\" và giữ động từ ở thể khẳng định.",
+   "translation": "Dịch: Trừ khi bạn tưới nước cho cây, chúng sẽ chết."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. John was very tired, but he still helped his friend move.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although John was very tired, he still helped his friend move.",
+   "acceptedAnswers": [
+    "Although John was very tired, he still helped his friend move.",
+    "John was very tired, he still helped his friend move."
+   ],
+   "explanation": "Cấu trúc \"Although + S + V, S + V\" nối hai ý tương phản trong cùng một câu. Bỏ \"but\" ở mệnh đề sau để tránh lặp từ nối.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ \"Although\" trước mệnh đề chủ ngữ - động từ thay cho \"but\".",
+   "translation": "Dịch: Mặc dù John rất mệt, anh ấy vẫn giúp bạn chuyển nhà."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. He missed the bus because he got up late.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of getting up late, he missed the bus.",
+   "acceptedAnswers": [
+    "Because of getting up late, he missed the bus.",
+    "getting up late, he missed the bus.",
+    "Because of his getting up late, he missed the bus.",
+    "his getting up late, he missed the bus.",
+    "Because of his late getting up, he missed the bus.",
+    "his late getting up, he missed the bus."
+   ],
+   "explanation": "Cấu trúc \"Because of + V-ing / cụm danh từ\" dùng để nêu lý do. Các đáp án \"getting up late\" và \"his getting up late\" đều đúng ngữ pháp.",
+   "hint": "Chuyển mệnh đề chỉ nguyên nhân \"because + S + V\" thành cụm danh từ/danh động từ sau \"Because of\".",
+   "translation": "Dịch: Vì dậy muộn nên anh ấy đã lỡ xe buýt."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. Why don't we go for a walk in the park after dinner?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest that ______",
+   "answer": "I suggest that we go for a walk in the park after dinner.",
+   "acceptedAnswers": [
+    "I suggest that we go for a walk in the park after dinner.",
+    "we go for a walk in the park after dinner.",
+    "I suggest that we should go for a walk in the park after dinner.",
+    "we should go for a walk in the park after dinner."
+   ],
+   "explanation": "Cấu trúc \"suggest that + S + (should) + V (bare infinitive)\" dùng để đưa ra lời đề nghị cùng làm gì. Đây là cách viết lại chuẩn của \"Why don't we + V?\".",
+   "hint": "Dùng mệnh đề \"that\" sau \"suggest\" với động từ nguyên mẫu không \"to\" hoặc \"should + V\".",
+   "translation": "Dịch: Tôi đề nghị chúng ta đi dạo trong công viên sau bữa tối."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. The woman is a famous artist. Her paintings are displayed in the museum.",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman whose ______",
+   "answer": "The woman whose paintings are displayed in the museum is a famous artist.",
+   "acceptedAnswers": [
+    "The woman whose paintings are displayed in the museum is a famous artist.",
+    "paintings are displayed in the museum is a famous artist."
+   ],
+   "explanation": "Mệnh đề quan hệ \"whose paintings are displayed in the museum\" bổ nghĩa trực tiếp cho \"The woman\". Động từ chính của câu vẫn là \"is\" ở cuối mệnh đề chính.",
+   "hint": "Dùng đại từ quan hệ sở hữu \"whose\" để gộp hai câu có quan hệ sở hữu \"Her paintings\".",
+   "translation": "Dịch: Người phụ nữ có tranh được trưng bày trong bảo tàng là một họa sĩ nổi tiếng."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. It's a shame! She can't join us for the trip this summer.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish she could join us for the trip this summer.",
+   "acceptedAnswers": [
+    "I wish she could join us for the trip this summer.",
+    "she could join us for the trip this summer."
+   ],
+   "explanation": "Cấu trúc \"S + wish(es) + S + could + V\" diễn tả mong ước trái với khả năng thực tế ở hiện tại. Đổi \"can't join\" thành \"could join\".",
+   "hint": "Dùng câu ước loại 2 (\"wish + S + could/would + V\") cho điều không có thật ở hiện tại hoặc tương lai gần.",
+   "translation": "Dịch: Tôi ước cô ấy có thể tham gia chuyến đi cùng chúng ta vào mùa hè này."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. \"What time does the train leave?\" she asked the ticket officer.",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked the ticket officer ______",
+   "answer": "She asked the ticket officer what time the train left.",
+   "acceptedAnswers": [
+    "She asked the ticket officer what time the train left.",
+    "what time the train left."
+   ],
+   "explanation": "Trong câu hỏi gián tiếp \"asked + O + wh-word + S + V\", không đảo trợ động từ \"does\" và lùi thì từ hiện tại đơn \"leaves\" thành quá khứ đơn \"left\".",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp: giữ từ để hỏi, đưa về trật tự khẳng định và lùi thì.",
+   "translation": "Dịch: Cô ấy hỏi nhân viên bán vé mấy giờ tàu khởi hành."
+  }
+ ]
+}

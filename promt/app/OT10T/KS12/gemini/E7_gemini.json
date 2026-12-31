@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Đối chiếu từng phương án với toàn bộ 3 đoạn văn để tìm chi tiết không hề được nhắc tới.",
+  "explain": "**C** đúng vì bài đọc không hề đề cập đến việc mua sách giá rẻ ở Bắc Mỹ. **A** có ở đoạn 1, **B** có ở đoạn 2 và **D** có ở đoạn 3 nên đều được nhắc tới.",
+  "vi": "Câu hỏi: Tác giả nhắc đến tất cả những điều sau đây NGOẠI TRỪ... -> C. nơi mua sách giá rẻ ở Bắc Mỹ."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu chứa *The Kindle* ở đoạn 2 để xem tác dụng minh họa của từ này.",
+  "explain": "**B** đúng vì đoạn 2 viết: *The Kindle, released by the website Amazon, allows people to download books online and read them on the device.* **A**, **C** và **D** suy diễn cực đoan, không có trong bài.",
+  "vi": "Câu hỏi: Tại sao tác giả nhắc đến \"the Kindle\"? -> B. Để đưa ra ví dụ về một thiết bị đọc sách điện tử."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc câu chứa *inexpensive* ở đoạn 3: *Books bought electronically are inexpensive because they do not have to be printed.*",
+  "explain": "**C** đúng vì *inexpensive* đồng nghĩa với *cheap* (rẻ). **A** (*high-priced*) là trái nghĩa; **B** (*difficult*) và **D** (*in high demand*) không liên quan đến giá cả.",
+  "vi": "Câu hỏi: Từ inexpensive gần nghĩa nhất với... -> C. rẻ."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm nguyên nhân sách điện tử rẻ hơn ở đoạn 3 ngay sau từ *inexpensive*.",
+  "explain": "**A** đúng vì đoạn 3 nêu căn cứ: *Books bought electronically are inexpensive because they do not have to be printed.* **B**, **C** và **D** không phải lý do được nêu trong câu giải thích giá rẻ.",
+  "vi": "Câu hỏi: Tại sao sách điện tử rẻ hơn khi sử dụng? -> A. Vì chúng không phải được in ra."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Đại từ They ở đoạn 3 thay cho chủ ngữ của câu ngay trước nó (loại mua bằng hình thức điện tử, giá rẻ).",
+  "explain": "**D** đúng vì *They* thay thế cho *Books bought electronically* (*books*) ở câu trước: *They are stored in files and sold straight to the device.* **A**, **B** và **C** không thể được lưu trữ dưới dạng tệp tin để bán trực tiếp vào thiết bị.",
+  "vi": "Câu hỏi: Từ 'They' trong đoạn 3 ám chỉ... -> D. sách."
+ },
+ {
+  "n": 6,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc cụm *carry huge libraries* ở đoạn 3 và tìm từ trái nghĩa về kích thước.",
+  "explain": "**D** đúng vì *huge* (khổng lồ) trái nghĩa với *small* (nhỏ). **A** (*large*), **B** (*unlimited*) và **C** (*vast*) đều mang nét nghĩa lớn/rộng, không trái nghĩa.",
+  "vi": "Câu hỏi: Từ huge trong đoạn 3 trái nghĩa với... -> D. nhỏ."
+ }
+]

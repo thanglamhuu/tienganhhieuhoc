@@ -1,0 +1,197 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. I can't decide where we should go in the new neighbourhood.",
+   "keyword": "",
+   "secondSentenceTemplate": "I can't decide where ______",
+   "answer": "I can't decide where to go in the new neighbourhood.",
+   "acceptedAnswers": [
+    "I can't decide where to go in the new neighbourhood.",
+    "to go in the new neighbourhood.",
+    "I cannot decide where to go in the new neighbourhood.",
+    "I can't decide where to go in the new neighborhood.",
+    "to go in the new neighborhood.",
+    "I cannot decide where to go in the new neighborhood."
+   ],
+   "explanation": "📌 Practice test 8 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 131–135\nCấu trúc 'question word + to V' thay thế cho mệnh đề 'S + should + V' khi hai mệnh đề cùng chủ ngữ. Giữ nguyên phần còn lại của câu.",
+   "hint": "Dùng cấu trúc rút gọn mệnh đề nghi vấn với từ để hỏi + động từ nguyên thể có 'to'.",
+   "translation": "Dịch: Tôi không thể quyết định nên đi đâu ở khu phố mới."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. I don't have time for myself every day because of my hard work.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had time for myself every day.",
+   "acceptedAnswers": [
+    "I wish I had time for myself every day.",
+    "I had time for myself every day.",
+    "I wish I had time for myself every day because of my hard work.",
+    "I had time for myself every day because of my hard work.",
+    "I wish I had time for myself every day but my work is hard.",
+    "I had time for myself every day but my work is hard."
+   ],
+   "explanation": "Để nêu mong ước trái với thực tế hiện tại ('I don't have time'), ta dùng 'I wish + S + V2/ed'. Bỏ cụm nguyên nhân 'because of...' để câu gọn và tự nhiên.",
+   "hint": "Dùng câu ước ở hiện tại (wish + quá khứ đơn) để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước mỗi ngày mình có thời gian cho bản thân."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. If we finish our work early, we will have much free time.",
+   "keyword": "",
+   "secondSentenceTemplate": "The earlier ______",
+   "answer": "The earlier we finish our work, the more free time we will have.",
+   "acceptedAnswers": [
+    "The earlier we finish our work, the more free time we will have.",
+    "we finish our work, the more free time we will have."
+   ],
+   "explanation": "So sánh đồng tiến diễn tả mối quan hệ nhân quả tăng tiến giữa hai vế. 'Much free time' chuyển sang dạng so sánh hơn là 'more free time'.",
+   "hint": "Dùng cấu trúc so sánh kép 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' và đổi 'much' thành 'more'.",
+   "translation": "Dịch: Chúng ta hoàn thành công việc càng sớm thì càng có nhiều thời gian rảnh."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. Work hard or you can't pass the entrance exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you don't work hard, you can't pass the entrance exam.",
+   "acceptedAnswers": [
+    "If you don't work hard, you can't pass the entrance exam.",
+    "don't work hard, you can't pass the entrance exam.",
+    "If you do not work hard, you can't pass the entrance exam.",
+    "do not work hard, you can't pass the entrance exam.",
+    "If you don't work hard, you cannot pass the entrance exam.",
+    "don't work hard, you cannot pass the entrance exam.",
+    "If you do not work hard, you cannot pass the entrance exam.",
+    "do not work hard, you cannot pass the entrance exam.",
+    "If you don't work hard, you won't pass the entrance exam.",
+    "don't work hard, you won't pass the entrance exam.",
+    "If you do not work hard, you won't pass the entrance exam.",
+    "do not work hard, you won't pass the entrance exam.",
+    "If you don't work hard, you will not pass the entrance exam.",
+    "don't work hard, you will not pass the entrance exam."
+   ],
+   "explanation": "Mệnh lệnh kép 'V, or...' tương đương với câu điều kiện phủ định ở mệnh đề 'if'. Đổi 'Work hard' thành 'don't work hard' để giữ đúng nghĩa.",
+   "hint": "Dùng câu điều kiện loại 1 (If + hiện tại đơn, S + can/will/may + V nguyên thể) để diễn tả cảnh báo.",
+   "translation": "Dịch: Nếu bạn không chăm chỉ, bạn không thể đỗ kỳ thi tuyển sinh."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. I have never seen such an interesting horror film before.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is the first time ______",
+   "answer": "This is the first time I have seen such an interesting horror film.",
+   "acceptedAnswers": [
+    "This is the first time I have seen such an interesting horror film.",
+    "I have seen such an interesting horror film.",
+    "This is the first time I have ever seen such an interesting horror film.",
+    "I have ever seen such an interesting horror film.",
+    "This is the first time I've seen such an interesting horror film.",
+    "I've seen such an interesting horror film."
+   ],
+   "explanation": "Câu 'I have never seen... before' tương đương với 'This is the first time I have (ever) seen...'. Không thêm 'before' ở cuối câu.",
+   "hint": "Dùng cấu trúc 'This is the first time + S + have/has (ever) + V3/ed' để giữ nguyên thì hiện tại hoàn thành.",
+   "translation": "Dịch: Đây là lần đầu tiên tôi xem một bộ phim kinh dị thú vị như vậy."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. We went for a picnic because it was a perfect day.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was such ______",
+   "answer": "It was such a perfect day that we went for a picnic.",
+   "acceptedAnswers": [
+    "It was such a perfect day that we went for a picnic.",
+    "a perfect day that we went for a picnic."
+   ],
+   "explanation": "Cấu trúc 'such... that' nhấn mạnh mức độ của danh từ 'a perfect day' dẫn đến kết quả 'we went for a picnic'. Đổi 'because' thành 'that'.",
+   "hint": "Dùng cấu trúc 'such + (a/an) + adj + noun + that + S + V' để nối nguyên nhân - kết quả.",
+   "translation": "Dịch: Hôm đó là một ngày đẹp đến mức chúng tôi đã đi dã ngoại."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. We stayed in a luxury hotel on our holiday in Nha Trang.",
+   "keyword": "",
+   "secondSentenceTemplate": "The hotel ______",
+   "answer": "The hotel in which we stayed on our holiday in Nha Trang is luxury.",
+   "acceptedAnswers": [
+    "The hotel in which we stayed on our holiday in Nha Trang is luxury.",
+    "in which we stayed on our holiday in Nha Trang is luxury.",
+    "The hotel where we stayed on our holiday in Nha Trang is luxury.",
+    "where we stayed on our holiday in Nha Trang is luxury.",
+    "The hotel in which we stayed on our holiday in Nha Trang is luxurious.",
+    "in which we stayed on our holiday in Nha Trang is luxurious.",
+    "The hotel where we stayed on our holiday in Nha Trang is luxurious.",
+    "where we stayed on our holiday in Nha Trang is luxurious.",
+    "The hotel where we stayed on our holiday in Nha Trang was luxurious.",
+    "where we stayed on our holiday in Nha Trang was luxurious.",
+    "The hotel which we stayed in on our holiday in Nha Trang is luxurious.",
+    "which we stayed in on our holiday in Nha Trang is luxurious.",
+    "The hotel we stayed in on our holiday in Nha Trang is luxurious.",
+    "we stayed in on our holiday in Nha Trang is luxurious."
+   ],
+   "explanation": "Để nối hai ý về khách sạn trong quá khứ, dùng 'where' hoặc 'in which' cho mệnh đề quan hệ. Vị ngữ chính phải dùng tính từ 'luxurious' và thì quá khứ 'was'.",
+   "hint": "Dùng mệnh đề quan hệ chỉ nơi chốn ('where' hoặc 'in which') và chia động từ chính ở thì quá khứ đơn ('was luxurious').",
+   "translation": "Dịch: Khách sạn nơi chúng tôi đã ở trong kỳ nghỉ ở Nha Trang rất sang trọng."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. My little brother can speak English and French very well.",
+   "keyword": "",
+   "secondSentenceTemplate": "My little brother is ______",
+   "answer": "My little brother is bilingual in English and French.",
+   "acceptedAnswers": [
+    "My little brother is bilingual in English and French.",
+    "bilingual in English and French.",
+    "My little brother is fluent in English and French.",
+    "fluent in English and French.",
+    "My little brother is good at speaking English and French.",
+    "good at speaking English and French."
+   ],
+   "explanation": "Khả năng sử dụng thành thạo ngôn ngữ có thể diễn đạt bằng 'fluent in', 'bilingual in' hoặc 'good at + V-ing'. Chọn giới từ đúng với tính từ.",
+   "hint": "Dùng tính từ ghép/cụm tính từ đi với giới từ (như 'fluent in', 'bilingual in', 'good at + V-ing') thay cho 'can speak... very well'.",
+   "translation": "Dịch: Em trai tôi thông thạo cả tiếng Anh và tiếng Pháp."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. The man was driving on the road when his smartwatch notified an incoming call.",
+   "keyword": "",
+   "secondSentenceTemplate": "While ______",
+   "answer": "While the man was driving on the road, his smartwatch notified an incoming call.",
+   "acceptedAnswers": [
+    "While the man was driving on the road, his smartwatch notified an incoming call.",
+    "the man was driving on the road, his smartwatch notified an incoming call."
+   ],
+   "explanation": "'While' đứng đầu mệnh đề mô tả hành động kéo dài ('was driving'), theo sau là dấu phẩy và mệnh đề hành động xen vào ('notified'). Bỏ 'when'.",
+   "hint": "Dùng liên từ 'While' trước mệnh đề quá khứ tiếp diễn để chỉ hành động đang diễn ra thì có hành động khác xen vào.",
+   "translation": "Dịch: Trong khi người đàn ông đang lái xe trên đường, đồng hồ thông minh của ông ấy thông báo có cuộc gọi đến."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. My son always stays up late watching TV, so he is tired the next morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because my son always stays up late watching TV, he is tired the next morning.",
+   "acceptedAnswers": [
+    "Because my son always stays up late watching TV, he is tired the next morning.",
+    "my son always stays up late watching TV, he is tired the next morning."
+   ],
+   "explanation": "Liên từ 'Because' nêu nguyên nhân tương đương 'so' ở câu gốc. Trong tiếng Anh không dùng đồng thời 'Because' và 'so' trong cùng một câu ghép.",
+   "hint": "Đưa 'Because' lên đầu mệnh đề chỉ nguyên nhân và bỏ 'so' ở mệnh đề kết quả.",
+   "translation": "Dịch: Vì con trai tôi luôn thức khuya xem TV nên sáng hôm sau cháu bị mệt."
+  }
+ ]
+}

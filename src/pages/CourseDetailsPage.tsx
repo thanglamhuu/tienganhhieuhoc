@@ -28,6 +28,7 @@ import {
 import { db } from "../firebase";
 import { UserProfile, Course, Lesson } from "../types";
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
+import { courseTagStats } from "./TagPracticePage";
 
 export default function CourseDetailsPage({ user }: { user: UserProfile | null }) {
   const { courseId } = useParams<{ courseId: string }>();
@@ -472,6 +473,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
       return queryWords.every((w) => t.includes(w));
     });
   const filtering = !!lessonQuery.trim() || !!yearFilter;
+  const tagStats = courseTagStats(lessons);
 
   return (
     <div className="space-y-6">
@@ -704,6 +706,28 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
             </button>
           </div>
         </form>
+      )}
+
+      {tagStats.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 mb-3" aria-label="Luyện theo dạng bài">
+          <Link
+            to={`/courses/${courseId}/dang-bai`}
+            className="text-xs font-semibold text-emerald-700 hover:underline mr-1"
+          >
+            Luyện theo dạng bài:
+          </Link>
+          {tagStats.map(([t, st]) => (
+            <Link
+              key={t}
+              to={`/courses/${courseId}/dang-bai/${encodeURIComponent(t)}`}
+              className="px-3 py-1 rounded-full text-sm font-semibold border bg-white border-slate-300 text-slate-700 hover:border-emerald-500 hover:text-emerald-700 transition-colors"
+              title={`${st.sections} bài tập · ${st.questions} câu`}
+            >
+              {t}
+              <span className="ml-1 text-xs text-slate-400">{st.questions}</span>
+            </Link>
+          ))}
+        </div>
       )}
 
       {yearChips.length > 0 && (

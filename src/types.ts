@@ -94,6 +94,8 @@ export interface Lesson {
   readingTitle?: string;
   /** Bài học là một đề thi: nộp bài mới chấm, điểm theo thang `scale` (mặc định 10) */
   exam?: { scale?: number; minutes?: number };
+  /** Mục lục bài tập của bài (do gói nhập ghi), để lọc bài tập theo dạng mà không phải đọc từng section */
+  quizIndex?: { id: string; title: string; tags?: string[]; n?: number; tc?: Record<string, number> }[];
   vocabularyTitle?: string;
   sentencesTitle?: string;
   sentencesConfig?: {

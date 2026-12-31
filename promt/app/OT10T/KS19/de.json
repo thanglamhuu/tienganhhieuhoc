@@ -504,5 +504,15 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "8": {
+    "answer": "A",
+    "hint": "Lời hỏi thăm How are you doing? cần câu trả lời nói rõ mình thế nào.",
+    "explain": "Câu hỏi **How are you doing today?** hỏi về tình trạng của người nghe, nên câu đáp phù hợp nhất là trả lời trực tiếp: **I'm fine, thank you! It's a good day.** (Mình khỏe, cảm ơn! Hôm nay là một ngày tốt.). **Not much, just busy this week** đáp cho *What's up?/What's new?*; **No way! Are you keeping up?** không liên quan; **Yeah, thanks for asking!** chỉ đáp cho câu Yes/No, không trả lời *how*.",
+    "vi": "– “Chào Kevin! Hôm nay cậu thế nào? Mình mong mọi việc đều ổn.” – “Mình khỏe, cảm ơn cậu! Hôm nay là một ngày tốt.”"
+   }
+  }
+ }
 }

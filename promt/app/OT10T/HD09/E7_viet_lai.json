@@ -1,0 +1,183 @@
+{
+ "title": "Câu 36–45. Viết lại câu cùng nghĩa",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. We've never traveled by train before.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is ______",
+   "answer": "This is the first time we have traveled by train.",
+   "acceptedAnswers": [
+    "This is the first time we have traveled by train.",
+    "the first time we have traveled by train.",
+    "This is the first time we have travelled by train.",
+    "the first time we have travelled by train.",
+    "This is the first time we've traveled by train.",
+    "the first time we've traveled by train.",
+    "This is the first time we have ever traveled by train.",
+    "the first time we have ever traveled by train."
+   ],
+   "explanation": "📌 Practice test 9 – sách “Hướng dẫn ôn tập và làm bài thi vào lớp 10 môn Tiếng Anh (theo CT GDPT 2018)”, NXB Giáo dục Việt Nam, tr. 135–139\nCấu trúc 'This is the first time + S + have/has + V3/ed' diễn đạt trải nghiệm lần đầu tiên, tương đương với 'S + have/has never + V3/ed + before'.",
+   "hint": "Dùng cấu trúc chuyển từ thì hiện tại hoàn thành với 'never ... before' sang 'the first time + S + have/has (ever) + V3/ed'.",
+   "translation": "Dịch: Đây là lần đầu tiên chúng tôi đi tàu hỏa."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. It took us more than four hours to go to Da Nang city by coach.",
+   "keyword": "",
+   "secondSentenceTemplate": "We spent ______",
+   "answer": "We spent more than four hours going to Da Nang city by coach.",
+   "acceptedAnswers": [
+    "We spent more than four hours going to Da Nang city by coach.",
+    "more than four hours going to Da Nang city by coach.",
+    "We spent more than four hours traveling to Da Nang city by coach.",
+    "more than four hours traveling to Da Nang city by coach."
+   ],
+   "explanation": "Động từ 'spend' đi kèm khoảng thời gian và V-ing diễn tả chủ ngữ dành bao lâu làm việc gì. Có thể giữ 'go to' hoặc thay bằng 'travel to' tùy ngữ cảnh.",
+   "hint": "Dùng cấu trúc 'spend + thời gian + V-ing' để thay thế cho 'It took + tân ngữ + thời gian + to V'.",
+   "translation": "Dịch: Chúng tôi đã mất hơn bốn tiếng đi xe khách đến thành phố Đà Nẵng."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. I'm really excited about the English-speaking contest.",
+   "keyword": "",
+   "secondSentenceTemplate": "I'm looking ______",
+   "answer": "I'm looking forward to the English-speaking contest.",
+   "acceptedAnswers": [
+    "I'm looking forward to the English-speaking contest.",
+    "forward to the English-speaking contest."
+   ],
+   "explanation": "Cụm 'be excited about + N' tương đương với 'look forward to + N/V-ing', trong đó 'to' là giới từ nên sau nó là danh từ hoặc V-ing.",
+   "hint": "Dùng cụm động từ 'look forward to + N/V-ing' để diễn đạt sự mong đợi, háo hức.",
+   "translation": "Dịch: Tôi đang rất mong chờ cuộc thi nói tiếng Anh."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. We invited a well-known footballer to the chat show, but he didn't arrive.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although we invited a well-known footballer to the chat show, he didn't arrive.",
+   "acceptedAnswers": [
+    "Although we invited a well-known footballer to the chat show, he didn't arrive.",
+    "we invited a well-known footballer to the chat show, he didn't arrive.",
+    "Although we invited a well-known footballer to the chat show, he did not arrive.",
+    "we invited a well-known footballer to the chat show, he did not arrive."
+   ],
+   "explanation": "Mệnh đề trạng ngữ chỉ sự nhượng bộ bắt đầu bằng 'Although' nêu ý trái ngược với mệnh đề chính, không dùng thêm 'but' trong cùng câu.",
+   "hint": "Dùng liên từ 'Although + mệnh đề' để nối hai ý tương phản thay cho 'but'.",
+   "translation": "Dịch: Mặc dù chúng tôi đã mời một cầu thủ bóng đá nổi tiếng đến talkshow, anh ấy đã không đến."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. Don't leave the television on when you leave.",
+   "keyword": "",
+   "secondSentenceTemplate": "Turn ______",
+   "answer": "Turn off the television when you leave.",
+   "acceptedAnswers": [
+    "Turn off the television when you leave.",
+    "off the television when you leave.",
+    "Turn the television off when you leave.",
+    "the television off when you leave."
+   ],
+   "explanation": "Câu mệnh lệnh phủ định 'Don't leave ... on' được viết lại bằng cụm động từ tách được 'turn off' (tắt thiết bị điện).",
+   "hint": "Dùng cụm động từ 'turn off + tân ngữ' (mệnh lệnh cách) để yêu cầu tắt thiết bị.",
+   "translation": "Dịch: Hãy tắt tivi khi bạn rời đi."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. We started learning English seven years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have ______",
+   "answer": "We have learned English for seven years.",
+   "acceptedAnswers": [
+    "We have learned English for seven years.",
+    "learned English for seven years.",
+    "We have learnt English for seven years.",
+    "learnt English for seven years.",
+    "We have been learning English for seven years.",
+    "been learning English for seven years."
+   ],
+   "explanation": "Hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại dùng 'have/has + V3/ed' hoặc 'have/has been + V-ing' kèm 'for' trước khoảng thời gian.",
+   "hint": "Chuyển từ 'started + V-ing ... ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Chúng tôi đã học tiếng Anh được bảy năm."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. I met a woman at the meeting. Her husband is a well-known doctor.",
+   "keyword": "",
+   "secondSentenceTemplate": "I met a woman whose ______",
+   "answer": "I met a woman whose husband is a well-known doctor at the meeting.",
+   "acceptedAnswers": [
+    "I met a woman whose husband is a well-known doctor at the meeting.",
+    "husband is a well-known doctor at the meeting.",
+    "I met a woman whose husband is a well-known doctor at the conference.",
+    "husband is a well-known doctor at the conference."
+   ],
+   "explanation": "Đại từ quan hệ 'whose' thay cho tính từ sở hữu 'her' trong 'her husband', đứng trước danh từ bị sở hữu để tạo mệnh đề quan hệ.",
+   "hint": "Dùng đại từ quan hệ sở hữu 'whose' để nối mệnh đề chỉ sự sở hữu ngay sau danh từ 'a woman'.",
+   "translation": "Dịch: Tôi đã gặp một người phụ nữ có chồng là bác sĩ nổi tiếng tại cuộc họp."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. \"Do you go to school on Saturdays?\" my friend asked.",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend asked ______",
+   "answer": "My friend asked me if I went to school on Saturdays.",
+   "acceptedAnswers": [
+    "My friend asked me if I went to school on Saturdays.",
+    "me if I went to school on Saturdays.",
+    "My friend asked me whether I went to school on Saturdays.",
+    "me whether I went to school on Saturdays."
+   ],
+   "explanation": "Trong câu tường thuật dạng Yes/No, dùng 'if' hoặc 'whether', lùi thì hiện tại đơn ('go') thành quá khứ đơn ('went') và bỏ trợ động từ 'do'.",
+   "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp với 'if/whether', lùi thì động từ và đổi trật tự chủ ngữ - động từ.",
+   "translation": "Dịch: Bạn tôi hỏi tôi liệu tôi có đi học vào thứ Bảy không."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. Work harder and you will pass the exam easily.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you work harder, you will pass the exam easily.",
+   "acceptedAnswers": [
+    "If you work harder, you will pass the exam easily.",
+    "you work harder, you will pass the exam easily.",
+    "If you work harder, you'll pass the exam easily.",
+    "you work harder, you'll pass the exam easily."
+   ],
+   "explanation": "Mệnh đề mệnh lệnh 'Work harder and ...' mang nghĩa điều kiện nên viết lại bằng câu điều kiện loại 1 với 'If you work harder'.",
+   "hint": "Dùng câu điều kiện loại 1 ('If + S + V(hiện tại đơn), S + will + V') để diễn tả kết quả có thể xảy ra.",
+   "translation": "Dịch: Nếu bạn học chăm chỉ hơn, bạn sẽ đỗ kỳ thi dễ dàng."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. Shall we use Bat Trang Village as a theme of the presentation?",
+   "keyword": "",
+   "secondSentenceTemplate": "She suggests ______",
+   "answer": "She suggests using Bat Trang Village as a theme of the presentation.",
+   "acceptedAnswers": [
+    "She suggests using Bat Trang Village as a theme of the presentation.",
+    "using Bat Trang Village as a theme of the presentation.",
+    "She suggests that we use Bat Trang Village as a theme of the presentation.",
+    "that we use Bat Trang Village as a theme of the presentation.",
+    "She suggests that we should use Bat Trang Village as a theme of the presentation.",
+    "that we should use Bat Trang Village as a theme of the presentation."
+   ],
+   "explanation": "⚠️ Answer keys ghi “We suggest using Bat Trang Village…” – không khớp phần đầu “She suggests” cho trong đề; đáp án đúng là “She suggests using Bat Trang Village as a theme of the presentation.”\nCâu rủ 'Shall we + V...?' được chuyển sang lời gợi ý với 'suggest', dùng V-ing khi không nêu chủ ngữ hoặc mệnh đề 'that' với động từ nguyên thể (giả định/should).",
+   "hint": "Dùng cấu trúc 'suggest + V-ing' hoặc 'suggest (that) + S + (should) + V nguyên thể' để tường thuật lời rủ 'Shall we...?'.",
+   "translation": "Dịch: Cô ấy gợi ý sử dụng Làng Bát Tràng làm chủ đề của bài thuyết trình."
+  }
+ ]
+}

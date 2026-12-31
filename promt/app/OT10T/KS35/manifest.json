@@ -1,0 +1,42 @@
+{
+ "lesson": "Đề ôn luyện 2026–2027 – Practice Test 17 (dạng đề TP.HCM)",
+ "description": "Đề luyện dạng đề tuyển sinh vào 10 TP.HCM (90 phút, 40 câu: trắc nghiệm, đúng/sai, biến đổi từ, từ điển, viết lại câu).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–14. Chọn đáp án đúng (ngữ âm, từ vựng, ngữ pháp, giao tiếp)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Biển báo và thông báo"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–22. Đọc điền từ: Some effective coping strategies for teenage stress"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: The Great Wall of China"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–34. Biến đổi từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 35–36. Dùng mục từ điển: get"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

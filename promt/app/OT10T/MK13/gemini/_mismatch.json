@@ -1,0 +1,62 @@
+{
+ "E1.2": {
+  "key": "A",
+  "gemini": "B",
+  "check": "Có thể gây nhầm lẫn vì các từ kết thúc bằng -ed có quy tắc /ɪd/ sau /t, d/, nhưng ở đây A và D là tính từ/động từ đuôi -ed đọc /ɪd/.",
+  "q": "Câu 2. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+  "opts": [
+   "locat<u>ed</u>",
+   "repair<u>ed</u>",
+   "fill<u>ed</u>",
+   "titl<u>ed</u>"
+  ]
+ },
+ "E2.8": {
+  "key": "A",
+  "gemini": "B",
+  "check": "",
+  "q": "Câu 12. ___ you want to pass the English test with high score, you don’t need to take many extra classes.",
+  "opts": [
+   "Unless",
+   "If",
+   "Provided",
+   "Should"
+  ]
+ },
+ "E5.3": {
+  "key": "A",
+  "gemini": "B",
+  "check": "",
+  "q": "Câu 21. Chỗ trống (21)",
+  "opts": [
+   "it has been",
+   "it was",
+   "has it been",
+   "has been"
+  ]
+ },
+ "E8.2": {
+  "key": "A",
+  "gemini": "C",
+  "check": "",
+  "q": "Câu 38. Chỗ trống (38)",
+  "opts": [
+   "You can find Trending Now on the search page and in your For You feed on Threads",
+   "how many posts are made about a given topic",
+   "We will show up to five topics that are trending across the US",
+   "help you find popular topics and join conversations"
+  ]
+ },
+ "E8.4": {
+  "key": "C",
+  "gemini": "A",
+  "check": "",
+  "q": "Câu 40. Chỗ trống (40)",
+  "opts": [
+   "You can find Trending Now on the search page and in your For You feed on Threads",
+   "how many posts are made about a given topic",
+   "We will show up to five topics that are trending across the US",
+   "help you find popular topics and join conversations"
+  ]
+ }
+}

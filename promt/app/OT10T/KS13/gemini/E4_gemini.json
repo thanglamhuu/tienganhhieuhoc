@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Sắp xếp theo trình tự thời gian: háo hức khởi hành trước, xe hỏng trên đường, rồi có người dừng lại giúp.",
+  "explain": "Câu **b** nêu sự háo hức ban đầu, **a** diễn tả sự cố xe hỏng trên đường đi, và **c** là kết quả sau khi chờ một tiếng (**b-a-c**). Các thứ tự khác làm đứt gãy quan hệ nguyên nhân - kết quả và mốc thời gian.",
+  "vi": "Chúng tôi đã lên kế hoạch cho một kỳ nghỉ cuối tuần thư giãn ở vùng quê. Tuy nhiên, mọi thứ không suôn sẻ như mong đợi. Chúng tôi rất háo hức rời thành phố và tận hưởng sự bình yên. Trên đường đi, xe chúng tôi đột ngột hỏng giữa đường. Sau khi chờ một tiếng, một tài xế tốt bụng đã dừng lại giúp chúng tôi."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Chọn câu kết nối mạch lạc với việc được tài xế giúp đỡ ở câu c của E4.1.",
+  "explain": "Sau khi được giúp sửa/hỗ trợ trên đường, lựa chọn hợp lý nhất là **Finally, we managed to reach our destination, but it was already dark.** **B** mâu thuẫn với việc xe hỏng và trời tối, **C** bỏ qua việc được giúp, **D** không nhắc đến thợ sửa xe trong đoạn trước.",
+  "vi": "Cuối cùng, chúng tôi cũng đến được điểm đến, nhưng trời đã tối."
+ }
+]

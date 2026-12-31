@@ -515,5 +515,20 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "2": {
+    "answer": "A",
+    "hint": "Phân biệt nguyên âm đôi /aɪ/ với nguyên âm ngắn /ɪ/ ở chữ i được gạch chân.",
+    "explain": "**pricey** /ˈpraɪsi/ có chữ *i* đọc là **/aɪ/**. Ba từ còn lại đều đọc **/ɪ/**: **itchy** /ˈɪtʃi/, **bustling** /ˈbʌslɪŋ/, **liveable** /ˈlɪvəbl/ (*live* nghĩa là sống, đọc /lɪv/).",
+    "vi": "A. pricey (đắt đỏ); B. itchy (ngứa ngáy); C. bustling (nhộn nhịp, hối hả); D. liveable (đáng sống)."
+   }
+  },
+  "E2": {
+   "2": {
+    "answer": "A"
+   }
+  }
+ }
 }

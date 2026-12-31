@@ -41,6 +41,7 @@ import CourseSettingsPage from "./pages/CourseSettingsPage";
 import CourseGate from "./components/CourseGate";
 import CourseDetailsPage from "./pages/CourseDetailsPage";
 import LessonPage from "./pages/LessonPage";
+import TagPracticePage from "./pages/TagPracticePage";
 import FlashcardPage from "./pages/FlashcardPage";
 import PracticePage from "./pages/PracticePage";
 import QuizPracticePage from "./pages/QuizPracticePage";
@@ -514,6 +515,14 @@ function AppContent() {
           <Route
             path="/courses/:courseId"
             element={<CourseGate user={user} authReady={authReady}><CourseDetailsPage user={user} /></CourseGate>}
+          />
+          <Route
+            path="/courses/:courseId/dang-bai"
+            element={<CourseGate user={user} authReady={authReady}><TagPracticePage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} /></CourseGate>}
+          />
+          <Route
+            path="/courses/:courseId/dang-bai/:tag"
+            element={<CourseGate user={user} authReady={authReady}><TagPracticePage user={user} onRequireAuth={() => setIsAuthModalOpen(true)} /></CourseGate>}
           />
           <Route
             path="/courses/:courseId/spelling"

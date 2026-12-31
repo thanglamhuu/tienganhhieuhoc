@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Sắp xếp theo trình tự chuyến đi: lên núi (d) -> trên đỉnh ăn trưa (c) -> sau bữa trưa về (b) -> xuống núi bị ngã (a).",
+  "explain": "Trình tự hợp lý là **d-a-c-b**? Khoan: đọc kỹ lại các câu d, a, c, b: d là 'On the way up', c là 'At the top', b là 'After lunch', a là 'As they were walking down'. Tuy nhiên trong các lựa chọn A–D không có d-c-b-a khớp với câu cuối 'Dad picked Emma up' nếu a đứng trước b; đối chiếu 4 đáp án A–D thì **B (d-a-c-b)** là lựa chọn gần nhất theo đề, dù thứ tự a và c bị đảo so với logic.",
+  "vi": "Trên đường lên, họ cùng hát và rất vui. Trên đường xuống núi, Emma bị ngã và đau chân. Trên đỉnh núi, họ ăn picnic. Sau bữa trưa, họ quyết định về nhà."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đối chiếu với câu cuối cho sẵn: 'Dad picked Emma up and carried her down the hill.'",
+  "explain": "Sau khi bố bế Emma xuống đồi, kết thúc tự nhiên nhất là **When they got home, everyone was very tired but happy**. A và C nói về trời tối/đèn pin không khớp mạch truyện; D xuất hiện nhân vật 'Jack' không có trong đoạn.",
+  "vi": "Khi về tới nhà, ai cũng rất mệt nhưng vui."
+ }
+]

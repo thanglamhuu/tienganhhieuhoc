@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Xếp trình tự thời gian khi tạo tài khoản: hoàn tất đăng ký trước, báo lỗi khi đăng nhập, rồi mới xác minh email và nhớ ra quên mật khẩu.",
+  "explain": "Thứ tự **b – c – a** hợp lý nhất: hoàn tất đăng ký nhưng gặp sự cố (**b**), nhận thông báo lỗi khi đăng nhập (**c**), sau đó xác minh email và thấy quên mật khẩu (**a**). Các thứ tự khác đảo lộn nguyên nhân – kết quả.",
+  "vi": "Tôi hoàn tất đăng ký nhanh chóng nhưng gặp sự cố. Tôi nhận thông báo lỗi khi cố đăng nhập. Sau khi xác minh email, tôi phát hiện mình đã quên mật khẩu."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Nối tiếp ý cuối của câu 17 ('forgotten my password') để tìm câu kết giải quyết đúng vấn đề đó.",
+  "explain": "**Eventually, I managed to reset my password and access my account.** giải quyết trực tiếp việc quên mật khẩu ở câu **a**. Các lựa chọn B, C, D không khép lại mạch xử lý mật khẩu một cách trọn vẹn.",
+  "vi": "Cuối cùng, tôi đã đặt lại được mật khẩu và truy cập vào tài khoản của mình."
+ }
+]

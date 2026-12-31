@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Chú ý cấu trúc câu điều kiện loại 1 với 'unless' tương đương 'if ... not' để diễn đạt điều kiện cần thiết.",
+  "explain": "**A** đúng vì *unless* bằng *if not*, giữ nguyên logic điều kiện: chỉ cứu được môi trường khi ngừng dùng quá nhiều năng lượng. **B** đảo ngược nguyên nhân và kết quả. **C** sai ngữ pháp và không diễn đạt mối quan hệ điều kiện; **D** dùng *when* làm sai nghĩa điều kiện.",
+  "vi": "Chúng ta sẽ không cứu được môi trường trừ khi ngừng sử dụng quá nhiều năng lượng."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Kiểm tra sự lùi thì của động từ và sự chuyển đổi đại từ, trạng từ chỉ định trong câu gián tiếp.",
+  "explain": "**C** đúng vì động từ tường thuật *said* ở quá khứ yêu cầu lùi *will* thành *would*, đổi *you* thành *we* và *this* thành *that*. **A** không lùi thì; **B** giữ nguyên *this* chưa đổi; **D** giữ nguyên *you* không phù hợp ngữ cảnh.",
+  "vi": "Thầy/cô giáo của chúng tôi nói rằng chúng tôi sẽ thích khoa học sau khi đọc cuốn sách đó."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Xét dạng danh động từ làm chủ ngữ và sự hòa hợp giữa chủ ngữ kép với động từ to be.",
+  "explain": "**D** đúng vì hai hoạt động *feeding pigs and milking cows* tạo thành chủ ngữ số nhiều nên dùng *are* và danh từ số nhiều *activities*. **A** và **C** không dùng danh động từ chuẩn ở vị trí chủ ngữ; **B** dùng *activity* số ít không khớp với *are*.",
+  "vi": "Cho lợn ăn và vắt sữa bò là những hoạt động hằng ngày của cô ấy."
+ },
+ {
+  "n": 4,
+  "answer": "C",
+  "check": "",
+  "hint": "Chú ý giới từ đi với *open-air market*, mạo từ trước danh từ đếm được số ít và cấu trúc *try + V-ing* / *how + to V*.",
+  "explain": "**C** đúng vì *try shopping* diễn tả thử trải nghiệm mua sắm, có mạo từ *an* trước *open-air market*, giới từ *at* và cấu trúc *how to bargain*. **A** thiếu mạo từ *an* và thiếu *to*; **B** dùng *try to shop* kém tự nhiên cho trải nghiệm; **D** thiếu *to* trước *bargain*.",
+  "vi": "Tôi muốn thử đi mua sắm ở khu chợ ngoài trời và học cách mặc cả."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Đối chiếu ý nghĩa quy định đỗ xe dành riêng cho khách thăm với các phương án phủ định hoặc sai thời điểm.",
+  "explain": "**D** đúng vì diễn đạt chính xác khu vực đỗ xe chỉ dành cho khách thăm. **A** quá rộng (*anyone*); **B** dùng *unless* làm đảo ngược điều kiện; **C** thêm điều kiện thời gian *after their visit* không có trong biển báo.",
+  "vi": "Chỗ đỗ xe này chỉ dành cho khách tham quan."
+ },
+ {
+  "n": 6,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm phương án thể hiện ưu đãi tăng lượng nước táo mà không tăng giá bán.",
+  "explain": "**A** đúng vì phản ánh đúng thông điệp khuyến mãi thêm lượng sản phẩm với mức giá giữ nguyên. **B** nói miễn phí hoàn toàn là sai; **C** nhầm thành phần trăm táo nguyên chất trong hộp; **D** diễn đạt sai nghĩa ưu đãi.",
+  "vi": "Mọi người có thể có thêm nước táo với cùng mức giá."
+ }
+]

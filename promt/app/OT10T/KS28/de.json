@@ -504,5 +504,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "2": {
+    "answer": "A",
+    "hint": "Chữ a gạch chân nằm ở âm tiết được nhấn hay không nhấn? Âm tiết không nhấn thường đọc yếu.",
+    "explain": "**exchange** /ɪksˈtʃeɪndʒ/: chữ *a* ở âm tiết nhấn, đọc là **/eɪ/**. Ba từ còn lại có chữ *a* gạch chân ở âm tiết không nhấn nên đọc yếu **/ə/**: **explanation** /ˌekspləˈneɪʃn/ (chữ *a* thứ nhất), **separate** /ˈsepərət/ (chữ *a* thứ nhất), **private** /ˈpraɪvət/.",
+    "vi": "A. exchange (trao đổi); B. explanation (sự giải thích); C. separate (riêng biệt; tách ra); D. private (riêng tư)."
+   },
+   "4": {
+    "answer": "A",
+    "hint": "Đếm âm tiết và tìm từ có trọng âm khác vị trí với ba từ kia; chú ý đuôi -tion.",
+    "explain": "**distraction** /dɪˈstrækʃn/ có trọng âm ở âm tiết **thứ 2** (đuôi *-tion* nhấn ngay trước nó). Ba từ còn lại nhấn âm tiết **thứ 1**: **counsellor** /ˈkaʊnsələ(r)/, **tourism** /ˈtʊərɪzəm/, **immigrant** /ˈɪmɪɡrənt/.",
+    "vi": "A. distraction (sự xao nhãng); B. counsellor (cố vấn, chuyên viên tư vấn); C. tourism (ngành du lịch); D. immigrant (người nhập cư)."
+   }
+  }
+ }
 }

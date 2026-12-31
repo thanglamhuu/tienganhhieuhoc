@@ -512,5 +512,20 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "D",
+    "hint": "Câu nào tiếp nối ngay chuỗi các công đoạn làm phim? Câu nào bắt đầu bằng từ báo hiệu ý đánh giá cuối cùng, dẫn sang In summary?",
+    "explain": "Đoạn văn liệt kê các công đoạn: kịch bản → tuyển vai → quay → dựng phim, nên câu **a** (*Finally, marketing...*) là công đoạn cuối, đứng đầu. Tiếp theo, **c** (*The entire journey, **from script to screen**...*) khái quát lại toàn bộ chuỗi công đoạn vừa kể. Cuối cùng **b** (*Ultimately, the ability to transport viewers is the true mark of a successful production*) đưa ra nhận định sau cùng về giá trị của một bộ phim, rồi dẫn sang *In summary*. → **a - c - b**. Các phương án bắt đầu bằng **b** sai vì *Ultimately* không thể đứng trước *Finally*; **a - b - c** tách câu khái quát hành trình (c) khỏi chuỗi công đoạn, làm mạch kém chặt (Lưu ý: thứ tự này không hẳn vô lý, nhưng đáp án đề chọn a - c - b).",
+    "vi": "Cuối cùng, việc quảng bá bộ phim giúp thu hút khán giả. Toàn bộ hành trình, từ kịch bản đến màn ảnh, vừa thử thách vừa đáng giá, khiến thế giới làm phim thực sự thú vị. Rốt cuộc, khả năng đưa người xem vào thế giới của phim mới là dấu hiệu thật sự của một tác phẩm thành công."
+   }
+  },
+  "E5": {
+   "1": {
+    "hint": "Sau \"is\" là cấu trúc bị động: động từ phân từ + giới từ đi với \"water\" (được bao phủ bởi)."
+   }
+  }
+ }
 }

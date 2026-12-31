@@ -504,5 +504,18 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "C",
+    "hint": "So sánh ý câu trước (được tự do sáng tạo) với ý câu sau (bắt buộc theo quy định) — hai ý cùng chiều hay ngược chiều?",
+    "explain": "Câu trước khuyến khích học sinh **tự do sáng tạo** (*creativity, scientific thinking...*), câu sau lại đặt **giới hạn bắt buộc** (*all submissions **must** follow the official guidelines*) → hai ý tương phản nên dùng **However** (tuy nhiên). **Therefore** (vì vậy) chỉ kết quả, không hợp; **Moreover** và **Additionally** cùng nghĩa “hơn nữa, thêm vào đó” nên không thể có đáp án nào đúng trong hai từ đồng nghĩa này — chúng chỉ là phương án nhiễu.",
+    "vi": "Tuy nhiên, tất cả bài dự thi phải tuân theo hướng dẫn chính thức, bao gồm một bản báo cáo chi tiết và một bảng trưng bày."
+   },
+   "4": {
+    "hint": "Đối chiếu với cụm từ mở đầu đoạn văn giới thiệu hội chợ khoa học của trường (tổ chức hằng năm)."
+   }
+  }
+ }
 }

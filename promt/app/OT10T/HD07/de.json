@@ -432,5 +432,15 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "5": {
+    "answer": "A",
+    "hint": "Mốc thời gian next month cho biết việc này còn có thể xảy ra ở tương lai — chọn loại câu điều kiện diễn tả khả năng có thật.",
+    "explain": "Câu nói về một khả năng **có thật** trong tương lai (**next month**), nên dùng **câu điều kiện loại 1**: *If + S + V(hiện tại đơn), S + will/may/**might** + V*. Chủ ngữ *she* → **studies**. *Might* ở mệnh đề chính chỉ làm khả năng nhẹ hơn *will*, không biến câu thành loại 2. **studied** là dạng của loại 2 (giả định trái hiện tại) — Lưu ý: về ngữ pháp *If she studied harder, she might pass* cũng chấp nhận được, nhưng đáp án sách chọn loại 1 vì ngữ cảnh là khả năng thực tế. **doesn't study** sai nghĩa (không học chăm mà lại đỗ); **studying** không làm động từ chính được.",
+    "vi": "Nếu cô ấy học chăm hơn, cô ấy có thể sẽ đỗ kỳ thi vào tháng tới."
+   }
+  }
+ }
 }

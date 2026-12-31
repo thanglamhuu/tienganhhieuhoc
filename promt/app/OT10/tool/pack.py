@@ -58,9 +58,15 @@ for d in dirs:
                 q['tags']=[qtag(ex.get('title',e['title']),k,txt,(it[1] if it and k=='mcq' else ()))]
             s['tags']=sorted({t for q in s.get('questions',[]) for t in q.get('tags',[])})
         secs.append(s)
+    def _tc(s):
+        c={}
+        for q in s.get('questions',[]):
+            for t in q.get('tags',[]): c[t]=c.get(t,0)+1
+        return c
+    QI=[{'id':s['id'],'title':s['title'],'tags':s.get('tags',[]),'n':len(s.get('questions',[])),'tc':_tc(s)} for s in secs]
     L={'id':lid,'title':man['lesson'],'description':man.get('description',''),'readingContent':th,'order':i,
        'accessType':'free','thumbnail':'','readingAudioUrl':'','readingVideoUrl':'','readingImageUrl':'',
-       'createdAt':(base+datetime.timedelta(minutes=i)).isoformat()+'Z','quizSections':secs}
+       'createdAt':(base+datetime.timedelta(minutes=i)).isoformat()+'Z','quizSections':secs,'quizIndex':QI}
     if not d.startswith('CD'):   # đề thi: một bài = một đề, nộp bài mới chấm; từ vựng B2+ ở đầu bài
         import re as _re; _m=_re.search(r'Thời gian:[\s*]*(\d+)\s*phút',th)
         L['exam']={'scale':de.get('scale',10),'minutes':de.get('minutes',int(_m.group(1)) if _m else 60)}

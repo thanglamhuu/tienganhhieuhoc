@@ -442,5 +442,23 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "4": {
+    "answer": "A",
+    "hint": "Đếm âm tiết và xác định trọng âm chính: đuôi -ical, -ity, -itan nhấn vào âm tiết ngay trước đuôi; từ nào có đuôi -al đứng sau -ment thì nhấn khác.",
+    "explain": "**experimental** /ɪkˌsperɪˈmentl/ có trọng âm chính ở âm tiết **thứ 4** (ex-per-i-**MEN**-tal). Ba từ còn lại nhấn âm tiết **thứ 3**: **biological** /ˌbaɪəˈlɒdʒɪkl/ (bi-o-**LOG**-i-cal), **hospitality** /ˌhɒspɪˈtæləti/ (hos-pi-**TAL**-i-ty), **cosmopolitan** /ˌkɒzməˈpɒlɪtən/ (cos-mo-**POL**-i-tan).",
+    "vi": "A. experimental (thuộc thực nghiệm); B. biological (thuộc sinh học); C. hospitality (lòng hiếu khách); D. cosmopolitan (mang tính quốc tế, đa văn hóa)."
+   }
+  },
+  "E3": {
+   "3": {
+    "answer": "B",
+    "hint": "Speakers of various native languages là một nhóm gồm nhiều người, nhiều ngôn ngữ — chọn giới từ dùng cho hơn hai đối tượng.",
+    "explain": "*speakers of **various** native languages* là một tập hợp nhiều người/nhiều nhóm, nên dùng **among** (giữa nhiều đối tượng). **between** thường dùng cho hai đối tượng được nêu rõ (*between A and B*); **within** (bên trong) và **from** (từ) không hợp nghĩa “thu hẹp khoảng cách giao tiếp giữa những người nói...”.",
+    "vi": "Hơn nữa, tiếng Anh đóng vai trò ngôn ngữ chung, thu hẹp khoảng cách giao tiếp giữa những người nói nhiều ngôn ngữ mẹ đẻ khác nhau."
+   }
+  }
+ }
 }

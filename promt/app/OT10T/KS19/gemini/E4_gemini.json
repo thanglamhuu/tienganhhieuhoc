@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Sắp xếp theo trình tự thời gian: gặp kẹt xe trước (b), chờ rồi đi bộ (a), cuối cùng đến nơi (c).",
+  "explain": "**b – a – c** tạo mạch kể chuyện hợp lý: kẹt xe sau 5 phút (**b**), chờ lâu rồi quyết định đi bộ (**a**), đến nơi thấy mệt nhưng nhẹ nhõm (**c**). Các thứ tự khác phá vỡ quan hệ nguyên nhân – kết quả và thời gian.",
+  "vi": "Chỉ năm phút sau khi khởi hành, chúng tôi gặp cảnh kẹt xe kinh khủng gần như không nhúc nhích. Sau khi chờ đợi cảm giác như vô tận, tôi quyết định đi bộ quãng đường còn lại. Khi tới nơi, tôi mệt nhưng nhẹ nhõm vì đã đưa ra quyết định đúng."
+ },
+ {
+  "n": 2,
+  "answer": "D",
+  "check": "",
+  "hint": "Chọn câu kết nối mạch lạc với việc người viết đã đi bộ và cảm thấy nhẹ nhõm ở câu (c).",
+  "explain": "**The walk was long, but it helped me arrive on time.** khép lại câu chuyện hợp lý và giải thích vì sao quyết định đi bộ là đúng. **A** mâu thuẫn với việc 'relieved', **B** lạc thời điểm kết thúc, **C** là nhận xét chung chung.",
+  "vi": "Quãng đường đi bộ khá dài, nhưng nó đã giúp tôi đến đúng giờ."
+ }
+]
