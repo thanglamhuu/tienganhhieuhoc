@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 (If + S + V2/ed, S + would/could + V) để giả định trái với hiện tại.",
+  "explain": "Tình huống gốc ở hiện tại ('feels', 'eats') nên chuyển sang câu điều kiện loại 2 với 'didn't eat' ở mệnh đề If. Mệnh đề chính dùng 'wouldn't feel' để chỉ kết quả giả định.",
+  "alt": [
+   "If the boy didn't eat too many cakes, he could avoid feeling sick."
+  ],
+  "vi": "Nếu cậu bé không ăn quá nhiều bánh ngọt thì cậu ấy đã không thấy buồn nôn."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chuyển câu chủ động quá khứ đơn sang bị động với 'was + V3/ed', giữ nguyên trạng ngữ thời gian ở cuối.",
+  "explain": "Tân ngữ 'the school' trở thành chủ ngữ và chia bị động quá khứ đơn 'was built' vì chủ ngữ số ít. Trạng ngữ 'in 1990' giữ nguyên vị trí cuối câu.",
+  "alt": [],
+  "vi": "Ngôi trường được xây dựng vào năm 1990."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng mệnh đề quan hệ không xác định với 'which' đặt giữa hai dấu phẩy để bổ sung thông tin cho danh từ riêng/đã xác định.",
+  "explain": "Đại từ quan hệ 'which' thay cho 'that newspaper' trong mệnh đề phụ 'I bought yesterday'. Cặp dấu phẩy tách phần giải thích phụ khỏi mệnh đề chính 'That newspaper is mine'.",
+  "alt": [],
+  "vi": "Tờ báo mà tôi mua hôm qua là của tôi."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Đổi mệnh đề chỉ nguyên nhân ('Since + S + V') thành cụm danh từ hoặc danh động từ đứng sau 'Because of'.",
+  "explain": "Giới từ 'Because of' đi với cụm danh từ hoặc V-ing thay cho mệnh đề 'Since he was careless'. Mệnh đề chính giữ nguyên thì quá khứ đơn và rõ ràng về chủ thể 'Tim'.",
+  "alt": [
+   "Because of Tim's carelessness, he lost his job.",
+   "Because of Tim's carelessness, Tim lost his job.",
+   "Because of his carelessness, Tim lost his job.",
+   "Because of being careless, Tim lost his job.",
+   "Because of his being careless, Tim lost his job."
+  ],
+  "vi": "Vì sự bất cẩn của Tim nên anh ấy đã mất việc."
+ }
+]

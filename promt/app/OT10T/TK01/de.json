@@ -16,7 +16,8 @@
    "8": "⚠️ Đề gốc D. none of (sai ngữ pháp: none of cần the/danh từ xác định) → sửa thành little, đáp án vẫn D."
   },
   "E3": {
-   "1": "📌 Đề tham khảo số 1 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc: on / in / at / from, đáp án gốc B. in – nhưng attend là ngoại động từ (attend your classes), không có giới từ nào đúng; sửa B thành all (Attend all your classes regularly)."
+   "1": "📌 Đề tham khảo số 1 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc: on / in / at / from, đáp án gốc B. in – nhưng attend là ngoại động từ (attend your classes), không có giới từ nào đúng; sửa B thành all (Attend all your classes regularly).",
+   "2": "⚠️ Đề gốc B. a cũng chấp nhận được (don't understand a lesson); sửa B thành those (sai vì lesson số ít) để chỉ còn đáp án C."
   },
   "E4": {
    "1": "📌 Đề tham khảo số 1 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đáp án gốc ghi C (c-b-a), đúng là A (b-c-a): 'It all started when…' mở đầu chuỗi sự việc, tiếp theo máy chiếu hỏng khi vừa bắt đầu (c), cuối buổi phát hiện lỗi phần mềm (a)."
@@ -41,7 +42,8 @@
    "8": "D. none of → little"
   },
   "E3": {
-   "1": "B. in → all"
+   "1": "B. in → all",
+   "2": "B. a → those"
   },
   "E5": {
    "5": "D. lets → allows"
@@ -208,7 +210,7 @@
      "Câu 14. Chỗ trống (14)",
      [
       "x (no article)",
-      "a",
+      "those",
       "the",
       "an"
      ],
@@ -520,5 +522,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "C",
+    "hint": "Lời khuyên nói về bài giảng đang học trên lớp – người đọc đã biết là bài nào. Danh từ đã xác định cần mạo từ gì?",
+    "explain": "*Ask questions if you don't understand **the** lesson* – “bài học” ở đây là bài giảng cụ thể trên lớp mà cả người viết và người đọc đều biết → dùng **the** (C). *lesson* là danh từ đếm được số ít nên không thể bỏ mạo từ (A); *an* sai vì *lesson* bắt đầu bằng phụ âm; *those* đi với danh từ số nhiều."
+   }
+  }
+ }
 }

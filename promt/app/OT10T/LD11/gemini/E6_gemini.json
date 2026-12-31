@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn 1 và đối chiếu nghĩa của 'unless' với 'if ... not'.",
+  "explain": "Đoạn 1 viết 'unless we try we’ll never succeed', tương đương với câu hỏi 'We’ll never succeed ... if we do not try'. Vì vậy **True** (**A**) là đáp án đúng, còn **False** (**B**) trái với thông tin bài đọc.",
+  "vi": "Câu hỏi: Chúng ta sẽ không bao giờ thành công trong việc phát triển các nguồn năng lượng thay thế nếu không cố gắng. — Đáp án: Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Tìm từ 'electricity' ở cuối đoạn 1 để xem điện năng có thể được tạo ra từ nguồn nào.",
+  "explain": "Cuối đoạn 1 nêu rõ 'electricity can be produced from any sources of energy', không phải chỉ từ đốt nhiên liệu hóa thạch. Do đó **False** (**B**) đúng, còn **True** (**A**) sai lệch ý bài.",
+  "vi": "Câu hỏi: Điện năng chỉ có thể được tạo ra từ việc đốt nhiên liệu hóa thạch. — Đáp án: Sai."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu của đoạn 3 để kiểm tra nhận định về năng lượng mặt trời, sóng và gió.",
+  "explain": "Đoạn 3 có câu 'the energy from the sun, the waves, and the winds last forever', khớp hoàn toàn với câu hỏi. Vì vậy **True** (**A**) đúng, còn **False** (**B**) không phù hợp.",
+  "vi": "Câu hỏi: Năng lượng từ mặt trời, sóng và gió tồn tại mãi mãi. — Đáp án: Đúng."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối cùng của đoạn 3 và chú ý cấu trúc phủ định 'won’t survive unless...'.",
+  "explain": "Câu cuối đoạn 3 khẳng định 'We really won’t survive unless we start working on cleaner and safer sources of energy'. Câu hỏi đảo ngược ý thành 'will survive' nên **False** (**B**) đúng và **True** (**A**) sai.",
+  "vi": "Câu hỏi: Chúng ta sẽ tồn tại nếu không bắt đầu nghiên cứu các nguồn năng lượng sạch hơn và an toàn hơn. — Đáp án: Sai."
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Tổng hợp thông điệp chính xuyên suốt đoạn 1, đoạn 2 và đoạn 3 về hướng giải quyết vấn đề năng lượng.",
+  "explain": "Bài đọc nhấn mạnh cần phát triển và nghiên cứu nguồn năng lượng thay thế, sạch hơn (ví dụ 'We can develop alternative sources of energy' và 'Unless we do research on solar energy...'). **A** sai vì chỉ năng lượng tự nhiên mới tồn tại mãi; **C** thiếu ý 'chỉ' và không phải kết luận chính; **D** thiếu từ 'fuels' và chỉ là hệ quả phụ.",
+  "vi": "Câu hỏi: Qua việc đọc đoạn văn, có vẻ như chúng ta nên nghiên cứu và phát triển các nguồn năng lượng thay thế. — Đáp án: B."
+ },
+ {
+  "n": 6,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu chứa 'run out' ở cuối đoạn 2 để đoán nghĩa trong ngữ cảnh cạn kiệt nhiên liệu hóa thạch.",
+  "explain": "Trong đoạn 2 ('our fossil fuels will run out'), **run out** nghĩa là cạn kiệt, dùng hết, tương đương với **be used up** (**A**). **B**, **C**, **D** lần lượt mang nghĩa chạy trốn, biến mất, rời đi nên không sát nghĩa ngữ cảnh.",
+  "vi": "Câu hỏi: Cụm từ 'run out' có thể được thay thế tốt nhất bằng 'be used up' (bị dùng hết / cạn kiệt)."
+ }
+]

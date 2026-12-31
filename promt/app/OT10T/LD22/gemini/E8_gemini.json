@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển câu hỏi 'When did...' sang cấu trúc hỏi khoảng thời gian đã trôi qua kể từ lần cuối xảy ra hành động.",
+  "explain": "Cấu trúc 'How long is it since + S + V2/ed?' tương đương với 'When did + S + last + V?'. Giữ nguyên 'last' để nhấn mạnh lần gần nhất.",
+  "alt": [
+   "How long is it since you last spent Christmas with your family?"
+  ],
+  "vi": "Đã bao lâu rồi kể từ lần cuối bạn đón Giáng sinh cùng gia đình?"
+ },
+ {
+  "n": 2,
+  "check": "Đáp án 'The building which has now been rebuilt was destroyed in the fire' sai nghĩa gốc vì tòa nhà bị phá hủy trong hỏa hoạn trước rồi mới được xây lại.",
+  "hint": "Ghép hai câu bằng đại từ quan hệ 'which' hoặc 'that' sao cho mệnh đề chính giữ đúng trật tự sự kiện quá khứ rồi đến hiện tại.",
+  "explain": "Cấu trúc mệnh đề quan hệ 'The building which/that + V1 + V2' gộp hai câu có chung chủ ngữ. Tòa nhà bị phá hủy trước nên 'was destroyed in the fire' phải nằm trong mệnh đề mô tả tòa nhà, còn 'has now been rebuilt' là kết quả hiện tại.",
+  "alt": [
+   "The building which was destroyed in the fire has now been rebuilt.",
+   "The building that was destroyed in the fire has now been rebuilt."
+  ],
+  "vi": "Tòa nhà bị phá hủy trong trận hỏa hoạn giờ đã được xây dựng lại."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển câu chủ động thì hiện tại tiếp diễn sang bị động, đưa tân ngữ 'this program' lên làm chủ ngữ.",
+  "explain": "Câu bị động thì hiện tại tiếp diễn có dạng 'S + am/is/are + being + V3/ed + (by + O)'. Cụm 'about thirty million people' giữ nguyên ý ước lượng.",
+  "alt": [
+   "This program is being watched by around thirty million people."
+  ],
+  "vi": "Chương trình này đang được khoảng ba mươi triệu người theo dõi."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với thực tế ở hiện tại dựa trên vế nguyên nhân 'because'.",
+  "explain": "Câu điều kiện loại 2 (If + S + V2/ed, S + would/could + V) diễn tả tình huống giả định không có thật ở hiện tại. Phủ định vế nguyên nhân 'stay up late' thành 'didn't stay up late' và vế kết quả thành 'wouldn't be tired'.",
+  "alt": [
+   "If you didn't stay up late so often, you wouldn't be tired.",
+   "If you did not stay up late, you would not be tired."
+  ],
+  "vi": "Nếu bạn không thức khuya thì bạn đã không mệt mỏi."
+ }
+]

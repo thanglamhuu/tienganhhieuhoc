@@ -1,0 +1,41 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. limited / of / because / energy / we / energy / save / should / the / source / is.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We should save energy because the source of energy is limited.",
+   "acceptedAnswers": [
+    "We should save energy because the source of energy is limited.",
+    "should save energy because the source of energy is limited.",
+    "We should save energy because the energy source is limited.",
+    "should save energy because the energy source is limited."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 16 (form TP.HCM 40 câu)\nCấu trúc S + should + V(nguyên thể) + because + S + V dùng để nêu lời khuyên và lý do. Trong câu gốc có hai danh từ 'energy' và 'source', nên cả hai cách đặt 'source of energy' hoặc 'energy source' đều chấp nhận được.",
+   "hint": "Dùng động từ khuyết thiếu chỉ lời khuyên kết hợp mệnh đề chỉ nguyên nhân với because.",
+   "translation": "Dịch: Chúng ta nên tiết kiệm năng lượng vì nguồn năng lượng có hạn."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Viet Nam / often / to / typhoons / June / November / in / occur / from.",
+   "keyword": "",
+   "secondSentenceTemplate": "Typhoons ______",
+   "answer": "Typhoons often occur in Viet Nam from June to November.",
+   "acceptedAnswers": [
+    "Typhoons often occur in Viet Nam from June to November.",
+    "often occur in Viet Nam from June to November.",
+    "Typhoons often occur in Vietnam from June to November.",
+    "often occur in Vietnam from June to November."
+   ],
+   "explanation": "Trạng từ tần suất often đứng trước động từ thường occur. Trật tự cụm trạng ngữ cuối câu thường là nơi chốn (in Viet Nam) trước thời gian (from June to November).",
+   "hint": "Đặt trạng từ tần suất trước động từ thường, sau đó là cụm nơi chốn rồi cụm thời gian.",
+   "translation": "Dịch: Bão thường xảy ra ở Việt Nam từ tháng Sáu đến tháng Mười Một."
+  }
+ ]
+}

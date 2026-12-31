@@ -21,7 +21,8 @@
    "1": "📌 Đề tham khảo số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E5": {
-   "1": "📌 Đề tham khảo số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Đáp án ghi nhầm D. comes, đúng là C. come (chủ ngữ Visitors số nhiều; bản giải của nguồn cũng chọn C)."
   },
   "E6": {
    "1": "📌 Đề tham khảo số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -304,7 +305,7 @@
       "come",
       "comes"
      ],
-     "D"
+     "C"
     ],
     [
      "Câu 23. Chỗ trống (23)",
@@ -514,5 +515,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "4": {
+    "answer": "C",
+    "hint": "Chủ ngữ “Visitors” là số nhiều; động từ nào đi với “from all over the world” để chỉ nơi xuất phát?",
+    "explain": "*Visitors **come** from all over the world* (C): **come from** = đến từ; chủ ngữ số nhiều nên không thêm -s (*comes* sai). *go* không hợp nghĩa với việc du khách đến New York."
+   }
+  }
+ }
 }

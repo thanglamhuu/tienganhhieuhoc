@@ -1,0 +1,57 @@
+{
+ "title": "Câu 29–30. Tìm và sửa lỗi sai",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có một lỗi sai: viết từ sai vào chỗ trống thứ nhất và từ sửa đúng vào chỗ trống thứ hai.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 29. He suggested not use plastic bags because they were harmful to the environment.\nLỗi sai: [gap] → Sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "use",
+      "not use"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT tỉnh Gia Lai (đề chính thức, môn Tiếng Anh không chuyên) Lỗi sai nằm ở động từ nguyên mẫu \"use\" sau \"suggest\"."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "using",
+      "not using"
+     ],
+     "explanation": "Sửa thành \"using\" (hoặc đầy đủ cụm \"not using\" theo cấu trúc suggest not + V-ing)."
+    }
+   ],
+   "hint": "Sau \"suggest\" khi không có tân ngữ chỉ người, động từ theo sau dùng dạng V-ing; dạng phủ định đặt \"not\" trước V-ing.",
+   "translation": "Dịch: Anh ấy gợi ý không dùng túi ni-lông vì chúng có hại cho môi trường."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 30. The higher you climb, the more beautifully the landscape becomes.\nLỗi sai: [gap] → Sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautifully",
+      "more beautifully"
+     ],
+     "explanation": "Lỗi sai ở cụm trạng từ so sánh hơn \"more beautifully\" (dùng sai từ loại sau \"becomes\")."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "beautiful",
+      "more beautiful"
+     ],
+     "explanation": "Sửa thành tính từ so sánh hơn \"more beautiful\" vì \"become\" là linking verb."
+    }
+   ],
+   "hint": "Động từ nối \"becomes\" đi kèm tính từ chứ không đi kèm trạng từ trong cấu trúc so sánh kép \"The + so sánh hơn + S + V, the + so sánh hơn + S + V\".",
+   "translation": "Dịch: Bạn leo càng cao, phong cảnh càng trở nên đẹp hơn."
+  }
+ ]
+}

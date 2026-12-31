@@ -1,0 +1,84 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. They haven’t replied my invitation. Therefore, I think that they’re not coming to my party",
+   "keyword": "",
+   "secondSentenceTemplate": "Since ______",
+   "answer": "Since they haven’t replied to my invitation, I think that they’re not coming to my party.",
+   "acceptedAnswers": [
+    "Since they haven’t replied to my invitation, I think that they’re not coming to my party.",
+    "they haven’t replied to my invitation, I think that they’re not coming to my party.",
+    "Since they haven't replied to my invitation, I think that they're not coming to my party.",
+    "they haven't replied to my invitation, I think that they're not coming to my party.",
+    "Since they haven’t replied my invitation, I think that they’re not coming to my party.",
+    "they haven’t replied my invitation, I think that they’re not coming to my party.",
+    "Since they haven't replied my invitation, I think that they're not coming to my party.",
+    "they haven't replied my invitation, I think that they're not coming to my party.",
+    "Since they haven’t replied to my invitation, I think they’re not coming to my party.",
+    "they haven’t replied to my invitation, I think they’re not coming to my party.",
+    "Since they haven't replied to my invitation, I think they're not coming to my party.",
+    "they haven't replied to my invitation, I think they're not coming to my party.",
+    "Since they haven’t replied my invitation, I think they’re not coming to my party.",
+    "they haven’t replied my invitation, I think they’re not coming to my party.",
+    "Since they haven't replied my invitation, I think they're not coming to my party.",
+    "they haven't replied my invitation, I think they're not coming to my party."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 10 (form TP.HCM 40 câu, 2021–2022)\n'Since' đứng đầu mệnh đề chỉ nguyên nhân tương đương 'Therefore' ở câu gốc. Động từ 'reply' cần giới từ 'to' trước tân ngữ 'my invitation'.",
+   "hint": "Dùng liên từ chỉ nguyên nhân 'Since' ở đầu câu để nối mệnh đề nguyên nhân với mệnh đề kết quả.",
+   "translation": "Dịch: Vì họ chưa phản hồi lời mời của tôi, tôi nghĩ họ sẽ không đến bữa tiệc của tôi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. His English is too bad to be an interpreter.",
+   "keyword": "",
+   "secondSentenceTemplate": "He doesn’t ______",
+   "answer": "He doesn’t speak English well enough to be an interpreter.",
+   "acceptedAnswers": [
+    "He doesn’t speak English well enough to be an interpreter.",
+    "speak English well enough to be an interpreter.",
+    "He doesn't speak English well enough to be an interpreter."
+   ],
+   "explanation": "'Too bad to be...' mang nghĩa không đủ năng lực nên đổi sang phủ định dùng 'well enough to be...'. Trạng từ 'well' đứng trước 'enough' và bổ nghĩa cho 'speak English'.",
+   "hint": "Chuyển cấu trúc 'too + adj + to V' sang dạng phủ định với 'enough' (not + V + adv + enough + to V).",
+   "translation": "Dịch: Anh ấy không nói tiếng Anh đủ giỏi để làm phiên dịch viên."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. I was disappointed by the bad quality of the wine.",
+   "keyword": "",
+   "secondSentenceTemplate": "I was disappointed that ______",
+   "answer": "I was disappointed that the quality of the wine was so bad.",
+   "acceptedAnswers": [
+    "I was disappointed that the quality of the wine was so bad.",
+    "the quality of the wine was so bad."
+   ],
+   "explanation": "Cấu trúc 'be disappointed that + clause' dùng để diễn đạt sự thất vọng trước một sự việc. Khi chuyển sang mệnh đề, cần thêm động từ to be ('was') và từ nhấn mạnh ('so'/'very').",
+   "hint": "Chuyển cụm danh từ sau giới từ 'by' thành mệnh đề danh từ theo sau 'disappointed that + S + V'.",
+   "translation": "Dịch: Tôi đã thất vọng vì chất lượng của rượu vang quá tệ."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. We should set off early, or we'll get stuck in traffic.",
+   "keyword": "",
+   "secondSentenceTemplate": "If we ______",
+   "answer": "If we don’t set off early, we’ll get stuck in traffic.",
+   "acceptedAnswers": [
+    "If we don’t set off early, we’ll get stuck in traffic.",
+    "don’t set off early, we’ll get stuck in traffic.",
+    "If we don't set off early, we'll get stuck in traffic.",
+    "don't set off early, we'll get stuck in traffic."
+   ],
+   "explanation": "Mệnh đề 'or + hậu quả' tương đương điều kiện trái ngược ở hiện tại/tương lai nếu không làm theo lời khuyên. Dùng thì hiện tại đơn phủ định ở mệnh đề 'If' và 'will/won't + V' ở mệnh đề chính.",
+   "hint": "Viết lại câu mệnh lệnh/lời khuyên có 'or' thành câu điều kiện loại 1 phủ định với 'If + S + don't + V'.",
+   "translation": "Dịch: Nếu chúng ta không khởi hành sớm, chúng ta sẽ bị kẹt xe."
+  }
+ ]
+}

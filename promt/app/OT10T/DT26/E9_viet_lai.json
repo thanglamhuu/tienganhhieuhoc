@@ -1,0 +1,88 @@
+{
+ "title": "Câu 46–50. Viết lại câu (dùng từ cho sẵn)",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn (không đổi dạng từ đó).",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 46. Because I want to get a good job, I am trying to learn English every day. (SO)",
+   "keyword": "",
+   "secondSentenceTemplate": "I want ______",
+   "answer": "I want to get a good job, so I am trying to learn English every day.",
+   "acceptedAnswers": [
+    "I want to get a good job, so I am trying to learn English every day.",
+    "to get a good job, so I am trying to learn English every day.",
+    "I want to get a good job, so I'm trying to learn English every day.",
+    "to get a good job, so I'm trying to learn English every day."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2026–2027, Sở GD&ĐT Thanh Hóa (đề chính thức)\nTừ 'so' nối mệnh đề nguyên nhân với mệnh đề kết quả, giữ nguyên ý 'muốn có việc làm tốt nên cố gắng học tiếng Anh'. Cả dạng đầy đủ và rút gọn của 'I am' đều đúng.",
+   "hint": "Dùng liên từ kết hợp chỉ kết quả để nối hai mệnh đề độc lập có dấu phẩy.",
+   "translation": "Dịch: Tôi muốn có một công việc tốt, nên tôi đang cố gắng học tiếng Anh mỗi ngày."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 47. Tom enjoys playing football with his friends after school. (INTERESTED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom is ______",
+   "answer": "Tom is interested in playing football with his friends after school.",
+   "acceptedAnswers": [
+    "Tom is interested in playing football with his friends after school.",
+    "interested in playing football with his friends after school."
+   ],
+   "explanation": "Cấu trúc 'be interested in + V-ing' diễn đạt sở thích tương đương 'enjoy + V-ing'. Giữ nguyên tân ngữ và trạng ngữ chỉ nơi chốn/thời gian.",
+   "hint": "Chuyển động từ 'enjoy' sang cụm tính từ đi với giới từ 'in' và V-ing.",
+   "translation": "Dịch: Tom thích chơi bóng đá cùng các bạn sau giờ học."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 48. The weather was so bad that we canceled our trip to Paris. (SUCH)",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It was such bad weather that we canceled our trip to Paris.",
+   "acceptedAnswers": [
+    "It was such bad weather that we canceled our trip to Paris.",
+    "was such bad weather that we canceled our trip to Paris.",
+    "It was such bad weather that we cancelled our trip to Paris.",
+    "was such bad weather that we cancelled our trip to Paris."
+   ],
+   "explanation": "Cấu trúc 'It + be + such + (adj) + noun + that + clause' thay thế cho 'so + adj + that'. Vì 'weather' không đếm được nên không dùng mạo từ 'a/an'.",
+   "hint": "Dùng cấu trúc nhấn mạnh nguyên nhân - kết quả với danh từ không đếm được sau 'such'.",
+   "translation": "Dịch: Thời tiết tệ đến mức chúng tôi đã hủy chuyến đi Paris."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 49. She was only just recovering from the flu when she got a stomach bug. (OVER)",
+   "keyword": "",
+   "secondSentenceTemplate": "She was ______",
+   "answer": "She was only just getting over the flu when she got a stomach bug.",
+   "acceptedAnswers": [
+    "She was only just getting over the flu when she got a stomach bug.",
+    "only just getting over the flu when she got a stomach bug."
+   ],
+   "explanation": "Cụm động từ 'get over + illness' có nghĩa là khỏi bệnh/bình phục, tương đương 'recover from'. Giữ nguyên trạng từ 'only just' và thì quá khứ tiếp diễn.",
+   "hint": "Thay cụm 'recovering from' bằng cụm động từ tương đương mang nghĩa bình phục sau bệnh.",
+   "translation": "Dịch: Cô ấy vừa mới khỏi cúm thì lại bị nhiễm virus dạ dày."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 50. He contributed substantially to the success of the school event. (CONTRIBUTION)",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He made a substantial contribution to the success of the school event.",
+   "acceptedAnswers": [
+    "He made a substantial contribution to the success of the school event.",
+    "made a substantial contribution to the success of the school event.",
+    "He made substantial contributions to the success of the school event.",
+    "made substantial contributions to the success of the school event."
+   ],
+   "explanation": "Cấu trúc 'make a/an (adj) contribution to + N/V-ing' diễn đạt nghĩa đóng góp tương đương động từ 'contribute'. Trạng từ 'substantially' đổi thành tính từ 'substantial'.",
+   "hint": "Chuyển động từ 'contribute' sang danh từ ghép với 'make' và giới từ 'to'.",
+   "translation": "Dịch: Anh ấy đã đóng góp đáng kể vào thành công của sự kiện nhà trường."
+  }
+ ]
+}

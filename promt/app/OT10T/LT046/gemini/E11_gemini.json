@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "Lỗi in ở D ('atthe').",
+  "hint": "Có 'since 2010' và động từ tường thuật 'said' ở quá khứ, hãy chọn thì hoàn thành tương ứng.",
+  "explain": "Trong câu gián tiếp với 'said', mốc *since 2010* yêu cầu thì quá khứ hoàn thành **had been** (**C**). A sai thì, B thiếu chủ ngữ *he*, còn D không lùi thì (và lỗi đánh máy).",
+  "vi": "Anh ấy nói rằng anh ấy đã làm thợ thủ công ở xưởng từ năm 2010."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Kiểm tra cấu trúc 'look forward to + V-ing' và sở hữu cách 'my own'.",
+  "explain": "**Look forward to** phải đi với danh động từ **making** (**A**). B thiếu *to*, còn C và D dùng nguyên mẫu *make* là sai cấu trúc.",
+  "vi": "Tôi mong được tự tay làm chiếc nón lá của riêng mình ở làng Tây Hồ, Huế."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Xác định hành động nào xảy ra trước hành động chuyển đến London trước 'before'.",
+  "explain": "Sống ở Moscow xảy ra trước khi chuyển đến London nên dùng quá khứ hoàn thành **had lived** ở vế trước và quá khứ đơn **moved** ở vế sau (**A**). B, C, D sai tương quan thì.",
+  "vi": "Họ đã sống ở Moscow trước khi chuyển đến London."
+ }
+]

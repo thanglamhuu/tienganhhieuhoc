@@ -1,0 +1,107 @@
+{
+ "title": "Câu 31–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 31. It’s a pity that I can’t play chess.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could play chess.",
+   "acceptedAnswers": [
+    "I wish I could play chess.",
+    "I could play chess.",
+    "I wish I was able to play chess.",
+    "I was able to play chess.",
+    "I wish I were able to play chess.",
+    "I were able to play chess."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Đồng Nai (đề chính thức)\nCấu trúc 'I wish + S + V(quá khứ đơn)' diễn tả điều ước trái với hiện tại. Khi câu gốc có 'can't', ta chuyển thành 'could' hoặc 'were/was able to'.",
+   "hint": "Dùng câu ước ở hiện tại với wish + S + could/were able to + V(nguyên mẫu).",
+   "translation": "Dịch: Tôi ước mình có thể chơi cờ vua."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 32. Why don’t you plant some trees around your house to get more fresh air?",
+   "keyword": "",
+   "secondSentenceTemplate": "How about ______",
+   "answer": "How about planting some trees around your house to get more fresh air?",
+   "acceptedAnswers": [
+    "How about planting some trees around your house to get more fresh air?",
+    "planting some trees around your house to get more fresh air?"
+   ],
+   "explanation": "'Why don't you + V' tương đương với 'How about + V-ing' khi đưa ra lời gợi ý. Giữ nguyên phần chỉ mục đích 'to get more fresh air' ở cuối câu.",
+   "hint": "Dùng cấu trúc gợi ý How about + V-ing để thay cho Why don't you + V.",
+   "translation": "Dịch: Hay là trồng vài cây xanh quanh nhà để có thêm không khí trong lành nhỉ?"
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 33. Her hair is long.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She has long hair.",
+   "acceptedAnswers": [
+    "She has long hair.",
+    "long hair."
+   ],
+   "explanation": "Câu gốc dùng tính từ sở hữu và tính từ mô tả tóc; khi đổi sang 'She has', ta đưa tính từ 'long' lên trước danh từ không đếm được 'hair'.",
+   "hint": "Chuyển từ cấu trúc 'S + be + adj' sang 'S + have/has + (a/an) + adj + N'.",
+   "translation": "Dịch: Cô ấy có mái tóc dài."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 34. We were late for school because of the heavy rain.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because it ______",
+   "answer": "Because it rained heavily, we were late for school.",
+   "acceptedAnswers": [
+    "Because it rained heavily, we were late for school.",
+    "rained heavily, we were late for school.",
+    "Because it was raining heavily, we were late for school.",
+    "was raining heavily, we were late for school."
+   ],
+   "explanation": "Cụm 'because of the heavy rain' đổi thành mệnh đề 'Because it rained heavily' (hoặc 'was raining heavily') để giữ nguyên thì quá khứ đơn của câu gốc. Khi mệnh đề 'Because' đứng đầu, cần có dấu phẩy ngăn cách hai mệnh đề.",
+   "hint": "Chuyển cụm danh từ 'because of + N' thành mệnh đề trạng ngữ chỉ nguyên nhân 'Because + S + V' ở thì quá khứ.",
+   "translation": "Dịch: Vì trời mưa to nên chúng tôi đã đi học muộn."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 35. “Please give Tim the card,” Tom said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom told me ______",
+   "answer": "Tom told me to give Tim the card.",
+   "acceptedAnswers": [
+    "Tom told me to give Tim the card.",
+    "to give Tim the card.",
+    "Tom told me to give the card to Tim.",
+    "to give the card to Tim."
+   ],
+   "explanation": "Lời yêu cầu/đề nghị trực tiếp ('Please + V') khi chuyển sang gián tiếp dùng cấu trúc 'tell someone to do something'. Với động từ 'give', có thể dùng 'give Tim the card' hoặc 'give the card to Tim'.",
+   "hint": "Dùng câu tường thuật mệnh lệnh thức với tell + O + to + V(nguyên mẫu).",
+   "translation": "Dịch: Tom bảo tôi đưa tấm thiệp cho Tim."
+  },
+  {
+   "id": "e9_6",
+   "number": 6,
+   "firstSentence": "Câu 36. They have already sold that old house.",
+   "keyword": "",
+   "secondSentenceTemplate": "That old house ______",
+   "answer": "That old house has already been sold.",
+   "acceptedAnswers": [
+    "That old house has already been sold.",
+    "has already been sold.",
+    "That old house has already been sold by them.",
+    "has already been sold by them."
+   ],
+   "explanation": "Tân ngữ 'that old house' lên làm chủ ngữ; thì hiện tại hoàn thành chuyển thành 'has already been sold'. Với tác nhân không xác định như 'they', có thể lược bỏ 'by them'.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động: have/has + already + been + V3/ed.",
+   "translation": "Dịch: Ngôi nhà cũ đó đã được bán rồi."
+  }
+ ]
+}

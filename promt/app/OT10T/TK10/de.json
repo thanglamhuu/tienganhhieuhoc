@@ -12,7 +12,8 @@
    "1": "📌 Đề tham khảo số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E2": {
-   "1": "📌 Đề tham khảo số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 10 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "8": "⚠️ Đề gốc A. less (I have less homework…) cũng chấp nhận được trong văn nói; sửa A thành a few (chỉ đi với danh từ đếm được) để chỉ còn đáp án B."
   },
   "E3": {
    "1": "📌 Đề tham khảo số 10 – bộ 100 đề ôn thi vào 10 Hà Nội",
@@ -49,6 +50,9 @@
   "E7": {
    "4": "C. more warning → more dangerous; D. → They may release viruses into the systems.",
    "6": "assesses (designs / forgets / ignores / invents) → accesses (reaches / leaves / enters / opens)"
+  },
+  "E2": {
+   "8": "A. less → a few"
   }
  },
  "exercises": [
@@ -179,7 +183,7 @@
     [
      "Câu 12. I have ___ homework to do before the weekend.",
      [
-      "less",
+      "a few",
       "little",
       "few",
       "many"
@@ -521,5 +525,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "8": {
+    "answer": "B",
+    "hint": "“Homework” là danh từ không đếm được, và câu không có “than” để so sánh.",
+    "explain": "*homework* không đếm được → dùng **little** (ít): *I have little homework to do before the weekend* (B). *a few/many* chỉ đi với danh từ đếm được số nhiều; *less* là dạng so sánh hơn, cần ngữ cảnh so sánh."
+   }
+  },
+  "E5": {
+   "4": {
+    "answer": "B",
+    "hint": "Sau chỗ trống đã có “down to”. Chủ ngữ “The temperature” số ít; động từ nào kết hợp với “down” để chỉ nhiệt độ hạ xuống?",
+    "explain": "Cụm **go down to** = giảm xuống tới; chủ ngữ *The temperature* số ít, câu nói sự thật → **goes** (B). *decrease* đã mang nghĩa “giảm”, thêm *down* là thừa (*decreases down to* không dùng); *go/decrease* thiếu -s."
+   }
+  }
+ }
 }

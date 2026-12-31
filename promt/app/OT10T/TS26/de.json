@@ -1,0 +1,733 @@
+{
+ "lesson": "[Tiền Giang] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Tiền Giang (mã đề 351)",
+ "order": 826,
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Tiền Giang năm học 2021–2022 (mã đề 351): trắc nghiệm, phần chung 24 câu và phần riêng hệ 7 năm / hệ 10 năm; 60 phút.",
+ "source": "BỘ ĐỀ THI TIẾNG ANH VÀO 10 CÁC TỈNH, THÀNH PHỐ/Bo de chinh thuc thi vao 10 tieng anh cua cac tinh thanh trong ca nuoc.docx (tệp nén ĐỀ THI VÀO 10 2022-2023/drive-download-20220725T080100Z-001.zip), đề số 26 (Tiền Giang), bản đề và bản tô đáp án",
+ "notes": [
+  "Đề in “SỞ GD&ĐT TIỀN GIANG – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC 2021 - 2022”, mã đề thi 351 → gắn nhãn chính thức.",
+  "Cấu trúc đề: Phần chung câu 1–24 (6 điểm) + Phần riêng tự chọn (4 điểm): hệ 7 năm làm câu 25–40, hệ 10 năm làm câu 41–56. Soạn cả hai phần riêng, tiêu đề exercise ghi rõ “Hệ 7 năm” / “Hệ 10 năm”.",
+  "Văn bản nguồn là bản gõ lại từ ảnh, nhiều lỗi chính tả; đã sửa các lỗi hiển nhiên (xem corrections).",
+  "Đã bỏ câu 32 và 33 (đoạn Malaysia): câu 33 không có phương án trong tệp nguồn, câu 32 có bộ phương án không khớp chỗ trống (dress/food/strong/wide, key “strong”). Hai chỗ trống này được điền lại bằng từ của bài đọc gốc SGK Tiếng Anh 9 (language, primary) để đoạn văn liền mạch.",
+  "Đáp án theo bản tô màu đáp án trong tệp nguồn (bản thứ hai của đề), đã tự giải lại từng câu; sửa câu 34 và 51 (key sai rõ)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)",
+   "6": "⚠️ Đáp án gốc tô B (because), đúng là A (although): “… the primary language of instruction in all secondary schools, although some students may continue learning in Chinese or Tamil” (bài đọc SGK Tiếng Anh 9)."
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351) · Cách sửa: 35 wouldn't go → won't go; 36 finished → will finish; 37 truly → true; 38 to take → taking."
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351) · ⚠️ Đáp án gốc tô A (The), đúng là C: “parts” → “ingredients” (nguyên liệu của món salad).",
+   "2": "Cách sửa: 52 to recycle → recycling; 53 will get → would get; 54 finished → will finish."
+  },
+  "E13": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Tiền Giang (đề chính thức, mã đề 351)"
+  }
+ },
+ "corrections": {
+  "E1": {
+   "9": "thêm dấu chấm cuối câu"
+  },
+  "E2": {
+   "1": "đoạn văn: cach → each, othe → other, so drink → soft drink, thêm “a” trước special factory; phương án “Ć” → C",
+   "5": "lumed → turned; set to → sent to; eyuipment → equipment",
+   "6": "dusthin → dustbin"
+  },
+  "E5": {
+   "2": "casy → easy"
+  },
+  "E7": {
+   "1": "đoạn văn: Lin → Lan; bỏ chữ rác “censet ang”; thêm chỗ trống bị mất ở (30), (31); Malaysin → Malaysia"
+  },
+  "E9": {
+   "1": "bỏ dòng thừa “A. are lumed into high quality metal.” chèn nhầm sau câu 39"
+  },
+  "E10": {
+   "1": "scasons → seasons"
+  },
+  "E11": {
+   "1": "đoạn văn: thêm dấu chấm “destination. London”; “Singapore a small” → “Singapore is a small”; câu 47 đề gốc in nhầm số “17”; inulticultural → multicultural"
+  },
+  "E12": {
+   "3": "“will ge</u>t” → gạch chân cả “will get”"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần chung – Câu 1–12. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. Teacher: “___”\nStudent: I am fine, thank you. And you?",
+     [
+      "Where are you?",
+      "How old are you?",
+      "How are you?",
+      "Who are you?"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Look! Miss World is very ___.",
+     [
+      "beauty",
+      "beautiful",
+      "beautify",
+      "beautifully"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Excuse me? Can you ___ English?",
+     [
+      "speech",
+      "speak",
+      "speaking",
+      "spoken"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The ___ language in Vietnam is Vietnamese.",
+     [
+      "nation",
+      "national",
+      "nationally",
+      "nationality"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. London is a large city. Its ___ is smaller than Tokyo or Shanghai.",
+     [
+      "populate",
+      "popular",
+      "populous",
+      "population"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Hoa can ___ her parents.",
+     [
+      "visit",
+      "visits",
+      "visiting",
+      "visited"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The book ___ I like is on the table.",
+     [
+      "who",
+      "whom",
+      "which",
+      "where"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Yesterday they ___.",
+     [
+      "arrive",
+      "arrives",
+      "arriving",
+      "arrived"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. The bus collects us ___ 5 o'clock.",
+     [
+      "at",
+      "in",
+      "on",
+      "with"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. He said he ___ because it was too noisy.",
+     [
+      "can't concentrate",
+      "does not concentrate",
+      "don't concentrate",
+      "couldn't concentrate"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. The first TV picture ___ in 1926, wasn't it?",
+     [
+      "produced",
+      "didn't produce",
+      "was produced",
+      "wasn't produced"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. Man: What time is it?\nWoman: ___.",
+     [
+      "I am here",
+      "It's six o'clock",
+      "No, thanks",
+      "That's all right"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Phần chung – Câu 13–18. Đọc hiểu: What happens to old cans?",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất.",
+   "passage": "In the UK we each use about two hundred metal food and drink cans every year. Metal cans are popular because they are convenient, easy to store and unbreakable. But when you have finished with a can what do you do with it? Do you throw it away and forget all about it?\n\nProbably! But behind the scenes there are people whose job it is to make sure that the metal is never wasted. In fact, recycling or re-using metal cans is so successful that every day of the year more than five million cans start new lives in new metal products.\n\nAfter you have thrown away your can, what happens? Well, first of all it is collected by the men who empty your dustbin each week and taken to a landfill, together with all the other household rubbish. Then the rubbish is stored and the metal cans are taken separately to a special factory where they find their way back into your home in the form of knives and forks, garden equipment and, of course, food and drink cans. So the next time you open your soft drink just remember where your can may have been!\n\n*(English Reading comprehension MCQs, Giao duc Publishing House)*",
+   "items": [
+    [
+     "Câu 13. Why does the writer write this passage?",
+     [
+      "To let us know about the UK.",
+      "To describe the metal factory.",
+      "To provide some information.",
+      "To describe street cleaners."
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. What is the passage mainly about?",
+     [
+      "What happens to old cans.",
+      "How metal is made.",
+      "How rubbish is collected.",
+      "How the soft drink industry works."
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. How do we know that re-using metal cans is very successful?",
+     [
+      "Every person uses 5000 cans a year.",
+      "Over 5,000,000 cans are recycled daily.",
+      "All cans and tins are now made from metal.",
+      "It reduces the amount of waste to collect."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Which is closest in meaning to “<u>rubbish</u>” in the last paragraph?",
+     [
+      "food",
+      "equipment",
+      "garbage",
+      "water"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. After being taken to the landfill, empty metal cans ___.",
+     [
+      "are turned into high quality metal.",
+      "are washed and sent back to our homes.",
+      "are separated from rubbish and sent to a special factory to be recycled.",
+      "are made into knives, forks and garden equipment."
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. According to the passage, what is our attitude to old cans?",
+     [
+      "We are making things difficult for the dustbin men.",
+      "We are not interested in what happens to them.",
+      "We could help by sending them to the factory.",
+      "We should be more careful where we throw them."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Phần chung – Câu 19–20. Ngữ âm (phát âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 19. ",
+     [
+      "crowd<u>ed</u>",
+      "call<u>ed</u>",
+      "excit<u>ed</u>",
+      "want<u>ed</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. ",
+     [
+      "d<u>o</u>",
+      "g<u>o</u>",
+      "n<u>o</u>",
+      "s<u>o</u>"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Phần chung – Câu 21–22. Ngữ âm (trọng âm)",
+   "instruction": "Chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 21. ",
+     [
+      "machine",
+      "money",
+      "student",
+      "water"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. ",
+     [
+      "begin",
+      "enjoy",
+      "happen",
+      "return"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Phần chung – Câu 23–24. Chọn từ khác loại",
+   "instruction": "Chọn từ khác chủ đề (hoặc khác từ loại) với các từ còn lại.",
+   "items": [
+    [
+     "Câu 23. ",
+     [
+      "apple",
+      "banana",
+      "lemon",
+      "weather"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. ",
+     [
+      "busy",
+      "city",
+      "easy",
+      "lazy"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Hệ 7 năm – Câu 25–26. Hoàn thành câu",
+   "instruction": "(Phần riêng hệ 7 năm) Chọn phương án hoàn thành câu đúng nhất.",
+   "items": [
+    [
+     "Câu 25. Now she wishes she ___.",
+     [
+      "can pass the exam",
+      "will pass the exam",
+      "pass the exam",
+      "could pass the exam"
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. That's wonderful. I'm pleased ___.",
+     [
+      "that you are working hard",
+      "to that you are working hard",
+      "with you are working hard",
+      "that you to work hard"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Hệ 7 năm – Câu 27–34. Đọc điền từ: Malaysia",
+   "instruction": "(Phần riêng hệ 7 năm) Chọn từ phù hợp cho mỗi chỗ trống trong đoạn văn.",
+   "passage": "Lan's Malaysian pen (27) ___ is Razali Maryam. Maryam is from Kuala Lumpur, Malaysia. She tells Lan a lot about her country. Malaysia is one of the (28) ___ of ASEAN. It is divided into two regions, known as West Malaysia and East Malaysia. They are separated by about 640 km of the sea and together comprise an area of 329,758 sq km. Malaysia enjoys tropical climate. The Malaysian unit of currency is the ringgit, consisting (29) ___ 100 sen. The capital of Malaysia is Kuala Lumpur and it is also (30) ___ city in the country. The population in 2001 was over 22 million. Islam is the country's official religion. In addition, there are (31) ___ religions such as Buddhism and Hinduism. The official language is Bahasa Malaysia (also known simply as Malay). English, Chinese, and Tamil are also widely spoken. The language of instruction for primary school children is Bahasa Malaysia, Chinese, or Tamil. Bahasa Malaysia is the primary language of instruction in all secondary schools, (34) ___ some students may continue learning in Chinese or Tamil. And English is a compulsory second language.\n\n*(English 9, 7-year curriculum, p. 9–10, Giao duc Publishing House)*",
+   "items": [
+    [
+     "Câu 27. Chỗ trống (27)",
+     [
+      "ball",
+      "case",
+      "point",
+      "pal"
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. Chỗ trống (28)",
+     [
+      "cities",
+      "countries",
+      "towns",
+      "villages"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. Chỗ trống (29)",
+     [
+      "at",
+      "for",
+      "in",
+      "of"
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. Chỗ trống (30)",
+     [
+      "large",
+      "larger",
+      "the largest",
+      "the as large"
+     ],
+     "C"
+    ],
+    [
+     "Câu 31. Chỗ trống (31)",
+     [
+      "another",
+      "other",
+      "others",
+      "the others"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. Chỗ trống (34)",
+     [
+      "although",
+      "because",
+      "so",
+      "when"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Hệ 7 năm – Câu 35–38. Tìm lỗi sai",
+   "instruction": "(Phần riêng hệ 7 năm) Chọn phần gạch chân cần sửa.",
+   "items": [
+    [
+     "Câu 35. <u>I say</u> if it rains <u>this</u> evening, I <u>wouldn't go</u> <u>out</u>.",
+     [
+      "I say",
+      "this",
+      "wouldn't go",
+      "out"
+     ],
+     "C"
+    ],
+    [
+     "Câu 36. Tomorrow they <u>finished</u> the <u>work</u> <u>and</u> <u>will leave</u> the city.",
+     [
+      "finished",
+      "work",
+      "and",
+      "will leave"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. If you have a dream to fly <u>into</u> space, your dream <u>may</u> come <u>truly</u> some <u>day</u>.",
+     [
+      "into",
+      "may",
+      "truly",
+      "day"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. <u>I think</u> he suggests <u>to take</u> <u>showers</u> <u>to save</u> water.",
+     [
+      "I think",
+      "to take",
+      "showers",
+      "to save"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Hệ 7 năm – Câu 39–40. Câu gần nghĩa",
+   "instruction": "(Phần riêng hệ 7 năm) Chọn câu gần nghĩa nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 39. It is raining so I can't go to the beach.",
+     [
+      "It is raining because I can't go to the beach.",
+      "It is raining although I can't go to the beach.",
+      "I can't go to the beach so it is raining.",
+      "I can't go to the beach because it is raining."
+     ],
+     "D"
+    ],
+    [
+     "Câu 40. They grow rice in tropical countries, don't they?",
+     [
+      "Rice is grown in tropical countries, don't they?",
+      "Rice is grown in tropical countries, do they?",
+      "Rice is grown in tropical countries, isn't it?",
+      "Rice is grown in tropical countries, is it?"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Hệ 10 năm – Câu 41–42. Hoàn thành câu",
+   "instruction": "(Phần riêng hệ 10 năm) Chọn phương án hoàn thành câu đúng nhất.",
+   "items": [
+    [
+     "Câu 41. Now I wish there ___.",
+     [
+      "be 4 seasons in my area",
+      "are 4 seasons in my area",
+      "will be 4 seasons in my area",
+      "were 4 seasons in my area"
+     ],
+     "D"
+    ],
+    [
+     "Câu 42. They were pleased ___.",
+     [
+      "with the traffic problem had been solved",
+      "to that the traffic problem had been solved",
+      "that the traffic problem had been solved",
+      "that the traffic problem to have been solved"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "mcq",
+   "title": "Hệ 10 năm – Câu 43–50. Đọc điền từ: London and Singapore",
+   "instruction": "(Phần riêng hệ 10 năm) Chọn từ phù hợp cho mỗi chỗ trống trong đoạn văn.",
+   "passage": "London is one of the largest (43) ___ in the world. Its population is a lot smaller (44) ___ Tokyo or Shanghai, but it is by far the most popular tourist destination. London is probably most famous (45) ___ its museums, galleries, palaces, and other sights, but it also includes a wider range of peoples, cultures, and religions than many (46) ___ places. People used to say that it was the dirtiest city too, (47) ___ it is now much cleaner than it was. To the surprise of many people, it now has some of the best restaurants in Europe too. For some people, this makes London (48) ___ city in Europe.\n\nSingapore is a small city-state in Southern Asia. It is a lovely place to visit. The (49) ___ are quite close to each other, so travelling between them is convenient. The food here is varied – all kinds of Asian food. The outdoor food markets are fun and affordable. You order your food, and it is cooked right before you. Then you go and eat it at a table outside. It's a great way to meet people. But what I like most about Singapore is that it is (50) ___ – Chinese, Malay, Indian, European, and Vietnamese. For me, that's the best thing about Singapore.\n\n*(English 9, 10-year curriculum, p. 20–21, Giao duc Publishing House)*",
+   "items": [
+    [
+     "Câu 43. Chỗ trống (43)",
+     [
+      "countries",
+      "cities",
+      "towns",
+      "villages"
+     ],
+     "B"
+    ],
+    [
+     "Câu 44. Chỗ trống (44)",
+     [
+      "As",
+      "by",
+      "than",
+      "to"
+     ],
+     "C"
+    ],
+    [
+     "Câu 45. Chỗ trống (45)",
+     [
+      "of",
+      "in",
+      "for",
+      "with"
+     ],
+     "C"
+    ],
+    [
+     "Câu 46. Chỗ trống (46)",
+     [
+      "another",
+      "other",
+      "others",
+      "the others"
+     ],
+     "B"
+    ],
+    [
+     "Câu 47. Chỗ trống (47)",
+     [
+      "because",
+      "but",
+      "so",
+      "when"
+     ],
+     "B"
+    ],
+    [
+     "Câu 48. Chỗ trống (48)",
+     [
+      "as exciting",
+      "the more exciting",
+      "most exciting",
+      "the most exciting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 49. Chỗ trống (49)",
+     [
+      "attract",
+      "attractive",
+      "attractively",
+      "attractions"
+     ],
+     "D"
+    ],
+    [
+     "Câu 50. Chỗ trống (50)",
+     [
+      "local",
+      "multicultural",
+      "personal",
+      "technical"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "mcq",
+   "title": "Hệ 10 năm – Câu 51–54. Tìm lỗi sai",
+   "instruction": "(Phần riêng hệ 10 năm) Chọn phần gạch chân cần sửa.",
+   "items": [
+    [
+     "Câu 51. <u>The</u> salad is simple <u>but</u> delicious with the <u>parts</u>: prawns, celery, onions, lemon, salt <u>and</u> pepper.",
+     [
+      "The",
+      "but",
+      "parts",
+      "and"
+     ],
+     "C"
+    ],
+    [
+     "Câu 52. <u>I think</u> he suggests <u>to recycle</u> things <u>such as</u> bags, cans, <u>and</u> bottles.",
+     [
+      "I think",
+      "to recycle",
+      "such as",
+      "and"
+     ],
+     "B"
+    ],
+    [
+     "Câu 53. <u>I say</u> if she had <u>an</u> IELTS certificate, she <u>will get</u> the job <u>now</u>.",
+     [
+      "I say",
+      "an",
+      "will get",
+      "now"
+     ],
+     "C"
+    ],
+    [
+     "Câu 54. Tomorrow they <u>finished</u> the <u>work</u> <u>and</u> <u>will leave</u> the city.",
+     [
+      "finished",
+      "work",
+      "and",
+      "will leave"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "kind": "mcq",
+   "title": "Hệ 10 năm – Câu 55–56. Câu gần nghĩa",
+   "instruction": "(Phần riêng hệ 10 năm) Chọn câu gần nghĩa nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 55. I don't know what I should wear.",
+     [
+      "I don't know what to wear.",
+      "I don't know what wear.",
+      "I don't know what wearing.",
+      "I don't know what should wear."
+     ],
+     "A"
+    ],
+    [
+     "Câu 56. People have reported that Thien Duong is the longest cave in Vietnam.",
+     [
+      "People report that Thien Duong has been the longest cave in Vietnam.",
+      "People reported that Thien Duong has been the longest cave in Vietnam.",
+      "It is reported that Thien Duong is the longest cave in Vietnam.",
+      "It has been reported that Thien Duong is the longest cave in Vietnam."
+     ],
+     "D"
+    ]
+   ]
+  }
+ ]
+}

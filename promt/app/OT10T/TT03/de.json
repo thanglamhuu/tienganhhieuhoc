@@ -557,5 +557,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E6": {
+   "3": {
+    "answer": "B",
+    "hint": "Tìm câu có thể mở đầu cuộc trò chuyện mà không cần câu nào trước đó. Mỗi câu hỏi phải đứng ngay trước câu trả lời của nó; câu bắt đầu bằng “Yeah” cần một lời nhận xét đứng trước để đáp lại.",
+    "explain": "**b** giới thiệu sở thích mới (vẽ tranh); **c** người nghe khen thú vị; **d** đáp lại lời khen và nêu lợi ích (thư giãn sau giờ làm); **e** hỏi đang vẽ thể loại gì; **a** trả lời cụ thể (phong cảnh, sau này thử chân dung). Thứ tự **b-c-d-e-a** (phương án B) là mạch hội thoại tự nhiên. Các phương án còn lại mở đầu bằng **a** – câu trả lời cho một câu hỏi chưa xuất hiện – nên không hợp lý."
+   }
+  }
+ }
 }

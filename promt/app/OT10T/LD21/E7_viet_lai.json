@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. is / to / conservationists /some / Mr. Brown / talking / volunteer /?",
+   "keyword": "",
+   "secondSentenceTemplate": "Is ______",
+   "answer": "Is Mr. Brown talking to some volunteer conservationists?",
+   "acceptedAnswers": [
+    "Is Mr. Brown talking to some volunteer conservationists?",
+    "Mr. Brown talking to some volunteer conservationists?"
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 01 (form TP.HCM 40 câu)\nCâu hỏi ở thì hiện tại tiếp diễn đảo trợ động từ 'is' lên trước chủ ngữ 'Mr. Brown', theo sau là động từ thêm '-ing' và giới từ 'to'.",
+   "hint": "Dùng cấu trúc câu hỏi hiện tại tiếp diễn (is + S + V-ing + tân ngữ) với cụm danh từ 'some volunteer conservationists'.",
+   "translation": "Dịch: Ông Brown có phải đang nói chuyện với một số nhà bảo tồn tình nguyện không?"
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. the trucks/ When/ trash/ covered with/ the ground/, /leave/ is.",
+   "keyword": "",
+   "secondSentenceTemplate": "When ______",
+   "answer": "When the trucks leave, the ground is covered with trash.",
+   "acceptedAnswers": [
+    "When the trucks leave, the ground is covered with trash.",
+    "the trucks leave, the ground is covered with trash."
+   ],
+   "explanation": "Mệnh đề phụ bắt đầu bằng 'When' nêu điều kiện/thời điểm, kết hợp mệnh đề chính dùng bị động hiện tại đơn 'be covered with' để diễn tả trạng thái.",
+   "hint": "Ghép mệnh đề trạng ngữ chỉ thời gian với 'When' và mệnh đề chính ở thể bị động hiện tại đơn (is covered with).",
+   "translation": "Dịch: Khi những chiếc xe tải rời đi, mặt đất phủ đầy rác."
+  }
+ ]
+}

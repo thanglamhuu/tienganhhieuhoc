@@ -19,7 +19,8 @@
    "4": "⚠️ Đề gốc self / basic / half / fill – cụm đúng là 'full-service pharmacy' (D 'fill' là lỗi in); sửa phương án thành full / half / fill / fell, đáp án A."
   },
   "E4": {
-   "1": "📌 Đề tham khảo số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc C. Finally, eating healthy is not easy for everyone. cũng có thể dùng làm câu kết (nhắc lại ý b); sửa C thành ý mâu thuẫn để chỉ còn đáp án A."
   },
   "E5": {
    "1": "📌 Đề tham khảo số 20 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc in thừa 'Put' sau chỗ trống (23) ('(23) ___ Put the mixture'); đã bỏ chữ thừa, đáp án C. Put."
@@ -44,6 +45,9 @@
   },
   "E6": {
    "2": "she → he (Peter)"
+  },
+  "E4": {
+   "2": "C. Finally, eating healthy is not easy for everyone. → Finally, eating healthy is a waste of time."
   }
  },
  "exercises": [
@@ -254,7 +258,7 @@
      [
       "As a result, many people are now eating healthier foods.",
       "People should avoid all kinds of snacks and sweets.",
-      "Finally, eating healthy is not easy for everyone.",
+      "Finally, eating healthy is a waste of time.",
       "Many people are returning to fast food."
      ],
      "A"
@@ -516,5 +520,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "A",
+    "hint": "Câu cuối của đoạn (c) nói “over time they will feel healthier”. Câu kết nên nêu kết quả tích cực nối tiếp ý đó.",
+    "explain": "Đoạn văn: ăn lành mạnh quan trọng → chọn rau quả (a) → có người khó duy trì (b) → lâu dần sẽ khỏe hơn (c). Câu kết **A** *As a result, many people are now eating healthier foods* nêu kết quả tích cực. B cực đoan; C mâu thuẫn với ý chính (ăn lành mạnh có lợi); D trái mạch."
+   }
+  }
+ }
 }

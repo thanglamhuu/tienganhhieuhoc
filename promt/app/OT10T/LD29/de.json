@@ -1,0 +1,495 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09",
+ "order": 929,
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 09 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/Đề thi thử vào 10 môn tiếng anh 2022 (9).docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Câu 15–16 là vé máy bay / thông báo dạng chữ trong hộp chữ (không có ảnh), chép chữ vào câu hỏi; phương án D của câu 15 trong tệp gốc bị lệch xuống dưới tiêu đề câu 16, đã trả về đúng chỗ.",
+  "Câu 27: sửa “closet” → “closest”. Câu 31: sửa đáp án (xem item_notes).",
+  "Đề in tiêu đề mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” để trống, là đề thi thử (“Đề theo cấu trúc mới Format 40 câu”), không phải đề của Sở → không gắn nhãn."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E6": {
+   "3": "⚠️ Đáp án gốc ghi “deafens”; tai nạn là sự việc đã xảy ra (… him for life) → quá khứ “deafened”.",
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)"
+  }
+ },
+ "corrections": {
+  "E5": {
+   "5": "closet → closest"
+  },
+  "E3": {
+   "1": "phương án D câu 15 bị in lẫn sang câu 16 → trả về câu 15"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "tri<u>ed</u>",
+      "obey<u>ed</u>",
+      "clean<u>ed</u>",
+      "ask<u>ed</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "n<u>ea</u>r",
+      "f<u>ea</u>r",
+      "b<u>ea</u>r",
+      "d<u>ea</u>r"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm khác.",
+     [
+      "correct",
+      "provide",
+      "produce",
+      "finish"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm khác.",
+     [
+      "engineer",
+      "national",
+      "architect",
+      "scientist"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. Vehicles account ___ air pollution in the city.",
+     [
+      "with",
+      "about",
+      "for",
+      "of"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. I’m sorry. I don’t pay close attention ___ what you said.",
+     [
+      "on",
+      "at",
+      "in",
+      "to"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. Make exercise a part of your daily ___.",
+     [
+      "chore",
+      "frequency",
+      "action",
+      "routine"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. The game was cancelled ___ torrential rain.",
+     [
+      "in spite of",
+      "instead of",
+      "because of",
+      "provided that"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Yesterday we watched television all evening ___ we didn’t have anything to do.",
+     [
+      "as",
+      "when",
+      "while",
+      "though"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. What <u>benefits</u> does TV bring about to people life? (choose the synonym)",
+     [
+      "programs",
+      "conveniences",
+      "advantages",
+      "experiences"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. Mike is very helpful. He finds ___ in helping people.",
+     [
+      "confidence",
+      "relaxation",
+      "convenience",
+      "satisfaction"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. It’s high time we ___ him like a child.",
+     [
+      "stop treating",
+      "stop to treat",
+      "stopped treating",
+      "stopped to treat"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. “Would you mind waiting for a few minutes? - “___.”",
+     [
+      "Not at all",
+      "Never mind",
+      "You’re welcome",
+      "Of course, I wouldn’t"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. “We are going on a trip to Ha Long Bay next week.” - “Really? ___.”",
+     [
+      "Good luck",
+      "Have a nice time",
+      "It’s your pleasure",
+      "Take your time"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, tranh, thông báo",
+   "instruction": "Chọn đáp án đúng nhất với nghĩa của biển báo / tranh / thông báo.",
+   "items": [
+    [
+     "Câu 15. What does the ticket say?\nAIR PLANE TICKETS – Departure: NhaTrang City – Destination: Ha Noi – Date: June 16 – Time: 16.20",
+     [
+      "The plane to NhaTrang City leaves at 4.20 p.m.",
+      "The plane to Ha Noi leaves at 16.20.",
+      "The plane to NhaTrang City leaves on June 6.",
+      "The plane to NhaTrang City leaves on 6th of July."
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. What does the notice say?\nCREATIVE WRITING CONTEST – Language: English – Topic: A country trip",
+     [
+      "A candidate has to write about a country in English.",
+      "A candidate has to write about a trip to the country.",
+      "A candidate has to write about a country friend.",
+      "A candidate has to talk about a country picnic."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ: Motor vehicles and traffic",
+   "instruction": "Đọc đoạn văn và chọn đáp án phù hợp cho mỗi chỗ trống.",
+   "passage": "There is no (17) ___ that in recent years the number of motor vehicles on the road has increased significantly. This has (18) ___ to numerous problems such as rise in air pollution, a higher accident rate and, of course, far more (19) ___ congestion. Some argue that if public (20) ___play a greater role, then some of these problems might be (21) ___. However, the current is unlikely to change in the near future (22) ___ certain actions are taken.",
+   "items": [
+    [
+     "Câu 17. Chỗ trống (17)",
+     [
+      "change",
+      "doubt",
+      "certainty",
+      "suspicion"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Chỗ trống (18)",
+     [
+      "pushed",
+      "caused",
+      "allowed",
+      "led"
+     ],
+     "D"
+    ],
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "vehicle",
+      "transport",
+      "traffic",
+      "motorbike"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "transport",
+      "pressure",
+      "system",
+      "interest"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "increased",
+      "reduced",
+      "organized",
+      "progressed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "when",
+      "if",
+      "while",
+      "unless"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu: Computers in schools",
+   "instruction": "Đọc đoạn văn; câu 23–26 chọn True (đúng) hoặc False (sai), câu 27–28 chọn đáp án đúng.",
+   "passage": "With the invention of the microcomputer, a computer can now be purchased for as little as a few hundred dollars. Taking advantage of this situation, quite a few secondary schools, even kindergartens, have already begun to use computers. Many other schools, however, are hesitating to introduce computer science onto the school curriculum. They wonder if students, especially younger ones, will be able to use these complicated machines. They also fear that they may only be suitable for youngsters who are good at math. “What about slower students?” they ask. Will computers make learning even more difficult for them? Then again, will learning with a computer be boring?\n\nSchools that are actually using computers are discovering answer to these questions. Surprisingly, students who are only 6 or 7 years of age are taking to the machines like fish to water. They are not only finding them easy but they are also finding them <u>fascinating</u>.",
+   "items": [
+    [
+     "Câu 23. A great number of secondary schools have taken full advantage of using computers.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. A few schools are hesitating about using computers.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. Children from 4 to 6 years old are good at using computers.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Nowadays, we can get a computer at an affordable price.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What is the closest meaning of the word “fascinating”?",
+     [
+      "attracting",
+      "interesting",
+      "frightening",
+      "terrifying"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. What is the writer’s attitude toward the use of computers in schools?",
+     [
+      "supporting",
+      "hesitant",
+      "opposing",
+      "neutral"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 29. The plane landed ___ after a violent storm. (SAFE)",
+     [
+      "safely"
+     ]
+    ],
+    [
+     "Câu 30. He has a wide ___ of painting and music. (KNOW)",
+     [
+      "knowledge"
+     ]
+    ],
+    [
+     "Câu 31. The accident ___ him for life. (DEAF)",
+     [
+      "deafened"
+     ]
+    ],
+    [
+     "Câu 32. It was ___ of him to let the door open. (CARE)",
+     [
+      "careless"
+     ]
+    ],
+    [
+     "Câu 33. It would be more ___ to switch the machine off at night. (ECONOMY)",
+     [
+      "economical"
+     ]
+    ],
+    [
+     "Câu 34. ___ made different styles of jeans to match the 1960s’ fashions. (DESIGN)",
+     [
+      "Designer/Designers"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. to the environment/ the products/ identifies/ The label/ that are least harmful.",
+     "The label",
+     [
+      "The label identifies the products that are least harmful to the environment."
+     ]
+    ],
+    [
+     "Câu 36. along with her cousins/ is planning/ from New York/ the rice-cooking festival/ Marta/ to attend.",
+     "Marta",
+     [
+      "Marta along with her cousins from New York is planning to attend the rice-cooking festival.",
+      "Marta, along with her cousins from New York, is planning to attend the rice-cooking festival."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. Nobody has maintained the ancient houses for at least sixty years.",
+     "The ancient houses",
+     [
+      "The ancient houses haven’t been maintained for at least sixty years.",
+      "The ancient houses haven't been maintained for at least sixty years.",
+      "The ancient houses have not been maintained for at least sixty years.",
+      "The ancient houses haven’t been maintained by anybody for at least sixty years.",
+      "The ancient houses haven't been maintained by anybody for at least sixty years."
+     ]
+    ],
+    [
+     "Câu 38. I’m fond of Johnny although he behaves terribly.",
+     "In spite",
+     [
+      "In spite of Johnny’s terrible behavior, I’m fond of him.",
+      "In spite of Johnny's terrible behavior, I'm fond of him.",
+      "In spite of his terrible behavior, I’m fond of Johnny.",
+      "In spite of his terrible behavior, I'm fond of Johnny.",
+      "In spite of Johnny’s terrible behaviour, I’m fond of him.",
+      "In spite of Johnny's terrible behaviour, I'm fond of him.",
+      "In spite of his terrible behaviour, I’m fond of Johnny.",
+      "In spite of his terrible behaviour, I'm fond of Johnny.",
+      "In spite of the fact that Johnny behaves terribly, I’m fond of him.",
+      "In spite of the fact that Johnny behaves terribly, I'm fond of him.",
+      "In spite of the fact that he behaves terribly, I’m fond of Johnny.",
+      "In spite of the fact that he behaves terribly, I'm fond of Johnny."
+     ]
+    ],
+    [
+     "Câu 39. I can’t speak French as well as Alan.",
+     "Alan speaks",
+     [
+      "Alan speaks French better than me.",
+      "Alan speaks French better than I do.",
+      "Alan speaks French better than I can."
+     ]
+    ],
+    [
+     "Câu 40. Lisa has always been mean with money, so she doesn’t have many friends.",
+     "If Lisa",
+     [
+      "If Lisa wasn’t mean with money, she would have many friends.",
+      "If Lisa wasn't mean with money, she would have many friends.",
+      "If Lisa weren’t mean with money, she would have many friends.",
+      "If Lisa weren't mean with money, she would have many friends.",
+      "If Lisa wasn’t mean with money, she could have many friends.",
+      "If Lisa wasn't mean with money, she could have many friends.",
+      "If Lisa weren’t mean with money, she could have many friends.",
+      "If Lisa weren't mean with money, she could have many friends.",
+      "If Lisa were not mean with money, she would have many friends.",
+      "If Lisa wasn’t mean with money, she would have more friends.",
+      "If Lisa wasn't mean with money, she would have more friends.",
+      "If Lisa weren’t mean with money, she would have more friends.",
+      "If Lisa weren't mean with money, she would have more friends."
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. She talks too much in class.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish she wouldn’t talk too much in class.",
+   "acceptedAnswers": [
+    "I wish she wouldn’t talk too much in class.",
+    "she wouldn’t talk too much in class.",
+    "I wish she wouldn't talk too much in class.",
+    "she wouldn't talk too much in class.",
+    "I wish she would not talk too much in class.",
+    "she would not talk too much in class.",
+    "I wish she didn’t talk too much in class.",
+    "she didn’t talk too much in class.",
+    "I wish she didn't talk too much in class.",
+    "she didn't talk too much in class.",
+    "I wish she did not talk too much in class.",
+    "she did not talk too much in class.",
+    "I wish she didn’t talk so much in class.",
+    "she didn’t talk so much in class.",
+    "I wish she didn't talk so much in class.",
+    "she didn't talk so much in class.",
+    "I wish she did not talk so much in class.",
+    "she did not talk so much in class."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 04 (form TP.HCM 40 câu)\nDùng 'I wish + S + wouldn't + V' để phàn nàn về thói quen khó chịu của người khác, hoặc 'didn't + V' để ước điều trái với hiện tại. Trong câu ước có thể dùng 'so much' thay cho 'too much'.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại hoặc phàn nàn về thói quen khó chịu với 'wish + S + would/could/past simple + V'.",
+   "translation": "Dịch: Tôi ước cô ấy đừng nói nhiều quá ở trong lớp."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. When did you start learning English?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long ______",
+   "answer": "How long have you learnt English?",
+   "acceptedAnswers": [
+    "How long have you learnt English?",
+    "have you learnt English?",
+    "How long have you learned English?",
+    "have you learned English?",
+    "How long have you been learning English?",
+    "have you been learning English?"
+   ],
+   "explanation": "Cấu trúc 'When did S start V-ing?' tương đương 'How long + have/has + S + V3/ed?' hoặc 'have/has + been + V-ing'. Với động từ 'learn', cả hai dạng hoàn thành đều chấp nhận được.",
+   "hint": "Chuyển câu hỏi 'When did you start...' sang câu hỏi khoảng thời gian với thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn.",
+   "translation": "Dịch: Bạn đã học tiếng Anh được bao lâu rồi?"
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. We must be grateful to all the teachers. They have helped us a lot in our lives.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We must be grateful to all the teachers who have helped us a lot in our lives.",
+   "acceptedAnswers": [
+    "We must be grateful to all the teachers who have helped us a lot in our lives.",
+    "must be grateful to all the teachers who have helped us a lot in our lives.",
+    "We must be grateful to all the teachers that have helped us a lot in our lives.",
+    "must be grateful to all the teachers that have helped us a lot in our lives."
+   ],
+   "explanation": "Cấu trúc 'N (người) + who/that + V + O' dùng để rút gọn và nối hai câu có chung danh từ 'all the teachers'. Không dùng dấu phẩy vì đây là mệnh đề quan hệ xác định.",
+   "hint": "Nối hai câu bằng mệnh đề quan hệ xác định dùng đại từ quan hệ chỉ người làm chủ ngữ.",
+   "translation": "Dịch: Chúng ta phải biết ơn tất cả các thầy cô, những người đã giúp đỡ chúng ta rất nhiều trong cuộc sống."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Mary never used to win this tournament.",
+   "keyword": "",
+   "secondSentenceTemplate": "This tournament ______",
+   "answer": "This tournament never used to be won by Mary.",
+   "acceptedAnswers": [
+    "This tournament never used to be won by Mary.",
+    "never used to be won by Mary."
+   ],
+   "explanation": "Dạng bị động của 'used to + V' là 'used to be + V3/ed', giữ nguyên trạng từ tần suất 'never' trước 'used to'. Có thể lược bỏ 'by Mary' nếu không cần nhấn mạnh tác nhân.",
+   "hint": "Chuyển câu chủ động có 'used to + V' sang câu bị động với cấu trúc 'used to be + V3/ed'.",
+   "translation": "Dịch: Giải đấu này trước đây chưa từng được Mary vô địch."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. and door latches/ there must be / all the window / strong wind blowing / should check / since / We",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We should check all the window and door latches since there must be strong wind blowing.",
+   "acceptedAnswers": [
+    "We should check all the window and door latches since there must be strong wind blowing.",
+    "should check all the window and door latches since there must be strong wind blowing."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 14 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'S + should + V' diễn tả lời khuyên, kết hợp với 'since + clause' nêu nguyên nhân. Cụm 'there must be + V-ing' suy đoán có hành động đang diễn ra.",
+   "hint": "Dùng động từ khuyết thiếu 'should + V nguyên mẫu' cho mệnh đề chính và liên từ 'since' nối mệnh đề chỉ lý do với 'there must be + V-ing'.",
+   "translation": "Dịch: Chúng ta nên kiểm tra tất cả chốt cửa sổ và cửa ra vào vì chắc hẳn đang có gió mạnh thổi."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. today/ for students / uniforms / it isn’t necessary / to wear",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It isn’t necessary for students to wear uniforms today.",
+   "acceptedAnswers": [
+    "It isn’t necessary for students to wear uniforms today.",
+    "isn’t necessary for students to wear uniforms today.",
+    "It isn't necessary for students to wear uniforms today.",
+    "isn't necessary for students to wear uniforms today."
+   ],
+   "explanation": "Cấu trúc 'It isn't necessary for sb to V' dùng để nói ai đó không cần làm gì. Trạng từ chỉ thời gian 'today' thường đặt ở cuối câu.",
+   "hint": "Dùng cấu trúc giả chủ ngữ 'It + be + adj + (for somebody) + to V' để diễn đạt sự không cần thiết.",
+   "translation": "Dịch: Hôm nay học sinh không cần phải mặc đồng phục."
+  }
+ ]
+}

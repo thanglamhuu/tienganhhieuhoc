@@ -21,7 +21,8 @@
    "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
   },
   "E5": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"developed\" (C, nội động từ) cũng đúng ngữ pháp và nghĩa. Giữ đáp án gốc A (was developed)."
   },
   "E6": {
    "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
@@ -504,5 +505,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "A",
+    "hint": "Mốc \"in the 20th century\" đã qua; chủ ngữ \"it\" (hình thức du lịch hàng không) do con người phát triển.",
+    "explain": "Mốc quá khứ *in the 20th century* và hình thức vận tải này được con người phát triển → bị động quá khứ **was developed**. **is developed** sai thì, **will developed** sai ngữ pháp. **developed** (nội động từ \"phát triển\") cũng có thể chấp nhận, nhưng đáp án của đề là **was developed**."
+   }
+  }
+ }
 }

@@ -21,7 +21,8 @@
    "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
   },
   "E5": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"After\" (B) cũng hợp nghĩa (sau khi được lập trình đúng). Giữ đáp án gốc C (Because)."
   },
   "E6": {
    "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
@@ -504,5 +505,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "C",
+    "hint": "Chọn từ nối nêu điều kiện/lý do giúp máy tính làm việc chính xác.",
+    "explain": "**Because** a computer is programmed properly, it can work accurately = vì được lập trình đúng nên máy tính làm việc chính xác. **Although** (tương phản), **So** (không đứng đầu mệnh đề phụ như vậy) sai. **After** cũng có thể hiểu theo trình tự thời gian, nhưng đáp án của đề là **Because**."
+   }
+  }
+ }
 }

@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. given/ study/ Tom/ a year/ abroad/ was/ for/ a scholarship/ to.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom ______",
+   "answer": "Tom was given a scholarship to study abroad for a year.",
+   "acceptedAnswers": [
+    "Tom was given a scholarship to study abroad for a year.",
+    "was given a scholarship to study abroad for a year."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)\nCấu trúc bị động \"S + be + given + something + to V\" diễn tả ai đó được trao học bổng để làm gì. Cụm trạng ngữ \"for a year\" đặt ở cuối câu để chỉ thời hạn.",
+   "hint": "Dùng câu bị động với động từ \"give\" (was given + tân ngữ) kết hợp cụm chỉ mục đích \"to V\" và trạng ngữ thời gian.",
+   "translation": "Dịch: Tom đã được trao học bổng đi du học trong một năm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. television/ and/ get/ in/ helps/ inexpensive way/ people/ a very fast/ the latest information.",
+   "keyword": "",
+   "secondSentenceTemplate": "Television ______",
+   "answer": "Television helps people get the latest information in a very fast and inexpensive way.",
+   "acceptedAnswers": [
+    "Television helps people get the latest information in a very fast and inexpensive way.",
+    "helps people get the latest information in a very fast and inexpensive way."
+   ],
+   "explanation": "Động từ \"help\" theo sau bởi tân ngữ và động từ nguyên thể không \"to\" (get) để chỉ sự hỗ trợ. Cụm trạng ngữ \"in a very fast and inexpensive way\" đứng cuối câu bổ nghĩa cho hành động.",
+   "hint": "Dùng cấu trúc \"help + object + V (bare infinitive)\" kèm cụm trạng ngữ chỉ cách thức nối bằng \"and\".",
+   "translation": "Dịch: Truyền hình giúp mọi người cập nhật thông tin mới nhất một cách rất nhanh chóng và rẻ tiền."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 5. We are far away from each other, but we still keep in touch.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although we are far away from each other, we still keep in touch.",
+   "acceptedAnswers": [
+    "Although we are far away from each other, we still keep in touch.",
+    "we are far away from each other, we still keep in touch.",
+    "Although we are far from each other, we still keep in touch.",
+    "we are far from each other, we still keep in touch."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT thành phố Cần Thơ (đề chính thức, mã đề 709)\nLiên từ 'Although' đứng đầu mệnh đề chỉ sự nhượng bộ và thay thế cho 'but' ở câu gốc. Hai mệnh đề giữ nguyên thì hiện tại đơn để diễn tả hai ý tương phản.",
+   "hint": "Dùng mệnh đề nhượng bộ với Although + S + V, giữ nguyên thì hiện tại đơn của cả hai mệnh đề.",
+   "translation": "Dịch: Mặc dù chúng tôi ở xa nhau, chúng tôi vẫn giữ liên lạc."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 6. He doesn’t catch the bus because he gets up late.",
+   "keyword": "",
+   "secondSentenceTemplate": "If he didn't get up late, ______",
+   "answer": "If he didn't get up late, he would catch the bus.",
+   "acceptedAnswers": [
+    "If he didn't get up late, he would catch the bus.",
+    "he would catch the bus.",
+    "If he did not get up late, he would catch the bus.",
+    "If he didn't get up late, he could catch the bus.",
+    "he could catch the bus.",
+    "If he did not get up late, he could catch the bus."
+   ],
+   "explanation": "Câu gốc nói về sự thật ở hiện tại nên khi viết lại bằng câu điều kiện loại 2, mệnh đề chính lùi thì thành 'would/could + động từ nguyên mẫu'. Lưu ý đổi vế phủ định thành khẳng định cho đúng nghĩa trái ngược.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại: If + S + V2/ed, S + would/could + V_inf.",
+   "translation": "Dịch: Nếu anh ấy không dậy muộn, anh ấy đã có thể bắt xe buýt."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 7. She bought this book two days ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "This book ______",
+   "answer": "This book was bought two days ago.",
+   "acceptedAnswers": [
+    "This book was bought two days ago.",
+    "was bought two days ago.",
+    "This book was bought by her two days ago.",
+    "was bought by her two days ago.",
+    "This book was bought two days ago by her.",
+    "was bought two days ago by her."
+   ],
+   "explanation": "Tân ngữ 'this book' được đưa lên làm chủ ngữ của câu bị động ở thì quá khứ đơn ('was bought'). Cụm tác nhân 'by her' có thể lược bỏ nếu không cần nhấn mạnh.",
+   "hint": "Chuyển sang câu bị động thì quá khứ đơn: S + was/were + V3/ed (+ by O).",
+   "translation": "Dịch: Quyển sách này đã được cô ấy mua cách đây hai ngày."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 8. “I will visit Cat Ba island after the exam”, he said.",
+   "keyword": "",
+   "secondSentenceTemplate": "He said ______",
+   "answer": "He said he would visit Cat Ba island after the exam.",
+   "acceptedAnswers": [
+    "He said he would visit Cat Ba island after the exam.",
+    "he would visit Cat Ba island after the exam.",
+    "He said that he would visit Cat Ba island after the exam.",
+    "that he would visit Cat Ba island after the exam."
+   ],
+   "explanation": "Khi động từ tường thuật là 'said', ta lùi thì 'will' thành 'would' và đổi 'I' thành 'he'. Liên từ 'that' có thể dùng hoặc lược bỏ sau 'said'.",
+   "hint": "Chuyển sang câu gián tiếp với động từ tường thuật ở quá khứ, lùi thì 'will' thành 'would' và đổi đại từ.",
+   "translation": "Dịch: Anh ấy nói rằng anh ấy sẽ thăm đảo Cát Bà sau kỳ thi."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. He hasn’t been back to his hometown for over 20 years now.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is over 20 years since he last went back to his hometown.",
+   "acceptedAnswers": [
+    "It is over 20 years since he last went back to his hometown.",
+    "over 20 years since he last went back to his hometown.",
+    "It is over 20 years since he went back to his hometown.",
+    "over 20 years since he went back to his hometown.",
+    "It is over 20 years since he was last back in his hometown.",
+    "over 20 years since he was last back in his hometown.",
+    "It is over 20 years since he last returned to his hometown.",
+    "over 20 years since he last returned to his hometown.",
+    "It is over 20 years since he was last back to his hometown.",
+    "over 20 years since he was last back to his hometown."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 10 (form TP.HCM 40 câu)\nMẫu 'It is + time + since + S + V-ed' tương đương với 'S + haven't/hasn't + V3/ed + for + time'. Động từ sau 'since' chia quá khứ đơn để chỉ lần cuối hành động xảy ra.",
+   "hint": "Chuyển từ hiện tại hoàn thành phủ định với 'for' sang mẫu câu 'It is + khoảng thời gian + since + S + V(quá khứ đơn)'.",
+   "translation": "Dịch: Đã hơn 20 năm kể từ lần cuối anh ấy trở về quê hương."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. My sister regrets not buying that book.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister wishes ______",
+   "answer": "My sister wishes she had bought that book.",
+   "acceptedAnswers": [
+    "My sister wishes she had bought that book.",
+    "she had bought that book."
+   ],
+   "explanation": "⚠️ Đáp án gốc cho cả “bought / had bought”; tiếc việc đã qua (regrets not buying) → chỉ nhận “had bought”.\n'Regret not V-ing' (tiếc vì đã không làm gì trong quá khứ) được viết lại bằng 'wish + S + had + V3/ed'. Câu gốc phủ định ('not buying') nên vế sau 'wish' là khẳng định ('had bought').",
+   "hint": "Dùng cấu trúc 'wish' lùi thì về quá khứ hoàn thành để diễn tả sự tiếc nuối về một việc đã không xảy ra trong quá khứ.",
+   "translation": "Dịch: Chị/Em gái tôi ước mình đã mua cuốn sách đó."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Having nowhere else to go, I tried to sleep in the station waiting room.",
+   "keyword": "",
+   "secondSentenceTemplate": "As ______",
+   "answer": "As I had nowhere else to go, I tried to sleep in the station waiting room.",
+   "acceptedAnswers": [
+    "As I had nowhere else to go, I tried to sleep in the station waiting room.",
+    "I had nowhere else to go, I tried to sleep in the station waiting room.",
+    "As I didn’t have anywhere else to go, I tried to sleep in the station waiting room.",
+    "I didn’t have anywhere else to go, I tried to sleep in the station waiting room.",
+    "As I didn't have anywhere else to go, I tried to sleep in the station waiting room.",
+    "I didn't have anywhere else to go, I tried to sleep in the station waiting room.",
+    "As I did not have anywhere else to go, I tried to sleep in the station waiting room.",
+    "I did not have anywhere else to go, I tried to sleep in the station waiting room.",
+    "As I had nowhere to go, I tried to sleep in the station waiting room.",
+    "I had nowhere to go, I tried to sleep in the station waiting room."
+   ],
+   "explanation": "'Having nowhere else to go' rút gọn từ mệnh đề chỉ nguyên nhân đồng chủ ngữ 'I'. Khi viết lại với 'As', cần khôi phục chủ ngữ 'I' và chia động từ ở quá khứ đơn cho đồng nhất với mệnh đề chính.",
+   "hint": "Chuyển cụm phân từ hoàn thành chỉ nguyên nhân sang mệnh đề trạng ngữ chỉ lý do với 'As' và chia thì quá khứ đơn.",
+   "translation": "Dịch: Vì không còn chỗ nào khác để đi, tôi đã cố ngủ ở phòng chờ nhà ga."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. The book was interesting to most children.",
+   "keyword": "",
+   "secondSentenceTemplate": "Most children ______",
+   "answer": "Most children were interested in the book.",
+   "acceptedAnswers": [
+    "Most children were interested in the book.",
+    "were interested in the book."
+   ],
+   "explanation": "Tính từ đuôi '-ing' ('interesting') miêu tả vật gây ra cảm xúc, còn tính từ đuôi '-ed' ('interested') diễn tả cảm xúc của người. Cấu trúc chuẩn là 'be interested in something'.",
+   "hint": "Đổi tính từ chỉ tính chất ('interesting') sang tính từ đuôi -ed chỉ cảm xúc ('interested') đi với giới từ 'in'.",
+   "translation": "Dịch: Hầu hết trẻ em đều hứng thú với cuốn sách đó."
+  }
+ ]
+}

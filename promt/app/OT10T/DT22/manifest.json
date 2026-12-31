@@ -1,0 +1,57 @@
+{
+ "lesson": "[Cần Thơ] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cần Thơ",
+ "description": "Đề chính thức tuyển sinh THPT môn Tiếng Anh (môn chung) thành phố Cần Thơ năm học 2026–2027: 28 câu trắc nghiệm + 12 câu tự luận (biến đổi từ, viết lại câu, viết câu từ gợi ý), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–9. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 10–11. Giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 12–13. Sắp xếp hội thoại, lá thư"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 14–15. Biển báo và thông báo"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–17. Câu gần nghĩa và kết hợp câu"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–22. Thông báo: Reducing plastic waste at school"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: Keeping in shape"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Tự luận – Part 1 (câu 1–4). Biến đổi từ"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 3 (câu 9–12). Viết câu từ từ gợi ý"
+  }
+ ]
+}

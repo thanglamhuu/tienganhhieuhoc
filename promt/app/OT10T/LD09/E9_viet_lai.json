@@ -1,0 +1,81 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Why don’t we join them on the trip to the mountain?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest we should join them on the trip to the mountain.",
+   "acceptedAnswers": [
+    "I suggest we should join them on the trip to the mountain.",
+    "we should join them on the trip to the mountain.",
+    "I suggest we join them on the trip to the mountain.",
+    "we join them on the trip to the mountain."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 09 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'I suggest (that) we (should) + V' tương đương với 'Why don't we + V?' khi đưa ra lời rủ rê cùng tham gia.",
+   "hint": "Dùng cấu trúc gợi ý 'suggest + (that) + S + (should) + V nguyên thể' để chuyển đổi câu rủ 'Why don't we...?'.",
+   "translation": "Dịch: Tôi đề nghị chúng ta nên cùng họ tham gia chuyến đi lên núi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. She started working as a secretary five years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She has worked as a secretary for five years.",
+   "acceptedAnswers": [
+    "She has worked as a secretary for five years.",
+    "worked as a secretary for five years.",
+    "She has been working as a secretary for five years.",
+    "been working as a secretary for five years."
+   ],
+   "explanation": "Hành động bắt đầu ở quá khứ và kéo dài đến hiện tại dùng 'have/has + V3/ed' hoặc 'have/has been + V-ing' kèm 'for five years'.",
+   "hint": "Chuyển từ 'started + V-ing ... ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Cô ấy đã làm thư ký được năm năm."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. She buys new clothes, so she has no money.",
+   "keyword": "",
+   "secondSentenceTemplate": "If she ______",
+   "answer": "If she didn’t buy new clothes, she would have money.",
+   "acceptedAnswers": [
+    "If she didn’t buy new clothes, she would have money.",
+    "didn’t buy new clothes, she would have money.",
+    "If she didn't buy new clothes, she would have money.",
+    "didn't buy new clothes, she would have money.",
+    "If she didn’t buy new clothes, she would have some money.",
+    "didn’t buy new clothes, she would have some money.",
+    "If she didn't buy new clothes, she would have some money.",
+    "didn't buy new clothes, she would have some money."
+   ],
+   "explanation": "Tình huống thực tế ở hiện tại nên viết lại bằng câu điều kiện loại 2, đảo ngược nghĩa từ phủ định sang khẳng định và ngược lại.",
+   "hint": "Dùng câu điều kiện loại 2 trái với hiện tại: 'If + S + V2/ed (didn't + V), S + would + V'.",
+   "translation": "Dịch: Nếu cô ấy không mua quần áo mới, cô ấy sẽ có tiền."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. It is not necessary for you to finish the test by Saturday.",
+   "keyword": "",
+   "secondSentenceTemplate": "You don’t ______",
+   "answer": "You don’t have to finish the test by Saturday.",
+   "acceptedAnswers": [
+    "You don’t have to finish the test by Saturday.",
+    "have to finish the test by Saturday.",
+    "You don't have to finish the test by Saturday.",
+    "You don’t need to finish the test by Saturday.",
+    "need to finish the test by Saturday.",
+    "You don't need to finish the test by Saturday."
+   ],
+   "explanation": "⚠️ Key gốc chép lại câu đề; đáp án tự giải: “You don’t have to / need to finish the test by Saturday.”\nCấu trúc 'It is not necessary for sb to V' tương đương với 'S + don't/doesn't have to + V' hoặc 'don't/doesn't need to + V'.",
+   "hint": "Dùng 'don't have to + V' hoặc 'needn't / don't need to + V' để diễn tả sự không cần thiết.",
+   "translation": "Dịch: Bạn không cần phải hoàn thành bài kiểm tra trước thứ Bảy."
+  }
+ ]
+}

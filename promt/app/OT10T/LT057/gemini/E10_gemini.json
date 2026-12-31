@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Chú ý lùi thì, đổi đại từ sở hữu 'my' và dấu câu của câu hỏi gián tiếp.",
+  "explain": "Câu tường thuật gián tiếp lùi **puts** thành **put**, đổi **my** thành **his** và kết thúc bằng dấu chấm (không đảo ngữ hay dùng dấu hỏi). A sai dấu câu, C chưa lùi thì, D sai đại từ **my**.",
+  "vi": "Peter hỏi ai đã bỏ muối vào tách cà phê của anh ấy."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Áp dụng quy tắc lùi thì và đổi trạng từ chỉ thời gian 'now' trong câu gián tiếp.",
+  "explain": "Câu gián tiếp đổi **we** thành **they**, lùi **are learning** thành **were learning** và đổi **now** thành **then**. A giữ nguyên thì và trạng từ, B không đổi **now**, D sai đại từ **we**.",
+  "vi": "Họ nói với anh ấy rằng lúc đó họ đang học tiếng Anh."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Chuyển câu mệnh lệnh nối bằng 'or' sang câu điều kiện loại 1 diễn tả điều kiện trái ngược.",
+  "explain": "**Water these plants or they will die** tương đương câu điều kiện loại 1: **If you don't water these plants, they will die**. A sai thì (quá khứ đơn), B ngược nghĩa, D sai thì tiếp diễn ở mệnh đề điều kiện.",
+  "vi": "Nếu bạn không tưới nước cho những cây này, chúng sẽ chết."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Chọn động từ khuyết thiếu diễn tả khả năng/suy đoán không chắc chắn tương đương 'Perhaps'.",
+  "explain": "**Perhaps she is working** diễn tả phỏng đoán có thể xảy ra ở hiện tại nên dùng **may be working**. **Can** ít dùng theo nghĩa suy đoán khẳng định như vậy, **must** là suy đoán chắc chắn, **will** là tương lai/cam kết.",
+  "vi": "Có lẽ cô ấy đang làm việc."
+ }
+]

@@ -18,7 +18,8 @@
    "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc 'participate (13) ___ a clean-up day' không khớp phương án (mạo từ); sửa thành 'participate in (13) ___ clean-up day', đáp án B. a. Câu 16: đề gốc A. in cũng đúng bên cạnh đáp án B. at – đổi A thành for."
   },
   "E4": {
-   "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc in sẵn câu mở đầu 'Vietnamese soldiers play a key role…' trùng phương án C câu 18; đã thay bằng chỗ trống để câu 18 có nghĩa."
+   "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc in sẵn câu mở đầu 'Vietnamese soldiers play a key role…' trùng phương án C câu 18; đã thay bằng chỗ trống để câu 18 có nghĩa.",
+   "2": "⚠️ Đề gốc B. The mission had some problems but was finished successfully. cũng có thể làm câu mở đầu tóm ý; sửa B thành ý mâu thuẫn với đoạn văn để chỉ còn đáp án C."
   },
   "E5": {
    "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội",
@@ -29,7 +30,8 @@
    "5": "⚠️ Biển ghi tốc độ tối đa 20 nhưng phương án gốc ghi 25 km/h; đã sửa số trong C, D cho khớp biển."
   },
   "E7": {
-   "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc A. habitats (môi trường sống) cũng gần nghĩa với ecosystems; sửa A thành resources để chỉ còn đáp án D."
   },
   "E8": {
    "1": "📌 Đề tham khảo số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -40,7 +42,8 @@
    "1": "participate (13) a → participate in (13); A. in (câu 16) → for"
   },
   "E4": {
-   "1": "bỏ câu mở đầu in sẵn"
+   "1": "bỏ câu mở đầu in sẵn",
+   "2": "B. The mission had some problems but was finished successfully. → The mission was cancelled before it started."
   },
   "E5": {
    "5": "D. to decided investigate → decided to investigate"
@@ -48,6 +51,9 @@
   "E6": {
    "1": "C → She finds it easy to communicate with native speakers because she is fluent in English.",
    "5": "25 km/h → 20 km/h"
+  },
+  "E7": {
+   "2": "A. habitats → resources"
   }
  },
  "exercises": [
@@ -257,7 +263,7 @@
      "Câu 18. Choose the sentence that best fits as the opening sentence for the text (in Question 17).",
      [
       "Many people respect the bravery of Vietnamese soldiers.",
-      "The mission had some problems but was finished successfully.",
+      "The mission was cancelled before it started.",
       "Vietnamese soldiers play a key role in protecting the country.",
       "Soldiers received awards for their hard work and bravery."
      ],
@@ -422,7 +428,7 @@
     [
      "Câu 32. The word \"<u>ecosystems</u>\" in paragraph 1 is CLOSEST in meaning to ___.",
      [
-      "habitats",
+      "resources",
       "species",
       "climates",
       "environments"
@@ -520,5 +526,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "C",
+    "hint": "Câu mở đầu nên giới thiệu chủ đề chung (người lính và vai trò của họ) trước khi kể diễn biến nhiệm vụ ở các câu c–b–a.",
+    "explain": "Đoạn văn kể (c–b–a) một nhiệm vụ của người lính và niềm tự hào *helped keep the country safe* → câu mở đầu **C** *Vietnamese soldiers play a key role in protecting the country* giới thiệu chủ đề và khớp với ý kết. B mâu thuẫn với đoạn văn (nhiệm vụ vẫn được thực hiện); A, D không dẫn vào chuyện một nhiệm vụ cụ thể."
+   }
+  },
+  "E7": {
+   "2": {
+    "answer": "D",
+    "hint": "“Ecosystems” trong câu đầu đi cùng không khí, nước, đất – những thành phần của thế giới tự nhiên. Từ nào có nghĩa rộng tương tự?",
+    "explain": "**ecosystems** (hệ sinh thái) = toàn bộ môi trường sống gồm sinh vật và điều kiện tự nhiên → gần nghĩa nhất là **environments** (D). *species* là loài, *climates* là khí hậu, *resources* là tài nguyên – chỉ là một phần của hệ sinh thái."
+   }
+  }
+ }
 }

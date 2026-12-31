@@ -1,0 +1,41 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. and waiting/ is my sister/ The girl/ near the window/ standing/ for the bus.",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl standing near the window and waiting for the bus is my sister.",
+   "acceptedAnswers": [
+    "The girl standing near the window and waiting for the bus is my sister.",
+    "standing near the window and waiting for the bus is my sister."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 12 (form TP.HCM 40 câu)\nCụm \"standing near the window and waiting for the bus\" bổ nghĩa cho \"The girl\" theo nghĩa chủ động, sau đó đến động từ chính \"is my sister\".",
+   "hint": "Dùng cụm phân từ hiện tại (V-ing) rút gọn mệnh đề quan hệ sau danh từ làm chủ ngữ, rồi thêm động từ chính và tân ngữ.",
+   "translation": "Dịch: Cô gái đang đứng gần cửa sổ và đợi xe buýt là chị/em gái tôi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. if you/ they will sack you/ to work on time/ Are you afraid that/ don’t start coming?",
+   "keyword": "",
+   "secondSentenceTemplate": "Are you afraid that ______",
+   "answer": "Are you afraid that they will sack you if you don’t start coming to work on time?",
+   "acceptedAnswers": [
+    "Are you afraid that they will sack you if you don’t start coming to work on time?",
+    "they will sack you if you don’t start coming to work on time?",
+    "Are you afraid that they will sack you if you don't start coming to work on time?",
+    "they will sack you if you don't start coming to work on time?",
+    "Are you afraid that they will sack you if you do not start coming to work on time?",
+    "they will sack you if you do not start coming to work on time?"
+   ],
+   "explanation": "Câu hỏi giữ trật tự mệnh đề \"they will sack you\" sau \"that\", theo sau là mệnh đề điều kiện \"if you don't start coming to work on time\".",
+   "hint": "Dùng mệnh đề danh từ theo sau \"Are you afraid that...\" kết hợp mệnh đề điều kiện loại 1 với \"if\".",
+   "translation": "Dịch: Bạn có lo rằng họ sẽ sa thải bạn nếu bạn không bắt đầu đi làm đúng giờ không?"
+  }
+ ]
+}

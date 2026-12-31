@@ -1,0 +1,41 @@
+{
+ "title": "Câu 33–34. Kết hợp câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Kết hợp hai câu thành một, dùng từ trong ngoặc.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 33. The footballer has scored many goals for his team. He is living in Can Tho City now. (who)",
+   "keyword": "",
+   "secondSentenceTemplate": "The footballer ______",
+   "answer": "The footballer who is living in Can Tho City now has scored many goals for his team.",
+   "acceptedAnswers": [
+    "The footballer who is living in Can Tho City now has scored many goals for his team.",
+    "who is living in Can Tho City now has scored many goals for his team.",
+    "The footballer who is now living in Can Tho City has scored many goals for his team.",
+    "who is now living in Can Tho City has scored many goals for his team."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT An Giang (đề chính thức)\nMệnh đề quan hệ 'who is living in Can Tho City now' bổ sung thông tin cho 'The footballer' nên đặt sát sau nó. Động từ chính của câu vẫn là 'has scored'.",
+   "hint": "Dùng đại từ quan hệ 'who' ngay sau danh từ chỉ người để nối hai câu thành một câu phức.",
+   "translation": "Dịch: Cầu thủ bóng đá hiện đang sống ở Cần Thơ đã ghi nhiều bàn thắng cho đội của mình."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 34. The pandemic is breaking out. We should not go on vacation this summer. (so)",
+   "keyword": "",
+   "secondSentenceTemplate": "The pandemic ______",
+   "answer": "The pandemic is breaking out, so we should not go on vacation this summer.",
+   "acceptedAnswers": [
+    "The pandemic is breaking out, so we should not go on vacation this summer.",
+    "is breaking out, so we should not go on vacation this summer.",
+    "The pandemic is breaking out, so we shouldn't go on vacation this summer.",
+    "is breaking out, so we shouldn't go on vacation this summer."
+   ],
+   "explanation": "Dùng ', so' để nối mệnh đề chỉ nguyên nhân với mệnh đề chỉ kết quả mà không làm thay đổi thì của động từ. Có thể rút gọn 'should not' thành 'shouldn't'.",
+   "hint": "Nối hai mệnh đề độc lập bằng liên từ kết hợp 'so' (có dấu phẩy đứng trước) để chỉ kết quả.",
+   "translation": "Dịch: Đại dịch đang bùng phát, vì vậy chúng ta không nên đi nghỉ mát vào mùa hè này."
+  }
+ ]
+}

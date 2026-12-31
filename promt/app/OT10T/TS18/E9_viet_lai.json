@@ -1,0 +1,43 @@
+{
+ "title": "Tự luận – Section B, phần I (câu 1–2). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Why don't we go to the seaside this summer?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest going to the seaside this summer.",
+   "acceptedAnswers": [
+    "I suggest going to the seaside this summer.",
+    "going to the seaside this summer.",
+    "I suggest that we go to the seaside this summer.",
+    "that we go to the seaside this summer.",
+    "I suggest that we should go to the seaside this summer.",
+    "that we should go to the seaside this summer.",
+    "I suggest we go to the seaside this summer.",
+    "we go to the seaside this summer."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Đồng Tháp (đề chính thức, mã đề 132)\nCâu hỏi 'Why don't we + V...?' dùng để rủ rê, có thể chuyển sang 'I suggest + V-ing' hoặc 'I suggest (that) + S + (should) + V'. Các đáp án đã cho đều đúng ngữ pháp và giữ nguyên nghĩa.",
+   "hint": "Dùng cấu trúc gợi ý với động từ suggest theo sau bởi V-ing hoặc mệnh đề (that) + S + (should) + V nguyên mẫu.",
+   "translation": "Dịch: Tôi đề nghị mùa hè này chúng ta đi biển."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. People believe that the Covid-19 pandemic will end soon.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is believed that the Covid-19 pandemic will end soon.",
+   "acceptedAnswers": [
+    "It is believed that the Covid-19 pandemic will end soon.",
+    "is believed that the Covid-19 pandemic will end soon."
+   ],
+   "explanation": "Động từ 'believe' ở thì hiện tại đơn được đổi thành 'is believed' khi dùng cấu trúc bị động với chủ ngữ giả 'It'. Mệnh đề phía sau giữ nguyên thì và nghĩa.",
+   "hint": "Chuyển mệnh đề tường thuật sang bị động gián tiếp bắt đầu bằng chủ ngữ giả 'It + be + V3/ed + that + mệnh đề'.",
+   "translation": "Dịch: Người ta tin rằng đại dịch Covid-19 sẽ sớm kết thúc."
+  }
+ ]
+}

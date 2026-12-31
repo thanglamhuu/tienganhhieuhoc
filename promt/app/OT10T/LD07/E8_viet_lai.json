@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. that reaches / for the / to provide energy / One percent / total population / is enough / solar energy / of the / the Earth",
+   "keyword": "",
+   "secondSentenceTemplate": "One percent ______",
+   "answer": "One percent of the solar energy that reaches the Earth is enough to provide energy for the total population.",
+   "acceptedAnswers": [
+    "One percent of the solar energy that reaches the Earth is enough to provide energy for the total population.",
+    "of the solar energy that reaches the Earth is enough to provide energy for the total population."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 07 (form TP.HCM 40 câu, 2021–2022)\nChủ ngữ chính là 'One percent of the solar energy' được bổ nghĩa bởi mệnh đề quan hệ 'that reaches the Earth'. Vị ngữ dùng cấu trúc 'be enough to V' để diễn tả mức độ đủ đáp ứng nhu cầu.",
+   "hint": "Dùng cụm danh từ làm chủ ngữ với mệnh đề quan hệ 'that reaches the Earth', theo sau là 'is enough to + V' và tân ngữ chỉ mục đích.",
+   "translation": "Dịch: Một phần trăm năng lượng mặt trời chiếu tới Trái Đất là đủ để cung cấp năng lượng cho toàn bộ dân số."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. solar energy / so that / can be stored / on cloudy days, / for a number / The energy / too / of days, / you can use",
+   "keyword": "",
+   "secondSentenceTemplate": "The energy ______",
+   "answer": "The energy can be stored for a number of days, so that you can use solar energy on cloudy days, too.",
+   "acceptedAnswers": [
+    "The energy can be stored for a number of days, so that you can use solar energy on cloudy days, too.",
+    "can be stored for a number of days, so that you can use solar energy on cloudy days, too."
+   ],
+   "explanation": "Mệnh đề chính dùng bị động khiêm khuyết 'can be stored' kèm cụm trạng ngữ chỉ thời gian 'for a number of days'. Mệnh đề phụ 'so that' nêu mục đích sử dụng năng lượng khi trời nhiều mây.",
+   "hint": "Ghép câu bị động với 'can be stored' và mệnh đề chỉ mục đích 'so that + S + can + V' đặt ở cuối câu.",
+   "translation": "Dịch: Năng lượng có thể được lưu trữ trong một số ngày, để bạn cũng có thể sử dụng năng lượng mặt trời vào những ngày nhiều mây."
+  }
+ ]
+}

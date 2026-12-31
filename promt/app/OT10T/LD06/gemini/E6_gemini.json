@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn 1 để xác định vị trí địa lý của lễ hội.",
+  "explain": "Đoạn 1 câu 1 ghi: \"In July 1945, a tomato fight started in the market square of Buňol, near Valencia in Spain.\" Do đó thông tin lễ hội diễn ra ở Tây Ban Nha là **đúng**.",
+  "vi": "Cuộc chiến cà chua diễn ra ở Tây Ban Nha. — Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đối chiếu chủ thể đã ra lệnh cấm lễ hội ở cuối đoạn 1.",
+  "explain": "Bài đọc nêu: \"A few years later the local government banned the tomato fight\" chứ không phải cảnh sát. Cảnh sát chỉ dừng cuộc chiến ban đầu nên nhận định này là **sai**.",
+  "vi": "Cảnh sát đã cấm cuộc chiến này. — Sai."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Tìm câu ở đoạn 2 nói về sức hút của lễ hội đối với du khách.",
+  "explain": "Đoạn 2 có câu: \"Today, la tomatina is a big tourist attraction.\" Điều này cho thấy khách du lịch có đến thị trấn, trái ngược với mệnh đề phủ định trong câu hỏi.",
+  "vi": "Khách du lịch không đến thị trấn trong thời gian diễn ra cuộc chiến cà chua. — Sai."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "So sánh con số lượng cà chua trong câu hỏi với câu nói về số người tham gia ở cuối đoạn 2.",
+  "explain": "Bài viết: *About 40,000 people join in the fight and throw **over 100 tones** of tomatoes* → mỗi năm có hơn 100 tấn cà chua bị ném → **True**.",
+  "vi": "Khoảng 100 tấn cà chua bị ném đi trong cuộc chiến mỗi năm. — Sai."
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Xác định ý bao quát toàn bộ hai đoạn văn về nguồn gốc, diễn biến và quy mô hiện nay của lễ hội.",
+  "explain": "Toàn bài kể về nguồn gốc, việc cấm/hợp pháp hóa và quy mô hiện tại của La Tomatina ở Tây Ban Nha nên **B** là tiêu đề bao quát nhất. Các lựa chọn A, C, D chỉ nói quá rộng hoặc chỉ đề cập một khía cạnh nhỏ.",
+  "vi": "Đoạn văn đề cập đến điều gì? — Một lễ hội độc đáo ở Tây Ban Nha."
+ },
+ {
+  "n": 6,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của bài: trận ném cà chua đầu tiên ở Buñol diễn ra vào năm nào?",
+  "explain": "Bài viết mở đầu: *In July **1945**, a tomato fight started in the market square of Buñol* → la tomatina bắt nguồn từ năm **1945**. Các năm 1949, 1955, 1959 không phải năm khởi đầu.",
+  "vi": "Lễ hội La Tomatina bắt đầu vào năm 1946."
+ }
+]

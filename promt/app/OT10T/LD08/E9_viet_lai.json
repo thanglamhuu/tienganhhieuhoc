@@ -1,0 +1,81 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Jenny is the best English student in our school.",
+   "keyword": "",
+   "secondSentenceTemplate": "No students ______",
+   "answer": "No students in our school are as good at English as Jenny.",
+   "acceptedAnswers": [
+    "No students in our school are as good at English as Jenny.",
+    "in our school are as good at English as Jenny.",
+    "No students in our school are as good as Jenny.",
+    "in our school are as good as Jenny.",
+    "No students else in our school is as good as Jenny.",
+    "else in our school is as good as Jenny."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 08 (form TP.HCM 40 câu, 2021–2022)\nSo sánh nhất có thể chuyển sang so sánh bằng phủ định với 'no other student' (số ít + is) hoặc 'no students' (số nhiều + are). Giữ đủ ý 'English' để sát nghĩa câu gốc.",
+   "hint": "Dùng cấu trúc so sánh bằng phủ định 'No + N (số nhiều) + are + as + adj + as' để diễn đạt ý so sánh nhất.",
+   "translation": "Dịch: Không học sinh nào trong trường chúng ta giỏi tiếng Anh bằng Jenny."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. “Why don’t we collect these empty bottles for recycling?” said Mai.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mai suggested that those ______",
+   "answer": "Mai suggested that those empty bottles should be collected for recycling.",
+   "acceptedAnswers": [
+    "Mai suggested that those empty bottles should be collected for recycling.",
+    "empty bottles should be collected for recycling.",
+    "Mai suggested that those empty bottles be collected for recycling.",
+    "empty bottles be collected for recycling."
+   ],
+   "explanation": "Khi chuyển lời rủ sang thể bị động với 'suggest that', động từ theo sau dùng nguyên mẫu không 'to' hoặc 'should + V'. Đại từ chỉ định 'these' đổi thành 'those'.",
+   "hint": "Dùng câu tường thuật dạng giả định với 'suggest that + S + (should) + V(infinitive)' ở thể bị động.",
+   "translation": "Dịch: Mai đề nghị rằng những chai rỗng đó nên được thu gom để tái chế."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. If we had more rain, our crops would grow faster.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless we had more rain, our crops wouldn’t grow faster.",
+   "acceptedAnswers": [
+    "Unless we had more rain, our crops wouldn’t grow faster.",
+    "we had more rain, our crops wouldn’t grow faster.",
+    "Unless we had more rain, our crops wouldn't grow faster.",
+    "we had more rain, our crops wouldn't grow faster."
+   ],
+   "explanation": "'Unless' mang nghĩa phủ định nên mệnh đề đi kèm khẳng định ('we had more rain'), còn mệnh đề kết quả đổi thành phủ định ('wouldn't grow faster') để giữ nguyên ý.",
+   "hint": "Dùng 'Unless' (= If ... not) trong câu điều kiện loại 2 và đổi mệnh đề chính sang phủ định.",
+   "translation": "Dịch: Trừ khi chúng ta có nhiều mưa hơn, cây trồng của chúng ta sẽ không thể lớn nhanh hơn."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Though there are many energy-saving products, people don’t want to use them.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of having many energy-saving products, people don’t want to use them.",
+   "acceptedAnswers": [
+    "In spite of having many energy-saving products, people don’t want to use them.",
+    "having many energy-saving products, people don’t want to use them.",
+    "In spite of having many energy-saving products, people don't want to use them.",
+    "having many energy-saving products, people don't want to use them.",
+    "In spite of there being many energy-saving products, people don’t want to use them.",
+    "there being many energy-saving products, people don’t want to use them.",
+    "In spite of there being many energy-saving products, people don't want to use them.",
+    "there being many energy-saving products, people don't want to use them."
+   ],
+   "explanation": "'Though' đi với mệnh đề, còn 'In spite of' đi với cụm danh từ hoặc V-ing. Với cấu trúc 'there is/are', dạng đúng là 'there being'.",
+   "hint": "Dùng 'In spite of + there being + N' để chuyển mệnh đề 'Though there are + N' sang cụm danh từ.",
+   "translation": "Dịch: Mặc dù có nhiều sản phẩm tiết kiệm năng lượng, mọi người không muốn sử dụng chúng."
+  }
+ ]
+}

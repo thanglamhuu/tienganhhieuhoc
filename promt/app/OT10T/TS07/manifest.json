@@ -1,0 +1,42 @@
+{
+ "lesson": "[Bến Tre] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bến Tre",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bến Tre năm học 2021–2022: 30 câu trắc nghiệm, 4 câu biến đổi từ, 3 câu trả lời câu hỏi đọc hiểu, 3 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–25. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: The ideal breakfast"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 31–34. Biến đổi từ"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–37. Đọc hiểu, trả lời câu hỏi: Don’s farm"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 38–40. Viết lại câu"
+  }
+ ]
+}

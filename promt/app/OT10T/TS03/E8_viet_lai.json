@@ -1,0 +1,88 @@
+{
+ "title": "Câu 29–32. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 29. All the family members will not feel happy if he does not try more.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless he ______",
+   "answer": "Unless he tries more, all the family members will not feel happy.",
+   "acceptedAnswers": [
+    "Unless he tries more, all the family members will not feel happy.",
+    "tries more, all the family members will not feel happy.",
+    "Unless he tries more, all the family members won't feel happy.",
+    "tries more, all the family members won't feel happy."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT An Giang (đề chính thức)\nUnless = If ... not nên khi chuyển sang Unless ta bỏ 'does not' và chia động từ 'try' thành 'tries' ở hiện tại đơn. Mệnh đề chính giữ nguyên 'will not / won't feel happy'.",
+   "hint": "Dùng mệnh đề Unless + S + V(hiện tại đơn) thay cho if + mệnh đề phủ định, giữ nguyên mệnh đề chính ở thì tương lai đơn.",
+   "translation": "Dịch: Trừ khi anh ấy cố gắng nhiều hơn, tất cả các thành viên trong gia đình sẽ không cảm thấy vui."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 30. The police fined many people in my city for not wearing masks in public.",
+   "keyword": "",
+   "secondSentenceTemplate": "Many people in my city ______",
+   "answer": "Many people in my city were fined for not wearing masks in public.",
+   "acceptedAnswers": [
+    "Many people in my city were fined for not wearing masks in public.",
+    "were fined for not wearing masks in public.",
+    "Many people in my city were fined by the police for not wearing masks in public.",
+    "were fined by the police for not wearing masks in public.",
+    "Many people in my city were fined for not wearing masks in public by the police.",
+    "were fined for not wearing masks in public by the police."
+   ],
+   "explanation": "Chủ ngữ mới 'Many people in my city' là số nhiều nên dùng 'were fined' ở thì quá khứ đơn bị động. Cụm 'by the police' có thể lược bỏ vì là tác nhân hiển nhiên.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang bị động với cấu trúc S + was/were + V3/ed (+ by O).",
+   "translation": "Dịch: Nhiều người ở thành phố của tôi đã bị phạt vì không đeo khẩu trang ở nơi công cộng."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 31. Outdoor activities are often more interesting than the classroom ones.",
+   "keyword": "",
+   "secondSentenceTemplate": "Classroom activities are not ______",
+   "answer": "Classroom activities are not as interesting as outdoor activities.",
+   "acceptedAnswers": [
+    "Classroom activities are not as interesting as outdoor activities.",
+    "as interesting as outdoor activities.",
+    "Classroom activities aren't as interesting as outdoor activities.",
+    "Classroom activities are not as interesting as outdoor ones.",
+    "as interesting as outdoor ones.",
+    "Classroom activities aren't as interesting as outdoor ones.",
+    "Classroom activities are not often as interesting as outdoor activities.",
+    "often as interesting as outdoor activities.",
+    "Classroom activities aren't often as interesting as outdoor activities.",
+    "Classroom activities are not often as interesting as outdoor ones.",
+    "often as interesting as outdoor ones.",
+    "Classroom activities aren't often as interesting as outdoor ones.",
+    "Classroom activities are not so interesting as outdoor activities.",
+    "so interesting as outdoor activities.",
+    "Classroom activities aren't so interesting as outdoor activities."
+   ],
+   "explanation": "So sánh hơn 'more interesting than' khi viết ngược lại thành so sánh không ngang bằng 'not as/so interesting as'. Có thể thay 'outdoor activities' bằng đại từ 'outdoor ones' để tránh lặp.",
+   "hint": "Đảo ngược hai vế và dùng so sánh không ngang bằng: be not as/so + adj + as.",
+   "translation": "Dịch: Các hoạt động trên lớp không thú vị bằng các hoạt động ngoài trời."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 32. It’s six months since she studied Japanese.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She hasn't studied Japanese for six months.",
+   "acceptedAnswers": [
+    "She hasn't studied Japanese for six months.",
+    "n't studied Japanese for six months.",
+    "She has not studied Japanese for six months.",
+    "not studied Japanese for six months."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi “She has studied Japanese for six months.” – sai nghĩa (câu gốc: đã 6 tháng kể từ lần cuối cô ấy học), đúng là “She hasn’t studied Japanese for six months.”\nCâu gốc diễn tả hành động đã ngừng trong 6 tháng nên viết lại bằng hiện tại hoàn thành phủ định 'has not / hasn't studied'. Dùng 'for six months' để chỉ khoảng thời gian.",
+   "hint": "Chuyển từ 'It's + khoảng thời gian + since + S + V(quá khứ đơn)' sang hiện tại hoàn thành phủ định với 'for'.",
+   "translation": "Dịch: Cô ấy đã không học tiếng Nhật được sáu tháng rồi."
+  }
+ ]
+}

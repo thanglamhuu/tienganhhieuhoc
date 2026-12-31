@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. went /was /It /swimming /such/weather/we/good/that",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such good weather that we went swimming.",
+   "acceptedAnswers": [
+    "It was such good weather that we went swimming.",
+    "such good weather that we went swimming."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 04 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'such + (adj) + noun + that + clause' dùng để nhấn mạnh mức độ dẫn đến kết quả. 'Weather' là danh từ không đếm được nên không dùng mạo từ 'a/an'.",
+   "hint": "Dùng cấu trúc 'It was such + (tính từ) + danh từ không đếm được + that + mệnh đề' để diễn tả nguyên nhân - kết quả.",
+   "translation": "Dịch: Thời tiết đẹp đến mức chúng tôi đã đi bơi."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. attraction/the/photos/around/sightseers/to/walked/Many/tourist/took",
+   "keyword": "",
+   "secondSentenceTemplate": "Many ______",
+   "answer": "Many sightseers walked around the tourist attraction and took photos.",
+   "acceptedAnswers": [
+    "Many sightseers walked around the tourist attraction and took photos.",
+    "sightseers walked around the tourist attraction and took photos."
+   ],
+   "explanation": "Cụm danh từ 'tourist attraction' (điểm thu hút khách du lịch) làm tân ngữ cho giới từ 'around'. Hai động từ 'walked' và 'took' nối nhau bằng 'and' thể hiện chuỗi hành động trong quá khứ.",
+   "hint": "Ghép hai hành động liên tiếp của chủ ngữ 'Many sightseers' bằng liên từ 'and' với các động từ chia ở thì quá khứ đơn.",
+   "translation": "Dịch: Nhiều khách tham quan đã đi dạo quanh điểm du lịch và chụp ảnh."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lesson": "[Thái Nguyên] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thái Nguyên",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Thái Nguyên năm học 2021–2022: 50 câu gồm trắc nghiệm, chia động từ, dạng từ, viết lại câu; 45 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 6–10. Chia động từ trong ngoặc"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–20. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–25. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Dạng đúng của từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–40. Đọc điền từ: Traveling by plane"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Đọc hiểu: Technology in education"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–50. Viết lại câu"
+  }
+ ]
+}

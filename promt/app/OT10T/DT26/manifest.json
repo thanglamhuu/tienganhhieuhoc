@@ -1,0 +1,52 @@
+{
+ "lesson": "[Thanh Hóa] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thanh Hóa",
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT môn Tiếng Anh tỉnh Thanh Hóa năm học 2026–2027 (thi ngày 05/6/2026), 50 câu: ngữ âm, chia động từ, biến đổi từ, trắc nghiệm, đọc điền từ, đọc hiểu, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 6–10. Chia động từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 11–15. Biến đổi từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–25. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Điền từ trong khung: Vietnam’s U17 football team"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ: Cities and energy"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Green living"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–45. Viết lại câu (bắt đầu bằng phần cho sẵn)"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–50. Viết lại câu (dùng từ cho sẵn)"
+  }
+ ]
+}

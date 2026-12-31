@@ -30,7 +30,8 @@
    "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E7": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Mơ hồ: câu đầu cũng nêu \"a taste of Vietnamese educational history\", nên C cũng hợp lý. Giữ đáp án gốc B."
   },
   "E8": {
    "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -507,5 +508,21 @@
    ],
    "passage": "Dreams can sometimes feel like time travel — pulling on memories to help people revisit individuals and places from the past. (37) ___ in which the dreamer lived while growing up. But what exactly is the meaning of dreaming about your childhood home?\n\n(38) ___. After all, everybody has different histories and feelings about where they grew up, and the dream may draw upon those personal experiences. As a result, dreaming of your childhood home may bring up many emotions, (39) ___ for a long period of time.\n\nThere are a few things to consider that may help you decipher the message that your dreams are trying to convey. How did you feel in that home? Were you alone in your dream? Were you grown, or were you small again? (40) ___, may provide insight into the dream’s meaning.\n\n(Adapted from https://www.californiapsychics.com/blos/dreams/dreams-a-childhood-home.html)"
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "8": {
+    "answer": "A",
+    "hint": "Hai ý: chỉ còn hai tuần → nên đi chuyến cuối hè.",
+    "explain": "\"Chỉ còn hai tuần trước năm học; **therefore** (vì vậy) chúng tôi đi chuyến cuối cùng của mùa hè\" – quan hệ nguyên nhân–kết quả. However chỉ tương phản (không hợp), though không đứng sau dấu chấm phẩy theo cách này, moreover là bổ sung."
+   }
+  },
+  "E7": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu đầu đoạn 1 nêu rõ trải nghiệm của tour đêm.",
+    "explain": "Câu đầu: du khách \"enjoy **a feast of dazzling light and traditional music**\" – trọng tâm tour đêm là ánh sáng, công nghệ và âm nhạc (đoạn 2 nhấn mạnh \"uses technology and lighting\"). Lịch sử giáo dục là nội dung đi kèm."
+   }
+  }
+ }
 }

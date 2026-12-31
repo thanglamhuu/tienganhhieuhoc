@@ -1,0 +1,71 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. “Is your little son good at Mathematics?” I said to Mrs. Huong.",
+   "keyword": "",
+   "secondSentenceTemplate": "I asked ______",
+   "answer": "I asked Mrs. Huong if her little son was good at Mathematics.",
+   "acceptedAnswers": [
+    "I asked Mrs. Huong if her little son was good at Mathematics.",
+    "Mrs. Huong if her little son was good at Mathematics.",
+    "I asked Mrs. Huong whether her little son was good at Mathematics.",
+    "Mrs. Huong whether her little son was good at Mathematics."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)\nCâu hỏi gián tiếp dạng Yes/No dùng 'if' hoặc 'whether', đổi 'your' thành 'her' và lùi thì 'is' thành 'was'.",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với 'asked + tân ngữ + if/whether', lùi thì và đổi đại từ sở hữu.",
+   "translation": "Dịch: Tôi hỏi bà Hương liệu con trai nhỏ của bà có giỏi môn Toán không."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. They painted your school blue, didn’t they?",
+   "keyword": "",
+   "secondSentenceTemplate": "Your school ______",
+   "answer": "Your school was painted blue, wasn’t it?",
+   "acceptedAnswers": [
+    "Your school was painted blue, wasn’t it?",
+    "was painted blue, wasn’t it?",
+    "Your school was painted blue, wasn't it?",
+    "was painted blue, wasn't it?"
+   ],
+   "explanation": "Câu bị động quá khứ đơn 'was painted' đi với câu hỏi đuôi phủ định 'wasn't it?' vì mệnh đề chính khẳng định và chủ ngữ là 'Your school'.",
+   "hint": "Chuyển câu sang bị động thì quá khứ đơn rồi đảo trợ động từ ở câu hỏi đuôi cho phù hợp chủ ngữ số ít.",
+   "translation": "Dịch: Trường của bạn đã được sơn màu xanh, phải không?"
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. These students have already done the homework",
+   "keyword": "",
+   "secondSentenceTemplate": "The homework ______",
+   "answer": "The homework has already been done by these students.",
+   "acceptedAnswers": [
+    "The homework has already been done by these students.",
+    "has already been done by these students."
+   ],
+   "explanation": "Chủ ngữ số ít 'The homework' dùng 'has already been done', có thể lược bỏ hoặc giữ 'by these students' tùy ngữ cảnh.",
+   "hint": "Dùng bị động thì hiện tại hoàn thành: 'has/have + already + been + V3/ed'.",
+   "translation": "Dịch: Bài tập về nhà đã được những học sinh này làm xong rồi."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Her parents want her to stop chatting online overnight.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her parents would rather she ______",
+   "answer": "Her parents would rather she stopped chatting online overnight.",
+   "acceptedAnswers": [
+    "Her parents would rather she stopped chatting online overnight.",
+    "stopped chatting online overnight."
+   ],
+   "explanation": "Với 'would rather' có hai chủ ngữ khác nhau ở hiện tại, động từ theo sau chia ở thì quá khứ đơn ('stopped').",
+   "hint": "Dùng cấu trúc 'would rather + S + V-ed/V2' để diễn tả mong muốn trái với hiện tại.",
+   "translation": "Dịch: Bố mẹ cô ấy thà rằng cô ấy ngừng trò chuyện trực tuyến qua đêm."
+  }
+ ]
+}

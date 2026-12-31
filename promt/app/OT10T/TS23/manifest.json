@@ -1,0 +1,57 @@
+{
+ "lesson": "[Bình Thuận] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Thuận",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Bình Thuận năm học 2021–2022: 36 câu gồm trắc nghiệm, True/False, trả lời câu hỏi, dạng từ, sắp xếp câu, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–22. Đọc điền từ: Modern technology"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–26. Đọc hiểu: Global warming (True / False)"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 27–28. Đọc hiểu: Global warming (trả lời câu hỏi)"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–30. Dạng đúng của từ"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–32. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

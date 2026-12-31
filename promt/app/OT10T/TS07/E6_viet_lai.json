@@ -1,0 +1,68 @@
+{
+ "title": "Câu 35–37. Đọc hiểu, trả lời câu hỏi: Don’s farm",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 35. Is it easy to develop a modern farm?",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It isn't easy to develop a modern farm.",
+   "acceptedAnswers": [
+    "It isn't easy to develop a modern farm.",
+    "isn't easy to develop a modern farm.",
+    "It is not easy to develop a modern farm.",
+    "is not easy to develop a modern farm.",
+    "It isn't easy.",
+    "isn't easy.",
+    "It is not easy.",
+    "is not easy.",
+    "It takes a long time and a lot of money to develop a modern farm.",
+    "takes a long time and a lot of money to develop a modern farm."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Bến Tre (đề chính thức)\nCâu hỏi Yes/No dùng 'Is it easy...?' nên trả lời phủ định bằng 'It isn't easy (to develop a modern farm).' Trong đáp án, 'It takes a long time...' là ý giải thích thêm chứ không trả lời trực tiếp 'Is it easy...?'.",
+   "hint": "Dùng cấu trúc phủ định của thì hiện tại đơn với 'to be' để trả lời câu hỏi Yes/No.",
+   "translation": "Dịch: Không dễ để phát triển một trang trại hiện đại."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 36. How did Don improve his farm?",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He bought new machinery, new fertilizers and new feeds.",
+   "acceptedAnswers": [
+    "He bought new machinery, new fertilizers and new feeds.",
+    "bought new machinery, new fertilizers and new feeds.",
+    "He borrowed money to buy new machinery, new fertilizers and new feeds.",
+    "borrowed money to buy new machinery, new fertilizers and new feeds.",
+    "He had to borrow money to buy new machinery, new fertilizers and new feeds.",
+    "had to borrow money to buy new machinery, new fertilizers and new feeds.",
+    "He had to borrow the money to buy new machinery, new fertilizers and new feeds.",
+    "had to borrow the money to buy new machinery, new fertilizers and new feeds."
+   ],
+   "explanation": "Câu hỏi ở thì quá khứ đơn ('How did Don improve...?') nên trả lời bằng động từ quá khứ đơn như 'bought' hoặc 'borrowed'. Có thể thêm cụm 'to + V' để chỉ mục đích.",
+   "hint": "Dùng thì quá khứ đơn (V2/ed) để nêu hành động Don đã làm nhằm cải thiện trang trại.",
+   "translation": "Dịch: Anh ấy đã mua máy móc mới, phân bón mới và thức ăn chăn nuôi mới."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 37. What sentence from the text shows that Don works very hard?",
+   "keyword": "",
+   "secondSentenceTemplate": "Don ______",
+   "answer": "Don gets up at 5:30 each morning and seldom stops working before late in the evening.",
+   "acceptedAnswers": [
+    "Don gets up at 5:30 each morning and seldom stops working before late in the evening.",
+    "gets up at 5:30 each morning and seldom stops working before late in the evening.",
+    "Don gets up at 5.30 each morning and seldom stops working before late in the evening.",
+    "gets up at 5.30 each morning and seldom stops working before late in the evening."
+   ],
+   "explanation": "Đề yêu cầu câu trong bài thể hiện Don làm việc rất chăm chỉ nên giữ nguyên thì hiện tại đơn và cấu trúc 'seldom stops + V-ing'. Lưu ý dấu chấm hay hai chấm ở giờ '5:30' theo văn bản gốc.",
+   "hint": "Trích nguyên văn câu ở thì hiện tại đơn nói về giờ dậy sớm và thời gian làm việc của Don trong đoạn 2.",
+   "translation": "Dịch: Don thức dậy lúc 5 giờ 30 mỗi sáng và hiếm khi ngừng làm việc trước tận tối muộn."
+  }
+ ]
+}

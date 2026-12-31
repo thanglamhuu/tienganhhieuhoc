@@ -1,0 +1,91 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. When did you last meet Iglesias?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long ______",
+   "answer": "How long is it since you last met Iglesias?",
+   "acceptedAnswers": [
+    "How long is it since you last met Iglesias?",
+    "is it since you last met Iglesias?",
+    "How long is it since you met Iglesias?",
+    "is it since you met Iglesias?",
+    "How long has it been since you last met Iglesias?",
+    "has it been since you last met Iglesias?",
+    "How long has it been since you met Iglesias?",
+    "has it been since you met Iglesias?"
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 16 (form TP.HCM 40 câu)\nDùng cấu trúc 'How long is it / has it been since + S + V(quá khứ đơn)?' để hỏi thời gian trôi qua kể từ lần cuối xảy ra hành động. Có thể giữ hoặc lược 'last' đều giữ đúng ý hỏi về lần gặp cuối.",
+   "hint": "Chuyển câu hỏi 'When did you last...' sang cấu trúc hỏi khoảng thời gian với since.",
+   "translation": "Dịch: Đã bao lâu rồi kể từ lần cuối bạn gặp Iglesias?"
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. He bought such a lot of books that he couldn’t read them all. “Using so…that”",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He bought so many books that he couldn’t read them all.",
+   "acceptedAnswers": [
+    "He bought so many books that he couldn’t read them all.",
+    "bought so many books that he couldn’t read them all.",
+    "He bought so many books that he couldn't read them all.",
+    "bought so many books that he couldn't read them all.",
+    "He bought so many books that he could not read them all.",
+    "bought so many books that he could not read them all."
+   ],
+   "explanation": "Khi chuyển từ 'such a lot of + N(số nhiều)' sang 'so ... that', dùng 'so many + N(số nhiều) + that + mệnh đề chỉ kết quả'. Mệnh đề sau 'that' giữ nguyên thì quá khứ đơn chỉ khả năng trong quá khứ.",
+   "hint": "Thay 'such a lot of + danh từ đếm được số nhiều' bằng cấu trúc tương đương với 'so ... that'.",
+   "translation": "Dịch: Anh ấy mua nhiều sách đến mức không thể đọc hết chúng."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. What a pity! It rains here every day.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish it didn’t rain here every day.",
+   "acceptedAnswers": [
+    "I wish it didn’t rain here every day.",
+    "it didn’t rain here every day.",
+    "I wish it didn't rain here every day.",
+    "it didn't rain here every day.",
+    "I wish it did not rain here every day.",
+    "it did not rain here every day.",
+    "I wish it wouldn’t rain here every day.",
+    "it wouldn’t rain here every day.",
+    "I wish it wouldn't rain here every day.",
+    "it wouldn't rain here every day.",
+    "I wish it would not rain here every day.",
+    "it would not rain here every day."
+   ],
+   "explanation": "Cấu trúc 'I wish + S + V(quá khứ đơn)' diễn tả điều ước không có thật hoặc trái với thực tế ở hiện tại. Với 'every day', dạng phủ định 'didn't rain' chuẩn xác hơn 'wouldn't rain' vốn thường chỉ sự phàn nàn về hành vi/thói quen tức thời.",
+   "hint": "Dùng câu ước trái với hiện tại vì hành động diễn ra hằng ngày.",
+   "translation": "Dịch: Tôi ước ở đây không mưa mỗi ngày."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. No one else in his class studies as well as Peter does.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter is the ______",
+   "answer": "Peter is the best student in his class.",
+   "acceptedAnswers": [
+    "Peter is the best student in his class.",
+    "best student in his class.",
+    "Peter is the best in his class.",
+    "best in his class.",
+    "Peter is the one who studies best in his class.",
+    "one who studies best in his class."
+   ],
+   "explanation": "Câu 'No one else ... as well as ...' tương đương nghĩa so sánh nhất của trạng từ 'well' (best). Khi bắt đầu bằng 'Peter is the', cần thêm danh từ phù hợp như 'best student' hoặc đại từ thay thế.",
+   "hint": "Chuyển so sánh bằng phủ định sang dạng so sánh nhất với danh từ chỉ người.",
+   "translation": "Dịch: Peter là học sinh giỏi nhất trong lớp của cậu ấy."
+  }
+ ]
+}

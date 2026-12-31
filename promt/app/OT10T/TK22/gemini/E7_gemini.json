@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc câu mở đầu đoạn 1 và câu kết đoạn 4 để tìm chủ đề bao quát toàn bài.",
+  "explain": "Bài viết tập trung vào bức tranh Mona Lisa từ lúc vẽ, trưng bày, bị trộm đến câu kết \"making it the most valuable painting ever!\". Các phương án A, B và C chỉ nêu một khía cạnh phụ của đoạn văn.",
+  "vi": "Câu hỏi: Đâu là tiêu đề phù hợp nhất cho đoạn văn này? — Đáp án: Bức tranh Mona Lisa - Bức tranh có giá trị nhất mọi thời đại."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc cụm \"one of the most famous paintings of all time\" ở đoạn 1 để chọn từ đồng nghĩa.",
+  "explain": "**Famous** nghĩa là nổi tiếng, trùng nghĩa với `well-known`. Các phương án B (`unknown`), C (`ordinary`) và D (`difficult`) không sát nghĩa trong ngữ cảnh.",
+  "vi": "Câu hỏi: Từ \"famous\" ở đoạn 1 gần nghĩa nhất với từ nào? — Đáp án: nổi tiếng / được nhiều người biết đến."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc cụm \"taking it out of the museum by hiding it under his coat\" ở đoạn 3.",
+  "explain": "Trong ngữ cảnh giấu bức tranh dưới áo khoác, **hiding** gần nghĩa nhất với `covering` (che đậy/giấu đi). `Revealing` và `showing` mang nghĩa trái ngược, còn `taking` quá chung chung.",
+  "vi": "Câu hỏi: Từ \"hiding\" ở đoạn 3 gần nghĩa nhất với từ nào? — Đáp án: che giấu / phủ lên."
+ },
+ {
+  "n": 4,
+  "answer": "C",
+  "check": "",
+  "hint": "Đối chiếu mốc năm bắt đầu ở đoạn 1 và mốc năm hoàn thành ở đoạn 2.",
+  "explain": "Đoạn 1 nêu \"began painting... in 1503\" và đoạn 2 nêu \"finished the painting in 1506\", tức là mất **3 năm**. Các phương án A, B và D sai thông tin so với nguyên văn đoạn văn.",
+  "vi": "Câu hỏi: Theo đoạn văn, Leonardo da Vinci đã... — Đáp án: dành 3 năm để hoàn thành bức Mona Lisa."
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối đoạn 3 để kiểm tra xem Peruggia có bán được tranh hay không.",
+  "explain": "Đoạn 3 viết \"police found the painting under Peruggia's bed after he tried to sell it\", nên khẳng định **B** là không đúng. Các phương án A, C và D đều có căn cứ trong đoạn 3.",
+  "vi": "Câu hỏi: Điều nào KHÔNG đúng về Vincenzo Peruggia? — Đáp án: Ông ấy đã bán bức tranh."
+ },
+ {
+  "n": 6,
+  "answer": "B",
+  "check": "",
+  "hint": "Rà soát cả 4 đoạn để đối chiếu các sự kiện lịch sử được nhắc đến về bức tranh.",
+  "explain": "Bài có nhắc việc bị trộm (đoạn 3), trưng bày ở Washington (đoạn 4) và vẽ năm 1503 (đoạn 1), nhưng không hề nói bức tranh được trao làm quà tặng (**B**). Do đó B là sự kiện không được đề cập.",
+  "vi": "Câu hỏi: Sự kiện nào KHÔNG được nhắc đến trong văn bản? — Đáp án: Bức tranh được tặng làm quà."
+ }
+]

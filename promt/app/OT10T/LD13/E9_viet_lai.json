@@ -1,0 +1,77 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The car was too expensive for me to buy.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was such ______",
+   "answer": "It was such an expensive car that I couldn’t buy it.",
+   "acceptedAnswers": [
+    "It was such an expensive car that I couldn’t buy it.",
+    "an expensive car that I couldn’t buy it.",
+    "It was such an expensive car that I couldn't buy it.",
+    "an expensive car that I couldn't buy it."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 13 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'It was such + (a/an) + adj + N + that + S + could not + V' diễn tả mức độ quá đến mức không thể làm gì. Do 'car' là danh từ đếm được số ít và 'expensive' bắt đầu bằng nguyên âm nên dùng 'an expensive car'.",
+   "hint": "Chuyển cấu trúc 'too + adj + (for sb) + to V' sang cấu trúc 'such + (a/an) + adj + N + that + clause' mang nghĩa kết quả phủ định.",
+   "translation": "Dịch: Đó là một chiếc xe đắt đến mức tôi không thể mua nổi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. It took Ginger 90 minutes to see that movie on TV.",
+   "keyword": "",
+   "secondSentenceTemplate": "Ginger spent 90 ______",
+   "answer": "Ginger spent 90 minutes seeing that movie on TV.",
+   "acceptedAnswers": [
+    "Ginger spent 90 minutes seeing that movie on TV.",
+    "minutes seeing that movie on TV.",
+    "Ginger spent 90 minutes watching that movie on TV.",
+    "minutes watching that movie on TV."
+   ],
+   "explanation": "Cấu trúc 'spend + khoảng thời gian + V-ing' tương đương với 'It takes/took + tân ngữ + khoảng thời gian + to V'. Với phim chiếu trên TV, 'watch' tự nhiên hơn 'see'.",
+   "hint": "Chuyển từ 'It took + sb + time + to V' sang cấu trúc 'S + spend + time + V-ing'.",
+   "translation": "Dịch: Ginger đã dành 90 phút để xem bộ phim đó trên TV."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. They are living in a lovely house.",
+   "keyword": "",
+   "secondSentenceTemplate": "The house in ______",
+   "answer": "The house in which they are living is lovely.",
+   "acceptedAnswers": [
+    "The house in which they are living is lovely.",
+    "which they are living is lovely."
+   ],
+   "explanation": "Cấu trúc 'The N + prep + which + S + V + V_chính' rút gọn/kết hợp câu có giới từ chỉ nơi chốn. Giới từ 'in' được đưa lên trước 'which' thay vì đứng cuối câu như 'living in'.",
+   "hint": "Dùng mệnh đề quan hệ có giới từ đứng trước đại từ quan hệ 'which' để làm chủ ngữ cho động từ 'is'.",
+   "translation": "Dịch: Ngôi nhà mà họ đang sống thì rất đáng yêu."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. When did she begin learning English?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long is ______",
+   "answer": "How long is it since she began learning English?",
+   "acceptedAnswers": [
+    "How long is it since she began learning English?",
+    "it since she began learning English?",
+    "How long is it since she learnt English?",
+    "it since she learnt English?",
+    "How long is it since she started learning English?",
+    "it since she started learning English?",
+    "How long is it since she began to learn English?",
+    "it since she began to learn English?"
+   ],
+   "explanation": "Cấu trúc 'How long is it since + S + V(ed/V2)?' hỏi về khoảng thời gian tính từ mốc bắt đầu trong quá khứ đến hiện tại. Động từ 'begin/start' có thể đi với 'V-ing' hoặc 'to V'.",
+   "hint": "Dùng mẫu câu hỏi khoảng thời gian đã trôi qua kể từ khi một hành động bắt đầu: 'How long is it since + S + V(quá khứ đơn)?'.",
+   "translation": "Dịch: Đã bao lâu kể từ khi cô ấy bắt đầu học tiếng Anh?"
+  }
+ ]
+}

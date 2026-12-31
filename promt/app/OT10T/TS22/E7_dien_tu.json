@@ -1,0 +1,71 @@
+{
+ "title": "Câu V (câu 1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 1. He has been working as a [gap] for twenty years. (TYPE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "typist"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Phú Thọ (đề chính thức) Cần danh từ chỉ người làm nghề đánh máy (typist) để phù hợp với \"as a\" và ngữ cảnh làm việc 20 năm."
+    }
+   ],
+   "hint": "Sau mạo từ \"a\" và trước \"for twenty years\" chỉ nghề nghiệp, cần danh từ chỉ người từ gốc TYPE.",
+   "translation": "Dịch: Anh ấy đã làm nghề đánh máy được hai mươi năm."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 2. It is [gap] to call someone late at night. (CONVENIENCE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "inconvenient"
+     ],
+     "explanation": "Cấu trúc \"It is + adj + to V\" đòi hỏi tính từ, và ngữ cảnh gọi điện muộn cần nghĩa phủ định \"bất tiện\" (inconvenient)."
+    }
+   ],
+   "hint": "Sau \"It is\" cần tính từ; xét nghĩa của việc gọi điện khuya để thêm tiền tố phủ định cho CONVENIENCE.",
+   "translation": "Dịch: Thật bất tiện khi gọi cho ai đó vào lúc đêm khuya."
+  },
+  {
+   "id": "e7_3",
+   "sentence": "Câu 3. [gap], Covid 19 is a pandemic which has caused a lot of deaths. (DOUBT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Undoubtedly",
+      "Doubtless",
+      "No doubt"
+     ],
+     "explanation": "Vị trí đầu câu trước dấu phẩy cần trạng từ/cụm trạng từ mang nghĩa \"không nghi ngờ gì nữa\" để nhận định về đại dịch."
+    }
+   ],
+   "hint": "Đứng đầu câu tách bởi dấu phẩy để bổ nghĩa cho cả mệnh đề, cần trạng từ hoặc cụm trạng từ từ DOUBT.",
+   "translation": "Dịch: Không nghi ngờ gì nữa, Covid-19 là một đại dịch đã gây ra nhiều ca tử vong."
+  },
+  {
+   "id": "e7_4",
+   "sentence": "Câu 4. He [gap] in getting a place at art school because he had worked hard. (SUCCESS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "succeeded"
+     ],
+     "explanation": "Cần động từ chia quá khứ đơn đi với giới từ \"in\" theo cụm \"succeed in V-ing\" để nêu kết quả trong quá khứ."
+    }
+   ],
+   "hint": "Sau chủ ngữ \"He\" và trước giới từ \"in\" cần động từ chia ở thì quá khứ đơn (khớp với \"had worked hard\").",
+   "translation": "Dịch: Anh ấy đã đỗ vào trường nghệ thuật vì đã học hành chăm chỉ."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "title": "Part 5 (câu 1–4). Hoàn thành câu (không quá 4 từ)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng KHÔNG QUÁ BỐN từ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. The teacher asked me, \"Why do you want to take the course?\"\n→ The teacher asked me [gap] to take the course.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "why I wanted"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Bình Định (đề chính thức) · đáp án tự giải Câu hỏi Wh- tường thuật giữ từ 'why', bỏ đảo ngữ 'do you want' và lùi thì hiện tại đơn thành quá khứ đơn 'wanted'."
+    }
+   ],
+   "hint": "Chuyển câu hỏi có từ để hỏi sang câu gián tiếp: bỏ đảo ngữ và lùi thì.",
+   "translation": "Dịch: Giáo viên hỏi tôi tại sao tôi muốn tham gia khóa học."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. Anna reads many books because she has free time.\n→ If Anna [gap], she couldn't read many books.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn't have free time",
+      "did not have free time",
+      "had no free time"
+     ],
+     "explanation": "Vế chính 'couldn't read' cho thấy câu điều kiện loại 2; mệnh đề 'if' dùng quá khứ đơn phủ định 'didn't have free time' (hoặc 'had no free time') để trái với thực tế."
+    }
+   ],
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+   "translation": "Dịch: Nếu Anna không có thời gian rảnh, cô ấy đã không thể đọc nhiều sách."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. The government will bring electricity to remote areas.\n→ Electricity [gap] to remote areas by the government.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "will be brought"
+     ],
+     "explanation": "Bị động thì tương lai đơn có cấu trúc 'will be + V3/V-ed', nên 'will bring' đổi thành 'will be brought'."
+    }
+   ],
+   "hint": "Chuyển sang câu bị động của thì tương lai đơn với chủ ngữ mới là 'Electricity'.",
+   "translation": "Dịch: Điện sẽ được chính phủ đưa đến các vùng sâu vùng xa."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. The singer has just released a CD. He sings very well.\n→ The singer [gap] has just released a CD.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who sings very well",
+      "who sings well"
+     ],
+     "explanation": "Đại từ quan hệ 'who' thay cho người ('The singer') và giữ nguyên thì hiện tại đơn 'sings very well' để mô tả khả năng ca hát."
+    }
+   ],
+   "hint": "Dùng mệnh đề quan hệ chỉ người để nối hai câu có cùng chủ ngữ.",
+   "translation": "Dịch: Ca sĩ hát rất hay vừa phát hành một đĩa CD."
+  }
+ ]
+}

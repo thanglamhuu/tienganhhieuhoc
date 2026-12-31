@@ -1,0 +1,43 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển sang câu bị động với động từ khuyết thiếu 'have to + be + V3/ed'.",
+  "explain": "Khi đưa tân ngữ 'All the reports' lên làm chủ ngữ, ta dùng dạng bị động 'have to be finished'. Các trạng từ chỉ thời gian và nơi chốn giữ nguyên ở cuối câu.",
+  "alt": [],
+  "vi": "Tất cả các báo cáo phải được hoàn thành trước 5 giờ chiều hôm nay."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án thứ 2 và thứ 4 có 'while he is explaining the lesson' bị sai đại từ chủ ngữ (ngữ cảnh là giáo viên của Tom, nên dùng 'she' hoặc 'he' tùy giới tính giáo viên nhưng không tự nhiên bằng 'she', đồng thời mệnh đề phụ chỉ thói quen hiện tại).",
+  "hint": "Dùng câu ước ở hiện tại với 'wish + S + V2/ed (hoặc would + V)' cho tình huống trái với thực tế.",
+  "explain": "Để diễn tả mong ước về một thói quen hiện tại không như ý, ta dùng 'wish + S + didn't + V' hoặc 'wouldn't + V'. Mệnh đề phụ 'while...' giữ thì hiện tại tiếp diễn để nêu bối cảnh diễn ra hành động.",
+  "alt": [
+   "Tom’s teacher wishes he didn’t often fall asleep while she is explaining the lesson.",
+   "Tom’s teacher wishes he wouldn’t often fall asleep while she is explaining the lesson."
+  ],
+  "vi": "Giáo viên của Tom ước rằng cậu ấy không thường xuyên ngủ gật trong lúc cô đang giảng bài."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển từ quá khứ đơn với 'last + V2/ed ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+  "explain": "Cấu trúc 'S + last + V2/ed + khoảng thời gian + ago' tương đương với 'S + have/has not + V3/ed + for + khoảng thời gian'. Cụm 'a year ago' đổi thành 'for a year'.",
+  "alt": [
+   "We have not written to each other for a year.",
+   "We haven’t written to each other for a year."
+  ],
+  "vi": "Chúng tôi đã không viết thư cho nhau được một năm rồi."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng câu gián tiếp với 'if/whether', lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi đại từ, trạng từ thời gian.",
+  "explain": "Câu hỏi Yes/No chuyển sang gián tiếp dùng 'if/whether + S + V (lùi thì)'. 'Are you going to' lùi thành 'he was going to', 'our' thành 'their', và 'next year' thành 'the next/following year'.",
+  "alt": [
+   "Hoa asked Nam if he was going to apply for the exchange student program in their school the next year.",
+   "Hoa asked Nam whether he was going to apply for the exchange student program in their school the following year."
+  ],
+  "vi": "Hoa hỏi Nam liệu cậu ấy có định nộp đơn vào chương trình trao đổi học sinh ở trường của họ vào năm sau hay không."
+ }
+]

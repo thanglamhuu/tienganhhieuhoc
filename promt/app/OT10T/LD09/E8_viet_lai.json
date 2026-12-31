@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. littering/ If / will become/ go on/ we/ seriously/ the environment/ polluted",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we go on littering, the environment will become seriously polluted.",
+   "acceptedAnswers": [
+    "If we go on littering, the environment will become seriously polluted.",
+    "we go on littering, the environment will become seriously polluted."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 09 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại/tương lai; 'go on + V-ing' nghĩa là tiếp tục làm gì.",
+   "hint": "Dùng câu điều kiện loại 1 với mệnh đề 'If' chia thì hiện tại đơn và mệnh đề chính dùng 'will + V'.",
+   "translation": "Dịch: Nếu chúng ta tiếp tục xả rác, môi trường sẽ bị ô nhiễm nghiêm trọng."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. We/ using/ solar energy/ can/ natural resources/ by/ save",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We can save natural resources by using solar energy.",
+   "acceptedAnswers": [
+    "We can save natural resources by using solar energy.",
+    "can save natural resources by using solar energy."
+   ],
+   "explanation": "⚠️ Key gốc ghi “We can save solar energy by using natural resources” (sai nghĩa); sửa thành “We can save natural resources by using solar energy.”\nCấu trúc 'can + V' diễn tả khả năng, còn 'by + V-ing' nêu cách thức thực hiện hành động tiết kiệm tài nguyên.",
+   "hint": "Dùng động từ khuyết thiếu 'can + V' kết hợp giới từ 'by + V-ing' để chỉ phương tiện hoặc cách thức.",
+   "translation": "Dịch: Chúng ta có thể tiết kiệm tài nguyên thiên nhiên bằng cách sử dụng năng lượng mặt trời."
+  }
+ ]
+}

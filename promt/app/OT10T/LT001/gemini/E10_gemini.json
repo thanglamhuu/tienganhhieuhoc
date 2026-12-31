@@ -1,0 +1,66 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Câu mệnh lệnh + 'or' diễn tả điều kiện trái ngược dẫn đến hậu quả xấu ở tương lai, chuyển sang câu điều kiện loại 1.",
+  "explain": "Câu gốc tương đương câu điều kiện loại 1: **If you don't study hard, you will fail the exam**. **A** sai nghĩa/lỗi đánh máy (*har*), **C** sai quan hệ nhân quả (*so*), **D** trái nghĩa với thực tế thi trượt.",
+  "vi": "Nếu bạn không học chăm chỉ, bạn sẽ trượt kỳ thi."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Câu gốc dùng thì hiện tại đơn ('has'), nên câu ước cho tình trạng hiện tại lùi về quá khứ đơn.",
+  "explain": "Ước cho điều không có thật ở hiện tại dùng **wish + S + V2/ed** (**had**). **A** lùi quá xa sang quá khứ hoàn thành, **C** và **D** dùng *can/will* không chuẩn cho tình huống hiện hữu.",
+  "vi": "Tôi ước trường tôi có thiết bị sân chơi hoặc các hoạt động ngoại khóa."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Nối hai câu bằng mệnh đề danh từ đứng sau tính từ 'pleased', giữ nguyên thể bị động của câu gốc.",
+  "explain": "Cấu trúc **pleased that + mệnh đề** giữ nguyên bị động **are allowed** từ câu gốc. **A** thiếu liên từ nối hai mệnh đề, **C** mất bị động (*allowed* sai nghĩa), **D** sai giới từ/cấu trúc với *pleased*.",
+  "vi": "Chúng tôi vui mừng rằng trẻ em được phép có tiếng nói trong việc ra quyết định ở gia đình."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Chuyển mệnh đề nhượng bộ 'Although + S + V' sang cụm danh từ đi sau giới từ đầy đủ của 'In spite'.",
+  "explain": "Cấu trúc chuẩn là **In spite of + cụm danh từ** (**In spite of his broken leg**). **A** và **C** thiếu *of*, còn **D** dùng mệnh đề có động từ chia thì (*was broken*) sau *in spite of*.",
+  "vi": "Mặc dù bị gãy chân, anh ấy vẫn xoay xở thoát ra khỏi xe."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Chuyển câu bị động gián tiếp dạng 'They reported that...' sang 'It was reported that...', giữ nguyên thì mệnh đề sau.",
+  "explain": "Động từ chính *reported* (quá khứ đơn) chuyển thành **It was reported that**, mệnh đề phụ giữ nguyên **the troops were coming**. **A** sai thì quá khứ hoàn thành, **B** sai tiếp diễn, **C** sai cấu trúc *to be coming*.",
+  "vi": "Người ta đưa tin rằng quân đội đang tiến vào."
+ },
+ {
+  "n": 6,
+  "answer": "D",
+  "check": "B và D giống hệt nhau về chữ (câu gốc có lỗi thiếu dấu ngoặc kép/dấu câu nhẹ nhưng cấu trúc chuẩn là D).",
+  "hint": "Tường thuật câu hỏi Wh- dùng trật tự khẳng định (S + V), lùi thì quá khứ đơn thành quá khứ hoàn thành và đổi 'last night'.",
+  "explain": "Câu gián tiếp giữ trật tự **what time he had come home** và đổi *last night* thành **the previous night**. **A** đảo trợ động từ sai trật tự, **C** không lùi thì, còn **B** trùng lặp nguyên văn với **D** trong đề.",
+  "vi": "Tom hỏi Mark tối hôm trước anh ấy đã về nhà lúc mấy giờ."
+ },
+ {
+  "n": 7,
+  "answer": "D",
+  "check": "",
+  "hint": "Câu hỏi nghi vấn ở quá khứ đơn về thói quen xưa dùng trợ động từ 'Did' và động từ nguyên mẫu không 'd'.",
+  "explain": "Dạng câu hỏi của *used to* là **Did + S + use to + V** (**Did you use to eat**). **A** và **C** nhầm sang *be used to*, **B** thừa *d* ở *used* sau trợ động từ *did*.",
+  "vi": "Khi còn nhỏ bạn có thường ăn kẹo không?"
+ },
+ {
+  "n": 8,
+  "answer": "B",
+  "check": "Thiếu dấu chấm cuối câu ở phương án B trong đề gốc.",
+  "hint": "Chuyển 'last visited ... ago' sang hiện tại hoàn thành phủ định với 'haven't visited' và 'for + khoảng thời gian'.",
+  "explain": "Diễn đạt hành động chưa lặp lại trong khoảng thời gian kéo dài đến hiện tại dùng **haven't visited ... for 3 years**. **A** dùng quá khứ đơn sai với *for 3 years*, **C** thừa *ago*, **D** lỗi chính tả *go* và sai thì.",
+  "vi": "Chúng tôi đã không thăm Thành phố Hồ Chí Minh được 3 năm rồi."
+ }
+]

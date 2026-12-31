@@ -496,5 +496,33 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "7": {
+    "answer": "B",
+    "hint": "Mệnh đề if dùng thì hiện tại đơn và nói về điều có thể xảy ra, vậy là câu điều kiện loại mấy?",
+    "explain": "Mệnh đề *if it is cheaper* ở thì hiện tại đơn, nói về khả năng có thật → câu điều kiện loại 1: mệnh đề chính dùng **will + V** → **will buy**. **would buy** chỉ dùng khi mệnh đề if ở quá khứ (loại 2: *if it were cheaper*); **bought**, **have bought** sai thì."
+   }
+  },
+  "E6": {
+   "1": {
+    "answer": "A",
+    "hint": "Sau chỗ trống là *our school better* (tân ngữ + tính từ). Động từ nào trong bốn phương án đi được với cấu trúc này?",
+    "explain": "**Make** đi với *our school better* (làm cho trường học tốt hơn). **Do**, **play**, **get** không phù hợp cấu trúc gây khiến với tính từ *better* ở đây."
+   }
+  },
+  "E7": {
+   "4": {
+    "answer": "B",
+    "hint": "Ai có thể \"không có đủ thời gian để ăn vào buổi sáng\"? Tìm danh từ số nhiều phù hợp trong cùng câu với *they*.",
+    "explain": "Đại từ nhân xưng **they** thay thế cho chủ ngữ số nhiều chỉ người đứng ngay trước là **people**. *Habits*, *tips* và *days* không thể có thời gian ăn vào buổi sáng."
+   },
+   "6": {
+    "answer": "B",
+    "hint": "Đọc các lời khuyên sau câu \"Here are some tips...\" và loại những phương án là thói quen xấu mà bài cảnh báo.",
+    "explain": "Bài viết nêu rõ lời khuyên **Exercise regularly** để giữ dáng. Các phương án A, C, D đều là những thói quen xấu mà đoạn văn cảnh báo nên tránh."
+   }
+  }
+ }
 }

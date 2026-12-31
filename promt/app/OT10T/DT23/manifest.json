@@ -1,0 +1,47 @@
+{
+ "lesson": "[Gia Lai] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Gia Lai",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 môn Tiếng Anh (không chuyên) tỉnh Gia Lai năm học 2026–2027 (thi ngày 27/6/2026), 34 câu: trắc nghiệm, đúng/sai, biến đổi từ, sửa lỗi, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–8. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 9–12. Thông báo: English Conversation Club"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–16. Sắp xếp hội thoại, lá thư, đoạn văn"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–20. Đọc hiểu: Dream Job"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc hiểu: Đúng / Sai (Healthy living)"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–28. Biến đổi từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–30. Tìm và sửa lỗi sai"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 31–34. Viết lại câu (không quá bốn từ)"
+  }
+ ]
+}

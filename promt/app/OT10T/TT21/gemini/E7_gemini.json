@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc mục 1 để xem phần đầu của địa chỉ URL cần bắt đầu bằng chuỗi ký tự nào.",
+  "explain": "Địa chỉ web mở đầu bằng **https://**, nên dùng **starts** (*starts with*). **ends**, **finishes**, và **concludes** đều mang nghĩa kết thúc, không đúng với tiền tố URL.",
+  "vi": "Luôn đảm bảo địa chỉ URL của trang web bắt đầu bằng \"https://\" và tìm biểu tượng ổ khóa trên thanh địa chỉ."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Xác định từ loại cần điền đứng trước động từ **check** ở mục 3.",
+  "explain": "Cần trạng từ **Regularly** để bổ nghĩa cho động từ **check** (kiểm tra thường xuyên). **Regular** và **Irregular** là tính từ, còn **Regularity** là danh từ.",
+  "vi": "Thường xuyên kiểm tra sao kê ngân hàng và thẻ tín dụng để phát hiện giao dịch trái phép."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc mục 4 và xác định từ loại sau mạo từ **the** để chỉ người/đơn vị bán hàng.",
+  "explain": "Sau mạo từ **the** trong ngữ cảnh *Research the ... before making a purchase* cần danh từ chỉ người bán là **seller**. **sell** là động từ, **selling** là danh động từ/hiện tại phân từ, còn **sold** là quá khứ phân từ.",
+  "vi": "Hãy tìm hiểu kỹ người bán trước khi thực hiện giao dịch mua."
+ }
+]

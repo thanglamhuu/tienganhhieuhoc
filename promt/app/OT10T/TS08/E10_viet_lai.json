@@ -1,0 +1,98 @@
+{
+ "title": "Câu 46–50. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn trong ngoặc (không thay đổi từ đó).",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 46. They started talking about their future plan 2 hours ago. (FOR)",
+   "keyword": "",
+   "secondSentenceTemplate": "They have ______",
+   "answer": "They have been talking about their future plan for 2 hours.",
+   "acceptedAnswers": [
+    "They have been talking about their future plan for 2 hours.",
+    "been talking about their future plan for 2 hours.",
+    "They have talked about their future plan for 2 hours.",
+    "talked about their future plan for 2 hours.",
+    "They have been talking about their future plan for two hours.",
+    "been talking about their future plan for two hours.",
+    "They have talked about their future plan for two hours.",
+    "talked about their future plan for two hours."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Thanh Hóa (đề chính thức)\nCấu trúc 'have/has + been + V-ing + for + khoảng thời gian' nhấn mạnh hành động kéo dài liên tục tới hiện tại. Với động từ 'talk', dạng hoàn thành đơn 'have talked' cũng chấp nhận được.",
+   "hint": "Chuyển từ 'started + V-ing ... ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for'.",
+   "translation": "Dịch: Họ đã nói về kế hoạch tương lai của mình được 2 giờ rồi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 47. If I were you, I would study harder to pass the exam. (SHOULD)",
+   "keyword": "",
+   "secondSentenceTemplate": "You ______",
+   "answer": "You should study harder to pass the exam.",
+   "acceptedAnswers": [
+    "You should study harder to pass the exam.",
+    "should study harder to pass the exam."
+   ],
+   "explanation": "Mẫu câu 'If I were you, I would + V' thường được viết lại thành lời khuyên trực tiếp 'S + should + V'. Giữ nguyên tân ngữ mục đích 'to pass the exam'.",
+   "hint": "Dùng 'should + V' để diễn đạt lời khuyên tương đương với câu điều kiện loại 2 'If I were you, I would...'.",
+   "translation": "Dịch: Bạn nên học chăm chỉ hơn để đỗ kỳ thi."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 48. Ann was exhausted but she managed to finish her work in time. (AS)",
+   "keyword": "",
+   "secondSentenceTemplate": "Exhausted ______",
+   "answer": "Exhausted as Ann was, she managed to finish her work in time.",
+   "acceptedAnswers": [
+    "Exhausted as Ann was, she managed to finish her work in time.",
+    "as Ann was, she managed to finish her work in time.",
+    "Exhausted as she was, Ann managed to finish her work in time.",
+    "as she was, Ann managed to finish her work in time."
+   ],
+   "explanation": "Cấu trúc 'Exhausted as/though + S + was' mang nghĩa tương đương 'Although/Though + S + was exhausted'. Cả hai dạng có 'Ann' hoặc 'she' trong đáp án đều hợp lệ.",
+   "hint": "Dùng cấu trúc đảo ngữ nhượng bộ với 'Adj/Adv + as/though + S + V'.",
+   "translation": "Dịch: Dù kiệt sức nhưng Ann vẫn xoay xở hoàn thành công việc đúng giờ."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 49. Sarah refused Mike’s invitation to his party. (TURNED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Sarah ______",
+   "answer": "Sarah turned down Mike's invitation to his party.",
+   "acceptedAnswers": [
+    "Sarah turned down Mike's invitation to his party.",
+    "turned down Mike's invitation to his party.",
+    "Sarah turned Mike's invitation to his party down.",
+    "turned Mike's invitation to his party down."
+   ],
+   "explanation": "Cụm động từ 'turn down' có nghĩa là từ chối lời mời hoặc đề nghị. Với tân ngữ danh từ dài, đặt 'turned down' trước tân ngữ tự nhiên hơn.",
+   "hint": "Dùng cụm động từ 'turn down' (từ chối) ở thì quá khứ đơn thay cho 'refused'.",
+   "translation": "Dịch: Sarah đã từ chối lời mời dự tiệc của Mike."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 50. The information I got from the assistant was so confusing that I didn’t know what to do. (SUCH)",
+   "keyword": "",
+   "secondSentenceTemplate": "The assistant provided ______",
+   "answer": "The assistant provided such confusing information that I didn't know what to do.",
+   "acceptedAnswers": [
+    "The assistant provided such confusing information that I didn't know what to do.",
+    "such confusing information that I didn't know what to do.",
+    "The assistant provided such confusing information that I did not know what to do.",
+    "such confusing information that I did not know what to do.",
+    "The assistant provided me with such confusing information that I didn't know what to do.",
+    "me with such confusing information that I didn't know what to do.",
+    "The assistant provided me with such confusing information that I did not know what to do.",
+    "me with such confusing information that I did not know what to do."
+   ],
+   "explanation": "Danh từ 'information' không đếm được nên không dùng mạo từ 'a/an' sau 'such'. Cấu trúc 'provide (sb with) + N' thay thế gọn cho mệnh đề quan hệ gốc.",
+   "hint": "Dùng cấu trúc 'such + (adj) + danh từ không đếm được + that' để diễn đạt nguyên nhân - kết quả.",
+   "translation": "Dịch: Người trợ lý đã cung cấp thông tin khó hiểu đến mức tôi không biết phải làm gì."
+  }
+ ]
+}

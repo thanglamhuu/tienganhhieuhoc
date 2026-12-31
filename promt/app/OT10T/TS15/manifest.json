@@ -1,0 +1,42 @@
+{
+ "lesson": "[Bình Phước] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Phước",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bình Phước năm học 2021–2022: 24 câu trắc nghiệm, 4 câu biến đổi từ, 4 câu đọc hiểu đúng/sai, 4 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–15. Ngữ pháp và cấu trúc"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–18. Tìm lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–24. Đọc điền từ: Rice and chopsticks"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–28. Biến đổi từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–32. Đọc hiểu: đúng hay sai"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

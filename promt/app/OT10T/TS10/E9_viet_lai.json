@@ -1,0 +1,83 @@
+{
+ "title": "Tự luận – Part 3 (câu 9–12). Viết câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng từ gợi ý để viết câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 9. She / meet / him / yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She met him yesterday.",
+   "acceptedAnswers": [
+    "She met him yesterday.",
+    "met him yesterday."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT thành phố Cần Thơ (đề chính thức, mã đề 709)\nDấu hiệu 'yesterday' yêu cầu chia động từ 'meet' ở quá khứ đơn là 'met'. Cấu trúc câu giữ trật tự S + V2/ed + O.",
+   "hint": "Viết câu khẳng định thì quá khứ đơn với trạng từ chỉ thời gian 'yesterday'.",
+   "translation": "Dịch: Cô ấy đã gặp anh ấy hôm qua."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 10. Nam / not see / parents / recently.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam ______",
+   "answer": "Nam hasn't seen his parents recently.",
+   "acceptedAnswers": [
+    "Nam hasn't seen his parents recently.",
+    "hasn't seen his parents recently.",
+    "Nam has not seen his parents recently.",
+    "has not seen his parents recently."
+   ],
+   "explanation": "Trạng từ 'recently' thường đi với thì hiện tại hoàn thành để chỉ sự việc chưa xảy ra tính đến hiện tại. Danh từ đếm được số nhiều 'parents' cần có tính từ sở hữu 'his' đứng trước.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định với 'recently' và thêm tính từ sở hữu trước 'parents'.",
+   "translation": "Dịch: Gần đây Nam chưa gặp bố mẹ."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 11. Hoa / be / very kind, and always help / other people.",
+   "keyword": "",
+   "secondSentenceTemplate": "Hoa ______",
+   "answer": "Hoa is very kind, and she always helps other people.",
+   "acceptedAnswers": [
+    "Hoa is very kind, and she always helps other people.",
+    "is very kind, and she always helps other people.",
+    "Hoa is very kind, and always helps other people.",
+    "is very kind, and always helps other people.",
+    "Hoa is very kind and always helps other people.",
+    "is very kind and always helps other people.",
+    "Hoa is very kind, and she always helps others.",
+    "is very kind, and she always helps others."
+   ],
+   "explanation": "Câu miêu tả tính cách và thói quen nên dùng thì hiện tại đơn với 'is' và 'helps'. Sau 'and', có thể thêm chủ ngữ 'she' cho rõ ràng hoặc giữ đồng chủ ngữ 'Hoa'.",
+   "hint": "Chia động từ ở thì hiện tại đơn cho chủ ngữ số ít 'Hoa', chú ý chia động từ thứ hai sau 'and'.",
+   "translation": "Dịch: Hoa rất tốt bụng và luôn giúp đỡ người khác."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 12. Our government / suggest / people / follow the principles / the Five-K message to prevent the Covid-19 pandemic.",
+   "keyword": "",
+   "secondSentenceTemplate": "Our government ______",
+   "answer": "Our government suggests that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+   "acceptedAnswers": [
+    "Our government suggests that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "suggests that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "Our government suggests people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "suggests people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "Our government suggests that people follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "suggests that people follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "Our government suggested that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "suggested that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "Our government suggested that people follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+    "suggested that people follow the principles of the Five-K message to prevent the Covid-19 pandemic."
+   ],
+   "explanation": "Động từ 'suggest' khi đi với mệnh đề chỉ lời khuyên dùng cấu trúc giả định với '(should) + động từ nguyên mẫu' không chia theo ngôi. Giữa 'the principles' và 'the Five-K message' cần giới từ 'of' để tạo cụm danh từ hoàn chỉnh.",
+   "hint": "Dùng cấu trúc giả định với 'suggest': S + suggest(s) + (that) + S + (should) + V_inf, và thêm giới từ 'of'.",
+   "translation": "Dịch: Chính phủ của chúng ta đề xuất người dân nên tuân thủ các nguyên tắc của thông điệp 5K để phòng chống đại dịch Covid-19."
+  }
+ ]
+}

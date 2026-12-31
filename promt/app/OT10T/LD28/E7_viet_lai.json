@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. an interesting holiday/ last summer/ in/ We spent/ Ha Long Bay.",
+   "keyword": "",
+   "secondSentenceTemplate": "We spent ______",
+   "answer": "We spent an interesting holiday in Ha Long Bay last summer.",
+   "acceptedAnswers": [
+    "We spent an interesting holiday in Ha Long Bay last summer.",
+    "an interesting holiday in Ha Long Bay last summer."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 08 (form TP.HCM 40 câu)\nĐộng từ spend đi với tân ngữ thời gian (an interesting holiday), theo sau là cụm giới từ chỉ nơi chốn và thời gian. Trong tiếng Anh, trạng từ chỉ thời gian (last summer) có thể đứng cuối câu hoặc đầu câu để nhấn mạnh.",
+   "hint": "Dùng cấu trúc S + spend + thời gian + địa điểm + trạng từ chỉ thời gian (hoặc đảo trạng từ chỉ thời gian lên cuối câu).",
+   "translation": "Dịch: Mùa hè năm ngoái chúng tôi đã có một kỳ nghỉ thú vị ở vịnh Hạ Long."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. took part in/ free higher education/ Thousands of people/ support for/ a demonstration of.",
+   "keyword": "",
+   "secondSentenceTemplate": "Thousands of people ______",
+   "answer": "Thousands of people took part in a demonstration of support for free higher education.",
+   "acceptedAnswers": [
+    "Thousands of people took part in a demonstration of support for free higher education.",
+    "took part in a demonstration of support for free higher education."
+   ],
+   "explanation": "Cấu trúc take part in có nghĩa là tham gia vào hoạt động nào đó. Cụm danh từ a demonstration of support for free higher education giữ vai trò tân ngữ, diễn đạt mục đích của cuộc biểu tình.",
+   "hint": "Dùng cụm động từ take part in + danh từ chỉ hoạt động, kết hợp các cụm giới từ chỉ sự ủng hộ và đối tượng.",
+   "translation": "Dịch: Hàng nghìn người đã tham gia một cuộc biểu tình ủng hộ giáo dục đại học miễn phí."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Ninh] [2026–2027] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ninh",
+ "description": "Đề chính thức tuyển sinh THPT môn Tiếng Anh (dành cho mọi thí sinh) tỉnh Quảng Ninh năm học 2026–2027: 45 câu trắc nghiệm + 5 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–9. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 10–25. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–28. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–30. Giao tiếp và sắp xếp hội thoại"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–33. Quảng cáo: Book Fair 2026"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 34–38. Đọc điền từ: Social media and teenagers"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 39–45. Đọc hiểu: Electric vehicles"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–50. Viết lại câu"
+  }
+ ]
+}

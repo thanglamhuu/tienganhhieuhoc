@@ -1,0 +1,77 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. “What an attractive dimple you have!”, Tim said to Liz.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tim complimented ______",
+   "answer": "Tim complimented Liz on her attractive dimple.",
+   "acceptedAnswers": [
+    "Tim complimented Liz on her attractive dimple.",
+    "Liz on her attractive dimple."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 15 (form TP.HCM 40 câu, 2021–2022)\nCâu cảm thán trực tiếp khen ngợi được chuyển sang gián tiếp bằng cấu trúc 'compliment somebody on something'. Tính từ sở hữu đổi theo người được khen ('her').",
+   "hint": "Dùng cấu trúc khen ngợi gián tiếp với động từ 'compliment' theo sau là tân ngữ và giới từ 'on'.",
+   "translation": "Dịch: Tim đã khen Liz có lúm đồng tiền duyên dáng."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. I have never met people who are more pleasant than them.",
+   "keyword": "",
+   "secondSentenceTemplate": "They are ______",
+   "answer": "They are the most pleasant people I’ve ever met.",
+   "acceptedAnswers": [
+    "They are the most pleasant people I’ve ever met.",
+    "the most pleasant people I’ve ever met.",
+    "They are the most pleasant people I've ever met.",
+    "the most pleasant people I've ever met.",
+    "They are the most pleasant people I have ever met.",
+    "the most pleasant people I have ever met.",
+    "They are the most pleasant people that I have ever met.",
+    "the most pleasant people that I have ever met."
+   ],
+   "explanation": "Nghĩa 'chưa từng gặp ai dễ chịu hơn họ' tương đương với so sánh nhất 'the most pleasant people'. Mệnh đề quan hệ rút gọn hoặc đầy đủ '(that/who) + S + have ever met' bổ nghĩa cho danh từ.",
+   "hint": "Chuyển cấu trúc so sánh hơn/phủ định kinh nghiệm ('never met... more pleasant than') sang so sánh nhất.",
+   "translation": "Dịch: Họ là những người dễ chịu nhất mà tôi từng gặp."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. It is my opinion that you should spend more time practicing English.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I were you, I would spend more time practicing English.",
+   "acceptedAnswers": [
+    "If I were you, I would spend more time practicing English.",
+    "I were you, I would spend more time practicing English.",
+    "If I was you, I would spend more time practicing English.",
+    "I was you, I would spend more time practicing English.",
+    "If I were you, I would spend more time practising English.",
+    "I were you, I would spend more time practising English."
+   ],
+   "explanation": "Mẫu 'If I were you, I would + V' dùng để khuyên nhủ dựa trên tình huống trái với thực tế hiện tại. Trong văn viết chuẩn thi vào 10, 'were' được ưu tiên hơn 'was'.",
+   "hint": "Dùng câu điều kiện loại 2 với 'If I were you' để đưa ra lời khuyên giả định ở hiện tại.",
+   "translation": "Dịch: Nếu tôi là bạn, tôi sẽ dành nhiều thời gian hơn để luyện tiếng Anh."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. They heard her make an interesting speech.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She was heard to make an interesting speech.",
+   "acceptedAnswers": [
+    "She was heard to make an interesting speech.",
+    "was heard to make an interesting speech."
+   ],
+   "explanation": "Với động từ tri giác ở dạng chủ động theo sau là động từ nguyên mẫu không 'to', khi chuyển sang bị động phải khôi phục 'to-infinitive'. Thì quá khứ đơn được giữ nguyên ở 'was heard'.",
+   "hint": "Chuyển câu chủ động 'hear + O + V-bare' sang bị động bằng cấu trúc 'be heard + to V'.",
+   "translation": "Dịch: Cô ấy được nghe thấy là đã phát biểu một bài rất thú vị."
+  }
+ ]
+}

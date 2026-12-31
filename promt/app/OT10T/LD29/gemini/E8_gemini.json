@@ -1,0 +1,48 @@
+[
+ {
+  "n": 1,
+  "check": "Bỏ 'by anybody' ở câu bị động phủ định sẽ tự nhiên hơn.",
+  "hint": "Chuyển sang câu bị động thì hiện tại hoàn thành với tân ngữ 'the ancient houses'.",
+  "explain": "Cấu trúc bị động thì hiện tại hoàn thành là 'have/has + been + V3/ed'. Khi chủ ngữ gốc là 'Nobody', câu bị động mang nghĩa phủ định và thường lược bỏ 'by anybody'.",
+  "alt": [
+   "The ancient houses haven't been maintained for at least sixty years."
+  ],
+  "vi": "Những ngôi nhà cổ đã không được bảo trì trong ít nhất sáu mươi năm."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng 'In spite of' kết hợp với cụm danh từ hoặc 'the fact that + mệnh đề' để chỉ sự nhượng bộ.",
+  "explain": "Cấu trúc 'In spite of + Noun phrase / the fact that + Clause' diễn đạt ý tương đương 'although'. Khi chuyển sang đại từ nhân xưng ở mệnh đề chính, dùng 'him' thay cho 'Johnny' để tránh lặp.",
+  "alt": [
+   "In spite of Johnny's terrible behavior, I'm fond of him.",
+   "In spite of his terrible behavior, I'm fond of Johnny.",
+   "In spite of the fact that Johnny behaves terribly, I'm fond of him.",
+   "In spite of the fact that he behaves terribly, I'm fond of Johnny."
+  ],
+  "vi": "Dù Johnny cư xử tệ, tôi vẫn quý cậu ấy."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Đảo ngược đối tượng so sánh và dùng so sánh hơn với trạng từ 'well' (better).",
+  "explain": "Câu phủ định với so sánh bằng 'not as well as' tương đương so sánh hơn 'better than'. Trong văn chuẩn luyện thi, ưu tiên 'than I can' hoặc 'than I do' hơn 'than me'.",
+  "alt": [
+   "Alan speaks French better than I can.",
+   "Alan speaks French better than I do."
+  ],
+  "vi": "Alan nói tiếng Pháp giỏi hơn tôi."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại, ưu tiên 'were' cho mọi ngôi.",
+  "explain": "Tình huống hiện tại ('doesn't have') được viết lại bằng câu điều kiện loại 2: 'If + S + V2/ed (were), S + would/could + V'. Trong ngữ pháp chuẩn, 'If Lisa weren't...' là lựa chọn trang trọng và chính xác nhất.",
+  "alt": [
+   "If Lisa weren't mean with money, she would have many friends.",
+   "If Lisa weren't mean with money, she could have many friends.",
+   "If Lisa were not mean with money, she would have many friends."
+  ],
+  "vi": "Nếu Lisa không keo kiệt về tiền bạc thì cô ấy đã có nhiều bạn bè."
+ }
+]

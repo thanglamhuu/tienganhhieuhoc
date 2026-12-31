@@ -506,5 +506,14 @@
    ],
    "passage": "Research shows that long-term exposure to air pollution significantly harms human health. Studies have found that pollutants like fine particulate matter (PM2.5) can enter the lungs and bloodstream, (37) ___. The World Health Organization (WHO) reports that millions of deaths each year are linked to air pollution, (38) ___. (39) ___. Governments can implement stricter air quality regulations and promote the use of cleaner energy alternatives. (40) ___. By taking collective action, we can lower pollution levels and improve public health globally."
   }
- ]
+ ],
+ "gem_override": {
+  "E6": {
+   "2": {
+    "answer": "C",
+    "hint": "Câu gốc không nói Helen hỏi ai – chỉ hỏi VỀ Jack.",
+    "explain": "Câu hỏi Yes/No → **whether/if** + lùi thì: has gone → **had gone**. Helen hỏi một người khác về Jack, nên D (\"asked Jack if he...\") đổi nghĩa thành hỏi chính Jack. A không lùi thì, B sai thì (went)."
+   }
+  }
+ }
 }

@@ -13,7 +13,8 @@
   },
   "E2": {
    "1": "📌 Đề tham khảo số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc in trùng A và C (cùng 'had changed'); đổi B, C thành change / would change, đáp án A."
+   "2": "⚠️ Đề gốc in trùng A và C (cùng 'had changed'); đổi B, C thành change / would change, đáp án A.",
+   "5": "⚠️ Đáp án ghi nhầm B, đúng là A. Here you are (Not at all dùng đáp lời cảm ơn hoặc câu hỏi Do you mind…?)."
   },
   "E3": {
    "1": "📌 Đề tham khảo số 17 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc B. searching (searching for) cũng đúng bên cạnh đáp án A. looking; đổi B thành watching."
@@ -149,7 +150,7 @@
       "Hold on, please!",
       "Hurry up!"
      ],
-     "B"
+     "A"
     ],
     [
      "Câu 10. The house ___ I was born and grew up was destroyed in the flood last month.",
@@ -516,5 +517,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "5": {
+    "answer": "A",
+    "hint": "Ann đồng ý cho mượn thước và đưa thước cho Lan. Câu nào dùng khi trao vật cho ai đó?",
+    "explain": "**Here you are.** = Của bạn đây (dùng khi đưa đồ cho người khác) → A. *Not at all* dùng để đáp lại lời cảm ơn hoặc câu hỏi *Do you mind…?*; *Hold on* là bảo chờ; *Hurry up!* là giục."
+   }
+  },
+  "E3": {
+   "2": {
+    "answer": "B",
+    "hint": "Động từ hear đi với giới từ nào khi muốn nói “nhận được tin, thư hay liên lạc từ ai đó”? Ở đây nhà tuyển dụng đang chờ ứng viên gửi hồ sơ tới.",
+    "explain": "**Hear from** nghĩa là nhận được tin/liên lạc từ ai đó, rất khớp với lời kêu gọi ứng tuyển. **Hear about** là nghe nói về, còn **with** và **near** không đi với 'hear' theo nghĩa này."
+   }
+  }
+ }
 }

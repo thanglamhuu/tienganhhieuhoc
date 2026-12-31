@@ -504,5 +504,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "6": {
+    "answer": "D",
+    "hint": "Sau “too” cần một từ chỉ lượng; xét danh từ phía sau “investments” là đếm được số nhiều hay không đếm được.",
+    "explain": "*investments* là danh từ đếm được số nhiều → **too many investments** (quá nhiều khoản đầu tư). **much**, **little** đi với danh từ không đếm được; **more** không đứng sau *too* trong cấu trúc này (*too more* sai ngữ pháp)."
+   }
+  },
+  "E7": {
+   "2": {
+    "answer": "D",
+    "hint": "Xét xem ai là người cần “có thêm thời gian để chơi hoặc học” trong mục đích mà câu nêu ra – đó là đối tượng được miễn làm việc nhà.",
+    "explain": "Câu gốc: *Many parents don't ask **their children** to do housework so that **they** have more time to play or study.* Người có thêm thời gian chơi/học là những đứa trẻ được miễn việc nhà → **they = children**. **parents** là người ra quyết định, còn **studies**, **chores** không thể “chơi hay học”."
+   }
+  }
+ }
 }

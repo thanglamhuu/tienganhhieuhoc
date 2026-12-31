@@ -1,0 +1,79 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The children are excited about going to the circus.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children are looking ______",
+   "answer": "The children are looking forward to going to the circus.",
+   "acceptedAnswers": [
+    "The children are looking forward to going to the circus.",
+    "forward to going to the circus."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)\nCấu trúc \"be looking forward to + V-ing\" mang nghĩa mong đợi, háo hức làm gì. Lưu ý \"to\" ở đây là giới từ nên đi với danh động từ (V-ing).",
+   "hint": "Dùng cụm động từ \"look forward to + V-ing\" tương đương với \"be excited about + V-ing\".",
+   "translation": "Dịch: Bọn trẻ đang rất háo hức mong chờ được đi xem xiếc."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The exercise was so difficult that we couldn’t do it.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such a difficult exercise that we couldn’t do it.",
+   "acceptedAnswers": [
+    "It was such a difficult exercise that we couldn’t do it.",
+    "such a difficult exercise that we couldn’t do it.",
+    "It was such a difficult exercise that we couldn't do it.",
+    "such a difficult exercise that we couldn't do it.",
+    "It was such a difficult exercise that we could not do it.",
+    "such a difficult exercise that we could not do it."
+   ],
+   "explanation": "Cấu trúc \"It was such + a/an + tính từ + danh từ đếm được số ít + that + mệnh đề\" diễn tả nguyên nhân dẫn đến kết quả. Khi đổi sang \"such\", danh từ \"exercise\" phải được đưa vào ngay sau tính từ \"difficult\".",
+   "hint": "Chuyển \"so + adj + that\" sang cấu trúc \"such + (a/an) + adj + noun + that\".",
+   "translation": "Dịch: Đó là một bài tập khó đến mức chúng tôi không thể làm được."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. He is sorry he is not able to speak English well.",
+   "keyword": "",
+   "secondSentenceTemplate": "He wishes ______",
+   "answer": "He wishes he was able to speak English well.",
+   "acceptedAnswers": [
+    "He wishes he was able to speak English well.",
+    "he was able to speak English well.",
+    "He wishes he were able to speak English well.",
+    "he were able to speak English well.",
+    "He wishes he could speak English well.",
+    "he could speak English well."
+   ],
+   "explanation": "Cấu trúc \"S + wish(es) + S + were/V2/ed\" dùng để ước điều không có thật ở hiện tại. Với \"be able to\", trong văn viết trang trọng ưu tiên \"were\", còn \"could\" diễn tả năng lực tương đương.",
+   "hint": "Dùng câu ước ở hiện tại \"wish + S + V-ed/were\" để diễn tả điều trái với thực tế hiện tại.",
+   "translation": "Dịch: Anh ấy ước rằng mình có thể nói tiếng Anh giỏi."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. It is raining hard, but they still want to go to school.",
+   "keyword": "",
+   "secondSentenceTemplate": "They still want to go to school although ______",
+   "answer": "They still want to go to school although it is raining hard.",
+   "acceptedAnswers": [
+    "They still want to go to school although it is raining hard.",
+    "it is raining hard.",
+    "They still want to go to school although it’s raining hard.",
+    "it’s raining hard.",
+    "They still want to go to school although it's raining hard.",
+    "it's raining hard."
+   ],
+   "explanation": "Liên từ \"although\" nối hai mệnh đề tương phản mà không dùng thêm \"but\". Thì hiện tại tiếp diễn \"is raining hard\" được giữ nguyên để khớp với ngữ cảnh hiện tại.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ \"although + mệnh đề\" để thay thế cho \"but\".",
+   "translation": "Dịch: Họ vẫn muốn đến trường mặc dù trời đang mưa to."
+  }
+ ]
+}

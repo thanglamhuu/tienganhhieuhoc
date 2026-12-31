@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. full use of/ We should try/ we have already had/ the facilities/ to make.",
+   "keyword": "",
+   "secondSentenceTemplate": "We should try ______",
+   "answer": "We should try to make full use of the facilities we have already had.",
+   "acceptedAnswers": [
+    "We should try to make full use of the facilities we have already had.",
+    "to make full use of the facilities we have already had."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 10 (form TP.HCM 40 câu)\nCấu trúc 'try to do something' diễn tả sự cố gắng làm gì, đi với cụm 'make full use of' (tận dụng tối đa). Phần 'we have already had' là mệnh đề quan hệ lược đại từ bổ nghĩa cho 'the facilities'.",
+   "hint": "Dùng cụm cố định 'try to V' kết hợp với thành ngữ 'make full use of something' và mệnh đề quan hệ rút gọn.",
+   "translation": "Dịch: Chúng ta nên cố gắng tận dụng tối đa những cơ sở vật chất mà chúng ta đã có."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. in this country/are/ and smoke/ The main pollutants/ Sulphur dioxide.",
+   "keyword": "",
+   "secondSentenceTemplate": "The main pollutants ______",
+   "answer": "The main pollutants in this country are Sulphur dioxide and smoke.",
+   "acceptedAnswers": [
+    "The main pollutants in this country are Sulphur dioxide and smoke.",
+    "in this country are Sulphur dioxide and smoke."
+   ],
+   "explanation": "Chủ ngữ chính là 'The main pollutants' (số nhiều) nên dùng động từ 'are'. Cụm giới từ 'in this country' đứng sau chủ ngữ để làm rõ phạm vi trước khi liệt kê hai tác nhân gây ô nhiễm.",
+   "hint": "Giữ cụm chủ ngữ 'The main pollutants' kèm trạng từ chỉ nơi chốn, theo sau là động từ to be số nhiều và hai danh từ nối bằng 'and'.",
+   "translation": "Dịch: Các chất gây ô nhiễm chính ở đất nước này là lưu huỳnh đioxit và khói."
+  }
+ ]
+}

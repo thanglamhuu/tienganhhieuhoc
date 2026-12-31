@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm lời chào mở đầu, sau đó là lời cảm ơn + hỏi thăm, cuối cùng là câu trả lời trực tiếp.",
+  "explain": "**c** chào hỏi và khen ngợi; **a** cảm ơn, giải thích lý do rồi hỏi lại; **b** trả lời cho câu hỏi ở cuối **a**. Các thứ tự khác làm đứt mạch hội thoại.",
+  "vi": "Chào David! Lâu rồi không gặp. Trông bạn tươi tắn hẳn! - Chào Lan! Cảm ơn nhé! Gần đây mình vừa đi nghỉ ngắn ngày. Bạn dạo này sao rồi? - Mình đang học yoga!"
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng câu hỏi thăm sức khỏe, nối với phản hồi 'Not great', rồi khuyên đi khám và hẹn thời gian.",
+  "explain": "**d** mở đầu hỏi thăm; **b** trả lời sức khỏe không tốt; **a** bày tỏ lo ngại và hỏi đã đi khám chưa; **c** trả lời dự định đi khám. Các đáp án khác sai trình tự hỏi-đáp.",
+  "vi": "Dạo này bạn sao rồi, Mark? - Thật ra không khỏe lắm. Mấy hôm nay mình thấy hơi mệt trong người. - Nghe có vẻ nghiêm trọng đấy. Bạn đã đi khám bác sĩ chưa? - Chắc là chiều nay."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Tìm câu hỏi về cuối tuần làm mở đầu, sau đó là câu xác nhận, hỏi chi tiết, kể hoạt động và nhận xét.",
+  "explain": "**b** hỏi cuối tuần có làm gì vui không; **a** xác nhận cần thư giãn; **c** hỏi cụ thể đã làm gì; **d** kể đi leo núi; **e** nhận xét về hoạt động đó. Các thứ tự khác không khớp mạch hỏi-đáp.",
+  "vi": "Cuối tuần này bạn có làm gì vui không, Mark? - Ừ, sau một tuần làm việc căng thẳng mình thật sự cần thư giãn. - Nghe vui đấy! Bạn đã làm gì? - Mình đi leo núi. Không khí trong lành tuyệt lắm. - Nghe đúng là cách xả stress lý tưởng!"
+ }
+]

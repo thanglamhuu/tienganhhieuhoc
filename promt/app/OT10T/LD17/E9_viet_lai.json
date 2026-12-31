@@ -1,0 +1,77 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Why don’t we wash hands to keep the corona virus away?",
+   "keyword": "",
+   "secondSentenceTemplate": "They suggested ______",
+   "answer": "They suggested washing hands to keep the coronavirus away.",
+   "acceptedAnswers": [
+    "They suggested washing hands to keep the coronavirus away.",
+    "washing hands to keep the coronavirus away.",
+    "They suggested that we should wash hands to keep the coronavirus away.",
+    "that we should wash hands to keep the coronavirus away.",
+    "They suggested that we wash hands to keep the coronavirus away.",
+    "that we wash hands to keep the coronavirus away.",
+    "They suggested washing hands to keep the corona virus away.",
+    "washing hands to keep the corona virus away."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 17 (form TP.HCM 40 câu, 2021–2022)\nCâu gợi ý \"Why don't we + V...\" chuyển sang lời khuyên với \"suggest + V-ing\" hoặc \"suggest (that) + S + (should) + V\". \"Coronavirus\" thường viết liền một từ.",
+   "hint": "Dùng động từ \"suggest\" theo sau bởi V-ing hoặc mệnh đề \"that + S + (should) + V_inf\".",
+   "translation": "Dịch: Họ gợi ý rửa tay để tránh vi-rút corona."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. My brother was very excited about the trip. He couldn’t sleep.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother was ______",
+   "answer": "My brother was so excited about the trip that he couldn’t sleep.",
+   "acceptedAnswers": [
+    "My brother was so excited about the trip that he couldn’t sleep.",
+    "so excited about the trip that he couldn’t sleep.",
+    "My brother was so excited about the trip that he couldn't sleep.",
+    "so excited about the trip that he couldn't sleep."
+   ],
+   "explanation": "Cấu trúc \"S + be + so + tính từ + that + mệnh đề\" diễn tả mức độ cao dẫn đến một kết quả. Giữ nguyên thì quá khứ đơn ở cả hai mệnh đề.",
+   "hint": "Dùng cấu trúc chỉ kết quả \"so + adj/adv + that + clause\".",
+   "translation": "Dịch: Anh trai tôi háo hức về chuyến đi đến mức không thể ngủ được."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. We expect to meet them again.",
+   "keyword": "",
+   "secondSentenceTemplate": "We look forward ______",
+   "answer": "We look forward to meeting them again.",
+   "acceptedAnswers": [
+    "We look forward to meeting them again.",
+    "to meeting them again."
+   ],
+   "explanation": "Trong \"look forward to\", \"to\" là giới từ nên động từ theo sau phải ở dạng V-ing. Cấu trúc này tương đương nghĩa với \"expect to + V\" trong ngữ cảnh mong gặp lại.",
+   "hint": "Dùng cụm động từ \"look forward to + V-ing\" để diễn đạt sự mong đợi.",
+   "translation": "Dịch: Chúng tôi mong được gặp lại họ."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. The man was wearing sunglasses. He works as a private investigator.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man who works as a private investigator was wearing sunglasses.",
+   "acceptedAnswers": [
+    "The man who works as a private investigator was wearing sunglasses.",
+    "who works as a private investigator was wearing sunglasses.",
+    "The man that works as a private investigator was wearing sunglasses.",
+    "that works as a private investigator was wearing sunglasses."
+   ],
+   "explanation": "Gộp hai câu bằng cách đưa mệnh đề quan hệ \"who/that works as a private investigator\" vào sau \"The man\". Động từ chính của câu gốc \"was wearing sunglasses\" giữ ở cuối.",
+   "hint": "Dùng mệnh đề quan hệ xác định với \"who\" hoặc \"that\" ngay sau chủ ngữ \"The man\".",
+   "translation": "Dịch: Người đàn ông làm nghề điều tra tư nhân đang đeo kính râm."
+  }
+ ]
+}

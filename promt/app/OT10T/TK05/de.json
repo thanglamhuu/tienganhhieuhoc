@@ -16,7 +16,8 @@
   },
   "E3": {
    "1": "📌 Đề tham khảo số 5 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đáp án gốc C. the; nhưng 'advanced public transit systems' mang nghĩa chung nên không dùng mạo từ là tự nhiên nhất. Sửa C thành much, đáp án D. no article."
+   "2": "⚠️ Đáp án gốc C. the; nhưng 'advanced public transit systems' mang nghĩa chung nên không dùng mạo từ là tự nhiên nhất. Sửa C thành much, đáp án D. no article.",
+   "3": "⚠️ Đề gốc C. equipped (equipped with new technologies) cũng có thể chấp nhận; sửa C thành equipping (sai dạng) để chỉ còn đáp án D."
   },
   "E4": {
    "1": "📌 Đề tham khảo số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -27,7 +28,9 @@
    "6": "⚠️ Đề gốc you mastering / mastering you / mastered you / mastered (đáp án gốc A) – không phương án nào đúng ngữ pháp. Đổi phương án thành practising every day / every day practising / practise every day / practised every day, đáp án A."
   },
   "E6": {
-   "1": "📌 Đề tham khảo số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 5 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đáp án ghi nhầm C, đúng là B (theo bản giải của nguồn): C thừa tân ngữ it và mất ý in one day.",
+   "3": "⚠️ Đáp án ghi nhầm B, đúng là A (theo bản giải của nguồn): B dùng sai thì is born.",
+   "4": "⚠️ Đáp án ghi nhầm A, đúng là C (theo bản giải của nguồn): telephone sb to apologize for doing sth."
   },
   "E7": {
    "1": "📌 Đề tham khảo số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -41,7 +44,8 @@
    "6": "live → lives (lỗi chính tả trong câu hỏi)"
   },
   "E3": {
-   "2": "C. the → much"
+   "2": "C. the → much",
+   "3": "C. equipped → equipping"
   },
   "E5": {
    "6": "you mastering / mastering you / mastered you / mastered → practising every day / every day practising / practise every day / practised every day"
@@ -216,7 +220,7 @@
      [
       "filled",
       "full",
-      "equipped",
+      "equipping",
       "improved"
      ],
      "D"
@@ -345,7 +349,7 @@
       "The book is too difficult for me to finish reading it.",
       "The book is not too difficult for me to read in one day."
      ],
-     "C"
+     "B"
     ],
     [
      "Câu 26. The suitcase was very heavy. She couldn't carry it by herself.",
@@ -365,7 +369,7 @@
       "She tells me about the trip the village where she is born and grew up.",
       "She tells me about the trip to village where she be born and grew up"
      ],
-     "B"
+     "A"
     ],
     [
      "Câu 28. telephone/apologize/come late",
@@ -375,7 +379,7 @@
       "He telephoned me to apologize for coming late.",
       "He does not telephone to apologize for coming late."
      ],
-     "A"
+     "C"
     ],
     [
      "Câu 29. What does the sign mean?\n[img:/img/ot10t/TK05_29.png]",
@@ -517,5 +521,31 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "3": {
+    "answer": "D",
+    "hint": "Chủ ngữ của vế này là “the way we travel” (cách chúng ta di chuyển). Tính từ nào hợp nghĩa với một “cách thức” trở nên tốt hơn nhờ công nghệ mới?",
+    "explain": "*the way we travel will become faster and **improved** with new technologies* – cách di chuyển sẽ nhanh hơn và **được cải thiện** nhờ công nghệ mới (D). *filled/full* (đầy) không hợp nghĩa với “cách di chuyển”; *equipping* là V-ing, không đứng sau *become* với nghĩa bị động được."
+   }
+  },
+  "E6": {
+   "1": {
+    "answer": "B",
+    "hint": "Hai câu gốc: sách khó → không thể đọc xong trong một ngày. Cấu trúc nào nói “quá … đến nỗi không thể”, và đừng lặp lại tân ngữ sau to V.",
+    "explain": "*too + adj + for sb + to V* = quá … đến nỗi không thể → *The book is **too difficult for me to read in one day*** (B), giữ đủ ý “trong một ngày”. C bỏ mất *in one day* và thừa *it* (chủ ngữ *the book* đã là tân ngữ của *read*); A, D sai nghĩa."
+   },
+   "3": {
+    "answer": "A",
+    "hint": "Động từ “tell” ở câu dẫn và việc “sinh ra” đã xảy ra trong quá khứ. Kiểm tra thì của cả hai mệnh đề và giới từ trước “village”.",
+    "explain": "*She **told** me about the trip **to the** village where she **was born** and **grew up*** (A): kể lại chuyện đã qua dùng quá khứ đơn, *be born* ở quá khứ là *was born*, *the trip to + nơi chốn*. B sai *is born*; C thiếu *to* và sai thì; D sai *be born* và thiếu *the*."
+   },
+   "4": {
+    "answer": "C",
+    "hint": "Gọi điện với mục đích gì? Mục đích thường diễn đạt bằng “to V”; còn “apologize” đi với giới từ nào?",
+    "explain": "*He telephoned me **to apologize for** coming late* (C): **to V** chỉ mục đích của việc gọi điện, *apologize for + V-ing*. A *apologizing* không diễn đạt rõ mục đích (bản giải của nguồn cũng chọn C); B sai cấu trúc; D đổi sang phủ định, sai nghĩa."
+   }
+  }
+ }
 }

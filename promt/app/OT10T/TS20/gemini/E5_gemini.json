@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển câu hỏi có từ để hỏi sang câu gián tiếp: bỏ đảo ngữ và lùi thì.",
+  "explain": [
+   "Câu hỏi Wh- tường thuật giữ từ 'why', bỏ đảo ngữ 'do you want' và lùi thì hiện tại đơn thành quá khứ đơn 'wanted'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Giáo viên hỏi tôi tại sao tôi muốn tham gia khóa học."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+  "explain": [
+   "Vế chính 'couldn't read' cho thấy câu điều kiện loại 2; mệnh đề 'if' dùng quá khứ đơn phủ định 'didn't have free time' (hoặc 'had no free time') để trái với thực tế."
+  ],
+  "alt": [
+   [
+    "had less free time",
+    "had little free time"
+   ]
+  ],
+  "vi": "Nếu Anna không có thời gian rảnh, cô ấy đã không thể đọc nhiều sách."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển sang câu bị động của thì tương lai đơn với chủ ngữ mới là 'Electricity'.",
+  "explain": [
+   "Bị động thì tương lai đơn có cấu trúc 'will be + V3/V-ed', nên 'will bring' đổi thành 'will be brought'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Điện sẽ được chính phủ đưa đến các vùng sâu vùng xa."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng mệnh đề quan hệ chỉ người để nối hai câu có cùng chủ ngữ.",
+  "explain": [
+   "Đại từ quan hệ 'who' thay cho người ('The singer') và giữ nguyên thì hiện tại đơn 'sings very well' để mô tả khả năng ca hát."
+  ],
+  "alt": [
+   [
+    "that sings very well",
+    "that sings well"
+   ]
+  ],
+  "vi": "Ca sĩ hát rất hay vừa phát hành một đĩa CD."
+ }
+]

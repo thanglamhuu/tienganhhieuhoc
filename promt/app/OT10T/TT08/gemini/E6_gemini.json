@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Bắt đầu bằng lời chào và câu hỏi thăm dạo này làm gì (c), sau đó trả lời (b), cuối cùng phản hồi và hỏi sâu hơn (a).",
+  "explain": "Thứ tự **c-b-a** tạo hội thoại tự nhiên: chào hỏi và hỏi thăm (c) -> trả lời đang vẽ cuối tuần (b) -> khen và hỏi thích vẽ gì nhất (a). Các đáp án khác đảo lộn câu trả lời lên trước câu hỏi.",
+  "vi": "Chào David! Dạo này cậu làm gì thế? - Chào Linh! Gần đây tớ dành cuối tuần để vẽ tranh. - Nghe hay đấy! Cậu thích vẽ gì nhất?"
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi đặt kỳ nghỉ (c), trả lời kế hoạch đi Ý (b), khen ngợi (a), rồi hỏi ngược lại (d).",
+  "explain": "Thứ tự **c-b-a-d** mạch lạc: hỏi đã đặt kỳ nghỉ chưa (c) -> xác nhận đi Ý (b) -> nhận xét về Ý (a) -> hỏi ngược lại đối phương (d). Các phương án khác không khớp cặp hỏi - đáp.",
+  "vi": "Bạn đã đặt kỳ nghỉ cho mùa hè này chưa? - Rồi, tháng sau mình sẽ đi Ý và rất mong được khám phá vùng nông thôn. - Nghe tuyệt thật! Ý là một đất nước rất đẹp để ghé thăm. - Còn bạn thì sao?"
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Câu mở đầu phải là lời nghe tin có việc mới (e), tiếp theo là cảm xúc (b), hỏi công việc cụ thể (d), trả lời (a), và nhận xét (c).",
+  "explain": "Thứ tự **e-b-d-a-c** đúng trình tự hội thoại: nghe tin việc mới (e) -> bày tỏ háo hức (b) -> hỏi sẽ làm gì (d) -> nêu vị trí thiết kế đồ họa (a) -> khen cơ hội tốt (c). Các đáp án khác mở đầu bằng câu hỏi chi tiết khi chưa giới thiệu chủ đề.",
+  "vi": "Tớ nghe nói tuần tới cậu bắt đầu công việc mới! - Ừ, tớ rất háo hức. - Cậu sẽ làm gì ở đó? - Tớ sẽ làm nhà thiết kế đồ họa cho một công ty quảng cáo. - Nghe như một cơ hội tuyệt vời đấy."
+ }
+]

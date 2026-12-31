@@ -18,7 +18,8 @@
    "1": "📌 Đề thi tuyển sinh THPT năm học 2026–2027, Sở GD&ĐT tỉnh Quảng Ninh (đề chính thức, dành cho mọi thí sinh)"
   },
   "E3": {
-   "1": "📌 Đề thi tuyển sinh THPT năm học 2026–2027, Sở GD&ĐT tỉnh Quảng Ninh (đề chính thức, dành cho mọi thí sinh)"
+   "1": "📌 Đề thi tuyển sinh THPT năm học 2026–2027, Sở GD&ĐT tỉnh Quảng Ninh (đề chính thức, dành cho mọi thí sinh)",
+   "5": "⚠️ Mơ hồ: \"but\" (C) cũng hợp nghĩa nếu hiểu \"dù đã mệt vẫn thức khuya làm bài\". Giữ đáp án gốc A (so – mệt là kết quả của việc thức khuya)."
   },
   "E4": {
    "1": "📌 Đề thi tuyển sinh THPT năm học 2026–2027, Sở GD&ĐT tỉnh Quảng Ninh (đề chính thức, dành cho mọi thí sinh)"
@@ -613,5 +614,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "5": {
+    "answer": "A",
+    "hint": "Xét quan hệ giữa việc thức khuya làm bài và cảm giác của cậu ấy sau đó.",
+    "explain": "Thức khuya làm bài tập dẫn đến kết quả là mệt → dùng **so** (vì vậy). **because** đảo quan hệ nhân quả, **or** chỉ lựa chọn. **but** cũng có thể hiểu là \"nhưng (lúc đó) cậu ấy đã mệt\", song đáp án của đề là **so**."
+   }
+  },
+  "E4": {
+   "1": {
+    "answer": "A",
+    "hint": "Vế sau *passed the entrance exam with high scores* cho biết cô ấy đã học như thế nào? Kiểm tra nghĩa của trạng từ được gạch chân.",
+    "explain": "**Hardly** (hầu như không) sai nghĩa vì vế sau cho thấy cô ấy đỗ điểm cao; phải sửa thành **hard** (chăm chỉ). Các phần *passed*, *entrance*, *with* đều dùng đúng."
+   }
+  }
+ }
 }

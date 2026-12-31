@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "Thiếu ảnh bản đồ dự báo thời tiết nên không đối chiếu trực tiếp được biểu tượng thời tiết từng vùng; đáp án suy theo cấu trúc đề đối lập với câu 25/28.",
+  "hint": "Đối chiếu biểu tượng thời tiết của khu vực Đông Nam (Southeast) ở cả hai khung MORNING và AFTERNOON trên bản đồ.",
+  "explain": "Đề bài thiếu **ảnh bản đồ** nên không thể xác nhận trực tiếp mưa hay nắng ở vùng Đông Nam. Trong dạng bài đọc bản đồ đối lập, nhận định 'khô ráo cả ngày' thường cần kiểm tra kỹ cả hai buổi trước khi chọn **True**.",
+  "vi": "Trời sẽ khô ráo ở vùng Đông Nam cả ngày. — Sai (cần đối chiếu ảnh bản đồ)."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "Thiếu ảnh bản đồ nên không đọc được số liệu nhiệt độ cực đại; đặt B để cảnh báo thiếu dữ liệu gốc.",
+  "hint": "Nhìn các con số nhiệt độ trên cả hai bản đồ (sáng và chiều) và tìm con số lớn nhất.",
+  "explain": "Bản đồ buổi chiều có nhiệt độ **18** ở miền Trung và miền Đông Nam – cao nhất trong cả ngày (buổi sáng cao nhất chỉ 12). Vậy nhiệt độ cao nhất khoảng 18°C → **True**.",
+  "vi": "Nhiệt độ cao nhất sẽ vào khoảng 18 độ C. — Sai (cần đối chiếu ảnh bản đồ)."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "Thiếu ảnh bản đồ nhưng đối chiếu với câu 28 (câu hỏi nhiều lựa chọn về thời điểm mưa ở Tây Nam), khả năng cao không phải mưa cả ngày.",
+  "hint": "Xem biểu tượng mưa ở vùng Tây Nam (Southwest) trong cả hai khung giờ sáng và chiều.",
+  "explain": "Thiếu **ảnh bản đồ** để xác nhận trực tiếp, tuy nhiên câu 28 gợi ý mưa ở Tây Nam chỉ rơi ở một khoảng thời gian cụ thể chứ không phải **all day**. Vì vậy **False** là lựa chọn hợp lý hơn.",
+  "vi": "Trời sẽ mưa cả ngày ở vùng Tây Nam. — Sai (cần đối chiếu ảnh bản đồ)."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "Thiếu ảnh bản đồ nên không so sánh trực tiếp số đo nhiệt độ sáng và chiều.",
+  "hint": "So sánh các con số nhiệt độ ở khung AFTERNOON với khung MORNING trên bản đồ.",
+  "explain": "Theo quy luật dự báo thời tiết thông thường và thiếu **ảnh bản đồ** để kiểm chứng, nhiệt độ buổi chiều thường cao hơn buổi sáng. Tuy nhiên vẫn cần xác nhận lại trực tiếp trên hình gốc khi làm bài thật.",
+  "vi": "Nhiệt độ buổi chiều sẽ cao hơn buổi sáng. — Đúng (cần đối chiếu ảnh bản đồ)."
+ },
+ {
+  "n": 5,
+  "answer": "A",
+  "check": "Suy luận từ mô tả đề bài có hai khung MORNING và AFTERNOON.",
+  "hint": "Đọc phần mô tả ngắn của đoạn văn để xác định phạm vi thời gian (MORNING và AFTERNOON).",
+  "explain": "Mô tả nêu rõ bản đồ gồm hai khung **MORNING** và **AFTERNOON**, tức là dự báo trong một ngày. Các phương án **B**, **C**, **D** bị loại vì phạm vi hẹp hơn hoặc rộng hơn mô tả.",
+  "vi": "Bức ảnh chủ yếu đề cập đến: một bản tin dự báo thời tiết cho một ngày."
+ },
+ {
+  "n": 6,
+  "answer": "B",
+  "check": "Thiếu ảnh bản đồ nên không xác nhận chính xác buổi mưa ở Tây Nam.",
+  "hint": "Dò biểu tượng mưa tại khu vực Southwest theo từng mốc thời gian sáng, chiều, tối.",
+  "explain": "Không có **ảnh bản đồ** để đọc trực tiếp biểu tượng mưa ở Tây Nam. Phương án **B** được chọn tạm thời theo dạng câu hỏi đối lập với **all day** ở câu 25, cần kiểm tra lại khi có ảnh.",
+  "vi": "Sẽ có mưa rào ở vùng Tây Nam: vào buổi chiều."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển mệnh đề phân từ hoàn thành \"Having + V3/ed\" thành mệnh đề thời gian với \"After\" và thì quá khứ hoàn thành (hoặc quá khứ đơn).",
+  "explain": "\"Having made...\" chỉ hành động xảy ra trước hành động chính \"decided\" ở quá khứ đơn. Khi viết lại với \"After\", chuẩn nhất là dùng quá khứ hoàn thành (had made), dù văn nói/hiện đại đôi khi chấp nhận quá khứ đơn.",
+  "alt": [],
+  "vi": "Sau khi đã chuẩn bị xong mọi thứ, họ vẫn quyết định đi."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án \"She asked Tom to take a bus\" không sát nghĩa gốc (câu gốc là gợi ý/hỏi lý do, không phải yêu cầu; nên dùng \"suggested\").",
+  "hint": "Chuyển câu hỏi gợi ý \"Why don't you + V?\" sang câu tường thuật gián tiếp, lùi thì và đổi đại từ.",
+  "explain": "Câu hỏi \"Why don't you...?\" trong lời nói gián tiếp thường lùi thì thành \"why + S + didn't + V\". Nếu chuyển sang dạng gợi ý chuẩn ngữ pháp thì dùng \"suggested taking\" hoặc \"suggested that he (should) take\", không dùng \"asked Tom to take\".",
+  "alt": [
+   "She asked Tom why he didn’t take a bus."
+  ],
+  "vi": "Cô ấy hỏi Tom sao cậu ấy không đi xe buýt."
+ },
+ {
+  "n": 3,
+  "check": "Câu gốc là bị động không nêu tác nhân nên chuyển sang chủ động \"Why didn't...\" phải tự thêm chủ ngữ (you/they), dễ gây thiếu thống nhất đáp án.",
+  "hint": "Chuyển câu hỏi bị động sang câu hỏi chủ động ở thì quá khứ đơn với trợ động từ \"did\" và cấu trúc \"either... or...\".",
+  "explain": "Khi chuyển từ bị động sang chủ động ở thì quá khứ đơn, dùng \"Why didn't + S + V(inf)\". Cụm \"either... or...\" đặt trước hai động từ song song (lock / put).",
+  "alt": [
+   "Why didn’t you either lock the car or put it into the garage?",
+   "Why didn’t you lock the car or put it into the garage?",
+   "Why didn’t they either lock the car or put it into the garage?"
+  ],
+  "vi": "Sao bạn không khóa xe hoặc đưa xe vào gara?"
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng thành ngữ \"look forward to + V-ing/N\" để diễn tả sự mong đợi, háo hức.",
+  "explain": "Cụm \"be excited about + N/V-ing\" tương đương với \"look forward to + N/V-ing\". Lưu ý \"to\" ở đây là giới từ nên theo sau là danh từ hoặc V-ing.",
+  "alt": [],
+  "vi": "Tôi đang rất mong chờ lễ hội sắp tới."
+ }
+]

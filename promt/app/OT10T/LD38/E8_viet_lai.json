@@ -1,0 +1,79 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. They spent 45 minutes doing their test.",
+   "keyword": "",
+   "secondSentenceTemplate": "It took ______",
+   "answer": "It took them 45 minutes to do their test.",
+   "acceptedAnswers": [
+    "It took them 45 minutes to do their test.",
+    "them 45 minutes to do their test."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)\nCâu gốc dùng thì quá khứ đơn ('spent'), nên viết lại dùng 'It took them 45 minutes to do...'. Lưu ý đổi 'doing' thành 'to do' để đúng cấu trúc với 'It takes/took'.",
+   "hint": "Chuyển từ 'spend + thời gian + V-ing' sang cấu trúc giả chủ ngữ 'It takes/took + tân ngữ + thời gian + to V'.",
+   "translation": "Dịch: Họ đã mất 45 phút để làm bài kiểm tra."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. I know that girl’s family very well. She is a good person.",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl whose family I know very well is a good person.",
+   "acceptedAnswers": [
+    "The girl whose family I know very well is a good person.",
+    "whose family I know very well is a good person."
+   ],
+   "explanation": "Cụm 'that girl’s family' được thay bằng 'whose family' đứng ngay sau 'The girl' để tạo mệnh đề quan hệ. Phần còn lại của câu chính là 'is a good person'.",
+   "hint": "Dùng đại từ quan hệ chỉ sự sở hữu 'whose' để nối hai mệnh đề có quan hệ sở hữu rồi hoàn tất mệnh đề chính.",
+   "translation": "Dịch: Cô gái mà tôi biết rất rõ gia đình cô ấy là một người tốt."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. He understands the speech more quickly than she does.",
+   "keyword": "",
+   "secondSentenceTemplate": "She doesn’t ______",
+   "answer": "She doesn’t understand the speech as quickly as he does.",
+   "acceptedAnswers": [
+    "She doesn’t understand the speech as quickly as he does.",
+    "understand the speech as quickly as he does.",
+    "She doesn't understand the speech as quickly as he does.",
+    "She doesn’t understand the speech as quickly as him.",
+    "understand the speech as quickly as him.",
+    "She doesn't understand the speech as quickly as him."
+   ],
+   "explanation": "Khi đảo ngược chủ ngữ từ 'He' sang 'She' ở thể phủ định, 'more quickly than' đổi thành 'as quickly as' (hoặc 'so quickly as'). Thì hiện tại đơn và trạng từ 'quickly' giữ nguyên.",
+   "hint": "Chuyển so sánh hơn với trạng từ ('more quickly than') sang phủ định của so sánh bằng ('not as/so + adv + as').",
+   "translation": "Dịch: Cô ấy không hiểu bài phát biểu nhanh bằng anh ấy."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. The doctor advised me to rest after a hard-working week.",
+   "keyword": "",
+   "secondSentenceTemplate": "The doctor suggested ______",
+   "answer": "The doctor suggested that I should rest after a hard-working week.",
+   "acceptedAnswers": [
+    "The doctor suggested that I should rest after a hard-working week.",
+    "that I should rest after a hard-working week.",
+    "The doctor suggested that I rest after a hard-working week.",
+    "that I rest after a hard-working week.",
+    "The doctor suggested I should rest after a hard-working week.",
+    "I should rest after a hard-working week.",
+    "The doctor suggested I rest after a hard-working week.",
+    "I rest after a hard-working week.",
+    "The doctor suggested my resting after a hard-working week.",
+    "my resting after a hard-working week."
+   ],
+   "explanation": "Động từ 'advise + O + to V' được chuyển sang 'suggest' bằng mệnh đề giả định '(that) + S + (should) + V nguyên thể'. Trong văn viết chuẩn đề thi vào 10, dạng 'suggest (that) + S + (should) + V' là an toàn nhất.",
+   "hint": "Dùng 'suggest + (that) + S + (should) + V nguyên thể' (hoặc 'suggest + tính từ sở hữu + V-ing') để giữ nghĩa khuyên ai làm gì.",
+   "translation": "Dịch: Bác sĩ đề nghị tôi nên nghỉ ngơi sau một tuần làm việc vất vả."
+  }
+ ]
+}

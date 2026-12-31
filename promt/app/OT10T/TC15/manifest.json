@@ -1,0 +1,47 @@
+{
+ "lesson": "Đề thực chiến số 15",
+ "description": "Đề luyện thi vào lớp 10 môn Tiếng Anh form Hà Nội 2026 (đề thực chiến số 15): 40 câu trắc nghiệm, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–16. Thông báo / quảng cáo"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Sắp xếp câu thành đoạn văn"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–24. Đọc điền từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–30. Câu gần nghĩa, câu dựng từ gợi ý, biển báo"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–36. Đọc hiểu"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 37–40. Điền câu vào đoạn văn"
+  }
+ ]
+}

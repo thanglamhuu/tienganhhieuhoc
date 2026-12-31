@@ -1,0 +1,76 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 33. People should plant more trees to prevent floods and mudslides.",
+   "keyword": "",
+   "secondSentenceTemplate": "More trees ______",
+   "answer": "More trees should be planted to prevent floods and mudslides.",
+   "acceptedAnswers": [
+    "More trees should be planted to prevent floods and mudslides.",
+    "should be planted to prevent floods and mudslides."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Khánh Hòa (đề chính thức, mã đề 002)\nChuyển tân ngữ 'more trees' lên làm chủ ngữ và đổi 'should plant' thành 'should be planted'. Phần chỉ mục đích 'to prevent floods and mudslides' giữ nguyên.",
+   "hint": "Dùng câu bị động với động từ khuyết thiếu (modal passive): modal + be + V3/ed.",
+   "translation": "Dịch: Cần trồng nhiều cây hơn để ngăn lũ lụt và sạt lở đất."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 34. I often spend 15 minutes riding to school every day.",
+   "keyword": "",
+   "secondSentenceTemplate": "It often ______",
+   "answer": "It often takes me 15 minutes to ride to school every day.",
+   "acceptedAnswers": [
+    "It often takes me 15 minutes to ride to school every day.",
+    "takes me 15 minutes to ride to school every day.",
+    "It often takes me 15 minutes to ride to school.",
+    "takes me 15 minutes to ride to school."
+   ],
+   "explanation": "Động từ 'spend' ở thì hiện tại đơn được đổi thành 'takes', tân ngữ 'me' giữ nguyên vai trò người thực hiện. Cụm 'riding to school' chuyển thành 'to ride to school'.",
+   "hint": "Dùng cấu trúc 'It + takes/took + sb + time + to V' để thay cho 'spend + time + V-ing'.",
+   "translation": "Dịch: Tôi thường mất 15 phút để đạp xe đến trường mỗi ngày."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 35. I do not have any money, so I cannot buy this science book.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I had money, I could buy this science book.",
+   "acceptedAnswers": [
+    "If I had money, I could buy this science book.",
+    "I had money, I could buy this science book.",
+    "If I had some money, I could buy this science book.",
+    "I had some money, I could buy this science book.",
+    "If I had any money, I could buy this science book.",
+    "I had any money, I could buy this science book.",
+    "If I had money, I would be able to buy this science book.",
+    "I had money, I would be able to buy this science book."
+   ],
+   "explanation": "Tình huống hiện tại không có tiền nên dùng điều kiện loại 2 với 'had' ở mệnh đề If. Mệnh đề chính dùng 'could buy' (hoặc 'would be able to buy') để diễn tả khả năng.",
+   "hint": "Dùng câu điều kiện loại 2 (If + S + V2/ed, S + could/would + V) để trái với hiện tại.",
+   "translation": "Dịch: Nếu tôi có tiền, tôi đã có thể mua quyển sách khoa học này."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 36. He cannot drive because he is young.",
+   "keyword": "",
+   "secondSentenceTemplate": "He is not ______",
+   "answer": "He is not old enough to drive.",
+   "acceptedAnswers": [
+    "He is not old enough to drive.",
+    "old enough to drive.",
+    "He isn't old enough to drive."
+   ],
+   "explanation": "Đảo nghĩa 'young' thành trái nghĩa 'old' và đặt trước 'enough to drive'. Cấu trúc này diễn tả chưa đủ điều kiện (tuổi tác) để làm việc gì.",
+   "hint": "Dùng cấu trúc phủ định với 'enough': S + be + not + adj + enough + to V.",
+   "translation": "Dịch: Anh ấy chưa đủ tuổi để lái xe."
+  }
+ ]
+}

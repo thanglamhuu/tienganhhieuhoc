@@ -1,0 +1,81 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Lan said to them, “Let’s wash our hands before meals to avoid being infected with corona virus.”",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan suggested that ______",
+   "answer": "Lan suggested that their hands should be washed before meals to avoid being infected with corona virus.",
+   "acceptedAnswers": [
+    "Lan suggested that their hands should be washed before meals to avoid being infected with corona virus.",
+    "their hands should be washed before meals to avoid being infected with corona virus.",
+    "Lan suggested that they should wash their hands before meals to avoid being infected with corona virus.",
+    "they should wash their hands before meals to avoid being infected with corona virus.",
+    "Lan suggested that they wash their hands before meals to avoid being infected with corona virus.",
+    "they wash their hands before meals to avoid being infected with corona virus.",
+    "Lan suggested that we should wash our hands before meals to avoid being infected with corona virus.",
+    "we should wash our hands before meals to avoid being infected with corona virus."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)\nĐộng từ 'suggest' trong mệnh đề 'that' dùng giả định thức (động từ nguyên mẫu không 'to', có thể thêm 'should') hoặc dạng bị động 'should be + Vp2'.",
+   "hint": "Dùng câu gián tiếp với 'suggest that + S + (should) + V_inf' hoặc dạng bị động '(should) be + V3/ed'.",
+   "translation": "Dịch: Lan đề nghị rằng họ nên rửa tay trước bữa ăn để tránh bị lây nhiễm vi-rút corona."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Do you know the man who sat next to me at the birthday party last night?",
+   "keyword": "",
+   "secondSentenceTemplate": "You know ______",
+   "answer": "You know the man who sat next to me at the birthday party last night, don’t you?",
+   "acceptedAnswers": [
+    "You know the man who sat next to me at the birthday party last night, don’t you?",
+    "the man who sat next to me at the birthday party last night, don’t you?",
+    "You know the man who sat next to me at the birthday party last night, don't you?",
+    "the man who sat next to me at the birthday party last night, don't you?",
+    "You know the man who sat next to me at the birthday party last night, do not you?",
+    "the man who sat next to me at the birthday party last night, do not you?"
+   ],
+   "explanation": "Câu hỏi đuôi đi với mệnh đề khẳng định thì hiện tại đơn 'You know' là 'don't you?'. Mệnh đề quan hệ 'who sat...' giữ nguyên không đổi.",
+   "hint": "Chuyển câu hỏi Yes/No thành câu trần thuật rồi thêm câu hỏi đuôi (tag question) phù hợp với thì hiện tại đơn khẳng định.",
+   "translation": "Dịch: Bạn biết người đàn ông ngồi cạnh tôi ở tiệc sinh nhật tối qua, phải không?"
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. I haven’t been to the cinema for two months.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last ______",
+   "answer": "The last time I went to the cinema was two months ago.",
+   "acceptedAnswers": [
+    "The last time I went to the cinema was two months ago.",
+    "time I went to the cinema was two months ago."
+   ],
+   "explanation": "Cấu trúc tương đương 'haven't V3/ed for + khoảng thời gian' là 'The last time + S + V_past + was + khoảng thời gian + ago'.",
+   "hint": "Chuyển từ hiện tại hoàn thành phủ định ('haven't been... for') sang 'The last time + S + V2/ed + was + khoảng thời gian + ago'.",
+   "translation": "Dịch: Lần cuối cùng tôi đi xem phim là hai tháng trước."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. We couldn’t go to school because of COVID-19.",
+   "keyword": "",
+   "secondSentenceTemplate": "COVID-19 ______",
+   "answer": "COVID-19 prevented us from going to school.",
+   "acceptedAnswers": [
+    "COVID-19 prevented us from going to school.",
+    "prevented us from going to school.",
+    "COVID-19 stopped us from going to school.",
+    "stopped us from going to school.",
+    "COVID-19 kept us from going to school.",
+    "kept us from going to school."
+   ],
+   "explanation": "Cấu trúc 'S + prevent/stop/keep + O + from + V-ing' diễn tả việc ai/cái gì ngăn cản ai làm gì, tương đương nghĩa với không thể làm gì vì lý do đó.",
+   "hint": "Đưa nguyên nhân ('COVID-19') lên làm chủ ngữ với cấu trúc 'prevent/stop/keep + O + from + V-ing'.",
+   "translation": "Dịch: COVID-19 đã ngăn cản chúng tôi đến trường."
+  }
+ ]
+}

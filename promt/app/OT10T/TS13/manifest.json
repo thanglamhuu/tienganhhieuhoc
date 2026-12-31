@@ -1,0 +1,47 @@
+{
+ "lesson": "[Bình Dương] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bình Dương năm học 2021–2022 (55 câu + bài viết, 60 phút); trên web soạn 45 câu: ngữ âm, hoàn thành hội thoại, đọc điền, đọc hiểu, từ vựng – ngữ pháp, tìm lỗi, câu gần nghĩa.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–15. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–20. Trọng âm"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Hoàn thành hội thoại"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: What makes a good language learner?"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu: The giraffe"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–49. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 50. Tìm lỗi sai"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–55. Câu gần nghĩa"
+  }
+ ]
+}

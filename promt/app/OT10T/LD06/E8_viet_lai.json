@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. his mother / is always / is very angry/ going home late, / so / Tom",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom ______",
+   "answer": "Tom is always going home late, so his mother is very angry.",
+   "acceptedAnswers": [
+    "Tom is always going home late, so his mother is very angry.",
+    "is always going home late, so his mother is very angry."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 06 (form TP.HCM 40 câu, 2021–2022)\n'Be always + V-ing' diễn tả hành động lặp đi lặp lại khiến người khác bực bội. Liên từ 'so' đứng sau dấu phẩy để nối nguyên nhân với kết quả.",
+   "hint": "Dùng cấu trúc 'be always + V-ing' để diễn tả thói quen gây khó chịu, nối với mệnh đề chỉ kết quả bằng liên từ 'so'.",
+   "translation": "Dịch: Tom lúc nào cũng về nhà muộn, nên mẹ anh ấy rất giận."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. speaking English / for you / It / every day/ is necessary / to practice",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is necessary for you to practice speaking English every day.",
+   "acceptedAnswers": [
+    "It is necessary for you to practice speaking English every day.",
+    "is necessary for you to practice speaking English every day."
+   ],
+   "explanation": "Cấu trúc 'It is necessary for sb to V' nêu nhận xét về sự cần thiết của hành động. Động từ 'practice' luôn đi với danh động từ (V-ing).",
+   "hint": "Dùng cấu trúc chủ ngữ giả 'It is + adj + for somebody + to V' kết hợp với 'practice + V-ing'.",
+   "translation": "Dịch: Bạn cần luyện tập nói tiếng Anh mỗi ngày."
+  }
+ ]
+}

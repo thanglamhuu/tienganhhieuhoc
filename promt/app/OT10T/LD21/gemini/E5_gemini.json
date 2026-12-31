@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu mở đầu đoạn văn để xác định chủ đề chính mà tác giả nhắc đến.",
+  "explain": "Đoạn văn mở đầu bằng câu \"Electricity is the most common form of energy today\", xác nhận điện là một dạng năng lượng. Do đó **True** là đáp án đúng, còn **False** trái với nội dung bài.",
+  "vi": "Đoạn văn nói về một dạng năng lượng. — Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm câu ở đầu đoạn nói về số lượng công dụng của điện.",
+  "explain": "Câu \"Electricity has many uses\" cho thấy điện có nhiều công dụng, tương đương với \"a lot of uses\". Vì vậy **True** đúng và **False** sai.",
+  "vi": "Điện có rất nhiều công dụng. — Đúng."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối cùng của đoạn văn để xem cuộc sống con người sẽ ra sao nếu thiếu điện.",
+  "explain": "Câu cuối viết \"Modern man will most probably be lost without electricity\", nghĩa là con người hiện đại sẽ bị ảnh hưởng nặng nề nếu thiếu điện. Nhận định cho rằng cuộc sống không bị ảnh hưởng là sai, nên chọn **False**.",
+  "vi": "Không có điện, cuộc sống của chúng ta sẽ không bị ảnh hưởng. — Sai."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc các câu liệt kê thiết bị gia dụng và câu ngay sau đó nói về độ dài danh sách.",
+  "explain": "Sau khi liệt kê các thiết bị dùng điện, bài viết khẳng định \"The list simply endless\" (danh sách gần như vô tận). Do đó nhận định **True** phù hợp với bài, còn **False** không đúng.",
+  "vi": "Các thiết bị phụ thuộc vào điện là vô tận. — Đúng."
+ },
+ {
+  "n": 5,
+  "answer": "A",
+  "check": "",
+  "hint": "Đối chiếu cụm từ so sánh nhất ở câu đầu tiên với từ đồng nghĩa chỉ mức độ phổ biến.",
+  "explain": "Câu đầu có \"the most common form of energy\", trong đó **popular** đồng nghĩa với *common* (phổ biến) trong ngữ cảnh này. Các từ **famous** (nổi tiếng), **expensive** (đắt đỏ) và **easy** (dễ dàng) không khớp nghĩa.",
+  "vi": "Ngày nay điện là dạng năng lượng phổ biến nhất."
+ },
+ {
+  "n": 6,
+  "answer": "C",
+  "check": "",
+  "hint": "Tìm lại câu cuối cùng trong đoạn văn để chọn đúng giới từ đi với cụm \"be lost\".",
+  "explain": "Bài đọc có nguyên văn \"Modern man will most probably be lost without electricity\", nên giới từ **without** (không có) là chính xác. Các giới từ **for**, **at**, **with** không tạo ra nghĩa phù hợp với ngữ cảnh.",
+  "vi": "Con người hiện đại rất có thể sẽ lạc lối nếu không có điện."
+ }
+]

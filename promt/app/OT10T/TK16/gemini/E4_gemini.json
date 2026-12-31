@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Sắp xếp theo trình tự thời gian: bắt đầu nhiệm vụ -> nảy sinh vấn đề -> kết thúc nhiệm vụ.",
+  "explain": "Trình tự hợp lý là **c** (lúc đầu tưởng đơn giản, sau thấy nhiều thử thách) -> **b** (vấn đề bắt đầu khi cần thêm hỗ trợ) -> **a** (sau nhiệm vụ, binh sĩ thấy tự hào). Các thứ tự khác đảo lộn nguyên nhân và kết quả.",
+  "vi": "Lúc đầu, nhiệm vụ có vẻ đơn giản, nhưng chẳng bao lâu sau rõ ràng là có nhiều thử thách phải đối mặt. Vấn đề bắt đầu khi thấy rõ cần thêm sự hỗ trợ cho nhiệm vụ. Sau nhiệm vụ, các binh sĩ cảm thấy tự hào vì đã góp phần giữ gìn đất nước bình yên."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Câu mở đầu nên giới thiệu chủ đề chung (người lính và vai trò của họ) trước khi kể diễn biến nhiệm vụ ở các câu c–b–a.",
+  "explain": "Đoạn văn kể (c–b–a) một nhiệm vụ của người lính và niềm tự hào *helped keep the country safe* → câu mở đầu **C** *Vietnamese soldiers play a key role in protecting the country* giới thiệu chủ đề và khớp với ý kết. B mâu thuẫn với đoạn văn (nhiệm vụ vẫn được thực hiện); A, D không dẫn vào chuyện một nhiệm vụ cụ thể.",
+  "vi": "Nhiệm vụ gặp một vài vấn đề nhưng đã hoàn thành thành công."
+ }
+]

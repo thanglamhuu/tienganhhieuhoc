@@ -1,0 +1,85 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Having made all the arrangements, they decided to go anyway.",
+   "keyword": "",
+   "secondSentenceTemplate": "After they ______",
+   "answer": "After they had made all the arrangements, they decided to go anyway.",
+   "acceptedAnswers": [
+    "After they had made all the arrangements, they decided to go anyway.",
+    "had made all the arrangements, they decided to go anyway.",
+    "After they made all the arrangements, they decided to go anyway.",
+    "made all the arrangements, they decided to go anyway."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 03 (form TP.HCM 40 câu)\n\"Having made...\" chỉ hành động xảy ra trước hành động chính \"decided\" ở quá khứ đơn. Khi viết lại với \"After\", chuẩn nhất là dùng quá khứ hoàn thành (had made), dù văn nói/hiện đại đôi khi chấp nhận quá khứ đơn.",
+   "hint": "Chuyển mệnh đề phân từ hoàn thành \"Having + V3/ed\" thành mệnh đề thời gian với \"After\" và thì quá khứ hoàn thành (hoặc quá khứ đơn).",
+   "translation": "Dịch: Sau khi đã chuẩn bị xong mọi thứ, họ vẫn quyết định đi."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. She said to Tom: “Why don’t you take a bus?”",
+   "keyword": "",
+   "secondSentenceTemplate": "She asked ______",
+   "answer": "She asked Tom why he didn’t take a bus.",
+   "acceptedAnswers": [
+    "She asked Tom why he didn’t take a bus.",
+    "Tom why he didn’t take a bus.",
+    "She asked Tom why he didn't take a bus.",
+    "Tom why he didn't take a bus.",
+    "She asked Tom why he did not take a bus.",
+    "Tom why he did not take a bus.",
+    "She asked Tom to take a bus.",
+    "Tom to take a bus."
+   ],
+   "explanation": "Câu hỏi \"Why don't you...?\" trong lời nói gián tiếp thường lùi thì thành \"why + S + didn't + V\". Nếu chuyển sang dạng gợi ý chuẩn ngữ pháp thì dùng \"suggested taking\" hoặc \"suggested that he (should) take\", không dùng \"asked Tom to take\".",
+   "hint": "Chuyển câu hỏi gợi ý \"Why don't you + V?\" sang câu tường thuật gián tiếp, lùi thì và đổi đại từ.",
+   "translation": "Dịch: Cô ấy hỏi Tom sao cậu ấy không đi xe buýt."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Why wasn’t the car either locked or put into the garage?",
+   "keyword": "",
+   "secondSentenceTemplate": "Why didn’t ______",
+   "answer": "Why didn’t you either lock or put the car into the garage?",
+   "acceptedAnswers": [
+    "Why didn’t you either lock or put the car into the garage?",
+    "you either lock or put the car into the garage?",
+    "Why didn't you either lock or put the car into the garage?",
+    "Why didn’t you either lock the car or put it into the garage?",
+    "you either lock the car or put it into the garage?",
+    "Why didn't you either lock the car or put it into the garage?",
+    "Why didn’t you lock the car or put it into the garage?",
+    "you lock the car or put it into the garage?",
+    "Why didn't you lock the car or put it into the garage?",
+    "Why didn’t they either lock the car or put it into the garage?",
+    "they either lock the car or put it into the garage?",
+    "Why didn't they either lock the car or put it into the garage?"
+   ],
+   "explanation": "Khi chuyển từ bị động sang chủ động ở thì quá khứ đơn, dùng \"Why didn't + S + V(inf)\". Cụm \"either... or...\" đặt trước hai động từ song song (lock / put).",
+   "hint": "Chuyển câu hỏi bị động sang câu hỏi chủ động ở thì quá khứ đơn với trợ động từ \"did\" và cấu trúc \"either... or...\".",
+   "translation": "Dịch: Sao bạn không khóa xe hoặc đưa xe vào gara?"
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I am excited about the coming festival",
+   "keyword": "",
+   "secondSentenceTemplate": "I am looking ______",
+   "answer": "I am looking forward to the coming festival.",
+   "acceptedAnswers": [
+    "I am looking forward to the coming festival.",
+    "forward to the coming festival."
+   ],
+   "explanation": "Cụm \"be excited about + N/V-ing\" tương đương với \"look forward to + N/V-ing\". Lưu ý \"to\" ở đây là giới từ nên theo sau là danh từ hoặc V-ing.",
+   "hint": "Dùng thành ngữ \"look forward to + V-ing/N\" để diễn tả sự mong đợi, háo hức.",
+   "translation": "Dịch: Tôi đang rất mong chờ lễ hội sắp tới."
+  }
+ ]
+}

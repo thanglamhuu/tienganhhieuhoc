@@ -15,7 +15,8 @@
    "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
   },
   "E3": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Phương án C gốc “and” (… and we also play matches) cũng chấp nhận được; đã đổi C thành “because” để chỉ còn “but” đúng theo KEY."
   },
   "E4": {
    "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
@@ -25,7 +26,8 @@
    "5": "⚠️ \"you will see\" cũng đúng như \"you see\"; đổi phương án nhiễu A thành \"saw\". Đáp án B theo KEY."
   },
   "E6": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
+   "6": "⚠️ Phương án B gốc (“arrive … 10 minutes in advance”) đồng nghĩa với C; đã sửa B thành “10 minutes after the meeting starts” để chỉ còn đáp án C theo KEY."
   },
   "E7": {
    "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
@@ -34,7 +36,14 @@
    "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E3": {
+   "4": "phương án C: and → because (tránh “and … also” cũng chấp nhận được)"
+  },
+  "E6": {
+   "6": "phương án B: You should arrive for that meeting 10 minutes in advance. → You should arrive 10 minutes after the meeting starts."
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -214,7 +223,7 @@
      [
       "so",
       "but",
-      "and",
+      "because",
       "or"
      ],
      "B"
@@ -379,7 +388,7 @@
      "Câu 30. What does the notice say?\nPlease come 10 minutes early for your appointment.\nThis helps us be on time.",
      [
       "Arrive 10 minutes late for your appointment.",
-      "You should arrive for that meeting 10 minutes in advance.",
+      "You should arrive 10 minutes after the meeting starts.",
       "You should be there 10 minutes before the meeting starts.",
       "Cancel your appointment 10 minutes in advance."
      ],
@@ -505,5 +514,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "4": {
+    "answer": "B",
+    "hint": "Xét quan hệ giữa “play for fun” (chơi cho vui) và “play matches and practise our skills” (thi đấu, tập luyện nghiêm túc): hai ý này bổ sung hay đối lập nhau?",
+    "explain": "Vế trước *We play for fun* (chơi cho vui) đối lập với vế sau *we also play matches and practise our skills* (cũng thi đấu, rèn kỹ năng nghiêm túc) → dùng **but**. **so** chỉ kết quả, **because** chỉ nguyên nhân, **or** chỉ sự lựa chọn — đều không hợp nghĩa."
+   }
+  },
+  "E6": {
+   "6": {
+    "answer": "C",
+    "hint": "“Come 10 minutes early” nghĩa là có mặt sớm hơn giờ hẹn 10 phút. Loại các phương án nói “trễ”, “sau khi bắt đầu” hoặc “hủy”.",
+    "explain": "Thông báo: *Please come **10 minutes early** for your appointment* = hãy có mặt **trước giờ hẹn 10 phút** → **C** *You should be there 10 minutes before the meeting starts*. **A** (late) và **B** (sau khi cuộc họp bắt đầu) sai thời điểm; **D** (cancel) sai hành động."
+   }
+  }
+ }
 }

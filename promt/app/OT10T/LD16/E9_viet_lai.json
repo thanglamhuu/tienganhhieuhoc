@@ -1,0 +1,90 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Although Miss Nga doesn’t earn much money, she spends like a millionaire",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of not earning much money, Miss Nga spends like a millionaire.",
+   "acceptedAnswers": [
+    "In spite of not earning much money, Miss Nga spends like a millionaire.",
+    "not earning much money, Miss Nga spends like a millionaire.",
+    "In spite of earning little money, Miss Nga spends like a millionaire.",
+    "earning little money, Miss Nga spends like a millionaire.",
+    "In spite of the fact that Miss Nga doesn’t earn much money, she spends like a millionaire.",
+    "the fact that Miss Nga doesn’t earn much money, she spends like a millionaire.",
+    "In spite of the fact that Miss Nga doesn't earn much money, she spends like a millionaire.",
+    "the fact that Miss Nga doesn't earn much money, she spends like a millionaire."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 16 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'In spite of + V-ing / N / the fact that + clause' thay thế cho 'Although + clause'. Khi hai vế cùng chủ ngữ Miss Nga, dạng V-ing ngắn gọn và chuẩn thi vào 10 nhất.",
+   "hint": "Chuyển mệnh đề nhượng bộ 'Although' sang cụm giới từ 'In spite of' kèm V-ing hoặc cụm danh từ.",
+   "translation": "Dịch: Mặc dù không kiếm được nhiều tiền, cô Nga vẫn tiêu xài như triệu phú."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. I’m surprised at Nam’s intelligent replies.",
+   "keyword": "",
+   "secondSentenceTemplate": "I’m surprised that ______",
+   "answer": "I’m surprised that Nam replied intelligently.",
+   "acceptedAnswers": [
+    "I’m surprised that Nam replied intelligently.",
+    "Nam replied intelligently.",
+    "I'm surprised that Nam replied intelligently.",
+    "I’m surprised that Nam replied so intelligently.",
+    "Nam replied so intelligently.",
+    "I'm surprised that Nam replied so intelligently.",
+    "I’m surprised that Nam replies intelligently.",
+    "Nam replies intelligently.",
+    "I'm surprised that Nam replies intelligently."
+   ],
+   "explanation": "Cấu trúc 'be surprised at + N/NP' tương đương 'be surprised that + S + V'. Biến tính từ 'intelligent' thành trạng từ 'intelligently' để bổ nghĩa cho động từ.",
+   "hint": "Chuyển cụm danh từ 'Nam’s intelligent replies' thành mệnh đề 'Nam + V + adv' giữ nguyên thì hiện tại.",
+   "translation": "Dịch: Tôi ngạc nhiên vì Nam trả lời rất thông minh."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. He left school and then joined the army.",
+   "keyword": "",
+   "secondSentenceTemplate": "After ______",
+   "answer": "After he had left school, he joined the army.",
+   "acceptedAnswers": [
+    "After he had left school, he joined the army.",
+    "he had left school, he joined the army.",
+    "After he left school, he joined the army.",
+    "he left school, he joined the army.",
+    "After leaving school, he joined the army.",
+    "leaving school, he joined the army.",
+    "After having left school, he joined the army.",
+    "having left school, he joined the army."
+   ],
+   "explanation": "Cấu trúc 'After + S + had V3/ed (hoặc V2/ed), S + V2/ed' diễn tả hành động xảy ra trước rồi mới đến hành động sau. Có thể rút gọn thành 'After (having) + V3/ed' khi cùng chủ ngữ.",
+   "hint": "Dùng liên từ 'After' nối hai hành động quá khứ theo đúng trình tự thời gian.",
+   "translation": "Dịch: Sau khi rời ghế nhà trường, anh ấy đã nhập ngũ."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. She had never been so unhappy before.",
+   "keyword": "",
+   "secondSentenceTemplate": "She was ______",
+   "answer": "She was unhappier than she had ever been before.",
+   "acceptedAnswers": [
+    "She was unhappier than she had ever been before.",
+    "unhappier than she had ever been before.",
+    "She was more unhappy than she had ever been before.",
+    "more unhappy than she had ever been before.",
+    "She was unhappier than ever before.",
+    "unhappier than ever before."
+   ],
+   "explanation": "Cấu trúc so sánh hơn với tính từ hai âm tiết tận cùng bằng 'y' là 'unhappier than' (hoặc 'more unhappy than'). Dùng 'than she had ever been' để giữ sắc thái hoàn thành của câu gốc.",
+   "hint": "Chuyển câu phủ định với 'never ... so + adj + before' sang cấu trúc so sánh hơn.",
+   "translation": "Dịch: Cô ấy chưa bao giờ bất hạnh hơn thế trước đây."
+  }
+ ]
+}

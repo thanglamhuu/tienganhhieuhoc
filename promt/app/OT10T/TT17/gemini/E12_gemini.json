@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Chuyển cấu trúc so sánh ngang bằng phủ định \"No other ... as ... as\" sang dạng so sánh nhất.",
+  "explain": "Câu gốc diễn đạt không ai trong lớp thành công bằng Pat, tương đương **Pat is the most successful student in his class**. A sai cấu trúc so sánh kép, C đảo sai chủ thể so sánh, D thêm ý \"đánh bại\" không có trong câu gốc.",
+  "vi": "Pat là học sinh thành công nhất trong lớp của cậu ấy."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Đổi mệnh đề nhượng bộ \"Although + S + V\" sang cụm giới từ chỉ sự nhượng bộ đúng chuẩn.",
+  "explain": "**Despite** đi trực tiếp với cụm danh từ mà không có **of**, giữ đúng quan hệ tương phản của câu gốc. A và D đổi thành quan hệ nguyên nhân (**because/because of**), còn B mắc lỗi **Despite of**.",
+  "vi": "Bất chấp điều kiện sống khó khăn, anh ấy vẫn học rất tốt."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Chuyển câu hỏi trực tiếp sang gián tiếp: lùi thì, đổi trạng từ chỉ thời gian và giữ trật tự xuôi S + V.",
+  "explain": "Động từ tường thuật **asked** yêu cầu lùi thì (**is doing** -> **was doing**), đổi **now** -> **then**, và đưa **Steve** lên trước **was doing**. B sai trật tự đảo ngữ, C và D không lùi thì hoặc không đổi **now**.",
+  "vi": "Cô ấy hỏi Steve lúc đó đang làm gì trong vườn."
+ }
+]

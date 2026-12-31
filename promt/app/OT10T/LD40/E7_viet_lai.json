@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. rich or poor/ Wearing uniforms/ feel equal/ in many ways/ helps students/ they are/ whether.",
+   "keyword": "",
+   "secondSentenceTemplate": "Wearing uniforms ______",
+   "answer": "Wearing uniforms helps students feel equal in many ways whether they are rich or poor.",
+   "acceptedAnswers": [
+    "Wearing uniforms helps students feel equal in many ways whether they are rich or poor.",
+    "helps students feel equal in many ways whether they are rich or poor."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 20 (form TP.HCM 40 câu)\nDanh động từ \"Wearing uniforms\" đóng vai trò chủ ngữ số ít nên động từ chính phải là \"helps\". Cấu trúc \"help + O + V(bare)\" diễn tả tác dụng, và \"whether rich or poor\" bổ sung ý nhượng bộ.",
+   "hint": "Dùng cấu trúc V-ing làm chủ ngữ + động từ số ít + tân ngữ + động từ nguyên mẫu không \"to\" + mệnh đề nhượng bộ \"whether ... or ...\".",
+   "translation": "Dịch: Mặc đồng phục giúp học sinh cảm thấy bình đẳng về nhiều mặt dù giàu hay nghèo."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. in/ the Internet/ modern life/ a wonderful invention/ For me/ is.",
+   "keyword": "",
+   "secondSentenceTemplate": "For me ______",
+   "answer": "For me the Internet is a wonderful invention in modern life.",
+   "acceptedAnswers": [
+    "For me the Internet is a wonderful invention in modern life.",
+    "the Internet is a wonderful invention in modern life."
+   ],
+   "explanation": "\"For me\" nêu quan điểm cá nhân ở đầu câu, tiếp theo là cấu trúc \"S + is + a/an + adj + N\" để định nghĩa sự vật. Cụm \"in modern life\" đứng cuối câu để chỉ bối cảnh.",
+   "hint": "Dùng cụm trạng ngữ chỉ quan điểm \"For me\" ở đầu câu, theo sau là S + to be + cụm danh từ làm tân ngữ/bổ ngữ và cụm trạng ngữ nơi chốn.",
+   "translation": "Dịch: Đối với tôi, Internet là một phát minh tuyệt vời trong cuộc sống hiện đại."
+  }
+ ]
+}

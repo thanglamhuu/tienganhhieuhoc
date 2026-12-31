@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. will be / the trees / we / there / big floods / in the forest / If /every year / cut down /, /.",
+   "keyword": "",
+   "secondSentenceTemplate": "If we ______",
+   "answer": "If we cut down the trees in the forest, there will be big floods every year.",
+   "acceptedAnswers": [
+    "If we cut down the trees in the forest, there will be big floods every year.",
+    "cut down the trees in the forest, there will be big floods every year."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 11 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V. Mệnh đề chính nêu hậu quả khi hành động chặt cây xảy ra.",
+   "hint": "Dùng câu điều kiện loại 1 để diễn tả kết quả có thể xảy ra ở hiện tại/tương lai.",
+   "translation": "Dịch: Nếu chúng ta chặt phá cây trong rừng, sẽ có lũ lụt lớn mỗi năm."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. the entrance exam / that / Her parents / to FPT university. / were / she / pleased / passed",
+   "keyword": "",
+   "secondSentenceTemplate": "Her parents ______",
+   "answer": "Her parents were pleased that she passed the entrance exam to FPT university.",
+   "acceptedAnswers": [
+    "Her parents were pleased that she passed the entrance exam to FPT university.",
+    "were pleased that she passed the entrance exam to FPT university."
+   ],
+   "explanation": "Cấu trúc S + be + pleased + that + S + V (quá khứ đơn) dùng để diễn tả sự hài lòng hoặc vui mừng trước một sự việc đã xảy ra.",
+   "hint": "Dùng cấu trúc tính từ chỉ cảm xúc đi với mệnh đề 'that' để nêu lý do vui mừng.",
+   "translation": "Dịch: Bố mẹ cô ấy rất vui vì cô ấy đã đỗ kỳ thi tuyển sinh vào Đại học FPT."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án ghi \"use/not use | using/not using\" hơi thiếu rõ ràng vì chỗ 1 là lỗi sai (chỉ có \"use\") và chỗ 2 là phần sửa (phải là \"using\").",
+  "hint": "Sau \"suggest\" khi không có tân ngữ chỉ người, động từ theo sau dùng dạng V-ing; dạng phủ định đặt \"not\" trước V-ing.",
+  "explain": [
+   "Lỗi sai nằm ở động từ nguyên mẫu \"use\" sau \"suggest\".",
+   "Sửa thành \"using\" (hoặc đầy đủ cụm \"not using\" theo cấu trúc suggest not + V-ing)."
+  ],
+  "alt": [
+   [],
+   [
+    "not using"
+   ]
+  ],
+  "vi": "Anh ấy gợi ý không dùng túi ni-lông vì chúng có hại cho môi trường."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án ghi \"beautifully/more beautifully | beautiful/more beautiful\" dễ gây nhầm lẫn giữa phần lỗi sai và phần sửa; cần phân biệt rõ lỗi là \"more beautifully\" (hoặc \"beautifully\") và sửa là \"more beautiful\".",
+  "hint": "Động từ nối \"becomes\" đi kèm tính từ chứ không đi kèm trạng từ trong cấu trúc so sánh kép \"The + so sánh hơn + S + V, the + so sánh hơn + S + V\".",
+  "explain": [
+   "Lỗi sai ở cụm trạng từ so sánh hơn \"more beautifully\" (dùng sai từ loại sau \"becomes\").",
+   "Sửa thành tính từ so sánh hơn \"more beautiful\" vì \"become\" là linking verb."
+  ],
+  "alt": [
+   [
+    "beautifully"
+   ],
+   [
+    "beautiful"
+   ]
+  ],
+  "vi": "Bạn leo càng cao, phong cảnh càng trở nên đẹp hơn."
+ }
+]

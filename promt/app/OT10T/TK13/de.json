@@ -14,7 +14,9 @@
   "E2": {
    "1": "📌 Đề tham khảo số 13 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc 'An ___ plans…' không hợp với phương án đúng planner; đã sửa An → A.",
    "2": "⚠️ Đề gốc B. researched cũng đúng bên cạnh đáp án gốc C. had researched; đổi B thành are researching.",
-   "7": "⚠️ Đáp án gốc ghi B (bản giải hiểu là 'drawbacks'), nhưng phương án in là 'drawback' số ít, không đi với some; đúng là A. limitations."
+   "7": "⚠️ Đáp án gốc ghi B (bản giải hiểu là 'drawbacks'), nhưng phương án in là 'drawback' số ít, không đi với some; đúng là A. limitations.",
+   "4": "⚠️ Đáp án ghi nhầm C, đúng là A (câu điều kiện loại 1; bản giải của nguồn cũng chọn A).",
+   "6": "⚠️ Đáp án ghi nhầm A, đúng là C. where (mệnh đề sau đã đủ chủ ngữ và động từ; bản giải của nguồn cũng chọn C)."
   },
   "E3": {
    "1": "📌 Đề tham khảo số 13 – bộ 100 đề ôn thi vào 10 Hà Nội ⚠️ Đề gốc C. the cũng chấp nhận được bên cạnh đáp án gốc B. a; đổi C thành some."
@@ -145,7 +147,7 @@
       "starts/finishing",
       "will start/finish"
      ],
-     "C"
+     "A"
     ],
     [
      "Câu 9. Anna just finished reading a great book.\nAnna: \"I just finished the best book ever!\"\nMike: “___”",
@@ -165,7 +167,7 @@
       "where",
       "that"
      ],
-     "A"
+     "C"
     ],
     [
      "Câu 11. The Internet brings us many benefits in life, but it has some ___.",
@@ -522,5 +524,26 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "4": {
+    "answer": "D",
+    "hint": "Ba từ có trọng âm rơi vào âm tiết thứ hai; tìm từ nhấn ngay âm tiết đầu.",
+    "explain": "**fabulous** /ˈfæbjələs/ nhấn âm tiết **1**; **reliable** /rɪˈlaɪəbl/, **variety** /vəˈraɪəti/, **forbidden** /fəˈbɪdn/ đều nhấn âm tiết **2** → D."
+   }
+  },
+  "E2": {
+   "4": {
+    "answer": "A",
+    "hint": "Chủ ngữ “they”, điều kiện có thể xảy ra ngay bây giờ: mệnh đề If dùng thì gì, mệnh đề chính dùng gì?",
+    "explain": "Câu điều kiện **loại 1**: *If they **start** dinner now, they **will finish** in time for the movie* (A). B, C sai dạng động từ (*starting*, *will finishes*, *starts* với *they*); D đặt *will* vào mệnh đề If."
+   },
+   "6": {
+    "answer": "C",
+    "hint": "Từ cần điền thay cho “Tokyo” và trong mệnh đề sau đã có đủ chủ ngữ “there” và động từ “are”. Từ nối cần làm trạng ngữ chỉ nơi chốn chứ không làm chủ ngữ/tân ngữ.",
+    "explain": "*…in Tokyo, **where** there are many temples* (C): **where** = *in Tokyo*, làm trạng ngữ chỉ nơi chốn; mệnh đề sau đã đủ thành phần nên không dùng *which*. *when* chỉ thời gian; *that* không đứng sau dấu phẩy."
+   }
+  }
+ }
 }

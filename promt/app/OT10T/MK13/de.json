@@ -506,5 +506,40 @@
    ],
    "passage": "Mark Zuckerberg just announced that we are rolling out a Trending Now feature on Threads, to (37) ___ you care about. At this time, the feature is only available in the US. (38) ___.\n\nOur AI systems identify trending topics based on a number of signals including (39) ___, and how many people have engaged with those posts. After the topics are selected, a team of content specialists review the topics to ensure nothing violates our Community Guidelines or Recommendation Guidelines, and that themes are not repetitive, nonsensical, or misleading. (40) ___. When you select a topic, you’ll be taken to search results for that topic - and can explore and engage in the conversation more easily.\n\n(Adapted from https://about.fb.com/news/2023/07/introducins-threads-new-app-text-sharins/)"
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "2": {
+    "answer": "A",
+    "hint": "Đuôi -ed sau /t/, /d/ đọc /ɪd/.",
+    "explain": "locat**ed** /ɪd/ (sau /t/); repair**ed**, fill**ed**, titl**ed** đều /d/ (sau âm hữu thanh)."
+   }
+  },
+  "E2": {
+   "8": {
+    "answer": "A",
+    "hint": "Nghĩa: trừ khi bạn muốn điểm cao thì mới cần học thêm nhiều.",
+    "explain": "**Unless** = if not: \"Trừ khi muốn đạt điểm cao, bạn không cần học thêm nhiều lớp.\" If/Provided/Should cho nghĩa ngược (muốn điểm cao thì không cần học thêm) – vô lý."
+   }
+  },
+  "E5": {
+   "3": {
+    "answer": "A",
+    "hint": "\"this is how ___\" ở hiện tại, nói về tình trạng kéo dài đến nay.",
+    "explain": "\"this **is** how **it has been**\" – thì hiện tại hoàn thành chỉ tình trạng kéo dài suốt 15 năm đến nay, khớp với \"Throughout my 15-year relationship ... I have generally seen myself\". C, D sai trật tự/thiếu chủ ngữ."
+   }
+  },
+  "E8": {
+   "2": {
+    "answer": "A",
+    "hint": "Sau câu \"chỉ có ở Mỹ\" là câu chỉ chỗ tìm tính năng.",
+    "explain": "(38) **You can find Trending Now on the search page and in your For You feed** – giới thiệu nơi tìm tính năng ngay sau khi nói phạm vi áp dụng. Câu C (\"We will show up to five topics\") hợp với (40), trước \"When you select a topic\"."
+   },
+   "4": {
+    "answer": "C",
+    "hint": "Câu sau bắt đầu \"When you select a topic\" → câu trước phải nói về các chủ đề được hiển thị.",
+    "explain": "(40) **We will show up to five topics that are trending across the US** – nối tiếp việc duyệt chủ đề và dẫn sang \"When you select a topic\". Câu A (nơi tìm tính năng) đã dùng ở (38)."
+   }
+  }
+ }
 }

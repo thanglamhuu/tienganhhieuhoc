@@ -1,0 +1,39 @@
+{
+ "title": "Câu 31–32. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 31. with me / to go / Would you like / to the park / ?",
+   "keyword": "",
+   "secondSentenceTemplate": "Would you like ______",
+   "answer": "Would you like to go to the park with me?",
+   "acceptedAnswers": [
+    "Would you like to go to the park with me?",
+    "to go to the park with me?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Bình Thuận (đề chính thức)\nSau 'Would you like' là động từ nguyên mẫu có 'to' ('to go'). Trong tiếng Anh, cụm chỉ nơi chốn ('to the park') thường đứng trước cụm chỉ người ('with me').",
+   "hint": "Dùng cấu trúc lời mời lịch sự 'Would you like + to V' kèm trạng từ chỉ nơi chốn trước cụm giới từ chỉ người.",
+   "translation": "Dịch: Bạn có muốn đi công viên với tôi không?"
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 32. COVID-19 / a lot of schools in the world / Because of / have to close",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of COVID-19, a lot of schools in the world have to close.",
+   "acceptedAnswers": [
+    "Because of COVID-19, a lot of schools in the world have to close.",
+    "COVID-19, a lot of schools in the world have to close.",
+    "Because of COVID-19 a lot of schools in the world have to close.",
+    "COVID-19 a lot of schools in the world have to close."
+   ],
+   "explanation": "'Because of' đi với danh từ hoặc cụm danh từ ('COVID-19') để chỉ nguyên nhân. Khi cụm này đứng đầu câu, nên có dấu phẩy ngăn cách với mệnh đề chính.",
+   "hint": "Đặt cụm giới từ chỉ nguyên nhân 'Because of + N' ở đầu câu, theo sau là mệnh đề chính S + V.",
+   "translation": "Dịch: Vì COVID-19, rất nhiều trường học trên thế giới phải đóng cửa."
+  }
+ ]
+}

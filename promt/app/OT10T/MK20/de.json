@@ -30,7 +30,8 @@
    "6": "⚠️ Phương án B gốc \"The police closed the road.\" cũng khớp nghĩa biển → đổi B thành ý sai để chỉ còn D theo KEY."
   },
   "E7": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Mơ hồ: vandalism là lý do của lệnh cấm kẹo cao su, không hẳn của luật chống xả rác; A (chi phí dọn kẹo cao su) cũng có thể suy ra. Giữ đáp án gốc B."
   },
   "E8": {
    "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -507,5 +508,14 @@
    ],
    "passage": "As I finished my last year of high school there was one question I heard over and over: “Which university are you going to?\" The truth is, (37) ___. I was always told that university was the best path for everyone, but I had my doubts. Don't get me wrong I'm a firm believer in education. However, I just felt that traditional university education wasn't for me.\n\nOne of the main reasons is that I've always been more practical. I've always been more interested in doing things rather than learning about them in theory. I enjoyed hands-on projects. (38) ___. The thought of spending four years in classrooms didn’t appeal to me.\n\nInstead of university, I opted for an apprenticeship in a local IT company. (39) ___. This gave me a chance to gain practical skills and experience in the real world. At the same time, I was earning a salary, which was a bonus.\n\nFurthermore, I noticed that (40) ___. The most successful IT entrepreneurs, such as Bill Gates and Mark Zuckerberg are university dropouts. This showed me that a university degree wasn’t the only pathway to success.\n\n(Adapted from <u>https://www.esl-lounge.com/student/preliminary/pet-116-preliminary-reading-gapped-text.php</u>)."
   }
- ]
+ ],
+ "gem_override": {
+  "E7": {
+   "3": {
+    "answer": "B",
+    "hint": "Đoạn 3: điều gì \"forced the government to act\"?",
+    "explain": "Bài nêu **vandalism to the city's train network forced the government to act** (từ 1992) → lý do trực tiếp được nêu trong bài. A là lý do chung về chi phí ở Anh, C không được nói trực tiếp."
+   }
+  }
+ }
 }

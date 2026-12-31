@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn văn để xem tình hình học tiếng Anh ban đầu của Nam.",
+  "explain": "Đoạn văn nêu Nam gặp khó khăn khi học tiếng Anh ở năm đầu cấp 2, nên **True** là đúng. **False** trái với thông tin mở đầu bài.",
+  "vi": "Ban đầu, Nam không giỏi tiếng Anh. — Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "So sánh mức độ tệ của phát âm và ngữ pháp trong câu thứ hai của đoạn văn.",
+  "explain": "Bài viết phát âm rất tệ và ngữ pháp còn tệ hơn (**worse**), nên câu hỏi đảo ngược so sánh là **False**. **True** không khớp với cấu trúc so sánh trong văn bản.",
+  "vi": "Cách phát âm các từ tiếng Anh của cậu ấy tệ hơn ngữ pháp tiếng Anh. — Sai."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Tìm địa điểm mà cô giáo đã đưa Nam đến trong câu thứ năm của đoạn văn.",
+  "explain": "Cô giáo đưa Nam tới **school library** (thư viện trường), không phải hiệu sách (**bookshop**), nên chọn **False**. **True** sai địa điểm so với bài đọc.",
+  "vi": "Cô ấy đưa cậu ấy đến hiệu sách để cho xem các băng cát-xét và cuốn từ điển. — Sai."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Kiểm tra xem cô giáo có hướng dẫn Nam cách dùng từ điển Anh-Anh hay không ở câu thứ sáu.",
+  "explain": "Bài ghi cô giáo **told him how to use an English-English dictionary** để cải thiện ngữ pháp, nên câu phủ định là **False**. **True** mâu thuẫn trực tiếp với chi tiết trong đoạn.",
+  "vi": "Cô ấy đã không chỉ cho cậu ấy cách dùng từ điển Anh-Anh để cải thiện ngữ pháp tiếng Anh. — Sai."
+ }
+]

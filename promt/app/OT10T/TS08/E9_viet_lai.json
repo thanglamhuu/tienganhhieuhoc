@@ -1,0 +1,99 @@
+{
+ "title": "Câu 41–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu bắt đầu bằng từ gợi ý sao cho nghĩa không đổi.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 41. We can’t celebrate a party this week.",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish ______",
+   "answer": "We wish we could celebrate a party this week.",
+   "acceptedAnswers": [
+    "We wish we could celebrate a party this week.",
+    "we could celebrate a party this week."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Thanh Hóa (đề chính thức)\nCấu trúc 'S + wish(es) + S + could + V' dùng để ước một khả năng trái với thực tế ở hiện tại. Câu gốc dùng 'can't' nên chuyển sang 'could'.",
+   "hint": "Dùng câu điều ước ở hiện tại với 'wish' và động từ khuyết thiếu dạng quá khứ để diễn tả điều không thể xảy ra.",
+   "translation": "Dịch: Chúng tôi ước rằng tuần này chúng tôi có thể tổ chức một bữa tiệc."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 42. The boy is too short to reach the shelf.",
+   "keyword": "",
+   "secondSentenceTemplate": "The boy isn't ______",
+   "answer": "The boy isn't tall enough to reach the shelf.",
+   "acceptedAnswers": [
+    "The boy isn't tall enough to reach the shelf.",
+    "tall enough to reach the shelf.",
+    "The boy is not tall enough to reach the shelf."
+   ],
+   "explanation": "Cấu trúc 'S + be + not + adj + enough + to V' tương đương nghĩa với 'too + (tính từ trái nghĩa) + to V'. Đổi 'short' thành 'tall' để giữ nguyên ý.",
+   "hint": "Chuyển cấu trúc 'too + adj + to V' sang dạng phủ định với 'enough' và tính từ trái nghĩa.",
+   "translation": "Dịch: Cậu bé không đủ cao để với tới cái giá."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 43. People say that Ben En is a wonderful tourist attraction.",
+   "keyword": "",
+   "secondSentenceTemplate": "Ben En is ______",
+   "answer": "Ben En is said to be a wonderful tourist attraction.",
+   "acceptedAnswers": [
+    "Ben En is said to be a wonderful tourist attraction.",
+    "said to be a wonderful tourist attraction."
+   ],
+   "explanation": "Khi mệnh đề sau 'say' ở thì hiện tại đơn, chuyển sang bị động cá nhân theo công thức 'S + am/is/are + said + to V'. Với 'to be', ta giữ nguyên dạng 'to be'.",
+   "hint": "Dùng câu bị động gián tiếp (động từ tường thuật) với 'be said + to V'.",
+   "translation": "Dịch: Bến En được cho là một điểm thu hút khách du lịch tuyệt vời."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 44. “Why don’t we take a shortcut through the park?” Tim told me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tim suggested ______",
+   "answer": "Tim suggested taking a shortcut through the park.",
+   "acceptedAnswers": [
+    "Tim suggested taking a shortcut through the park.",
+    "taking a shortcut through the park.",
+    "Tim suggested that we take a shortcut through the park.",
+    "that we take a shortcut through the park.",
+    "Tim suggested that we should take a shortcut through the park.",
+    "that we should take a shortcut through the park.",
+    "Tim suggested we take a shortcut through the park.",
+    "we take a shortcut through the park.",
+    "Tim suggested we should take a shortcut through the park.",
+    "we should take a shortcut through the park."
+   ],
+   "explanation": "Động từ 'suggest' có thể đi trực tiếp với V-ing khi không cần nêu chủ ngữ, hoặc đi với mệnh đề giả định '(that) + S + (should) + V nguyên thể'. Các đáp án đã cho đều đúng ngữ pháp.",
+   "hint": "Dùng cấu trúc 'suggest + V-ing' hoặc 'suggest + (that) + S + (should) + V' để tường thuật lời rủ rê.",
+   "translation": "Dịch: Tim gợi ý đi đường tắt xuyên qua công viên."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 45. She is the most hard-working student in your class, isn’t she?",
+   "keyword": "",
+   "secondSentenceTemplate": "No one ______",
+   "answer": "No one in your class is as hard-working as her.",
+   "acceptedAnswers": [
+    "No one in your class is as hard-working as her.",
+    "in your class is as hard-working as her.",
+    "No one in your class is as hard-working as she is.",
+    "in your class is as hard-working as she is.",
+    "No one in your class is more hard-working than her.",
+    "in your class is more hard-working than her.",
+    "No one in your class is more hard-working than she is.",
+    "in your class is more hard-working than she is.",
+    "No one in your class is as hard-working as her, are they?",
+    "in your class is as hard-working as her, are they?"
+   ],
+   "explanation": "Để viết lại câu so sánh nhất bằng 'No one', ta dùng 'not as/so + adj + as' hoặc so sánh hơn 'more + adj + than' (với tính từ dài), nhưng phải đúng nghĩa và bỏ câu hỏi đuôi.",
+   "hint": "Dùng cấu trúc so sánh bằng phủ định với 'No one ...' để diễn đạt ý so sánh nhất.",
+   "translation": "Dịch: Không ai trong lớp bạn chăm chỉ bằng cô ấy."
+  }
+ ]
+}

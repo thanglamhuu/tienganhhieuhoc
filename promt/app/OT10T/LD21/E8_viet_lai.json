@@ -1,0 +1,89 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. \"Don't forget to do your assignment, Jack.\" said Jack’s mother.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack’s mother asked ______",
+   "answer": "Jack’s mother asked him to do his assignment.",
+   "acceptedAnswers": [
+    "Jack’s mother asked him to do his assignment.",
+    "him to do his assignment.",
+    "Jack's mother asked him to do his assignment.",
+    "Jack’s mother asked Jack to do his assignment.",
+    "Jack to do his assignment.",
+    "Jack's mother asked Jack to do his assignment.",
+    "Jack’s mother asked him not to forget to do his assignment.",
+    "him not to forget to do his assignment.",
+    "Jack's mother asked him not to forget to do his assignment.",
+    "Jack’s mother asked Jack not to forget to do his assignment.",
+    "Jack not to forget to do his assignment.",
+    "Jack's mother asked Jack not to forget to do his assignment."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 01 (form TP.HCM 40 câu)\nKhi tường thuật lời nhắc/yêu cầu trong câu trực tiếp, dùng 'asked + tân ngữ + to V' (hoặc 'not to V') và đổi đại từ sở hữu 'your' thành 'his'.",
+   "hint": "Chuyển lời nhắc nhở sang câu gián tiếp với cấu trúc 'ask + tân ngữ + (not) to + V'.",
+   "translation": "Dịch: Mẹ của Jack đã yêu cầu cậu ấy làm bài tập được giao."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Lan is the best student in my class.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nobody ______",
+   "answer": "Nobody in my class studies as well as Lan.",
+   "acceptedAnswers": [
+    "Nobody in my class studies as well as Lan.",
+    "in my class studies as well as Lan.",
+    "Nobody in my class studies as well as Lan does.",
+    "in my class studies as well as Lan does.",
+    "Nobody in my class is as good as Lan.",
+    "in my class is as good as Lan.",
+    "Nobody in my class is better than Lan.",
+    "in my class is better than Lan."
+   ],
+   "explanation": "So sánh nhất 'the best student' được viết lại bằng 'Nobody' với cấu trúc so sánh bằng phủ định nghĩa hoặc so sánh hơn để giữ nguyên ý Lan xuất sắc nhất.",
+   "hint": "Dùng đại từ bất định 'Nobody' làm chủ ngữ kết hợp so sánh bằng (as + adj/adv + as) hoặc so sánh hơn (be + adj-er + than).",
+   "translation": "Dịch: Không ai trong lớp tôi học giỏi bằng Lan."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Because of their good performance, they won that match.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because they ______",
+   "answer": "Because they performed well, they won that match.",
+   "acceptedAnswers": [
+    "Because they performed well, they won that match.",
+    "performed well, they won that match.",
+    "Because they played well, they won that match.",
+    "played well, they won that match."
+   ],
+   "explanation": "'Because of + cụm danh từ' tương đương 'Because + mệnh đề'; tính từ 'good' trong 'good performance' chuyển thành trạng từ 'well' bổ nghĩa cho động từ.",
+   "hint": "Đổi cụm danh từ chỉ nguyên nhân sau 'Because of' thành mệnh đề 'Because + S + V (quá khứ đơn)' và đổi tính từ sang trạng từ.",
+   "translation": "Dịch: Vì họ thi đấu tốt nên họ đã thắng trận đấu đó."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. My father teaches Math well.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father is ______",
+   "answer": "My father is a good Math teacher.",
+   "acceptedAnswers": [
+    "My father is a good Math teacher.",
+    "a good Math teacher.",
+    "My father is good at teaching Math.",
+    "good at teaching Math.",
+    "My father is a good teacher of Math.",
+    "a good teacher of Math."
+   ],
+   "explanation": "Diễn đạt năng lực giảng dạy có thể dùng danh từ ghép 'a good Math teacher' sau động từ 'to be', hoặc cấu trúc 'be good at + V-ing'.",
+   "hint": "Chuyển động từ + trạng từ ('teach ... well') sang cụm danh từ 'a good + môn học + teacher' hoặc tính từ 'good at + V-ing'.",
+   "translation": "Dịch: Bố tôi là một giáo viên dạy Toán giỏi."
+  }
+ ]
+}

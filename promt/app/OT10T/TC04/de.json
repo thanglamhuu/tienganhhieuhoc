@@ -12,7 +12,8 @@
    "1": "📌 Đề thực chiến số 4 – bộ 50 đề form Hà Nội 2026"
   },
   "E2": {
-   "1": "📌 Đề thực chiến số 4 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 4 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Mơ hồ: Mốc \"2025\" nay đã là quá khứ; đáp án gốc C (will be built) đúng theo thời điểm ra đề. Giữ đáp án gốc C."
   },
   "E3": {
    "1": "📌 Đề thực chiến số 4 – bộ 50 đề form Hà Nội 2026"
@@ -504,5 +505,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "4": {
+    "answer": "C",
+    "hint": "Đề được viết trước năm 2025, nên mốc 2025 là tương lai; chủ ngữ \"houses\" tự xây hay được xây?",
+    "explain": "Với đề gốc (soạn trước 2025), *In the year of 2025* là mốc tương lai, chủ ngữ *houses* chịu tác động → bị động tương lai **will be built**. **built** thiếu trợ động từ, **will build** và **build** là chủ động."
+   }
+  }
+ }
 }

@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Mr. Brown's team has lost the game. He looks very sad.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Brown ______",
+   "answer": "Mr. Brown, whose team has lost the game, looks very sad.",
+   "acceptedAnswers": [
+    "Mr. Brown, whose team has lost the game, looks very sad.",
+    ", whose team has lost the game, looks very sad.",
+    "Mr. Brown whose team has lost the game looks very sad.",
+    "whose team has lost the game looks very sad."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 06 (form TP.HCM 40 câu, 2021–2022)\nĐại từ 'whose' thay thế cho tính từ sở hữu 'his' trong 'Mr. Brown's team'. Vì 'Mr. Brown' là danh từ riêng đã xác định, mệnh đề quan hệ phải đặt giữa hai dấu phẩy.",
+   "hint": "Ghép hai câu bằng mệnh đề quan hệ không xác định dùng đại từ quan hệ chỉ sở hữu 'whose'.",
+   "translation": "Dịch: Ông Brown, người có đội vừa thua trận, trông rất buồn."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. They suggested banning advertisements on TV.",
+   "keyword": "",
+   "secondSentenceTemplate": "They suggested that advertisements ______",
+   "answer": "They suggested that advertisements on TV should be banned.",
+   "acceptedAnswers": [
+    "They suggested that advertisements on TV should be banned.",
+    "on TV should be banned.",
+    "They suggested that advertisements on TV be banned.",
+    "on TV be banned."
+   ],
+   "explanation": "Sau 'suggest that + S', động từ thường dùng dạng giả định '(should) be + V3/ed' khi chủ ngữ chịu tác động. Trong bài thi lớp 10, dạng 'should be banned' phổ biến nhất.",
+   "hint": "Chuyển sang mệnh đề 'that' với thể giả định (should + V nguyên mẫu hoặc V nguyên mẫu) ở dạng bị động.",
+   "translation": "Dịch: Họ đề nghị rằng quảng cáo trên TV nên bị cấm."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. The children were excited about opening their presents.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children were looking ______",
+   "answer": "The children were looking forward to opening their presents.",
+   "acceptedAnswers": [
+    "The children were looking forward to opening their presents.",
+    "forward to opening their presents."
+   ],
+   "explanation": "Cụm 'be excited about + V-ing' tương đương với 'look forward to + V-ing'. Lưu ý 'to' ở đây là giới từ nên động từ theo sau phải chia V-ing.",
+   "hint": "Dùng cụm động từ 'look forward to + V-ing' để diễn tả sự háo hức mong đợi.",
+   "translation": "Dịch: Lũ trẻ đang rất háo hức mong được mở quà."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Despite working hard, he can’t support his large family.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although he works hard, he can’t support his large family.",
+   "acceptedAnswers": [
+    "Although he works hard, he can’t support his large family.",
+    "he works hard, he can’t support his large family.",
+    "Although he works hard, he can't support his large family.",
+    "he works hard, he can't support his large family."
+   ],
+   "explanation": "'Despite' đi với cụm danh từ hoặc V-ing, còn 'Although' mở đầu một mệnh đề đầy đủ có chủ ngữ và động từ. Thì của động từ giữ nguyên hiện tại đơn để phù hợp với vế sau.",
+   "hint": "Chuyển cụm 'Despite + V-ing' sang mệnh đề nhượng bộ bắt đầu bằng 'Although + S + V'.",
+   "translation": "Dịch: Mặc dù anh ấy làm việc chăm chỉ, anh ấy vẫn không thể nuôi nổi đại gia đình của mình."
+  }
+ ]
+}

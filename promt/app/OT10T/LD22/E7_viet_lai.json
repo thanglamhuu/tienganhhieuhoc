@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. has just won/ Trang/ in/ the first prize/ speaking contest/ the English.",
+   "keyword": "",
+   "secondSentenceTemplate": "Trang ______",
+   "answer": "Trang has just won the first prize in the English speaking contest.",
+   "acceptedAnswers": [
+    "Trang has just won the first prize in the English speaking contest.",
+    "has just won the first prize in the English speaking contest."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 02 (form TP.HCM 40 câu)\nThì hiện tại hoàn thành (S + has/have + just + V3/ed) diễn tả hành động vừa mới xảy ra. Cụm 'the English speaking contest' đứng sau giới từ 'in'.",
+   "hint": "Dùng trật tự câu khẳng định thì hiện tại hoàn thành với trạng từ 'just' đứng trước động từ phân từ II và cụm danh từ ghép chỉ cuộc thi.",
+   "translation": "Dịch: Trang vừa giành giải nhất trong cuộc thi nói tiếng Anh."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. is/ is celebrated/ a joyful festival/ in many countries/ Easter/ which.",
+   "keyword": "",
+   "secondSentenceTemplate": "Easter ______",
+   "answer": "Easter is a joyful festival which is celebrated in many countries.",
+   "acceptedAnswers": [
+    "Easter is a joyful festival which is celebrated in many countries.",
+    "is a joyful festival which is celebrated in many countries."
+   ],
+   "explanation": "Mệnh đề quan hệ 'which is celebrated in many countries' giải thích cho 'a joyful festival'. Câu bị động thì hiện tại đơn dùng cấu trúc am/is/are + V3/ed.",
+   "hint": "Dùng mệnh đề quan hệ xác định với 'which' làm chủ ngữ để bổ sung thông tin cho danh từ chỉ lễ hội ở dạng bị động hiện tại đơn.",
+   "translation": "Dịch: Lễ Phục sinh là một lễ hội vui tươi được tổ chức ở nhiều quốc gia."
+  }
+ ]
+}

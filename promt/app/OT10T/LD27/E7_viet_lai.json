@@ -1,0 +1,45 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. enough electricity for/ can provide / for hundreds of years/ Nuclear energy/ the world’s needs.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nuclear energy ______",
+   "answer": "Nuclear energy can provide enough electricity for the world’s needs for hundreds of years.",
+   "acceptedAnswers": [
+    "Nuclear energy can provide enough electricity for the world’s needs for hundreds of years.",
+    "can provide enough electricity for the world’s needs for hundreds of years.",
+    "Nuclear energy can provide enough electricity for the world's needs for hundreds of years.",
+    "can provide enough electricity for the world's needs for hundreds of years."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)\nĐộng từ khuyết thiếu 'can' đi với động từ nguyên mẫu 'provide'. Cụm 'for hundreds of years' thường đứng cuối câu sau tân ngữ và cụm chỉ mục đích/nhu cầu.",
+   "hint": "Dùng cấu trúc S + modal verb (can) + V-inf + O + trạng từ chỉ thời gian (trạng từ ngắn đứng trước cụm trạng từ dài).",
+   "translation": "Dịch: Năng lượng hạt nhân có thể cung cấp đủ điện cho nhu cầu của thế giới trong hàng trăm năm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. but also/ plentiful and infinite/ Solar energy/ not only/ clean and safe/ is.",
+   "keyword": "",
+   "secondSentenceTemplate": "Solar energy ______",
+   "answer": "Solar energy is not only clean and safe but also plentiful and infinite.",
+   "acceptedAnswers": [
+    "Solar energy is not only clean and safe but also plentiful and infinite.",
+    "is not only clean and safe but also plentiful and infinite.",
+    "Solar energy isn't only clean and safe but also plentiful and infinite.",
+    "isn't only clean and safe but also plentiful and infinite.",
+    "Solar energy is not only plentiful and infinite but also clean and safe.",
+    "is not only plentiful and infinite but also clean and safe.",
+    "Solar energy isn't only plentiful and infinite but also clean and safe.",
+    "isn't only plentiful and infinite but also clean and safe."
+   ],
+   "explanation": "Sau 'is', cấu trúc 'not only + adj/cụm tính từ + but also + adj/cụm tính từ' nhấn mạnh hai đặc điểm tích cực của năng lượng mặt trời. Có thể đảo thứ tự hai cặp tính từ mà nghĩa vẫn giữ nguyên.",
+   "hint": "Dùng cấu trúc tương quan 'not only ... but also ...' nối hai cụm tính từ song song sau động từ 'to be'.",
+   "translation": "Dịch: Năng lượng mặt trời không chỉ sạch và an toàn mà còn dồi dào và vô tận."
+  }
+ ]
+}

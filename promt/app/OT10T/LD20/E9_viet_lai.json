@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. You spend two hours doing that work, don’t you?",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes you two hours to do that work, doesn’t it?",
+   "acceptedAnswers": [
+    "It takes you two hours to do that work, doesn’t it?",
+    "you two hours to do that work, doesn’t it?",
+    "It takes you two hours to do that work, doesn't it?",
+    "you two hours to do that work, doesn't it?"
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 20 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc 'It takes + O + time + to V' tương đương với 'S + spend(s) + time + V-ing'. Câu hỏi đuôi đi với 'it' ở hiện tại đơn khẳng định là 'doesn’t it?'.",
+   "hint": "Chuyển 'spend + thời gian + V-ing' sang 'It takes + tân ngữ + thời gian + to V', đồng thời đổi câu hỏi đuôi theo chủ ngữ 'it' và thì hiện tại đơn.",
+   "translation": "Dịch: Bạn mất hai tiếng để làm công việc đó, phải không?"
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The phone is on the table. It belongs to Minh.",
+   "keyword": "",
+   "secondSentenceTemplate": "The phone which ______",
+   "answer": "The phone which belongs to Minh is on the table.",
+   "acceptedAnswers": [
+    "The phone which belongs to Minh is on the table.",
+    "belongs to Minh is on the table."
+   ],
+   "explanation": "Mệnh đề quan hệ xác định 'which belongs to Minh' bổ nghĩa trực tiếp cho 'The phone', sau đó đến vị ngữ chính 'is on the table'.",
+   "hint": "Dùng đại từ quan hệ 'which' thay cho 'It' để nối hai câu, giữ nguyên động từ chính của câu gốc ở cuối.",
+   "translation": "Dịch: Chiếc điện thoại thuộc về Minh đang ở trên bàn."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. I think it would be a good idea to take the train.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest taking the train.",
+   "acceptedAnswers": [
+    "I suggest taking the train.",
+    "taking the train.",
+    "I suggest that we should take the train.",
+    "that we should take the train.",
+    "I suggest that we take the train.",
+    "that we take the train."
+   ],
+   "explanation": "Động từ 'suggest' không dùng 'to V' cho lời khuyên chung mà dùng danh động từ 'V-ing' hoặc mệnh đề 'that' với động từ nguyên mẫu.",
+   "hint": "Dùng cấu trúc 'suggest + V-ing' (hoặc 'suggest (that) + S + (should) + V_inf') để đưa ra lời đề nghị.",
+   "translation": "Dịch: Tôi đề nghị đi tàu hỏa."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. These students have already done the homework.",
+   "keyword": "",
+   "secondSentenceTemplate": "The homework ______",
+   "answer": "The homework has already been done by these students.",
+   "acceptedAnswers": [
+    "The homework has already been done by these students.",
+    "has already been done by these students."
+   ],
+   "explanation": "Tân ngữ 'the homework' (số ít) trở thành chủ ngữ nên dùng 'has', giữ trạng từ 'already' trước 'been done' và thêm 'by these students'.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động: 'have/has + already + been + V3/ed'.",
+   "translation": "Dịch: Bài tập về nhà đã được những học sinh này làm xong rồi."
+  }
+ ]
+}

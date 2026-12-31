@@ -1,0 +1,76 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Sau cụm từ chỉ số lượng \"a lot of\" cần một danh từ, và lời chúc mừng thường dùng dạng số nhiều.",
+  "explain": [
+   "Cụm \"a lot of\" đi với danh từ; trong nghĩa chúc mừng chiến thắng, \"congratulations\" thường dùng ở dạng số nhiều."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Nhà vô địch đã nhận được rất nhiều lời chúc mừng cho chiến thắng của cô ấy."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Trước danh từ \"attempt\" và sau mạo từ \"an\" cần một tính từ mang nghĩa phủ định vì câu có \"disappointed\".",
+  "explain": [
+   "Vị trí giữa \"an\" và danh từ \"attempt\" cần tính từ; ngữ cảnh \"disappointed\" đòi hỏi tiền tố phủ định \"in-\" để tạo \"ineffective\" (không hiệu quả)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi thất vọng vì đã có một nỗ lực không hiệu quả để giành chiến thắng trong trận đấu."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Trước danh từ \"evening\" cần một tính từ bắt đầu bằng nguyên âm để phù hợp với \"an\".",
+  "explain": [
+   "Cần tính từ bổ nghĩa cho danh từ \"evening\"; hậu tố \"-able\" chuyển \"enjoy\" thành \"enjoyable\" (thú vị, đáng tận hưởng)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sau khi chuẩn bị kỹ lưỡng, anh ấy đã lên kế hoạch cho một buổi tối thú vị dành cho bạn gái."
+ },
+ {
+  "n": 4,
+  "check": "Đáp án \"conveniently\" sai nghĩa ngữ cảnh (\"far from the downtown area\" thường là bất tiện, dễ gây nhầm với \"inconveniently\").",
+  "hint": "Chỗ trống đứng trước phân từ \"located\" để bổ nghĩa cho cách sắp xếp vị trí, hãy kiểm tra xem xa trung tâm là thuận tiện hay bất tiện.",
+  "explain": [
+   "Trước phân từ \"located\" cần trạng từ; dù ngữ pháp chấp nhận trạng từ, nghĩa \"conveniently\" mâu thuẫn với \"far from the downtown area\" nên đề dễ có lỗi hoặc cần cân nhắc \"inconveniently\"."
+  ],
+  "alt": [
+   [
+    "inconveniently"
+   ]
+  ],
+  "vi": "Khách sạn nằm ở vị trí thuận tiện cách xa khu vực trung tâm thành phố."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Trước danh từ \"way\" cần tính từ mang nghĩa trái với tiết kiệm vì câu sau nêu \"Gas is cheaper now\".",
+  "explain": [
+   "Cần tính từ bổ nghĩa cho \"way\"; câu sau cho thấy gas rẻ hơn nên dùng dạng phủ định \"uneconomical\" (không kinh tế, tốn kém)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Dùng bếp điện là một cách nấu ăn không kinh tế. Giờ gas rẻ hơn."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Sau trợ động từ \"have\" trong thì hiện tại hoàn thành cần động từ chia ở dạng phân từ II.",
+  "explain": [
+   "Cấu trúc hiện tại hoàn thành \"have + V3/ed\" yêu cầu động từ; \"responded\" là phân từ II của \"respond\" (phản hồi)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi đã phản hồi với quản lý về dự án này lần thứ ba."
+ }
+]

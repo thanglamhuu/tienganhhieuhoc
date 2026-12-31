@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Bắt đầu bằng câu hỏi kiểm tra kết quả học tập (**c**), sau đó trả lời (**b**) rồi chúc mừng (**a**).",
+  "explain": "Thứ tự **c-b-a** tạo hội thoại tự nhiên: hỏi đã nhận điểm chưa (c), xác nhận và vui mừng (b), chúc mừng (a). Các thứ tự khác đảo lộn câu hỏi và lời đáp.",
+  "vi": "C: Bạn đã nhận điểm học kỳ một chưa? — B: Rồi! Mình rất hài lòng với kết quả. — A: Tuyệt quá! Chúc mừng nhé!"
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi thăm bài thi (**b**), nhận xét độ khó (**d**), đồng tình (**a**) và bày tỏ hy vọng (**c**).",
+  "explain": "Thứ tự **b-d-a-c** mạch lạc nhất: hỏi thi thế nào (b), kể là khó (d), đồng cảm về câu cuối (a), chốt lại mong đỗ (c). Các lựa chọn khác sai trình tự phản hồi.",
+  "vi": "B: Này, bài thi của bạn thế nào? — D: Khó lắm! Mình suýt thì không kịp giờ. — A: Mình cũng vậy. Câu cuối ác thật. — C: Mình chỉ hy vọng là mình đỗ!"
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Hỏi thăm sức khỏe sau phẫu thuật (**d**), trả lời hồi phục tốt (**e**), bày tỏ nhẹ nhõm (**a**), nói thêm lời bác sĩ (**b**) rồi đề nghị giúp đỡ (**c**).",
+  "explain": "Thứ tự **d-e-a-b-c** logic và tự nhiên nhất về diễn biến cảm xúc. Các phương án khác đặt lời cảm ơn hoặc đề nghị giúp đỡ quá sớm.",
+  "vi": "D: Bố bạn sau phẫu thuật sao rồi, Mary? — E: Bác ấy đang hồi phục tốt, cảm ơn bạn đã hỏi. — A: Nhẹ nhõm thật! Mình từng lo cho bác. — B: Bác sĩ nói bác cần nghỉ thêm vài tuần. — C: Cần giúp gì lúc này thì bảo mình nhé."
+ }
+]

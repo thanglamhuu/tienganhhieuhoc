@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. The / waste paper / great amount / can save a / wood pulp / recycling of / of //.",
+   "keyword": "",
+   "secondSentenceTemplate": "The recycling ______",
+   "answer": "The recycling of waste paper can save a great amount of wood pulp.",
+   "acceptedAnswers": [
+    "The recycling of waste paper can save a great amount of wood pulp.",
+    "of waste paper can save a great amount of wood pulp."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc câu trần thuật cơ bản S + modal + V + O, trong đó 'the recycling of waste paper' làm chủ ngữ và 'a great amount of wood pulp' là tân ngữ. 'Wood pulp' là danh từ không đếm được nên đi với 'a great amount of'.",
+   "hint": "Dùng cụm danh từ làm chủ ngữ (The recycling of + N), theo sau là động từ khuyết thiếu can + V nguyên mẫu và cụm lượng từ a great amount of + N không đếm được.",
+   "translation": "Dịch: Việc tái chế giấy phế liệu có thể tiết kiệm một lượng lớn bột gỗ."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. happy to hear / considerable progress / had made / Our parents were / all of us //.",
+   "keyword": "",
+   "secondSentenceTemplate": "Our parents ______",
+   "answer": "Our parents were happy to hear all of us had made considerable progress.",
+   "acceptedAnswers": [
+    "Our parents were happy to hear all of us had made considerable progress.",
+    "were happy to hear all of us had made considerable progress.",
+    "Our parents were happy to hear that all of us had made considerable progress.",
+    "were happy to hear that all of us had made considerable progress."
+   ],
+   "explanation": "Mệnh đề sau 'hear' có thể lược bỏ 'that' trong văn nói/viết tự nhiên và dùng thì quá khứ hoàn thành (had made) để nhấn mạnh sự tiến bộ xảy ra trước khi bố mẹ nghe tin. Câu có thể đặt 'all of us' làm chủ ngữ mệnh đề phụ.",
+   "hint": "Dùng cấu trúc 'be happy to hear (that) + S + had + V3/ed' để diễn tả niềm vui khi biết một hành động đã hoàn tất trước thời điểm nói trong quá khứ.",
+   "translation": "Dịch: Bố mẹ chúng tôi rất vui khi nghe tin tất cả chúng tôi đã đạt được tiến bộ đáng kể."
+  }
+ ]
+}

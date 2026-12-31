@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển mệnh đề điều kiện từ 'or else' sang câu điều kiện loại 1 với 'if' ở mệnh đề sau.",
+  "explain": "Câu mệnh lệnh nối với 'or else' tương đương câu điều kiện loại 1 diễn tả khả năng có thật ở hiện tại/tương lai. Mệnh đề chính dùng 'will/won't + V', mệnh đề 'if' chia thì hiện tại đơn.",
+  "alt": [
+   "You won’t pay much per month if you don’t waste electricity."
+  ],
+  "vi": "Bạn sẽ không phải trả nhiều tiền mỗi tháng nếu bạn tiết kiệm điện."
+ },
+ {
+  "n": 2,
+  "check": "Thừa 'now' ở đáp án thứ nhất vì 'It is high time + S + V-ed' đã mang sắc thái giục giã ngay lúc này.",
+  "hint": "Dùng cấu trúc 'It is (high) time + S + V2/V-ed' để diễn tả việc cần làm ngay dù mang nghĩa giả định.",
+  "explain": "Sau 'It is high time', động từ chia ở quá khứ đơn (giả định) để nhấn mạnh đã đến lúc phải hành động. Không cần thêm trạng từ 'now' làm câu nặng nề.",
+  "alt": [
+   "It is high time I went to school."
+  ],
+  "vi": "Đã đến lúc tôi phải đi học rồi."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển từ hiện tại hoàn thành phủ định với 'since' sang quá khứ đơn với 'last + V2/V-ed' và mệnh đề 'when'.",
+  "explain": "Cấu trúc 'S + hasn't/haven't + V3/V-ed + since + mốc/mệnh đề' tương đương 'S + last + V2/V-ed + when + S + V2/V-ed'. Cả hai đều chỉ lần cuối hành động xảy ra.",
+  "alt": [
+   "Mary last saw her parents when she left for the USA."
+  ],
+  "vi": "Lần cuối Mary gặp bố mẹ là khi cô ấy rời đi Mỹ."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng thể truyền khiến bị động 'have + tân ngữ (vật) + V3/V-ed' ở thì hiện tại tiếp diễn cho kế hoạch tương lai.",
+  "explain": "Cấu trúc 'have something done' diễn tả việc thuê hoặc nhờ người khác làm gì cho mình. Khi nói về kế hoạch đã sắp xếp cho ngày mai, dùng hiện tại tiếp diễn.",
+  "alt": [
+   "I am having my car serviced tomorrow."
+  ],
+  "vi": "Ngày mai tôi sẽ mang xe đi bảo dưỡng."
+ }
+]

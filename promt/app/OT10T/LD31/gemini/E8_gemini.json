@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển vế chỉ nguyên nhân sang mệnh đề phụ bắt đầu bằng 'Because' và bỏ 'therefore'.",
+  "explain": "Liên từ 'Because' đứng đầu mệnh đề chỉ nguyên nhân, thay thế cho cách nối 'therefore'. Trong tiếng Anh chuẩn, 'goal' ở ngữ cảnh ghi bàn thường dùng số nhiều 'goals' hoặc 'any goals'.",
+  "alt": [
+   "Because David is tired, he can't score any goals.",
+   "Because David is tired, he cannot score any goals."
+  ],
+  "vi": "Vì David mệt nên cậu ấy không thể ghi được bàn thắng nào."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Viết lại câu mệnh lệnh + 'or' thành câu điều kiện loại 1 diễn tả giả định có thật ở hiện tại/tương lai.",
+  "explain": "Cấu trúc 'Mệnh lệnh + or + mệnh đề tương lai' tương đương câu điều kiện loại 1 dạng phủ định ở mệnh đề 'If' (If + S + don't/doesn't + V, S + will + V). Nếu dùng vế 'If' khẳng định thì mệnh đề chính chuyển sang phủ định để giữ nguyên nghĩa.",
+  "alt": [
+   "If you don't buy her a puppy, she will cry all day.",
+   "If you do not buy her a puppy, she will cry all day."
+  ],
+  "vi": "Nếu bạn không mua cho cô bé một chú cún con, cô bé sẽ khóc cả ngày."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Gộp hai câu bằng mệnh đề quan hệ xác định thay thế cho danh từ chỉ vật 'the plate'.",
+  "explain": "Dùng đại từ quan hệ 'which' hoặc 'that' (có thể lược bỏ khi làm tân ngữ) để nối mệnh đề phụ bổ nghĩa cho 'the plate'. Có thể dùng thì quá khứ hoàn thành 'had received' nếu muốn nhấn mạnh hành động nhận quà xảy ra trước việc làm vỡ đĩa.",
+  "alt": [
+   "My nephew broke the plate that I received as a present.",
+   "My nephew broke the plate I received as a present.",
+   "My nephew broke the plate which I had received as a present."
+  ],
+  "vi": "Cháu trai tôi đã làm vỡ chiếc đĩa mà tôi nhận được làm quà."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển so sánh bằng phủ định 'not as well as' sang so sánh hơn với trạng từ 'better than'.",
+  "explain": "Cấu trúc 'S1 + don't/doesn't + V + as + adv + as + S2' tương đương 'S2 + V + adv-er/more adv + than + S1'. Trong văn viết trang trọng và thi cử đại trà, ưu tiên dạng có trợ động từ 'than he does'.",
+  "alt": [
+   "He plays the piano better than I do."
+  ],
+  "vi": "Anh ấy chơi đàn piano giỏi hơn tôi."
+ }
+]

@@ -1,0 +1,103 @@
+{
+ "title": "Câu IX (câu 1–6). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn chỉnh câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 1. \"What have you done to avoid coronavirus?\" Linda said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Linda ______",
+   "answer": "Linda asked me what I had done to avoid coronavirus.",
+   "acceptedAnswers": [
+    "Linda asked me what I had done to avoid coronavirus.",
+    "asked me what I had done to avoid coronavirus."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Phú Thọ (đề chính thức)\nĐộng từ tường thuật ở quá khứ nên thì hiện tại hoàn thành 'have done' lùi về quá khứ hoàn thành 'had done', đồng thời đảo trật tự từ về câu khẳng định và đổi đại từ 'you' thành 'I'.",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp: asked (sb) + từ để hỏi + S + V (lùi thì).",
+   "translation": "Dịch: Linda hỏi tôi rằng tôi đã làm gì để tránh virus corona."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Because of her good performance, she received good comments.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because her performance was good, she received good comments.",
+   "acceptedAnswers": [
+    "Because her performance was good, she received good comments.",
+    "her performance was good, she received good comments.",
+    "Because she performed well, she received good comments.",
+    "she performed well, she received good comments.",
+    "Because she had a good performance, she received good comments.",
+    "she had a good performance, she received good comments."
+   ],
+   "explanation": "Cụm 'her good performance' được biến đổi thành mệnh đề 'her performance was good', 'she had a good performance' hoặc dùng trạng từ 'she performed well'. Mệnh đề chính giữ nguyên thì quá khứ đơn.",
+   "hint": "Chuyển cụm danh từ chỉ nguyên nhân (Because of + N.P) sang mệnh đề trạng ngữ chỉ nguyên nhân (Because + S + V).",
+   "translation": "Dịch: Vì phần trình diễn của cô ấy tốt nên cô ấy đã nhận được những lời nhận xét hay."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Study hard, and you will pass the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you study hard, you will pass the exam.",
+   "acceptedAnswers": [
+    "If you study hard, you will pass the exam.",
+    "study hard, you will pass the exam."
+   ],
+   "explanation": "Mệnh đề mệnh lệnh 'Study hard, and...' tương đương điều kiện tích cực 'If you study hard,...'. Mệnh đề kết quả giữ nguyên 'you will pass the exam'.",
+   "hint": "Dùng câu điều kiện loại 1 diễn tả lời khuyên/điều kiện có thể xảy ra: If + S + V(hiện tại đơn), S + will + V(nguyên mẫu).",
+   "translation": "Dịch: Nếu bạn học chăm chỉ, bạn sẽ đỗ kỳ thi."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Vinfast Automobile Company will introduce a new car model.",
+   "keyword": "",
+   "secondSentenceTemplate": "A new car model ______",
+   "answer": "A new car model will be introduced by Vinfast Automobile Company.",
+   "acceptedAnswers": [
+    "A new car model will be introduced by Vinfast Automobile Company.",
+    "will be introduced by Vinfast Automobile Company."
+   ],
+   "explanation": "Tân ngữ 'A new car model' lên làm chủ ngữ, động từ 'will introduce' đổi thành 'will be introduced', chủ ngữ cũ đưa xuống sau 'by'.",
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang bị động: S + will be + V3/ed (+ by O).",
+   "translation": "Dịch: Một mẫu xe mới sẽ được Công ty Ô tô Vinfast giới thiệu."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Mary is a more creative composer than her sister is.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary composes ______",
+   "answer": "Mary composes more creatively than her sister does.",
+   "acceptedAnswers": [
+    "Mary composes more creatively than her sister does.",
+    "more creatively than her sister does.",
+    "Mary composes more creatively than her sister.",
+    "more creatively than her sister."
+   ],
+   "explanation": "Động từ 'composes' đi với trạng từ 'more creatively' để giữ đúng nghĩa so sánh hơn với 'her sister does'. Trợ động từ 'does' thay cho động từ 'composes' ở vế so sánh.",
+   "hint": "Chuyển tính từ so sánh hơn (more creative + N) sang trạng từ so sánh hơn (more creatively than).",
+   "translation": "Dịch: Mary sáng tác nhạc sáng tạo hơn chị/em gái của cô ấy."
+  },
+  {
+   "id": "e11_6",
+   "number": 6,
+   "firstSentence": "Câu 6. I can't see Susan off at the airport tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could see Susan off at the airport tonight.",
+   "acceptedAnswers": [
+    "I wish I could see Susan off at the airport tonight.",
+    "I could see Susan off at the airport tonight."
+   ],
+   "explanation": "Câu gốc dùng 'can't' ở hiện tại/tối nay nên khi viết lại với 'wish', ta lùi thành 'could' để diễn tả điều không thể thực hiện.",
+   "hint": "Dùng câu ước ở hiện tại/tương lai gần trái với thực tế: S + wish + S + could/would + V(nguyên mẫu).",
+   "translation": "Dịch: Tôi ước mình có thể ra sân bay tiễn Susan tối nay."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 13",
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 13 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–14. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Biển báo, tranh, thông báo"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–22. Đọc điền từ: Television"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: My dad"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–34. Dạng đúng của từ"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–36. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

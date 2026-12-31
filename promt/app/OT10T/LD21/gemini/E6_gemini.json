@@ -1,0 +1,77 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Đứng đầu câu, trước dấu phẩy và mệnh đề hoàn chỉnh, cần trạng từ chỉ cách thức/nguồn gốc.",
+  "explain": [
+   "Cần trạng từ \"Traditionally\" để bổ nghĩa cho cả mệnh đề, đứng đầu câu và ngăn cách bằng dấu phẩy."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Theo truyền thống, áo dài thường được mặc bởi cả nam giới và nữ giới."
+ },
+ {
+  "n": 2,
+  "check": "Có thể dùng thì hiện tại đơn \"modernize\" hoặc hiện tại tiếp diễn \"have modernized / are modernizing\" tùy ngữ cảnh.",
+  "hint": "Sau chủ ngữ số nhiều \"Some designers\" là vị trí vị ngữ, cần động từ chia theo thì.",
+  "explain": [
+   "Cần động từ \"modernize\" (hiện đại hóa) chia ở thì hiện tại đơn số nhiều để diễn tả xu hướng chung."
+  ],
+  "alt": [
+   [
+    "have modernized",
+    "are modernizing"
+   ]
+  ],
+  "vi": "Một số nhà thiết kế đã hiện đại hóa tà áo dài bằng cách in những câu thơ lên đó."
+ },
+ {
+  "n": 3,
+  "check": "Thiếu mạo từ trước chỗ trống (\"an industrial waste dump\").",
+  "hint": "Đứng trước cụm danh từ \"waste dump\" cần tính từ chỉ tính chất.",
+  "explain": [
+   "Cần tính từ \"industrial\" (thuộc về công nghiệp) để bổ nghĩa cho danh từ \"waste dump\" (bãi rác thải)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sông Thị Vải từng được sử dụng trong nhiều năm làm bãi rác thải công nghiệp."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Sau giới từ \"from\" cần danh từ chỉ hành động/quá trình.",
+  "explain": [
+   "Sau giới từ \"from\" cần danh từ \"deforestation\" (nạn phá rừng) để diễn đạt mục đích bảo vệ rừng."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ đang lên kế hoạch bảo vệ khu rừng khỏi nạn phá rừng."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Sau cấu trúc \"one of the most + tính từ + danh từ đếm được số nhiều\" cần danh từ chỉ người ở dạng số nhiều.",
+  "explain": [
+   "Cần danh từ chỉ người số nhiều \"environmentalists\" (các nhà môi trường học) sau \"one of the most famous\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ông ấy là một trong những nhà môi trường học nổi tiếng nhất thế giới."
+ },
+ {
+  "n": 6,
+  "check": "Thiếu dấu chấm cuối câu.",
+  "hint": "Sau tính từ sở hữu \"your\" cần danh từ mang nghĩa tiêu cực phù hợp với việc để diêm gần trẻ em.",
+  "explain": [
+   "Sau tính từ sở hữu \"your\" cần danh từ \"carelessness\" (sự bất cẩn) để phù hợp với ngữ cảnh cảnh báo."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Thật là sự bất cẩn của bạn khi để diêm ở nơi trẻ em có thể lấy được."
+ }
+]

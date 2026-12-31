@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. that cause / People need to / our environment / and damage to / limit the activities / pollution / .",
+   "keyword": "",
+   "secondSentenceTemplate": "People need to ______",
+   "answer": "People need to limit the activities that cause pollution and damage to our environment.",
+   "acceptedAnswers": [
+    "People need to limit the activities that cause pollution and damage to our environment.",
+    "limit the activities that cause pollution and damage to our environment."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)\nCụm 'need to limit' đi với tân ngữ 'the activities', phía sau là mệnh đề quan hệ 'that cause pollution and damage to our environment' giải thích cho hoạt động đó. Trật tự từ tuân theo quy tắc S + V + O + relative clause.",
+   "hint": "Dùng cấu trúc 'need to + V' theo sau bởi tân ngữ và mệnh đề quan hệ 'that + V' để bổ nghĩa cho danh từ chỉ sự việc.",
+   "translation": "Dịch: Con người cần hạn chế những hoạt động gây ô nhiễm và thiệt hại cho môi trường của chúng ta."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. to others / for you / many occasions / your feelings / There are / to express / .",
+   "keyword": "",
+   "secondSentenceTemplate": "There are ______",
+   "answer": "There are many occasions for you to express your feelings to others.",
+   "acceptedAnswers": [
+    "There are many occasions for you to express your feelings to others.",
+    "many occasions for you to express your feelings to others."
+   ],
+   "explanation": "Sau 'There are many occasions' là cụm giới từ chỉ người 'for you' rồi đến động từ nguyên thể có 'to' ('to express your feelings to others') để chỉ mục đích. Đây là mẫu câu quen thuộc trong đề thi vào 10.",
+   "hint": "Dùng cấu trúc 'There are + N + (for + tân ngữ) + to V' để diễn tả có nhiều dịp để ai đó làm gì.",
+   "translation": "Dịch: Có nhiều dịp để bạn bày tỏ cảm xúc của mình với người khác."
+  }
+ ]
+}

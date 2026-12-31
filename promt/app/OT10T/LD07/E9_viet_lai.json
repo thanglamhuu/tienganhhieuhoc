@@ -1,0 +1,80 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Though there are many energy-saving products, people don’t want to use them.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of having many energy-saving products, people don’t want to use them.",
+   "acceptedAnswers": [
+    "In spite of having many energy-saving products, people don’t want to use them.",
+    "having many energy-saving products, people don’t want to use them.",
+    "In spite of having many energy-saving products, people don't want to use them.",
+    "having many energy-saving products, people don't want to use them.",
+    "In spite of there being many energy-saving products, people don’t want to use them.",
+    "there being many energy-saving products, people don’t want to use them.",
+    "In spite of there being many energy-saving products, people don't want to use them.",
+    "there being many energy-saving products, people don't want to use them."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 07 (form TP.HCM 40 câu, 2021–2022)\nKhi chuyển 'Though there is/are + N' sang 'In spite of', cấu trúc chuẩn là 'In spite of there being + N'. Cách viết 'In spite of having...' làm sai nghĩa gốc vì không có chủ thể sở hữu trong câu ban đầu.",
+   "hint": "Dùng cấu trúc 'In spite of + V-ing' với chủ ngữ giả 'there being' để chuyển đổi mệnh đề 'Though there are...'.",
+   "translation": "Dịch: Mặc dù có nhiều sản phẩm tiết kiệm năng lượng, mọi người vẫn không muốn sử dụng chúng."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. It’s time you take better care of yourself.",
+   "keyword": "",
+   "secondSentenceTemplate": "It’s time you look ______",
+   "answer": "It’s time you look after yourself better.",
+   "acceptedAnswers": [
+    "It’s time you look after yourself better.",
+    "after yourself better.",
+    "It's time you look after yourself better."
+   ],
+   "explanation": "Cấu trúc 'It’s time (that) + S + V2/V-ed' diễn tả việc lẽ ra nên làm từ trước, nên cần dùng 'looked' thay vì 'look'. Cụm 'look after' tương đương với 'take care of', còn 'better' đặt sau tân ngữ hoặc cuối câu.",
+   "hint": "Dùng cụm động từ 'look after' và chia động từ ở thì quá khứ giả định sau 'It’s time you...'.",
+   "translation": "Dịch: Đã đến lúc bạn tự chăm sóc bản thân tốt hơn."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. “Why don’t you come over there and help pick up the trash?” Jane said to Rob.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jane suggested ______",
+   "answer": "Jane suggested Rob come over there and help pick up the trash.",
+   "acceptedAnswers": [
+    "Jane suggested Rob come over there and help pick up the trash.",
+    "Rob come over there and help pick up the trash.",
+    "Jane suggested that Rob come over there and help pick up the trash.",
+    "that Rob come over there and help pick up the trash.",
+    "Jane suggested that Rob should come over there and help pick up the trash.",
+    "that Rob should come over there and help pick up the trash."
+   ],
+   "explanation": "Khi tường thuật câu rủ 'Why don’t you + V?', cấu trúc chuẩn là 'suggest (that) + S + (should) + V'. Trong tiếng Anh chuẩn mực, 'suggest + O + V' ít dùng hoặc bị coi là không chuẩn trong đề thi đại trà so với dạng có 'that'.",
+   "hint": "Dùng động từ tường thuật 'suggest' với mệnh đề '(that) + S + (should) + V nguyên thể' để diễn đạt lời rủ/đề nghị.",
+   "translation": "Dịch: Jane đề nghị Rob sang phía đó và giúp nhặt rác."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. The students are working in a laboratory with a lot of chemicals.",
+   "keyword": "",
+   "secondSentenceTemplate": "The laboratory ______",
+   "answer": "The laboratory where the students are working has a lot of chemicals.",
+   "acceptedAnswers": [
+    "The laboratory where the students are working has a lot of chemicals.",
+    "where the students are working has a lot of chemicals.",
+    "The laboratory in which the students are working has a lot of chemicals.",
+    "in which the students are working has a lot of chemicals."
+   ],
+   "explanation": "Danh từ chỉ nơi chốn 'The laboratory' được giải thích bằng mệnh đề quan hệ 'where the students are working' (hoặc 'in which...'). Sau mệnh đề quan hệ là vị ngữ chính 'has a lot of chemicals' lấy từ cụm 'with a lot of chemicals'.",
+   "hint": "Dùng mệnh đề quan hệ chỉ nơi chốn 'where' (hoặc 'in which') để nối thông tin về phòng thí nghiệm rồi thêm động từ chính của câu.",
+   "translation": "Dịch: Phòng thí nghiệm nơi các học sinh đang làm việc có rất nhiều hóa chất."
+  }
+ ]
+}

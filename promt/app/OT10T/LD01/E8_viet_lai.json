@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. in France/ They/ five million bottles/ next year/ will produce/ of champagne.",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They will produce five million bottles of champagne in France next year.",
+   "acceptedAnswers": [
+    "They will produce five million bottles of champagne in France next year.",
+    "will produce five million bottles of champagne in France next year."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc S + will + V + O + địa điểm (in France) + thời gian (next year). Cụm danh từ five million bottles of champagne giữ nguyên trật tự.",
+   "hint": "Dùng thì tương lai đơn với trật tự trạng ngữ chuẩn: nơi chốn đứng trước thời gian.",
+   "translation": "Dịch: Họ sẽ sản xuất năm triệu chai sâm-panh ở Pháp vào năm tới."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. who says/ and always/ To the one/ what you start/ lose heart/ never/ finish.",
+   "keyword": "",
+   "secondSentenceTemplate": "To the one ______",
+   "answer": "To the one who says never lose heart and always finish what you start.",
+   "acceptedAnswers": [
+    "To the one who says never lose heart and always finish what you start.",
+    "who says never lose heart and always finish what you start."
+   ],
+   "explanation": "Cấu trúc 'To the one who says + [câu mệnh lệnh 1] and [câu mệnh lệnh 2]' dùng để dẫn lời khuyên. 'what you start' đóng vai trò tân ngữ cho động từ 'finish'.",
+   "hint": "Sau mệnh đề quan hệ 'who says' là hai mệnh lệnh ghép nối bằng 'and', kết thúc bằng mệnh đề danh từ 'what you start'.",
+   "translation": "Dịch: Gửi người luôn nói rằng đừng bao giờ nản lòng và hãy luôn hoàn thành những gì bạn đã bắt đầu."
+  }
+ ]
+}

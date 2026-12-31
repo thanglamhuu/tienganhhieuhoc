@@ -1,0 +1,180 @@
+{
+ "title": "Câu 46–55. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần nhất với câu gốc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 46. Peter cleaned the floor yesterday morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "The floor ______",
+   "answer": "The floor was cleaned by Peter yesterday morning.",
+   "acceptedAnswers": [
+    "The floor was cleaned by Peter yesterday morning.",
+    "was cleaned by Peter yesterday morning.",
+    "The floor was cleaned yesterday morning by Peter.",
+    "was cleaned yesterday morning by Peter."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Quảng Ngãi (đề chính thức)\nTân ngữ 'The floor' làm chủ ngữ mới và chia 'was cleaned' vì câu gốc ở thì quá khứ đơn. Trạng từ chỉ thời gian thường đứng cuối câu hoặc trước 'by Peter'.",
+   "hint": "Chuyển câu chủ động quá khứ đơn sang bị động: S + was/were + V3/ed + (by O) + thời gian.",
+   "translation": "Dịch: Sàn nhà đã được Peter lau dọn vào sáng hôm qua."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 47. Minh last wrote to his pen pal five months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Minh hasn't ______",
+   "answer": "Minh hasn't written to his pen pal for five months.",
+   "acceptedAnswers": [
+    "Minh hasn't written to his pen pal for five months.",
+    "written to his pen pal for five months.",
+    "Minh has not written to his pen pal for five months."
+   ],
+   "explanation": "Cấu trúc 'S last V2/ed + khoảng thời gian ago' tương đương 'S hasn't/haven't V3/ed + for + khoảng thời gian'. Cụm 'five months' đi với giới từ 'for'.",
+   "hint": "Chuyển 'last + V-ed ... ago' sang hiện tại hoàn thành phủ định với 'hasn't + V3/ed + for + khoảng thời gian'.",
+   "translation": "Dịch: Minh đã không viết thư cho bạn qua thư được năm tháng rồi."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 48. In spite of playing well, he couldn’t win the game.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although he ______",
+   "answer": "Although he played well, he couldn't win the game.",
+   "acceptedAnswers": [
+    "Although he played well, he couldn't win the game.",
+    "played well, he couldn't win the game.",
+    "Although he played well, he could not win the game.",
+    "played well, he could not win the game."
+   ],
+   "explanation": "Cấu trúc 'In spite of + V-ing' được chuyển sang mệnh đề phụ 'Although + S + V' giữ nguyên thì quá khứ đơn. Mệnh đề chính giữ nguyên 'he couldn't win the game'.",
+   "hint": "Đổi cụm 'In spite of + V-ing' thành mệnh đề nhượng bộ 'Although + S + V(quá khứ đơn)'.",
+   "translation": "Dịch: Mặc dù anh ấy chơi tốt, anh ấy vẫn không thể thắng trận."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 49. We don’t know her address, so we can’t visit her.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we knew her address, we could visit her.",
+   "acceptedAnswers": [
+    "If we knew her address, we could visit her.",
+    "we knew her address, we could visit her.",
+    "If we knew her address, we would visit her.",
+    "we knew her address, we would visit her.",
+    "If we knew her address, we would be able to visit her.",
+    "we knew her address, we would be able to visit her."
+   ],
+   "explanation": "Tình huống gốc ở hiện tại đơn ('don't know', 'can't visit') nên viết lại bằng câu điều kiện loại 2. Động từ 'know' lùi thì thành 'knew' và 'can't' thành 'could/would'.",
+   "hint": "Dùng câu điều kiện loại 2 trái với hiện tại: If + S + V2/ed (were), S + would/could + V_inf.",
+   "translation": "Dịch: Nếu chúng tôi biết địa chỉ của cô ấy, chúng tôi đã có thể đến thăm cô ấy."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 50. Because the weather was too cold, they had to cancel their picnic.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of the cold weather, they had to cancel their picnic.",
+   "acceptedAnswers": [
+    "Because of the cold weather, they had to cancel their picnic.",
+    "the cold weather, they had to cancel their picnic.",
+    "Because of the too cold weather, they had to cancel their picnic.",
+    "the too cold weather, they had to cancel their picnic."
+   ],
+   "explanation": "Sau 'Because of' phải là cụm danh từ thay vì mệnh đề 'the weather was too cold'. Cách viết chuẩn là 'Because of the cold weather' (tránh dùng 'too cold' làm tính từ đứng trước danh từ).",
+   "hint": "Đổi mệnh đề 'Because + S + V' thành cụm danh từ sau 'Because of + tính từ + danh từ'.",
+   "translation": "Dịch: Vì thời tiết lạnh, họ phải hủy buổi dã ngoại."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 51. This is the man. We are talking about his son.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is the man whose ______",
+   "answer": "This is the man whose son we are talking about.",
+   "acceptedAnswers": [
+    "This is the man whose son we are talking about.",
+    "son we are talking about."
+   ],
+   "explanation": "Cụm 'his son' được thay bằng 'whose son' để chỉ mối quan hệ sở hữu với 'the man'. Phần còn lại 'we are talking about' giữ nguyên trật tự từ.",
+   "hint": "Dùng đại từ quan hệ sở hữu 'whose + danh từ' để nối hai câu chỉ sự sở hữu.",
+   "translation": "Dịch: Đây là người đàn ông mà chúng tôi đang nhắc tới con trai của ông ấy."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 52. Nga spends two hours a day practicing English with her friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes Nga two hours a day to practice English with her friends.",
+   "acceptedAnswers": [
+    "It takes Nga two hours a day to practice English with her friends.",
+    "Nga two hours a day to practice English with her friends.",
+    "It takes Nga two hours a day to practise English with her friends.",
+    "Nga two hours a day to practise English with her friends."
+   ],
+   "explanation": "Cấu trúc 'spend + time + V-ing' tương đương 'It takes + sb + time + to V'. Thì hiện tại đơn của 'spends' chuyển thành 'takes'.",
+   "hint": "Chuyển 'S + spend(s) + thời gian + V-ing' sang 'It takes + O + thời gian + to V'.",
+   "translation": "Dịch: Nga mất hai giờ mỗi ngày để luyện tiếng Anh với bạn bè."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 53. “Do you go to school on Sunday, Anna?” my friend asked.",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend asked ______",
+   "answer": "My friend asked Anna if she went to school on Sunday.",
+   "acceptedAnswers": [
+    "My friend asked Anna if she went to school on Sunday.",
+    "Anna if she went to school on Sunday.",
+    "My friend asked Anna whether she went to school on Sunday.",
+    "Anna whether she went to school on Sunday.",
+    "My friend asked Anna if she went to school on Sundays.",
+    "Anna if she went to school on Sundays.",
+    "My friend asked Anna whether she went to school on Sundays.",
+    "Anna whether she went to school on Sundays."
+   ],
+   "explanation": "Câu hỏi gián tiếp dùng 'if' hoặc 'whether' và đưa chủ ngữ lên trước động từ. Thì hiện tại đơn 'go' lùi thành quá khứ đơn 'went'.",
+   "hint": "Chuyển câu hỏi Yes/No gián tiếp: asked + O + if/whether + S + V (lùi thì quá khứ đơn).",
+   "translation": "Dịch: Bạn tôi hỏi Anna có đi học vào Chủ nhật không."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 54. I am sorry that I can’t come to your party.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish I ______",
+   "answer": "I wish I could come to your party.",
+   "acceptedAnswers": [
+    "I wish I could come to your party.",
+    "could come to your party.",
+    "I wish I were able to come to your party.",
+    "were able to come to your party."
+   ],
+   "explanation": "Lời tiếc nuối 'I am sorry that I can't...' được chuyển sang 'I wish I could + V'. Dạng 'could' diễn tả mong ước có khả năng thực hiện việc nào đó.",
+   "hint": "Dùng câu ước trái với khả năng ở hiện tại: wish + S + could + V_inf.",
+   "translation": "Dịch: Tôi ước mình có thể đến dự tiệc của bạn."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 55. Did you join the English club last year?",
+   "keyword": "",
+   "secondSentenceTemplate": "You took ______",
+   "answer": "You took part in the English club last year, didn't you?",
+   "acceptedAnswers": [
+    "You took part in the English club last year, didn't you?",
+    "part in the English club last year, didn't you?",
+    "You took part in the English club last year, did not you?",
+    "part in the English club last year, did not you?"
+   ],
+   "explanation": "Cụm 'join' được đổi thành 'take part in' chia ở quá khứ đơn 'took part in'. Câu trần thuật khẳng định ở quá khứ đơn đi với câu hỏi đuôi phủ định 'didn't you?'.",
+   "hint": "Chuyển câu hỏi nghi vấn quá khứ đơn sang câu trần thuật kèm câu hỏi đuôi phủ định.",
+   "translation": "Dịch: Bạn đã tham gia câu lạc bộ tiếng Anh năm ngoái, phải không?"
+  }
+ ]
+}

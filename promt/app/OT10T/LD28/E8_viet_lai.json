@@ -1,0 +1,88 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The test I did yesterday was so difficult that I couldn’t finish it in an hour.",
+   "keyword": "",
+   "secondSentenceTemplate": "Yesterday I did such ______",
+   "answer": "Yesterday I did such a difficult test that I couldn’t finish it in an hour.",
+   "acceptedAnswers": [
+    "Yesterday I did such a difficult test that I couldn’t finish it in an hour.",
+    "a difficult test that I couldn’t finish it in an hour.",
+    "Yesterday I did such a difficult test that I couldn't finish it in an hour.",
+    "a difficult test that I couldn't finish it in an hour.",
+    "Yesterday I did such a difficult test that I could not finish it in an hour.",
+    "a difficult test that I could not finish it in an hour."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 08 (form TP.HCM 40 câu)\nChuyển từ so... that sang such... that để nhấn mạnh mức độ gây ra kết quả. Vì test là danh từ đếm được số ít bắt đầu bằng phụ âm nên dùng a trước tính từ difficult.",
+   "hint": "Dùng cấu trúc such + (a/an) + tính từ + danh từ đếm được số ít + that + mệnh đề chỉ kết quả.",
+   "translation": "Dịch: Hôm qua tôi đã làm một bài kiểm tra khó đến mức không thể hoàn thành trong một tiếng."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The last time I saw my uncle was in 1990.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven’t ______",
+   "answer": "I haven’t seen my uncle since 1990.",
+   "acceptedAnswers": [
+    "I haven’t seen my uncle since 1990.",
+    "seen my uncle since 1990.",
+    "I haven't seen my uncle since 1990."
+   ],
+   "explanation": "Câu 'The last time S + V2/ed was in + năm' tương đương với 'S + haven't/hasn't + V3/ed + since + năm'. Cấu trúc này giữ nguyên ý lần gặp gần nhất đã cách đây rất lâu.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định với since + mốc thời gian để diễn tả hành động chưa xảy ra từ đó đến nay.",
+   "translation": "Dịch: Tôi đã không gặp chú mình kể từ năm 1990."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Please don’t play your music so loudly?",
+   "keyword": "",
+   "secondSentenceTemplate": "Would you mind ______",
+   "answer": "Would you mind not playing your music so loudly?",
+   "acceptedAnswers": [
+    "Would you mind not playing your music so loudly?",
+    "not playing your music so loudly?"
+   ],
+   "explanation": "Would you mind luôn đi với danh động từ (V-ing); khi chuyển lời yêu cầu phủ định ('don't play'), ta đặt not ngay trước V-ing. Dấu câu cuối giữ dấu hỏi vì đây là câu hỏi đề nghị.",
+   "hint": "Dùng cấu trúc lịch sự Would you mind (not) + V-ing để yêu cầu hoặc phàn nàn về một hành động.",
+   "translation": "Dịch: Bạn có phiền đừng mở nhạc to như vậy không?"
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Although he is intelligent, he doesn’t do well at school.",
+   "keyword": "",
+   "secondSentenceTemplate": "In ______",
+   "answer": "In spite of his intelligence, he doesn’t do well at school.",
+   "acceptedAnswers": [
+    "In spite of his intelligence, he doesn’t do well at school.",
+    "spite of his intelligence, he doesn’t do well at school.",
+    "In spite of his intelligence, he doesn't do well at school.",
+    "spite of his intelligence, he doesn't do well at school.",
+    "In spite of his intelligence, he does not do well at school.",
+    "spite of his intelligence, he does not do well at school.",
+    "In spite of being intelligent, he doesn’t do well at school.",
+    "spite of being intelligent, he doesn’t do well at school.",
+    "In spite of being intelligent, he doesn't do well at school.",
+    "spite of being intelligent, he doesn't do well at school.",
+    "In spite of being intelligent, he does not do well at school.",
+    "spite of being intelligent, he does not do well at school.",
+    "In spite of the fact that he is intelligent, he doesn’t do well at school.",
+    "spite of the fact that he is intelligent, he doesn’t do well at school.",
+    "In spite of the fact that he is intelligent, he doesn't do well at school.",
+    "spite of the fact that he is intelligent, he doesn't do well at school.",
+    "In spite of the fact that he is intelligent, he does not do well at school.",
+    "spite of the fact that he is intelligent, he does not do well at school."
+   ],
+   "explanation": "Although + mệnh đề được đổi sang In spite of bằng cách dùng danh từ (his intelligence), danh động từ (being intelligent) hoặc mệnh đề danh từ (the fact that he is intelligent). Mệnh đề chính giữ nguyên thì hiện tại đơn.",
+   "hint": "Dùng cụm giới từ nhượng bộ In spite of + cụm danh từ / V-ing / the fact that + mệnh đề.",
+   "translation": "Dịch: Mặc dù thông minh nhưng anh ấy học không tốt ở trường."
+  }
+ ]
+}

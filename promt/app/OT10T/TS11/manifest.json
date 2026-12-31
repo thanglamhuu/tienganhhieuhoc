@@ -1,0 +1,52 @@
+{
+ "lesson": "[Đồng Nai] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đồng Nai",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Đồng Nai năm học 2021–2022: trắc nghiệm, hoàn thành hội thoại, đọc điền từ, đọc hiểu đúng/sai, viết lại câu (36 câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–9. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 10. Từ đồng nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–12. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 13–17. Hoàn thành hội thoại"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–25. Đọc điền từ: The First Films"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc hiểu: đúng hay sai"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–36. Viết lại câu"
+  }
+ ]
+}

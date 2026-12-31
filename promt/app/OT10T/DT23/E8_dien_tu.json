@@ -1,0 +1,71 @@
+{
+ "title": "Câu 31–34. Viết lại câu (không quá bốn từ)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng KHÔNG QUÁ BỐN TỪ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 31. They bought this very expensive house two months ago.\n→ This house, [gap] two months ago, is very expensive.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which they bought",
+      "which was bought"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2026–2027, Sở GD&ĐT tỉnh Gia Lai (đề chính thức, môn Tiếng Anh không chuyên) Dùng \"which they bought\" (chủ động) hoặc \"which was bought\" (bị động) làm mệnh đề quan hệ bổ sung thông tin cho \"This house\"."
+    }
+   ],
+   "hint": "Dùng mệnh đề quan hệ không xác định (có dấu phẩy) để thay thế cho danh từ chỉ vật \"This house\".",
+   "translation": "Dịch: Ngôi nhà này, mà họ đã mua hai tháng trước, rất đắt."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 32. My laptop doesn’t have enough storage space for my files.\n→ I wish my laptop [gap] space for my files.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had enough storage"
+     ],
+     "explanation": "Chuyển \"doesn't have enough storage space\" thành thì quá khứ đơn \"had enough storage\" sau \"wish\" (giữ đủ giới hạn tối đa 4 từ)."
+    }
+   ],
+   "hint": "Câu ước ở hiện tại (\"wish + S + V-ed/quá khứ đơn\") diễn tả điều trái với thực tế hiện tại.",
+   "translation": "Dịch: Tôi ước máy tính xách tay của mình có đủ dung lượng lưu trữ cho các tệp của tôi."
+  },
+  {
+   "id": "e8_3",
+   "sentence": "Câu 33. “Will pollution endanger the wildlife there?” I asked Tom.\n→ I asked Tom if [gap] the wildlife there.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pollution would endanger"
+     ],
+     "explanation": "Lùi thì từ \"will endanger\" sang \"would endanger\" và giữ trật tự chủ ngữ - động từ sau \"if\"."
+    }
+   ],
+   "hint": "Câu tường thuật dạng Yes/No lùi thì (\"will\" -> \"would\") và giữ trật tự câu khẳng định.",
+   "translation": "Dịch: Tôi hỏi Tom liệu ô nhiễm có đe dọa động vật hoang dã ở đó không."
+  },
+  {
+   "id": "e8_4",
+   "sentence": "Câu 34. Mary caught a fever on her travel in Africa last year.\n→ Mary came [gap] on her travel in Africa last year.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "down with a fever",
+      "down with fever"
+     ],
+     "explanation": "\"Catch a fever\" tương đương cụm \"come down with a fever\" (bị sốt), chia quá khứ đơn \"came down with\"."
+    }
+   ],
+   "hint": "Cụm động từ \"come down with + bệnh\" nghĩa là mắc bệnh; chia thì quá khứ đơn theo \"last year\".",
+   "translation": "Dịch: Mary bị sốt trong chuyến đi ở châu Phi năm ngoái."
+  }
+ ]
+}

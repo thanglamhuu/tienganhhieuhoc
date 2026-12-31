@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Bắt đầu bằng lời chào và nhận xét thời tiết (a), sau đó là phản ứng hỏi lại (c), cuối cùng là câu trả lời xác nhận (b).",
+  "explain": "Thứ tự **a-c-b** tự nhiên nhất: Tom chào và nói trời sắp mưa (a), Lisa hỏi lại xem Tom có mang áo mưa không (c), Tom trả lời có (b). Các thứ tự khác bị đảo câu trả lời lên trước câu hỏi hoặc lời chào.",
+  "vi": "Hi, Tom! It looks like it might rain soon. The sky is getting darker. Oh no, I didn't bring my raincoat. Did you bring yours, Lisa? Yes, I have. I checked the weather forecast, and it's supposed to rain later."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi chung về trải nghiệm đến Hà Nội (d), tiếp nối bằng khen khu phố cổ/ẩm thực (c), rồi nhắc hồ Hoàn Kiếm (b) và đồng tình (a).",
+  "explain": "Thứ tự **d-c-b-a** hợp logic nhất: hỏi đã từng đến Hà Nội chưa (d), trả lời có và khen Phố Cổ (c), nhắc đến hồ Hoàn Kiếm ban đêm (b), rồi đồng tình (a). Các phương án khác đưa lời tán đồng (a) hoặc đáp lại (c) lên đầu.",
+  "vi": "Have you ever been to Ha Noi? Yes! The Old Quarter is so vibrant, and the street food is amazing. I heard Hoan Kiem Lake is beautiful at night. It is! The lights, the atmosphere—it's truly magical."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi về chính sách mới (b), nêu quan điểm tích cực (e), phản biện trái chiều (d), bảo vệ quan điểm (c), rồi chốt lại (a).",
+  "explain": "Thứ tự **b-e-d-c-a** mạch lạc nhất: hỏi cảm nhận (b) -> nêu lợi ích (e) -> đặt nghi vấn về sự phản đối (d) -> giải thích thêm (c) -> đồng thuận chốt ý (a). Các phương án khác làm đứt mạch hỏi-đáp hoặc đưa *That makes sense* lên đầu.",
+  "vi": "How do you feel about the new policy at work? I think it could be beneficial for everyone. Really? I've heard some people are not happy about it. Change can be difficult, but I believe it will improve our efficiency. That makes sense. I hope everyone adapts quickly."
+ }
+]

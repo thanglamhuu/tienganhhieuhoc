@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. has helped/ The internet /. / study more effectively/ students",
+   "keyword": "",
+   "secondSentenceTemplate": "The internet ______",
+   "answer": "The internet has helped students study more effectively.",
+   "acceptedAnswers": [
+    "The internet has helped students study more effectively.",
+    "has helped students study more effectively."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 18 (form TP.HCM 40 câu, 2021–2022)\nCâu sử dụng thì hiện tại hoàn thành (has helped) để nói tác động còn kéo dài đến hiện tại. Cấu trúc 'help + O + V(bare)' diễn tả việc hỗ trợ ai làm gì.",
+   "hint": "Dùng thì hiện tại hoàn thành với cấu trúc help + tân ngữ + động từ nguyên mẫu (không to) và trạng từ cách thức.",
+   "translation": "Dịch: Internet đã giúp học sinh học tập hiệu quả hơn."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. the news /./I/ best/ it is/ like watching/ because /very informative",
+   "keyword": "",
+   "secondSentenceTemplate": "I like ______",
+   "answer": "I like watching the news best because it is very informative.",
+   "acceptedAnswers": [
+    "I like watching the news best because it is very informative.",
+    "watching the news best because it is very informative."
+   ],
+   "explanation": "Động từ 'like' đi với danh động từ (watching) để chỉ sở thích chung, 'best' đứng sau tân ngữ để nhấn mạnh mức độ yêu thích nhất. Mệnh đề 'because' nêu lý do.",
+   "hint": "Dùng cấu trúc like + V-ing + trạng từ mức độ (best) và mệnh đề chỉ nguyên nhân với because.",
+   "translation": "Dịch: Tôi thích xem thời sự nhất vì nó rất bổ ích."
+  }
+ ]
+}

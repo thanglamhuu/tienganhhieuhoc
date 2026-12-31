@@ -1,0 +1,78 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần như không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 33. It's a pity. I can't speak English well.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could speak English well.",
+   "acceptedAnswers": [
+    "I wish I could speak English well.",
+    "I could speak English well."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Bình Thuận (đề chính thức)\nCâu gốc nói về sự tiếc nuối ở hiện tại ('can't speak'). Khi viết lại với 'I wish', ta lùi thì 'can't' thành 'couldn't' (hoặc dùng 'could' trong mệnh đề khẳng định).",
+   "hint": "Dùng câu ước ở hiện tại với 'I wish + S + could + V(nguyên mẫu)' để diễn tả điều không thể ở hiện tại.",
+   "translation": "Dịch: Tôi ước mình có thể nói tiếng Anh giỏi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 34. \"You have to wear face masks in public,\" Mary said to her brother.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary told her brother that ______",
+   "answer": "Mary told her brother that he had to wear face masks in public.",
+   "acceptedAnswers": [
+    "Mary told her brother that he had to wear face masks in public.",
+    "he had to wear face masks in public."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi “she had to wear”, đúng là “he had to wear” (Mary nói với em trai “You have to …”).\nTrong câu tường thuật có động từ 'told' ở quá khứ, ta đổi 'you' thành 'he' (chỉ anh/em trai của Mary) và lùi thì 'have to' thành 'had to'.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: đổi đại từ nhân xưng 'you' thành 'he' và lùi thì 'have to' thành 'had to'.",
+   "translation": "Dịch: Mary bảo anh/em trai mình rằng anh ấy phải đeo khẩu trang ở nơi công cộng."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 35. The doctor last met her family two months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "The doctor hasn't ______",
+   "answer": "The doctor hasn't met her family for two months.",
+   "acceptedAnswers": [
+    "The doctor hasn't met her family for two months.",
+    "met her family for two months.",
+    "The doctor has not met her family for two months."
+   ],
+   "explanation": "Cấu trúc 'S last V-ed + khoảng thời gian + ago' tương đương với 'S hasn't/haven't + V3/ed + for + khoảng thời gian'. Ở đây 'two months' là khoảng thời gian nên dùng 'for'.",
+   "hint": "Chuyển từ quá khứ đơn với 'last + V-ed ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Bác sĩ đã không gặp gia đình được hai tháng rồi."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 36. The Mid-Autumn Festival didn't take place because it rained heavily.",
+   "keyword": "",
+   "secondSentenceTemplate": "The heavy rain ______",
+   "answer": "The heavy rain prevented the Mid-Autumn Festival from taking place.",
+   "acceptedAnswers": [
+    "The heavy rain prevented the Mid-Autumn Festival from taking place.",
+    "prevented the Mid-Autumn Festival from taking place.",
+    "The heavy rain stopped the Mid-Autumn Festival from taking place.",
+    "stopped the Mid-Autumn Festival from taking place.",
+    "The heavy rain was the reason why the Mid-Autumn Festival didn’t take place.",
+    "was the reason why the Mid-Autumn Festival didn’t take place.",
+    "The heavy rain was the reason why the Mid-Autumn Festival didn't take place.",
+    "was the reason why the Mid-Autumn Festival didn't take place.",
+    "The heavy rain was the reason for which the Mid-Autumn Festival didn’t take place.",
+    "was the reason for which the Mid-Autumn Festival didn’t take place.",
+    "The heavy rain was the reason for which the Mid-Autumn Festival didn't take place.",
+    "was the reason for which the Mid-Autumn Festival didn't take place."
+   ],
+   "explanation": "Cụm danh từ 'The heavy rain' làm chủ ngữ thay cho mệnh đề nguyên nhân 'it rained heavily'. Cấu trúc 'prevent/stop + tân ngữ + from + V-ing' diễn tả việc ngăn cản điều gì diễn ra.",
+   "hint": "Dùng cấu trúc 'prevent/stop + O + from + V-ing' để diễn tả nguyên nhân làm sự việc không xảy ra.",
+   "translation": "Dịch: Mưa lớn đã ngăn cản Lễ Trung thu diễn ra."
+  }
+ ]
+}

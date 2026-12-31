@@ -1,0 +1,45 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển câu mệnh lệnh nối với 'or' thành câu điều kiện loại 1 ở dạng phủ định.",
+  "explain": "Mệnh đề 'Imperative + or + S + will + V' tương đương với 'If + S + don't/doesn't + V, S + will + V'. Khi không làm điều được khuyên thì hậu quả xấu sẽ xảy ra.",
+  "alt": [
+   "If we don't save wood and paper, we'll destroy our forests some day.",
+   "If we fail to save wood and paper, we will destroy our forests some day."
+  ],
+  "vi": "Nếu chúng ta không tiết kiệm gỗ và giấy, một ngày nào đó chúng ta sẽ phá hủy rừng của mình."
+ },
+ {
+  "n": 2,
+  "check": "Thì của động từ trong đáp án ('thinks/thought') chưa đồng nhất với thì quá khứ ('was') của câu gốc.",
+  "hint": "Dùng cấu trúc chủ ngữ giả 'It's interesting that' kết hợp với mệnh đề quá khứ đơn phù hợp ngữ cảnh gốc.",
+  "explain": "Cấu trúc It + be + adj + that + S + V dùng để nhận xét về một ý tưởng hoặc sự việc. Cần giữ sự nhất quán về thì (quá khứ đơn) với câu gốc.",
+  "alt": [
+   "It's interesting that he thought of making toys from used paper."
+  ],
+  "vi": "Thật thú vị khi anh ấy nghĩ ra việc làm đồ chơi từ giấy đã qua sử dụng."
+ },
+ {
+  "n": 3,
+  "check": "Dùng 'too dirty' trong mệnh đề chỉ nguyên nhân với 'As' hơi thừa/không tự nhiên, nên dùng 'so dirty' hoặc 'very dirty'.",
+  "hint": "Dùng liên từ 'As' mở đầu mệnh đề chỉ nguyên nhân, kết hợp mệnh đề chỉ kết quả không thể bơi.",
+  "explain": "Cấu trúc 'too + adj + (for sb) + to V' có thể chuyển sang mệnh đề nguyên nhân - kết quả với As/Because + S + be + so/very + adj, S + can't/couldn't + V.",
+  "alt": [
+   "As the river is so dirty, we can't swim in it.",
+   "As the river is very dirty, we cannot swim in it."
+  ],
+  "vi": "Vì dòng sông quá bẩn nên chúng ta không thể bơi ở đó."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển cụm 'be good at + V-ing' sang trạng từ chỉ thể cách đi với động từ hoặc danh từ chỉ người.",
+  "explain": "Cấu trúc 'S + be + good at + V-ing' tương đương với 'S + V + adv' (nhấn mạnh cách thức) hoặc 'S + be + a/an + (adj) + N-er' (nhấn mạnh vai trò/năng lực).",
+  "alt": [
+   "Phong was a very good swimmer.",
+   "Phong swam very well."
+  ],
+  "vi": "Phong bơi rất giỏi."
+ }
+]

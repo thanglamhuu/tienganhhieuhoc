@@ -14,7 +14,8 @@
   },
   "E2": {
    "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "6": "⚠️ Đề gốc có B \"won’t you\" cũng dùng được cho câu mệnh lệnh → đổi B thành \"shall you\" để chỉ còn C (will you) theo KEY."
+   "6": "⚠️ Đề gốc có B \"won’t you\" cũng dùng được cho câu mệnh lệnh → đổi B thành \"shall you\" để chỉ còn C (will you) theo KEY.",
+   "4": "⚠️ Mơ hồ: D \"haven't been getting – in\" (hiện tại hoàn thành tiếp diễn) cũng đúng ngữ pháp và tự nhiên với \"lately\". Giữ đáp án gốc B."
   },
   "E3": {
    "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -511,5 +512,14 @@
    ],
    "passage": "The elephant is the largest animal to walk (37) ___. An elephant can carry a load of 1,200 pounds. They eat 300 pounds of food a day. An elephant baby can weigh 200 pounds (38) ___. Elephants can live up to 70 years. Elephants can be trained to carry logs with their trunks. (39) ___. There are two kinds of elephants: the African elephant and the Indian elephant. African elephant can be characterized as larger ears. The African elephant grows up to 10 feet and weighs as much as 12,000 pounds. The Indian elephant grows up to 9 feet tall and weighs up to 800 pounds. (40) ___. Another name for the Indian elephant is the Asian elephant.\n\n(Adapted from Author)"
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "4": {
+    "answer": "B",
+    "hint": "Cụm \"get exercise in\" = tranh thủ tập luyện.",
+    "explain": "\"I **haven't got** any exercise **in** lately\" – get (some exercise) in = sắp xếp được thời gian tập; \"lately\" đi với hiện tại hoàn thành. \"get up\" sai nghĩa; A sai thì (quá khứ hoàn thành)."
+   }
+  }
+ }
 }

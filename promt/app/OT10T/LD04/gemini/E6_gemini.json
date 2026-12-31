@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn 1 để so sánh vẻ đẹp của vùng quê và thị trấn.",
+  "explain": "Đoạn 1 viết \"The country is more beautiful than a town\", nghĩa là vùng quê đẹp hơn thị trấn nên thị trấn không đẹp bằng vùng quê (**True**). Do đó **False** không phù hợp với thông tin bài đọc.",
+  "vi": "Thị trấn không đẹp bằng vùng quê. — Đúng"
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu mở đầu đoạn 2 xem các ngôi làng ở Anh có hoàn toàn giống nhau không.",
+  "explain": "Đoạn 2 nêu \"English villages are not all like...\", tức là không hoàn toàn giống nhau nên nhận định \"completely alike\" là sai (**False**). Do đó **True** không đúng.",
+  "vi": "Các ngôi làng ở Anh hoàn toàn giống nhau. — Sai"
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm câu cuối đoạn 3 nói về khoảng cách từ làng đến các thị trấn nhỏ.",
+  "explain": "Câu cuối đoạn 3 cho biết \"Most villages are so close to some small towns...\", nghĩa là rất gần thị trấn nên không xa (**True**). Do đó **False** không chính xác.",
+  "vi": "Từ hầu hết các ngôi làng đến một số thị trấn nhỏ không xa. — Đúng"
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc vế sau của câu cuối đoạn 3 về việc mua sắm ở cửa hàng trong làng.",
+  "explain": "Đoạn 3 viết người dân đi thị trấn \"to buy what they cannot find in the village shops\", chứng tỏ không thể mua mọi thứ ở tiệm làng (**False**). Do đó **True** là sai.",
+  "vi": "Mọi người có thể mua mọi thứ ở các cửa hàng trong làng. — Sai"
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Khái quát nội dung cả 3 đoạn (nhà cửa, nhà thờ, bãi cỏ trung tâm, tiện nghi và vị trí làng).",
+  "explain": "Cả bài tập trung mô tả đặc điểm, cảnh quan và đời sống của các ngôi làng ở Anh (**to introduce English villages**). Các đáp án A, C, D chỉ nêu ý phụ hoặc không đúng mục đích chính.",
+  "vi": "Chủ đề chính của đoạn văn là giới thiệu các ngôi làng ở Anh."
+ },
+ {
+  "n": 6,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc lại câu cuối đoạn 3 chứa đại từ \"they\" và xác định chủ ngữ chỉ người hành động mua sắm.",
+  "explain": "Trong câu \"...people can go there to buy what they cannot find...\", **they** thay thế cho **people** (những người đi mua sắm). Các lựa chọn A, B, D không thể thực hiện hành động tìm mua hàng.",
+  "vi": "Từ \"they\" đề cập đến mọi người."
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. we/ should/ I/ take a shower/ think/ to save water/ instead of/ a bath.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I think we should take a shower instead of a bath to save water.",
+   "acceptedAnswers": [
+    "I think we should take a shower instead of a bath to save water.",
+    "think we should take a shower instead of a bath to save water."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 14 (form TP.HCM 40 câu)\nCâu đưa ra lời khuyên bằng 'should + V', dùng 'instead of a bath' để chỉ sự thay thế và 'to save water' để nêu mục đích. Trạng ngữ chỉ mục đích có thể đặt ở đầu hoặc cuối câu.",
+   "hint": "Dùng cấu trúc 'I think + S + should + V' để nêu ý kiến, kết hợp 'instead of + N' và 'to + V' chỉ mục đích.",
+   "translation": "Dịch: Tôi nghĩ chúng ta nên tắm vòi sen thay vì tắm bồn để tiết kiệm nước."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. an action plan/ to save/ for/ Work out/ your class/ energy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Work out ______",
+   "answer": "Work out an action plan to save energy for your class.",
+   "acceptedAnswers": [
+    "Work out an action plan to save energy for your class.",
+    "an action plan to save energy for your class."
+   ],
+   "explanation": "Câu mệnh lệnh bắt đầu bằng 'Work out + an action plan', theo sau là 'to save energy' chỉ mục đích và 'for your class' chỉ đối tượng. Có thể đảo 'for your class' lên trước cụm chỉ mục đích nếu muốn nhấn mạnh.",
+   "hint": "Giữ mệnh lệnh thức 'Work out + tân ngữ' rồi đặt cụm chỉ mục đích và cụm 'for your class' ở vị trí tự nhiên.",
+   "translation": "Dịch: Hãy lập một kế hoạch hành động để tiết kiệm năng lượng cho lớp của bạn."
+  }
+ ]
+}

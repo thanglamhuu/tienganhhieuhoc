@@ -1,0 +1,43 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án bị lặp nhiều lần và có bản thiếu giới từ 'to' sau 'replied' (đúng là 'reply to someone/something').",
+  "hint": "Dùng liên từ chỉ nguyên nhân 'Since' ở đầu câu để nối mệnh đề nguyên nhân với mệnh đề kết quả.",
+  "explain": "'Since' đứng đầu mệnh đề chỉ nguyên nhân tương đương 'Therefore' ở câu gốc. Động từ 'reply' cần giới từ 'to' trước tân ngữ 'my invitation'.",
+  "alt": [
+   "Since they haven't replied to my invitation, I think they're not coming to my party."
+  ],
+  "vi": "Vì họ chưa phản hồi lời mời của tôi, tôi nghĩ họ sẽ không đến bữa tiệc của tôi."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chuyển cấu trúc 'too + adj + to V' sang dạng phủ định với 'enough' (not + V + adv + enough + to V).",
+  "explain": "'Too bad to be...' mang nghĩa không đủ năng lực nên đổi sang phủ định dùng 'well enough to be...'. Trạng từ 'well' đứng trước 'enough' và bổ nghĩa cho 'speak English'.",
+  "alt": [
+   "He doesn't speak English well enough to become an interpreter."
+  ],
+  "vi": "Anh ấy không nói tiếng Anh đủ giỏi để làm phiên dịch viên."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển cụm danh từ sau giới từ 'by' thành mệnh đề danh từ theo sau 'disappointed that + S + V'.",
+  "explain": "Cấu trúc 'be disappointed that + clause' dùng để diễn đạt sự thất vọng trước một sự việc. Khi chuyển sang mệnh đề, cần thêm động từ to be ('was') và từ nhấn mạnh ('so'/'very').",
+  "alt": [
+   "I was disappointed that the wine was of such bad quality.",
+   "I was disappointed that the quality of the wine was very bad."
+  ],
+  "vi": "Tôi đã thất vọng vì chất lượng của rượu vang quá tệ."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Viết lại câu mệnh lệnh/lời khuyên có 'or' thành câu điều kiện loại 1 phủ định với 'If + S + don't + V'.",
+  "explain": "Mệnh đề 'or + hậu quả' tương đương điều kiện trái ngược ở hiện tại/tương lai nếu không làm theo lời khuyên. Dùng thì hiện tại đơn phủ định ở mệnh đề 'If' và 'will/won't + V' ở mệnh đề chính.",
+  "alt": [
+   "If we don't set off early, we will get stuck in traffic."
+  ],
+  "vi": "Nếu chúng ta không khởi hành sớm, chúng ta sẽ bị kẹt xe."
+ }
+]

@@ -1,0 +1,45 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Viết câu khẳng định thì quá khứ đơn với trạng từ chỉ thời gian 'yesterday'.",
+  "explain": "Dấu hiệu 'yesterday' yêu cầu chia động từ 'meet' ở quá khứ đơn là 'met'. Cấu trúc câu giữ trật tự S + V2/ed + O.",
+  "alt": [],
+  "vi": "Cô ấy đã gặp anh ấy hôm qua."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng thì hiện tại hoàn thành phủ định với 'recently' và thêm tính từ sở hữu trước 'parents'.",
+  "explain": "Trạng từ 'recently' thường đi với thì hiện tại hoàn thành để chỉ sự việc chưa xảy ra tính đến hiện tại. Danh từ đếm được số nhiều 'parents' cần có tính từ sở hữu 'his' đứng trước.",
+  "alt": [
+   "Nam has not seen his parents recently."
+  ],
+  "vi": "Gần đây Nam chưa gặp bố mẹ."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chia động từ ở thì hiện tại đơn cho chủ ngữ số ít 'Hoa', chú ý chia động từ thứ hai sau 'and'.",
+  "explain": "Câu miêu tả tính cách và thói quen nên dùng thì hiện tại đơn với 'is' và 'helps'. Sau 'and', có thể thêm chủ ngữ 'she' cho rõ ràng hoặc giữ đồng chủ ngữ 'Hoa'.",
+  "alt": [
+   "Hoa is very kind, and always helps other people.",
+   "Hoa is very kind and always helps other people.",
+   "Hoa is very kind, and she always helps others."
+  ],
+  "vi": "Hoa rất tốt bụng và luôn giúp đỡ người khác."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng cấu trúc giả định với 'suggest': S + suggest(s) + (that) + S + (should) + V_inf, và thêm giới từ 'of'.",
+  "explain": "Động từ 'suggest' khi đi với mệnh đề chỉ lời khuyên dùng cấu trúc giả định với '(should) + động từ nguyên mẫu' không chia theo ngôi. Giữa 'the principles' và 'the Five-K message' cần giới từ 'of' để tạo cụm danh từ hoàn chỉnh.",
+  "alt": [
+   "Our government suggests people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+   "Our government suggests that people follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+   "Our government suggested that people should follow the principles of the Five-K message to prevent the Covid-19 pandemic.",
+   "Our government suggested that people follow the principles of the Five-K message to prevent the Covid-19 pandemic."
+  ],
+  "vi": "Chính phủ của chúng ta đề xuất người dân nên tuân thủ các nguyên tắc của thông điệp 5K để phòng chống đại dịch Covid-19."
+ }
+]

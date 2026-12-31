@@ -1,0 +1,97 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Save wood and paper or we’ll destroy our forests some day.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we don’t save wood and paper, we’ll destroy our forests some day.",
+   "acceptedAnswers": [
+    "If we don’t save wood and paper, we’ll destroy our forests some day.",
+    "we don’t save wood and paper, we’ll destroy our forests some day.",
+    "If we don't save wood and paper, we'll destroy our forests some day.",
+    "we don't save wood and paper, we'll destroy our forests some day.",
+    "If we do not save wood and paper, we will destroy our forests some day.",
+    "we do not save wood and paper, we will destroy our forests some day.",
+    "If we don't save wood and paper, we will destroy our forests some day.",
+    "we don't save wood and paper, we will destroy our forests some day.",
+    "If we don’t save wood and paper, we’ll destroy our forest some day.",
+    "we don’t save wood and paper, we’ll destroy our forest some day.",
+    "If we don't save wood and paper, we'll destroy our forest some day.",
+    "we don't save wood and paper, we'll destroy our forest some day."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 11 (form TP.HCM 40 câu, 2021–2022) ⚠️ Key gốc ghi “If we save wood and paper, we’ll destroy our forest some day” (thiếu phủ định, sai nghĩa); sửa thành “If we don’t save wood and paper, …”.\nMệnh đề 'Imperative + or + S + will + V' tương đương với 'If + S + don't/doesn't + V, S + will + V'. Khi không làm điều được khuyên thì hậu quả xấu sẽ xảy ra.",
+   "hint": "Chuyển câu mệnh lệnh nối với 'or' thành câu điều kiện loại 1 ở dạng phủ định.",
+   "translation": "Dịch: Nếu chúng ta không tiết kiệm gỗ và giấy, một ngày nào đó chúng ta sẽ phá hủy rừng của mình."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Thinking of making toys from used paper was his interesting idea.",
+   "keyword": "",
+   "secondSentenceTemplate": "It’s interesting that ______",
+   "answer": "It’s interesting that he thinks of making toys from used paper.",
+   "acceptedAnswers": [
+    "It’s interesting that he thinks of making toys from used paper.",
+    "he thinks of making toys from used paper.",
+    "It's interesting that he thinks of making toys from used paper.",
+    "It’s interesting that he thought of making toys from used paper.",
+    "he thought of making toys from used paper.",
+    "It's interesting that he thought of making toys from used paper."
+   ],
+   "explanation": "Cấu trúc It + be + adj + that + S + V dùng để nhận xét về một ý tưởng hoặc sự việc. Cần giữ sự nhất quán về thì (quá khứ đơn) với câu gốc.",
+   "hint": "Dùng cấu trúc chủ ngữ giả 'It's interesting that' kết hợp với mệnh đề quá khứ đơn phù hợp ngữ cảnh gốc.",
+   "translation": "Dịch: Thật thú vị khi anh ấy nghĩ ra việc làm đồ chơi từ giấy đã qua sử dụng."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. The river is too dirty for us to swim in.",
+   "keyword": "",
+   "secondSentenceTemplate": "As ______",
+   "answer": "As the river is too dirty, we can’t swim in it.",
+   "acceptedAnswers": [
+    "As the river is too dirty, we can’t swim in it.",
+    "the river is too dirty, we can’t swim in it.",
+    "As the river is too dirty, we can't swim in it.",
+    "the river is too dirty, we can't swim in it.",
+    "As the river is too dirty, we can’t swim there.",
+    "the river is too dirty, we can’t swim there.",
+    "As the river is too dirty, we can't swim there.",
+    "the river is too dirty, we can't swim there.",
+    "As the river is very dirty, we can’t swim in it.",
+    "the river is very dirty, we can’t swim in it.",
+    "As the river is very dirty, we can't swim in it.",
+    "the river is very dirty, we can't swim in it.",
+    "As the river is so dirty, we can’t swim in it.",
+    "the river is so dirty, we can’t swim in it.",
+    "As the river is so dirty, we can't swim in it.",
+    "the river is so dirty, we can't swim in it."
+   ],
+   "explanation": "Cấu trúc 'too + adj + (for sb) + to V' có thể chuyển sang mệnh đề nguyên nhân - kết quả với As/Because + S + be + so/very + adj, S + can't/couldn't + V.",
+   "hint": "Dùng liên từ 'As' mở đầu mệnh đề chỉ nguyên nhân, kết hợp mệnh đề chỉ kết quả không thể bơi.",
+   "translation": "Dịch: Vì dòng sông quá bẩn nên chúng ta không thể bơi ở đó."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Phong was very good at swimming.",
+   "keyword": "",
+   "secondSentenceTemplate": "Phong ______",
+   "answer": "Phong swam very well.",
+   "acceptedAnswers": [
+    "Phong swam very well.",
+    "swam very well.",
+    "Phong was a very good swimmer.",
+    "was a very good swimmer."
+   ],
+   "explanation": "Cấu trúc 'S + be + good at + V-ing' tương đương với 'S + V + adv' (nhấn mạnh cách thức) hoặc 'S + be + a/an + (adj) + N-er' (nhấn mạnh vai trò/năng lực).",
+   "hint": "Chuyển cụm 'be good at + V-ing' sang trạng từ chỉ thể cách đi với động từ hoặc danh từ chỉ người.",
+   "translation": "Dịch: Phong bơi rất giỏi."
+  }
+ ]
+}

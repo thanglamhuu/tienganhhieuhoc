@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. in case / are medicine / you have trouble / The most / important things / and money",
+   "keyword": "",
+   "secondSentenceTemplate": "The most ______",
+   "answer": "The most important things are medicine and money in case you have trouble.",
+   "acceptedAnswers": [
+    "The most important things are medicine and money in case you have trouble.",
+    "important things are medicine and money in case you have trouble."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 16 (form TP.HCM 40 câu, 2021–2022)\nCâu sắp xếp theo trật tự S + V + O + mệnh đề trạng ngữ. Cụm 'in case + S + V' đứng cuối để nêu tình huống dự phòng.",
+   "hint": "Ghép cụm chủ ngữ so sánh nhất với động từ 'are', tân ngữ và mệnh đề trạng ngữ chỉ tình huống 'in case'.",
+   "translation": "Dịch: Những thứ quan trọng nhất là thuốc men và tiền bạc phòng khi bạn gặp rắc rối."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Our club / all those / always welcomes / speaking English like you / who love practicing",
+   "keyword": "",
+   "secondSentenceTemplate": "Our club ______",
+   "answer": "Our club always welcomes all those who love practicing speaking English like you.",
+   "acceptedAnswers": [
+    "Our club always welcomes all those who love practicing speaking English like you.",
+    "always welcomes all those who love practicing speaking English like you."
+   ],
+   "explanation": "Cấu trúc S + adv + V + O kết hợp mệnh đề quan hệ 'who + V + V-ing'. Lưu ý 'love practicing speaking English' giữ nguyên trật tự cụm danh động từ.",
+   "hint": "Dùng trạng từ tần suất trước động từ chính và mệnh đề quan hệ 'who' bổ nghĩa cho đại từ chỉ người.",
+   "translation": "Dịch: Câu lạc bộ của chúng tôi luôn chào đón tất cả những ai thích luyện nói tiếng Anh như bạn."
+  }
+ ]
+}

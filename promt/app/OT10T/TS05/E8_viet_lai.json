@@ -1,0 +1,96 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 36. Nobody in this club is taller than him.",
+   "keyword": "",
+   "secondSentenceTemplate": "He is ______",
+   "answer": "He is the tallest in this club.",
+   "acceptedAnswers": [
+    "He is the tallest in this club.",
+    "the tallest in this club.",
+    "He is the tallest person in this club.",
+    "the tallest person in this club.",
+    "He is the tallest member in this club.",
+    "the tallest member in this club.",
+    "He is the tallest person in the club.",
+    "the tallest person in the club."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Quảng Ninh (đề chính thức)\nCâu gốc dùng so sánh hơn phủ định với 'Nobody' nên khi chuyển sang 'He is...' ta dùng so sánh nhất 'the tallest'. Có thể kèm 'person/member/one' trước 'in this club'.",
+   "hint": "Dùng so sánh nhất (the + tính từ ngắn + -est) để diễn đạt người cao nhất trong nhóm.",
+   "translation": "Dịch: Anh ấy là người cao nhất trong câu lạc bộ này."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 37. My mother said: “I am going to meet Mary.”",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother said to ______",
+   "answer": "My mother said to me that she was going to meet Mary.",
+   "acceptedAnswers": [
+    "My mother said to me that she was going to meet Mary.",
+    "me that she was going to meet Mary.",
+    "My mother said to me she was going to meet Mary.",
+    "me she was going to meet Mary."
+   ],
+   "explanation": "Trong câu tường thuật, 'said to' thường đi với tân ngữ người nghe (ví dụ 'me/us/him'); nếu không có tân ngữ thì nên dùng 'said (that)...'. Khi lùi thì, 'am going to meet' đổi thành 'was going to meet'.",
+   "hint": "Chuyển sang câu gián tiếp: lùi thì (am going to -> was going to), đổi đại từ nhân xưng/sở hữu và giữ đúng tân ngữ nếu có.",
+   "translation": "Dịch: Mẹ tôi nói với tôi rằng bà ấy sẽ gặp Mary."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 38. I haven’t seen that man before.",
+   "keyword": "",
+   "secondSentenceTemplate": "It's the first time ______",
+   "answer": "It's the first time I have seen that man.",
+   "acceptedAnswers": [
+    "It's the first time I have seen that man.",
+    "I have seen that man.",
+    "It's the first time I've seen that man.",
+    "I've seen that man.",
+    "It's the first time that I have seen that man.",
+    "that I have seen that man."
+   ],
+   "explanation": "Câu phủ định hiện tại hoàn thành với 'before' tương đương với 'It's the first time' theo sau là mệnh đề thì hiện tại hoàn thành. Có thể thêm 'ever' để nhấn mạnh.",
+   "hint": "Dùng cấu trúc 'It's the first time + S + have/has + V3/ed' để nói về trải nghiệm lần đầu.",
+   "translation": "Dịch: Đây là lần đầu tiên tôi gặp người đàn ông đó."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 39. It’s pointless to complain about her mistakes.",
+   "keyword": "",
+   "secondSentenceTemplate": "There is no point ______",
+   "answer": "There is no point in complaining about her mistakes.",
+   "acceptedAnswers": [
+    "There is no point in complaining about her mistakes.",
+    "in complaining about her mistakes."
+   ],
+   "explanation": "'It's pointless to V' tương đương với 'There is no point in V-ing'. Giới từ 'in' bắt buộc đi với danh động từ (V-ing).",
+   "hint": "Dùng cấu trúc 'There is no point in + V-ing' để diễn đạt việc làm gì đó là vô ích.",
+   "translation": "Dịch: Chẳng có ích gì khi phàn nàn về những lỗi sai của cô ấy."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 40. Since the invention of the computer, people have saved a lot of time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Since ______",
+   "answer": "Since the computer was invented, people have saved a lot of time.",
+   "acceptedAnswers": [
+    "Since the computer was invented, people have saved a lot of time.",
+    "the computer was invented, people have saved a lot of time.",
+    "Since computers were invented, people have saved a lot of time.",
+    "computers were invented, people have saved a lot of time."
+   ],
+   "explanation": "Cấu trúc 'Since + N/NP' có thể viết lại thành mệnh đề trạng ngữ chỉ thời gian với 'Since + S + V(quá khứ đơn)'. Với danh từ 'the invention', dùng bị động 'was invented' sát nghĩa nhất.",
+   "hint": "Đổi cụm danh từ chỉ sự việc sau 'Since' thành mệnh đề 'Since + S + V(quá khứ đơn)' (có thể dùng bị động).",
+   "translation": "Dịch: Kể từ khi máy tính được phát minh, mọi người đã tiết kiệm được rất nhiều thời gian."
+  }
+ ]
+}

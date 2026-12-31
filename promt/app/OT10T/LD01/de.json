@@ -1,0 +1,480 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Practice Test số 01",
+ "order": 901,
+ "description": "Đề luyện thi vào lớp 10 (đề thi thử số 1, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/PRACTICES TEST 1.docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Đầu đề in mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” nhưng ghi “ĐỀ THI THỬ SỐ 1”, không có năm → đề luyện, không gắn nhãn chính thức.",
+  "Câu 3–4 (trọng âm) đề gốc không gạch chân.",
+  "Không bỏ câu nào (đề không có phần nghe, không có viết đoạn văn).",
+  "Bài đọc câu 23–28: sửa lỗi in “by means of email of chatting” → “email or chatting”."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)",
+   "4": "⚠️ Đề gốc phương án B là “Would” – cũng đúng (Would you please send…?), đã đổi thành “Shall” để chỉ còn một đáp án; giữ key A."
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E9": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)"
+  }
+ },
+ "corrections": {
+  "E5": {
+   "4": "B. Would → Shall (tránh hai đáp án đúng)"
+  },
+  "E6": {
+   "5": "closet → closest"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–2. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "c<u>ou</u>nt",
+      "f<u>ou</u>nd",
+      "c<u>ou</u>ld",
+      "s<u>ou</u>nd"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "happen<u>s</u>",
+      "rain<u>s</u>",
+      "cancel<u>s</u>",
+      "stop<u>s</u>"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 3–4. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có trọng âm chính rơi vào vị trí khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác.",
+     [
+      "animal",
+      "holiday",
+      "history",
+      "solution"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác.",
+     [
+      "attend",
+      "arrive",
+      "appear",
+      "borrow"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. People living in the city don’t usually go hiking ___ it is very good for their health.",
+     [
+      "although",
+      "therefore",
+      "however",
+      "because"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. You will be at the meeting tomorrow, ___?",
+     [
+      "don’t you",
+      "will you",
+      "will not you",
+      "won’t you"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. The river ___ flows through my hometown is very polluted now.",
+     [
+      "who",
+      "that",
+      "whose",
+      "where"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. I’m so proud ___ my father and love him so much.",
+     [
+      "in",
+      "at",
+      "of",
+      "with"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. ___ the first and second nights of Passover, people eat a special meal called Seder.",
+     [
+      "At",
+      "In",
+      "On",
+      "Since"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. I don’t like watching sports because some sports are ___.",
+     [
+      "inexpensive",
+      "violent",
+      "informative",
+      "popular"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. All fossil fuels are ___ resources that cannot be replaced after use.",
+     [
+      "unlimited",
+      "renewable",
+      "available",
+      "non-renewable"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. “Would you like some more soup?” – “___”",
+     [
+      "No, thanks. Well done.",
+      "Thank you very much. It is my pleasure.",
+      "That soup tastes very good.",
+      "Uh, well…just a little. Thanks."
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. “I love the song Sorry-Sorry very much” – “___.”",
+     [
+      "So do I",
+      "No, I won’t",
+      "Neither so I",
+      "I am, too"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. Those students are lucky to have such a devoted and ___ teacher.",
+     [
+      "qualify",
+      "qualification",
+      "qualified",
+      "unqualified"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, hình ảnh",
+   "instruction": "Chọn đáp án đúng nhất về ý nghĩa của biển báo / hình ảnh.",
+   "items": [
+    [
+     "Câu 15. What does the sign mean?\n[img:/img/ot10t/LD01_15.png]",
+     [
+      "You can be in the reverse direction.",
+      "You can turn around.",
+      "You cannot be in the reverse direction.",
+      "All vehicles can move on this road."
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. What does the sign mean?\n[img:/img/ot10t/LD01_16.png]",
+     [
+      "You are allowed to move ahead.",
+      "You can turn left.",
+      "The speed limit is 60 km/h.",
+      "You are forbidden to go straight."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ thích hợp cho mỗi chỗ trống.",
+   "passage": "Dear Sir,\n\nI saw your school’s advertisement in today’s edition of the Vietnam News. I am (17) ___ in learning Vietnamese and I (18) ___ like some information about your school.\n\nI speak a little Vietnamese, but I want (19) ___ to read and write it. (20) ___ you please send details of courses and fees? I can complete a (21) ___ Vietnamese test if necessary.\n\nI look forward (22) ___ from you.\n\nYours faithfully,",
+   "items": [
+    [
+     "Câu 17.",
+     [
+      "interest",
+      "interesting",
+      "interested",
+      "interests"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18.",
+     [
+      "would",
+      "will",
+      "could",
+      "should"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19.",
+     [
+      "learn",
+      "learning",
+      "to learning",
+      "to learn"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20.",
+     [
+      "Could",
+      "Shall",
+      "Should",
+      "Must"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21.",
+     [
+      "speaking",
+      "spoken",
+      "speak",
+      "speaks"
+     ],
+     "B"
+    ],
+    [
+     "Câu 22.",
+     [
+      "hear",
+      "hearing",
+      "to hear",
+      "to hearing"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu",
+   "instruction": "Đọc đoạn văn, chọn True / False cho câu 23–26 và chọn đáp án đúng cho câu 27–28.",
+   "passage": "The Internet has rapidly developed and become part of our daily life. It’s a very fast and convenient way to get information. People use the Internet for many purposes: education, communication, entertainment and commerce. The Internet helps people <u>communicate</u> with friends and relatives by means of email or chatting. However, the Internet has limitations. It is time-consuming and costly. It is also dangerous because of virus and bad programs. On the other hand, the Internet users sometimes have to suffer various risks such as spam or electronic junk mail, and personal information leaking. So, while enjoying surfing, be alert!",
+   "items": [
+    [
+     "Câu 23. The Internet is very fast but inconvenient to get information.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. People use the Internet for a few purposes.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. You spend so much time and money using the Internet.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. It is also dangerous because it has virus and bad programs.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What is the closest meaning of the word “communicate”?",
+     [
+      "tell",
+      "shout",
+      "speak",
+      "cry"
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. What is the main idea of the passage?",
+     [
+      "The effect of the Internet on our life",
+      "The bad points of the Internet",
+      "The viruses and spam of the Internet",
+      "All are correct"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 29. ___ food is very convenient for campers. (Can)",
+     [
+      "Canned"
+     ]
+    ],
+    [
+     "Câu 30. Gas and oil ___ always increases in cold weather. (Consume)",
+     [
+      "consumption"
+     ]
+    ],
+    [
+     "Câu 31. His dream is to be an ___ like his father when he grows up. (Economy)",
+     [
+      "economist"
+     ]
+    ],
+    [
+     "Câu 32. Why don’t we ___ after a hard-working week? (Relax)",
+     [
+      "relax"
+     ]
+    ],
+    [
+     "Câu 33. As he was driving ___, the police arrested him. (Care)",
+     [
+      "carelessly"
+     ]
+    ],
+    [
+     "Câu 34. The sky is very ___.The weather is very hot today. (Cloud)",
+     [
+      "cloudless"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. in France/ They/ five million bottles/ next year/ will produce/ of champagne.",
+     "They",
+     [
+      "They will produce five million bottles of champagne in France next year."
+     ]
+    ],
+    [
+     "Câu 36. who says/ and always/ To the one/ what you start/ lose heart/ never/ finish.",
+     "To the one",
+     [
+      "To the one who says never lose heart and always finish what you start."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. Mr. Nam plays soccer very wonderfully.",
+     "Mr. Nam is",
+     [
+      "Mr. Nam is a very wonderful soccer player.",
+      "Mr. Nam is a wonderful soccer player."
+     ]
+    ],
+    [
+     "Câu 38. You’re the worst guitarist in the world.",
+     "No one",
+     [
+      "No one in the world plays the guitar as badly as you do.",
+      "No one in the world plays the guitar as badly as you."
+     ]
+    ],
+    [
+     "Câu 39. Julia has been working for this company for six years.",
+     "Julia started",
+     [
+      "Julia started to work for this company six years ago.",
+      "Julia started working for this company six years ago."
+     ]
+    ],
+    [
+     "Câu 40. I don’t find it difficult to get up early in the morning.",
+     "I am used",
+     [
+      "I am used to getting up early in the morning."
+     ]
+    ]
+   ]
+  }
+ ]
+}

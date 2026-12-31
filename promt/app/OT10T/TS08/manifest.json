@@ -1,0 +1,57 @@
+{
+ "lesson": "[Thanh Hóa] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thanh Hóa",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Thanh Hóa năm học 2021–2022: ngữ âm, chia động từ, biến đổi từ, trắc nghiệm, điền từ cho sẵn, đọc hiểu và viết lại câu (50 câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Trọng âm"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 6–10. Chia động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 11–15. Biến đổi từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–25. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Điền từ cho sẵn: Teenagers and stress"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ: The history of English"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Part-time jobs"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–45. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–50. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

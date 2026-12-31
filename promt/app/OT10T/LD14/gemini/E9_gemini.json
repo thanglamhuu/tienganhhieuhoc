@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng cấu trúc tường thuật lời đề nghị phủ định 'suggest + not + V-ing'.",
+  "explain": "Động từ 'suggest' khi không có tân ngữ chỉ người thường đi với 'V-ing'; dạng phủ định là 'suggest not + V-ing'. Câu giữ nguyên nghĩa khuyên ngăn dùng điện đánh bắt cá.",
+  "alt": [],
+  "vi": "Tôi đề nghị không dùng điện để đánh bắt cá."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chuyển câu mệnh lệnh nối với 'or' thành câu điều kiện loại 1 'If + S + V(hiện tại đơn), S + will/won't + V'.",
+  "explain": "Câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại hoặc tương lai. Tùy cách xử lý vế 'or', mệnh đề 'If' có thể khẳng định (ăn ít thịt hơn) hoặc phủ định (không ăn ít thịt / ăn nhiều thịt).",
+  "alt": [
+   "If you don't eat less meat, you will have high cholesterol in your blood.",
+   "If you eat a lot of meat, you will have high cholesterol in your blood.",
+   "If you eat much meat, you will have high cholesterol in your blood."
+  ],
+  "vi": "Nếu bạn ăn ít thịt hơn, bạn sẽ không bị cholesterol cao trong máu."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển mệnh đề chính sang câu bị động thì quá khứ đơn 'was/were + V3/ed' đi với giới từ 'with'.",
+  "explain": "Cấu trúc chủ động 'fill + tân ngữ' chuyển sang bị động là 'be filled with' (đầy ắp, phủ đầy) chứ không dùng 'by' cho chất/khói. Mệnh đề phụ 'when she woke up' giữ nguyên thì.",
+  "alt": [],
+  "vi": "Các căn phòng đã đầy khói khi cô ấy tỉnh dậy."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng mệnh đề quan hệ xác định (who/whom/that hoặc lược bỏ đại từ quan hệ) làm chủ ngữ chính rồi thêm 'is/was + generous'.",
+  "explain": "Đại từ quan hệ chỉ người làm tân ngữ ('whom', 'who', 'that' hoặc lược bỏ) đứng sau 'The man'. Động từ chính của câu dùng 'is' (sự thật/đặc điểm hiện tại) hoặc 'was' (hòa hợp thì quá khứ của câu gốc).",
+  "alt": [
+   "The man I met on my way home yesterday is generous.",
+   "The man who I met on my way home yesterday is generous.",
+   "The man that I met on my way home yesterday is generous.",
+   "The man whom I met on my way home yesterday was generous.",
+   "The man I met on my way home yesterday was generous."
+  ],
+  "vi": "Người đàn ông mà tôi gặp trên đường về nhà hôm qua rất hào phóng."
+ }
+]

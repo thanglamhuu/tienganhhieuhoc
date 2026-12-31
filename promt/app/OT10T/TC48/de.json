@@ -19,7 +19,8 @@
    "1": "📌 Đề thực chiến số 48 – bộ 50 đề form Hà Nội 2026"
   },
   "E4": {
-   "1": "📌 Đề thực chiến số 48 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 48 – bộ 50 đề form Hà Nội 2026\n⚠️ Phương án D gốc (c – a – b) cũng hợp lý nên đổi thành b – a – c để chỉ còn đáp án C.",
+   "2": "⚠️ Phương án A gốc (“looking forward to growing and developing in my new role”) cũng là câu kết hợp lý; đã sửa A thành ý mâu thuẫn để chỉ còn đáp án B theo KEY."
   },
   "E5": {
    "1": "📌 Đề thực chiến số 48 – bộ 50 đề form Hà Nội 2026"
@@ -35,7 +36,12 @@
    "1": "📌 Đề thực chiến số 48 – bộ 50 đề form Hà Nội 2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E4": {
+   "2": "phương án A: I’m looking forward to growing and developing in my new role. → I’m looking forward to leaving my new role as soon as possible.",
+   "1": "phương án D: c – a – b → b – a – c (thứ tự c–a–b cũng hợp lý)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -235,14 +241,14 @@
       "a – b – c",
       "a – c – b",
       "b – c – a",
-      "c – a – b"
+      "b – a – c"
      ],
      "C"
     ],
     [
      "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
      [
-      "I’m looking forward to growing and developing in my new role.",
+      "I’m looking forward to leaving my new role as soon as possible.",
       "I’m grateful for the opportunity to work at such a great company.",
       "I hope I can get a promotion soon.",
       "I’m still getting used to my new schedule."
@@ -506,5 +512,26 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "3": {
+    "answer": "C",
+    "hint": "Chú ý cụm cố định với “the cooking”: động từ nào kết hợp với “the cooking / the shopping / the washing” để chỉ làm một công việc?",
+    "explain": "Cụm cố định **do the cooking** (nấu nướng) → *Doing the cooking typical foods… lasts 5 hours*. *Making/Preparing/Serving* đi trực tiếp với món ăn (make/prepare/serve food), không đi với **the cooking**."
+   }
+  },
+  "E4": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu kết nên khép lại đoạn văn bằng cảm nhận chung, tích cực về công việc mới và phù hợp với giọng tự tin ở các câu trước. Loại câu trái với sự tự tin đó.",
+    "explain": "Đoạn văn nói công việc mới *challenging but rewarding*, đồng đội *dynamic and supportive*, người viết tự tin sẽ thành công → câu **B** *I’m grateful for the opportunity to work at such a great company* khép lại tự nhiên. **A** (muốn rời vị trí sớm) mâu thuẫn; **C** (mong sớm được thăng chức) lạc ý khi mới bắt đầu; **D** quay lại khó khăn ban đầu, không phải lời kết."
+   },
+   "1": {
+    "answer": "C",
+    "hint": "Tìm câu mở đầu nêu cảm nhận chung khi mới vào nhóm làm việc, rồi đến khó khăn ban đầu, cuối cùng là thái độ hiện tại hướng về tương lai.",
+    "explain": "Thứ tự **b – c – a**: (b) mở đầu bằng niềm vui khi được làm việc trong một nhóm năng động; (c) kể lại những tuần đầu vất vả vì phải thích nghi; (a) kết bằng hiện tại \"vẫn đang học việc\" và tự tin sẽ thành công. Các thứ tự khác làm gián đoạn mạch \"cảm nhận chung → khó khăn ban đầu → hiện tại và tương lai\"."
+   }
+  }
+ }
 }

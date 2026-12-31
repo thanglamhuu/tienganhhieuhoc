@@ -13,7 +13,8 @@
    "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E2": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Mơ hồ: \"On arrival\" cũng đúng, và với người bị vây quanh thì \"crowded by reporters\" (bị phóng viên chen lấn) có thể tự nhiên hơn \"crowded with\" → C cũng hợp lý. Giữ đáp án gốc B."
   },
   "E3": {
    "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -22,7 +23,8 @@
    "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E5": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "5": "⚠️ Mơ hồ: \"basic ingredients\" (D) cũng là cụm phổ biến và hợp nghĩa. Giữ đáp án gốc C."
   },
   "E6": {
    "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -505,5 +507,28 @@
    ],
    "passage": "Scientific research indicated that experiencing bullying has short and longterm physical, psychological, emotional and academic impact on both victims and perpetrators. Victims of bullying reported poor mental and physical health, more symptoms of anxiety, depression; feeling sad, being lonely; vomiting; sleep disturbance; nightmares; body ache; a headache; abdominal pain, and frequent illnesses. More seriously, depression, violent behavior, and substance abuse are among the most mediated factors between bullying and suicide. (37) ___, peer victimization and low academic performance are often correlated because children who are chronically victimized experience negative emotional and psychological outcomes. (38) ___. A recent study among primary school children revealed that verbal bullying among female students was (39) ___ poor academic performance on writing skills. Physical bullying is likely to degrade students’ performance on numeracy, and writing for both males and females. (40) ___, temporary victimization can seriously impair students’ academic performance and achievement."
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "4": {
+    "answer": "B",
+    "hint": "Upon arrival = ngay khi đến; crowded with = đông nghịt.",
+    "explain": "**Upon** arrival (ngay khi vừa đến) + be crowded **with** (đông kín, vây kín bởi). Đáp án gốc chọn B."
+   }
+  },
+  "E5": {
+   "5": {
+    "answer": "C",
+    "hint": "Chỗ trống bổ nghĩa cho \"ingredients\": nước tương, nước mắm, bạc hà, húng quế là những nguyên liệu làm nên hương vị chính của món ăn.",
+    "explain": "**base ingredients** – nguyên liệu nền tạo hương vị chính (nước tương, nước mắm, rau thơm). easy/normal không đi với ingredients theo nghĩa này."
+   }
+  },
+  "E7": {
+   "5": {
+    "answer": "B",
+    "hint": "Đoạn 3: \"Amy is more optimistic\" và kết bằng \"which is great\".",
+    "explain": "Sự lo ngại \"might run out of clothes\" là của tác giả; Amy thì lạc quan và nói \"**which is great**\", không bày tỏ nghi ngờ nào → **wholly optimistic**."
+   }
+  }
+ }
 }

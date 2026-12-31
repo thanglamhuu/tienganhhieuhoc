@@ -1,0 +1,490 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19",
+ "order": 939,
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 19 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/Đề thi thử vào 10 môn tiếng anh 2022 (19).docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Câu 3: sửa đáp án gốc C → A (xem item_notes).",
+  "Câu 33–34: tệp gốc in dính hai câu trên một dòng, đã tách.",
+  "Câu 15–16: bỏ nhãn “(A)”, “(B)” chỉ ảnh trong đề gốc; câu 16 “At the public” → “At the public place”. Câu 24: “Leaning” → “Learning”.",
+  "Đề in tiêu đề mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” để trống, là đề thi thử (“Đề theo cấu trúc mới Format 40 câu”), không phải đề của Sở → không gắn nhãn."
+ ],
+ "item_notes": {
+  "E1": {
+   "3": "⚠️ Đáp án gốc ghi C (appliance). festival /ˈfestɪvl/ nhấn âm 1; attendance, appliance, material đều nhấn âm 2 → A.",
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)",
+   "6": "⚠️ Giữ đáp án gốc A (pollutants): động từ số nhiều “are” đòi danh từ số nhiều; “pollution” không đếm được sẽ đi với “is”."
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)"
+  }
+ },
+ "corrections": {
+  "E5": {
+   "2": "Leaning online → Learning online"
+  },
+  "E3": {
+   "2": "At the public → At the public place"
+  },
+  "E4": {
+   "6": "are really alarming problem → are a really alarming problem"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "enou<u>gh</u>",
+      "althou<u>gh</u>",
+      "lau<u>gh</u>",
+      "cou<u>gh</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "book<u>s</u>",
+      "club<u>s</u>",
+      "hat<u>s</u>",
+      "stamp<u>s</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm khác.",
+     [
+      "festival",
+      "attendance",
+      "appliance",
+      "material"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm khác.",
+     [
+      "abroad",
+      "volume",
+      "compose",
+      "reduce"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. The tables ___ with cloth.",
+     [
+      "have covered",
+      "covered",
+      "to be covered",
+      "were covered"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. You should pay ___ to what the instructor is saying.",
+     [
+      "attendance",
+      "intention",
+      "conservation",
+      "attention"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. The jokes Jack tells are as old as ___.",
+     [
+      "the earth",
+      "the mountains",
+      "the oceans",
+      "the hills"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. He used to ___ full time, but now he is a part-time worker.",
+     [
+      "working",
+      "work",
+      "worked",
+      "works"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. We often take part in many cultural ___ at school.",
+     [
+      "decorations",
+      "attractions",
+      "activities",
+      "explorers"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. This restaurant has the ___ for serving some of Korean food.",
+     [
+      "dependence",
+      "encouragement",
+      "dynamite",
+      "reputation"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. They have ___ with her since she went to Berlin.",
+     [
+      "visited",
+      "invited",
+      "corresponded",
+      "exchanged"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. Some people ___ the tourist attractions as they littered, picked flowers and walked on the grass.",
+     [
+      "foamed",
+      "protected",
+      "spoiled",
+      "preserved"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. Innovations can save money ___ conserve the Earth’s resources.",
+     [
+      "as well as",
+      "as long as",
+      "as soon as",
+      "as much as"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. - Ben: “Thank you so much for a lovely party.” - Christina: “ ___.”",
+     [
+      "Thanks",
+      "Have a good day",
+      "You’re welcome",
+      "Cheers"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, tranh, thông báo",
+   "instruction": "Chọn đáp án đúng nhất với nghĩa của biển báo / tranh / thông báo.",
+   "items": [
+    [
+     "Câu 15. On the way, you can see this sign and it warns that ___.\n[img:/img/ot10t/LD39_15.jpeg]",
+     [
+      "You must be careful with drunk drivers.",
+      "You should be careful since there is a pub ahead.",
+      "You shouldn’t drive under influence of drugs.",
+      "You mustn’t drive a car or ride a motorbike after drinking beer or wine."
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. At the public place we can see this sign, it means ___.\n[img:/img/ot10t/LD39_16.png]",
+     [
+      "You should not make this place tidy.",
+      "Putting unused things into the garbage dump is necessary.",
+      "Recycling is very important to protect the environment.",
+      "You shouldn’t throw your garbage here."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ: Environmental pollution in big cities",
+   "instruction": "Đọc đoạn văn và chọn đáp án phù hợp cho mỗi chỗ trống.",
+   "passage": "In recent years, the problem of environmental pollution has (17) ___ a serious situation in big cities of our country. Why? - Nowadays, we are living in a city with an increase in population, so domestic waste is the first reason. Then many people’s social (18) ___ is not high. In several areas, they throw trash on the street or onto the rivers. It is easy for us to see rubbish of all kinds (19) ___ on the water. Moreover, many uncultured people even “make water” in the public place. Secondly, our city is overloaded with vehicles that expel all (20) ___ and dust from them. This contributes to the heat of the air, and causes pollution. Thirdly, in several places, trees (21) ___ cut down to have room for buildings, hotels, or supermarkets. This makes the atmosphere in our city muggy and stuffy as well. Also, many factories send out waste into the rivers or poisonous gas into the air. Finally, the drainage system in our city is very old and downgrade, so it’s always flooded whenever it rains. In conclusion, air (22) ___ in the cities are a really alarming problem now! What do you think about this?",
+   "items": [
+    [
+     "Câu 17. Chỗ trống (17)",
+     [
+      "became",
+      "become",
+      "to become",
+      "becoming"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Chỗ trống (18)",
+     [
+      "compliment",
+      "announcement",
+      "authority",
+      "consciousness"
+     ],
+     "D"
+    ],
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "disappointing",
+      "saving",
+      "floating",
+      "consuming"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "smoke",
+      "doll",
+      "dormitory",
+      "existence"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "to be",
+      "have been",
+      "having been",
+      "to have been"
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "pollutants",
+      "polluting",
+      "polluted",
+      "pollution"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu: Online learning",
+   "instruction": "Đọc đoạn văn; câu 23–26 chọn True (đúng) hoặc False (sai), câu 27–28 chọn đáp án đúng.",
+   "passage": "Nowadays, with the help of Communication Technology, it is much easier for us to study or improve our knowledge. One way to do that is online learning in which people from one country can attend a college or university in another. Online learning is very convenient and cheap because we just stay at home and use a computer. Many universities in the world have been offering online classes for a number of years, and many students who have taken online classes say that they like them so much. Only reason is because they do not have to travel to a building at a busy timetable to listen to a professor. In addition, learning online programs is also diverse, so learners can receive programs for all levels from a distance education. Some online programs are very good and believable. They provide students with all information they need to finish their course. However, you should not send money to any schools that say you can get a college degree without doing any work. These online courses might be illegal organizations. So, thinking carefully is necessary before getting an education online. Be alert!",
+   "items": [
+    [
+     "Câu 23. Online learning course is one of convenient ways to study more.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Learning online and learning at traditional classes are useless and uneasy.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. All of the students all over the world have taken online classes.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. The online programs are so believable that the students can have them to complete their courses.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What is the passage mainly about?- It’s about ___.",
+     [
+      "studying abroad",
+      "lacking of attention to distance education",
+      "online learning",
+      "how to study well"
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. It can be inferred from the passage that illegal organizations have ___.",
+     [
+      "not been allowed by the law",
+      "had strong connections with the law",
+      "had a good reputation",
+      "been the best courses to participate in"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 29. The ___ of the model attracts us much. (EFFICIENT)",
+     [
+      "efficiency"
+     ]
+    ],
+    [
+     "Câu 30. It is suggested that he ___ here now. (BE)",
+     [
+      "be/should be"
+     ]
+    ],
+    [
+     "Câu 31. Would you mind not ___ on the radio until I’ve finished with this phone call? (TURN)",
+     [
+      "turning"
+     ]
+    ],
+    [
+     "Câu 32. There is a ___ of 20% in the amount of money available for buying new books. (REDUCE)",
+     [
+      "reduction"
+     ]
+    ],
+    [
+     "Câu 33. He is an ___ doctor who just graduated from the medical school last year. (EXPERIENCE)",
+     [
+      "inexperienced"
+     ]
+    ],
+    [
+     "Câu 34. The new method enables us to do our jobs ___. (EFFECT)",
+     [
+      "effectively"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. pass overland / . / shaped storms / below a thunderstorm / are funnel / Tornadoes / which",
+     "Tornadoes",
+     [
+      "Tornadoes are funnel shaped storms which pass overland below a thunderstorm."
+     ]
+    ],
+    [
+     "Câu 36. that people / The bus / . / very often / means of transport / take it / an inexpensive / is such",
+     "The bus",
+     [
+      "The bus is such an inexpensive means of transport that people take it very often."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. Lan said to them, “Let’s wash our hands before meals to avoid being infected with corona virus.”",
+     "Lan suggested that",
+     [
+      "Lan suggested that their hands should be washed before meals to avoid being infected with corona virus.",
+      "Lan suggested that they should wash their hands before meals to avoid being infected with corona virus.",
+      "Lan suggested that they wash their hands before meals to avoid being infected with corona virus.",
+      "Lan suggested that we should wash our hands before meals to avoid being infected with corona virus."
+     ]
+    ],
+    [
+     "Câu 38. Do you know the man who sat next to me at the birthday party last night?",
+     "You know",
+     [
+      "You know the man who sat next to me at the birthday party last night, don’t you?",
+      "You know the man who sat next to me at the birthday party last night, don't you?"
+     ]
+    ],
+    [
+     "Câu 39. I haven’t been to the cinema for two months.",
+     "The last",
+     [
+      "The last time I went to the cinema was two months ago."
+     ]
+    ],
+    [
+     "Câu 40. We couldn’t go to school because of COVID-19.",
+     "COVID-19",
+     [
+      "COVID-19 prevented us from going to school.",
+      "COVID-19 stopped us from going to school.",
+      "COVID-19 kept us from going to school."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E4": {
+   "6": {
+    "answer": "A",
+    "hint": "Nhìn động từ đi sau chỗ trống trong câu kết: nó chia số ít hay số nhiều? Chọn danh từ hợp với cách chia đó.",
+    "explain": "Câu kết: *air (22) ___ in the cities **are** a really alarming problem* → động từ **are** số nhiều nên cần danh từ số nhiều **pollutants** (chất gây ô nhiễm) → *air pollutants* (A). **Pollution** không đếm được sẽ đi với *is*; **polluting**, **polluted** không phải danh từ."
+   },
+   "1": {
+    "answer": "B",
+    "hint": "Nhìn trợ động từ đứng trước chỗ trống để biết động từ cần chia ở thì nào, rồi chọn đúng dạng của động từ đó.",
+    "explain": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)\nThì hiện tại hoàn thành **has + V3/PP** dùng **become**. **Became** là quá khứ đơn, **to become** và **becoming** không đi trực tiếp sau **has**."
+   }
+  }
+ }
+}

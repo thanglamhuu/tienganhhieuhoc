@@ -1,0 +1,85 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. “Where does your father work now?” The teacher asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked me ______",
+   "answer": "The teacher asked me where my father worked then.",
+   "acceptedAnswers": [
+    "The teacher asked me where my father worked then.",
+    "where my father worked then.",
+    "The teacher asked me where my father worked.",
+    "where my father worked."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)\nCâu hỏi trực tiếp ở thì hiện tại đơn 'does ... work' lùi về quá khứ đơn 'worked' và giữ trật tự khẳng định 'my father worked'. Trạng từ 'now' đổi thành 'then' (hoặc có thể lược bỏ).",
+   "hint": "Dùng câu gián tiếp với từ để hỏi (Wh-question): S + asked + O + Wh-word + S + V (lùi thì và đổi trạng từ thời gian).",
+   "translation": "Dịch: Thầy/Cô giáo hỏi tôi bố tôi làm việc ở đâu khi đó."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Though the performance is good, she lost the match.",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite her good performance, she lost the match.",
+   "acceptedAnswers": [
+    "Despite her good performance, she lost the match.",
+    "her good performance, she lost the match.",
+    "Despite the good performance, she lost the match.",
+    "the good performance, she lost the match.",
+    "Despite performing well, she lost the match.",
+    "performing well, she lost the match.",
+    "Despite the fact that the performance was good, she lost the match.",
+    "the fact that the performance was good, she lost the match."
+   ],
+   "explanation": "'Despite' không đi trực tiếp với mệnh đề mà cần danh từ, cụm danh từ (như 'the good performance'), V-ing hoặc 'the fact that'. Khi viết lại, nên giữ sự thống nhất về thì với mệnh đề chính 'she lost'.",
+   "hint": "Dùng giới từ 'Despite' + cụm danh từ / V-ing / 'the fact that + mệnh đề' để diễn tả sự nhượng bộ.",
+   "translation": "Dịch: Mặc dù màn trình diễn tốt, cô ấy vẫn thua trận."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. My friend Tom can compose songs. He sings Western folk songs very well.",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend Tom ______",
+   "answer": "My friend Tom, who sings Western folk songs very well, can compose songs.",
+   "acceptedAnswers": [
+    "My friend Tom, who sings Western folk songs very well, can compose songs.",
+    ", who sings Western folk songs very well, can compose songs."
+   ],
+   "explanation": "Vì 'My friend Tom' đã được xác định rõ nên dùng mệnh đề quan hệ không xác định có hai dấu phẩy bao quanh. Đại từ 'who' thay thế cho 'He' và đứng ngay sau chủ ngữ chính.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với 'who' (có dấu phẩy) để bổ sung thông tin cho danh từ riêng đã xác định.",
+   "translation": "Dịch: Bạn Tom của tôi, người hát rất hay các bài dân ca phương Tây, có thể sáng tác nhạc."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I’ve never read such an interesting book before.",
+   "keyword": "",
+   "secondSentenceTemplate": "It’s ______",
+   "answer": "It’s the first time I have read such an interesting book.",
+   "acceptedAnswers": [
+    "It’s the first time I have read such an interesting book.",
+    "the first time I have read such an interesting book.",
+    "It's the first time I have read such an interesting book.",
+    "It’s the first time I have ever read such an interesting book.",
+    "the first time I have ever read such an interesting book.",
+    "It's the first time I have ever read such an interesting book.",
+    "It’s the first time I’ve ever read such an interesting book.",
+    "the first time I’ve ever read such an interesting book.",
+    "It's the first time I've ever read such an interesting book.",
+    "It’s the first time I’ve read such an interesting book.",
+    "the first time I’ve read such an interesting book.",
+    "It's the first time I've read such an interesting book."
+   ],
+   "explanation": "Câu 'I've never read ... before' tương đương với trải nghiệm lần đầu tiên trong đời nên viết lại bằng 'It's the first time + hiện tại hoàn thành'. Lưu ý bỏ 'before' để tránh lặp nghĩa.",
+   "hint": "Dùng cấu trúc 'It's the first time + S + have/has (ever) + V3/ed' để chuyển câu phủ định với 'never ... before'.",
+   "translation": "Dịch: Đây là lần đầu tiên tôi đọc một cuốn sách thú vị như vậy."
+  }
+ ]
+}

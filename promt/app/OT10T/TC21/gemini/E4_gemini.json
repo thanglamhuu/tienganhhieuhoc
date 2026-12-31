@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Sắp xếp theo trình tự thời gian: mở đầu ngày mới -> sự cố hỏng tàu lượn -> chờ đợi rồi chơi vui trở lại.",
+  "explain": "**b** mở đầu ngày đẹp trời, **a** nêu sự cố tàu lượn hỏng và phải chờ hơn một tiếng, **c** kết thúc chuỗi sự việc khi tàu chạy lại và mọi người vui vẻ. Các thứ tự khác làm đứt gãy nhân - quả.",
+  "vi": "Ngày hôm đó bắt đầu thật hoàn hảo với nắng đẹp và ai cũng háo hức vui chơi. Tất cả chúng tôi đã sẵn sàng đi tàu lượn siêu tốc, nhưng rồi trò chơi bất ngờ hỏng và chúng tôi phải chờ hơn một tiếng để sửa. Cảm giác như chờ mãi, nhưng cuối cùng tàu lượn cũng chạy lại và chúng tôi đã có khoảng thời gian tuyệt vời!"
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Tìm câu kết chốt lại cảm xúc tích cực dù có sự cố trì hoãn ở câu 17.",
+  "explain": "**In spite of the unexpected delay, it was still a memorable day out for the whole family** tổng kết trọn vẹn câu chuyện về sự cố chờ đợi ở đoạn trước. **A** mâu thuẫn với việc *had a blast*, **C** nhắc chuyện nắng nóng chưa đề cập, **D** thiếu sự gắn kết trực tiếp với sự cố delay.",
+  "vi": "Bất chấp sự trì hoãn bất ngờ, đó vẫn là một ngày đi chơi đáng nhớ cho cả gia đình."
+ }
+]

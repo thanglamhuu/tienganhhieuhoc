@@ -15,10 +15,12 @@
    "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
   },
   "E3": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Mơ hồ: \"at the City Museum shop\" (A) cũng đúng. Giữ đáp án gốc D (in)."
   },
   "E4": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"I will never forget it.\" (D) cũng hợp, thậm chí sát ý \"unforgettable / exciting experiences\". Giữ đáp án gốc A."
   },
   "E5": {
    "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
@@ -505,5 +507,26 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "C",
+    "hint": "Người đọc tất nhiên đã nói một thứ tiếng; thông báo hỏi họ có nói thêm thứ tiếng nữa không.",
+    "explain": "**another language** = một ngôn ngữ khác (ngoài tiếng mẹ đẻ/tiếng Anh), khớp với câu sau cần người nói tiếng Pháp, Tây Ban Nha hoặc Đức. **any language** và **a language** vô nghĩa vì ai cũng nói được ít nhất một ngôn ngữ; **some** không đi với danh từ đếm được số ít trong câu hỏi này."
+   },
+   "4": {
+    "answer": "D",
+    "hint": "Chọn giới từ chỉ vị trí làm việc bên trong cửa hàng của bảo tàng.",
+    "explain": "**in the City Museum shop** = làm việc trong cửa hàng của bảo tàng. **to** chỉ hướng, **by** chỉ bên cạnh/phương tiện. **at** cũng có thể dùng với địa điểm, nhưng đáp án của đề là **in**."
+   }
+  },
+  "E4": {
+   "2": {
+    "answer": "A",
+    "hint": "Chọn câu nhận xét chung về chuyến đi, hợp với câu \"I haven't had many exciting experiences like that before.\"",
+    "explain": "**It was so relaxing.** khép lại đoạn bằng cảm nhận chung về chuyến cắm trại. **B** (mong gặp lại \"them\") không có người nào được nhắc đến, **C** nói về dự định. **D** cũng hợp nghĩa nhưng đáp án của đề là **A**."
+   }
+  }
+ }
 }

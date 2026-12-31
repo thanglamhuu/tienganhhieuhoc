@@ -1,0 +1,87 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. She has to finish all the reports before 5 pm today.",
+   "keyword": "",
+   "secondSentenceTemplate": "All the reports ______",
+   "answer": "All the reports have to be finished before 5 pm today.",
+   "acceptedAnswers": [
+    "All the reports have to be finished before 5 pm today.",
+    "have to be finished before 5 pm today."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 02 (form TP.HCM 40 câu, 2021–2022)\nKhi đưa tân ngữ 'All the reports' lên làm chủ ngữ, ta dùng dạng bị động 'have to be finished'. Các trạng từ chỉ thời gian và nơi chốn giữ nguyên ở cuối câu.",
+   "hint": "Chuyển sang câu bị động với động từ khuyết thiếu 'have to + be + V3/ed'.",
+   "translation": "Dịch: Tất cả các báo cáo phải được hoàn thành trước 5 giờ chiều hôm nay."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Tom often falls asleep while the teacher is explaining the lesson.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom’s teacher wishes ______",
+   "answer": "Tom’s teacher wishes he didn’t often fall asleep while she is explaining the lesson.",
+   "acceptedAnswers": [
+    "Tom’s teacher wishes he didn’t often fall asleep while she is explaining the lesson.",
+    "he didn’t often fall asleep while she is explaining the lesson.",
+    "Tom's teacher wishes he didn't often fall asleep while she is explaining the lesson.",
+    "Tom’s teacher wishes he didn’t often fall asleep while he is explaining the lesson.",
+    "he didn’t often fall asleep while he is explaining the lesson.",
+    "Tom's teacher wishes he didn't often fall asleep while he is explaining the lesson.",
+    "Tom’s teacher wishes he wouldn’t often fall asleep while she is explaining the lesson.",
+    "he wouldn’t often fall asleep while she is explaining the lesson.",
+    "Tom's teacher wishes he wouldn't often fall asleep while she is explaining the lesson.",
+    "Tom’s teacher wishes he wouldn’t often fall asleep while he is explaining the lesson.",
+    "he wouldn’t often fall asleep while he is explaining the lesson.",
+    "Tom's teacher wishes he wouldn't often fall asleep while he is explaining the lesson."
+   ],
+   "explanation": "Để diễn tả mong ước về một thói quen hiện tại không như ý, ta dùng 'wish + S + didn't + V' hoặc 'wouldn't + V'. Mệnh đề phụ 'while...' giữ thì hiện tại tiếp diễn để nêu bối cảnh diễn ra hành động.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish + S + V2/ed (hoặc would + V)' cho tình huống trái với thực tế.",
+   "translation": "Dịch: Giáo viên của Tom ước rằng cậu ấy không thường xuyên ngủ gật trong lúc cô đang giảng bài."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. We last wrote to each other a year ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have ______",
+   "answer": "We have not written to each other for a year.",
+   "acceptedAnswers": [
+    "We have not written to each other for a year.",
+    "not written to each other for a year.",
+    "We haven't written to each other for a year.",
+    "n't written to each other for a year.",
+    "We haven’t written to each other for a year.",
+    "n’t written to each other for a year."
+   ],
+   "explanation": "Cấu trúc 'S + last + V2/ed + khoảng thời gian + ago' tương đương với 'S + have/has not + V3/ed + for + khoảng thời gian'. Cụm 'a year ago' đổi thành 'for a year'.",
+   "hint": "Chuyển từ quá khứ đơn với 'last + V2/ed ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Chúng tôi đã không viết thư cho nhau được một năm rồi."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. “Are you going to apply for the exchange student program in our school next year?” said Hoa to Nam.",
+   "keyword": "",
+   "secondSentenceTemplate": "Hoa asked Nam ______",
+   "answer": "Hoa asked Nam if he was going to apply for the exchange student program in their school the next year.",
+   "acceptedAnswers": [
+    "Hoa asked Nam if he was going to apply for the exchange student program in their school the next year.",
+    "if he was going to apply for the exchange student program in their school the next year.",
+    "Hoa asked Nam if he was going to apply for the exchange student program in their school the following year.",
+    "if he was going to apply for the exchange student program in their school the following year.",
+    "Hoa asked Nam whether he was going to apply for the exchange student program in their school the next year.",
+    "whether he was going to apply for the exchange student program in their school the next year.",
+    "Hoa asked Nam whether he was going to apply for the exchange student program in their school the following year.",
+    "whether he was going to apply for the exchange student program in their school the following year."
+   ],
+   "explanation": "Câu hỏi Yes/No chuyển sang gián tiếp dùng 'if/whether + S + V (lùi thì)'. 'Are you going to' lùi thành 'he was going to', 'our' thành 'their', và 'next year' thành 'the next/following year'.",
+   "hint": "Dùng câu gián tiếp với 'if/whether', lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi đại từ, trạng từ thời gian.",
+   "translation": "Dịch: Hoa hỏi Nam liệu cậu ấy có định nộp đơn vào chương trình trao đổi học sinh ở trường của họ vào năm sau hay không."
+  }
+ ]
+}

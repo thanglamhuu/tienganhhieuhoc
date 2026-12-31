@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Bắt đầu bằng tin vui của Jake (**c**), tiếp theo là lời khen/phản hồi (**a**), rồi lời cảm ơn (**b**).",
+  "explain": "**c-a-b** tạo hội thoại tự nhiên: Jake báo tin rủ được cô ấy đi chơi (**c**), người kia khen ngợi (**a**), Jake cảm ơn và bày tỏ háo hức (**b**). Các thứ tự khác làm đứt mạch hỏi - đáp.",
+  "vi": "Cuối cùng tớ cũng rủ cô ấy đi chơi rồi, và cô ấy đồng ý! - Tuyệt thật đấy, Jake! Tớ đoán là cậu thích cô ấy lắm. - Cảm ơn nhé! Tớ háo hức xem chuyện này sẽ đi đến đâu."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi xin lời khuyên ăn uống lành mạnh (**c**), nhận gợi ý (**d**), chuyển sang hỏi về vận động (**a**) rồi chốt bằng lời khuyên (**b**).",
+  "explain": "**c-d-a-b** đúng trình tự hai lượt hỏi - đáp: hỏi mẹo ăn uống (**c**) -> gợi ý đổi nước ngọt lấy nước lọc (**d**) -> hỏi về tập thể dục (**a**) -> gợi ý đi bộ 10 phút mỗi ngày (**b**). Các lựa chọn khác đảo lộn câu hỏi và câu trả lời.",
+  "vi": "Dạo này tớ đang cố ăn uống lành mạnh hơn. Có mẹo nào không? - Bắt đầu từ những thay đổi nhỏ, như đổi nước ngọt lấy nước lọc. - Nghe hợp lý đấy! Còn tập thể dục thì sao? - Đi bộ chỉ 10 phút mỗi ngày cũng có thể tạo ra khác biệt lớn!"
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng câu xác nhận kế hoạch (**d**), xác nhận đồng ý (**e**), nêu hoạt động (**a**), bổ sung đồ mang theo (**b**), kết thúc bằng sự mong chờ (**c**).",
+  "explain": "**d-e-a-b-c** liên kết chặt chẽ từ xác nhận chuyến đi (**d** -> **e**) đến lên kế hoạch đạp xe (**a**), chuẩn bị đồ ăn nhẹ (**b**) và chốt cảm xúc (**c**). Các đáp án khác đặt câu phản hồi trước câu hỏi hoặc làm đứt mạch kế hoạch.",
+  "vi": "Chuyến đi hồ Tây thứ Bảy này vẫn giữ nguyên chứ? - Chắc chắn rồi! Tớ rất mong chờ đấy. - Tuyệt! Mình có thể thuê xe đạp và đạp quanh hồ. - Nghe vui đấy! Tớ sẽ mang ít đồ ăn nhẹ cho chúng mình. - Hoàn hảo! Tớ không thể đợi thêm cho một ngày thư giãn."
+ }
+]

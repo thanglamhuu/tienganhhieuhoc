@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Bắt đầu bằng lời chào hỏi (b), sau đó là lời đáp lại kèm câu hỏi ngược lại (c), cuối cùng là chia sẻ sở thích (a).",
+  "explain": "Thứ tự **b-c-a** tạo hội thoại tự nhiên: Khanh chào Emma (b) -> Emma cảm ơn và hỏi lại (c) -> Khanh nói về sở thích làm vườn (a). Các thứ tự khác đảo lộn lời chào hoặc câu trả lời.",
+  "vi": "Chào Emma! Rất vui gặp cậu, trông cậu thật rạng rỡ! — Chào Khanh! Cảm ơn nhé, dạo này tớ ra ngoài nhiều hơn. Còn cậu thì sao? — Tớ mới bắt đầu sở thích mới: làm vườn!"
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "Lỗi in ở câu b: 'two month ago' thiếu 's' (đúng phải là 'two months ago').",
+  "hint": "Mở đầu bằng câu hỏi thăm lâu ngày không gặp (d), trả lời và nêu lý do chuyển nhà (a), liên hệ đến câu lạc bộ (c), rồi xác nhận (b).",
+  "explain": "Chuỗi **d-a-c-b** mạch lạc theo quan hệ nhân - quả: hỏi thăm (d) -> báo tin chuyển nhà (a) -> giải thích lý do ít gặp ở CLB Đọc sách (c) -> xác nhận lần cuối đến đó (b). Lưu ý câu b có lỗi chính tả *two month ago* (thiếu *s*).",
+  "vi": "Chào Mi, lâu rồi không gặp, dạo này sao rồi? — Mình khỏe, cảm ơn. À, tháng trước nhà mình chuyển ra ngoại ô. — Ồ, thảo nào mình ít thấy cậu ở CLB Đọc sách. — Ừ, lần cuối mình tới đó là hai tháng trước."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Nêu dự định đi Nhật (a), hỏi lý do (b), nêu lý do (d), hỏi tiếp về địa điểm (c), cuối cùng chúc chuyến đi (e).",
+  "explain": "Thứ tự **a-b-d-c-e** giữ đúng mạch triển khai ý: công bố kế hoạch (a) -> hỏi lý do (b) -> trả lời lý do (d) -> hỏi chi tiết lịch trình (c) -> chúc mừng (e). Các phương án khác làm đứt mạch hỏi - đáp.",
+  "vi": "Mình định đi Nhật vào hè tới. — Sao lại là Nhật? — Mình luôn bị cuốn hút bởi văn hóa và lịch sử Nhật. — Bạn đã chọn được nơi sẽ đến chưa? — Nghe tuyệt đấy, chúc bạn có chuyến đi vui!"
+ }
+]

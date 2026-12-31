@@ -13,13 +13,15 @@
    "2": "⚠️ Đề gốc không gạch chân; theo đáp án gốc phần cần so sánh là ou (routine /uː/, các từ còn lại /ʌ/) – đã thêm gạch chân."
   },
   "E2": {
-   "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Đề gốc B. used/would have (điều kiện loại 2) cũng đúng ngữ pháp; sửa B thành used/will have (sai cấu trúc) để chỉ còn đáp án C."
   },
   "E3": {
    "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E4": {
-   "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc A. We enjoyed learning about the traditional way of life in Vietnam. cũng là câu kết hợp lý; sửa A thành ý mâu thuẫn với câu c để chỉ còn đáp án C."
   },
   "E5": {
    "1": "📌 Đề tham khảo số 3 – bộ 100 đề ôn thi vào 10 Hà Nội",
@@ -42,6 +44,12 @@
   },
   "E5": {
    "2": "D. since → unless"
+  },
+  "E2": {
+   "4": "B. used/would have → used/will have"
+  },
+  "E4": {
+   "2": "A. We enjoyed learning about the traditional way of life in Vietnam. → We found that the village had many modern devices."
   }
  },
  "exercises": [
@@ -133,7 +141,7 @@
      "Câu 8. If they ___ the budget more carefully this year, they ___ fewer money problems next year.",
      [
       "are using/having",
-      "used/would have",
+      "used/will have",
       "use/will have",
       "will use/ have"
      ],
@@ -250,7 +258,7 @@
     [
      "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
      [
-      "We enjoyed learning about the traditional way of life in Vietnam.",
+      "We found that the village had many modern devices.",
       "Today, new technology has changed many things in daily life.",
       "We were impressed by the contrast between past and present life.",
       "The village was very different from our modern city life."
@@ -514,5 +522,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "4": {
+    "answer": "C",
+    "hint": "Mốc “this year” và “next year” cho thấy điều kiện hoàn toàn có thể xảy ra ở hiện tại/tương lai. Chọn cặp thì của câu điều kiện có thật.",
+    "explain": "Câu điều kiện **loại 1** (điều kiện có thể xảy ra): *If + S + V (hiện tại đơn), S + will + V* → *If they **use** the budget more carefully this year, they **will have** fewer money problems next year* (C). A, D sai cấu trúc; B *used/will have* trộn thì quá khứ với *will*, không đúng cấu trúc nào."
+   }
+  },
+  "E4": {
+   "2": {
+    "answer": "C",
+    "hint": "Câu mở đầu đoạn so sánh cuộc sống xưa với ngày nay. Câu kết tốt nhất phải khép lại đúng ý so sánh đó và không mâu thuẫn với các câu a–c.",
+    "explain": "Đoạn văn mở bằng *life was quite different from today*, rồi kể (c–a–b) cuộc sống xưa ít thiết bị hiện đại, đi bộ, xe đạp, và chuyến thăm làng yên bình → câu **C** *We were impressed by the contrast between past and present life* khép lại đúng ý **so sánh xưa – nay**. A mâu thuẫn với câu c (thời xưa không có nhiều thiết bị hiện đại); B, D chỉ nói một phía, không tổng kết được đoạn."
+   }
+  }
+ }
 }

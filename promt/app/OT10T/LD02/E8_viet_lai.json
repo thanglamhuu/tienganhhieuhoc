@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. students/ proud of/ to be/ wearing uniforms/ their school/ encourages.",
+   "keyword": "",
+   "secondSentenceTemplate": "Wearing uniforms ______",
+   "answer": "Wearing uniforms encourages students to be proud of their school.",
+   "acceptedAnswers": [
+    "Wearing uniforms encourages students to be proud of their school.",
+    "encourages students to be proud of their school."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 02 (form TP.HCM 40 câu, 2021–2022)\nĐộng từ 'encourage' đi với 'object + to-infinitive' để diễn tả việc khuyến khích ai làm gì. Cụm 'be proud of' đứng sau 'to be' để chỉ niềm tự hào về trường học.",
+   "hint": "Dùng cấu trúc encourage + tân ngữ + to-infinitive và cụm tính từ be proud of.",
+   "translation": "Dịch: Việc mặc đồng phục khuyến khích học sinh tự hào về ngôi trường của mình."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. the class members/ a/ impression/ good behaviors/ deep/ all/ made/ her/ on.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her ______",
+   "answer": "Her good behaviors made a deep impression on all the class members.",
+   "acceptedAnswers": [
+    "Her good behaviors made a deep impression on all the class members.",
+    "good behaviors made a deep impression on all the class members."
+   ],
+   "explanation": "Cụm từ cố định 'make a deep impression on someone' có nghĩa là tạo ấn tượng sâu sắc với ai. Tính từ 'good' bổ nghĩa cho danh từ số nhiều 'behaviors' đứng sau sở hữu cách 'Her'.",
+   "hint": "Dùng cấu trúc make a deep impression on + người để diễn tả ấn tượng sâu sắc.",
+   "translation": "Dịch: Những hành vi tốt của cô ấy đã tạo ấn tượng sâu sắc với tất cả các thành viên trong lớp."
+  }
+ ]
+}

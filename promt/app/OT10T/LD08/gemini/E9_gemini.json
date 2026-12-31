@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án thứ 3 ('No students else in our school is as good as Jenny.') sai ngữ pháp và thiếu 'at English': không dùng 'students else' (phải là 'other students' hoặc 'no other student') và chủ ngữ số nhiều 'students' phải đi với 'are'.",
+  "hint": "Dùng cấu trúc so sánh bằng phủ định 'No + N (số nhiều) + are + as + adj + as' để diễn đạt ý so sánh nhất.",
+  "explain": "So sánh nhất có thể chuyển sang so sánh bằng phủ định với 'no other student' (số ít + is) hoặc 'no students' (số nhiều + are). Giữ đủ ý 'English' để sát nghĩa câu gốc.",
+  "alt": [
+   "No students in our school are as good at English as Jenny.",
+   "No other student in our school is as good at English as Jenny."
+  ],
+  "vi": "Không học sinh nào trong trường chúng ta giỏi tiếng Anh bằng Jenny."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng câu tường thuật dạng giả định với 'suggest that + S + (should) + V(infinitive)' ở thể bị động.",
+  "explain": "Khi chuyển lời rủ sang thể bị động với 'suggest that', động từ theo sau dùng nguyên mẫu không 'to' hoặc 'should + V'. Đại từ chỉ định 'these' đổi thành 'those'.",
+  "alt": [
+   "Mai suggested that those empty bottles should be collected for recycling.",
+   "Mai suggested that those empty bottles be collected for recycling."
+  ],
+  "vi": "Mai đề nghị rằng những chai rỗng đó nên được thu gom để tái chế."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng 'Unless' (= If ... not) trong câu điều kiện loại 2 và đổi mệnh đề chính sang phủ định.",
+  "explain": "'Unless' mang nghĩa phủ định nên mệnh đề đi kèm khẳng định ('we had more rain'), còn mệnh đề kết quả đổi thành phủ định ('wouldn't grow faster') để giữ nguyên ý.",
+  "alt": [
+   "Unless we had more rain, our crops would not grow faster."
+  ],
+  "vi": "Trừ khi chúng ta có nhiều mưa hơn, cây trồng của chúng ta sẽ không thể lớn nhanh hơn."
+ },
+ {
+  "n": 4,
+  "check": "Đáp án đầu ('In spite of having many energy-saving products...') sai nghĩa vì 'having' ngụ ý 'chúng ta/mọi người sở hữu', không tương đương với 'there are'.",
+  "hint": "Dùng 'In spite of + there being + N' để chuyển mệnh đề 'Though there are + N' sang cụm danh từ.",
+  "explain": "'Though' đi với mệnh đề, còn 'In spite of' đi với cụm danh từ hoặc V-ing. Với cấu trúc 'there is/are', dạng đúng là 'there being'.",
+  "alt": [
+   "In spite of there being many energy-saving products, people don't want to use them."
+  ],
+  "vi": "Mặc dù có nhiều sản phẩm tiết kiệm năng lượng, mọi người không muốn sử dụng chúng."
+ }
+]

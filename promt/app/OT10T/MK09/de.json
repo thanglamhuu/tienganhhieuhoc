@@ -31,7 +31,8 @@
   },
   "E7": {
    "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc có B \"According to legends\" và C \"A legend says that\" còn sát nghĩa hơn D, trong khi KEY chọn D \"It is reported that\" → đổi B, C thành \"It is certain that\", \"It is proven that\" để D là đáp án duy nhất."
+   "2": "⚠️ Đề gốc có B \"According to legends\" và C \"A legend says that\" còn sát nghĩa hơn D, trong khi KEY chọn D \"It is reported that\" → đổi B, C thành \"It is certain that\", \"It is proven that\" để D là đáp án duy nhất.",
+   "4": "⚠️ Mơ hồ: lời ông Phúc nói về \"all communes and districts\" trong phạm vi tỉnh Hải Dương, không phải \"many northern provinces\"; C (no longer a children’s game) cũng có thể suy từ \"used to\". Giữ đáp án gốc B."
   },
   "E8": {
    "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -512,5 +513,28 @@
    ],
    "passage": "First and foremost, we must understand that (37) ___, parents react — they pay attention and reach out for help. But if a child seems sad or irritable, or less interested in activities they used to enjoy, they tend to think of it as a phase, or teen angst, or something else that can be ignored. (38) ___. Not only does mental health affect physical health, but untreated mental health problems interfere with learning, socialization, self-esteem, and other important aspects of child development that can have lifelong repercussions. And for some children, untreated mental health problems lead to suicide. (39) ___, and take what you see seriously. If your child is showing signs of anxiety or depression, call your doctor. Don't put it off. If your child talks about (40) ___, get help immediately, such as by going to your local emergency room. In this situation, it's better to overreact than underreact."
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "2": {
+    "answer": "B",
+    "hint": "So sánh /ɑː/ và /æ/ (giọng Anh).",
+    "explain": "**army** /ˈɑːmi/ có /ɑː/; artis**a**n /ˌɑːtɪˈzæn/, f**a**ttening /ˈfætnɪŋ/, l**a**ck /læk/ đều /æ/ (theo phát âm Anh–Anh)."
+   }
+  },
+  "E7": {
+   "4": {
+    "answer": "B",
+    "hint": "Đối chiếu từng phương án với đoạn 1 và lời ông Phúc ở đoạn 2.",
+    "explain": "Đoạn 1: lễ hội tổ chức ở **nhiều địa phương phía Bắc**; đoạn 2: lễ hội \"**involving all communes and districts**\" → B. A sai (tháng Giêng đến tháng Ba, không phải tháng 12); D sai (tiếng nổ càng to, không phải pháo càng to); C không được nói rõ – trò chơi trẻ em \"trở thành\" trò của người lớn, không có nghĩa trẻ em thôi chơi."
+   }
+  },
+  "E5": {
+   "5": {
+    "answer": "B",
+    "explain": "Cấu trúc chuẩn là **provide somebody with something** (cung cấp cho ai cái gì), nên chọn **with**. **to**, **for** và **by** không đúng giới từ trong cụm này.",
+    "hint": "Động từ \"provide\" khi tân ngữ là người đứng trước thì cần giới từ nào trước vật được cung cấp?"
+   }
+  }
+ }
 }

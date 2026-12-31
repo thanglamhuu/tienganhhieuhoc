@@ -1,0 +1,92 @@
+{
+ "title": "Câu 46–50. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 46. I don't have enough money to buy that electric bike.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had enough money to buy that electric bike.",
+   "acceptedAnswers": [
+    "I wish I had enough money to buy that electric bike.",
+    "I had enough money to buy that electric bike."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Thái Nguyên (đề chính thức)\nĐộng từ 'don't have' ở hiện tại đơn được lùi thì thành 'had' sau 'I wish' để chỉ sự tiếc nuối không có đủ tiền ngay lúc này.",
+   "hint": "Dùng câu ước ở hiện tại (wish + quá khứ đơn) để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước mình có đủ tiền để mua chiếc xe đạp điện đó."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 47. \"Does Peter still work at this factory?\" said Jack.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack asked ______",
+   "answer": "Jack asked me if Peter still worked at that factory.",
+   "acceptedAnswers": [
+    "Jack asked me if Peter still worked at that factory.",
+    "me if Peter still worked at that factory.",
+    "Jack asked me whether Peter still worked at that factory.",
+    "me whether Peter still worked at that factory.",
+    "Jack asked if Peter still worked at that factory.",
+    "if Peter still worked at that factory.",
+    "Jack asked whether Peter still worked at that factory.",
+    "whether Peter still worked at that factory."
+   ],
+   "explanation": "Câu hỏi 'Does... work' ở hiện tại đơn đổi thành mệnh đề trần thuật lùi thì 'if/whether Peter still worked', đồng thời 'this factory' đổi thành 'that factory'.",
+   "hint": "Dùng câu tường thuật dạng Yes/No với 'if/whether', lùi thì động từ và đổi trạng từ chỉ nơi chốn.",
+   "translation": "Dịch: Jack hỏi liệu Peter có còn làm việc ở nhà máy đó hay không."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 48. Mary was tired, but she tried to finish her homework.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although Mary was tired, she tried to finish her homework.",
+   "acceptedAnswers": [
+    "Although Mary was tired, she tried to finish her homework.",
+    "Mary was tired, she tried to finish her homework.",
+    "Although she was tired, Mary tried to finish her homework.",
+    "she was tired, Mary tried to finish her homework."
+   ],
+   "explanation": "'Although' đứng đầu mệnh đề chỉ sự tương phản nên bỏ 'but', giữ nguyên thì quá khứ đơn của hai vế.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ sự nhượng bộ 'Although + S + V' thay cho liên từ 'but'.",
+   "translation": "Dịch: Mặc dù Mary mệt, cô ấy vẫn cố gắng làm xong bài tập về nhà."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 49. You could be arrested for not giving a breath sample to the police.",
+   "keyword": "",
+   "secondSentenceTemplate": "Refusal ______",
+   "answer": "Refusal to give a breath sample to the police could lead to your arrest.",
+   "acceptedAnswers": [
+    "Refusal to give a breath sample to the police could lead to your arrest.",
+    "to give a breath sample to the police could lead to your arrest.",
+    "Refusal to give a breath sample to the police could result in your arrest.",
+    "to give a breath sample to the police could result in your arrest."
+   ],
+   "explanation": "Ý 'bị bắt vì không cung cấp mẫu thở' được chuyển sang cấu trúc chủ ngữ 'Refusal to give...' đi với động từ chỉ hệ quả như 'could lead to' hoặc 'could result in'.",
+   "hint": "Dùng danh từ 'Refusal to + V' làm chủ ngữ kết hợp cụm 'lead to / result in + N/V-ing'.",
+   "translation": "Dịch: Việc từ chối cung cấp mẫu thở cho cảnh sát có thể dẫn đến việc bạn bị bắt."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 50. You won't find a more dedicated doctor anywhere than Mrs. Mai.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nowhere ______",
+   "answer": "Nowhere will you find a more dedicated doctor than Mrs. Mai.",
+   "acceptedAnswers": [
+    "Nowhere will you find a more dedicated doctor than Mrs. Mai.",
+    "will you find a more dedicated doctor than Mrs. Mai."
+   ],
+   "explanation": "Khi đảo ngữ với 'Nowhere' ở đầu câu, trợ động từ 'will' đứng trước chủ ngữ 'you' và động từ chính giữ nguyên mẫu 'find'.",
+   "hint": "Đưa trạng từ phủ định 'Nowhere' lên đầu câu và đảo trợ động từ lên trước chủ ngữ.",
+   "translation": "Dịch: Không ở đâu bạn có thể tìm thấy một bác sĩ tận tâm hơn bác Mai."
+  }
+ ]
+}

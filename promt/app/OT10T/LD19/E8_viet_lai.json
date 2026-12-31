@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. a wonderful /The Internet / of modern life./. / is/ invention",
+   "keyword": "",
+   "secondSentenceTemplate": "The Internet ______",
+   "answer": "The Internet is a wonderful invention of modern life.",
+   "acceptedAnswers": [
+    "The Internet is a wonderful invention of modern life.",
+    "is a wonderful invention of modern life."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)\nCâu khẳng định cơ bản với động từ 'is', theo sau là cụm danh từ 'a wonderful invention of modern life'.",
+   "hint": "Dùng cấu trúc câu đơn S + to be + cụm danh từ (a + tính từ + danh từ + giới từ) để giới thiệu đặc điểm của sự vật.",
+   "translation": "Dịch: Internet là một phát minh tuyệt vời của cuộc sống hiện đại."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. the new program /We/ will be beneficial/believe /to everyone",
+   "keyword": "",
+   "secondSentenceTemplate": "We believe ______",
+   "answer": "We believe the new program will be beneficial to everyone.",
+   "acceptedAnswers": [
+    "We believe the new program will be beneficial to everyone.",
+    "the new program will be beneficial to everyone."
+   ],
+   "explanation": "Động từ 'believe' mở đầu mệnh đề danh từ chứa cấu trúc 'be beneficial to somebody' (có lợi cho ai).",
+   "hint": "Dùng cấu trúc 'believe + (that) + mệnh đề' với tính từ đi kèm giới từ 'beneficial to'.",
+   "translation": "Dịch: Chúng tôi tin rằng chương trình mới sẽ có lợi cho tất cả mọi người."
+  }
+ ]
+}

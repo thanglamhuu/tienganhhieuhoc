@@ -1,0 +1,87 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. I think we shouldn’t use electricity to catch fish.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggested not ______",
+   "answer": "I suggested not using electricity to catch fish.",
+   "acceptedAnswers": [
+    "I suggested not using electricity to catch fish.",
+    "using electricity to catch fish."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 14 (form TP.HCM 40 câu, 2021–2022)\nĐộng từ 'suggest' khi không có tân ngữ chỉ người thường đi với 'V-ing'; dạng phủ định là 'suggest not + V-ing'. Câu giữ nguyên nghĩa khuyên ngăn dùng điện đánh bắt cá.",
+   "hint": "Dùng cấu trúc tường thuật lời đề nghị phủ định 'suggest + not + V-ing'.",
+   "translation": "Dịch: Tôi đề nghị không dùng điện để đánh bắt cá."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Eat less meat or you will have high cholesterol in your blood.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you eat less meat, you won’t have high cholesterol in your blood.",
+   "acceptedAnswers": [
+    "If you eat less meat, you won’t have high cholesterol in your blood.",
+    "eat less meat, you won’t have high cholesterol in your blood.",
+    "If you eat less meat, you won't have high cholesterol in your blood.",
+    "eat less meat, you won't have high cholesterol in your blood.",
+    "If you don’t eat less meat, you will have high cholesterol in your blood.",
+    "don’t eat less meat, you will have high cholesterol in your blood.",
+    "If you don't eat less meat, you will have high cholesterol in your blood.",
+    "don't eat less meat, you will have high cholesterol in your blood.",
+    "If you eat a lot of meat, you will have high cholesterol in your blood.",
+    "eat a lot of meat, you will have high cholesterol in your blood.",
+    "If you eat much meat, you will have high cholesterol in your blood.",
+    "eat much meat, you will have high cholesterol in your blood."
+   ],
+   "explanation": "Câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại hoặc tương lai. Tùy cách xử lý vế 'or', mệnh đề 'If' có thể khẳng định (ăn ít thịt hơn) hoặc phủ định (không ăn ít thịt / ăn nhiều thịt).",
+   "hint": "Chuyển câu mệnh lệnh nối với 'or' thành câu điều kiện loại 1 'If + S + V(hiện tại đơn), S + will/won't + V'.",
+   "translation": "Dịch: Nếu bạn ăn ít thịt hơn, bạn sẽ không bị cholesterol cao trong máu."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Smoke filled the rooms when she woke up.",
+   "keyword": "",
+   "secondSentenceTemplate": "The rooms ______",
+   "answer": "The rooms were filled with smoke when she woke up.",
+   "acceptedAnswers": [
+    "The rooms were filled with smoke when she woke up.",
+    "were filled with smoke when she woke up."
+   ],
+   "explanation": "Cấu trúc chủ động 'fill + tân ngữ' chuyển sang bị động là 'be filled with' (đầy ắp, phủ đầy) chứ không dùng 'by' cho chất/khói. Mệnh đề phụ 'when she woke up' giữ nguyên thì.",
+   "hint": "Chuyển mệnh đề chính sang câu bị động thì quá khứ đơn 'was/were + V3/ed' đi với giới từ 'with'.",
+   "translation": "Dịch: Các căn phòng đã đầy khói khi cô ấy tỉnh dậy."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I met a generous man on my way home yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man ______",
+   "answer": "The man whom I met on my way home yesterday is generous.",
+   "acceptedAnswers": [
+    "The man whom I met on my way home yesterday is generous.",
+    "whom I met on my way home yesterday is generous.",
+    "The man I met on my way home yesterday is generous.",
+    "I met on my way home yesterday is generous.",
+    "The man who I met on my way home yesterday is generous.",
+    "who I met on my way home yesterday is generous.",
+    "The man that I met on my way home yesterday is generous.",
+    "that I met on my way home yesterday is generous.",
+    "The man whom I met on my way home yesterday was generous.",
+    "whom I met on my way home yesterday was generous.",
+    "The man I met on my way home yesterday was generous.",
+    "I met on my way home yesterday was generous."
+   ],
+   "explanation": "Đại từ quan hệ chỉ người làm tân ngữ ('whom', 'who', 'that' hoặc lược bỏ) đứng sau 'The man'. Động từ chính của câu dùng 'is' (sự thật/đặc điểm hiện tại) hoặc 'was' (hòa hợp thì quá khứ của câu gốc).",
+   "hint": "Dùng mệnh đề quan hệ xác định (who/whom/that hoặc lược bỏ đại từ quan hệ) làm chủ ngữ chính rồi thêm 'is/was + generous'.",
+   "translation": "Dịch: Người đàn ông mà tôi gặp trên đường về nhà hôm qua rất hào phóng."
+  }
+ ]
+}

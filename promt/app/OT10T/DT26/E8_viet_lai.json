@@ -1,0 +1,90 @@
+{
+ "title": "Câu 41–45. Viết lại câu (bắt đầu bằng phần cho sẵn)",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 41. He often washed his own clothes when he was a student.",
+   "keyword": "",
+   "secondSentenceTemplate": "He used ______",
+   "answer": "He used to wash his own clothes when he was a student.",
+   "acceptedAnswers": [
+    "He used to wash his own clothes when he was a student.",
+    "to wash his own clothes when he was a student."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2026–2027, Sở GD&ĐT Thanh Hóa (đề chính thức)\nCấu trúc 'used to + V-inf' diễn tả hành động lặp đi lặp lại trong quá khứ. Đáp án giữ nguyên thì quá khứ đơn ở mệnh đề phụ 'when he was a student' nên hoàn toàn chính xác.",
+   "hint": "Dùng cấu trúc diễn tả thói quen trong quá khứ không còn ở hiện tại với động từ nguyên mẫu.",
+   "translation": "Dịch: Anh ấy thường tự giặt quần áo khi còn là sinh viên."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 42. It took her a year to learn how to play the guitar well.",
+   "keyword": "",
+   "secondSentenceTemplate": "She spent ______",
+   "answer": "She spent a year learning how to play the guitar well.",
+   "acceptedAnswers": [
+    "She spent a year learning how to play the guitar well.",
+    "a year learning how to play the guitar well.",
+    "She spent one year learning how to play the guitar well.",
+    "one year learning how to play the guitar well."
+   ],
+   "explanation": "Chuyển từ 'It takes/took + O + time + to V' sang 'S + spend(s)/spent + time + V-ing'. Cả 'a year' và 'one year' đều chấp nhận được trong ngữ cảnh này.",
+   "hint": "Dùng cấu trúc chủ ngữ chỉ người dành thời gian làm gì với danh động từ V-ing.",
+   "translation": "Dịch: Cô ấy đã dành một năm để học chơi đàn guitar giỏi."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 43. “Liz goes to school by bike every day.” she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said that ______",
+   "answer": "She said that Liz went to school by bike every day.",
+   "acceptedAnswers": [
+    "She said that Liz went to school by bike every day.",
+    "Liz went to school by bike every day.",
+    "She said that Liz goes to school by bike every day.",
+    "Liz goes to school by bike every day."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ thường kéo theo lùi thì từ 'goes' thành 'went'. Trong giao tiếp hoặc chân lý hiển nhiên/thói quen hiện tại, giữ 'goes' đôi khi được chấp nhận nhưng lùi thì vẫn là chuẩn an toàn nhất.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì động từ (nếu theo chuẩn ngữ pháp thi vào 10).",
+   "translation": "Dịch: Cô ấy nói rằng Liz đi học bằng xe đạp mỗi ngày."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 44. Preventing school violence is necessary.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is necessary to prevent school violence.",
+   "acceptedAnswers": [
+    "It is necessary to prevent school violence.",
+    "necessary to prevent school violence."
+   ],
+   "explanation": "Cấu trúc 'It is + adj + (for somebody) + to V' thay thế cho danh động từ làm chủ ngữ. Cụm 'preventing school violence' đổi thành 'to prevent school violence'.",
+   "hint": "Dùng chủ ngữ giả 'It' kết hợp với tính từ và động từ nguyên mẫu có 'to'.",
+   "translation": "Dịch: Ngăn chặn bạo lực học đường là điều cần thiết."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 45. Although he worked late last night, he didn’t feel tired.",
+   "keyword": "",
+   "secondSentenceTemplate": "However ______",
+   "answer": "However late he worked last night, he didn't feel tired.",
+   "acceptedAnswers": [
+    "However late he worked last night, he didn't feel tired.",
+    "late he worked last night, he didn't feel tired.",
+    "However late he worked last night, he did not feel tired.",
+    "late he worked last night, he did not feel tired.",
+    "However late he worked last night, he didn’t feel tired.",
+    "late he worked last night, he didn’t feel tired."
+   ],
+   "explanation": "Cấu trúc 'However + adj/adv + S + V, S + V' diễn tả sự tương phản tương đương 'Although'. Các biến thể viết tắt hay đầy đủ của 'didn't' đều đúng.",
+   "hint": "Đưa trạng từ 'late' đứng ngay sau 'However' rồi đến chủ ngữ và động từ theo trật tự bình thường.",
+   "translation": "Dịch: Dù tối qua anh ấy làm việc muộn đến mấy, anh ấy vẫn không thấy mệt."
+  }
+ ]
+}

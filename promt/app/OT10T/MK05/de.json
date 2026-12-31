@@ -506,5 +506,21 @@
    ],
    "passage": "The Hague has made history by becoming the first city globally to pass a law banning advertisements for fossil fuel products and high-carbon services. Effective from the start of next year, this groundbreaking legislation will eliminate all public and private ads for petrol, diesel, aviation, and cruise ships from the city's streets, including billboards and bus shelters. (37) ___. While some cities like Edinburgh have limited high-carbon advertising through voluntary agreements or council motions, (38) ___. It excludes political advertising and general brand promotions but targets ads for high-carbon products and services. The legislation, (39) ___, is seen as a bold step in addressing climate change. Advocates believe it will redirect government resources from combating the effects of fossil fuel advertising to supporting sustainable alternatives like public transport. (40) ___.\n\n(Adapted from \"The Guardian\")"
   }
- ]
+ ],
+ "gem_override": {
+  "E5": {
+   "2": {
+    "answer": "A",
+    "hint": "Chỗ trống đứng sau danh từ \"space\" và trước \"as data centers\"; chọn phân từ đi được với \"as\" để nói tên gọi phổ biến.",
+    "explain": "**known as** + danh từ = được biết đến với tên gọi. \"called\" không đi với \"as\" (called data centers), \"seen as/accepted as\" mang nghĩa \"được coi/được chấp nhận là\", không hợp ngữ cảnh gọi tên các tòa nhà chứa máy chủ."
+   }
+  },
+  "E8": {
+   "2": {
+    "answer": "B",
+    "hint": "Sau \"While ... ,\" cần một mệnh đề đầy đủ, bắt đầu bằng chữ thường.",
+    "explain": "\"While some cities ... voluntary agreements, **the Hague's ban is legally binding** ...\" – đối lập: các nơi khác chỉ là thỏa thuận tự nguyện, còn lệnh cấm của The Hague có tính ràng buộc pháp lý. Phương án A và D là câu độc lập viết hoa, không nối được sau dấu phẩy; C là mệnh đề quan hệ."
+   }
+  }
+ }
 }

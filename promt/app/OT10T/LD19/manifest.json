@@ -1,0 +1,52 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Practice Test số 19",
+ "description": "Đề luyện thi vào lớp 10 (đề thi thử số 19, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm: phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm: trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Biển báo, hình ảnh"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–22. Đọc điền từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–34. Dạng đúng của từ"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–36. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

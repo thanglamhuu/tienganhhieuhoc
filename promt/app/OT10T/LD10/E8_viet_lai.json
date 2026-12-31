@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. cough and difficulty /If you / breathing, / have fever, / early / seek medical care",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you have fever, cough and difficulty breathing, seek medical care early.",
+   "acceptedAnswers": [
+    "If you have fever, cough and difficulty breathing, seek medical care early.",
+    "have fever, cough and difficulty breathing, seek medical care early."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 10 (form TP.HCM 40 câu, 2021–2022)\nCâu điều kiện loại 1 diễn tả tình huống có thật ở hiện tại/tương lai, vế sau dùng động từ nguyên mẫu (imperative) để khuyên hành động. Dấu phẩy tách cụm liệt kê và hai mệnh đề.",
+   "hint": "Dùng câu điều kiện loại 1 (If + S + V(hiện tại đơn), mệnh đề chính dạng mệnh lệnh) để nêu dấu hiệu và lời khuyên.",
+   "translation": "Dịch: Nếu bạn bị sốt, ho và khó thở, hãy đi khám sớm."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. often and properly./ prevent viruses / You can / from entering / by washing / your body /your hands",
+   "keyword": "",
+   "secondSentenceTemplate": "You ______",
+   "answer": "You can prevent viruses from entering your body by washing your hands often and properly.",
+   "acceptedAnswers": [
+    "You can prevent viruses from entering your body by washing your hands often and properly.",
+    "can prevent viruses from entering your body by washing your hands often and properly."
+   ],
+   "explanation": "Cấu trúc 'prevent someone/something from doing something' nghĩa là ngăn chặn điều gì xảy ra. Cụm 'by + V-ing' đứng cuối để nêu phương pháp thực hiện.",
+   "hint": "Dùng cấu trúc prevent + tân ngữ + from + V-ing kết hợp giới từ by + V-ing chỉ cách thức.",
+   "translation": "Dịch: Bạn có thể ngăn vi-rút xâm nhập vào cơ thể bằng cách rửa tay thường xuyên và đúng cách."
+  }
+ ]
+}

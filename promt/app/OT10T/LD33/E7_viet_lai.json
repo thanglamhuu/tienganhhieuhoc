@@ -1,0 +1,45 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. as/ Tuan/ the most effective/ has been nominated/ activist/ charity program/ in the town.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tuan ______",
+   "answer": "Tuan has been nominated as the most effective activist in the town charity program.",
+   "acceptedAnswers": [
+    "Tuan has been nominated as the most effective activist in the town charity program.",
+    "has been nominated as the most effective activist in the town charity program.",
+    "Tuan has been nominated as the most effective charity program activist in the town.",
+    "has been nominated as the most effective charity program activist in the town."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 13 (form TP.HCM 40 câu)\nCấu trúc 'be nominated as + danh từ' dùng để nói ai đó được đề cử làm gì. Danh từ ghép bổ nghĩa thường đặt trước danh từ chính hoặc dùng sở hữu cách ('the town's charity program').",
+   "hint": "Dùng bị động hiện tại hoàn thành với 'nominate someone as' và đặt cụm danh từ bổ nghĩa đúng trật tự.",
+   "translation": "Dịch: Tuấn đã được đề cử là nhà hoạt động hiệu quả nhất trong chương trình từ thiện của thị trấn."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. to celebrate/ On/ made/ Huyen/ her mother’s birthday/ a beautiful cake.",
+   "keyword": "",
+   "secondSentenceTemplate": "On ______",
+   "answer": "On her mother’s birthday Huyen made a beautiful cake to celebrate.",
+   "acceptedAnswers": [
+    "On her mother’s birthday Huyen made a beautiful cake to celebrate.",
+    "her mother’s birthday Huyen made a beautiful cake to celebrate.",
+    "On her mother's birthday Huyen made a beautiful cake to celebrate.",
+    "her mother's birthday Huyen made a beautiful cake to celebrate.",
+    "On her mother’s birthday, Huyen made a beautiful cake to celebrate.",
+    "her mother’s birthday, Huyen made a beautiful cake to celebrate.",
+    "On her mother's birthday, Huyen made a beautiful cake to celebrate.",
+    "her mother's birthday, Huyen made a beautiful cake to celebrate."
+   ],
+   "explanation": "Trạng ngữ chỉ thời gian đứng đầu câu thường ngăn cách bằng dấu phẩy trong văn viết chuẩn, theo sau là S + V + O. Cụm 'to celebrate' diễn tả mục đích làm bánh.",
+   "hint": "Sau trạng ngữ chỉ thời gian mở đầu bằng 'On', dùng trật tự chủ ngữ + động từ + tân ngữ và cụm chỉ mục đích ở cuối.",
+   "translation": "Dịch: Vào sinh nhật mẹ, Huyền đã làm một chiếc bánh đẹp để mừng."
+  }
+ ]
+}

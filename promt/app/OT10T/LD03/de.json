@@ -1,0 +1,485 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Practice Test số 03",
+ "order": 903,
+ "description": "Đề luyện thi vào lớp 10 (đề thi thử số 3, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/PRACTICES TEST 3.docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Đầu đề in mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” nhưng ghi “ĐỀ THI THỬ SỐ 3”, không có năm → đề luyện, không gắn nhãn chính thức.",
+  "Câu 3–4 (trọng âm) đề gốc không gạch chân.",
+  "Không bỏ câu nào (đề không có phần nghe, không có viết đoạn văn)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022) ⚠️ Câu gốc có vẻ thiếu từ sau chỗ trống (kiểu “… ___ affairs”); giữ key A (current)."
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E9": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  }
+ },
+ "corrections": {
+  "E3": {
+   "7": "unit → until"
+  },
+  "E7": {
+   "3": "We’re had → We’ve had",
+   "4": "The books tries → The book tries"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–2. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "rais<u>ed</u>",
+      "pick<u>ed</u>",
+      "laugh<u>ed</u>",
+      "watch<u>ed</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "t<u>ur</u>n",
+      "b<u>ur</u>n",
+      "c<u>ur</u>tain",
+      "b<u>ur</u>y"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 3–4. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có trọng âm chính rơi vào vị trí khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác.",
+     [
+      "computer",
+      "obvious",
+      "dependent",
+      "acquaintance"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác.",
+     [
+      "festival",
+      "decorate",
+      "celebrate",
+      "important"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. When I was in the university my studies were devoted almost entirely to ___",
+     [
+      "current",
+      "present",
+      "nowadays",
+      "contemporary"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. ___ the obvious differences in size and population, the states of the United States have much in common",
+     [
+      "In spite of",
+      "Instead of",
+      "Because of",
+      "Though"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. John Robinson speaks good French, but only ___ Vietnamese.",
+     [
+      "a little",
+      "little",
+      "few",
+      "a few"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. She didn’t hear the dog barking outside because she ___ headphones.",
+     [
+      "wore",
+      "was wearing",
+      "wearing",
+      "is wearing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Solar energy, air and water are usually called renewable because there is an ___ supply.",
+     [
+      "confined",
+      "limited",
+      "restricted",
+      "unlimited"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. I have already spent one week at the summer camp, and I will stay for ___ weeks.",
+     [
+      "else two",
+      "other two",
+      "more two",
+      "another two"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. We’re not ready yet, we are going to have to ___ the conference until next month.",
+     [
+      "take off",
+      "put off",
+      "take on",
+      "go off"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Mr. and Mrs. Anderson will never forget their trip to Hue, ___ was the old capital of Vietnam, under the Nguyen dynasty.",
+     [
+      "which",
+      "in which",
+      "that",
+      "whom"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. Is this book good?",
+     [
+      "Yes, I like reading",
+      "I don’t know. I haven’t read it",
+      "Reading is my favorite",
+      "I don’t have this one"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Sue: “You have read that article on the website, haven’t you?” – Peter: “___”",
+     [
+      "Sure, Thanks",
+      "Not at all! Go ahead",
+      "Not yet. Why?",
+      "Yes, of course, I will"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, hình ảnh",
+   "instruction": "Chọn đáp án đúng nhất về ý nghĩa của biển báo / hình ảnh.",
+   "items": [
+    [
+     "Câu 15. What does this sign mean?\n[img:/img/ot10t/LD03_15.png]",
+     [
+      "You must look after your cameras here.",
+      "Cameras can use here.",
+      "No taking photograph.",
+      "This building is guarded."
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. What does this sign mean?\n[img:/img/ot10t/LD03_16.png]",
+     [
+      "Stop sign ahead",
+      "Construction ahead",
+      "Divided highway ahead",
+      "Rail road crossing ahead"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ thích hợp cho mỗi chỗ trống.",
+   "passage": "Rockets that are now being(17) ___ are powerful enough to shoot a man beyond the earth’s gravity. In such a rocket a man could be sent into (18) ___ accurately enough to arrive at the moon. He could even get there gently and not be killed in a crash. (19) ___ supplies of air and food, he could live on the moon for weeks or even months. A trip to the moon is not just for adventure. It is practical and important (20) ___ it can give us valuable information about the weather. In space stations (21) ___ around the earth, men could live and study cloud information which could tell us what weather to expect in any part of the world at any time. Such information would be very (22) ___ to pilots, to ship captains and\n\neven to farmers who must set dates for planting and harvesting. We face another serious problem. If we don’t find a way to control the population, we will need new planets where people can live.",
+   "items": [
+    [
+     "Câu 17.",
+     [
+      "made",
+      "discovered",
+      "created",
+      "invented"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18.",
+     [
+      "place",
+      "space",
+      "the earth",
+      "the ocean"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19.",
+     [
+      "but",
+      "or",
+      "with",
+      "and"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20.",
+     [
+      "although",
+      "though",
+      "however",
+      "because"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21.",
+     [
+      "revolve",
+      "revolving",
+      "revolved",
+      "to revolve"
+     ],
+     "B"
+    ],
+    [
+     "Câu 22.",
+     [
+      "useful",
+      "useless",
+      "use",
+      "in use"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu",
+   "instruction": "Đọc đoạn văn, chọn True / False cho câu 23–26 và chọn đáp án đúng cho câu 27–28.",
+   "passage": "Today almost everyone walking down the street has at least one mobile phone in their pocket. That is because many mobile phones are upgraded every year around the world, and most people are interested in changing their old mobile phone for a new one. There has been an estimated number of 90 million unwanted mobile phones in the UK alone! This mountain weighs around 12,000 tones, but only 5% of it is recycled. What makes us worried most is that mobile phones contain harmful chemicals which are released into the environment when phones begin to degrade and, in addition, large amounts of carbon dioxide are also produced during the manufacture of phones. It seems that the more modern mobile phones become, the worse our environment gets.",
+   "items": [
+    [
+     "Câu 23. Mobile phones are modernized every year around the world.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Most people are keen on having a newer mobile phone.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. About half of unwanted mobile phones in the UK are recycled.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Old mobile phones do no harm to the environment.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. What is the passage mainly about?",
+     [
+      "The manufacture of phones produces carbon dioxide.",
+      "There are more and more mobile phones in the world.",
+      "The modernization of mobile phones is necessary.",
+      "The modernization of mobile phones makes the environment worse."
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. Which of the following can be inferred from the passage?",
+     [
+      "Modern mobile phones are worse for the environment than the older ones.",
+      "Mobile phones are getting cheaper.",
+      "Used mobile phones can pollute the environment.",
+      "People in the UK are very concerned to recycle old mobile phones."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 29. More than 1.500 reports of UFO ___ were made in 1952. (sight)",
+     [
+      "sightings"
+     ]
+    ],
+    [
+     "Câu 30. Once in space, the spacecraft will go into ___ around the Earth. (orbital)",
+     [
+      "orbit"
+     ]
+    ],
+    [
+     "Câu 31. We’ve had a few arguments over the years, but in general we get on ___. (marvel)",
+     [
+      "marvelously/marvellously"
+     ]
+    ],
+    [
+     "Câu 32. The book tries to explain some of the ___ of life. (mysterious)",
+     [
+      "mysteries"
+     ]
+    ],
+    [
+     "Câu 33. The bible says that God ___ the world. (creative)",
+     [
+      "created"
+     ]
+    ],
+    [
+     "Câu 34. It was a light ___ apartment at the top of the building. (space)",
+     [
+      "spacious"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. The / waste paper / great amount / can save a / wood pulp / recycling of / of //.",
+     "The recycling",
+     [
+      "The recycling of waste paper can save a great amount of wood pulp."
+     ]
+    ],
+    [
+     "Câu 36. happy to hear / considerable progress / had made / Our parents were / all of us //.",
+     "Our parents",
+     [
+      "Our parents were happy to hear all of us had made considerable progress.",
+      "Our parents were happy to hear that all of us had made considerable progress."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. The waves destroyed all the things in its path.",
+     "All the things",
+     [
+      "All the things in the path of the waves were destroyed.",
+      "All the things in its path were destroyed by the waves.",
+      "All the things in their path were destroyed by the waves."
+     ]
+    ],
+    [
+     "Câu 38. Whenever she went to Paris she bought a new dress.",
+     "She never",
+     [
+      "She never went to Paris without buying a new dress."
+     ]
+    ],
+    [
+     "Câu 39. His disabilities did not prevent him from sailing around the world.",
+     "Despite",
+     [
+      "Despite the fact that he was disabled, he still sailed around the world.",
+      "Despite the fact that he was disabled, he sailed around the world.",
+      "Despite his disabilities, he sailed around the world.",
+      "Despite his disabilities, he still sailed around the world."
+     ]
+    ],
+    [
+     "Câu 40. Mr Thanh isn’t confident enough to make a speech.",
+     "If",
+     [
+      "If Mr Thanh were confident, he would make a speech.",
+      "If Mr Thanh were confident enough, he would make a speech.",
+      "If Mr Thanh were more confident, he would make a speech.",
+      "If Mr Thanh was confident enough, he would make a speech."
+     ]
+    ]
+   ]
+  }
+ ]
+}

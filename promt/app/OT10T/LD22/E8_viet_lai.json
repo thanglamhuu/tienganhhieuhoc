@@ -1,0 +1,99 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. When did you last spend Christmas with your family?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long is it ______",
+   "answer": "How long is it since you last spent Christmas with your family?",
+   "acceptedAnswers": [
+    "How long is it since you last spent Christmas with your family?",
+    "since you last spent Christmas with your family?",
+    "How long is it since you spent Christmas with your family?",
+    "since you spent Christmas with your family?"
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 02 (form TP.HCM 40 câu)\nCấu trúc 'How long is it since + S + V2/ed?' tương đương với 'When did + S + last + V?'. Giữ nguyên 'last' để nhấn mạnh lần gần nhất.",
+   "hint": "Chuyển câu hỏi 'When did...' sang cấu trúc hỏi khoảng thời gian đã trôi qua kể từ lần cuối xảy ra hành động.",
+   "translation": "Dịch: Đã bao lâu rồi kể từ lần cuối bạn đón Giáng sinh cùng gia đình?"
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. A building was destroyed in the fire. It has now been rebuilt.",
+   "keyword": "",
+   "secondSentenceTemplate": "The building ______",
+   "answer": "The building which has now been rebuilt was destroyed in the fire.",
+   "acceptedAnswers": [
+    "The building which has now been rebuilt was destroyed in the fire.",
+    "which has now been rebuilt was destroyed in the fire.",
+    "The building that has now been rebuilt was destroyed in the fire.",
+    "that has now been rebuilt was destroyed in the fire.",
+    "The building which was destroyed in the fire has now been rebuilt.",
+    "which was destroyed in the fire has now been rebuilt.",
+    "The building that was destroyed in the fire has now been rebuilt.",
+    "that was destroyed in the fire has now been rebuilt."
+   ],
+   "explanation": "Cấu trúc mệnh đề quan hệ 'The building which/that + V1 + V2' gộp hai câu có chung chủ ngữ. Tòa nhà bị phá hủy trước nên 'was destroyed in the fire' phải nằm trong mệnh đề mô tả tòa nhà, còn 'has now been rebuilt' là kết quả hiện tại.",
+   "hint": "Ghép hai câu bằng đại từ quan hệ 'which' hoặc 'that' sao cho mệnh đề chính giữ đúng trật tự sự kiện quá khứ rồi đến hiện tại.",
+   "translation": "Dịch: Tòa nhà bị phá hủy trong trận hỏa hoạn giờ đã được xây dựng lại."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. About thirty million people are watching this program.",
+   "keyword": "",
+   "secondSentenceTemplate": "This program ______",
+   "answer": "This program is being watched by about thirty million people.",
+   "acceptedAnswers": [
+    "This program is being watched by about thirty million people.",
+    "is being watched by about thirty million people."
+   ],
+   "explanation": "Câu bị động thì hiện tại tiếp diễn có dạng 'S + am/is/are + being + V3/ed + (by + O)'. Cụm 'about thirty million people' giữ nguyên ý ước lượng.",
+   "hint": "Chuyển câu chủ động thì hiện tại tiếp diễn sang bị động, đưa tân ngữ 'this program' lên làm chủ ngữ.",
+   "translation": "Dịch: Chương trình này đang được khoảng ba mươi triệu người theo dõi."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. You are tired because you often stay up late.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you didn’t stay up late, you wouldn’t be tired.",
+   "acceptedAnswers": [
+    "If you didn’t stay up late, you wouldn’t be tired.",
+    "didn’t stay up late, you wouldn’t be tired.",
+    "If you didn't stay up late, you wouldn't be tired.",
+    "didn't stay up late, you wouldn't be tired.",
+    "If you did not stay up late, you wouldn't be tired.",
+    "did not stay up late, you wouldn't be tired.",
+    "If you didn't stay up late, you would not be tired.",
+    "didn't stay up late, you would not be tired.",
+    "If you didn’t often stay up late, you wouldn’t be tired.",
+    "didn’t often stay up late, you wouldn’t be tired.",
+    "If you didn't often stay up late, you wouldn't be tired.",
+    "didn't often stay up late, you wouldn't be tired.",
+    "If you did not often stay up late, you wouldn't be tired.",
+    "did not often stay up late, you wouldn't be tired.",
+    "If you didn't often stay up late, you would not be tired.",
+    "didn't often stay up late, you would not be tired.",
+    "If you did not stay up late, you would not be tired.",
+    "did not stay up late, you would not be tired.",
+    "If you didn’t stay up late so often, you wouldn’t be tired.",
+    "didn’t stay up late so often, you wouldn’t be tired.",
+    "If you didn't stay up late so often, you wouldn't be tired.",
+    "didn't stay up late so often, you wouldn't be tired.",
+    "If you did not stay up late so often, you wouldn't be tired.",
+    "did not stay up late so often, you wouldn't be tired.",
+    "If you didn't stay up late so often, you would not be tired.",
+    "didn't stay up late so often, you would not be tired."
+   ],
+   "explanation": "Câu điều kiện loại 2 (If + S + V2/ed, S + would/could + V) diễn tả tình huống giả định không có thật ở hiện tại. Phủ định vế nguyên nhân 'stay up late' thành 'didn't stay up late' và vế kết quả thành 'wouldn't be tired'.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với thực tế ở hiện tại dựa trên vế nguyên nhân 'because'.",
+   "translation": "Dịch: Nếu bạn không thức khuya thì bạn đã không mệt mỏi."
+  }
+ ]
+}

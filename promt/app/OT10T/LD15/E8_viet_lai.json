@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. Almost a hundred thousand people / half a million homes/ earthquake in Tokyo/ were killed and/ destroyed as a result of an/.",
+   "keyword": "",
+   "secondSentenceTemplate": "Almost a hundred thousand people ______",
+   "answer": "Almost a hundred thousand people were killed and half a million homes destroyed as a result of an earthquake in Tokyo.",
+   "acceptedAnswers": [
+    "Almost a hundred thousand people were killed and half a million homes destroyed as a result of an earthquake in Tokyo.",
+    "were killed and half a million homes destroyed as a result of an earthquake in Tokyo."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 15 (form TP.HCM 40 câu, 2021–2022)\nCâu ghép bị động dùng 'and' để liên kết hai kết quả của cùng một sự kiện, lược động từ to be lặp lại ở vế thứ hai. Cụm 'as a result of...' đứng cuối câu để chỉ nguyên nhân.",
+   "hint": "Nối hai mệnh đề bị động đồng chủ ngữ bằng liên từ 'and' (có thể lược 'were' ở vế sau) và đặt cụm chỉ nguyên nhân ở cuối.",
+   "translation": "Dịch: Gần một trăm nghìn người đã thiệt mạng và nửa triệu ngôi nhà bị phá hủy do một trận động đất ở Tokyo."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Solar energy is /energy which/ can be used almost anywhere/a long lasting source of /.",
+   "keyword": "",
+   "secondSentenceTemplate": "Solar energy is ______",
+   "answer": "Solar energy is a long lasting source of energy which can be used almost anywhere.",
+   "acceptedAnswers": [
+    "Solar energy is a long lasting source of energy which can be used almost anywhere.",
+    "a long lasting source of energy which can be used almost anywhere."
+   ],
+   "explanation": "Cấu trúc 'be + noun phrase + relative clause' giúp ghép thông tin định nghĩa với đặc điểm nổi bật của nguồn năng lượng. Đại từ quan hệ 'which' thay thế cho danh từ chỉ vật đứng trước.",
+   "hint": "Dùng cụm danh từ 'a long-lasting source of energy' làm vị ngữ và thêm mệnh đề quan hệ 'which' để bổ sung đặc điểm.",
+   "translation": "Dịch: Năng lượng mặt trời là một nguồn năng lượng lâu bền có thể được sử dụng ở hầu hết mọi nơi."
+  }
+ ]
+}

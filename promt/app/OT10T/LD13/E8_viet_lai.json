@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. heavily /./ covid 19 details to the authority /whoever didn’t /correctly /announce / should be/ They suggested / fined",
+   "keyword": "",
+   "secondSentenceTemplate": "They suggested ______",
+   "answer": "They suggested whoever didn’t announce covid 19 details to the authority correctly should be fined heavily.",
+   "acceptedAnswers": [
+    "They suggested whoever didn’t announce covid 19 details to the authority correctly should be fined heavily.",
+    "whoever didn’t announce covid 19 details to the authority correctly should be fined heavily.",
+    "They suggested whoever didn't announce covid 19 details to the authority correctly should be fined heavily.",
+    "whoever didn't announce covid 19 details to the authority correctly should be fined heavily."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 13 (form TP.HCM 40 câu, 2021–2022)\nCâu sắp xếp theo trật tự S + V + O (mệnh đề danh từ làm tân ngữ của 'suggest'), trong đó chủ ngữ nhỏ là 'whoever didn't announce...' và vị ngữ bị động là 'should be fined heavily'. Trong đề thi chuẩn, dạng này ít gặp vì 'suggest' thường đi với mệnh đề 'that'.",
+   "hint": "Sắp xếp cụm chủ ngữ danh từ hóa với 'whoever' làm tân ngữ cho động từ 'suggest', theo sau là mệnh đề trạng ngữ/động từ khuyết thiếu bị động.",
+   "translation": "Dịch: Họ đề nghị rằng bất kỳ ai không công bố chính xác thông tin về Covid-19 cho cơ quan chức năng thì nên bị phạt nặng."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. that /in /./ Everybody / someone/ behaves badly /the epidemic season / becomes disappointed",
+   "keyword": "",
+   "secondSentenceTemplate": "Everybody ______",
+   "answer": "Everybody becomes disappointed that someone behaves badly in the epidemic season.",
+   "acceptedAnswers": [
+    "Everybody becomes disappointed that someone behaves badly in the epidemic season.",
+    "becomes disappointed that someone behaves badly in the epidemic season."
+   ],
+   "explanation": "Cấu trúc 'S + be/become + adjective + that-clause' dùng để giải thích lý do dẫn đến cảm xúc. Trạng từ chỉ thời gian/ngữ cảnh 'in the epidemic season' đứng cuối mệnh đề phụ.",
+   "hint": "Dùng cấu trúc tính từ chỉ cảm xúc đi với mệnh đề 'that' để nêu nguyên nhân gây thất vọng.",
+   "translation": "Dịch: Mọi người đều cảm thấy thất vọng vì có ai đó cư xử tệ trong mùa dịch."
+  }
+ ]
+}

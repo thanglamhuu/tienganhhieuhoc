@@ -25,7 +25,8 @@
    "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
   },
   "E6": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026",
+   "6": "⚠️ Mơ hồ: \"Learn how to cook Italian food in a class.\" (B) cũng đúng nội dung thông báo. Giữ đáp án gốc D."
   },
   "E7": {
    "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
@@ -505,5 +506,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E6": {
+   "6": {
+    "answer": "D",
+    "hint": "Xét mục đích của tấm thông báo: nó được viết ra để làm gì với người đọc?",
+    "explain": "Thông báo giới thiệu lớp nấu món Ý và mời liên hệ đăng ký → mục đích là **quảng cáo một khóa học nấu ăn Ý**. **A** (sự kiện thể thao), **C** (lớp ngôn ngữ) sai chủ đề. **B** cũng mô tả nội dung, nhưng đáp án của đề là **D**."
+   }
+  }
+ }
 }

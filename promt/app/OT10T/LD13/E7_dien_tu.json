@@ -1,0 +1,99 @@
+{
+ "title": "Câu 29–34. Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc để hoàn thành câu.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 29. She failed the driving test because she didn’t follow the guidance of the driving [gap]. (instruct)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "instructor"
+     ],
+     "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 13 (form TP.HCM 40 câu, 2021–2022) ⚠️ Key gốc ghi “instructions”; “the guidance of the driving ___” cần danh từ chỉ người → “instructor”. Cần danh từ chỉ người dạy lái xe để hợp nghĩa với 'guidance' (sự hướng dẫn)."
+    }
+   ],
+   "hint": "Sau cụm tính từ chỉ mục đích/loại người cần một danh từ chỉ người thực hiện hành động.",
+   "translation": "Dịch: Cô ấy đã trượt kỳ thi lái xe vì không làm theo sự hướng dẫn của giáo viên dạy lái xe."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 30. Mary always remembers [gap] taken to the zoo by her parents when she was young. (be)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "'Remember + V-ing' diễn tả việc nhớ đã xảy ra; vì Mary được bố mẹ đưa đi nên dùng dạng bị động của danh động từ."
+    }
+   ],
+   "hint": "Động từ 'remember' nói về ký ức quá khứ đi với V-ing; xét xem chủ ngữ Mary tự làm hay chịu tác động.",
+   "translation": "Dịch: Mary luôn nhớ việc được bố mẹ đưa đi sở thú khi còn nhỏ."
+  },
+  {
+   "id": "e7_3",
+   "sentence": "Câu 31. Third time lucky! After two [gap] attempts, he finally passed his driving test. (success)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "unsuccessful"
+     ],
+     "explanation": "⚠️ Key gốc ghi “successful”; “Third time lucky! … finally passed” → hai lần trước thất bại: “unsuccessful”. Cần tính từ mang nghĩa trái ngược với 'successful' để hợp với việc thi trượt hai lần trước đó."
+    }
+   ],
+   "hint": "Trước danh từ 'attempts' cần tính từ, và vế trước ('failed', 'Third time lucky') gợi ý sắc thái phủ định.",
+   "translation": "Dịch: Lần thứ ba may mắn! Sau hai lần thi không thành công, cuối cùng anh ấy cũng đỗ kỳ thi lái xe."
+  },
+  {
+   "id": "e7_4",
+   "sentence": "Câu 32. Poisonous gases are [gap] into the atmosphere every day. (pump)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pumped"
+     ],
+     "explanation": "Chủ ngữ 'Poisonous gases' chịu tác động của hành động nên dùng quá khứ phân từ trong bị động hiện tại đơn."
+    }
+   ],
+   "hint": "Nhận diện cấu trúc bị động của thì hiện tại đơn với 'are' và động từ gốc 'pump'.",
+   "translation": "Dịch: Khí độc bị bơm vào khí quyển mỗi ngày."
+  },
+  {
+   "id": "e7_5",
+   "sentence": "Câu 33. More people are dumping waste [gap]. (legal)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "illegally"
+     ],
+     "explanation": "Cần trạng từ phủ định chỉ hành vi xả rác trái phép, bổ nghĩa cho động từ 'dumping'."
+    }
+   ],
+   "hint": "Trạng từ bổ nghĩa cho động từ 'dumping' và cần mang nghĩa trái ngược với 'legal' (hợp pháp).",
+   "translation": "Dịch: Ngày càng có nhiều người xả rác thải trái phép."
+  },
+  {
+   "id": "e7_6",
+   "sentence": "Câu 34. The newspaper is published [gap]. You can get it every day. (day)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "daily"
+     ],
+     "explanation": "Cần trạng từ chỉ tần suất tương đương với 'every day' để bổ nghĩa cho 'is published'."
+    }
+   ],
+   "hint": "Động từ 'is published' cần trạng từ chỉ tần suất khớp với gợi ý 'every day'.",
+   "translation": "Dịch: Tờ báo được xuất bản hằng ngày. Bạn có thể mua nó mỗi ngày."
+  }
+ ]
+}

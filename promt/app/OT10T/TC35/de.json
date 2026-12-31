@@ -18,7 +18,8 @@
    "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
   },
   "E4": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"My family and friends loved the cookies…\" (D) và A cũng có thể làm câu kết. Giữ đáp án gốc B."
   },
   "E5": {
    "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
@@ -504,5 +505,42 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "3": {
+    "answer": "A",
+    "hint": "Cần cấu trúc nói về sự tồn tại của một chuyến tàu vào giờ cụ thể.",
+    "explain": "**There's a train to London at 7:10 a.m.** = có một chuyến tàu đi London lúc 7:10. Cấu trúc *there is + danh từ* chỉ sự tồn tại. **Here's** dùng khi đưa/chỉ vật ngay trước mặt, **It's/This is** cần chủ ngữ đã xác định."
+   }
+  },
+  "E4": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu cuối đoạn (b) nói tác giả nóng lòng muốn nếm thử; câu kết nên nối tiếp ngay ý đó.",
+    "explain": "**The cookies turned out perfectly soft, chewy, and full of delicious chocolate chips.** nối tiếp *couldn't wait to taste them* bằng kết quả khi nếm bánh. **C** (để bánh nguội) lùi về trước lúc ăn; **A** là bài học chung chung. **D** cũng có thể làm câu kết nhưng đáp án của đề là **B**."
+   }
+  },
+  "E5": {
+   "4": {
+    "answer": "B",
+    "hint": "\"fertilisers and pesticides\" là danh từ đếm được hay không đếm được? Ý là lượng dùng vượt mức gây hại.",
+    "explain": "*fertilisers* và *pesticides* là danh từ đếm được số nhiều, nghĩa \"quá nhiều (gây hại)\" → **too many**. **too much** dùng cho danh từ không đếm được; **so much/so many** chỉ mức độ, thường đi kèm mệnh đề *that…*."
+   }
+  },
+  "E6": {
+   "4": {
+    "answer": "A",
+    "hint": "Việc \"không còn là điểm tham quan\" là nguyên nhân hay kết quả của việc đóng cửa bảo tàng?",
+    "explain": "**They have closed down the museum because it is no longer a place of interest.** – bảo tàng không còn hấp dẫn là *nguyên nhân* khiến nó bị đóng cửa. **B** đảo quan hệ nhân quả, **C/D** dùng liên từ tương phản sai nghĩa."
+   }
+  },
+  "E8": {
+   "2": {
+    "answer": "C",
+    "hint": "Câu trước nói lễ hội đánh dấu cuối năm theo lịch Khmer; chỗ trống cần một câu hoàn chỉnh về thời điểm diễn ra lễ hội.",
+    "explain": "**Ok Om Bok occurs in mid-October according to the lunar calendar** nối tiếp ý *marks the end of the year of the Khmer calendar* và dẫn sang *When the moon is at its highest position…*. **B** (tên gọi khác) đặt ở (37) ngay sau khi giới thiệu lễ hội; **A**, **D** là cụm từ, dùng cho (39) và (40)."
+   }
+  }
+ }
 }

@@ -1,0 +1,51 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển lời nhắc nhở sang câu gián tiếp với cấu trúc 'ask + tân ngữ + (not) to + V'.",
+  "explain": "Khi tường thuật lời nhắc/yêu cầu trong câu trực tiếp, dùng 'asked + tân ngữ + to V' (hoặc 'not to V') và đổi đại từ sở hữu 'your' thành 'his'.",
+  "alt": [
+   "Jack’s mother asked him to do his assignment.",
+   "Jack’s mother asked Jack to do his assignment.",
+   "Jack’s mother asked him not to forget to do his assignment.",
+   "Jack’s mother asked Jack not to forget to do his assignment."
+  ],
+  "vi": "Mẹ của Jack đã yêu cầu cậu ấy làm bài tập được giao."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng đại từ bất định 'Nobody' làm chủ ngữ kết hợp so sánh bằng (as + adj/adv + as) hoặc so sánh hơn (be + adj-er + than).",
+  "explain": "So sánh nhất 'the best student' được viết lại bằng 'Nobody' với cấu trúc so sánh bằng phủ định nghĩa hoặc so sánh hơn để giữ nguyên ý Lan xuất sắc nhất.",
+  "alt": [
+   "Nobody in my class studies as well as Lan.",
+   "Nobody in my class studies as well as Lan does.",
+   "Nobody in my class is as good as Lan.",
+   "Nobody in my class is better than Lan."
+  ],
+  "vi": "Không ai trong lớp tôi học giỏi bằng Lan."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Đổi cụm danh từ chỉ nguyên nhân sau 'Because of' thành mệnh đề 'Because + S + V (quá khứ đơn)' và đổi tính từ sang trạng từ.",
+  "explain": "'Because of + cụm danh từ' tương đương 'Because + mệnh đề'; tính từ 'good' trong 'good performance' chuyển thành trạng từ 'well' bổ nghĩa cho động từ.",
+  "alt": [
+   "Because they performed well, they won that match.",
+   "Because they played well, they won that match."
+  ],
+  "vi": "Vì họ thi đấu tốt nên họ đã thắng trận đấu đó."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển động từ + trạng từ ('teach ... well') sang cụm danh từ 'a good + môn học + teacher' hoặc tính từ 'good at + V-ing'.",
+  "explain": "Diễn đạt năng lực giảng dạy có thể dùng danh từ ghép 'a good Math teacher' sau động từ 'to be', hoặc cấu trúc 'be good at + V-ing'.",
+  "alt": [
+   "My father is a good Math teacher.",
+   "My father is good at teaching Math.",
+   "My father is a good teacher of Math."
+  ],
+  "vi": "Bố tôi là một giáo viên dạy Toán giỏi."
+ }
+]

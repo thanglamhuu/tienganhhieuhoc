@@ -1,0 +1,43 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. ninety percent of /. / occur/ earthquakes/ around / the Pacific Rim/ the “Ring of Fire/,which is known as",
+   "keyword": "",
+   "secondSentenceTemplate": "Ninety percent of ______",
+   "answer": "Ninety percent of earthquakes occur around the Pacific Rim, which is known as the “Ring of Fire”.",
+   "acceptedAnswers": [
+    "Ninety percent of earthquakes occur around the Pacific Rim, which is known as the “Ring of Fire”.",
+    "earthquakes occur around the Pacific Rim, which is known as the “Ring of Fire”."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 17 (form TP.HCM 40 câu, 2021–2022)\nCấu trúc mệnh đề quan hệ không xác định dùng \"which\" sau dấu phẩy để giải thích thêm cho \"the Pacific Rim\". Dấu ngoặc kép phải bao quanh cả cụm \"Ring of Fire\".",
+   "hint": "Dùng mệnh đề quan hệ không xác định với dấu phẩy và đại từ \"which\" để bổ sung thông tin cho danh từ chỉ vật.",
+   "translation": "Dịch: Chín mươi phần trăm các trận động đất xảy ra quanh Vành đai Thái Bình Dương, nơi được gọi là \"Vành đai Lửa\"."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. electricity, / gas /./ in Western country, / are not / but / luxuries / necessities/ and/ water",
+   "keyword": "",
+   "secondSentenceTemplate": "In Western ______",
+   "answer": "In Western countries, electricity, gas and water are not luxuries but necessities.",
+   "acceptedAnswers": [
+    "In Western countries, electricity, gas and water are not luxuries but necessities.",
+    "countries, electricity, gas and water are not luxuries but necessities.",
+    "In Western countries, electricity, gas and water aren't luxuries but necessities.",
+    "countries, electricity, gas and water aren't luxuries but necessities.",
+    "In Western country, electricity, gas and water are not luxuries but necessities.",
+    "country, electricity, gas and water are not luxuries but necessities.",
+    "In Western country, electricity, gas and water aren't luxuries but necessities.",
+    "country, electricity, gas and water aren't luxuries but necessities."
+   ],
+   "explanation": "Cấu trúc \"not + danh từ A + but + danh từ B\" nhấn mạnh sự đối lập giữa hai khái niệm. Chủ ngữ ghép nối bằng \"and\" nên động từ chia số nhiều \"are\".",
+   "hint": "Dùng cấu trúc tương phản \"not A but B\" (không phải A mà là B) sau trạng ngữ chỉ nơi chốn.",
+   "translation": "Dịch: Ở các nước phương Tây, điện, ga và nước không phải là đồ xa xỉ mà là những nhu yếu phẩm."
+  }
+ ]
+}

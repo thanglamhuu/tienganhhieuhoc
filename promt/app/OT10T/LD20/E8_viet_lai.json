@@ -1,0 +1,41 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. computer “viruses” programs / in companies, homes, and universities /. / There is a new disease/ designed to damage and infect computers / to worry about",
+   "keyword": "",
+   "secondSentenceTemplate": "There is a new disease ______",
+   "answer": "There is a new disease to worry about: computer “viruses”, programs designed to damage and infect computers in companies, homes, and universities.",
+   "acceptedAnswers": [
+    "There is a new disease to worry about: computer “viruses”, programs designed to damage and infect computers in companies, homes, and universities.",
+    "to worry about: computer “viruses”, programs designed to damage and infect computers in companies, homes, and universities.",
+    "There is a new disease to worry about computer “viruses” programs designed to damage and infect computers in companies, homes, and universities.",
+    "to worry about computer “viruses” programs designed to damage and infect computers in companies, homes, and universities."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 20 (form TP.HCM 40 câu, 2021–2022)\nCụm 'to worry about' bổ nghĩa cho danh từ 'a new disease', theo sau là phần giải thích 'computer \"viruses\"' và cụm phân từ quá khứ 'designed to...' mang nghĩa bị động.",
+   "hint": "Dùng cấu trúc 'There is a new disease to worry about: ...' kết hợp mệnh đề phân từ rút gọn 'designed to...' để giải thích virus máy tính.",
+   "translation": "Dịch: Có một căn bệnh mới đáng lo ngại: “vi-rút” máy tính, những chương trình được thiết kế để làm hỏng và lây nhiễm máy tính ở các công ty, gia đình và trường đại học."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. considerable difficulties / internet services are rather easy /,/ with English / Although / if you are not familiar / to use",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although internet services are rather easy to use, you will have considerable difficulties if you are not familiar with English.",
+   "acceptedAnswers": [
+    "Although internet services are rather easy to use, you will have considerable difficulties if you are not familiar with English.",
+    "internet services are rather easy to use, you will have considerable difficulties if you are not familiar with English.",
+    "Although internet services are rather easy to use, you will have considerable difficulties if you aren't familiar with English.",
+    "internet services are rather easy to use, you will have considerable difficulties if you aren't familiar with English."
+   ],
+   "explanation": "Cấu trúc 'Although + mệnh đề' chỉ sự tương phản, nối với mệnh đề chính có thì tương lai đơn 'will have' và mệnh đề 'if' diễn tả điều kiện ở hiện tại.",
+   "hint": "Dùng mệnh đề nhượng bộ 'Although + S + V' ở vế đầu, kết hợp mệnh đề điều kiện loại 1 ở vế sau để diễn tả kết quả có thể xảy ra.",
+   "translation": "Dịch: Mặc dù các dịch vụ internet khá dễ sử dụng, bạn sẽ gặp nhiều khó khăn đáng kể nếu không quen với tiếng Anh."
+  }
+ ]
+}

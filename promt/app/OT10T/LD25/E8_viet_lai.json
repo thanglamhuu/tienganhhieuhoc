@@ -1,0 +1,85 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The boy feels sick because he eats too many cakes.",
+   "keyword": "",
+   "secondSentenceTemplate": "If the boy ______",
+   "answer": "If the boy didn’t eat too many cakes, he wouldn’t feel sick.",
+   "acceptedAnswers": [
+    "If the boy didn’t eat too many cakes, he wouldn’t feel sick.",
+    "didn’t eat too many cakes, he wouldn’t feel sick.",
+    "If the boy didn't eat too many cakes, he wouldn't feel sick.",
+    "didn't eat too many cakes, he wouldn't feel sick.",
+    "If the boy did not eat too many cakes, he wouldn't feel sick.",
+    "did not eat too many cakes, he wouldn't feel sick.",
+    "If the boy didn't eat too many cakes, he would not feel sick.",
+    "didn't eat too many cakes, he would not feel sick."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 05 (form TP.HCM 40 câu)\nTình huống gốc ở hiện tại ('feels', 'eats') nên chuyển sang câu điều kiện loại 2 với 'didn't eat' ở mệnh đề If. Mệnh đề chính dùng 'wouldn't feel' để chỉ kết quả giả định.",
+   "hint": "Dùng câu điều kiện loại 2 (If + S + V2/ed, S + would/could + V) để giả định trái với hiện tại.",
+   "translation": "Dịch: Nếu cậu bé không ăn quá nhiều bánh ngọt thì cậu ấy đã không thấy buồn nôn."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. People built the school in 1990.",
+   "keyword": "",
+   "secondSentenceTemplate": "The school ______",
+   "answer": "The school was built in 1990.",
+   "acceptedAnswers": [
+    "The school was built in 1990.",
+    "was built in 1990."
+   ],
+   "explanation": "Tân ngữ 'the school' trở thành chủ ngữ và chia bị động quá khứ đơn 'was built' vì chủ ngữ số ít. Trạng ngữ 'in 1990' giữ nguyên vị trí cuối câu.",
+   "hint": "Chuyển câu chủ động quá khứ đơn sang bị động với 'was + V3/ed', giữ nguyên trạng ngữ thời gian ở cuối.",
+   "translation": "Dịch: Ngôi trường được xây dựng vào năm 1990."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. That newspaper is mine. I bought it yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "That newspaper, which ______",
+   "answer": "That newspaper, which I bought yesterday, is mine.",
+   "acceptedAnswers": [
+    "That newspaper, which I bought yesterday, is mine.",
+    "I bought yesterday, is mine."
+   ],
+   "explanation": "Đại từ quan hệ 'which' thay cho 'that newspaper' trong mệnh đề phụ 'I bought yesterday'. Cặp dấu phẩy tách phần giải thích phụ khỏi mệnh đề chính 'That newspaper is mine'.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với 'which' đặt giữa hai dấu phẩy để bổ sung thông tin cho danh từ riêng/đã xác định.",
+   "translation": "Dịch: Tờ báo mà tôi mua hôm qua là của tôi."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Since he was careless, Tim lost his job.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of Tim’s carelessness, he lost his job.",
+   "acceptedAnswers": [
+    "Because of Tim’s carelessness, he lost his job.",
+    "Tim’s carelessness, he lost his job.",
+    "Because of Tim's carelessness, he lost his job.",
+    "Tim's carelessness, he lost his job.",
+    "Because of Tim’s carelessness, Tim lost his job.",
+    "Tim’s carelessness, Tim lost his job.",
+    "Because of Tim's carelessness, Tim lost his job.",
+    "Tim's carelessness, Tim lost his job.",
+    "Because of his carelessness, Tim lost his job.",
+    "his carelessness, Tim lost his job.",
+    "Because of being careless, Tim lost his job.",
+    "being careless, Tim lost his job.",
+    "Because of his being careless, Tim lost his job.",
+    "his being careless, Tim lost his job."
+   ],
+   "explanation": "Giới từ 'Because of' đi với cụm danh từ hoặc V-ing thay cho mệnh đề 'Since he was careless'. Mệnh đề chính giữ nguyên thì quá khứ đơn và rõ ràng về chủ thể 'Tim'.",
+   "hint": "Đổi mệnh đề chỉ nguyên nhân ('Since + S + V') thành cụm danh từ hoặc danh động từ đứng sau 'Because of'.",
+   "translation": "Dịch: Vì sự bất cẩn của Tim nên anh ấy đã mất việc."
+  }
+ ]
+}

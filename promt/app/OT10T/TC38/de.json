@@ -15,7 +15,8 @@
    "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
   },
   "E3": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Đề gốc D là \"a\" cũng có thể chấp nhận được; đã đổi thành \"many\" để chỉ còn \"the\" đúng."
   },
   "E4": {
    "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
@@ -33,7 +34,11 @@
    "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E3": {
+   "2": "phương án D: a → many (tránh hai đáp án cùng chấp nhận được)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -194,7 +199,7 @@
       "∅",
       "the",
       "an",
-      "a"
+      "many"
      ],
      "B"
     ],
@@ -504,5 +509,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "B",
+    "hint": "Buổi biểu diễn ở đây là một sự kiện cụ thể, được xác định rõ bởi cụm phía sau (của lớp nào). Danh từ đếm được số ít đã xác định cần mạo từ gì?",
+    "explain": "Danh từ **musical performance** được xác định cụ thể bởi cụm **of class 10G** (đúng buổi diễn của lớp 10G, nói trong thông báo) → dùng mạo từ xác định **the**. **∅** sai vì danh từ đếm được số ít cần mạo từ; **an** sai vì *musical* bắt đầu bằng phụ âm /mj/; **many** đi với danh từ số nhiều, không hợp với *performance*."
+   }
+  },
+  "E7": {
+   "4": {
+    "answer": "B",
+    "hint": "Tìm câu nói về việc dùng Internet cho giáo dục ở cuối đoạn, xem tác giả đánh giá việc này là làm được hay không.",
+    "explain": "Câu trong bài viết: 'It is **possible** to use the Internet for education...' Từ khóa **possible** khớp trực tiếp với B; A, C, D trái với đoạn văn."
+   }
+  }
+ }
 }

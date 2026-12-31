@@ -1,0 +1,488 @@
+{
+ "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07",
+ "order": 927,
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 07 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/Đề thi thử vào 10 môn tiếng anh 2022 (7).docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Câu 8: bảng đáp án gốc bỏ trống, đáp án tự giải (C. available).",
+  "Câu 6, 7, 31: sửa đáp án gốc (xem item_notes).",
+  "Câu 27: sửa “closet” → “closest”.",
+  "Câu 15–16: phương án gốc nằm trong hộp chữ cạnh ảnh, không in chữ A–D; xếp theo thứ tự trong tệp.",
+  "Đề in tiêu đề mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” để trống, là đề thi thử (“Đề theo cấu trúc mới Format 40 câu”), không phải đề của Sở → không gắn nhãn."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E2": {
+   "2": "⚠️ Đáp án gốc ghi B (picking). Câu hỏi về chiếc xe (van) dùng để chở hàng → bị động “be used to + V” (được dùng để) → A. pick.",
+   "3": "⚠️ Đáp án gốc ghi D (shan’t we). Câu hỏi đuôi của “Let’s / Let’s not …” luôn là “shall we?” → C.",
+   "4": "⚠️ Bảng đáp án gốc bỏ trống câu 8; đáp án tự giải: C. available.",
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E6": {
+   "3": "⚠️ Đáp án gốc ghi “northern” (tính từ), nhưng sau “go” cần trạng từ chỉ hướng → north / northward(s).",
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 07 (form TP.HCM 40 câu)"
+  }
+ },
+ "corrections": {
+  "E2": {
+   "2": "Van → van (chiếc xe)"
+  },
+  "E5": {
+   "5": "closet → closest"
+  }
+ },
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác (câu 1–2) và từ có trọng âm khác (câu 3–4).",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "g<u>ar</u>bage",
+      "stand<u>ar</u>d",
+      "sol<u>ar</u>",
+      "lun<u>ar</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "work<u>ed</u>",
+      "want<u>ed</u>",
+      "stopp<u>ed</u>",
+      "ask<u>ed</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm khác.",
+     [
+      "dancer",
+      "cycling",
+      "traffic",
+      "balloon"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm khác.",
+     [
+      "develop",
+      "introduce",
+      "discover",
+      "continue"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. We asked Tam why ___ he ___ home late.",
+     [
+      "Ø/arrive",
+      "does/arrive",
+      "Ø/arrived",
+      "did/arrive"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Is that van used to ___ up groceries?",
+     [
+      "pick",
+      "picking",
+      "picked",
+      "be picked"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Let’s not go out because it is raining heavily, ___?",
+     [
+      "should we",
+      "shouldn’t we",
+      "shall we",
+      "shan’t we"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. The Internet is also ___ in the countryside, so even farmers can get access to it.",
+     [
+      "believable",
+      "impossible",
+      "available",
+      "comparable"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. English is the language ___ is widely spoken in Singapore.",
+     [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. She’s concerned ___ the result of her final exam.",
+     [
+      "in",
+      "on",
+      "about",
+      "at"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. “Why are you talking so noisily, Peter?” – “___.”",
+     [
+      "That’s right",
+      "No, problem",
+      "Do you?",
+      "Am I?"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Farmers usually use ___ to kill plants.",
+     [
+      "herbicides",
+      "fertilizers",
+      "dynamites",
+      "pesticides"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. ___ is a piece of land full of rubbish.",
+     [
+      "Garbage",
+      "Hedge",
+      "Treasure",
+      "Junkyard"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. Mrs. Smith has kindly provided us ___ a picnic lunch.",
+     [
+      "of",
+      "for",
+      "to",
+      "with"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, tranh, thông báo",
+   "instruction": "Chọn đáp án đúng nhất với nghĩa của biển báo / tranh / thông báo.",
+   "items": [
+    [
+     "Câu 15. Look at this sign. What does it mean?\n[img:/img/ot10t/LD27_15.jpeg]",
+     [
+      "Dropping litter is forbidden.",
+      "Empty the garbage.",
+      "Put the rubbish into the bin.",
+      "No littering."
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. Look at this sign. What do you think about it?\n[img:/img/ot10t/LD27_16.jpeg]",
+     [
+      "I allow myself to make noise.",
+      "I should keep quiet.",
+      "I shouldn’t point my finger to the nose.",
+      "I can talk as much as possible."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ: El Nino",
+   "instruction": "Đọc đoạn văn và chọn đáp án phù hợp cho mỗi chỗ trống.",
+   "passage": "The warming of the Pacific Ocean creates weather patterns that (17) ___ the world. When the waters warm, the (18) ___ of rainfall in Indonesia and the surrounding regions decreases. Australia could even experience a drought. (19) ___ the other hand, Chile, which borders the Pacific Ocean, is preparing for severe rainstorms. In Pakistan and northwestern India, the weather pattern makes the monsoon season weaker and makes the area much drier.\n\nThis phenomenon is called El Nino and is used by weather (20) ___ to make long range weather predictions. Forecasters know that El Nino will bring unusually heavy rains to southwestern part of the United States and make the (21) ___ part of the country drier.\n\nEl Nino itself used to be predictable. It would occur every two or seven years. But now, the weather pattern is becoming more (22) ___. Scientists are unsure of the reason of this change.",
+   "items": [
+    [
+     "Câu 17. Chỗ trống (17)",
+     [
+      "effect",
+      "affect",
+      "infect",
+      "expect"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Chỗ trống (18)",
+     [
+      "amount",
+      "number",
+      "great deal",
+      "percent"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "In",
+      "At",
+      "For",
+      "On"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "forecast",
+      "forecasting",
+      "forecasters",
+      "forecasts"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "center",
+      "centralize",
+      "centre",
+      "central"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "constant",
+      "constancy",
+      "inconstant",
+      "inconstancy"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu: Lan’s village",
+   "instruction": "Đọc đoạn văn; câu 23–26 chọn True (đúng) hoặc False (sai), câu 27–28 chọn đáp án đúng.",
+   "passage": "Lan’s village is about thirty kilometers from the city center. It is a very beautiful and peaceful place where people grow flowers and vegetables. It’s very <u>famous</u> for its pretty roses and picturesque scenes. The air is quite fresh and the smell of the roses makes people feel cool. In spring, her village looks like a carpet with plenty of colors. Tourists come to visit it so often. Nowadays, with electricity, it doesn’t take much time to water the roses. And even at night, people can walk along the path and enjoy the fresh smell of the flowers.",
+   "items": [
+    [
+     "Câu 23. It is thirty kilometers from the city center to Lan’s village.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Her village looks like a colorful carpet in spring.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. It’s very famous for its pretty roses and picturesque scenes.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. It is lacking in electricity nowadays.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. What is the closest meaning of the word “famous”?",
+     [
+      "notorious",
+      "well-known",
+      "unknown",
+      "normal"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. What can be inferred from the passage?",
+     [
+      "Lan’s village is the suburb of the city center.",
+      "Tourists hardly come to Lan’s village.",
+      "People can’t go outside at night at Lan’s village.",
+      "It takes a lot of time to take care of roses in the village."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 29. ___ friendly energy sources include water and wind power. (ENVIRONMENT)",
+     [
+      "Environmentally"
+     ]
+    ],
+    [
+     "Câu 30. Everyone has their ___ which are hardly recognized by themselves. (LIMIT)",
+     [
+      "limit/limits/limitation/limitations"
+     ]
+    ],
+    [
+     "Câu 31. Please go ___ and you’ll see the pagoda. (NORTH)",
+     [
+      "north/northward/northwards"
+     ]
+    ],
+    [
+     "Câu 32. We want to avoid the rush hour traffic if ___ (POSSIBILITY)",
+     [
+      "possible"
+     ]
+    ],
+    [
+     "Câu 33. The ___ future of the company looks very promising. (COMMERCE)",
+     [
+      "commercial"
+     ]
+    ],
+    [
+     "Câu 34. Why not ___ our products on TV? (ADVERTISEMENT)",
+     [
+      "advertise"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. enough electricity for/ can provide / for hundreds of years/ Nuclear energy/ the world’s needs.",
+     "Nuclear energy",
+     [
+      "Nuclear energy can provide enough electricity for the world’s needs for hundreds of years.",
+      "Nuclear energy can provide enough electricity for the world's needs for hundreds of years."
+     ]
+    ],
+    [
+     "Câu 36. but also/ plentiful and infinite/ Solar energy/ not only/ clean and safe/ is.",
+     "Solar energy",
+     [
+      "Solar energy is not only clean and safe but also plentiful and infinite.",
+      "Solar energy is not only plentiful and infinite but also clean and safe."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. “Where does your father work now?” The teacher asked me.",
+     "The teacher asked me",
+     [
+      "The teacher asked me where my father worked then.",
+      "The teacher asked me where my father worked."
+     ]
+    ],
+    [
+     "Câu 38. Though the performance is good, she lost the match.",
+     "Despite",
+     [
+      "Despite her good performance, she lost the match.",
+      "Despite the good performance, she lost the match.",
+      "Despite performing well, she lost the match.",
+      "Despite the fact that the performance was good, she lost the match."
+     ]
+    ],
+    [
+     "Câu 39. My friend Tom can compose songs. He sings Western folk songs very well.",
+     "My friend Tom",
+     [
+      "My friend Tom, who sings Western folk songs very well, can compose songs."
+     ]
+    ],
+    [
+     "Câu 40. I’ve never read such an interesting book before.",
+     "It’s",
+     [
+      "It’s the first time I have read such an interesting book.",
+      "It’s the first time I have ever read such an interesting book.",
+      "It’s the first time I’ve ever read such an interesting book.",
+      "It’s the first time I’ve read such an interesting book."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {
+   "10": {
+    "answer": "D",
+    "hint": "Động từ \"provide\" có hai cấu trúc: provide sth ___ sb và provide sb ___ sth. Ở đây ngay sau động từ là tân ngữ chỉ người (us), hãy chọn giới từ hợp với cấu trúc đó.",
+    "explain": "Cấu trúc đúng là **provide sb with sth** (cung cấp cho ai thứ gì), nên chọn **with**. **of**, **for**, **to** không đúng với trật tự tân ngữ này."
+   }
+  }
+ }
+}

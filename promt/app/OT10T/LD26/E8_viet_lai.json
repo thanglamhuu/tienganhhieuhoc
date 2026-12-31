@@ -1,0 +1,77 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. We have read so many stories that we can’t remember their names.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have read such ______",
+   "answer": "We have read such a lot of stories that we can’t remember their names.",
+   "acceptedAnswers": [
+    "We have read such a lot of stories that we can’t remember their names.",
+    "a lot of stories that we can’t remember their names.",
+    "We have read such a lot of stories that we can't remember their names.",
+    "a lot of stories that we can't remember their names.",
+    "We have read such a lot of stories that we cannot remember their names.",
+    "a lot of stories that we cannot remember their names."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 06 (form TP.HCM 40 câu)\nCấu trúc 'such ... that' dùng để nhấn mạnh mức độ gây ra kết quả. Vì 'stories' là danh từ đếm được số nhiều nên không dùng mạo từ 'a' trực tiếp trước nó mà dùng 'such a lot of stories'.",
+   "hint": "Chuyển đổi từ 'so many + danh từ đếm được số nhiều' sang cấu trúc 'such + (a lot of) + danh từ số nhiều + that + mệnh đề'.",
+   "translation": "Dịch: Chúng tôi đã đọc quá nhiều câu chuyện đến mức không thể nhớ nổi tên của chúng."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The Browns last painted the living room two years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "The Browns have ______",
+   "answer": "The Browns have not painted the living room for two years.",
+   "acceptedAnswers": [
+    "The Browns have not painted the living room for two years.",
+    "not painted the living room for two years.",
+    "The Browns haven't painted the living room for two years.",
+    "n't painted the living room for two years.",
+    "The Browns haven’t painted the living room for two years.",
+    "n’t painted the living room for two years."
+   ],
+   "explanation": "Hành động không diễn ra trong một khoảng thời gian kéo dài đến hiện tại được viết bằng thì hiện tại hoàn thành phủ định (have/has not + V3/ed) kèm 'for + khoảng thời gian'. Đây là dạng bài chuyển đổi thì quen thuộc trong đề thi vào lớp 10.",
+   "hint": "Chuyển từ thì quá khứ đơn với 'last ... ago' sang thì hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Nhà Browns đã không sơn lại phòng khách trong hai năm nay."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Although she is an accountant, she never seems to have any money.",
+   "keyword": "",
+   "secondSentenceTemplate": "In ______",
+   "answer": "In spite of being an accountant, she never seems to have any money.",
+   "acceptedAnswers": [
+    "In spite of being an accountant, she never seems to have any money.",
+    "spite of being an accountant, she never seems to have any money.",
+    "In spite of the fact that she is an accountant, she never seems to have any money.",
+    "spite of the fact that she is an accountant, she never seems to have any money."
+   ],
+   "explanation": "Cấu trúc 'In spite of' mang nghĩa tương đương 'Although' nhưng theo sau là danh từ, cụm danh từ hoặc V-ing (khi cùng chủ ngữ). Mệnh đề chính giữ nguyên sắc thái tương phản.",
+   "hint": "Đổi mệnh đề nhượng bộ 'Although + S + V' sang cụm giới từ 'In spite of + V-ing/Noun phrase'.",
+   "translation": "Dịch: Mặc dù là kế toán, cô ấy dường như chẳng bao giờ có tiền."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Robert Pattinson is a British actor. He plays Edward Cullen in the Twilight saga.",
+   "keyword": "",
+   "secondSentenceTemplate": "Robert Pattinson ______",
+   "answer": "Robert Pattinson, who plays Edward Cullen in the Twilight saga, is a British actor.",
+   "acceptedAnswers": [
+    "Robert Pattinson, who plays Edward Cullen in the Twilight saga, is a British actor.",
+    ", who plays Edward Cullen in the Twilight saga, is a British actor."
+   ],
+   "explanation": "Vì 'Robert Pattinson' là danh từ riêng đã xác định rõ, ta dùng mệnh đề quan hệ không xác định ', who plays Edward Cullen in the Twilight saga,' để bổ sung thông tin. Sau đó hoàn tất mệnh đề chính 'is a British actor'.",
+   "hint": "Ghép hai câu bằng mệnh đề quan hệ không xác định dùng đại từ 'who' đặt giữa hai dấu phẩy.",
+   "translation": "Dịch: Robert Pattinson, người đóng vai Edward Cullen trong loạt phim Chạng vạng, là một nam diễn viên người Anh."
+  }
+ ]
+}

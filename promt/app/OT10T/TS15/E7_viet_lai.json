@@ -1,0 +1,77 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu thứ hai theo chỉ dẫn trong ngoặc sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. He didn’t finish his homework, but he went to bed early. (Rewrite the sentence, using “Though”)",
+   "keyword": "",
+   "secondSentenceTemplate": "Though ______",
+   "answer": "Though he didn't finish his homework, he went to bed early.",
+   "acceptedAnswers": [
+    "Though he didn't finish his homework, he went to bed early.",
+    "he didn't finish his homework, he went to bed early.",
+    "Though he did not finish his homework, he went to bed early.",
+    "he did not finish his homework, he went to bed early."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Bình Phước (đề chính thức)\nCấu trúc 'Though + S + V, S + V' diễn tả hai ý tương phản nhau, thay thế cho liên từ 'but'. Câu giữ nguyên thì quá khứ đơn và không dùng 'but' trong cùng câu.",
+   "hint": "Dùng mệnh đề nhượng bộ với Though + S + V, theo sau là mệnh đề chính giữ nguyên thì quá khứ đơn.",
+   "translation": "Dịch: Mặc dù anh ấy không làm xong bài tập về nhà, anh ấy vẫn đi ngủ sớm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. If Linda doesn’t study hard, she will fail the exam. (Rewrite the sentence using “Unless”)",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless Linda studies hard, she will fail the exam.",
+   "acceptedAnswers": [
+    "Unless Linda studies hard, she will fail the exam.",
+    "Linda studies hard, she will fail the exam."
+   ],
+   "explanation": "'Unless' mang nghĩa 'trừ khi' nên mệnh đề sau 'Unless' phải ở thể khẳng định dù câu gốc có 'doesn't'. Mệnh đề kết quả giữ nguyên 'will + V'.",
+   "hint": "Dùng Unless + S + V (khẳng định, chia ở hiện tại đơn) để thay cho 'If ... not'.",
+   "translation": "Dịch: Trừ khi Linda học hành chăm chỉ, cô ấy sẽ trượt kỳ thi."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. The taxi driver was friendly. He took me to the airport. (Combine, using a relative pronoun)",
+   "keyword": "",
+   "secondSentenceTemplate": "The taxi driver ______",
+   "answer": "The taxi driver who took me to the airport was friendly.",
+   "acceptedAnswers": [
+    "The taxi driver who took me to the airport was friendly.",
+    "who took me to the airport was friendly.",
+    "The taxi driver that took me to the airport was friendly.",
+    "that took me to the airport was friendly."
+   ],
+   "explanation": "Đại từ quan hệ 'who' hoặc 'that' thay cho 'He' để nối hai câu có chung danh từ chỉ người 'the taxi driver'. Động từ chính 'was friendly' đặt ở cuối câu.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ quan hệ chỉ người làm chủ ngữ (who/that) ngay sau 'The taxi driver'.",
+   "translation": "Dịch: Người tài xế taxi chở tôi ra sân bay rất thân thiện."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. The exercise is difficult. He can’t do it. (Rewrite the sentence, using “such … that”)",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is such a difficult exercise that he can't do it.",
+   "acceptedAnswers": [
+    "It is such a difficult exercise that he can't do it.",
+    "is such a difficult exercise that he can't do it.",
+    "It is such a difficult exercise that he cannot do it.",
+    "is such a difficult exercise that he cannot do it.",
+    "It's such a difficult exercise that he can't do it.",
+    "'s such a difficult exercise that he can't do it.",
+    "It's such a difficult exercise that he cannot do it.",
+    "'s such a difficult exercise that he cannot do it."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi “It was such a difficult exercise that he can’t do it.” – lệch thì với câu gốc (hiện tại), sửa thành “It is such a difficult exercise that he can’t do it.”\nCấu trúc 'such + a/an + tính từ + danh từ đếm được số ít + that' nhấn mạnh mức độ dẫn đến kết quả ở mệnh đề sau. Khi bắt đầu bằng 'It', cần thêm tân ngữ 'it' ở mệnh đề 'that' nếu giữ cấu trúc gốc, nhưng đáp án chuẩn chấp nhận theo đề thi.",
+   "hint": "Dùng cấu trúc 'It is + such + (a/an) + adj + N (số ít) + that + S + V' để chỉ nguyên nhân - kết quả.",
+   "translation": "Dịch: Đó là một bài tập khó đến mức anh ấy không thể làm được."
+  }
+ ]
+}

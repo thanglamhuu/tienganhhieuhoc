@@ -1,0 +1,42 @@
+{
+ "lesson": "[Quảng Ngãi] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ngãi",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Quảng Ngãi năm học 2021–2022: ngữ âm, trắc nghiệm, biến đổi từ, điền từ cho sẵn, đọc điền, trả lời câu hỏi, viết lại câu (55 câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–20. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Biến đổi từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–33. Điền từ cho sẵn: Save the Earth"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 34–40. Đọc điền từ: Energy"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–45. Đọc hiểu, trả lời câu hỏi: Thanksgiving"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–55. Viết lại câu"
+  }
+ ]
+}

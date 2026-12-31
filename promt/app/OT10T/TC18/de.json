@@ -504,5 +504,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "4": {
+    "answer": "A",
+    "hint": "Đếm âm tiết và xác định trọng âm; chú ý từ có hậu tố -ial.",
+    "explain": "**essential** /ɪˈsenʃl/ nhấn âm tiết thứ hai (trọng âm rơi ngay trước hậu tố *-ial*). **dangerous** /ˈdeɪndʒərəs/, **regular** /ˈreɡjələ/, **medical** /ˈmedɪkl/ đều nhấn âm tiết thứ nhất."
+   }
+  },
+  "E3": {
+   "4": {
+    "answer": "A",
+    "hint": "Nghĩa \"mỗi giờ\"; xét âm đầu khi đọc từ \"hour\" (chữ h có câm không?).",
+    "explain": "**an hour** = mỗi giờ. Chữ *h* trong *hour* câm, từ bắt đầu bằng nguyên âm /aʊ/ nên dùng **an**, không dùng *a*. **each/every** không dùng trong cách nói giá theo đơn vị (£4.50 *an hour* / *per hour*)."
+   }
+  }
+ }
 }

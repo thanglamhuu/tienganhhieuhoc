@@ -18,7 +18,8 @@
    "1": "📌 Đề thực chiến số 42 – bộ 50 đề form Hà Nội 2026"
   },
   "E4": {
-   "1": "📌 Đề thực chiến số 42 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 42 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Phương án D gốc (câu khái quát “best things are found in unexpected places”) cũng có thể làm câu kết hợp lý; đã sửa D thành ý mâu thuẫn với bài để chỉ còn đáp án B theo KEY."
   },
   "E5": {
    "1": "📌 Đề thực chiến số 42 – bộ 50 đề form Hà Nội 2026 ⚠️ \"prefer to use\" cũng đúng như \"prefer using\"; đổi phương án nhiễu B thành \"used\". Đáp án C theo KEY."
@@ -33,7 +34,11 @@
    "1": "📌 Đề thực chiến số 42 – bộ 50 đề form Hà Nội 2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E4": {
+   "2": "phương án D: This trip reminded us that sometimes the best things are found in unexpected places. → This trip reminded us that the best things are only found in famous places."
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -243,7 +248,7 @@
       "It wasn’t a perfect ending to a fantastic day.",
       "We ordered a delicious matcha latte and shared a plate of fresh fruit.",
       "We were so tired that we collapsed on the street, hoping to find a place to sleep.",
-      "This trip reminded us that sometimes the best things are found in unexpected places."
+      "This trip reminded us that the best things are only found in famous places."
      ],
      "B"
     ]
@@ -504,5 +509,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu kết nên nối tiếp trực tiếp hành động ở câu cuối đoạn (vừa tìm thấy quán cà phê nhỏ). Loại các câu mang sắc thái tiêu cực hoặc mâu thuẫn với chi tiết \"tucked away\".",
+    "explain": "Sau thứ tự **c – b – a**, đoạn văn dừng ở việc tìm thấy *a small, charming café tucked away on a side street*. Câu **B** *We ordered a delicious matcha latte and shared a plate of fresh fruit* tiếp nối tự nhiên hành động trong quán. **A** (*wasn’t a perfect ending*) và **C** (gục ngã trên phố) trái với *amazing time*; **D** cho rằng điều tuyệt nhất chỉ có ở nơi nổi tiếng, mâu thuẫn với quán nhỏ khuất trong hẻm."
+   }
+  }
+ }
 }

@@ -15,7 +15,8 @@
    "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
   },
   "E3": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026",
+   "3": "⚠️ Mơ hồ: \"so\" (B) cũng hợp nghĩa (đóng cửa nên đổi vé). Giữ đáp án gốc A (but)."
   },
   "E4": {
    "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
@@ -504,5 +505,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "3": {
+    "answer": "A",
+    "hint": "Bảo tàng định đến đóng cửa; câu sau đưa ra phương án thay thế với từ \"instead\".",
+    "explain": "**but** nối hai ý trái chiều: bảo tàng Khoa học đóng cửa, *nhưng* trường đã có vé tham quan bảo tàng khác thay thế. **for/as** nêu lý do (sai quan hệ). **so** cũng có thể hiểu là kết quả, nhưng đáp án của đề là **but**."
+   }
+  }
+ }
 }

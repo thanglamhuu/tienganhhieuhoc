@@ -1,0 +1,84 @@
+{
+ "title": "Câu 21–25. Biến đổi từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e3_1",
+   "sentence": "Câu 21. If it doesn't rain soon, there'll be a [gap] of water. (SHORT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "shortage"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT Quảng Ngãi (đề chính thức) Cụm 'a shortage of water' (sự thiếu hụt nước) dùng danh từ 'shortage' sau mạo từ 'a', phù hợp với ngữ cảnh không mưa."
+    }
+   ],
+   "hint": "Sau mạo từ 'a' và trước giới từ 'of' cần một danh từ đếm được số ít chỉ tình trạng thiếu hụt.",
+   "translation": "Dịch: Nếu trời không sớm mưa, sẽ có tình trạng thiếu nước."
+  },
+  {
+   "id": "e3_2",
+   "sentence": "Câu 22. They haven't found the [gap] to this problem yet. (SOLVE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "solution"
+     ],
+     "explanation": "'Solution' là danh từ đếm được của động từ 'solve', thường đi với giới từ 'to' ('the solution to a problem')."
+    }
+   ],
+   "hint": "Sau mạo từ xác định 'the' và trước giới từ 'to' cần một danh từ chỉ giải pháp.",
+   "translation": "Dịch: Họ vẫn chưa tìm ra giải pháp cho vấn đề này."
+  },
+  {
+   "id": "e3_3",
+   "sentence": "Câu 23. We are talking about the preservation of [gap] resources. (NATURE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "'Natural resources' (tài nguyên thiên nhiên) là cụm cố định, dùng tính từ 'natural' để bổ nghĩa cho 'resources'."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'resources' để chỉ nguồn gốc tự nhiên.",
+   "translation": "Dịch: Chúng ta đang nói về việc bảo tồn các nguồn tài nguyên thiên nhiên."
+  },
+  {
+   "id": "e3_4",
+   "sentence": "Câu 24. The plane arrived at the airport [gap] after a violent storm. (SAFE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "safely"
+     ],
+     "explanation": "Động từ 'arrived' đã đủ nghĩa nên cần trạng từ 'safely' để chỉ cách thức hạ cánh an toàn sau bão."
+    }
+   ],
+   "hint": "Cần một trạng từ thể cách để bổ nghĩa cho động từ 'arrived'.",
+   "translation": "Dịch: Máy bay đã hạ cánh xuống sân bay an toàn sau một cơn bão dữ dội."
+  },
+  {
+   "id": "e3_5",
+   "sentence": "Câu 25. You look tired. I think you should [gap] for a while. (RELAXATION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "relax"
+     ],
+     "explanation": "Cấu trúc 'should + V_inf' đòi hỏi động từ 'relax' thay vì danh từ 'relaxation'."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu 'should' cần một động từ nguyên mẫu không 'to'.",
+   "translation": "Dịch: Trông bạn mệt đấy. Tôi nghĩ bạn nên nghỉ ngơi một lát."
+  }
+ ]
+}

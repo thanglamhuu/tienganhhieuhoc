@@ -1,0 +1,69 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. They made me wait for the door for twenty minutes.",
+   "keyword": "",
+   "secondSentenceTemplate": "I was ______",
+   "answer": "I was made to wait for the door for twenty minutes.",
+   "acceptedAnswers": [
+    "I was made to wait for the door for twenty minutes.",
+    "made to wait for the door for twenty minutes."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 04 (form TP.HCM 40 câu, 2021–2022)\nỞ dạng chủ động, 'make' đi với động từ nguyên thể không 'to', nhưng khi chuyển sang bị động phải thêm 'to' trước động từ. Thì quá khứ đơn chuyển thành 'was made to wait'.",
+   "hint": "Chuyển câu chủ động 'make + O + V' sang bị động bằng cấu trúc 'be made + to V'.",
+   "translation": "Dịch: Tôi đã bị bắt phải đợi ở cửa suốt hai mươi phút."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. He is sorry that he can't see Audrey on her trip to London.",
+   "keyword": "",
+   "secondSentenceTemplate": "He wishes ______",
+   "answer": "He wishes he could see Audrey on her trip to London.",
+   "acceptedAnswers": [
+    "He wishes he could see Audrey on her trip to London.",
+    "he could see Audrey on her trip to London."
+   ],
+   "explanation": "Câu gốc nói về sự tiếc nuối ở hiện tại ('is sorry that he can't'). Khi viết lại với 'wishes', ta lùi thì 'can't' thành 'could not / couldn't' hoặc dùng 'could' theo ngữ cảnh ước muốn.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại 'wish + S + could + V' để diễn tả sự tiếc nuối về khả năng không thể thực hiện.",
+   "translation": "Dịch: Anh ấy ước mình có thể gặp Audrey trong chuyến đi của cô ấy tới London."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. I always find it strange to travel by air.",
+   "keyword": "",
+   "secondSentenceTemplate": "I'm not ______",
+   "answer": "I'm not used to traveling by air.",
+   "acceptedAnswers": [
+    "I'm not used to traveling by air.",
+    "used to traveling by air.",
+    "I'm not used to travelling by air.",
+    "used to travelling by air."
+   ],
+   "explanation": "Cụm 'be used to + V-ing' mang nghĩa quen với điều gì; dạng phủ định 'be not used to' diễn tả cảm giác chưa quen. Cả hai cách viết 'traveling' (Anh-Mỹ) và 'travelling' (Anh-Anh) đều đúng.",
+   "hint": "Dùng cấu trúc 'be not used to + V-ing' để diễn tả việc chưa quen với một hành động hay tình huống.",
+   "translation": "Dịch: Tôi chưa quen với việc đi lại bằng đường hàng không."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I had to spend two days travelling to that town.",
+   "keyword": "",
+   "secondSentenceTemplate": "It took ______",
+   "answer": "It took me two days to travel to that town.",
+   "acceptedAnswers": [
+    "It took me two days to travel to that town.",
+    "me two days to travel to that town."
+   ],
+   "explanation": "Động từ 'spend' ở quá khứ ('had to spend') tương đương với 'It took + O + time + to V' ở quá khứ đơn. Giữ nguyên tân ngữ 'me' và khoảng thời gian 'two days'.",
+   "hint": "Chuyển đổi cấu trúc 'spend + thời gian + V-ing' sang 'It takes/took + tân ngữ + thời gian + to V'.",
+   "translation": "Dịch: Tôi đã mất hai ngày để đi tới thị trấn đó."
+  }
+ ]
+}

@@ -12,7 +12,8 @@
    "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
   },
   "E2": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026",
+   "3": "⚠️ Đáp án gốc ghi D (where), đúng là C (which) vì mệnh đề sau chỗ trống thiếu chủ ngữ (\"___ is now…\"); \"where\" cần đủ chủ ngữ + động từ."
   },
   "E3": {
    "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
@@ -117,7 +118,7 @@
       "which",
       "where"
      ],
-     "D"
+     "C"
     ],
     [
      "Câu 8. I’m hungry, but there isn’t ___ food left in the fridge.",
@@ -504,5 +505,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E2": {
+   "3": {
+    "answer": "C",
+    "hint": "Sau chỗ trống là động từ \"is\", nên mệnh đề quan hệ đang thiếu thành phần nào?",
+    "explain": "Mệnh đề quan hệ *___ is now a modern leisure centre* thiếu chủ ngữ, thay cho *a huge stadium* (vật) → **which**. **where** là trạng từ quan hệ, phía sau phải có đủ chủ ngữ (*where there is now…*); **there**, **what** không dùng làm đại từ quan hệ sau danh từ."
+   }
+  }
+ }
 }

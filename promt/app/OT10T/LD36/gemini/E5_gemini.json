@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn văn để đối chiếu ngày diễn ra Halloween với ngày cuối cùng của tháng 10.",
+  "explain": "Câu đầu đoạn văn nêu \"Halloween is a holiday celebrated on October 31\", trùng với ngày cuối cùng của tháng 10 nên chọn **A (True)**. **B (False)** sai vì thông tin khớp với bài đọc.",
+  "vi": "Halloween là một ngày lễ được tổ chức vào ngày cuối cùng của tháng 10. — Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu thứ hai ở đoạn văn để kiểm tra danh sách các quốc gia tổ chức Halloween hiện nay.",
+  "explain": "Bài viết ghi \"now celebrated in the US, Canada and Britain\", không phải chỉ ở Mỹ nên chọn **B (False)**. **A (True)** sai vì đã loại trừ Canada và Anh.",
+  "vi": "Ngày lễ này chỉ được tổ chức ở Mỹ. — Sai."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu thứ ba và thứ tư của đoạn văn để xem trang phục hóa trang phổ biến của trẻ em.",
+  "explain": "Đoạn văn nêu \"children have a party and dress up as witches, wolves or ghosts\", xác nhận các hóa trang này phổ biến nên chọn **A (True)**. **B (False)** sai vì trái với nội dung đoạn văn.",
+  "vi": "Hóa trang thành phù thủy, sói và ma là phổ biến trong lễ Halloween. — Đúng."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu thứ hai của đoạn văn để xem niềm tin xưa nhắc tới đối tượng nào xuất hiện từ mồ mả.",
+  "explain": "Bài viết trích \"believed in the past that dead people appeared from their graves\", không phải các vị thần nên chọn **B (False)**. **A (True)** sai vì thay nhầm đối tượng.",
+  "vi": "Vào đêm Halloween, người ta tin rằng có các vị thần xuất hiện. — Sai."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc lướt toàn bộ đoạn văn để tìm khái quát bao trùm nguồn gốc, cách ăn mặc và hoạt động xin kẹo.",
+  "explain": "Toàn bài giới thiệu nguồn gốc, trang phục và tục xin kẹo của **Halloween**, nên đáp án khái quát nhất là **D**. **A**, **B**, **C** chỉ là từng chi tiết nhỏ trong đoạn văn.",
+  "vi": "Chủ đề chính của đoạn văn là gì? — Halloween."
+ },
+ {
+  "n": 6,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc hai câu ngay trước từ \"those\" (nói về hóa trang) cùng mệnh đề \"children wearing those\".",
+  "explain": "Các câu trước nói trẻ em hóa trang thành phù thủy, nhân vật phim, siêu anh hùng nên \"those\" chỉ chung **trang phục Halloween (D)**. **A**, **B**, **C** quá hẹp hoặc không phải thứ để mặc đi xin kẹo.",
+  "vi": "Từ \"those\" ám chỉ trang phục Halloween."
+ }
+]

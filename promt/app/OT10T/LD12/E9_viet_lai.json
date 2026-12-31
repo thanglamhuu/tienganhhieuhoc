@@ -1,0 +1,69 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. It’s a pity. I don’t have more time for my hobby.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had more time for my hobby.",
+   "acceptedAnswers": [
+    "I wish I had more time for my hobby.",
+    "I had more time for my hobby."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 12 (form TP.HCM 40 câu, 2021–2022)\nCâu gốc nói về điều không có thật ở hiện tại ('don't have'), nên chuyển sang câu ước lùi thì thành 'had'. Phần 'for my hobby' giữ nguyên ở cuối.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại: S + wish(es) + S + V2/ed (hoặc were).",
+   "translation": "Dịch: Tôi ước mình có nhiều thời gian hơn cho sở thích của bản thân."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Why don’t you make posters on energy saving?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest that ______",
+   "answer": "I suggest that you should make posters on energy saving.",
+   "acceptedAnswers": [
+    "I suggest that you should make posters on energy saving.",
+    "you should make posters on energy saving.",
+    "I suggest that you make posters on energy saving.",
+    "you make posters on energy saving."
+   ],
+   "explanation": "Khi chuyển lời rủ/gợi ý sang 'I suggest that...', động từ theo sau chủ ngữ 'you' dùng dạng nguyên thể không 'to' hoặc 'should + V'. Cả hai đáp án cho đều đúng ngữ pháp.",
+   "hint": "Dùng cấu trúc đề nghị: suggest that + S + (should) + V nguyên thể.",
+   "translation": "Dịch: Tôi đề nghị rằng bạn nên làm áp phích về tiết kiệm năng lượng."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. “We are keen on setting out to sea again,” said the fishermen.",
+   "keyword": "",
+   "secondSentenceTemplate": "The fishermen said that ______",
+   "answer": "The fishermen said that they were keen on setting out to sea again.",
+   "acceptedAnswers": [
+    "The fishermen said that they were keen on setting out to sea again.",
+    "they were keen on setting out to sea again."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ kéo theo sự lùi thì từ 'are' sang 'were'. Cụm 'keen on + V-ing' giữ nguyên cấu trúc.",
+   "hint": "Chuyển câu gián tiếp: lùi thì hiện tại đơn 'are' thành quá khứ đơn 'were' và đổi đại từ 'we' thành 'they'.",
+   "translation": "Dịch: Những ngư dân nói rằng họ rất háo hức được ra khơi trở lại."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. They began using that computer three months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "That computer has ______",
+   "answer": "That computer has been used for three months.",
+   "acceptedAnswers": [
+    "That computer has been used for three months.",
+    "been used for three months."
+   ],
+   "explanation": "Câu gốc dùng 'began + V-ing ... ago' nên đổi sang hiện tại hoàn thành với 'for three months'. Vì chủ ngữ mới là 'That computer' (số ít) và nhận hành động nên dùng 'has been used'.",
+   "hint": "Chuyển sang hiện tại hoàn thành bị động với 'for + khoảng thời gian': has/have been + V3/ed.",
+   "translation": "Dịch: Chiếc máy tính đó đã được sử dụng được ba tháng."
+  }
+ ]
+}

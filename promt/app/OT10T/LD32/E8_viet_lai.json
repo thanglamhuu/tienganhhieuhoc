@@ -1,0 +1,95 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. “Change the channel to the news program, Tom.”, said Mr. Brown.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Brown asked ______",
+   "answer": "Mr. Brown asked Tom to change the channel to the news program.",
+   "acceptedAnswers": [
+    "Mr. Brown asked Tom to change the channel to the news program.",
+    "Tom to change the channel to the news program."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 12 (form TP.HCM 40 câu)\nLời yêu cầu/mệnh lệnh trực tiếp đổi thành \"asked Tom to change...\" để giữ đúng sắc thái lịch sự và ngữ pháp câu tường thuật.",
+   "hint": "Chuyển câu mệnh lệnh gián tiếp theo cấu trúc \"ask + tân ngữ + to + V\".",
+   "translation": "Dịch: Ông Brown đã yêu cầu Tom chuyển kênh sang chương trình thời sự."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. It’s a pity! This problem seems difficult for me.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish this problem didn’t seem difficult for me.",
+   "acceptedAnswers": [
+    "I wish this problem didn’t seem difficult for me.",
+    "this problem didn’t seem difficult for me.",
+    "I wish this problem didn't seem difficult for me.",
+    "this problem didn't seem difficult for me.",
+    "I wish this problem did not seem difficult for me.",
+    "this problem did not seem difficult for me.",
+    "I wish this problem didn’t seem so difficult for me.",
+    "this problem didn’t seem so difficult for me.",
+    "I wish this problem didn't seem so difficult for me.",
+    "this problem didn't seem so difficult for me.",
+    "I wish this problem did not seem so difficult for me.",
+    "this problem did not seem so difficult for me.",
+    "I wish this problem wasn’t difficult for me.",
+    "this problem wasn’t difficult for me.",
+    "I wish this problem wasn't difficult for me.",
+    "this problem wasn't difficult for me.",
+    "I wish this problem was not difficult for me.",
+    "this problem was not difficult for me.",
+    "I wish this problem weren’t difficult for me.",
+    "this problem weren’t difficult for me.",
+    "I wish this problem weren't difficult for me.",
+    "this problem weren't difficult for me.",
+    "I wish this problem were not difficult for me.",
+    "this problem were not difficult for me."
+   ],
+   "explanation": "Vì tình huống \"seems difficult\" đang diễn ra ở hiện tại, mệnh đề sau \"I wish\" lùi thì về quá khứ đơn phủ định để diễn đạt mong ước trái thực tế.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại: \"I wish + S + V(quá khứ đơn / were)\".",
+   "translation": "Dịch: Tôi ước bài toán/vấn đề này không có vẻ khó đối với tôi."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. The wallet belongs to John. Lucy found the wallet in the garden.",
+   "keyword": "",
+   "secondSentenceTemplate": "The wallet ______",
+   "answer": "The wallet which Lucy found in the garden belongs to John.",
+   "acceptedAnswers": [
+    "The wallet which Lucy found in the garden belongs to John.",
+    "which Lucy found in the garden belongs to John.",
+    "The wallet that Lucy found in the garden belongs to John.",
+    "that Lucy found in the garden belongs to John.",
+    "The wallet Lucy found in the garden belongs to John.",
+    "Lucy found in the garden belongs to John."
+   ],
+   "explanation": "Vì \"the wallet\" là tân ngữ của \"found\", ta có thể dùng \"which\", \"that\" hoặc lược bỏ đại từ quan hệ trước \"Lucy found in the garden\".",
+   "hint": "Dùng mệnh đề quan hệ xác định (which / that / lược bỏ đại từ quan hệ) bổ nghĩa cho \"The wallet\".",
+   "translation": "Dịch: Chiếc ví mà Lucy tìm thấy trong vườn thuộc về John."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. You began to help my son with his English last year.",
+   "keyword": "",
+   "secondSentenceTemplate": "You first ______",
+   "answer": "You first helped my son with his English last year.",
+   "acceptedAnswers": [
+    "You first helped my son with his English last year.",
+    "helped my son with his English last year.",
+    "You first helped my son with his English a year ago.",
+    "helped my son with his English a year ago."
+   ],
+   "explanation": "Cấu trúc \"began to V + mốc thời gian quá khứ\" được viết lại tự nhiên bằng \"first + V-ed\" để nêu thời điểm bắt đầu hành động.",
+   "hint": "Dùng trạng từ \"first\" trước động từ chia thì quá khứ đơn để diễn tả lần đầu làm gì trong quá khứ.",
+   "translation": "Dịch: Lần đầu tiên bạn giúp con trai tôi học tiếng Anh là vào năm ngoái."
+  }
+ ]
+}

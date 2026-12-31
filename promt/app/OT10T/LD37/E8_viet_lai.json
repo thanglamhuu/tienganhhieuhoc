@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Lan said: “Why don’t we use energy-saving appliances?”",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan suggested energy-saving appliances ______",
+   "answer": "Lan suggested energy-saving appliances should be used.",
+   "acceptedAnswers": [
+    "Lan suggested energy-saving appliances should be used.",
+    "should be used.",
+    "Lan suggested energy-saving appliances be used.",
+    "be used.",
+    "Lan suggested energy-saving appliances should be used to save electricity.",
+    "should be used to save electricity."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 17 (form TP.HCM 40 câu)\nKhi chuyển lời gợi ý 'Why don't we + V...?' sang cấu trúc 'suggest + tân ngữ + (should) + be + V3/ed', ta nhấn mạnh vật được đề xuất sử dụng. Dạng không có 'should' mang sắc thái trang trọng hơn.",
+   "hint": "Chuyển câu đề nghị sang dạng bị động sau 'suggest' với '(should) be + V3/ed'.",
+   "translation": "Dịch: Lan gợi ý rằng các thiết bị tiết kiệm năng lượng nên được sử dụng."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. They will build a new bridge in this neighborhood next year.",
+   "keyword": "",
+   "secondSentenceTemplate": "A new bridge ______",
+   "answer": "A new bridge will be built in this neighborhood next year.",
+   "acceptedAnswers": [
+    "A new bridge will be built in this neighborhood next year.",
+    "will be built in this neighborhood next year."
+   ],
+   "explanation": "Câu bị động thì tương lai đơn có cấu trúc 'will be + V3/ed'. Trạng từ chỉ nơi chốn đứng trước trạng từ chỉ thời gian.",
+   "hint": "Đưa tân ngữ 'a new bridge' lên làm chủ ngữ và chuyển động từ sang bị động thì tương lai đơn.",
+   "translation": "Dịch: Một cây cầu mới sẽ được xây dựng ở khu vực này vào năm tới."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. No one knows anything about his background, do they?",
+   "keyword": "",
+   "secondSentenceTemplate": "Nothing ______",
+   "answer": "Nothing about his background is known, is it?",
+   "acceptedAnswers": [
+    "Nothing about his background is known, is it?",
+    "about his background is known, is it?",
+    "Nothing is known about his background, is it?",
+    "is known about his background, is it?"
+   ],
+   "explanation": "Bị động thì hiện tại đơn dùng 'is known'. Với chủ ngữ mang nghĩa phủ định như 'Nothing', câu hỏi đuôi phải ở dạng khẳng định ('is it?').",
+   "hint": "Đưa 'Nothing' làm chủ ngữ bị động ở hiện tại đơn, sau đó đổi câu hỏi đuôi sang khẳng định vì chủ ngữ mang nghĩa phủ định.",
+   "translation": "Dịch: Không có gì về lý lịch của anh ấy được biết đến, phải không?"
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. The children usually find the animal shows interesting",
+   "keyword": "",
+   "secondSentenceTemplate": "The children usually feel ______",
+   "answer": "The children usually feel interested in the animal shows.",
+   "acceptedAnswers": [
+    "The children usually feel interested in the animal shows.",
+    "interested in the animal shows."
+   ],
+   "explanation": "Khi chuyển sang chủ ngữ là người ('the children'), ta dùng tính từ đuôi -ed ('interested') thay cho tính từ đuôi -ing ('interesting'). Cụm cố định là 'feel interested in'.",
+   "hint": "Đổi từ 'find + O + adj' sang 'feel + adj (chỉ cảm xúc của người) + giới từ'.",
+   "translation": "Dịch: Bọn trẻ thường cảm thấy hứng thú với các buổi biểu diễn động vật."
+  }
+ ]
+}

@@ -15,7 +15,8 @@
    "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
   },
   "E3": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"Experience the daily life\" (D) cũng tự nhiên. Giữ đáp án gốc C (Observe)."
   },
   "E4": {
    "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
@@ -505,5 +506,21 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E3": {
+   "2": {
+    "answer": "C",
+    "hint": "Chọn động từ phù hợp với hoạt động của khách khi đi thuyền qua chợ nổi, nhìn người dân buôn bán trên sông.",
+    "explain": "**Observe** (quan sát): khách du lịch đi thuyền ngắm nhìn đời sống thường ngày của người dân trên sông. **Discover** (khám phá ra điều chưa biết), **appreciate** (trân trọng) ít hợp; **experience** (trải nghiệm) cũng có thể dùng nhưng đáp án của đề là **observe**."
+   }
+  },
+  "E7": {
+   "4": {
+    "answer": "D",
+    "hint": "Tìm câu nói về việc tiết kiệm nước ở đoạn 1: câu đó giới thiệu tiết kiệm nước là một cách để làm gì?",
+    "explain": "**D** đúng vì bài viết nêu tiết kiệm nước là một cách để bảo vệ môi trường (căn cứ: 'Another way to protect the environment is to save water.'). A, B và C không được đề cập trực tiếp làm lý do dùng nước hiệu quả."
+   }
+  }
+ }
 }

@@ -1,0 +1,52 @@
+{
+ "lesson": "[Cần Thơ] [2021–2022] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cần Thơ (mã đề 709)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh thành phố Cần Thơ năm học 2021–2022 (mã đề 709): 35 câu trắc nghiệm + 12 câu tự luận (biến đổi từ, viết lại câu, viết câu từ gợi ý), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–19. Hoàn thành câu (ngữ pháp, từ vựng)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 20–24. Đọc điền từ: Rice"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–29. Đọc hiểu: A healthy lifestyle"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 30–31. Phát âm"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 32–33. Trọng âm"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 34–35. Tình huống giao tiếp"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Tự luận – Part 1 (câu 1–4). Biến đổi từ"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 3 (câu 9–12). Viết câu từ từ gợi ý"
+  }
+ ]
+}

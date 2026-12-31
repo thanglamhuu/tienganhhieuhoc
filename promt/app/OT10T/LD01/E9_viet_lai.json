@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Mr. Nam plays soccer very wonderfully.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Nam is ______",
+   "answer": "Mr. Nam is a very wonderful soccer player.",
+   "acceptedAnswers": [
+    "Mr. Nam is a very wonderful soccer player.",
+    "a very wonderful soccer player.",
+    "Mr. Nam is a wonderful soccer player.",
+    "a wonderful soccer player."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 01 (form TP.HCM 40 câu, 2021–2022)\nCâu gốc dùng trạng từ 'very wonderfully' nên khi chuyển sang danh từ ghép cần giữ sắc thái mức độ. Trong tiếng Anh tự nhiên, 'good' phổ biến hơn 'wonderful' khi nói về người chơi thể thao.",
+   "hint": "Chuyển động từ thường và trạng từ (V + adv) thành cấu trúc 'be + (adv) + adj + N'.",
+   "translation": "Dịch: Ông Nam là một cầu thủ bóng đá rất giỏi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. You’re the worst guitarist in the world.",
+   "keyword": "",
+   "secondSentenceTemplate": "No one ______",
+   "answer": "No one in the world plays the guitar as badly as you do.",
+   "acceptedAnswers": [
+    "No one in the world plays the guitar as badly as you do.",
+    "in the world plays the guitar as badly as you do.",
+    "No one in the world plays the guitar as badly as you.",
+    "in the world plays the guitar as badly as you."
+   ],
+   "explanation": "Chủ ngữ 'No one' mang nghĩa phủ định nên đi với 'as badly as' (trạng từ bổ nghĩa cho động từ 'plays'). Có thể đảo 'in the world' ra cuối câu để câu gọn hơn.",
+   "hint": "Dùng cấu trúc so sánh bằng phủ định với 'as + adv + as' để diễn đạt ý so sánh nhất.",
+   "translation": "Dịch: Không ai trên thế giới chơi ghi-ta tệ như bạn cả."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Julia has been working for this company for six years.",
+   "keyword": "",
+   "secondSentenceTemplate": "Julia started ______",
+   "answer": "Julia started to work for this company six years ago.",
+   "acceptedAnswers": [
+    "Julia started to work for this company six years ago.",
+    "to work for this company six years ago.",
+    "Julia started working for this company six years ago.",
+    "working for this company six years ago."
+   ],
+   "explanation": "Hành động kéo dài đến hiện tại được 'for + khoảng thời gian' chuyển thành 'started + V-ing/to V + [khoảng thời gian] ago'. Cả 'working' và 'to work' sau 'started' đều đúng ngữ pháp.",
+   "hint": "Chuyển từ thì hiện tại hoàn thành tiếp diễn ('for six years') sang quá khứ đơn với 'ago' và động từ 'start'.",
+   "translation": "Dịch: Julia bắt đầu làm việc cho công ty này cách đây sáu năm."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I don’t find it difficult to get up early in the morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "I am used ______",
+   "answer": "I am used to getting up early in the morning.",
+   "acceptedAnswers": [
+    "I am used to getting up early in the morning.",
+    "to getting up early in the morning."
+   ],
+   "explanation": "'Don't find it difficult to V' tương đương với việc đã quen làm việc đó, nên dùng 'am used to + V-ing'. Lưu ý 'to' ở đây là giới từ, không phải 'to' nguyên mẫu.",
+   "hint": "Dùng cấu trúc 'be used to + V-ing' để diễn đạt sự quen thuộc với một việc gì đó.",
+   "translation": "Dịch: Tôi đã quen với việc dậy sớm vào buổi sáng."
+  }
+ ]
+}

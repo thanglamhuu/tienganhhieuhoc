@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn 1 để xem quan điểm phổ biến có đúng với thực tế lịch sử không.",
+  "explain": "Đoạn 1 nêu **Most people think of computers as very modern inventions**, nhưng ngay sau đó bác bỏ bằng **But actually, the idea for a computer was invented out over two centuries ago**. Vì vậy nhận định là **False**.",
+  "vi": "Máy tính là sản phẩm của thời đại hiện đại. — Sai"
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Đối chiếu thông tin ở câu 2 và câu 3 của đoạn 2 về bản vẽ và việc hoàn thiện máy của Babbage.",
+  "explain": "Đoạn 2 viết **He drew up plans for several calculating machines... he never finished any of them**, khớp hoàn toàn với câu hỏi. Do đó đáp án là **True**.",
+  "vi": "Babbage đã vẽ nhiều bản thiết kế cho một số cỗ máy nhưng chưa bao giờ hoàn thành chúng. — Đúng"
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc đoạn 2: Babbage có hoàn thành cỗ máy nào không, và cỗ máy của Science Museum được chế tạo từ đâu?",
+  "explain": "Babbage *never finished any of them*; Science Museum *has finished building an engine that depends on one of Babbage's designs* – họ chế tạo một cỗ máy mới **dựa trên bản thiết kế**, chứ không hoàn thiện cỗ máy dở dang của Babbage → **False**.",
+  "vi": "Bảo tàng Khoa học ở Luân Đôn đã hoàn thành một cỗ máy của Babbage. — Đúng"
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu của đoạn 3 để tìm số lượng bộ phận được chế tạo cho cỗ máy.",
+  "explain": "Đoạn 3 nêu **more than four thousand parts have been specially made**, tương đương với **Over four thousand parts**. Do đó đáp án là **True**.",
+  "vi": "Hơn bốn nghìn bộ phận đã được sử dụng cho cỗ máy này. — Đúng"
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Quét tìm động từ **argued** ở đoạn 2 để xác định đối tượng mà mọi người tranh luận.",
+  "explain": "Đoạn 2 có câu **Over the years people have argued whether his machines would ever work**, nên đối tượng tranh luận là **engines**. Các phương án khác không được nhắc tới trong ngữ cảnh tranh luận này.",
+  "vi": "Mọi người đã tranh luận về cỗ máy của Babbage."
+ },
+ {
+  "n": 6,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc cụm **drew up plans** trong đoạn 2 và đoán nghĩa cụm động từ gắn với bản thiết kế.",
+  "explain": "Trong ngữ cảnh **drew up plans**, cụm từ mang nghĩa soạn thảo/chuẩn bị nên đồng nghĩa với **prepared**. Các lựa chọn **changed** (thay đổi), **prohibited** (cấm), và **exhibited** (trưng bày) không sát nghĩa.",
+  "vi": "Cụm từ “drew up” có thể được thay thế tốt nhất bằng: prepared (đã chuẩn bị/soạn thảo)."
+ }
+]

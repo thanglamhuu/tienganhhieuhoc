@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. the modern facilities/ is still very/ With all/, / doing house work/ time-consuming.",
+   "keyword": "",
+   "secondSentenceTemplate": "With all ______",
+   "answer": "With all the modern facilities, doing housework is still very time-consuming.",
+   "acceptedAnswers": [
+    "With all the modern facilities, doing housework is still very time-consuming.",
+    "the modern facilities, doing housework is still very time-consuming."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 03 (form TP.HCM 40 câu)\nCấu trúc \"With all + danh từ chỉ sự vật/tiện nghi, mệnh đề\" diễn tả dù có nhiều yếu tố thuận lợi nhưng kết quả vẫn ngược lại. Từ \"housework\" thường viết liền một từ thay vì \"house work\".",
+   "hint": "Dùng cụm giới từ chỉ sự nhượng bộ \"With all + N\" theo sau bởi mệnh đề chính (S + V + adj).",
+   "translation": "Dịch: Dù có đầy đủ các tiện nghi hiện đại, việc nhà vẫn rất tốn thời gian."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. to express/ for/ his profundity of knowledge/ I/ my admiration/ would like.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I would like to express my admiration for his profundity of knowledge.",
+   "acceptedAnswers": [
+    "I would like to express my admiration for his profundity of knowledge.",
+    "would like to express my admiration for his profundity of knowledge."
+   ],
+   "explanation": "Động từ khiếm khuyết lịch sự \"would like\" đi với động từ nguyên thể có \"to\" (to express). Danh từ \"admiration\" đi với giới từ \"for\" để chỉ đối tượng được ngưỡng mộ.",
+   "hint": "Dùng cấu trúc \"would like to + V\" kết hợp với cụm \"express one's admiration for + N\".",
+   "translation": "Dịch: Tôi muốn bày tỏ sự ngưỡng mộ của mình đối với kiến thức sâu rộng của anh ấy."
+  }
+ ]
+}

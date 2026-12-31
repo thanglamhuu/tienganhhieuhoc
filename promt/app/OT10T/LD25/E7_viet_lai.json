@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. young people/ We/ realize that/ is/ drug-taking/ should make/ self-destructive.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We should make young people realize that drug-taking is self-destructive.",
+   "acceptedAnswers": [
+    "We should make young people realize that drug-taking is self-destructive.",
+    "should make young people realize that drug-taking is self-destructive."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 05 (form TP.HCM 40 câu)\nCấu trúc 'make + O + V (bare infinitive)' mang nghĩa khiến ai đó làm gì. Mệnh đề phụ 'that drug-taking is self-destructive' làm tân ngữ cho động từ 'realize'.",
+   "hint": "Dùng cấu trúc make + tân ngữ + động từ nguyên thể không 'to', sau đó là mệnh đề danh từ bắt đầu bằng 'that'.",
+   "translation": "Dịch: Chúng ta nên làm cho người trẻ nhận ra rằng việc dùng ma túy là tự hủy hoại bản thân."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. in remembrance of/ The monument/ for posterity/ the fallen soldiers/ was erected.",
+   "keyword": "",
+   "secondSentenceTemplate": "The monument ______",
+   "answer": "The monument was erected in remembrance of the fallen soldiers for posterity.",
+   "acceptedAnswers": [
+    "The monument was erected in remembrance of the fallen soldiers for posterity.",
+    "was erected in remembrance of the fallen soldiers for posterity."
+   ],
+   "explanation": "Câu bị động quá khứ đơn 'was erected' diễn tả công trình được dựng lên. Các cụm giới từ 'in remembrance of...' và 'for posterity' đứng sau động từ để bổ sung ý nghĩa.",
+   "hint": "Dùng thể bị động thì quá khứ đơn (was + V3/ed), theo sau là cụm giới từ chỉ mục đích/tưởng niệm và cụm chỉ đối tượng nhận.",
+   "translation": "Dịch: Tượng đài được dựng lên để tưởng nhớ các liệt sĩ cho các thế hệ mai sau."
+  }
+ ]
+}

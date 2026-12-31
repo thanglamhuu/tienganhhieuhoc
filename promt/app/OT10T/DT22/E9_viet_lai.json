@@ -1,0 +1,77 @@
+{
+ "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 5. It rained heavily, but John went to class on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although it rained heavily, John went to class on time.",
+   "acceptedAnswers": [
+    "Although it rained heavily, John went to class on time.",
+    "it rained heavily, John went to class on time.",
+    "Although it rained heavily, John still went to class on time.",
+    "it rained heavily, John still went to class on time.",
+    "Although it was raining heavily, John went to class on time.",
+    "it was raining heavily, John went to class on time."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh THPT năm học 2026–2027, Sở GD&ĐT thành phố Cần Thơ (đề chính thức, môn chung)\nCấu trúc Although + S + V1, S + V2 thay thế cho liên từ kết hợp but để diễn tả hai ý tương phản. Các đáp án cho sẵn đều đúng ngữ pháp và giữ nguyên nghĩa.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ sự nhượng bộ với Although + S + V, theo sau là mệnh đề chính giữ nguyên thì.",
+   "translation": "Dịch: Mặc dù trời mưa to, John vẫn đến lớp đúng giờ."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 6. I don’t know how to create a website.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish that ______",
+   "answer": "I wish that I knew how to create a website.",
+   "acceptedAnswers": [
+    "I wish that I knew how to create a website.",
+    "I knew how to create a website.",
+    "I wish that I could create a website.",
+    "I could create a website."
+   ],
+   "explanation": "Câu gốc ở thì hiện tại đơn nên khi viết lại với I wish (that), động từ lùi về quá khứ đơn (knew) hoặc dùng could + V. Cả hai đáp án gợi ý đều chuẩn xác.",
+   "hint": "Dùng câu ước ở hiện tại (wish + S + V-ed/V2 hoặc could + V) để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước rằng mình biết cách tạo một trang web."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 7. Leave home early or you will be late for school.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you don't leave home early, you will be late for school.",
+   "acceptedAnswers": [
+    "If you don't leave home early, you will be late for school.",
+    "you don't leave home early, you will be late for school.",
+    "If you do not leave home early, you will be late for school.",
+    "you do not leave home early, you will be late for school.",
+    "If you don’t leave home early, you will be late for school.",
+    "you don’t leave home early, you will be late for school."
+   ],
+   "explanation": "Mệnh lệnh phủ định ngầm 'Leave home early or...' tương đương điều kiện 'If you don't leave home early...'. Các biến thể dấu nháy đơn/nghiêng trong đáp án đều chấp nhận được.",
+   "hint": "Dùng câu điều kiện loại 1 (If + S + V hiện tại đơn, S + will/can + V) để diễn tả điều kiện có thể xảy ra.",
+   "translation": "Dịch: Nếu bạn không rời nhà sớm, bạn sẽ bị trễ học."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 8. “Will you tell Daisy the truth when you meet her?” Maria asked Tom.",
+   "keyword": "",
+   "secondSentenceTemplate": "Maria asked Tom if ______",
+   "answer": "Maria asked Tom if he would tell Daisy the truth when he met her.",
+   "acceptedAnswers": [
+    "Maria asked Tom if he would tell Daisy the truth when he met her.",
+    "he would tell Daisy the truth when he met her."
+   ],
+   "explanation": "Khi chuyển sang câu gián tiếp, will đổi thành would, you đổi thành he, và thì hiện tại đơn meet lùi thành quá khứ đơn met. Đáp án đã chính xác.",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với asked + O + if/whether, lùi thì và đổi đại từ/trạng từ phù hợp.",
+   "translation": "Dịch: Maria hỏi Tom liệu anh ấy có nói sự thật cho Daisy biết khi gặp cô ấy không."
+  }
+ ]
+}

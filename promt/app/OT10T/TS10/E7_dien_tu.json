@@ -1,0 +1,69 @@
+{
+ "title": "Tự luận – Part 1 (câu 1–4). Biến đổi từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ in hoa trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 1. Air [gap] affects our health negatively. (POLLUTE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "pollution"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022, Sở GD&ĐT thành phố Cần Thơ (đề chính thức, mã đề 709) Cần danh từ 'pollution' làm chủ ngữ đứng trước động từ 'affects' (không dùng 'pollutant' vì câu nói về hiện tượng ô nhiễm nói chung)."
+    }
+   ],
+   "hint": "Đứng sau tính từ sở hữu 'Air' và làm chủ ngữ cho động từ 'affects', cần một danh từ chỉ hiện tượng.",
+   "translation": "Dịch: Ô nhiễm không khí ảnh hưởng tiêu cực đến sức khỏe của chúng ta."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 2. My grandparents will [gap] the 40th wedding anniversary. (CELEBRATION)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "celebrate"
+     ],
+     "explanation": "Sau 'will' phải dùng động từ nguyên mẫu 'celebrate' để tạo thành thì tương lai đơn."
+    }
+   ],
+   "hint": "Sau trợ động từ chỉ tương lai 'will', cần động từ nguyên mẫu.",
+   "translation": "Dịch: Ông bà tôi sẽ tổ chức lễ kỷ niệm 40 năm ngày cưới."
+  },
+  {
+   "id": "e7_3",
+   "sentence": "Câu 3. My brother draws very [gap]. He wants to become a famous artist. (GOOD)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "well"
+     ],
+     "explanation": "Trạng từ của 'good' là 'well', dùng để bổ nghĩa cho động từ 'draws'."
+    }
+   ],
+   "hint": "Từ cần điền bổ nghĩa cho động từ 'draws' ở cuối mệnh đề, nên cần một trạng từ.",
+   "translation": "Dịch: Anh trai tôi vẽ rất đẹp. Anh ấy muốn trở thành một họa sĩ nổi tiếng."
+  },
+  {
+   "id": "e7_4",
+   "sentence": "Câu 4. People have [gap] ideas about the use of smartphones in class. (DIFFERENCE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "different"
+     ],
+     "explanation": "Tính từ 'different' đứng trước danh từ 'ideas' để diễn đạt 'những ý kiến khác nhau'."
+    }
+   ],
+   "hint": "Chỗ trống đứng trước danh từ 'ideas', cần một tính từ.",
+   "translation": "Dịch: Mọi người có những ý kiến khác nhau về việc sử dụng điện thoại thông minh trong lớp học."
+  }
+ ]
+}

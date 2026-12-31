@@ -1,0 +1,77 @@
+{
+ "title": "Câu VIII (câu 1–4). Đọc hiểu: Louis Braille (trả lời câu hỏi)",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. How old was Louis Braille when the knife hit him in the eyes?",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was three years old.",
+   "acceptedAnswers": [
+    "He was three years old.",
+    "three years old.",
+    "He was 3 years old.",
+    "3 years old.",
+    "He was three.",
+    "three.",
+    "He was 3.",
+    "3."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2021–2022 – Sở GD&ĐT Phú Thọ (đề chính thức) · ⚠️ Câu hỏi gốc chỉ ghi “How old was Louis Braille?”; đã thêm “when the knife hit him in the eyes” cho rõ, khớp đáp án gốc (3 tuổi).\nĐoạn văn nêu Louis bị dao đâm vào mắt năm 3 tuổi (at the age of three). Trong tiếng Anh, ta có thể giữ nguyên 'years old' hoặc lược bỏ sau cụm mở đầu 'He was'.",
+   "hint": "Dùng cấu trúc trả lời trực tiếp tuổi ở thì quá khứ đơn: He was + số tuổi (+ years old).",
+   "translation": "Dịch: Anh ấy ba tuổi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Where was the national institute for the blind?",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was in Paris.",
+   "acceptedAnswers": [
+    "It was in Paris.",
+    "in Paris."
+   ],
+   "explanation": "Câu hỏi hỏi địa điểm nên sau 'It was' dùng cụm giới từ chỉ nơi chốn 'in Paris'. Có thể mở rộng thêm mệnh đề quan hệ/trạng ngữ lấy từ đoạn văn nếu muốn đầy đủ hơn.",
+   "hint": "Dùng giới từ chỉ nơi chốn 'in' trước tên thành phố để trả lời câu hỏi 'Where'.",
+   "translation": "Dịch: Nó ở Paris."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Was there anything interesting for Louis when his class visited a special exhibit?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, there was.",
+   "acceptedAnswers": [
+    "Yes, there was.",
+    ", there was.",
+    "Yes.",
+    "."
+   ],
+   "explanation": "Câu hỏi bắt đầu bằng 'Was there...', nên câu trả lời ngắn gọn đúng ngữ pháp là 'Yes, there was.' (hoặc 'Yes.'). Lưu ý dấu phẩy sau 'Yes' khi viết chuẩn.",
+   "hint": "Trả lời câu hỏi Yes/No với 'there was' ở thì quá khứ đơn.",
+   "translation": "Dịch: Vâng, có."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Why did Louis use a “cell” of six dots instead of raised letters?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because it was very difficult to feel the differences between raised letters.",
+   "acceptedAnswers": [
+    "Because it was very difficult to feel the differences between raised letters.",
+    "it was very difficult to feel the differences between raised letters.",
+    "Because it was difficult to feel the differences between raised letters.",
+    "it was difficult to feel the differences between raised letters."
+   ],
+   "explanation": "Đoạn văn ghi 'It was very difficult to feel the differences between raised letters.' Khi trả lời 'Why', ta giữ nguyên mệnh đề này sau 'Because'.",
+   "hint": "Dùng mệnh đề chỉ nguyên nhân 'Because + S + V' ở thì quá khứ đơn dựa theo thông tin trong bài.",
+   "translation": "Dịch: Vì rất khó để cảm nhận sự khác biệt giữa các chữ cái nổi."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. to the environment/ the products/ identifies/ The label/ that are least harmful.",
+   "keyword": "",
+   "secondSentenceTemplate": "The label ______",
+   "answer": "The label identifies the products that are least harmful to the environment.",
+   "acceptedAnswers": [
+    "The label identifies the products that are least harmful to the environment.",
+    "identifies the products that are least harmful to the environment."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 09 (form TP.HCM 40 câu)\nCâu ghép mệnh đề quan hệ xác định với 'that' để bổ sung thông tin cho danh từ 'the products'. Trật tự cơ bản là Chủ ngữ + Động từ + Tân ngữ + Cụm giới từ chỉ nơi chốn/tác động.",
+   "hint": "Dùng cấu trúc câu tường thuật hoặc mệnh đề quan hệ xác định sau danh từ chính.",
+   "translation": "Dịch: Nhãn mác này xác định các sản phẩm ít gây hại cho môi trường nhất."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. along with her cousins/ is planning/ from New York/ the rice-cooking festival/ Marta/ to attend.",
+   "keyword": "",
+   "secondSentenceTemplate": "Marta ______",
+   "answer": "Marta along with her cousins from New York is planning to attend the rice-cooking festival.",
+   "acceptedAnswers": [
+    "Marta along with her cousins from New York is planning to attend the rice-cooking festival.",
+    "along with her cousins from New York is planning to attend the rice-cooking festival.",
+    "Marta, along with her cousins from New York, is planning to attend the rice-cooking festival.",
+    ", along with her cousins from New York, is planning to attend the rice-cooking festival."
+   ],
+   "explanation": "Cụm 'along with her cousins from New York' là thành phần xen giữa nên không làm thay đổi sự hòa hợp chủ - vị theo 'Marta' (số ít: 'is planning'). Động từ 'plan' đi với 'to + V'.",
+   "hint": "Giữ cụm trạng ngữ đi kèm sát chủ ngữ và chia động từ theo chủ ngữ chính 'Marta'.",
+   "translation": "Dịch: Marta cùng với các anh chị em họ từ New York đang dự định tham dự lễ hội nấu cơm."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. pass overland / . / shaped storms / below a thunderstorm / are funnel / Tornadoes / which",
+   "keyword": "",
+   "secondSentenceTemplate": "Tornadoes ______",
+   "answer": "Tornadoes are funnel shaped storms which pass overland below a thunderstorm.",
+   "acceptedAnswers": [
+    "Tornadoes are funnel shaped storms which pass overland below a thunderstorm.",
+    "are funnel shaped storms which pass overland below a thunderstorm."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 19 (form TP.HCM 40 câu)\nCâu ghép chủ ngữ + to be + cụm danh từ (có tính từ ghép funnel-shaped), theo sau là mệnh đề quan hệ 'which + V' chỉ đặc điểm của cơn lốc xoáy.",
+   "hint": "Dùng cấu trúc câu đơn với mệnh đề quan hệ 'which' để bổ sung thông tin cho danh từ chỉ sự vật.",
+   "translation": "Dịch: Lốc xoáy là những cơn bão có hình phễu quét qua đất liền bên dưới một cơn giông."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. that people / The bus / . / very often / means of transport / take it / an inexpensive / is such",
+   "keyword": "",
+   "secondSentenceTemplate": "The bus ______",
+   "answer": "The bus is such an inexpensive means of transport that people take it very often.",
+   "acceptedAnswers": [
+    "The bus is such an inexpensive means of transport that people take it very often.",
+    "is such an inexpensive means of transport that people take it very often."
+   ],
+   "explanation": "Cấu trúc 'such + a/an + adj + N + that' diễn tả mức độ gây ra kết quả. Trong mệnh đề 'that', đại từ 'that' đã đóng vai trò tân ngữ của 'take' nên không dùng thêm 'it'.",
+   "hint": "Dùng cấu trúc 'such + (a/an) + adj + N + that + S + V' (không lặp lại tân ngữ đã được 'that' thay thế).",
+   "translation": "Dịch: Xe buýt là một phương tiện giao thông rẻ đến mức mọi người đi rất thường xuyên."
+  }
+ ]
+}

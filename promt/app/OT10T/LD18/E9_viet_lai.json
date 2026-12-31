@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. When did he start working?",
+   "keyword": "",
+   "secondSentenceTemplate": "How long is it ______",
+   "answer": "How long is it since he started working?",
+   "acceptedAnswers": [
+    "How long is it since he started working?",
+    "since he started working?",
+    "How long is it since he began working?",
+    "since he began working?"
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 18 (form TP.HCM 40 câu, 2021–2022)\nCâu hỏi 'When did he start...' được chuyển sang dạng 'How long is it since...' để hỏi thời gian kể từ lúc hành động bắt đầu. Động từ sau 'since' chia ở quá khứ đơn.",
+   "hint": "Dùng cấu trúc hỏi khoảng thời gian đã trôi qua: How long is it since + S + V(quá khứ đơn)?",
+   "translation": "Dịch: Đã bao lâu kể từ khi anh ấy bắt đầu làm việc?"
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. The children don’t like reading as much as watching TV.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children prefer ______",
+   "answer": "The children prefer watching TV to reading.",
+   "acceptedAnswers": [
+    "The children prefer watching TV to reading.",
+    "watching TV to reading."
+   ],
+   "explanation": "So sánh kém hơn 'not... as much as' tương đương với 'prefer... to...'. Cả hai vế đều dùng danh động từ (V-ing) để giữ sự song song.",
+   "hint": "Dùng cấu trúc so sánh ưu tiên: prefer + V-ing (A) + to + V-ing (B).",
+   "translation": "Dịch: Bọn trẻ thích xem tivi hơn là đọc sách."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Is he watching TV now?",
+   "keyword": "",
+   "secondSentenceTemplate": "He is ______",
+   "answer": "He is watching TV now, isn’t he?",
+   "acceptedAnswers": [
+    "He is watching TV now, isn’t he?",
+    "watching TV now, isn’t he?",
+    "He is watching TV now, isn't he?",
+    "watching TV now, isn't he?"
+   ],
+   "explanation": "Câu hỏi đuôi (tag question) dùng trợ động từ đảo ngược thì với mệnh đề chính: mệnh đề khẳng định 'He is' đi với đuôi phủ định 'isn't he?'.",
+   "hint": "Chuyển câu nghi vấn hiện tại tiếp diễn thành câu trần thuật kèm câu hỏi đuôi phủ định.",
+   "translation": "Dịch: Bây giờ anh ấy đang xem tivi phải không?"
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. He said he didn’t steal the car.",
+   "keyword": "",
+   "secondSentenceTemplate": "He denied ______",
+   "answer": "He denied stealing the car.",
+   "acceptedAnswers": [
+    "He denied stealing the car.",
+    "stealing the car.",
+    "He denied having stolen the car.",
+    "having stolen the car."
+   ],
+   "explanation": "Động từ 'deny' mang nghĩa phủ nhận và thường đi trực tiếp với danh động từ (stealing). Dạng 'having stolen' nhấn mạnh hành động xảy ra trước thời điểm nói.",
+   "hint": "Dùng động từ tường thuật deny + V-ing (hoặc having + V3/ed) để diễn tả việc phủ nhận hành động.",
+   "translation": "Dịch: Anh ấy phủ nhận đã ăn cắp chiếc xe."
+  }
+ ]
+}

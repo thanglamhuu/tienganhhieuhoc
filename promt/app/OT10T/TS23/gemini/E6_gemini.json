@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc câu đầu tiên của đoạn 1 để đối chiếu xu hướng nhiệt độ bề mặt Trái Đất hằng năm.",
+  "explain": "Đoạn 1 câu 1 ghi: \"Every year, the average temperature of the Earth's surface gets a little bit warmer.\" Khớp hoàn toàn với mệnh đề trong câu hỏi nên **True** (A) đúng; **False** (B) sai.",
+  "vi": "Nhiệt độ trung bình của bề mặt Trái Đất ấm lên một chút mỗi năm. — Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm ý về băng ở hai cực và nhiệt độ tăng trong đoạn 2.",
+  "explain": "Đoạn 2 câu 3 viết: \"They could melt enough polar ice to cause the levels of the sea to rise.\" (trong đó *They* là *Rising temperatures*), nên **True** (A) đúng; **False** (B) sai.",
+  "vi": "Nhiệt độ tăng có thể làm tan băng ở hai cực. — Đúng."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc các câu về thay đổi thời tiết, hạn hán, bão lũ và mực nước biển dâng ở đoạn 2.",
+  "explain": "Đoạn 2 nêu băng tan làm mực nước biển dâng (\"melt enough polar ice to cause the levels of the sea to rise\"), còn hạn hán và bão lũ là các hệ quả thời tiết khác (\"There might be more droughts or serious storms with flooding\"), không phải nguyên nhân gây nước biển dâng. Vì vậy **False** (B) đúng; **True** (A) sai.",
+  "vi": "Theo đoạn văn, hạn hán nhiều hơn hoặc bão nghiêm trọng dẫn đến nước biển dâng. — Sai."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Xem câu trả lời cho câu hỏi nguyên nhân nóng lên toàn cầu ở đầu đoạn 3.",
+  "explain": "Đoạn 3 câu 2 khẳng định: \"Humans are mostly to blame.\" Nghĩa tương đương với *mostly responsible for global warming*, nên **True** (A) đúng; **False** (B) sai.",
+  "vi": "Con người chủ yếu phải chịu trách nhiệm về hiện tượng nóng lên toàn cầu. — Đúng."
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Save electricity, or else you will pay much per month.",
+   "keyword": "",
+   "secondSentenceTemplate": "You won’t pay ______",
+   "answer": "You won’t pay much per month if you save electricity.",
+   "acceptedAnswers": [
+    "You won’t pay much per month if you save electricity.",
+    "much per month if you save electricity.",
+    "You won't pay much per month if you save electricity."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 13 (form TP.HCM 40 câu)\nCâu mệnh lệnh nối với 'or else' tương đương câu điều kiện loại 1 diễn tả khả năng có thật ở hiện tại/tương lai. Mệnh đề chính dùng 'will/won't + V', mệnh đề 'if' chia thì hiện tại đơn.",
+   "hint": "Chuyển mệnh đề điều kiện từ 'or else' sang câu điều kiện loại 1 với 'if' ở mệnh đề sau.",
+   "translation": "Dịch: Bạn sẽ không phải trả nhiều tiền mỗi tháng nếu bạn tiết kiệm điện."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. I had better go to school now.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is high time I ______",
+   "answer": "It is high time I went to school now.",
+   "acceptedAnswers": [
+    "It is high time I went to school now.",
+    "went to school now.",
+    "It is high time I went to school.",
+    "went to school."
+   ],
+   "explanation": "Sau 'It is high time', động từ chia ở quá khứ đơn (giả định) để nhấn mạnh đã đến lúc phải hành động. Không cần thêm trạng từ 'now' làm câu nặng nề.",
+   "hint": "Dùng cấu trúc 'It is (high) time + S + V2/V-ed' để diễn tả việc cần làm ngay dù mang nghĩa giả định.",
+   "translation": "Dịch: Đã đến lúc tôi phải đi học rồi."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Mary hasn’t seen her parents since she left for the USA.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary ______",
+   "answer": "Mary last saw her parents when she left for the USA.",
+   "acceptedAnswers": [
+    "Mary last saw her parents when she left for the USA.",
+    "last saw her parents when she left for the USA."
+   ],
+   "explanation": "Cấu trúc 'S + hasn't/haven't + V3/V-ed + since + mốc/mệnh đề' tương đương 'S + last + V2/V-ed + when + S + V2/V-ed'. Cả hai đều chỉ lần cuối hành động xảy ra.",
+   "hint": "Chuyển từ hiện tại hoàn thành phủ định với 'since' sang quá khứ đơn với 'last + V2/V-ed' và mệnh đề 'when'.",
+   "translation": "Dịch: Lần cuối Mary gặp bố mẹ là khi cô ấy rời đi Mỹ."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. They are servicing my car tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "I am having ______",
+   "answer": "I am having my car serviced tomorrow.",
+   "acceptedAnswers": [
+    "I am having my car serviced tomorrow.",
+    "my car serviced tomorrow.",
+    "I am having them service my car tomorrow.",
+    "them service my car tomorrow.",
+    "I am having my car serviced by them tomorrow.",
+    "my car serviced by them tomorrow."
+   ],
+   "explanation": "Cấu trúc 'have something done' diễn tả việc thuê hoặc nhờ người khác làm gì cho mình. Khi nói về kế hoạch đã sắp xếp cho ngày mai, dùng hiện tại tiếp diễn.",
+   "hint": "Dùng thể truyền khiến bị động 'have + tân ngữ (vật) + V3/V-ed' ở thì hiện tại tiếp diễn cho kế hoạch tương lai.",
+   "translation": "Dịch: Ngày mai tôi sẽ mang xe đi bảo dưỡng."
+  }
+ ]
+}

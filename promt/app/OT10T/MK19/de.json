@@ -16,7 +16,8 @@
    "1": "📌 Đề mock số 19 – bộ 100 đề ôn thi vào 10 Hà Nội"
   },
   "E3": {
-   "1": "📌 Đề mock số 19 – bộ 100 đề ôn thi vào 10 Hà Nội"
+   "1": "📌 Đề mock số 19 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Mơ hồ: \"the conditions\" (chỉ điều kiện thời tiết vừa nói) cũng chấp nhận được. Giữ đáp án gốc ∅."
   },
   "E4": {
    "1": "📌 Đề mock số 19 – bộ 100 đề ôn thi vào 10 Hà Nội"
@@ -508,5 +509,21 @@
    ],
    "passage": "Matcha, a finely ground powder made from green tea leaves, is increasingly recognized for its benefits in weight management. This vibrant green tea is packed with antioxidants, which are known to enhance metabolism and promote fat loss. (37) ___. Additionally, matcha contains a moderate amount of caffeine, which can provide a gentle energy boost and improve exercise performance, making workouts more effective. One of the key advantages of matcha is its ability to help people feel fuller for longer and reduce unhealthy snacking. By incorporating matcha into daily routines, (38) ___, people can enjoy its unique flavor while reaping its health benefits. Moreover, matcha’s L-theanine content helps to reduce stress and anxiety, (39) ___. For those looking to lose weight, matcha can serve as a delicious and beneficial addition to a balanced diet, supporting overall health and wellness while contributing to sustainable weight loss efforts. (40) ___ seeking to enhance their weight loss journey naturally."
   }
- ]
+ ],
+ "gem_override": {
+  "E1": {
+   "4": {
+    "answer": "B",
+    "hint": "Trọng âm theo giọng Anh.",
+    "explain": "arti**san** /ˌɑːtɪˈzæn/ trọng âm âm 3; **left**over, **han**dicraft, **pot**tery trọng âm âm 1."
+   }
+  },
+  "E3": {
+   "3": {
+    "answer": "B",
+    "hint": "\"conditions\" số nhiều, nói chung về điều kiện thời tiết.",
+    "explain": "Danh từ số nhiều mang nghĩa chung → không mạo từ: \"turn back if **conditions** worsen\". a/an không dùng với số nhiều."
+   }
+  }
+ }
 }

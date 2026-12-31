@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển 'spend + thời gian + V-ing' sang 'It takes + tân ngữ + thời gian + to V', đồng thời đổi câu hỏi đuôi theo chủ ngữ 'it' và thì hiện tại đơn.",
+  "explain": "Cấu trúc 'It takes + O + time + to V' tương đương với 'S + spend(s) + time + V-ing'. Câu hỏi đuôi đi với 'it' ở hiện tại đơn khẳng định là 'doesn’t it?'.",
+  "alt": [],
+  "vi": "Bạn mất hai tiếng để làm công việc đó, phải không?"
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng đại từ quan hệ 'which' thay cho 'It' để nối hai câu, giữ nguyên động từ chính của câu gốc ở cuối.",
+  "explain": "Mệnh đề quan hệ xác định 'which belongs to Minh' bổ nghĩa trực tiếp cho 'The phone', sau đó đến vị ngữ chính 'is on the table'.",
+  "alt": [
+   "The phone which is on the table belongs to Minh."
+  ],
+  "vi": "Chiếc điện thoại thuộc về Minh đang ở trên bàn."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc 'suggest + V-ing' (hoặc 'suggest (that) + S + (should) + V_inf') để đưa ra lời đề nghị.",
+  "explain": "Động từ 'suggest' không dùng 'to V' cho lời khuyên chung mà dùng danh động từ 'V-ing' hoặc mệnh đề 'that' với động từ nguyên mẫu.",
+  "alt": [
+   "I suggest taking the train.",
+   "I suggest that we should take the train.",
+   "I suggest that we take the train."
+  ],
+  "vi": "Tôi đề nghị đi tàu hỏa."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động: 'have/has + already + been + V3/ed'.",
+  "explain": "Tân ngữ 'the homework' (số ít) trở thành chủ ngữ nên dùng 'has', giữ trạng từ 'already' trước 'been done' và thêm 'by these students'.",
+  "alt": [
+   "The homework has already been done."
+  ],
+  "vi": "Bài tập về nhà đã được những học sinh này làm xong rồi."
+ }
+]

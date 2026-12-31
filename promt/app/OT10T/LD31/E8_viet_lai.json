@@ -1,0 +1,97 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. David is tired; therefore, he can’t score any goal.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because David is tired, he can’t score any goal.",
+   "acceptedAnswers": [
+    "Because David is tired, he can’t score any goal.",
+    "David is tired, he can’t score any goal.",
+    "Because David is tired, he can't score any goal.",
+    "David is tired, he can't score any goal.",
+    "Because David is tired, he cannot score any goal.",
+    "David is tired, he cannot score any goal.",
+    "Because David is tired, he can’t score any goals.",
+    "David is tired, he can’t score any goals.",
+    "Because David is tired, he can't score any goals.",
+    "David is tired, he can't score any goals.",
+    "Because David is tired, he cannot score any goals.",
+    "David is tired, he cannot score any goals."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 11 (form TP.HCM 40 câu)\nLiên từ 'Because' đứng đầu mệnh đề chỉ nguyên nhân, thay thế cho cách nối 'therefore'. Trong tiếng Anh chuẩn, 'goal' ở ngữ cảnh ghi bàn thường dùng số nhiều 'goals' hoặc 'any goals'.",
+   "hint": "Chuyển vế chỉ nguyên nhân sang mệnh đề phụ bắt đầu bằng 'Because' và bỏ 'therefore'.",
+   "translation": "Dịch: Vì David mệt nên cậu ấy không thể ghi được bàn thắng nào."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. Buy her a puppy or she will cry all day.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you buy her a puppy, she won’t cry all day.",
+   "acceptedAnswers": [
+    "If you buy her a puppy, she won’t cry all day.",
+    "you buy her a puppy, she won’t cry all day.",
+    "If you buy her a puppy, she won't cry all day.",
+    "you buy her a puppy, she won't cry all day.",
+    "If you buy her a puppy, she will not cry all day.",
+    "you buy her a puppy, she will not cry all day.",
+    "If you don’t buy her a puppy, she will cry all day.",
+    "you don’t buy her a puppy, she will cry all day.",
+    "If you don't buy her a puppy, she will cry all day.",
+    "you don't buy her a puppy, she will cry all day.",
+    "If you do not buy her a puppy, she will cry all day.",
+    "you do not buy her a puppy, she will cry all day."
+   ],
+   "explanation": "Cấu trúc 'Mệnh lệnh + or + mệnh đề tương lai' tương đương câu điều kiện loại 1 dạng phủ định ở mệnh đề 'If' (If + S + don't/doesn't + V, S + will + V). Nếu dùng vế 'If' khẳng định thì mệnh đề chính chuyển sang phủ định để giữ nguyên nghĩa.",
+   "hint": "Viết lại câu mệnh lệnh + 'or' thành câu điều kiện loại 1 diễn tả giả định có thật ở hiện tại/tương lai.",
+   "translation": "Dịch: Nếu bạn không mua cho cô bé một chú cún con, cô bé sẽ khóc cả ngày."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. My nephew broke the plate. I received the plate as a present.",
+   "keyword": "",
+   "secondSentenceTemplate": "My nephew ______",
+   "answer": "My nephew broke the plate which I received as a present.",
+   "acceptedAnswers": [
+    "My nephew broke the plate which I received as a present.",
+    "broke the plate which I received as a present.",
+    "My nephew broke the plate that I received as a present.",
+    "broke the plate that I received as a present.",
+    "My nephew broke the plate which I had received as a present.",
+    "broke the plate which I had received as a present.",
+    "My nephew broke the plate that I had received as a present.",
+    "broke the plate that I had received as a present.",
+    "My nephew broke the plate I received as a present.",
+    "broke the plate I received as a present."
+   ],
+   "explanation": "Dùng đại từ quan hệ 'which' hoặc 'that' (có thể lược bỏ khi làm tân ngữ) để nối mệnh đề phụ bổ nghĩa cho 'the plate'. Có thể dùng thì quá khứ hoàn thành 'had received' nếu muốn nhấn mạnh hành động nhận quà xảy ra trước việc làm vỡ đĩa.",
+   "hint": "Gộp hai câu bằng mệnh đề quan hệ xác định thay thế cho danh từ chỉ vật 'the plate'.",
+   "translation": "Dịch: Cháu trai tôi đã làm vỡ chiếc đĩa mà tôi nhận được làm quà."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. I don’t play the piano as well as he does.",
+   "keyword": "",
+   "secondSentenceTemplate": "He plays ______",
+   "answer": "He plays the piano better than me.",
+   "acceptedAnswers": [
+    "He plays the piano better than me.",
+    "the piano better than me.",
+    "He plays the piano better than I do.",
+    "the piano better than I do."
+   ],
+   "explanation": "Cấu trúc 'S1 + don't/doesn't + V + as + adv + as + S2' tương đương 'S2 + V + adv-er/more adv + than + S1'. Trong văn viết trang trọng và thi cử đại trà, ưu tiên dạng có trợ động từ 'than he does'.",
+   "hint": "Chuyển so sánh bằng phủ định 'not as well as' sang so sánh hơn với trạng từ 'better than'.",
+   "translation": "Dịch: Anh ấy chơi đàn piano giỏi hơn tôi."
+  }
+ ]
+}

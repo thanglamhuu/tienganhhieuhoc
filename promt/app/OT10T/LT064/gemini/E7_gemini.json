@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Quan sát chuỗi từ liệt kê đầu các câu trước đó ('First...', '...Third...', '...finally...') để chọn từ nối thứ tự tương ứng.",
+  "explain": "Đoạn văn liệt kê các loại chương trình theo thứ tự nên cần số thứ tự **Second** (thứ hai) để song hành với First, Third, finally. **Two** là số đếm, **Twice** là trạng từ tần suất (hai lần), còn **Double** mang nghĩa gấp đôi.",
+  "vi": "Thứ hai, có các chương trình dành cho các nghiên cứu khoa học."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Chỗ trống đứng làm chủ ngữ và không có danh từ theo sau, hãy cân nhắc đại từ bất định chỉ số nhiều.",
+  "explain": "**Others** đóng vai trò đại từ thay thế cho danh từ số nhiều ('some other programs') mà không cần danh từ đi kèm. **Other** cần danh từ phía sau, **Programs** lặp lại không tự nhiên trong mạch liệt kê, còn **They** không diễn đạt sắc thái 'những chương trình khác'.",
+  "vi": "Những chương trình khác được tạo ra cho các khóa học ở trường phổ thông và đại học."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc hai câu tiếp theo nói về âm thanh vo ve, đèn và hình ảnh đẹp để xác định đối tượng được yêu thích.",
+  "explain": "Câu sau nhắc tới việc **computers** phát ra tiếng kêu, có đèn và hình ảnh nên đại từ thay thế phù hợp nhất là **computers**. **Programs** (chương trình), **reasons** (lý do) và **games** (trò chơi) không khớp với các đặc điểm vật lý/thiết bị nêu tiếp theo.",
+  "vi": "Có nhiều chương trình máy tính tuyệt vời, nhưng còn có những lý do khác để thích máy tính."
+ },
+ {
+  "n": 4,
+  "answer": "C",
+  "check": "",
+  "hint": "Xác định chủ ngữ số nhiều 'they' và trạng thái đang diễn ra khi máy tính phát ra tiếng kêu.",
+  "explain": "Chủ ngữ **they** (chỉ máy tính) đi với thì hiện tại tiếp diễn **are working** để diễn tả hành động đang hoạt động lúc đó. **Works** sai hòa hợp chủ - vị, **have worked** nhấn mạnh hoàn thành không hợp ngữ cảnh âm thanh tức thời, **worked** sai thì so với 'hum and sing'.",
+  "vi": "Một số người thích cách máy tính vo ve và ngân nga khi chúng đang hoạt động."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc câu giải thích ngay sau ('seem to have feelings... happy, sometimes they seem angry like a human being') để tìm từ tương ứng.",
+  "explain": "Ngữ cảnh so sánh máy tính có cảm xúc vui buồn như con người nên **personalities** (tính cách/cá tính) là phù hợp nhất. **Movies** (phim ảnh), **thinking** (suy nghĩ) và **senses** (giác quan) không sát với nét nghĩa cảm xúc nhân hóa ở câu sau.",
+  "vi": "Và máy tính thậm chí dường như có cá tính."
+ }
+]

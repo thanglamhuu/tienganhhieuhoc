@@ -1,0 +1,43 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ/cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. but her mother/ enjoys films/ Her father/ plays/ is fond of.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her father ______",
+   "answer": "Her father is fond of plays but her mother enjoys films.",
+   "acceptedAnswers": [
+    "Her father is fond of plays but her mother enjoys films.",
+    "is fond of plays but her mother enjoys films.",
+    "Her father is fond of plays, but her mother enjoys films.",
+    "is fond of plays, but her mother enjoys films."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 11 (form TP.HCM 40 câu)\nCụm tính từ 'be fond of' diễn tả sở thích (thích cái gì). Liên từ 'but' nối hai mệnh đề mang ý trái ngược nhau, nên thêm dấu phẩy trước 'but' khi viết chuẩn.",
+   "hint": "Dùng cấu trúc 'be fond of + danh từ' nối với mệnh đề tương phản bằng liên từ 'but'.",
+   "translation": "Dịch: Bố cô ấy thích kịch nhưng mẹ cô ấy lại thích phim."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. that he didn’t smile/ about his exam results/ all week/ Paul was so sad.",
+   "keyword": "",
+   "secondSentenceTemplate": "Paul was so sad ______",
+   "answer": "Paul was so sad about his exam results that he didn’t smile all week.",
+   "acceptedAnswers": [
+    "Paul was so sad about his exam results that he didn’t smile all week.",
+    "about his exam results that he didn’t smile all week.",
+    "Paul was so sad about his exam results that he didn't smile all week.",
+    "about his exam results that he didn't smile all week.",
+    "Paul was so sad about his exam results that he did not smile all week.",
+    "about his exam results that he did not smile all week."
+   ],
+   "explanation": "⚠️ Tệp gốc in “Paul was sad … that he didn’t smile” (thiếu “so”), đã thêm “so” để câu đúng ngữ pháp (so … that).\nCấu trúc 'so + adj + that + clause' dùng để nhấn mạnh mức độ dẫn đến kết quả. Trạng ngữ chỉ thời gian 'all week' đặt ở cuối mệnh đề kết quả.",
+   "hint": "Áp dụng cấu trúc chỉ nguyên nhân - kết quả 'so + tính từ + that + mệnh đề' kèm trạng ngữ chỉ thời gian ở cuối câu.",
+   "translation": "Dịch: Paul buồn đến mức anh ấy không cười suốt cả tuần vì kết quả thi của mình."
+  }
+ ]
+}

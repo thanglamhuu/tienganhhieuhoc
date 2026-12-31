@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 35. called coronavirus/ that your lungs can affect / COVID-19 / is a new illness / by a virus / and it's caused",
+   "keyword": "",
+   "secondSentenceTemplate": "COVID-19 ______",
+   "answer": "COVID-19 is a new illness that can affect your lungs and it’s caused by a virus called coronavirus.",
+   "acceptedAnswers": [
+    "COVID-19 is a new illness that can affect your lungs and it’s caused by a virus called coronavirus.",
+    "is a new illness that can affect your lungs and it’s caused by a virus called coronavirus.",
+    "COVID-19 is a new illness that can affect your lungs and it's caused by a virus called coronavirus.",
+    "is a new illness that can affect your lungs and it's caused by a virus called coronavirus."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 08 (form TP.HCM 40 câu, 2021–2022)\nCâu ghép nối hai mệnh đề bằng 'and'; 'that can affect your lungs' bổ nghĩa cho 'a new illness' và 'called coronavirus' rút gọn mệnh đề quan hệ bị động.",
+   "hint": "Dùng mệnh đề quan hệ với 'that' làm chủ ngữ cho động từ và cụm phân từ 'called + tên' đứng sau danh từ.",
+   "translation": "Dịch: COVID-19 là một căn bệnh mới có thể ảnh hưởng đến phổi của bạn và nó do một loại virus gọi là coronavirus gây ra."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 36. customers want products / and money-saving. / that are / Companies realize that / both effective",
+   "keyword": "",
+   "secondSentenceTemplate": "Companies realize ______",
+   "answer": "Companies realize that customers want products that are both effective and money-saving.",
+   "acceptedAnswers": [
+    "Companies realize that customers want products that are both effective and money-saving.",
+    "that customers want products that are both effective and money-saving."
+   ],
+   "explanation": "Sau 'realize that' là mệnh đề phụ, trong đó 'that are both effective and money-saving' là mệnh đề quan hệ xác định mô tả đặc điểm của 'products'.",
+   "hint": "Dùng mệnh đề danh từ sau 'realize', mệnh đề quan hệ 'that' bổ nghĩa cho 'products' và cấu trúc 'both ... and ...'.",
+   "translation": "Dịch: Các công ty nhận ra rằng khách hàng muốn những sản phẩm vừa hiệu quả vừa tiết kiệm tiền."
+  }
+ ]
+}

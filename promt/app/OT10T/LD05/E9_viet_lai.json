@@ -1,0 +1,81 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Susan isn’t as good at chemistry as Sarah.",
+   "keyword": "",
+   "secondSentenceTemplate": "Sarah ______",
+   "answer": "Sarah is better at chemistry than Susan.",
+   "acceptedAnswers": [
+    "Sarah is better at chemistry than Susan.",
+    "is better at chemistry than Susan."
+   ],
+   "explanation": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 05 (form TP.HCM 40 câu, 2021–2022)\nSusan không giỏi hóa bằng Sarah đồng nghĩa Sarah giỏi hóa hơn Susan, dùng dạng so sánh hơn của 'good' là 'better than'.",
+   "hint": "Chuyển từ so sánh kém/không bằng ('not as + adj + as') sang so sánh hơn ('adj-er / more adj + than').",
+   "translation": "Dịch: Sarah giỏi môn hóa hơn Susan."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 38. “I’m sorry for being late,” she said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "She apologized ______",
+   "answer": "She apologized to me for being late.",
+   "acceptedAnswers": [
+    "She apologized to me for being late.",
+    "to me for being late.",
+    "She apologized for being late.",
+    "for being late."
+   ],
+   "explanation": "Câu lời xin lỗi gián tiếp dùng cấu trúc 'apologize to sb for + V-ing' để giữ đầy đủ đối tượng được xin lỗi và lý do.",
+   "hint": "Dùng động từ tường thuật 'apologize (to somebody) for doing something'.",
+   "translation": "Dịch: Cô ấy đã xin lỗi tôi vì đã đến muộn."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 39. She cooked the dinner in half an hour.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It took her half an hour to cook the dinner.",
+   "acceptedAnswers": [
+    "It took her half an hour to cook the dinner.",
+    "took her half an hour to cook the dinner."
+   ],
+   "explanation": "Chuyển từ câu chủ động với 'cook ... in half an hour' sang cấu trúc chỉ thời gian 'It took + tân ngữ + khoảng thời gian + to V'.",
+   "hint": "Dùng cấu trúc 'It takes/took + (somebody) + time + to V'.",
+   "translation": "Dịch: Cô ấy đã mất nửa tiếng để nấu bữa tối."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Without water, we cannot live.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If there were no water, we couldn’t live.",
+   "acceptedAnswers": [
+    "If there were no water, we couldn’t live.",
+    "there were no water, we couldn’t live.",
+    "If there were no water, we couldn't live.",
+    "there were no water, we couldn't live.",
+    "If there were no water, we could not live.",
+    "there were no water, we could not live.",
+    "If there was no water, we couldn’t live.",
+    "there was no water, we couldn’t live.",
+    "If there was no water, we couldn't live.",
+    "there was no water, we couldn't live.",
+    "If there wasn’t any water, we couldn’t live.",
+    "there wasn’t any water, we couldn’t live.",
+    "If there wasn't any water, we couldn't live.",
+    "there wasn't any water, we couldn't live."
+   ],
+   "explanation": "Tình huống giả định không có thật ở hiện tại ('Without water...') chuyển sang câu điều kiện loại 2 với 'If there were no water' và mệnh đề chính 'we couldn't live'.",
+   "hint": "Dùng câu điều kiện loại 2 trái với hiện tại ('If + S + V2/ed/were, S + would/could + V').",
+   "translation": "Dịch: Nếu không có nước, chúng ta không thể sống được."
+  }
+ ]
+}

@@ -18,7 +18,8 @@
    "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
   },
   "E4": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Đề gốc có A, B, D đều có thể kết đoạn; đã sửa nhẹ A và D để chỉ còn B đúng."
   },
   "E5": {
    "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
@@ -33,7 +34,11 @@
    "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
   }
  },
- "corrections": {},
+ "corrections": {
+  "E4": {
+   "2": "A: making dinner → making breakfast; D: \"It was a fun experience, and I learned some new cooking skills.\" → \"It was a fun experience, but in the end we ordered pizza instead.\" (đề gốc A, B, D đều hợp lý)"
+  }
+ },
  "exercises": [
   {
    "id": "E1",
@@ -240,10 +245,10 @@
     [
      "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
      [
-      "It felt good to help out in the kitchen and be a part of making dinner.",
+      "It felt good to help out in the kitchen and be a part of making breakfast.",
       "The meal was delicious and we enjoyed eating together.",
       "After breakfast, we cleaned up the kitchen and relaxed together in the living room.",
-      "It was a fun experience, and I learned some new cooking skills."
+      "It was a fun experience, but in the end we ordered pizza instead."
      ],
      "B"
     ]
@@ -504,5 +509,14 @@
     ]
    ]
   }
- ]
+ ],
+ "gem_override": {
+  "E4": {
+   "2": {
+    "answer": "B",
+    "hint": "Câu cuối của đoạn (Câu 17) là nấu món ăn trên bếp. Câu kết phải tiếp nối mạch thời gian bữa TỐI và không mâu thuẫn với việc cả nhà đã tự nấu.",
+    "explain": "Sau khi nấu xong (*cooked it on the stovetop*), việc tự nhiên tiếp theo là thưởng thức: **The meal was delicious and we enjoyed eating together** → **B**. **A** và **C** nói về *breakfast*, mâu thuẫn với *dinner last night*; **D** nói cuối cùng lại gọi pizza, mâu thuẫn với việc cả nhà đã nấu mì Ý thịt viên."
+   }
+  }
+ }
 }
