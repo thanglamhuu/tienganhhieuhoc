@@ -12,6 +12,7 @@ import {
   Lock,
   Unlock,
   Search,
+  Trash2,
 } from "lucide-react";
 import {
   collection,
@@ -269,6 +270,24 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
       alert("Lỗi khi cập nhật khoá học");
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleDeleteLesson = async (lesson: Lesson) => {
+    if (!courseId) return;
+    if (!window.confirm(`Xóa hẳn bài "${lesson.title}" cùng toàn bộ từ vựng và bài tập của bài? Không khôi phục được.`)) return;
+    try {
+      const base = `courses/${courseId}/lessons/${lesson.id}`;
+      for (const sub of ["words", "vocabSections", "quizSections", "flashcards", "spelling"]) {
+        const snap = await getDocs(collection(db, base, sub));
+        for (const d of snap.docs) await deleteDoc(d.ref);
+      }
+      await deleteDoc(doc(db, base));
+      setLessons((prev) => prev.filter((l) => l.id !== lesson.id));
+      setEditingLessonId(null);
+    } catch (err) {
+      console.error(err);
+      alert("Không xóa được bài học. Vui lòng thử lại.");
     }
   };
 
@@ -805,6 +824,14 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
                     </div>
                   </div>
                   <div className="flex justify-end gap-2 pt-2">
+                    <button
+                      type="button"
+                      onClick={() => handleDeleteLesson(lesson)}
+                      className="mr-auto px-3 py-1.5 flex items-center gap-1 text-red-600 hover:bg-red-50 rounded-lg text-sm"
+                      title="Xóa hẳn bài học này"
+                    >
+                      <Trash2 size={16} /> Xóa bài
+                    </button>
                     <button
                       type="button"
                       onClick={() => setEditingLessonId(null)}
