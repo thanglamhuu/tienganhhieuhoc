@@ -278,7 +278,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
     if (!window.confirm(`Xóa hẳn bài "${lesson.title}" cùng toàn bộ từ vựng và bài tập của bài? Không khôi phục được.`)) return;
     try {
       const base = `courses/${courseId}/lessons/${lesson.id}`;
-      for (const sub of ["words", "vocabSections", "quizSections", "flashcards", "spelling"]) {
+      for (const sub of ["words", "vocabSections", "quizSections"]) {
         const snap = await getDocs(collection(db, base, sub));
         for (const d of snap.docs) await deleteDoc(d.ref);
       }
