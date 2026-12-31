@@ -29,6 +29,7 @@ import { db } from "../firebase";
 import { UserProfile, Course, Lesson } from "../types";
 import { isTeacherRole, isAdminEmail } from "../utils/roles";
 import { courseTagStats } from "./TagPracticePage";
+import YearFilterChips, { matchYear, yearFilterLabel } from "../components/YearFilterChips";
 
 export default function CourseDetailsPage({ user }: { user: UserProfile | null }) {
   const { courseId } = useParams<{ courseId: string }>();
@@ -450,32 +451,10 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
   const normVi = (t: string) =>
     (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
   const queryWords = normVi(lessonQuery).split(/[\s\[\]()–\-,.]+/).filter(Boolean);
-  // Năm thi lấy từ tiêu đề: "[2026–2027]" → 2026 (năm diễn ra kỳ thi), không có thì lấy năm 20xx đầu tiên trong tiêu đề
-  const lessonYear = (title: string) => {
-    const m = (title || "").match(/\[\s*(20\d\d)\s*[–\-\/]\s*20\d\d\s*\]/) || (title || "").match(/\b(20\d\d)\b/);
-    return m ? m[1] : "";
-  };
-  const yearCounts: Record<string, number> = {};
-  lessons.forEach((l) => {
-    const y = lessonYear(l.title);
-    if (y) yearCounts[y] = (yearCounts[y] || 0) + 1;
-  });
-  const hasYears = Object.keys(yearCounts).length > 0;
-  // Bài không ghi năm trong tiêu đề (đề luyện, đề mock, sách…) gom vào thẻ "Đề luyện"
-  const NO_YEAR = "none";
-  const noYearCount = lessons.filter((l) => !lessonYear(l.title)).length;
-  if (hasYears && noYearCount) yearCounts[NO_YEAR] = noYearCount;
-  const yearChips = hasYears
-    ? [
-        ...Array.from(new Set(["2021", "2022", "2023", "2024", "2025", "2026", ...Object.keys(yearCounts).filter((y) => y !== NO_YEAR)])).sort((a, b) => b.localeCompare(a)),
-        ...(noYearCount ? [NO_YEAR] : []),
-      ]
-    : [];
-  const yearLabel = (y: string) => (y === NO_YEAR ? "Đề luyện" : y);
   const shownLessons = lessons
     .map((lesson, idx) => ({ lesson, idx }))
     .filter(({ lesson }) => {
-      if (yearFilter && lessonYear(lesson.title) !== (yearFilter === NO_YEAR ? "" : yearFilter)) return false;
+      if (!matchYear(lesson.title, yearFilter)) return false;
       if (!queryWords.length) return true;
       const t = normVi(`${lesson.title} ${lesson.description || ""}`);
       return queryWords.every((w) => t.includes(w));
@@ -738,34 +717,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
         </div>
       )}
 
-      {yearChips.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 mb-3" role="group" aria-label="Lọc theo năm thi">
-          <span className="text-xs font-semibold text-slate-500 mr-1">Năm thi:</span>
-          {["", ...yearChips].map((y) => {
-            const n = y ? yearCounts[y] || 0 : lessons.length;
-            const active = yearFilter === y;
-            return (
-              <button
-                key={y || "all"}
-                type="button"
-                disabled={!n}
-                aria-pressed={active}
-                onClick={() => setYearFilter(active && y ? "" : y)}
-                className={`px-3 py-1 rounded-full text-sm font-semibold border transition-colors ${
-                  active
-                    ? "bg-emerald-600 border-emerald-600 text-white"
-                    : n
-                      ? "bg-white border-slate-300 text-slate-700 hover:border-emerald-500"
-                      : "bg-white border-slate-200 text-slate-300 cursor-not-allowed"
-                }`}
-              >
-                {y ? yearLabel(y) : "Tất cả"}
-                <span className={`ml-1 text-xs ${active ? "text-emerald-100" : "text-slate-400"}`}>{n}</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
+      <YearFilterChips titles={lessons.map((l) => l.title)} value={yearFilter} onChange={setYearFilter} />
 
       {lessons.length > 6 && (
         <div className="relative mb-3">
@@ -787,7 +739,7 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
 
       {lessons.length > 0 && shownLessons.length === 0 ? (
         <div className="text-center py-8 text-sm text-slate-500">
-          Không có bài nào khớp{lessonQuery.trim() ? ` "${lessonQuery}"` : ""}{yearFilter ? (yearFilter === NO_YEAR ? " trong nhóm đề luyện" : ` trong năm ${yearFilter}`) : ""}.
+          Không có bài nào khớp{lessonQuery.trim() ? ` "${lessonQuery}"` : ""}{yearFilterLabel(yearFilter)}.
         </div>
       ) : lessons.length === 0 ? (
         <div className="text-center py-12 bg-white rounded-2xl border border-dashed border-slate-300">

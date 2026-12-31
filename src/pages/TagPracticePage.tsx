@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { collection, doc, getDoc, getDocs, orderBy, query, setDoc } from "firebase/firestore";
-import { ArrowLeft, Loader2, Tags } from "lucide-react";
+import { ArrowLeft, ChevronDown, ChevronUp, Loader2, Tags } from "lucide-react";
 import { db } from "../firebase";
 import { Course, Lesson, QuizSection, UserProfile } from "../types";
 import MultipleChoiceExercise from "../components/exercises/MultipleChoiceExercise";
@@ -12,6 +12,7 @@ import WordBankGapFillExercise from "../components/exercises/WordBankGapFillExer
 import KeyWordTransformation from "../components/exercises/KeyWordTransformation";
 import { SectionMedia } from "../components/exercises/picture";
 import { getQuizCorrectCount } from "./LessonPage";
+import YearFilterChips, { matchYear, yearFilterLabel } from "../components/YearFilterChips";
 
 type Progress = {
   quizAnswers: Record<string, Record<number, number>>;
@@ -21,7 +22,7 @@ type Progress = {
 };
 type Entry = { lesson: Lesson; secId: string; title: string; n: number };
 
-const PAGE = 8;
+const PAGE = 20;
 
 /** Bài tập lẫn nhiều dạng (ví dụ "Câu 1–14" có cả phát âm, ngữ pháp, giao tiếp): chỉ giữ các câu mang thẻ đang lọc.
  *  `orig[i]` = vị trí gốc của câu i trong section, để đáp án vẫn lưu đúng chỗ trong tiến độ của đề. */
@@ -58,6 +59,9 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
   const [shown, setShown] = useState(PAGE);
   const [sections, setSections] = useState<Record<string, QuizSection | null | false>>({});
   const [progress, setProgress] = useState<Record<string, Progress>>({});
+  const [year, setYear] = useState("");
+  // Bài tập mặc định thu gọn, giống section trong bài học; bấm tiêu đề để mở
+  const [open, setOpen] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     if (!courseId) return;
@@ -76,11 +80,14 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
 
   useEffect(() => {
     setShown(PAGE);
+    setYear("");
+    setOpen({});
     window.scrollTo(0, 0);
   }, [tag]);
+  useEffect(() => setShown(PAGE), [year]);
 
   const stats = useMemo(() => courseTagStats(lessons), [lessons]);
-  const entries: Entry[] = useMemo(
+  const allEntries: Entry[] = useMemo(
     () =>
       tag
         ? lessons.flatMap((l) =>
@@ -91,6 +98,7 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
         : [],
     [lessons, tag],
   );
+  const entries = useMemo(() => allEntries.filter((e) => matchYear(e.lesson.title, year)), [allEntries, year]);
   const visible = entries.slice(0, shown);
 
   // Tải dần nội dung bài tập và tiến độ của đề chứa nó
@@ -121,7 +129,7 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
       }
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [courseId, tag, shown, entries.length, user?.uid]);
+  }, [courseId, tag, shown, year, entries.length, user?.uid]);
 
   const save = (
     lessonId: string,
@@ -205,7 +213,28 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
             {entries.length} bài tập · {entries.reduce((a, e) => a + e.n, 0)} câu, trích từ các đề trong khóa {course?.title || ""}.
             {!user && " Đăng nhập để lưu kết quả."}
           </p>
-          {entries.length === 0 && <div className="text-slate-500 text-sm">Không có bài tập nào thuộc dạng này.</div>}
+          <YearFilterChips titles={allEntries.map((e) => e.lesson.title)} value={year} onChange={setYear} />
+          {visible.length > 0 && (
+            <div className="flex justify-end mb-2">
+              <button
+                type="button"
+                onClick={() => {
+                  const allOpen = visible.every((e) => open[`${e.lesson.id}/${e.secId}`]);
+                  setOpen((o) => {
+                    const n = { ...o };
+                    visible.forEach((e) => (n[`${e.lesson.id}/${e.secId}`] = !allOpen));
+                    return n;
+                  });
+                }}
+                className="text-xs font-semibold text-slate-500 hover:text-amber-700"
+              >
+                {visible.every((e) => open[`${e.lesson.id}/${e.secId}`]) ? "Thu gọn tất cả" : "Mở tất cả"}
+              </button>
+            </div>
+          )}
+          {entries.length === 0 && (
+            <div className="text-slate-500 text-sm">Không có bài tập nào thuộc dạng này{yearFilterLabel(year)}.</div>
+          )}
           <div className="space-y-4">
             {visible.map((e, i) => {
               const key = `${e.lesson.id}/${e.secId}`;
@@ -228,9 +257,14 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
                 ? getQuizCorrectCount(quiz, { ...pr.quizAnswers, [quiz.id]: mcqAns || {} }, pr.scrambledAnswers, pr.inlineChoiceAnswers, pr.fillInAnswers)
                 : null;
               const vw = quiz && tv ? { quiz, orig: tv.orig } : undefined;
+              const isOpen = !!open[key];
+              const toggle = () => setOpen((o) => ({ ...o, [key]: !o[key] }));
               return (
                 <div key={key} id={`quiz-${e.secId}`} className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
-                  <div className="px-4 py-3 bg-amber-50 border-b border-amber-100 flex items-start justify-between gap-3">
+                  <div
+                    onClick={toggle}
+                    className={`px-4 py-3 bg-amber-50 ${isOpen ? "border-b border-amber-100" : ""} flex items-start justify-between gap-3 cursor-pointer select-none hover:bg-amber-100/60 transition`}
+                  >
                     <div className="min-w-0">
                       <div className="font-bold text-slate-800">
                         {i + 1}. {e.title}
@@ -242,11 +276,13 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
                       )}
                       <Link
                         to={`/courses/${courseId}/lessons/${e.lesson.id}#quiz-${e.secId}`}
+                        onClick={(ev) => ev.stopPropagation()}
                         className="text-xs text-slate-500 hover:text-emerald-600"
                       >
                         Trích từ: {e.lesson.title}
                       </Link>
                     </div>
+                    <div className="shrink-0 flex items-center gap-2">
                     {st && st.total > 0 && (
                       <div
                         className={`shrink-0 text-xs font-bold px-2 py-0.5 rounded-lg border ${
@@ -259,7 +295,17 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
                         {st.correct}/{st.total}
                       </div>
                     )}
+                      <div className="flex items-center gap-1 text-xs font-semibold text-slate-500">
+                        <span className="hidden sm:inline">{isOpen ? "Thu gọn" : "Hiện nội dung"}</span>
+                        {isOpen ? (
+                          <ChevronUp size={18} className="text-amber-600" strokeWidth={3} />
+                        ) : (
+                          <ChevronDown size={18} className="text-amber-600" strokeWidth={3} />
+                        )}
+                      </div>
+                    </div>
                   </div>
+                  {isOpen && (
                   <div className="p-2 sm:p-3">
                     {quiz === undefined || quiz === null ? (
                       <div className="flex justify-center p-6">
@@ -308,6 +354,7 @@ export default function TagPracticePage({ user, onRequireAuth }: { user: UserPro
                       </>
                     )}
                   </div>
+                  )}
                 </div>
               );
             })}
