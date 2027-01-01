@@ -1,0 +1,67 @@
+{
+ "title": "Câu 60–63. Kết hợp câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Kết hợp hai câu thành một câu có nghĩa tương đương, dùng từ / cụm từ trong ngoặc.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 60. The weather was very bad. They could not continue their trip. (too)",
+   "keyword": "",
+   "secondSentenceTemplate": "The weather ______",
+   "answer": "The weather was too bad for them to continue their trip.",
+   "acceptedAnswers": [
+    "The weather was too bad for them to continue their trip.",
+    "was too bad for them to continue their trip."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, Tiếng Anh không chuyên, thi ngày 09/6/2023)\nCấu trúc 'too bad for them to continue' diễn tả mức độ xấu vượt ngưỡng khiến chủ thể không thể thực hiện hành động. Không dùng 'not' lặp lại ở cụm 'to continue'.",
+   "hint": "Kết hợp nguyên nhân và kết quả phủ định bằng cấu trúc 'too + tính từ + (for tân ngữ) + to V'.",
+   "translation": "Dịch: Thời tiết quá tệ để họ có thể tiếp tục chuyến đi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 61. Eric plays the guitar for a small group. He can earn some extra money. (in order to)",
+   "keyword": "",
+   "secondSentenceTemplate": "Eric ______",
+   "answer": "Eric plays the guitar for a small group in order to earn some extra money.",
+   "acceptedAnswers": [
+    "Eric plays the guitar for a small group in order to earn some extra money.",
+    "plays the guitar for a small group in order to earn some extra money."
+   ],
+   "explanation": "'In order to earn some extra money' rút gọn mệnh đề chỉ mục đích khi hai vế có cùng chủ ngữ Eric. Cụm này đứng cuối câu để nêu rõ lý do chơi đàn.",
+   "hint": "Nối hai câu bằng cụm chỉ mục đích 'in order to + động từ nguyên mẫu'.",
+   "translation": "Dịch: Eric chơi đàn guitar cho một nhóm nhỏ để kiếm thêm thu nhập."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 62. Mai does not have enough money. She can’t buy her favorite book. (if)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If Mai had enough money, she could buy her favorite book.",
+   "acceptedAnswers": [
+    "If Mai had enough money, she could buy her favorite book.",
+    "Mai had enough money, she could buy her favorite book."
+   ],
+   "explanation": "Vì thực tế ở hiện tại Mai không có đủ tiền nên chuyển sang câu điều kiện loại 2 với 'had' ở mệnh đề If. Mệnh đề chính dùng 'could buy' để phản ánh khả năng không có thật.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với hiện tại (lùi thì quá khứ đơn và 'could + V').",
+   "translation": "Dịch: Nếu Mai có đủ tiền, cô ấy đã có thể mua cuốn sách yêu thích của mình."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 63. Mary felt a bit under the weather. She tried to go to work. (although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although Mary felt a bit under the weather, she tried to go to work.",
+   "acceptedAnswers": [
+    "Although Mary felt a bit under the weather, she tried to go to work.",
+    "Mary felt a bit under the weather, she tried to go to work."
+   ],
+   "explanation": "'Although' mở đầu mệnh đề trạng ngữ chỉ sự nhượng bộ, giữ nguyên thì quá khứ đơn của câu gốc. Thành ngữ 'under the weather' nghĩa là hơi mệt/không khỏe.",
+   "hint": "Nối hai mệnh đề tương phản bằng liên từ nhượng bộ 'Although + S + V'.",
+   "translation": "Dịch: Mặc dù Mary cảm thấy hơi mệt, cô ấy vẫn cố gắng đi làm."
+  }
+ ]
+}

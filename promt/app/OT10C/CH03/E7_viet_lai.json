@@ -1,0 +1,118 @@
+{
+ "title": "Câu 31–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 31. My brother can not speak French.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish my brother could speak French.",
+   "acceptedAnswers": [
+    "I wish my brother could speak French.",
+    "my brother could speak French."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên, PTDTNT năm học 2023–2024 – Sở GD&ĐT Quảng Nam, môn Tiếng Anh (chung) (đề chính thức, thi ngày 06–08/6/2023)\nCấu trúc 'I wish + S + could + V' diễn tả mong ước không có thật ở hiện tại. Đổi 'can not' thành 'could' để giữ đúng nghĩa.",
+   "hint": "Dùng câu điều ước ở hiện tại với động từ khiếm khuyết trái với thực tế.",
+   "translation": "Dịch: Tôi ước anh/em trai tôi có thể nói tiếng Pháp."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 32. John said: “How about collecting these waste things for recycling?”",
+   "keyword": "",
+   "secondSentenceTemplate": "John suggested ______",
+   "answer": "John suggested collecting these waste things for recycling.",
+   "acceptedAnswers": [
+    "John suggested collecting these waste things for recycling.",
+    "collecting these waste things for recycling."
+   ],
+   "explanation": "Cấu trúc 'suggest + V-ing' dùng để tường thuật lời đề nghị hoặc gợi ý. Giữ nguyên tân ngữ và cụm mục đích ở cuối câu.",
+   "hint": "Dùng cấu trúc tường thuật lời gợi ý theo sau bởi danh động từ.",
+   "translation": "Dịch: John gợi ý thu gom những đồ phế thải này để tái chế."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 33. Although he was experienced, he could not get the job.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of being experienced, he could not get the job.",
+   "acceptedAnswers": [
+    "In spite of being experienced, he could not get the job.",
+    "being experienced, he could not get the job.",
+    "In spite of being experienced, he couldn't get the job.",
+    "being experienced, he couldn't get the job.",
+    "In spite of his experience, he could not get the job.",
+    "his experience, he could not get the job.",
+    "In spite of his experience, he couldn't get the job.",
+    "his experience, he couldn't get the job."
+   ],
+   "explanation": "Cấu trúc 'In spite of + V-ing/N' thay thế cho 'Although + mệnh đề'. Vế sau giữ nguyên nghĩa tương phản về việc không nhận được công việc.",
+   "hint": "Chuyển mệnh đề nhượng bộ thành cụm giới từ chỉ sự tương phản.",
+   "translation": "Dịch: Mặc dù có kinh nghiệm, anh ấy vẫn không thể nhận được công việc đó."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 34. We last saw our cousin three months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "We haven't ______",
+   "answer": "We haven't seen our cousin for three months.",
+   "acceptedAnswers": [
+    "We haven't seen our cousin for three months.",
+    "seen our cousin for three months.",
+    "We have not seen our cousin for three months."
+   ],
+   "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' tương đương với 'S + last + V2/ed + khoảng thời gian + ago'. Khoảng thời gian 'three months' giữ nguyên.",
+   "hint": "Chuyển từ quá khứ đơn với 'last ... ago' sang hiện tại hoàn thành phủ định với 'for'.",
+   "translation": "Dịch: Chúng tôi đã không gặp anh/chị/em họ của mình được ba tháng rồi."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 35. I met a famous singer yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The singer ______",
+   "answer": "The singer I met yesterday is famous.",
+   "acceptedAnswers": [
+    "The singer I met yesterday is famous.",
+    "I met yesterday is famous.",
+    "The singer I met yesterday was famous.",
+    "I met yesterday was famous.",
+    "The singer who I met yesterday is famous.",
+    "who I met yesterday is famous.",
+    "The singer who I met yesterday was famous.",
+    "who I met yesterday was famous.",
+    "The singer whom I met yesterday is famous.",
+    "whom I met yesterday is famous.",
+    "The singer whom I met yesterday was famous.",
+    "whom I met yesterday was famous.",
+    "The singer that I met yesterday is famous.",
+    "that I met yesterday is famous.",
+    "The singer that I met yesterday was famous.",
+    "that I met yesterday was famous."
+   ],
+   "explanation": "Cấu trúc 'The singer + (who/whom/that/lược bỏ) + S + V + tobe + adj' đưa thông tin gặp gỡ vào mệnh đề quan hệ. Vị ngữ chính ở cuối câu nêu đặc điểm nổi tiếng.",
+   "hint": "Dùng mệnh đề quan hệ xác định để gộp thông tin về danh từ người làm chủ ngữ.",
+   "translation": "Dịch: Ca sĩ mà tôi gặp hôm qua rất nổi tiếng."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 36. The performance was so impressive that we all stood up to clap our hands.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was such ______",
+   "answer": "It was such an impressive performance that we all stood up to clap our hands.",
+   "acceptedAnswers": [
+    "It was such an impressive performance that we all stood up to clap our hands.",
+    "an impressive performance that we all stood up to clap our hands."
+   ],
+   "explanation": "Cấu trúc 'It was such + (a/an) + adj + N (số ít) + that + mệnh đề' diễn tả mức độ gây ra kết quả. Vì 'impressive' bắt đầu bằng nguyên âm nên dùng mạo từ 'an'.",
+   "hint": "Đổi cấu trúc nhấn mạnh nguyên nhân - kết quả từ 'so... that' sang 'such... that'.",
+   "translation": "Dịch: Buổi biểu diễn ấn tượng đến mức tất cả chúng tôi đều đứng dậy vỗ tay."
+  }
+ ]
+}

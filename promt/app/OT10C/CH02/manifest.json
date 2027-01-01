@@ -1,0 +1,57 @@
+{
+ "lesson": "[Cà Mau] [2023–2024] Đề thi vào 10 chuyên – Tiếng Anh không chuyên – Sở GD&ĐT Cà Mau",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Cà Mau năm học 2023–2024 (thi ngày 09/6/2023), môn Tiếng Anh không chuyên: ngữ âm, từ vựng – ngữ pháp, tìm lỗi sai, dạng từ, đọc điền từ, đọc hiểu, đúng/sai, viết lại và kết hợp câu; 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–10. Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–30. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Dạng đúng của từ: The environment – our responsibility"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Đọc điền từ: Keeping fit"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc hiểu: The Mona Lisa"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–55. Đọc hiểu đúng/sai: International students and the language barrier"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 56–59. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 60–63. Kết hợp câu với từ cho sẵn"
+  }
+ ]
+}

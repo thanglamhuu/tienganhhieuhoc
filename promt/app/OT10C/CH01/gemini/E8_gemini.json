@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Nối hai mệnh đề chỉ nguyên nhân - kết quả bằng cụm giới từ + cụm danh từ.",
+  "explain": "Because of đi với danh từ hoặc cụm danh từ (the bad weather), thay cho mệnh đề nguyên nhân 'The weather was bad'. Mệnh đề kết quả giữ nguyên thì quá khứ.",
+  "alt": [
+   "Because of the bad weather, the plane could not touch down.",
+   "Because of bad weather, the plane couldn't touch down.",
+   "Because of bad weather, the plane could not touch down."
+  ],
+  "vi": "Vì thời tiết xấu nên máy bay không thể hạ cánh."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+  "explain": "Hai câu gốc đều ở hiện tại và nêu tình huống không có thật nên dùng câu điều kiện loại 2: If + S + V2/ed, S + would/could + V. Phủ định ở câu gốc chuyển thành khẳng định ở mệnh đề if và ngược lại.",
+  "alt": [
+   "If Sarah wrote in English frequently, her English writing skill would not be terrible."
+  ],
+  "vi": "Nếu Sarah viết tiếng Anh thường xuyên thì kỹ năng viết tiếng Anh của cô ấy đã không tệ."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng đại từ quan hệ chỉ sự sở hữu để nối hai câu có chung danh từ người và vật sở hữu.",
+  "explain": "Cụm 'His contract' chỉ quyền sở hữu của 'The footballer' nên nối bằng whose. Đặt mệnh đề quan hệ ngay sau danh từ được bổ nghĩa và giữ nguyên mệnh đề chính.",
+  "alt": [
+   "The footballer, whose contract will expire next week, is likely to move to play for a European club."
+  ],
+  "vi": "Cầu thủ bóng đá có hợp đồng sẽ hết hạn vào tuần tới nhiều khả năng sẽ chuyển sang thi đấu cho một câu lạc bộ châu Âu."
+ }
+]

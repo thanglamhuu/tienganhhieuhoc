@@ -1,0 +1,192 @@
+{
+ "lesson": "[Quảng Nam] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chung – Sở GD&ĐT Quảng Nam",
+ "order": 1,
+ "description": "Đề chính thức tuyển sinh vào 10 THPT chuyên và PTDTNT tỉnh Quảng Nam năm học 2024–2025, môn Tiếng Anh chung (thi ngày 04–06/6/2024): ngữ âm, trắc nghiệm, tìm lỗi sai, dạng từ, đọc hiểu đúng/sai và trả lời câu hỏi, đọc điền từ, viết lại câu, nối câu và dựng câu từ gợi ý; 60 phút.",
+ "source": "Đề chính thức Sở GD&ĐT Quảng Nam 2024 (Tiếng Anh chung, vào 10 chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH QUẢNG NAM – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT CHUYÊN VÀ PTDTNT TỈNH, NĂM HỌC 2024-2025, Môn thi: Tiếng Anh (chung), Ngày thi: 04-06/6/2024” → gắn nhãn chính thức. Đề không in mã đề.",
+  "PDF có lớp chữ: chép đề theo chữ trích từ PDF, đối chiếu ảnh trang (render bằng PyMuPDF); gạch chân câu 1–2 và câu 7–8 xem trên ảnh trang 1.",
+  "Đáp án theo đáp án kèm theo đề (trang 4–5 của PDF). Câu viết lại, nối câu, dựng câu: thêm các biến thể tương đương (viết tắt / không viết tắt, if / whether, two / 2…).",
+  "Câu 21–22 True/False → trắc nghiệm 2 phương án; câu 23–24 trả lời câu hỏi → dạng viết, tách exercise riêng và lặp lại đoạn văn.",
+  "Đề không có phần nghe và không có bài viết đoạn văn tự do nên không bỏ câu nào. Đề 40 câu, 60 phút. Không có câu dạng ảnh."
+ ],
+ "item_notes": {
+  "E1": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E2": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E3": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E4": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E5": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E6": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E7": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E8": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"},
+  "E9": {"1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)"}
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Câu 1–2: chọn từ có phần gạch chân phát âm khác; câu 3–4: chọn từ có trọng âm khác.",
+   "items": [
+    ["Câu 1. Find the word which has a different sound in the part underlined.", ["f<u>ea</u>ture", "pl<u>ea</u>sure", "s<u>ea</u>side", "s<u>ea</u>son"], "B"],
+    ["Câu 2. Find the word which has a different sound in the part underlined.", ["any<u>th</u>ing", "ba<u>th</u>room", "bro<u>th</u>er", "ear<u>th</u>quake"], "C"],
+    ["Câu 3. Choose the word that has a different stress pattern from the others.", ["uniform", "tradition", "family", "teenager"], "B"],
+    ["Câu 4. Choose the word that has a different stress pattern from the others.", ["money", "machine", "water", "student"], "B"]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 5–16. Từ vựng, ngữ pháp, giao tiếp và tìm lỗi sai",
+   "instruction": "Chọn đáp án đúng nhất (câu 7–8: chọn phần gạch chân bị sai).",
+   "items": [
+    ["Câu 5. Peter is talking to Lucy about her painting.\n- Peter: “What a beautiful painting!”\n- Lucy: “___”", ["No problem.", "It’s on the wall.", "I’m glad you like it.", "You’re welcome."], "C"],
+    ["Câu 6. Jack and Linda are at the school gate.\n- Jack: “Have a nice weekend!”\n- Linda: “___”", ["You’re welcome.", "Never mind.", "The same to you.", "Here you are."], "C"],
+    ["Câu 7. Choose the incorrect part indicated by A, B, C or D in the following sentence.\nMy grandmother often <u>take</u> me <u>to</u> the <u>park</u> on Sunday <u>afternoons</u>.", ["take", "to", "park", "afternoons"], "A"],
+    ["Câu 8. Choose the incorrect part indicated by A, B, C or D in the following sentence.\n<u>The</u> children stopped <u>playing</u> games when <u>his</u> mother <u>came</u> home.", ["The", "playing", "his", "came"], "C"],
+    ["Câu 9. A lot of milk ___ by our mother last Sunday.", ["were bought", "was bought", "is bought", "bought"], "B"],
+    ["Câu 10. As I was walking along the street, I saw a $10 note on ___ pavement.", ["a", "the", "an", "x"], "B"],
+    ["Câu 11. He is interested in listening to “Cooking For You” by Den Vau, ___?", ["isn’t he", "is he", "doesn’t he", "does he"], "A"],
+    ["Câu 12. I think country life is boring and ___ because you are not close to shops’ services.", ["unhealthy", "inconvenient", "comfortable", "peaceful"], "B"],
+    ["Câu 13. Although the boy is very young, he can speak English ___ than his elder brother.", ["as fluently", "more fluently", "most fluently", "fluently"], "B"],
+    ["Câu 14. I don’t like going to the opera as it is not really my ___.", ["piece of cake", "hot potato", "big cheese", "cup of tea"], "D"],
+    ["Câu 15. The new trainee doesn’t know how ___ the machine.", ["operated", "operating", "operate", "to operate"], "D"],
+    ["Câu 16. The hospital is ___ tests to find out what’s wrong with her.", ["taking off", "carrying out", "giving up", "making up"], "B"]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Câu 17–20. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    ["Câu 17. A ___ is a person whose job is writing books. (WRITE)", ["writer"]],
+    ["Câu 18. The air in this city is ___ polluted with traffic fumes. (HEAVY)", ["heavily"]],
+    ["Câu 19. Mike is too young and ___ for this important task. (EXPERIENCE)", ["inexperienced"]],
+    ["Câu 20. It is not easy to ___ all the words you come across. (MEMORY)", ["memorize/memorise"]]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 21–22. Đọc hiểu đúng/sai: Isambard Kingdom Brunel",
+   "instruction": "Đọc đoạn văn và chọn True (đúng) hoặc False (sai).",
+   "passage": "In the hundred years up to 1860, the work of a small group of construction engineers carried forward the enormous social and economic change that we associate with the Industrial Revolution in Britain. The most important of these engineers was Isambard Kingdom Brunel, whose work in shipping, bridge-building and railway construction, to name just three fields, both challenged and motivated his colleagues. He was the driving force behind a number of hugely ambitious projects, some of which resulted in works which are still in use today. The son of an engineer, Brunel apprenticed with his father at an early age on the building of the Thames Tunnel. At the age of just twenty, he became the engineer in charge of the project.",
+   "items": [
+    ["Câu 21. Brunel’s work was not largely ignored by his workmates.", ["True", "False"], "A"],
+    ["Câu 22. All projects Brunel contributed to are still in use today.", ["True", "False"], "B"]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "rewrite",
+   "title": "Câu 23–24. Đọc hiểu, trả lời câu hỏi: Isambard Kingdom Brunel",
+   "instruction": "Đọc lại đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "passage": "In the hundred years up to 1860, the work of a small group of construction engineers carried forward the enormous social and economic change that we associate with the Industrial Revolution in Britain. The most important of these engineers was Isambard Kingdom Brunel, whose work in shipping, bridge-building and railway construction, to name just three fields, both challenged and motivated his colleagues. He was the driving force behind a number of hugely ambitious projects, some of which resulted in works which are still in use today. The son of an engineer, Brunel apprenticed with his father at an early age on the building of the Thames Tunnel. At the age of just twenty, he became the engineer in charge of the project.",
+   "items": [
+    ["Câu 23. What kind of change did the work of these construction engineers bring about in Britain?", "It brought about", [
+     "It brought about enormous social and economic change in Britain.",
+     "It brought about enormous social and economic change.",
+     "It brought about the enormous social and economic change in Britain.",
+     "It brought about the enormous social and economic change that we associate with the Industrial Revolution in Britain.",
+     "It brought about enormous social and economic changes in Britain."
+    ]],
+    ["Câu 24. Was Brunel’s father an engineer?", "Yes,", [
+     "Yes, he was.",
+     "Yes, he was an engineer.",
+     "Yes, Brunel’s father was an engineer.",
+     "Yes, Brunel's father was an engineer."
+    ]]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 25–30. Đọc điền từ: Surround yourself with English",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ phù hợp cho mỗi chỗ trống.",
+   "passage": "Everyone can speak at least one language (25) ___ they are intelligent, or lack some brain power. This could (26) ___ achieved by being surrounded by that language at all times. You may notice that there are also some people (27) ___ study abroad and learn very little. That is because they go to an English-speaking school, but find friends from their own country and don’t practice English. Some others can speak English well because they live (28) ___ an English-speaking environment. (29) ___, why don’t you surround yourself with English? Make rules with (30) ___ friends that you will only speak English when meeting up for a coffee, for example. You can also carry around an iPod and listen to English as much as possible.",
+   "items": [
+    ["Câu 25. Chỗ trống (25)", ["neither", "whether", "if", "nor"], "B"],
+    ["Câu 26. Chỗ trống (26)", ["be", "is", "was", "were"], "A"],
+    ["Câu 27. Chỗ trống (27)", ["whom", "whose", "who", "which"], "C"],
+    ["Câu 28. Chỗ trống (28)", ["on", "about", "at", "in"], "D"],
+    ["Câu 29. Chỗ trống (29)", ["Therefore", "Because", "Although", "However"], "A"],
+    ["Câu 30. Chỗ trống (30)", ["few", "much", "any", "some"], "D"]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 31–33. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    ["Câu 31. Linda said: “Let’s go to the cinema to relax at the weekend.”", "Linda suggested", [
+     "Linda suggested going to the cinema to relax at the weekend.",
+     "Linda suggested that they should go to the cinema to relax at the weekend.",
+     "Linda suggested that they go to the cinema to relax at the weekend.",
+     "Linda suggested they should go to the cinema to relax at the weekend.",
+     "Linda suggested they go to the cinema to relax at the weekend."
+    ]],
+    ["Câu 32. I think there is no better student than Hoa in her class.", "In my opinion, Hoa is", [
+     "In my opinion, Hoa is the best student in her class.",
+     "In my opinion, Hoa is the best student in the class."
+    ]],
+    ["Câu 33. John said: “Are you trying your best to prepare for this exam, Mary?”", "John asked", [
+     "John asked Mary if she was trying her best to prepare for the exam.",
+     "John asked Mary whether she was trying her best to prepare for the exam.",
+     "John asked Mary if she was trying her best to prepare for that exam.",
+     "John asked Mary whether she was trying her best to prepare for that exam."
+    ]]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 34–36. Nối câu",
+   "instruction": "Nối hai câu thành một câu có nghĩa, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    ["Câu 34. The weather was bad. The plane couldn’t touch down.", "Because of", [
+     "Because of the bad weather, the plane couldn’t touch down.",
+     "Because of the bad weather, the plane couldn't touch down.",
+     "Because of the bad weather, the plane could not touch down.",
+     "Because of bad weather, the plane couldn’t touch down.",
+     "Because of bad weather, the plane couldn't touch down.",
+     "Because of bad weather, the plane could not touch down."
+    ]],
+    ["Câu 35. Sarah doesn’t write in English frequently. Her English writing skill is terrible.", "If", [
+     "If Sarah wrote in English frequently, her English writing skill wouldn’t be terrible.",
+     "If Sarah wrote in English frequently, her English writing skill wouldn't be terrible.",
+     "If Sarah wrote in English frequently, her English writing skill would not be terrible."
+    ]],
+    ["Câu 36. The footballer is likely to move to play for a European club. His contract will expire next week.", "The footballer", [
+     "The footballer whose contract will expire next week is likely to move to play for a European club.",
+     "The footballer, whose contract will expire next week, is likely to move to play for a European club."
+    ]]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Dựng câu từ gợi ý",
+   "instruction": "Dùng các từ gợi ý để viết câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    ["Câu 37. I / wish / I / can / get / a better job / now.", "I wish", [
+     "I wish I could get a better job now."
+    ]],
+    ["Câu 38. He / spend / 2 hours / learn English / every day.", "He", [
+     "He spends 2 hours learning English every day.",
+     "He spends two hours learning English every day."
+    ]],
+    ["Câu 39. We / be / friends / since / we / graduate / high school.", "We", [
+     "We have been friends since we graduated from high school.",
+     "We’ve been friends since we graduated from high school.",
+     "We've been friends since we graduated from high school."
+    ]],
+    ["Câu 40. If / we / go / waste water / there / a shortage of fresh water / a few decades.", "If we", [
+     "If we go on wasting water, there will be a shortage of fresh water in a few decades."
+    ]]
+   ]
+  }
+ ]
+}

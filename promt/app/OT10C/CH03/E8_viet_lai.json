@@ -1,0 +1,101 @@
+{
+ "title": "Câu 37–40. Dựng câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng các từ gợi ý để viết câu hoàn chỉnh (thêm từ, chia động từ khi cần).",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Her sister / enjoy / collect / stamps.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her sister ______",
+   "answer": "Her sister enjoys collecting stamps.",
+   "acceptedAnswers": [
+    "Her sister enjoys collecting stamps.",
+    "enjoys collecting stamps."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên, PTDTNT năm học 2023–2024 – Sở GD&ĐT Quảng Nam, môn Tiếng Anh (chung) (đề chính thức, thi ngày 06–08/6/2023)\nChủ ngữ 'Her sister' ngôi thứ ba số ít nên 'enjoy' thêm 's'. Sau 'enjoy' dùng 'V-ing' để chỉ thói quen hoặc sở thích.",
+   "hint": "Chia động từ ở hiện tại đơn theo chủ ngữ số ít và dùng danh động từ sau động từ chỉ sở thích.",
+   "translation": "Dịch: Chị/em gái cô ấy thích sưu tầm tem."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 38. My father / used / smoke / lot / when / he / young.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father ______",
+   "answer": "My father used to smoke a lot when he was young.",
+   "acceptedAnswers": [
+    "My father used to smoke a lot when he was young.",
+    "used to smoke a lot when he was young."
+   ],
+   "explanation": "Cấu trúc 'used to + V' diễn tả thói quen đã chấm dứt trong quá khứ, đi kèm lượng từ 'a lot'. Mệnh đề 'when' chia thì quá khứ đơn với 'was'.",
+   "hint": "Dùng cấu trúc thói quen trong quá khứ kết hợp mệnh đề trạng ngữ chỉ thời gian quá khứ.",
+   "translation": "Dịch: Bố tôi từng hút thuốc rất nhiều khi ông còn trẻ."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Nowadays / there / great / public / concern / some / chemical / use / food preservation.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nowadays ______",
+   "answer": "Nowadays, there is great public concern about some chemicals in food preservation.",
+   "acceptedAnswers": [
+    "Nowadays, there is great public concern about some chemicals in food preservation.",
+    ", there is great public concern about some chemicals in food preservation.",
+    "Nowadays, there is great public concern about some chemicals used in food preservation.",
+    ", there is great public concern about some chemicals used in food preservation.",
+    "Nowadays, there is great public concern about some of the chemicals in food preservation.",
+    ", there is great public concern about some of the chemicals in food preservation.",
+    "Nowadays, there is great public concern about some of the chemicals used in food preservation.",
+    ", there is great public concern about some of the chemicals used in food preservation.",
+    "Nowadays, there is great public concern about the use of some chemicals in food preservation.",
+    ", there is great public concern about the use of some chemicals in food preservation.",
+    "Nowadays, there is great public concern about the use of some chemicals used in food preservation.",
+    ", there is great public concern about the use of some chemicals used in food preservation.",
+    "Nowadays, there is great public concern about the use of some of the chemicals in food preservation.",
+    ", there is great public concern about the use of some of the chemicals in food preservation.",
+    "Nowadays, there is great public concern about the use of some of the chemicals used in food preservation.",
+    ", there is great public concern about the use of some of the chemicals used in food preservation.",
+    "Nowadays there is great public concern about some chemicals in food preservation.",
+    "there is great public concern about some chemicals in food preservation.",
+    "Nowadays there is great public concern about some chemicals used in food preservation.",
+    "there is great public concern about some chemicals used in food preservation.",
+    "Nowadays there is great public concern about some of the chemicals in food preservation.",
+    "there is great public concern about some of the chemicals in food preservation.",
+    "Nowadays there is great public concern about some of the chemicals used in food preservation.",
+    "there is great public concern about some of the chemicals used in food preservation.",
+    "Nowadays there is great public concern about the use of some chemicals in food preservation.",
+    "there is great public concern about the use of some chemicals in food preservation.",
+    "Nowadays there is great public concern about the use of some chemicals used in food preservation.",
+    "there is great public concern about the use of some chemicals used in food preservation.",
+    "Nowadays there is great public concern about the use of some of the chemicals in food preservation.",
+    "there is great public concern about the use of some of the chemicals in food preservation.",
+    "Nowadays there is great public concern about the use of some of the chemicals used in food preservation.",
+    "there is great public concern about the use of some of the chemicals used in food preservation."
+   ],
+   "explanation": "Cấu trúc 'there is + cụm danh từ' diễn tả sự tồn tại của mối quan tâm chung ở hiện tại. Cụm 'used in food preservation' rút gọn mệnh đề quan hệ bị động bổ nghĩa cho 'chemicals'.",
+   "hint": "Dùng cấu trúc 'there is' với danh từ không đếm được và rút gọn mệnh đề quan hệ bị động.",
+   "translation": "Dịch: Ngày nay, công chúng rất lo ngại về một số hóa chất được dùng trong bảo quản thực phẩm."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Factories / release / pollutants / direct / rivers / seas / must / fine / heavy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Factories ______",
+   "answer": "Factories releasing pollutants directly into rivers and seas must be fined heavily.",
+   "acceptedAnswers": [
+    "Factories releasing pollutants directly into rivers and seas must be fined heavily.",
+    "releasing pollutants directly into rivers and seas must be fined heavily.",
+    "Factories which release pollutants directly into rivers and seas must be fined heavily.",
+    "which release pollutants directly into rivers and seas must be fined heavily.",
+    "Factories that release pollutants directly into rivers and seas must be fined heavily.",
+    "that release pollutants directly into rivers and seas must be fined heavily."
+   ],
+   "explanation": "Cụm 'releasing pollutants directly into rivers and seas' rút gọn mệnh đề quan hệ chủ động bổ nghĩa cho 'Factories'. Động từ chính dùng bị động 'must be fined' cùng trạng từ 'heavily'.",
+   "hint": "Rút gọn mệnh đề quan hệ chủ động cho chủ ngữ và dùng bị động với động từ khuyết thiếu kèm trạng từ.",
+   "translation": "Dịch: Các nhà máy xả trực tiếp chất gây ô nhiễm ra sông và biển phải bị phạt nặng."
+  }
+ ]
+}

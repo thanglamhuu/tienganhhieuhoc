@@ -1,0 +1,68 @@
+{
+ "title": "Câu 34–36. Nối câu",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu có nghĩa, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 34. The weather was bad. The plane couldn’t touch down.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of the bad weather, the plane couldn’t touch down.",
+   "acceptedAnswers": [
+    "Because of the bad weather, the plane couldn’t touch down.",
+    "the bad weather, the plane couldn’t touch down.",
+    "Because of the bad weather, the plane couldn't touch down.",
+    "the bad weather, the plane couldn't touch down.",
+    "Because of the bad weather, the plane could not touch down.",
+    "the bad weather, the plane could not touch down.",
+    "Because of bad weather, the plane couldn’t touch down.",
+    "bad weather, the plane couldn’t touch down.",
+    "Because of bad weather, the plane couldn't touch down.",
+    "bad weather, the plane couldn't touch down.",
+    "Because of bad weather, the plane could not touch down.",
+    "bad weather, the plane could not touch down."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)\nBecause of đi với danh từ hoặc cụm danh từ (the bad weather), thay cho mệnh đề nguyên nhân 'The weather was bad'. Mệnh đề kết quả giữ nguyên thì quá khứ.",
+   "hint": "Nối hai mệnh đề chỉ nguyên nhân - kết quả bằng cụm giới từ + cụm danh từ.",
+   "translation": "Dịch: Vì thời tiết xấu nên máy bay không thể hạ cánh."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 35. Sarah doesn’t write in English frequently. Her English writing skill is terrible.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If Sarah wrote in English frequently, her English writing skill wouldn’t be terrible.",
+   "acceptedAnswers": [
+    "If Sarah wrote in English frequently, her English writing skill wouldn’t be terrible.",
+    "Sarah wrote in English frequently, her English writing skill wouldn’t be terrible.",
+    "If Sarah wrote in English frequently, her English writing skill wouldn't be terrible.",
+    "Sarah wrote in English frequently, her English writing skill wouldn't be terrible.",
+    "If Sarah wrote in English frequently, her English writing skill would not be terrible.",
+    "Sarah wrote in English frequently, her English writing skill would not be terrible."
+   ],
+   "explanation": "Hai câu gốc đều ở hiện tại và nêu tình huống không có thật nên dùng câu điều kiện loại 2: If + S + V2/ed, S + would/could + V. Phủ định ở câu gốc chuyển thành khẳng định ở mệnh đề if và ngược lại.",
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+   "translation": "Dịch: Nếu Sarah viết tiếng Anh thường xuyên thì kỹ năng viết tiếng Anh của cô ấy đã không tệ."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 36. The footballer is likely to move to play for a European club. His contract will expire next week.",
+   "keyword": "",
+   "secondSentenceTemplate": "The footballer ______",
+   "answer": "The footballer whose contract will expire next week is likely to move to play for a European club.",
+   "acceptedAnswers": [
+    "The footballer whose contract will expire next week is likely to move to play for a European club.",
+    "whose contract will expire next week is likely to move to play for a European club.",
+    "The footballer, whose contract will expire next week, is likely to move to play for a European club.",
+    ", whose contract will expire next week, is likely to move to play for a European club."
+   ],
+   "explanation": "Cụm 'His contract' chỉ quyền sở hữu của 'The footballer' nên nối bằng whose. Đặt mệnh đề quan hệ ngay sau danh từ được bổ nghĩa và giữ nguyên mệnh đề chính.",
+   "hint": "Dùng đại từ quan hệ chỉ sự sở hữu để nối hai câu có chung danh từ người và vật sở hữu.",
+   "translation": "Dịch: Cầu thủ bóng đá có hợp đồng sẽ hết hạn vào tuần tới nhiều khả năng sẽ chuyển sang thi đấu cho một câu lạc bộ châu Âu."
+  }
+ ]
+}

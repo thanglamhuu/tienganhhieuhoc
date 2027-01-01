@@ -1,0 +1,72 @@
+{
+ "title": "Câu 25–28. Đọc quảng cáo và email: điền ghi chú của Lin",
+ "type": "word_bank_gap_fill",
+ "instruction": "Đọc quảng cáo và email, rồi điền thông tin vào ghi chú của Lin.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 25. Film: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Rosy’s Story",
+      "Rosy's Story"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên, PTDTNT năm học 2023–2024 – Sở GD&ĐT Quảng Nam, môn Tiếng Anh (chung) (đề chính thức, thi ngày 06–08/6/2023) Ines cho biết đã xem Storm và muốn xem phim còn lại, nên phim cần chọn là Rosy’s Story."
+    }
+   ],
+   "hint": "Đối chiếu tên phim Ines chưa xem trong email với bảng suất chiếu của rạp.",
+   "translation": "Dịch: Phim: Rosy’s Story."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 26. Day: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Saturday"
+     ],
+     "explanation": "Phim Rosy’s Story có suất chiếu buổi tối (8 p.m.) vào ngày Saturday, phù hợp với yêu cầu đi buổi tối của Ines."
+    }
+   ],
+   "hint": "Kết hợp điều kiện đi vào buổi tối trong email với lịch chiếu buổi tối của phim đã chọn.",
+   "translation": "Dịch: Ngày: Thứ Bảy."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 27. Time: [gap] p.m.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "8",
+      "eight"
+     ],
+     "explanation": "Theo bảng lịch chiếu, suất Rosy’s Story vào ngày Saturday bắt đầu lúc 8 p.m."
+    }
+   ],
+   "hint": "Tìm giờ chiếu tương ứng với phim và ngày đã xác định ở hai câu trước (trước 'p.m.').",
+   "translation": "Dịch: Giờ: 8 giờ tối."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 28. Number of tickets to get: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "3",
+      "three"
+     ],
+     "explanation": "Ines viết rằng sẽ có ba người đi xem phim cùng nhau, nên Lin cần mua 3 vé."
+    }
+   ],
+   "hint": "Đếm tổng số người đi xem phim được nhắc đến ngay câu đầu trong email của Ines.",
+   "translation": "Dịch: Số lượng vé cần mua: 3."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Nam] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chung – Sở GD&ĐT Quảng Nam",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT chuyên và PTDTNT tỉnh Quảng Nam năm học 2024–2025, môn Tiếng Anh chung (thi ngày 04–06/6/2024): ngữ âm, trắc nghiệm, tìm lỗi sai, dạng từ, đọc hiểu đúng/sai và trả lời câu hỏi, đọc điền từ, viết lại câu, nối câu và dựng câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Từ vựng, ngữ pháp, giao tiếp và tìm lỗi sai"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 17–20. Dạng đúng của từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Đọc hiểu đúng/sai: Isambard Kingdom Brunel"
+  },
+  {
+   "file": "E5_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 23–24. Đọc hiểu, trả lời câu hỏi: Isambard Kingdom Brunel"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–30. Đọc điền từ: Surround yourself with English"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–33. Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 34–36. Nối câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Dựng câu từ gợi ý"
+  }
+ ]
+}

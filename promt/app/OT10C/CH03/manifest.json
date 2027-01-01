@@ -1,0 +1,47 @@
+{
+ "lesson": "[Quảng Nam] [2023–2024] Đề thi vào 10 chuyên – Tiếng Anh chung – Sở GD&ĐT Quảng Nam",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT chuyên, PTDTNT Quảng Nam năm học 2023–2024, môn Tiếng Anh (chung) (thi ngày 06–08/6/2023): ngữ âm, trắc nghiệm ngữ pháp – từ vựng, tìm lỗi sai, dạng từ, đọc điền từ, đọc quảng cáo – email, viết lại câu và dựng câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Từ vựng, ngữ pháp, giao tiếp và tìm lỗi sai"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 17–20. Dạng đúng của từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc điền từ: Doing homework"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–28. Đọc quảng cáo và email: điền ghi chú của Lin"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–30. Đọc quảng cáo và email: đúng hay sai"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–36. Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Dựng câu từ từ gợi ý"
+  }
+ ]
+}

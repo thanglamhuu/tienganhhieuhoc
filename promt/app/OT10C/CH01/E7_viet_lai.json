@@ -1,0 +1,68 @@
+{
+ "title": "Câu 31–33. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 31. Linda said: “Let’s go to the cinema to relax at the weekend.”",
+   "keyword": "",
+   "secondSentenceTemplate": "Linda suggested ______",
+   "answer": "Linda suggested going to the cinema to relax at the weekend.",
+   "acceptedAnswers": [
+    "Linda suggested going to the cinema to relax at the weekend.",
+    "going to the cinema to relax at the weekend.",
+    "Linda suggested that they should go to the cinema to relax at the weekend.",
+    "that they should go to the cinema to relax at the weekend.",
+    "Linda suggested that they go to the cinema to relax at the weekend.",
+    "that they go to the cinema to relax at the weekend.",
+    "Linda suggested they should go to the cinema to relax at the weekend.",
+    "they should go to the cinema to relax at the weekend.",
+    "Linda suggested they go to the cinema to relax at the weekend.",
+    "they go to the cinema to relax at the weekend."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam (đề chính thức, Tiếng Anh chung, thi ngày 04–06/6/2024)\nĐộng từ suggest đi với V-ing khi rủ chung hoặc mệnh đề giả định có (should) + V nguyên mẫu. Câu gốc dùng Let's nên chuyển sang cấu trúc gợi ý phù hợp.",
+   "hint": "Dùng câu gián tiếp với động từ gợi ý theo sau là V-ing hoặc mệnh đề (that) + S + (should) + V nguyên mẫu.",
+   "translation": "Dịch: Linda gợi ý cả nhóm nên đi xem phim để thư giãn vào cuối tuần."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 32. I think there is no better student than Hoa in her class.",
+   "keyword": "",
+   "secondSentenceTemplate": "In my opinion, Hoa is ______",
+   "answer": "In my opinion, Hoa is the best student in her class.",
+   "acceptedAnswers": [
+    "In my opinion, Hoa is the best student in her class.",
+    "the best student in her class.",
+    "In my opinion, Hoa is the best student in the class.",
+    "the best student in the class."
+   ],
+   "explanation": "Câu 'there is no better student than...' tương đương ý nghĩa so sánh nhất 'the best student'. Giữ nguyên cụm chỉ phạm vi 'in her class'.",
+   "hint": "Chuyển cấu trúc so sánh hơn phủ định sang dạng so sánh nhất với tính từ ngắn.",
+   "translation": "Dịch: Theo ý kiến của tôi, Hoa là học sinh giỏi nhất trong lớp của bạn ấy."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 33. John said: “Are you trying your best to prepare for this exam, Mary?”",
+   "keyword": "",
+   "secondSentenceTemplate": "John asked ______",
+   "answer": "John asked Mary if she was trying her best to prepare for the exam.",
+   "acceptedAnswers": [
+    "John asked Mary if she was trying her best to prepare for the exam.",
+    "Mary if she was trying her best to prepare for the exam.",
+    "John asked Mary whether she was trying her best to prepare for the exam.",
+    "Mary whether she was trying her best to prepare for the exam.",
+    "John asked Mary if she was trying her best to prepare for that exam.",
+    "Mary if she was trying her best to prepare for that exam.",
+    "John asked Mary whether she was trying her best to prepare for that exam.",
+    "Mary whether she was trying her best to prepare for that exam."
+   ],
+   "explanation": "Câu hỏi trực tiếp ở thì hiện tại tiếp diễn được lùi thành quá khứ tiếp diễn trong lời nói gián tiếp. Đại từ 'you/your' đổi thành 'she/her' và 'this' có thể đổi thành 'that' hoặc giữ 'the'.",
+   "hint": "Dùng câu hỏi gián tiếp Yes/No với if hoặc whether, lùi thì và đổi đại từ/tính từ sở hữu.",
+   "translation": "Dịch: John hỏi Mary có phải cô ấy đang cố gắng hết sức để chuẩn bị cho kỳ thi đó không."
+  }
+ ]
+}

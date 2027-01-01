@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Đối chiếu tên phim Ines chưa xem trong email với bảng suất chiếu của rạp.",
+  "explain": [
+   "Ines cho biết đã xem Storm và muốn xem phim còn lại, nên phim cần chọn là Rosy’s Story."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Phim: Rosy’s Story."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Kết hợp điều kiện đi vào buổi tối trong email với lịch chiếu buổi tối của phim đã chọn.",
+  "explain": [
+   "Phim Rosy’s Story có suất chiếu buổi tối (8 p.m.) vào ngày Saturday, phù hợp với yêu cầu đi buổi tối của Ines."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ngày: Thứ Bảy."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Tìm giờ chiếu tương ứng với phim và ngày đã xác định ở hai câu trước (trước 'p.m.').",
+  "explain": [
+   "Theo bảng lịch chiếu, suất Rosy’s Story vào ngày Saturday bắt đầu lúc 8 p.m."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Giờ: 8 giờ tối."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Đếm tổng số người đi xem phim được nhắc đến ngay câu đầu trong email của Ines.",
+  "explain": [
+   "Ines viết rằng sẽ có ba người đi xem phim cùng nhau, nên Lin cần mua 3 vé."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Số lượng vé cần mua: 3."
+ }
+]
