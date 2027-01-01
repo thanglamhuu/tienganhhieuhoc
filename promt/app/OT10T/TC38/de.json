@@ -7,38 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Đề gốc D là \"a\" cũng có thể chấp nhận được; đã đổi thành \"many\" để chỉ còn \"the\" đúng."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
-  }
- },
- "corrections": {
-  "E3": {
-   "2": "phương án D: a → many (tránh hai đáp án cùng chấp nhận được)"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -524,6 +493,47 @@
     "hint": "Tìm câu nói về việc dùng Internet cho giáo dục ở cuối đoạn, xem tác giả đánh giá việc này là làm được hay không.",
     "explain": "Câu trong bài viết: 'It is **possible** to use the Internet for education...' Từ khóa **possible** khớp trực tiếp với B; A, C, D trái với đoạn văn."
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Xác định chữ 'a' gạch chân nằm ở âm tiết có trọng âm hay không trọng âm trong từng từ.",
+    "explain": "**expand** /ɪkˈspænd/ có 'a' đọc là **/æ/** vì nằm ở âm tiết nhận trọng âm. Ba từ còn lại 'a' nằm ở âm tiết không trọng âm nên đọc là **/ə/**: **apply** /əˈplaɪ/, **mature** /məˈtʃʊə/, **disappointed** /ˌdɪsəˈpɔɪntɪd/.",
+    "vi": "expand (mở rộng), apply (nộp đơn, áp dụng), mature (trưởng thành), disappointed (thất vọng)."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Đề gốc D là \"a\" cũng có thể chấp nhận được; đã đổi thành \"many\" để chỉ còn \"the\" đúng."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 38 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "corrections_internal": {
+  "E3": {
+   "2": "phương án D: a → many (tránh hai đáp án cùng chấp nhận được)"
   }
  }
 }

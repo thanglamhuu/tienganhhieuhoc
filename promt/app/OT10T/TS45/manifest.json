@@ -1,0 +1,37 @@
+{
+ "lesson": "[Nghệ An] [2011–2012] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Nghệ An",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Nghệ An năm học 2011–2012, dạng đề cũ hoàn toàn tự luận (6 câu lớn): ngữ âm, chia động từ, tìm lỗi sai, điền từ, đọc hiểu, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu I (từ 1–8). Ngữ âm: âm /e/"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu II (câu 1–6). Chia động từ"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu III (câu 1–4). Tìm lỗi sai"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu IV (câu 1–4). Điền từ vào đoạn văn"
+  },
+  {
+   "file": "E5_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu V (câu 1–4). Đọc hiểu"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu VI (câu 1–5). Viết lại câu"
+  }
+ ]
+}

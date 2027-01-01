@@ -8,36 +8,7 @@
   "Bài I câu \"You can have a sandwich ___ a salad\": nguồn ghi AND, chấp nhận thêm or (hợp nghĩa hơn).",
   "Bài III câu 43: nguồn không tô đáp án → tự giải A (such…that)."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài I"
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài II"
-  },
-  "BT3": {
-   "10": "⚠️ Đáp án gốc ghi A (so…that), đúng là C (such…that) vì sau chỗ trống là cụm danh từ \"a good singer\".",
-   "20": "⚠️ Phương án gốc A \"After\" cũng đúng nghĩa → sửa A thành \"Although\" để chỉ còn đáp án C.",
-   "21": "⚠️ Đáp án gốc ghi A (so), đúng là D (although): mệt nhưng vẫn không ngừng làm → quan hệ tương phản.",
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
-  },
-  "BT4": {
-   "9": "⚠️ Phương án gốc A \"but\" cũng đúng (uống thuốc nhưng vẫn thấy ốm) → sửa A thành \"unless\" để chỉ còn đáp án B.",
-   "13": "⚠️ Phương án gốc A \"after\" cũng đúng nghĩa → sửa A thành \"although\" để chỉ còn đáp án C.",
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
-  }
- },
- "corrections": {
-  "BT2": {
-   "4": "tills → this"
-  },
-  "BT1": {
-   "15": "đảo hai vế cho đúng quan hệ nguyên nhân – kết quả"
-  },
-  "BT4": {
-   "25": "They arrived late → They got up late, (cả because và so đều hợp nghĩa với câu gốc)"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -817,7 +788,44 @@
    "20": {
     "explain": "Tuyết rơi là **lý do** để đi trượt tuyết → dùng **Because** (bởi vì). *Although* (mặc dù) chỉ sự trái ngược, không hợp nghĩa; *But* không đứng đầu câu nối hai mệnh đề kiểu này; *Until* (cho đến khi) chỉ thời gian.",
     "hint": "Tuyết rơi có phải là điều kiện thuận lợi để đi trượt tuyết không? Chọn liên từ chỉ quan hệ phù hợp."
+   },
+   "9": {
+    "answer": "B",
+    "check": "",
+    "hint": "Tìm quan hệ nghĩa giữa việc uống thuốc và cảm giác vẫn còn mệt: cái nào là lý do của cái nào?",
+    "explain": "Vế sau \"he still felt sick\" là **lý do** khiến anh ấy uống thuốc, nên dùng **because**. **unless** (trừ khi) và **until** (cho đến khi) không hợp nghĩa; **so** (vì vậy) biến việc vẫn mệt thành kết quả của việc uống thuốc, vô lý.",
+    "vi": "Anh ấy đã uống thuốc vì anh ấy vẫn cảm thấy mệt."
    }
+  }
+ },
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài I"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài II"
+  },
+  "BT3": {
+   "10": "⚠️ Đáp án gốc ghi A (so…that), đúng là C (such…that) vì sau chỗ trống là cụm danh từ \"a good singer\".",
+   "20": "⚠️ Phương án gốc A \"After\" cũng đúng nghĩa → sửa A thành \"Although\" để chỉ còn đáp án C.",
+   "21": "⚠️ Đáp án gốc ghi A (so), đúng là D (although): mệt nhưng vẫn không ngừng làm → quan hệ tương phản.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
+  },
+  "BT4": {
+   "9": "⚠️ Phương án gốc A \"but\" cũng đúng (uống thuốc nhưng vẫn thấy ốm) → sửa A thành \"unless\" để chỉ còn đáp án B.",
+   "13": "⚠️ Phương án gốc A \"after\" cũng đúng nghĩa → sửa A thành \"although\" để chỉ còn đáp án C.",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 6, bài III"
+  }
+ },
+ "corrections_internal": {
+  "BT2": {
+   "4": "tills → this"
+  },
+  "BT1": {
+   "15": "đảo hai vế cho đúng quan hệ nguyên nhân – kết quả"
+  },
+  "BT4": {
+   "25": "They arrived late → They got up late, (cả because và so đều hợp nghĩa với câu gốc)"
   }
  }
 }

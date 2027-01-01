@@ -1,6 +1,6 @@
-# Bộ 40 đề luyện vào 10 – Practice Test số 20
+# Đề luyện vào 10 – Practice Test số 20
 
-**Nguồn:** Bộ 40 đề thi Tiếng Anh vào 10, tệp “PRACTICES TEST 20” (Đề thi thử số 20, đề luyện 2021–2022 theo form TP.HCM, có đáp án). **Thời gian:** 90 phút · 40 câu.
+**Thời gian:** 90 phút · 40 câu.
 
 | Câu | Dạng bài | Kiểu |
 |---|---|---|

@@ -1,6 +1,6 @@
-# Đề khảo sát THCS & THPT Nguyễn Siêu (Cầu Giấy) 2026–2027 – đề 2
+# Đề khảo sát 2026–2027 – số 07
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 50-54. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -17,4 +17,3 @@
 
 💡 **Mẹo làm bài:** làm nhanh phần ngữ âm và câu ngắn (khoảng 15 phút), dành thời gian cho đọc hiểu và điền câu; với câu sắp xếp, tìm câu mở đầu và các từ nối (First, Then, However…); với biển báo, chú ý từ khóa *must / mustn't / no*.
 
-⚠️ **Đã chỉnh so với đề gốc:** ⚠️ Câu 7 đổi phương án B cho khỏi hai đáp án đúng; câu 38 giữ KEY nhưng câu gốc không khớp hẳn phương án. Sửa lỗi chữ của đề (dung → thing, die → the, EXCEP → EXCEPT, ear → car, worn’ → worry) và bỏ watermark “ĐỀ THAM KHẢO” ở câu 6.

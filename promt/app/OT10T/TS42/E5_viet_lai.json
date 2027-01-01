@@ -1,0 +1,92 @@
+{
+ "title": "Câu 31–35. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 31. It is a pity that I can’t come to your birthday party tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could come to your birthday party tonight.",
+   "acceptedAnswers": [
+    "I wish I could come to your birthday party tonight.",
+    "I could come to your birthday party tonight.",
+    "I wish I were able to come to your birthday party tonight.",
+    "I were able to come to your birthday party tonight."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Hải Dương (đề chính thức)\nTình huống 'can't come ... tonight' trái với hiện tại/tương lai gần nên dùng 'wish + could + V'. Cấu trúc 'were able to' tương đương về nghĩa nhưng ít tự nhiên hơn với 'tonight'.",
+   "hint": "Dùng câu ước ở hiện tại hoặc tương lai 'S + wish(es) + S + could/would + V_inf'.",
+   "translation": "Dịch: Tôi ước mình có thể đến dự tiệc sinh nhật của bạn tối nay."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 32. “I live with my family in this city,” the girl said.",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl said ______",
+   "answer": "The girl said she lived with her family in that city.",
+   "acceptedAnswers": [
+    "The girl said she lived with her family in that city.",
+    "she lived with her family in that city.",
+    "The girl said that she lived with her family in that city.",
+    "that she lived with her family in that city."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ kéo theo lùi thì 'live' thành 'lived', đổi 'my' thành 'her' và 'this city' thành 'that city'. Có thể giữ hoặc lược 'that'.",
+   "hint": "Dùng câu gián tiếp (reported speech), lùi thì hiện tại đơn về quá khứ đơn và đổi đại từ/chỉ định từ.",
+   "translation": "Dịch: Cô gái nói rằng cô ấy sống cùng gia đình ở thành phố đó."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 33. Nobody has watered the trees since last Friday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The trees ______",
+   "answer": "The trees have not been watered since last Friday.",
+   "acceptedAnswers": [
+    "The trees have not been watered since last Friday.",
+    "have not been watered since last Friday.",
+    "The trees haven't been watered since last Friday.",
+    "haven't been watered since last Friday."
+   ],
+   "explanation": "Chủ ngữ mới 'The trees' số nhiều nên dùng 'have not been watered', giữ nguyên cụm 'since last Friday'. Không lặp lại 'by nobody' trong câu bị động.",
+   "hint": "Dùng bị động thì hiện tại hoàn thành 'S + have/has + not + been + V3/ed'.",
+   "translation": "Dịch: Những cái cây đã không được tưới nước kể từ thứ Sáu tuần trước."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 34. Jack spent two hours painting the windows yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "It took ______",
+   "answer": "It took Jack two hours to paint the windows yesterday.",
+   "acceptedAnswers": [
+    "It took Jack two hours to paint the windows yesterday.",
+    "Jack two hours to paint the windows yesterday."
+   ],
+   "explanation": "Động từ 'spent' ở quá khứ đổi thành 'took', tân ngữ 'Jack' đứng sau 'took', theo sau là 'two hours to paint'. Giữ nguyên trạng từ thời gian 'yesterday'.",
+   "hint": "Chuyển từ 'S + spend + thời gian + V-ing' sang 'It + take + O + thời gian + to V_inf'.",
+   "translation": "Dịch: Jack đã mất hai tiếng để sơn các ô cửa sổ ngày hôm qua."
+  },
+  {
+   "id": "e5_5",
+   "number": 5,
+   "firstSentence": "Câu 35. Jane doesn’t know Tim’s phone number, so she can’t call him.",
+   "keyword": "",
+   "secondSentenceTemplate": "If Jane ______",
+   "answer": "If Jane knew Tim's phone number, she could call him.",
+   "acceptedAnswers": [
+    "If Jane knew Tim's phone number, she could call him.",
+    "knew Tim's phone number, she could call him.",
+    "If Jane knew Tim's phone number, she would call him.",
+    "knew Tim's phone number, she would call him.",
+    "If Jane knew Tim's phone number, she would be able to call him.",
+    "knew Tim's phone number, she would be able to call him."
+   ],
+   "explanation": "Sự việc ở hiện tại là không có thật nên lùi về điều kiện loại 2: mệnh đề 'If' dùng 'knew', mệnh đề chính dùng 'could/would (be able to) + call'. 'Could' sát nghĩa 'can't' nhất.",
+   "hint": "Dùng câu điều kiện loại 2 'If + S + V2/ed (were), S + would/could + V_inf' để giả định trái hiện tại.",
+   "translation": "Dịch: Nếu Jane biết số điện thoại của Tim, cô ấy đã có thể gọi cho anh ấy."
+  }
+ ]
+}

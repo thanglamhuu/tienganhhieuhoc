@@ -1,11 +1,11 @@
 [
  {
   "n": 1,
-  "answer": "A",
+  "answer": "B",
   "check": "",
-  "hint": "Bắt đầu từ câu giới thiệu 'two parts' (b), sau đó giải thích tên gọi từng phần (c), rồi nêu thời lượng (a).",
-  "explain": "Đáp án **A** (b-c-a) tạo mạch logic: giới thiệu trận bóng có hai phần (**b**), gọi tên hiệp một và hiệp hai (**c**), sau đó nêu mỗi phần kéo dài 45 phút (**a**). Các thứ tự khác làm đứt mạch giới thiệu - định nghĩa - thời lượng.",
-  "vi": "Ngày nay bóng đá trở thành một trong những môn thể thao phổ biến nhất thế giới. Hàng triệu người chơi và xem bóng đá khắp nơi. Một trận bóng đá thường có hai hiệp. Phần đầu là hiệp một và phần sau là hiệp hai. Mỗi hiệp kéo dài bốn mươi lăm phút."
+  "hint": "Bắt đầu bằng câu giới thiệu trận đấu gồm mấy phần, rồi mới nói chi tiết về từng phần.",
+  "explain": "**b** nêu trận bóng có hai phần, **a** (\"Each part...\") nói thời lượng mỗi phần, rồi **c** gọi tên phần đầu và phần sau. Thứ tự đặt **a** hoặc **c** lên đầu sai vì **Each part** và **The first part** cần câu **b** giới thiệu \"two parts\" trước.",
+  "vi": "…Một trận bóng đá thường có hai phần. Mỗi phần kéo dài 45 phút. Phần đầu là hiệp một và phần sau là hiệp hai."
  },
  {
   "n": 2,

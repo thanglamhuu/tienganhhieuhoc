@@ -1,6 +1,6 @@
-# Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 011
+# Đề luyện vào 10 (form Hà Nội) – Practice Test 011
 
-**Nguồn:** Practice Test 011 – bộ 80 đề ôn thi vào lớp 10 THPT môn Tiếng Anh (năm học 2020–2021), đáp án theo ANSWER KEYS của tài liệu. **Thời gian:** 60 phút · **40 câu** (trắc nghiệm A–D).
+**Thời gian:** 60 phút · **40 câu** (trắc nghiệm A–D).
 
 | Câu | Dạng bài | Kiểu | Số câu |
 |---|---|---|---|

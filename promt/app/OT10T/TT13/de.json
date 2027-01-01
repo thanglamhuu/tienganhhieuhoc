@@ -6,48 +6,7 @@
  "notes": [
   "Bộ đề không có đáp án: đáp án tự giải (giải từng câu, đối chiếu lại)."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E2": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E3": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E4": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E5": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E6": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
-   "2": "⚠️ Đề gốc có D \"b-d-c-a\" cũng hợp lý; đã đổi D thành \"b-c-d-a\"."
-  },
-  "E7": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E8": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E9": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E10": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E11": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E12": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E13": {
-   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -557,5 +516,58 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E2": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E3": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E4": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E5": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E6": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
+   "2": "⚠️ Đề gốc có D \"b-d-c-a\" cũng hợp lý; đã đổi D thành \"b-c-d-a\"."
+  },
+  "E7": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E8": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E9": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E10": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E11": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E12": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E13": {
+   "1": "📌 Practice Test 13 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  }
+ },
+ "gem_override": {
+  "E13": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Hai câu cho sẵn mô tả một thực tế ở hiện tại; muốn giả định ngược lại thực tế đó thì dùng câu điều kiện loại mấy?",
+    "explain": "Thực tế hiện tại là không tưới cây mỗi ngày nên cây chết; giả định trái với hiện tại dùng **câu điều kiện loại 2**: **If you watered the plant every day, it would not die**. **A** (loại 1) chỉ khả năng có thể xảy ra, không diễn tả trái thực tế; **C** (loại 3) nói về quá khứ; **D** đảo ngược nghĩa.",
+    "vi": "Nếu bạn tưới cây mỗi ngày thì nó sẽ không chết."
+   }
+  }
+ }
 }

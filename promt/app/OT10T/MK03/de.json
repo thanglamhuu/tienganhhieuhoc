@@ -7,38 +7,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 3), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Giữ đáp án KEY (B), nhưng A \"Benefits of a resilient circular food system\" cũng bao quát cả 3 đoạn; phân vân.",
-   "5": "⚠️ Giữ KEY (A. discover); \"unlock benefits\" = mở ra/khai thác lợi ích, C \"open\" cũng có thể bị chọn."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E7": {
-   "3": "Phương án gốc ghi \"million\", bài đọc ghi \"2.8 billion tons\" → sửa \"million\" thành \"billion\"."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -405,7 +374,7 @@
       "Actions that people should take to prevent food waste",
       "Effects of food waste on the global food consumption"
      ],
-     "B"
+     "A"
     ],
     [
      "Câu 32. According to paragraph 1, which of the following is NOT the benefit of food waste?",
@@ -442,7 +411,7 @@
      [
       "discover",
       "limit",
-      "open",
+      "close",
       "strain"
      ],
      "A"
@@ -509,5 +478,52 @@
    ],
    "passage": "Fussy eating in children is largely influenced by genetics rather than parenting, according to recent research. (37) ___. Genetic variation accounted for a significant portion of this behavior, explaining up to 74% of differences in pickiness as children aged. Dr. Zeynep Nas, a behavioural geneticist, emphasizes that food preferences stem from our genetic makeup, though environmental factors also play a role, (38) ___. Analysis of twins revealed that identical twins shared more similar eating habits than non-identical twins, underscoring the genetic link. While genetics is important, parents can still influence their children's diets (39) ___. (40) ___."
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Giữ đáp án KEY (B), nhưng A \"Benefits of a resilient circular food system\" cũng bao quát cả 3 đoạn; phân vân.",
+   "5": "⚠️ Giữ KEY (A. discover); \"unlock benefits\" = mở ra/khai thác lợi ích, C \"open\" cũng có thể bị chọn."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 3 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E7": {
+   "3": "Phương án gốc ghi \"million\", bài đọc ghi \"2.8 billion tons\" → sửa \"million\" thành \"billion\"."
+  }
+ },
+ "gem_override": {
+  "E7": {
+   "5": {
+    "explain": "**unlock** (the benefits) = mở ra, khám phá/khai thác được lợi ích → gần nghĩa **discover**. **limit** (hạn chế), **close** (đóng lại) và **strain** (làm căng) không hợp nghĩa.",
+    "answer": "A"
+   },
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc lời của Lauren Sorkin ở đoạn 2 và câu đầu đoạn 3 để thấy bài nhấn mạnh lợi ích của mô hình nào.",
+    "explain": "Cả ba đoạn xoay quanh hệ thống thực phẩm tuần hoàn và các lợi ích về khả năng chống chịu: \"we can unlock multiple resilience benefits\", \"A circular food economy, which builds resilience, would help...\", nên **A** bao quát nhất. **B** sai vì lợi ích không chỉ về kinh tế và không phải do bản thân rác thải thực phẩm; **C** và **D** không được bài đề cập.",
+    "vi": "Câu 31. Ý chính của bài đọc là gì? — A. Lợi ích của một hệ thống thực phẩm tuần hoàn có khả năng chống chịu."
+   }
+  }
+ }
 }

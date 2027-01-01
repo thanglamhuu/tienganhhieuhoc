@@ -8,38 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 7), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Phương án C gốc \"They can lose weight and keep fit\" gần với ý \"help to keep us slim\" (chính KEY cũng nói C \"đúng nhưng thừa\") → đổi C thành \"They can gain weight quickly.\" để chỉ còn B đúng."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E6": {
-   "4": "Đề gốc in lỗi dấu \"/\" thành \"I\" (\"The noise I the traffic\") → sửa thành \"/\"."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -525,6 +494,56 @@
     "explain": "Căn cứ: “Rain forests are very important to the world’s (20) ___.” Ý nối tiếp về khí hậu cho thấy **climate** là từ sát nghĩa nhất. **home**, **habitat**, và **environment** kém tập trung hơn vào yếu tố khí hậu toàn cầu ở câu này.",
     "hint": "Đọc tiếp các câu sau: đoạn văn nói rừng mưa ảnh hưởng thế nào tới lượng mưa, khí oxy và điều kiện của Trái Đất."
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Xác định chữ \"e\" gạch chân nằm ở âm tiết được nhấn hay không được nhấn trọng âm.",
+    "explain": "Chữ **e** gạch chân trong **dependent** /dɪˈpendənt/ ở âm tiết không nhấn nên đọc /ɪ/. Ở **democratic** /ˌdeməˈkrætɪk/, **generation** /ˌdʒenəˈreɪʃn/ và **eccentric** /ɪkˈsentrɪk/, chữ **e** gạch chân đều đọc /e/.",
+    "vi": "dependent: phụ thuộc; democratic: dân chủ; generation: thế hệ; eccentric: lập dị."
+   }
+  },
+  "E4": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Theo dõi việc xử lý sợi mì cho xong trước khi chuyển sang phần làm nước sốt.",
+    "explain": "Sau khi bột nghỉ, **c** nhào, cắt sợi và luộc mì; tiếp ngay là **a** (\"Drain and toss them...\") vì **them** chỉ sợi mì vừa luộc. Cuối cùng **b** mở đầu bằng **For the sauce** chuyển sang phần nước sốt. Đặt **b** chen giữa **c** và **a** làm **them** bị xa danh từ nó thay thế.",
+    "vi": "…Nhào bột đến khi mịn, cắt thành sợi và luộc đến khi mì nổi lên. Vớt ra để ráo, trộn với dầu mè cho khỏi dính. Để làm nước sốt, phi tỏi, ớt khô và thì là, thêm xì dầu, rượu gạo, đường, giấm rồi nấu đến khi sánh lại."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Phương án C gốc \"They can lose weight and keep fit\" gần với ý \"help to keep us slim\" (chính KEY cũng nói C \"đúng nhưng thừa\") → đổi C thành \"They can gain weight quickly.\" để chỉ còn B đúng."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 7 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E6": {
+   "4": "Đề gốc in lỗi dấu \"/\" thành \"I\" (\"The noise I the traffic\") → sửa thành \"/\"."
   }
  }
 }

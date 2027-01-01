@@ -1,0 +1,52 @@
+{
+ "lesson": "[Thanh Hóa] [2016–2017] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thanh Hóa (đề B)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Thanh Hóa năm học 2016–2017 (đề B), dạng đề cũ tự luận kết hợp trắc nghiệm: ngữ âm, ngữ pháp – từ vựng, đọc hiểu, viết; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần A.I (câu 1–2). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần A.II (câu 1–2). Trọng âm"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần B.I (câu 1–8). Chia động từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần B.II (câu 1–8). Chọn từ đúng trong ngoặc"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần C.I (câu 1–6). Đọc điền từ"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần C.II (câu 1–4). Đọc hiểu"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần D.I (câu 1–2). Tìm lỗi sai"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần D.II (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần D.III (câu 1–3). Sắp xếp từ thành câu"
+  }
+ ]
+}

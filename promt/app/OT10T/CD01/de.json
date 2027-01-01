@@ -7,23 +7,7 @@
   "Bỏ các bài xếp từ vào cột theo âm (phần A bài I, phần B bài I) và bài luyện đọc câu (phần A bài II, phần B bài II).",
   "Nguồn ghi chú: craftsman, last có 2 cách đọc (/ɑː/ và /æ/) – không ảnh hưởng đáp án."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài III"
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài IV"
-  },
-  "BT3": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài V"
-  },
-  "BT4": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài III"
-  },
-  "BT5": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài IV"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -423,12 +407,36 @@
    },
    "5": {
     "explain": "**check-up** /ˈtʃek ʌp/: chữ e đọc là /e/. Ba từ còn lại có e đọc là /ɪ/: **electrician** /ɪˌlekˈtrɪʃn/, **ticket** /ˈtɪkɪt/, **environment** /ɪnˈvaɪrənmənt/."
+   },
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc to từng từ, chú ý chữ a đứng trước r trong âm tiết mang trọng âm.",
+    "explain": "**park** /pɑːk/ có chữ a đọc là /ɑː/. Ba từ còn lại có chữ a gạch chân nằm ở âm tiết không nhấn nên đều đọc là /ə/: **advice** /ədˈvaɪs/, **facility** /fəˈsɪləti/, **around** /əˈraʊnd/.",
+    "vi": "park: công viên; advice: lời khuyên; facility: cơ sở vật chất; around: xung quanh."
    }
   },
   "BT1": {
    "9": {
     "explain": "**pottery** /ˈpɒtəri/: chữ e nằm ở âm tiết không nhấn, đọc là /ə/. Ba từ còn lại có e đọc là /ɪ/: **delivery** /dɪˈlɪvəri/, **electrician** /ɪˌlekˈtrɪʃn/, **remind** /rɪˈmaɪnd/."
    }
+  }
+ },
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài III"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài IV"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần A, bài V"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài III"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 1, phần B, bài IV"
   }
  }
 }

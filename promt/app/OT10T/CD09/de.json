@@ -8,34 +8,7 @@
   "Bài II nguồn bỏ số câu 14 (giữ số câu gốc).",
   "Không có bài nào bị bỏ."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài I",
-   "17": "⚠️ Nguồn có cả B (No, I can handle it myself) và D (Yes, that would be very helpful) đều hợp; đổi D thành \"Yes, I shall.\" (sai chức năng) để còn một đáp án, giữ đáp án gốc B.",
-   "22": "⚠️ Nguồn có cả B (Yes, please! Where’s the car park?) và D đều hợp; đổi B thành \"Yes, I can help you.\" (sai vai) để còn một đáp án, giữ đáp án gốc D.",
-   "4": "⚠️ Đáp án gốc in B (Certainly). Trả lời \"Would you mind + V-ing?\" để đồng ý thì dùng **Not at all** (= tôi không phiền), nên sửa đáp án thành D."
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài II"
-  },
-  "BT3": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài III",
-   "4": "⚠️ Nguồn có cả C (Not a big deal) và D (It’s no problem) đều hợp; đổi C thành \"I’m glad to hear that.\" để còn một đáp án, giữ đáp án gốc D.",
-   "12": "⚠️ Nguồn có B (Don’t worry), C (No problem), D (That’s fine) gần như tương đương; đổi C, D thành \"Yes, you did.\" / \"That’s great.\" để còn một đáp án, giữ đáp án gốc B."
-  },
-  "BT4": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài IV",
-   "3": "⚠️ Nguồn có cả A và C (please join our Save the Planet Club) đều hợp; đổi C thành \"please don’t join…\" để còn một đáp án, giữ đáp án gốc A."
-  },
-  "BT5": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài V"
-  }
- },
- "corrections": {
-  "BT3": {
-   "15": "Why don't you call me? → Why didn't you call me?"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -877,5 +850,33 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài I",
+   "17": "⚠️ Nguồn có cả B (No, I can handle it myself) và D (Yes, that would be very helpful) đều hợp; đổi D thành \"Yes, I shall.\" (sai chức năng) để còn một đáp án, giữ đáp án gốc B.",
+   "22": "⚠️ Nguồn có cả B (Yes, please! Where’s the car park?) và D đều hợp; đổi B thành \"Yes, I can help you.\" (sai vai) để còn một đáp án, giữ đáp án gốc D.",
+   "4": "⚠️ Đáp án gốc in B (Certainly). Trả lời \"Would you mind + V-ing?\" để đồng ý thì dùng **Not at all** (= tôi không phiền), nên sửa đáp án thành D."
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài II"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài III",
+   "4": "⚠️ Nguồn có cả C (Not a big deal) và D (It’s no problem) đều hợp; đổi C thành \"I’m glad to hear that.\" để còn một đáp án, giữ đáp án gốc D.",
+   "12": "⚠️ Nguồn có B (Don’t worry), C (No problem), D (That’s fine) gần như tương đương; đổi C, D thành \"Yes, you did.\" / \"That’s great.\" để còn một đáp án, giữ đáp án gốc B."
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài IV",
+   "3": "⚠️ Nguồn có cả A và C (please join our Save the Planet Club) đều hợp; đổi C thành \"please don’t join…\" để còn một đáp án, giữ đáp án gốc A."
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 9, bài V"
+  }
+ },
+ "corrections_internal": {
+  "BT3": {
+   "15": "Why don't you call me? → Why didn't you call me?"
+  }
+ }
 }

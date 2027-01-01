@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026",
-   "5": "⚠️ Phân vân: biển \"No Running Allowed in Pool Area\"; A chỉ nói trẻ em, D suy ra lý do (sàn trơn, đi chậm). Giữ đáp án D theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -368,7 +342,7 @@
     [
      "Câu 29. What does the sign say?\n[img:/img/ot10t/TC43_29.jpeg]",
      [
-      "Children are not allowed to run in the pool area.",
+      "You can run around the pool area.",
       "Swimming is not allowed in this pool.",
       "Do not approach this area.",
       "This pool area is slippery, so walk slowly."
@@ -505,5 +479,40 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026",
+   "5": "⚠️ Phân vân: biển \"No Running Allowed in Pool Area\"; A chỉ nói trẻ em, D suy ra lý do (sàn trơn, đi chậm). Giữ đáp án D theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 43 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "gem_override": {
+  "E6": {
+   "5": {
+    "explain": "Biển *No Running Allowed in Pool Area* cấm chạy ở khu vực hồ bơi (vì sàn trơn) → **D. This pool area is slippery, so walk slowly.** **A** trái nghĩa (cho phép chạy), **B** cấm bơi, **C** cấm lại gần — đều không đúng nội dung biển.",
+    "answer": "D"
+   }
+  }
+ }
 }

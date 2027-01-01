@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: Câu gốc có vẻ đảo vị trí (phương án viết hoa, như dạng \"___ Tommy was very tired, he tried…\"); \"Because\" (D) cũng có thể hiểu \"mệt vì cố làm bài\". Giữ đáp án gốc A."
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -101,7 +75,7 @@
      "B"
     ],
     [
-     "Câu 6. Tommy was very tired, ___ he tried to finish the final exam.",
+     "Câu 6. ___ Tommy was very tired, he tried to finish the final exam.",
      [
       "Although",
       "Despite",
@@ -509,9 +483,10 @@
  "gem_override": {
   "E2": {
    "2": {
-    "answer": "A",
-    "hint": "Hai vế có ý trái ngược (rất mệt – vẫn cố làm bài); chọn từ nối hai mệnh đề sau dấu phẩy đúng ngữ pháp.",
-    "explain": "**although** + mệnh đề nối hai ý tương phản: rất mệt, dù vậy vẫn cố hoàn thành bài thi. **However** là trạng từ liên kết, không nối hai mệnh đề chỉ bằng dấu phẩy; **Despite** phải đi với danh từ/V-ing; **Because** chỉ nguyên nhân."
+    "hint": "Xét quan hệ nghĩa giữa hai vế và loại từ đứng sau chỗ trống.",
+    "explain": "Hai vế trái ngược (rất mệt nhưng vẫn cố làm bài) và sau chỗ trống là một mệnh đề → **Although**. **Despite** đi với danh từ/V-ing, **However** không nối mệnh đề như vậy, **Because** sai quan hệ nghĩa.",
+    "vi": "Mặc dù Tommy rất mệt, cậu vẫn cố làm xong bài thi cuối kỳ.",
+    "answer": "A"
    }
   },
   "E3": {
@@ -520,6 +495,33 @@
     "hint": "Khóa bán thời gian chỉ 15 giờ/tuần, mỗi buổi 3 tiếng, từ thứ Hai đến thứ Sáu; học viên học cả ba buổi hay chọn một?",
     "explain": "15 giờ/tuần = 5 ngày × 3 tiếng, tức mỗi ngày chỉ học một buổi → chọn buổi sáng, chiều **hoặc** tối: **or**. **and** sẽ thành 9 tiếng/ngày, không khớp 15 giờ/tuần; **except**, **include** sai nghĩa/từ loại."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: Câu gốc có vẻ đảo vị trí (phương án viết hoa, như dạng \"___ Tommy was very tired, he tried…\"); \"Because\" (D) cũng có thể hiểu \"mệt vì cố làm bài\". Giữ đáp án gốc A."
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 21 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

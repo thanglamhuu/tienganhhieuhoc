@@ -1,5 +1,5 @@
 {
- "lesson": "Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy) 2026–2027 – đề 2 (đề tham khảo)",
+ "lesson": "Đề khảo sát 2026–2027 – số 18",
  "order": 218,
  "description": "Đề 40 câu trắc nghiệm theo form tuyển sinh vào 10 Hà Nội (60 phút).",
  "source": "ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 124-132",
@@ -8,39 +8,7 @@
   "Đáp án lấy theo chữ tô đỏ trong HƯỚNG DẪN CHẤM, đã tự giải lại để đối chiếu.",
   "⚠️ Câu 13: đổi phương án A để chỉ còn một đáp án; câu 15: sửa đáp án A → C; câu 18: giữ đáp án gốc nhưng còn phân vân."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E2": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E3": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027 ⚠️ Đề gốc có phương án A \"an\" (\"an exciting journey\") cũng đúng như đáp án C \"the\"; đã đổi A thành \"some\" để chỉ còn đáp án C.",
-   "3": "⚠️ Đáp án gốc ghi A (support), đúng là C (supportive) vì cần tính từ bổ nghĩa cho danh từ \"community\" (a supportive community)."
-  },
-  "E4": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "2": "⚠️ Giữ đáp án gốc D; câu kết A (\"Many top players and teams play in famous leagues around the world.\") cũng khá hợp lý với đoạn giới thiệu chung về bóng rổ."
-  },
-  "E5": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E6": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E7": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E8": {
-   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  }
- },
- "corrections": {
-  "E3": {
-   "1": "A: an → some"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -249,9 +217,9 @@
       "Many top players and teams play in famous leagues around the world.",
       "Basketball is often played in schools and local centres.",
       "The game is also liked in many countries outside the United States.",
-      "Teams often train for many hours a day to get better."
+      "Basketball is not popular in any country."
      ],
-     "D"
+     "A"
     ]
    ]
   },
@@ -519,6 +487,53 @@
     "explain": "Sau chỗ trống là cụm danh từ *the natural light* nên cần giới từ chỉ nguyên nhân **because of** (vì) → *Tôi ngồi gần cửa sổ vì ánh sáng tự nhiên*. **because** phải đi với mệnh đề (S + V); **although** chỉ sự nhượng bộ, trái nghĩa. Lưu ý: **thanks to** (nhờ có) cũng theo sau là cụm danh từ và cũng hợp nghĩa; đáp án đề chọn **because of** vì câu chỉ nêu lý do chọn chỗ ngồi, không nhấn mạnh kết quả tốt nhờ đó mà có.",
     "vi": "Tôi thích ngồi gần cửa sổ vì có ánh sáng tự nhiên, và tôi thích học ở bàn với một chiếc ghế thoải mái."
    }
+  },
+  "E4": {
+   "2": {
+    "answer": "A"
+   }
+  },
+  "E3": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Nhìn âm đầu của tính từ đứng ngay sau chỗ trống trước khi chọn mạo từ.",
+    "explain": "*exciting* bắt đầu bằng nguyên âm /ɪ/ nên không thể dùng **a** (phải là *an*); trong các lựa chọn, chỉ **the** đúng: *the exciting journey into higher education* – hành trình cụ thể mà trường mời gọi. **some** không đi với danh từ đếm được số ít *journey*; không dùng mạo từ (**no article**) trước danh từ đếm được số ít là sai.",
+    "vi": "Hãy cùng chúng tôi bước vào hành trình thú vị tiến tới bậc giáo dục đại học!"
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E2": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E3": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027 ⚠️ Đề gốc có phương án A \"an\" (\"an exciting journey\") cũng đúng như đáp án C \"the\"; đã đổi A thành \"some\" để chỉ còn đáp án C.",
+   "3": "⚠️ Đáp án gốc ghi A (support), đúng là C (supportive) vì cần tính từ bổ nghĩa cho danh từ \"community\" (a supportive community)."
+  },
+  "E4": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "2": "⚠️ Giữ đáp án gốc D; câu kết A (\"Many top players and teams play in famous leagues around the world.\") cũng khá hợp lý với đoạn giới thiệu chung về bóng rổ."
+  },
+  "E5": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E6": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E7": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E8": {
+   "1": "📌 Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy), đề 2 (đề tham khảo) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  }
+ },
+ "corrections_internal": {
+  "E3": {
+   "1": "A: an → some"
   }
  }
 }

@@ -7,32 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -232,7 +207,7 @@
      [
       "b – a – c",
       "b – c – a",
-      "c – a – b",
+      "a – b – c",
       "a – c – b"
      ],
      "D"
@@ -524,6 +499,41 @@
     "hint": "Câu sau dùng đại từ \"it\" (view it as very noisy and dirty); chỗ trống cần câu mở đoạn có nhắc tới thành phố đó.",
     "explain": "**London is now a cosmopolitan, multicultural city…** mở đầu đoạn 3, để *it* trong câu sau (*view it as very noisy and dirty*) chỉ London. **A** (West End) đã dùng ở (38); **C** thuộc ý về cây cầu ở (37); **D** là cụm danh từ ở (39)."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Tìm câu khái quát hình ảnh cả thành phố để nối với \"kid-friendly place\", rồi đi dần đến ví dụ cụ thể.",
+    "explain": "**a** ví cả thành phố như sân chơi phiêu lưu, khẳng định ý **kid-friendly place**; **c** nói có hàng trăm hoạt động cho trẻ; **b** đưa ví dụ cụ thể vào cuối tuần. Đặt **b** lên đầu, hoặc đặt **c** sau **b**, đều sai vì ví dụ cá nhân xuất hiện trước ý khái quát.",
+    "vi": "Đây đúng là một nơi thân thiện với trẻ em. Cả thành phố giống như một sân chơi phiêu lưu. Có hàng trăm hoạt động để trẻ vui chơi. Cuối tuần, tôi đưa các con gái đến bảo tàng tuyệt vời, khám phá rừng mưa hoặc chơi trò ngoài trời cùng chúng."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 16 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

@@ -1,6 +1,6 @@
-# Đề khảo sát THCS Nguyễn Bỉnh Khiêm – Rubik (Cầu Giấy) 2026–2027 – đề 2
+# Đề khảo sát 2026–2027 – số 05
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 39-43. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -15,4 +15,3 @@
 
 💡 **Mẹo làm bài:** làm nhanh phần ngữ âm và câu ngắn (khoảng 15 phút), dành thời gian cho đọc hiểu và điền câu; với câu sắp xếp, tìm câu mở đầu và các từ nối (First, Then, However…); với biển báo, chú ý từ khóa *must / mustn't / no*.
 
-⚠️ **Đã chỉnh so với đề gốc:** ⚠️ Sửa câu 6 (D thay A); câu 20 đổi phương án trùng; câu 35 giữ KEY nhưng mơ hồ.

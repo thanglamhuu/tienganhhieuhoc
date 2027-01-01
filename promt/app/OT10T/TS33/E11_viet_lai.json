@@ -1,0 +1,79 @@
+{
+ "title": "Câu 37–40. Viết câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu mới có nghĩa gần nhất với câu gốc, dùng từ trong ngoặc (không đổi từ đó).",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Linda is more careful than Elena. (careless)",
+   "keyword": "",
+   "secondSentenceTemplate": "Elena ______",
+   "answer": "Elena is more careless than Linda.",
+   "acceptedAnswers": [
+    "Elena is more careless than Linda.",
+    "is more careless than Linda.",
+    "Elena is more careless than Linda is.",
+    "is more careless than Linda is."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT Hà Nội (đề chính thức, mã đề 001, thi ngày 03/6/2019)\nKhi đổi chỗ Linda và Elena, ta dùng tính từ trái nghĩa careless ở dạng so sánh hơn. Có thể lược bỏ trợ động từ is ở cuối vế so sánh.",
+   "hint": "Dùng cấu trúc so sánh hơn với tính từ trái nghĩa careless để đảo vị trí hai chủ ngữ.",
+   "translation": "Dịch: Elena bất cẩn hơn Linda."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 38. We are going back to Venice. It is a city in northeastern Italy. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "We are going back to Venice ______",
+   "answer": "We are going back to Venice, which is a city in northeastern Italy.",
+   "acceptedAnswers": [
+    "We are going back to Venice, which is a city in northeastern Italy.",
+    ", which is a city in northeastern Italy.",
+    "We are going back to Venice which is a city in northeastern Italy.",
+    "which is a city in northeastern Italy."
+   ],
+   "explanation": "Venice đã được xác định rõ nên mệnh đề quan hệ theo sau là mệnh đề không xác định. Cần có dấu phẩy trước which (và cuối mệnh đề nếu còn vế sau).",
+   "hint": "Nối hai câu bằng đại từ quan hệ which kèm dấu phẩy tách mệnh đề không xác định.",
+   "translation": "Dịch: Chúng tôi đang quay lại Venice, một thành phố ở đông bắc nước Ý."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 39. He doesn't know how to prepare for a presentation. He doesn't feel confident. (If)",
+   "keyword": "",
+   "secondSentenceTemplate": "If he ______",
+   "answer": "If he knew how to prepare for a presentation, he would feel confident.",
+   "acceptedAnswers": [
+    "If he knew how to prepare for a presentation, he would feel confident.",
+    "knew how to prepare for a presentation, he would feel confident.",
+    "If he knew how to prepare for a presentation, he would feel more confident.",
+    "knew how to prepare for a presentation, he would feel more confident.",
+    "If he knew how to prepare for a presentation, he could feel confident.",
+    "knew how to prepare for a presentation, he could feel confident.",
+    "If he knew how to prepare for a presentation, he could feel more confident.",
+    "knew how to prepare for a presentation, he could feel more confident."
+   ],
+   "explanation": "Hai mệnh đề ở hiện tại đơn thể hiện thực tế không có thật nên chuyển sang câu điều kiện loại 2 (if + V-ed/past simple, would/could + V). Có thể thêm more trước confident để giữ sắc thái tăng tiến.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định tình huống trái với hiện tại.",
+   "translation": "Dịch: Nếu anh ấy biết cách chuẩn bị cho bài thuyết trình, anh ấy sẽ cảm thấy tự tin."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Jim came to the show late. He could see the main part of the show. (Although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although Jim ______",
+   "answer": "Although Jim came to the show late, he could see the main part of the show.",
+   "acceptedAnswers": [
+    "Although Jim came to the show late, he could see the main part of the show.",
+    "came to the show late, he could see the main part of the show.",
+    "Although Jim came late to the show, he could see the main part of the show.",
+    "came late to the show, he could see the main part of the show."
+   ],
+   "explanation": "Although đi với mệnh đề đầy đủ (S + V) để chỉ sự tương phản giữa việc đến muộn và vẫn xem được phần chính. Trạng từ late có thể đứng sau động từ hoặc sau tân ngữ chỉ nơi chốn.",
+   "hint": "Dùng liên từ although đứng đầu mệnh đề nhượng bộ để nối hai ý tương phản.",
+   "translation": "Dịch: Mặc dù Jim đến buổi biểu diễn muộn, anh ấy vẫn có thể xem được phần chính của buổi diễn."
+  }
+ ]
+}

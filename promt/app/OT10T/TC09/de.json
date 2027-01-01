@@ -7,32 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -232,7 +207,7 @@
      [
       "b – c – a",
       "a – c – b",
-      "c – b – a",
+      "b – a – c",
       "a – b – c"
      ],
      "B"
@@ -504,5 +479,42 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 9 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "gem_override": {
+  "E4": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Nối từ mốc 16 tuổi sang hiện tại, rồi mô tả tài năng và cảm nhận của mẹ về công việc.",
+    "explain": "**a** (\"Now she owns a small tailor shop\") nối tiếp mốc thời gian 16 tuổi; **c** khen gu thẩm mỹ khiến nhiều quý bà thích quần áo mẹ may; **b** nói dù vất vả, mẹ thấy công việc đáng giá vì làm hài lòng khách — **her customers** liên kết với **many ladies** ở câu trước. Đặt **b** lên đầu thì **her customers** xuất hiện khi chưa nói đến tiệm may hay khách hàng.",
+    "vi": "…Mẹ bắt đầu làm thợ may năm 16 tuổi. Giờ mẹ có một tiệm may nhỏ trong làng. Mẹ có gu thẩm mỹ tuyệt vời đến mức nhiều quý bà rất thích quần áo mẹ may. Dù đôi khi phải làm đến khuya, mẹ thấy công việc đáng giá vì có thể làm hài lòng khách hàng."
+   }
+  }
+ }
 }

@@ -46,8 +46,6 @@
 
 ⚠️ Từ có đuôi giống nhau nhưng số âm tiết khác nhau: *ˈquality* – *suˈggestion* – *ˈnatural* – *ˈyesterday*: chỉ *suggestion* nhấn âm 2.
 
-⚠️ Cùng gốc nhưng đổi trọng âm (ngoại lệ cần nhớ): ˈphotograph → phoˈtographer → photoˈgraphic; ˈenergy → enerˈgetic; ˈspecial → speciˈality.
-
 ⚠️ Một số từ có 2 cách đọc: *communal* (/ˈkɒmjʊnl/ hoặc /kəˈmjuːnl/), *artisan*. Khi gặp, so với 3 phương án còn lại để chọn cách đọc hợp lý.
 
 ⚠️ **online** đọc /ˌɒnˈlaɪn/ (nhấn âm 2), khác *traffic, itchy, dusty*.

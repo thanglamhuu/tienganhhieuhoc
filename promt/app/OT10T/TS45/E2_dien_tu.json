@@ -1,0 +1,105 @@
+{
+ "title": "Câu II (câu 1–6). Chia động từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của động từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e2_1",
+   "sentence": "Câu 1. There [gap] 20 students in class 9A. They are learning English now. (be)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2011–2012, Sở GD&ĐT Nghệ An (đề chính thức) Chủ ngữ giả There đi với danh từ số nhiều '20 students' và ngữ cảnh hiện tại ('are learning ... now') nên dùng 'are'."
+    }
+   ],
+   "hint": "Xác định thì hiện tại từ vế sau và nhìn danh từ số nhiều ngay sau chỗ trống để chọn dạng to be phù hợp.",
+   "translation": "Dịch: Có 20 học sinh trong lớp 9A. Bây giờ họ đang học tiếng Anh."
+  },
+  {
+   "id": "e2_2",
+   "sentence": "Câu 2. When I [gap] yesterday, he was watching TV. (arrive)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "arrived"
+     ],
+     "explanation": "Hành động 'arrive' xảy ra ngắn và xen vào hành động đang diễn ra trong quá khứ ('was watching TV') nên chia ở thì quá khứ đơn là 'arrived'."
+    }
+   ],
+   "hint": "Dùng dấu hiệu 'yesterday' và cấu trúc hành động xen vào một hành động đang diễn ra trong quá khứ.",
+   "translation": "Dịch: Khi tôi đến hôm qua, anh ấy đang xem ti vi."
+  },
+  {
+   "id": "e2_3",
+   "sentence": "Câu 3. They [gap] here since 2003. (live)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "have lived",
+      "have been living",
+      "'ve lived",
+      "’ve lived",
+      "'ve been living",
+      "’ve been living"
+     ],
+     "explanation": "Cụm 'since 2003' với chủ ngữ số nhiều 'They' phù hợp với hiện tại hoàn thành ('have lived') hoặc hiện tại hoàn thành tiếp diễn ('have been living')."
+    }
+   ],
+   "hint": "Chú ý mốc thời gian 'since 2003' để chọn thì diễn tả hành động bắt đầu ở quá khứ và kéo dài đến hiện tại.",
+   "translation": "Dịch: Họ đã sống ở đây từ năm 2003."
+  },
+  {
+   "id": "e2_4",
+   "sentence": "Câu 4. My brother likes [gap] soccer in his free time. (play)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "playing",
+      "to play"
+     ],
+     "explanation": "Động từ 'like' có thể đi kèm cả V-ing ('playing') lẫn to-infinitive ('to play') với nghĩa tương đương nhau trong ngữ cảnh này."
+    }
+   ],
+   "hint": "Nhớ quy tắc động từ theo sau 'like' trong tiếng Anh giao tiếp và luyện thi cơ bản.",
+   "translation": "Dịch: Anh trai tôi thích chơi bóng đá vào thời gian rảnh."
+  },
+  {
+   "id": "e2_5",
+   "sentence": "Câu 5. The boy is too young [gap] a motorbike. (ride)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to ride"
+     ],
+     "explanation": "Cấu trúc 'too + adjective + to-infinitive' yêu cầu động từ nguyên mẫu có 'to' ('to ride')."
+    }
+   ],
+   "hint": "Áp dụng cấu trúc 'too + tính từ + ...' diễn tả không đủ khả năng làm gì.",
+   "translation": "Dịch: Cậu bé còn quá nhỏ để lái xe máy."
+  },
+  {
+   "id": "e2_6",
+   "sentence": "Câu 6. A modern hospital should [gap] in this town soon. (build)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "be built"
+     ],
+     "explanation": "Câu bị động với động từ khuyết thiếu có cấu trúc 'modal + be + V-ed/V3', nên chia là 'be built'."
+    }
+   ],
+   "hint": "Xác định 'A modern hospital' không tự thực hiện hành động xây dựng nên cần dạng bị động với động từ khuyết thiếu 'should'.",
+   "translation": "Dịch: Một bệnh viện hiện đại nên sớm được xây dựng ở thị trấn này."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
-# Đề khảo sát THCS Dịch Vọng Hậu (Cầu Giấy) 2026–2027 – đề 1
+# Đề khảo sát 2026–2027 – số 17
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 116-124. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|

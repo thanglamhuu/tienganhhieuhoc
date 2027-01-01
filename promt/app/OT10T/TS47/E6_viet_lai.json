@@ -1,0 +1,81 @@
+{
+ "title": "Phần VI (câu 1–4). Viết lại câu, nối câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu mới có nghĩa gần nhất với câu đã cho, dùng từ gợi ý hoặc nối câu theo yêu cầu.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. People speak English in almost every corner of the word.",
+   "keyword": "",
+   "secondSentenceTemplate": "English ______",
+   "answer": "English is spoken in almost every corner of the world.",
+   "acceptedAnswers": [
+    "English is spoken in almost every corner of the world.",
+    "is spoken in almost every corner of the world.",
+    "English is spoken in almost every corner of the word.",
+    "is spoken in almost every corner of the word.",
+    "English is spoken in almost every corner of the world by people.",
+    "is spoken in almost every corner of the world by people."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT Đà Nẵng, khóa ngày 21/06/2010 (năm học 2010–2011), ghi “ĐỀ CHÍNH THỨC”\nCấu trúc bị động thì hiện tại đơn là am/is/are + past participle. Với chủ ngữ số ít \"English\", dùng \"is spoken\" và bỏ \"by people\" nếu không cần nhấn mạnh.",
+   "hint": "Chuyển câu chủ động thì hiện tại đơn sang câu bị động với to be + V3/ed.",
+   "translation": "Dịch: Tiếng Anh được nói ở hầu hết mọi nơi trên thế giới."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. This watch is a gift. The watch was given to me on my 15th birthday. (Use Relative clause)",
+   "keyword": "",
+   "secondSentenceTemplate": "This watch ______",
+   "answer": "This watch, which was given to me on my 15th birthday, is a gift.",
+   "acceptedAnswers": [
+    "This watch, which was given to me on my 15th birthday, is a gift.",
+    ", which was given to me on my 15th birthday, is a gift.",
+    "This watch which was given to me on my 15th birthday is a gift.",
+    "which was given to me on my 15th birthday is a gift.",
+    "This watch that was given to me on my 15th birthday is a gift.",
+    "that was given to me on my 15th birthday is a gift."
+   ],
+   "explanation": "Khi danh từ đứng trước đã xác định rõ (\"This watch\"), ta dùng mệnh đề quan hệ không xác định với \"which\" và hai dấu phẩy, không dùng \"that\".",
+   "hint": "Dùng đại từ quan hệ \"which\" kẹp giữa hai dấu phẩy để bổ sung thông tin cho danh từ đã xác định.",
+   "translation": "Dịch: Chiếc đồng hồ này, thứ được tặng cho tôi vào sinh nhật lần thứ 15, là một món quà."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Nam is 17 years old. Lan is 15 years old. (… younger …)",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan ______",
+   "answer": "Lan is two years younger than Nam.",
+   "acceptedAnswers": [
+    "Lan is two years younger than Nam.",
+    "is two years younger than Nam.",
+    "Lan is 2 years younger than Nam.",
+    "is 2 years younger than Nam.",
+    "Lan is two years younger than Nam is.",
+    "is two years younger than Nam is."
+   ],
+   "explanation": "Công thức so sánh hơn của tính từ ngắn là S1 + be + (số lượng/mức độ) + adj-er + than + S2. Hiệu số tuổi là 17 - 15 = 2 (two).",
+   "hint": "Dùng cấu trúc so sánh hơn với tính từ ngắn \"younger\" kèm khoảng chênh lệch tuổi.",
+   "translation": "Dịch: Lan trẻ hơn Nam hai tuổi."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. “Are you having a wonderful time here?, the teacher asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked me ______",
+   "answer": "The teacher asked me if I was having a wonderful time there.",
+   "acceptedAnswers": [
+    "The teacher asked me if I was having a wonderful time there.",
+    "if I was having a wonderful time there.",
+    "The teacher asked me whether I was having a wonderful time there.",
+    "whether I was having a wonderful time there."
+   ],
+   "explanation": "Câu hỏi Yes/No ở thì hiện tại tiếp diễn khi chuyển sang gián tiếp dùng \"if/whether + S + was/were + V-ing\", đồng thời đổi \"here\" thành \"there\".",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp bằng \"if/whether\", lùi thì và đổi đại từ/trạng từ chỉ nơi chốn.",
+   "translation": "Dịch: Giáo viên hỏi tôi liệu tôi có đang có một khoảng thời gian tuyệt vời ở đó không."
+  }
+ ]
+}

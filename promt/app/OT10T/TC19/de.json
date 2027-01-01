@@ -7,34 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Đề gốc ghi phương án D là \"about\" (không hợp với \"Where? ___ Room 7\"); sửa D thành \"In\" để giữ đáp án D theo KEY."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026",
-   "5": "⚠️ Phân vân: biển \"PLEASE KEEP DOOR CLOSED\"; D (luôn đóng cửa) sát nghĩa hơn B. Giữ đáp án B theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -370,11 +343,11 @@
      "Câu 29. What does the sign say?\n[img:/img/ot10t/TC19_29.jpeg]",
      [
       "The door should always be open and you should never lock.",
-      "You should always make sure to close the door after use.",
+      "You should open the door after use.",
       "Only close the door at specific times when allowed.",
       "You should leave the door closed at all times."
      ],
-     "B"
+     "D"
     ],
     [
      "Câu 30. What does the notice say?\nPlease turn off your phone during the movie.\nThis helps everyone enjoy the show.",
@@ -506,5 +479,43 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Đề gốc ghi phương án D là \"about\" (không hợp với \"Where? ___ Room 7\"); sửa D thành \"In\" để giữ đáp án D theo KEY."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026",
+   "5": "⚠️ Phân vân: biển \"PLEASE KEEP DOOR CLOSED\"; D (luôn đóng cửa) sát nghĩa hơn B. Giữ đáp án B theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 19 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "gem_override": {
+  "E6": {
+   "5": {
+    "hint": "Biển ghi KEEP … CLOSED: cửa phải ở trạng thái nào?",
+    "explain": "Biển *PLEASE KEEP DOOR CLOSED* = hãy luôn đóng cửa → **D. You should leave the door closed at all times.** **A** và **B** bảo mở cửa, **C** chỉ đóng vào một số thời điểm — đều trái nghĩa biển.",
+    "vi": "Biển báo nói gì? — Bạn nên luôn để cửa đóng.",
+    "answer": "D"
+   }
+  }
+ }
 }

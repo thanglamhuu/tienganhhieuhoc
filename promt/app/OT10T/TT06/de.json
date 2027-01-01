@@ -7,49 +7,7 @@
   "Bộ đề không có đáp án: đáp án tự giải (giải từng câu, đối chiếu lại).",
   "Câu 34: đề gốc thiếu gạch chân \"fixing\" (có trong phương án), đã thêm."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E2": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E3": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
-   "5": "⚠️ Đề gốc có D \"on the corner\" cũng dùng được; đã đổi D thành \"under\"."
-  },
-  "E4": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E5": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E6": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E7": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E8": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E9": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E10": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E11": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E12": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
-   "2": "⚠️ Đề gốc D là \"suggested me going\" (sai ngữ pháp); đã sửa thành \"suggested that I go\" và chọn D."
-  },
-  "E13": {
-   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -320,7 +278,7 @@
      "Câu 21. Chỗ trống (21)",
      [
       "potential",
-      "ability",
+      "attraction",
       "enormous",
       "association"
      ],
@@ -559,5 +517,59 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E2": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E3": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
+   "5": "⚠️ Đề gốc có D \"on the corner\" cũng dùng được; đã đổi D thành \"under\"."
+  },
+  "E4": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E5": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E6": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E7": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E8": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E9": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E10": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E11": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E12": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026",
+   "2": "⚠️ Đề gốc D là \"suggested me going\" (sai ngữ pháp); đã sửa thành \"suggested that I go\" và chọn D."
+  },
+  "E13": {
+   "1": "📌 Practice Test 6 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  }
+ },
+ "gem_override": {
+  "E8": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc tiếp đoạn văn: cụm 'has the ___ to' được lặp lại ở câu sau về mảnh giấy này.",
+    "explain": "**have the potential to do sth** nghĩa là có tiềm năng làm gì; chính đoạn văn lặp lại cụm này ở câu sau: **has the potential to alter that**. **enormous** là tính từ không đứng sau **the** một mình, **association** và **attraction** không hợp nghĩa với **to save millions of lives**.",
+    "vi": "Mặt khác, nó có tiềm năng cứu sống hàng triệu người."
+   }
+  }
+ }
 }

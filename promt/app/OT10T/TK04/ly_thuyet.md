@@ -1,6 +1,5 @@
-# Đề tham khảo số 04 – bộ 100 đề ôn thi vào 10 Hà Nội
+# Đề tham khảo số 04
 
-- **Nguồn:** "100 đề ôn thi vào 10 Hà Nội" – phần 25 đề tham khảo, đề số 4 (đề luyện soạn theo cấu trúc đề minh họa của Sở GD&ĐT Hà Nội, không phải đề chính thức).
 - **Thời gian:** 60 phút – **40 câu** trắc nghiệm A/B/C/D.
 
 | Câu | Dạng bài |
@@ -16,4 +15,3 @@
 
 💡 **Mẹo:** làm nhanh phần ngữ âm – ngữ pháp (khoảng 15 phút), dành thời gian cho các bài đọc; câu 37–40 thử điền cả 4 phương án và kiểm tra ngữ pháp ở hai đầu chỗ trống.
 
-⚠️ Bản trên web đã sửa nhẹ câu 13, 16, 37 (đề gốc có lỗi phương án / đáp án).

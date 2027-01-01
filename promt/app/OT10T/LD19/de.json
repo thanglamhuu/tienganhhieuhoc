@@ -1,491 +1,492 @@
 {
-  "lesson": "Bộ 40 đề luyện vào 10 – Practice Test số 19",
-  "order": 919,
-  "description": "Đề luyện thi vào lớp 10 (đề thi thử số 19, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
-  "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/PRACTICES TEST 19.docx (đề + đáp án cuối tệp)",
-  "notes": [
-    "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
-    "Đầu đề in mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” nhưng ghi “ĐỀ THI THỬ SỐ 19”, không có năm → đề luyện, không gắn nhãn chính thức.",
-    "Câu 3–4 (trọng âm) đề gốc không gạch chân.",
-    "Không bỏ câu nào (đề không có phần nghe, không có viết đoạn văn).",
-    "Đoạn văn câu 17–22: sửa lỗi in “broadcast of in international” → “of an international”."
-  ],
-  "item_notes": {
-    "E1": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E2": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E3": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022) ⚠️ Key gốc ghi A (on); cụm đúng là “use … for many purposes” → B."
-    },
-    "E4": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E5": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E6": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)",
-      "6": "⚠️ Phương án C gốc “the idea of advertisement” cũng có thể xem là ý chính (bài có câu “The idea of advertisements is…”) → đổi C thành “the history of advertisement” để chỉ còn đáp án A theo KEY."
-    },
-    "E7": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E8": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    },
-    "E9": {
-      "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
-    }
+ "lesson": "Đề luyện vào 10 – Practice Test số 19",
+ "order": 919,
+ "description": "Đề luyện thi vào lớp 10 (đề thi thử số 19, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
+ "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/PRACTICES TEST 19.docx (đề + đáp án cuối tệp)",
+ "notes": [
+  "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
+  "Đầu đề in mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” nhưng ghi “ĐỀ THI THỬ SỐ 19”, không có năm → đề luyện, không gắn nhãn chính thức.",
+  "Câu 3–4 (trọng âm) đề gốc không gạch chân.",
+  "Không bỏ câu nào (đề không có phần nghe, không có viết đoạn văn).",
+  "Đoạn văn câu 17–22: sửa lỗi in “broadcast of in international” → “of an international”."
+ ],
+ "item_notes": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–2. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "l<u>ea</u>d",
+      "h<u>ea</u>d",
+      "m<u>ea</u>t",
+      "h<u>ea</u>t"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "danger<u>s</u>",
+      "product<u>s</u>",
+      "reserve<u>s</u>",
+      "mountain<u>s</u>"
+     ],
+     "B"
+    ]
+   ]
   },
-  "corrections": {
-    "E6": {
-      "6": "phương án C: the idea of advertisement → the history of advertisement"
-    }
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 3–4. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có trọng âm chính rơi vào vị trí khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác.",
+     [
+      "bamboo",
+      "panda",
+      "danger",
+      "wildlife"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác.",
+     [
+      "architect",
+      "computer",
+      "elephant",
+      "luxury"
+     ],
+     "B"
+    ]
+   ]
   },
-  "exercises": [
-    {
-      "id": "E1",
-      "kind": "mcq",
-      "title": "Câu 1–2. Ngữ âm: phát âm",
-      "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
-      "items": [
-        [
-          "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
-          [
-            "l<u>ea</u>d",
-            "h<u>ea</u>d",
-            "m<u>ea</u>t",
-            "h<u>ea</u>t"
-          ],
-          "B"
-        ],
-        [
-          "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
-          [
-            "danger<u>s</u>",
-            "product<u>s</u>",
-            "reserve<u>s</u>",
-            "mountain<u>s</u>"
-          ],
-          "B"
-        ]
-      ]
-    },
-    {
-      "id": "E2",
-      "kind": "mcq",
-      "title": "Câu 3–4. Ngữ âm: trọng âm",
-      "instruction": "Chọn từ có trọng âm chính rơi vào vị trí khác các từ còn lại.",
-      "items": [
-        [
-          "Câu 3. Chọn từ có trọng âm chính khác.",
-          [
-            "bamboo",
-            "panda",
-            "danger",
-            "wildlife"
-          ],
-          "A"
-        ],
-        [
-          "Câu 4. Chọn từ có trọng âm chính khác.",
-          [
-            "architect",
-            "computer",
-            "elephant",
-            "luxury"
-          ],
-          "B"
-        ]
-      ]
-    },
-    {
-      "id": "E3",
-      "kind": "mcq",
-      "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)",
-      "instruction": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
-      "items": [
-        [
-          "Câu 5. People use the Internet ___ many purposes.",
-          [
-            "on",
-            "for",
-            "to",
-            "in"
-          ],
-          "B"
-        ],
-        [
-          "Câu 6. Everyone is present here, ___?",
-          [
-            "isn’t he",
-            "isn’t she",
-            "are they",
-            "aren’t they"
-          ],
-          "D"
-        ],
-        [
-          "Câu 7. Town criers shouted the latest news ___ they were walking through city streets.",
-          [
-            "as",
-            "because",
-            "so",
-            "since"
-          ],
-          "A"
-        ],
-        [
-          "Câu 8. “I don’t like watching sports.” – “___.”",
-          [
-            "I do, too",
-            "So do I",
-            "I’m the opposite",
-            "Yes, I do"
-          ],
-          "C"
-        ],
-        [
-          "Câu 9. Before the appearance of newspaper, people got news from ___.",
-          [
-            "computers",
-            "criers",
-            "magazines",
-            "television"
-          ],
-          "B"
-        ],
-        [
-          "Câu 10. Remote controls are used to ___ with television.",
-          [
-            "invent",
-            "develop",
-            "interact",
-            "respond"
-          ],
-          "C"
-        ],
-        [
-          "Câu 11. TV ___ can enjoy interesting programs by choosing the right channels.",
-          [
-            "lookers",
-            "watchers",
-            "viewers",
-            "seers"
-          ],
-          "C"
-        ],
-        [
-          "Câu 12. Living in a distant town, students can’t get ___ to the Internet easily.",
-          [
-            "access",
-            "work",
-            "connect",
-            "relation"
-          ],
-          "A"
-        ],
-        [
-          "Câu 13. We can communicate ___ our friends by means of email.",
-          [
-            "at",
-            "to",
-            "for",
-            "with"
-          ],
-          "D"
-        ],
-        [
-          "Câu 14. These documents are not ___ to the public.",
-          [
-            "accessible",
-            "able",
-            "various",
-            "responsive"
-          ],
-          "A"
-        ]
-      ]
-    },
-    {
-      "id": "E4",
-      "kind": "mcq",
-      "title": "Câu 15–16. Biển báo, hình ảnh",
-      "instruction": "Chọn đáp án đúng nhất về ý nghĩa của biển báo / hình ảnh.",
-      "items": [
-        [
-          "Câu 15. Look at this sign. What should we do when we see the sign?\n[img:/img/ot10t/LD19_15.png]",
-          [
-            "We should stop driving and hire a motorcycle to ride.",
-            "We should be careful with motorcycles crossing the road.",
-            "We should look for another way to travel or we will be fined.",
-            "We should ask for health from the policeman riding a motorcycle."
-          ],
-          "C"
-        ],
-        [
-          "Câu 16. At the corner of the road, when you can see this sign, it says:\n[img:/img/ot10t/LD19_16.png]",
-          [
-            "Don’t move.",
-            "Go on moving.",
-            "Don’t take anyone along.",
-            "Run fast."
-          ],
-          "A"
-        ]
-      ]
-    },
-    {
-      "id": "E5",
-      "kind": "mcq",
-      "title": "Câu 17–22. Đọc điền từ",
-      "instruction": "Đọc đoạn văn và chọn từ / cụm từ thích hợp cho mỗi chỗ trống.",
-      "passage": "Television first (17) ___ about fifty years ago in the 1950s. Since then, it has been one of the most popular sources of (18) ___ for both the old and the young. Television can actually satisfy almost all kinds of (19) ___. It offers cartoons for children, world news, music and many other programs. If someone is (20) ___ in sports, for example, he can tune in to a sports channel. There he can enjoy a (21) ___ broadcast of an international football match.\n\nIt is not so hard for us to see (22) ___ there is a TV set in almost every home today.",
-      "items": [
-        [
-          "Câu 17.",
-          [
-            "appeared",
-            "saw",
-            "invented",
-            "met"
-          ],
-          "A"
-        ],
-        [
-          "Câu 18.",
-          [
-            "inventions",
-            "communication",
-            "benefits",
-            "entertainment"
-          ],
-          "D"
-        ],
-        [
-          "Câu 19.",
-          [
-            "views",
-            "taste",
-            "means",
-            "purposes"
-          ],
-          "B"
-        ],
-        [
-          "Câu 20.",
-          [
-            "fond",
-            "excited",
-            "worried",
-            "interested"
-          ],
-          "D"
-        ],
-        [
-          "Câu 21.",
-          [
-            "direct",
-            "interesting",
-            "wide",
-            "live"
-          ],
-          "D"
-        ],
-        [
-          "Câu 22.",
-          [
-            "how",
-            "why",
-            "what",
-            "where"
-          ],
-          "B"
-        ]
-      ]
-    },
-    {
-      "id": "E6",
-      "kind": "mcq",
-      "title": "Câu 23–28. Đọc hiểu",
-      "instruction": "Đọc đoạn văn, chọn True / False cho câu 23–26 và chọn đáp án đúng cho câu 27–28.",
-      "passage": "Advertisements are very important in the modern world. Often your T-shirt or jeans show the name of the company that made them. This is a popular form of advertising. A special picture or symbol, called logo, is sometimes used. You see logos on many different products. The idea of a logo is that whenever you see it, you think of that product or company.\n\nMany people like to buy a product because it is made by a certain company. Some people only buy a product that is made by a famous company. People wear clothes and carry bags that have a famous label to show that they are fashionable and have good taste.\n\nIt is very common to see advertisements on TV and hear them on the radio. Most advertisements are only a few seconds long but very attractive. Sometimes, the advertiser uses a slogan because it is easy to say and easy to remember.\n\nThe idea of advertisements is to try to make you buy the product. They sometimes show rich and famous people using that product. The message is, if you want to feel rich and famous, and then buy this product.",
-      "items": [
-        [
-          "Câu 23. The main purpose of an advertisement is to make people buy the product.",
-          [
-            "True",
-            "False"
-          ],
-          "A"
-        ],
-        [
-          "Câu 24. Your T-shirt or jeans show the name of the company that made them.",
-          [
-            "True",
-            "False"
-          ],
-          "A"
-        ],
-        [
-          "Câu 25. Most advertisements is time-consuming but very attractive.",
-          [
-            "True",
-            "False"
-          ],
-          "B"
-        ],
-        [
-          "Câu 26. A good slogan is easy to remember",
-          [
-            "True",
-            "False"
-          ],
-          "A"
-        ],
-        [
-          "Câu 27. The word “logo” in line 3 refers to:",
-          [
-            "picture or symbol",
-            "kinds of clothes",
-            "products",
-            "company"
-          ],
-          "A"
-        ],
-        [
-          "Câu 28. The main idea of the passage is:",
-          [
-            "the advertising effects",
-            "a piece of advertisement",
-            "the history of advertisement",
-            "the advertiser"
-          ],
-          "A"
-        ]
-      ]
-    },
-    {
-      "id": "E7",
-      "kind": "fill",
-      "title": "Câu 29–34. Dạng đúng của từ",
-      "instruction": "Viết dạng đúng của từ trong ngoặc để hoàn thành câu.",
-      "items": [
-        [
-          "Câu 29. The internet becomes a ___ way to do business and advertise the online sales. (commerce)",
-          [
-            "commercial"
-          ]
-        ],
-        [
-          "Câu 30. TV ___ children to see how people around the world live and think. (able)",
-          [
-            "enables"
-          ]
-        ],
-        [
-          "Câu 31. The Internet has ___ developed and become part of our daily life. (increasing)",
-          [
-            "increasingly"
-          ]
-        ],
-        [
-          "Câu 32. These villages are ___ during winter due to the heavy snowfall. (access)",
-          [
-            "inaccessible"
-          ]
-        ],
-        [
-          "Câu 33. TV has become popular because it’s an ___ and convenient way of getting information. (expense)",
-          [
-            "inexpensive"
-          ]
-        ],
-        [
-          "Câu 34. The new schedule should be ___ to every student in that class. (information)",
-          [
-            "informed"
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "E8",
-      "kind": "rewrite",
-      "title": "Câu 35–36. Sắp xếp từ thành câu",
-      "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
-      "items": [
-        [
-          "Câu 35. a wonderful /The Internet / of modern life./. / is/ invention",
-          "The Internet",
-          [
-            "The Internet is a wonderful invention of modern life."
-          ]
-        ],
-        [
-          "Câu 36. the new program /We/ will be beneficial/believe /to everyone",
-          "We believe",
-          [
-            "We believe the new program will be beneficial to everyone."
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "E9",
-      "kind": "rewrite",
-      "title": "Câu 37–40. Viết lại câu",
-      "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
-      "items": [
-        [
-          "Câu 37. “Is your little son good at Mathematics?” I said to Mrs. Huong.",
-          "I asked",
-          [
-            "I asked Mrs. Huong if her little son was good at Mathematics.",
-            "I asked Mrs. Huong whether her little son was good at Mathematics."
-          ]
-        ],
-        [
-          "Câu 38. They painted your school blue, didn’t they?",
-          "Your school",
-          [
-            "Your school was painted blue, wasn’t it?"
-          ]
-        ],
-        [
-          "Câu 39. These students have already done the homework",
-          "The homework",
-          [
-            "The homework has already been done by these students."
-          ]
-        ],
-        [
-          "Câu 40. Her parents want her to stop chatting online overnight.",
-          "Her parents would rather she",
-          [
-            "Her parents would rather she stopped chatting online overnight."
-          ]
-        ]
-      ]
-    }
-  ],
-  "gem_override": {
-    "E5": {
-      "6": {
-        "answer": "B",
-        "hint": "Sau chỗ trống là một mệnh đề đầy đủ (*there is a TV set…*). Câu đang nói về lý do hay cách thức của việc đó? Đọc lại cả đoạn nói về lợi ích của TV.",
-        "explain": "Đoạn văn kể TV đáp ứng mọi sở thích (phim hoạt hình, tin tức, thể thao…), nên dễ hiểu **vì sao** nhà nào cũng có TV → **why**. *what* cần một chỗ trống trong mệnh đề sau (mệnh đề đã đủ), *how/where* không hợp nghĩa."
-      }
-    },
-    "E6": {
-      "6": {
-        "answer": "A",
-        "hint": "Cả bài nói quảng cáo (logo, nhãn hiệu nổi tiếng, khẩu hiệu, người nổi tiếng) tác động thế nào đến người mua. Chọn phương án bao quát được tất cả các đoạn.",
-        "explain": "Các đoạn đều nói về **tác động của quảng cáo**: logo khiến ta nghĩ tới công ty, người ta mua hàng hiệu để tỏ ra sành điệu, quảng cáo ngắn mà hấp dẫn, khẩu hiệu dễ nhớ, mục đích là khiến ta mua hàng → **the advertising effects** (A). B, D quá hẹp; bài không nói về lịch sử quảng cáo (C)."
-      }
-    }
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 5–14. Hoàn thành câu (ngữ pháp, từ vựng, giao tiếp)",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. People use the Internet ___ many purposes.",
+     [
+      "on",
+      "for",
+      "to",
+      "in"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. Everyone is present here, ___?",
+     [
+      "isn’t he",
+      "isn’t she",
+      "are they",
+      "aren’t they"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. Town criers shouted the latest news ___ they were walking through city streets.",
+     [
+      "as",
+      "because",
+      "so",
+      "since"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. “I don’t like watching sports.” – “___.”",
+     [
+      "I do, too",
+      "So do I",
+      "I’m the opposite",
+      "Yes, I do"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Before the appearance of newspaper, people got news from ___.",
+     [
+      "computers",
+      "criers",
+      "magazines",
+      "television"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Remote controls are used to ___ with television.",
+     [
+      "invent",
+      "develop",
+      "interact",
+      "respond"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. TV ___ can enjoy interesting programs by choosing the right channels.",
+     [
+      "lookers",
+      "watchers",
+      "viewers",
+      "seers"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. Living in a distant town, students can’t get ___ to the Internet easily.",
+     [
+      "access",
+      "work",
+      "connect",
+      "relation"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. We can communicate ___ our friends by means of email.",
+     [
+      "at",
+      "to",
+      "for",
+      "with"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. These documents are not ___ to the public.",
+     [
+      "accessible",
+      "able",
+      "various",
+      "responsive"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo, hình ảnh",
+   "instruction": "Chọn đáp án đúng nhất về ý nghĩa của biển báo / hình ảnh.",
+   "items": [
+    [
+     "Câu 15. Look at this sign. What should we do when we see the sign?\n[img:/img/ot10t/LD19_15.png]",
+     [
+      "We should stop driving and hire a motorcycle to ride.",
+      "We should be careful with motorcycles crossing the road.",
+      "We should look for another way to travel or we will be fined.",
+      "We should ask for health from the policeman riding a motorcycle."
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. At the corner of the road, when you can see this sign, it says:\n[img:/img/ot10t/LD19_16.png]",
+     [
+      "Don’t move.",
+      "Go on moving.",
+      "Don’t take anyone along.",
+      "Run fast."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ thích hợp cho mỗi chỗ trống.",
+   "passage": "Television first (17) ___ about fifty years ago in the 1950s. Since then, it has been one of the most popular sources of (18) ___ for both the old and the young. Television can actually satisfy almost all kinds of (19) ___. It offers cartoons for children, world news, music and many other programs. If someone is (20) ___ in sports, for example, he can tune in to a sports channel. There he can enjoy a (21) ___ broadcast of an international football match.\n\nIt is not so hard for us to see (22) ___ there is a TV set in almost every home today.",
+   "items": [
+    [
+     "Câu 17.",
+     [
+      "appeared",
+      "saw",
+      "invented",
+      "met"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18.",
+     [
+      "inventions",
+      "communication",
+      "benefits",
+      "entertainment"
+     ],
+     "D"
+    ],
+    [
+     "Câu 19.",
+     [
+      "views",
+      "taste",
+      "means",
+      "purposes"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20.",
+     [
+      "fond",
+      "excited",
+      "worried",
+      "interested"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21.",
+     [
+      "direct",
+      "interesting",
+      "wide",
+      "live"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22.",
+     [
+      "how",
+      "why",
+      "what",
+      "where"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu",
+   "instruction": "Đọc đoạn văn, chọn True / False cho câu 23–26 và chọn đáp án đúng cho câu 27–28.",
+   "passage": "Advertisements are very important in the modern world. Often your T-shirt or jeans show the name of the company that made them. This is a popular form of advertising. A special picture or symbol, called logo, is sometimes used. You see logos on many different products. The idea of a logo is that whenever you see it, you think of that product or company.\n\nMany people like to buy a product because it is made by a certain company. Some people only buy a product that is made by a famous company. People wear clothes and carry bags that have a famous label to show that they are fashionable and have good taste.\n\nIt is very common to see advertisements on TV and hear them on the radio. Most advertisements are only a few seconds long but very attractive. Sometimes, the advertiser uses a slogan because it is easy to say and easy to remember.\n\nThe idea of advertisements is to try to make you buy the product. They sometimes show rich and famous people using that product. The message is, if you want to feel rich and famous, and then buy this product.",
+   "items": [
+    [
+     "Câu 23. The main purpose of an advertisement is to make people buy the product.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Your T-shirt or jeans show the name of the company that made them.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. Most advertisements is time-consuming but very attractive.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. A good slogan is easy to remember",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. The word “logo” in line 3 refers to:",
+     [
+      "picture or symbol",
+      "kinds of clothes",
+      "products",
+      "company"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. The main idea of the passage is:",
+     [
+      "the advertising effects",
+      "a piece of advertisement",
+      "the history of advertisement",
+      "the advertiser"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 29. The internet becomes a ___ way to do business and advertise the online sales. (commerce)",
+     [
+      "commercial"
+     ]
+    ],
+    [
+     "Câu 30. TV ___ children to see how people around the world live and think. (able)",
+     [
+      "enables"
+     ]
+    ],
+    [
+     "Câu 31. The Internet has ___ developed and become part of our daily life. (increasing)",
+     [
+      "increasingly"
+     ]
+    ],
+    [
+     "Câu 32. These villages are ___ during winter due to the heavy snowfall. (access)",
+     [
+      "inaccessible"
+     ]
+    ],
+    [
+     "Câu 33. TV has become popular because it’s an ___ and convenient way of getting information. (expense)",
+     [
+      "inexpensive"
+     ]
+    ],
+    [
+     "Câu 34. The new schedule should be ___ to every student in that class. (information)",
+     [
+      "informed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp từ thành câu",
+   "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. a wonderful /The Internet / of modern life./. / is/ invention",
+     "The Internet",
+     [
+      "The Internet is a wonderful invention of modern life."
+     ]
+    ],
+    [
+     "Câu 36. the new program /We/ will be beneficial/believe /to everyone",
+     "We believe",
+     [
+      "We believe the new program will be beneficial to everyone."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. “Is your little son good at Mathematics?” I said to Mrs. Huong.",
+     "I asked",
+     [
+      "I asked Mrs. Huong if her little son was good at Mathematics.",
+      "I asked Mrs. Huong whether her little son was good at Mathematics."
+     ]
+    ],
+    [
+     "Câu 38. They painted your school blue, didn’t they?",
+     "Your school",
+     [
+      "Your school was painted blue, wasn’t it?"
+     ]
+    ],
+    [
+     "Câu 39. These students have already done the homework",
+     "The homework",
+     [
+      "The homework has already been done by these students."
+     ]
+    ],
+    [
+     "Câu 40. Her parents want her to stop chatting online overnight.",
+     "Her parents would rather she",
+     [
+      "Her parents would rather she stopped chatting online overnight."
+     ]
+    ]
+   ]
   }
+ ],
+ "gem_override": {
+  "E5": {
+   "6": {
+    "answer": "B",
+    "hint": "Sau chỗ trống là một mệnh đề đầy đủ (*there is a TV set…*). Câu đang nói về lý do hay cách thức của việc đó? Đọc lại cả đoạn nói về lợi ích của TV.",
+    "explain": "Đoạn văn kể TV đáp ứng mọi sở thích (phim hoạt hình, tin tức, thể thao…), nên dễ hiểu **vì sao** nhà nào cũng có TV → **why**. *what* cần một chỗ trống trong mệnh đề sau (mệnh đề đã đủ), *how/where* không hợp nghĩa."
+   }
+  },
+  "E6": {
+   "6": {
+    "answer": "A",
+    "hint": "Cả bài nói quảng cáo (logo, nhãn hiệu nổi tiếng, khẩu hiệu, người nổi tiếng) tác động thế nào đến người mua. Chọn phương án bao quát được tất cả các đoạn.",
+    "explain": "Các đoạn đều nói về **tác động của quảng cáo**: logo khiến ta nghĩ tới công ty, người ta mua hàng hiệu để tỏ ra sành điệu, quảng cáo ngắn mà hấp dẫn, khẩu hiệu dễ nhớ, mục đích là khiến ta mua hàng → **the advertising effects** (A). B, D quá hẹp; bài không nói về lịch sử quảng cáo (C)."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022) ⚠️ Key gốc ghi A (on); cụm đúng là “use … for many purposes” → B."
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)",
+   "6": "⚠️ Phương án C gốc “the idea of advertisement” cũng có thể xem là ý chính (bài có câu “The idea of advertisements is…”) → đổi C thành “the history of advertisement” để chỉ còn đáp án A theo KEY."
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E9": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 19 (form TP.HCM 40 câu, 2021–2022)"
+  }
+ },
+ "corrections_internal": {
+  "E6": {
+   "6": "phương án C: the idea of advertisement → the history of advertisement"
+  }
+ }
 }

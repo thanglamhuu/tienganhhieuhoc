@@ -1,6 +1,6 @@
-# Đề khảo sát THCS Dịch Vọng (Cầu Giấy) 2026–2027 – đề số 01
+# Đề khảo sát 2026–2027 – số 01
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 1-9. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -15,4 +15,3 @@
 
 💡 **Mẹo làm bài:** làm nhanh phần ngữ âm và câu ngắn (khoảng 15 phút), dành thời gian cho đọc hiểu và điền câu; với câu sắp xếp, tìm câu mở đầu và các từ nối (First, Then, However…); với biển báo, chú ý từ khóa *must / mustn't / no*.
 
-⚠️ **Đã chỉnh so với đề gốc:** Sửa: câu 1 (đổi phương án B vì câu không có đáp án), câu 29 (bỏ phương án C cũng đúng), câu 16 phương án D bị mất chữ trong PDF (⚠️/corrections).

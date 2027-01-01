@@ -8,33 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 10), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Bảng đáp án gốc ghi C (\"Social media tips\"), nhưng cả bài hướng dẫn cách nhận biết tin giả (check the source, fake photos…) → tiêu đề đúng là D \"How to spot fake news online\"; C quá chung.",
-   "3": "⚠️ Bảng đáp án gốc ghi A (story), nhưng ở đoạn 3 \"Look at the website where the story comes from. Does it look real? … or is it just one story?\" thì \"it\" chỉ \"the website\" → đúng là C."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -46,7 +20,7 @@
     [
      "Câu 1. Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
      [
-      "c<u>o</u>mmunal",
+      "c<u>o</u>mmittee",
       "c<u>o</u>mplex",
       "c<u>o</u>nsider",
       "rec<u>o</u>gnize"
@@ -415,7 +389,7 @@
      "B"
     ],
     [
-     "Câu 33. The word \"it\" in paragraph 3 refers to ___.",
+     "Câu 33. The word \"it\" in paragraph 3 (“1. Check the source”) refers to ___.",
      [
       "story",
       "users",
@@ -506,5 +480,61 @@
    ],
    "passage": "The US Coast Guard recently revealed the first picture of the Titan submersible wreckage, showing the broken tail cone and debris on the Atlantic Ocean floor. This disclosure came during a public hearing investigating the Titan’s implosion, (37) ___: British explorer Hamish Harding, businessman Shahzada Dawood and his son Suleman, OceanGate CEO Stockton Rush, and French diver Paul- Henri Nargeolet. (38) ___. The crew's last messages indicated the submersible had shed weight in an attempt to return to the surface. Testimonies revealed concerns about the Titan’s construction; former OceanGate engineering director Tony Nissen felt rushed to complete the vessel, (39) ___. The Marine Board of Investigation aims to uncover the causes of the implosion and explore potential misconduct or negligence. (40) ___.\n\n(Adapted from Reuters)"
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Bảng đáp án gốc ghi C (\"Social media tips\"), nhưng cả bài hướng dẫn cách nhận biết tin giả (check the source, fake photos…) → tiêu đề đúng là D \"How to spot fake news online\"; C quá chung.",
+   "3": "⚠️ Bảng đáp án gốc ghi A (story), nhưng ở đoạn 3 \"Look at the website where the story comes from. Does it look real? … or is it just one story?\" thì \"it\" chỉ \"the website\" → đúng là C."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 10 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "gem_override": {
+  "E1": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Xác định âm tiết đầu của mỗi từ có được nhấn trọng âm hay không.",
+    "explain": "Chữ **o** gạch chân ở **complex** /ˈkɒmpleks/ nằm trong âm tiết nhấn nên đọc /ɒ/. Ở **committee** /kəˈmɪti/, **consider** /kənˈsɪdə/ và **recognize** /ˈrekəɡnaɪz/, chữ **o** ở âm tiết không nhấn đều đọc /ə/.",
+    "vi": "committee: ủy ban; complex: phức tạp; consider: cân nhắc; recognize: nhận ra."
+   }
+  },
+  "E5": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Tìm động từ thường đi với mệnh đề \"that...\" để nêu một nhận định nhẹ nhàng, không quá khẳng định.",
+    "explain": "**Suppose that** nghĩa là \"cho rằng, nghĩ rằng\", phù hợp khi người viết có nhiều bạn tốt nhưng nhận định Ellen là bạn thân nhất. **Expect** (mong đợi) và **hope** (hi vọng) sai nghĩa vì đây là điều đã có thật; **consider** thường dùng với cấu trúc **consider sb/sth (to be)...** hơn là **consider that** trong văn nói thân mật.",
+    "vi": "Tôi có vài người bạn tốt nhưng tôi nghĩ rằng người bạn thân nhất của tôi là Ellen."
+   }
+  },
+  "E7": {
+   "3": {
+    "answer": "C",
+    "check": "",
+    "hint": "Đọc các câu hỏi liên tiếp ngay sau câu \"Look at the website where the story comes from.\"",
+    "explain": "Căn cứ: \"Look at the website where the story comes from. Does **it** look real? Is the text well written?\" — thứ được kiểm tra xem có giống thật hay không là trang web, nên **it** chỉ **website**. **Story** chỉ là thứ đến từ trang web đó; **users** và **texts** không hợp ngữ cảnh.",
+    "vi": "Câu 33. Từ “it” ở đoạn 3 (mục “1. Check the source”) chỉ điều gì? — C. trang web."
+   }
+  }
+ }
 }

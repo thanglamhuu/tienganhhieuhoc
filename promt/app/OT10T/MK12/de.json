@@ -8,35 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 12), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "3": "⚠️ Đề gốc có D \"by heart\" gần nghĩa với C \"by rote\" (học thuộc lòng) → đổi D thành \"by chance\" để chỉ còn C theo KEY.",
-   "6": "⚠️ Đề gốc có B \"historic\" cũng dùng được với \"places\" → đổi B thành \"history\" để chỉ còn D (historical – liên quan đến lịch sử đã học) theo KEY."
-  },
-  "E3": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Mơ hồ: câu đầu cũng nêu \"a taste of Vietnamese educational history\", nên C cũng hợp lý. Giữ đáp án gốc B."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -234,7 +206,7 @@
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Despite the long nights and moments of doubt, she refused to give up on her dreams of becoming a doctor.\nb. Each morning, she rose early to study before class; her determination was brighter than her tiredness.\nc. When exam day arrived, she walked into the hall with a mix of nerves and confidence, ready to prove herself.",
      [
       "c-a-b",
-      "b-a-c",
+      "a-c-b",
       "a-b-c",
       "c-b-a"
      ],
@@ -411,7 +383,7 @@
      [
       "To showcase the architectural design of the temple",
       "To offer a dazzling light and traditional music experience",
-      "To teach visitors about Vietnamese educational history",
+      "To teach visitors how to play traditional music",
       "To advertise the traditional music of Vietnam"
      ],
      "B"
@@ -519,10 +491,56 @@
   },
   "E7": {
    "2": {
-    "answer": "B",
-    "hint": "Câu đầu đoạn 1 nêu rõ trải nghiệm của tour đêm.",
-    "explain": "Câu đầu: du khách \"enjoy **a feast of dazzling light and traditional music**\" – trọng tâm tour đêm là ánh sáng, công nghệ và âm nhạc (đoạn 2 nhấn mạnh \"uses technology and lighting\"). Lịch sử giáo dục là nội dung đi kèm."
+    "explain": "Câu đầu: du khách được *enjoy a feast of dazzling light and traditional music*; đoạn 2 nhấn mạnh tour dùng *technology and lighting* → mục đích chính là mang lại trải nghiệm ánh sáng và âm nhạc truyền thống (**B**). **A** (kiến trúc), **C** (dạy chơi nhạc) và **D** (quảng cáo âm nhạc) không phải mục đích được nêu.",
+    "answer": "B"
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "So sánh chữ \"e\" ở âm tiết không nhấn với chữ \"e\" ở âm tiết có trọng âm phụ.",
+    "explain": "Chữ **e** gạch chân trong **electric** /ɪˈlektrɪk/, **deliver** /dɪˈlɪvə/ và **explore** /ɪkˈsplɔː/ đều ở âm tiết không nhấn, đọc /ɪ/. Riêng **process** /ˈprəʊses/ có chữ **e** gạch chân đọc /e/.",
+    "vi": "electric: thuộc về điện; process: quá trình; deliver: giao hàng; explore: khám phá."
+   }
+  },
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Tìm câu dùng \"Despite\" để đối lập trực tiếp với sự kiệt sức ở câu dẫn, rồi đi theo trình tự đến ngày thi.",
+    "explain": "**a** (\"Despite the long nights and moments of doubt...\") nối ngay với ý **left her exhausted**; **b** minh họa sự quyết tâm đó bằng thói quen mỗi sáng; **c** (\"When exam day arrived\") khép lại câu chuyện. Các thứ tự đặt **c** lên trước hoặc chen giữa đều làm sai trình tự thời gian.",
+    "vi": "…Vừa học vừa làm thêm để phụ giúp gia đình khiến cô kiệt sức. Dù có những đêm dài và lúc hoài nghi, cô vẫn không từ bỏ ước mơ làm bác sĩ. Mỗi sáng cô dậy sớm học bài trước giờ lên lớp; quyết tâm của cô mạnh hơn sự mệt mỏi. Khi ngày thi đến, cô bước vào phòng thi vừa hồi hộp vừa tự tin, sẵn sàng chứng tỏ bản thân."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Đề gốc có D \"by heart\" gần nghĩa với C \"by rote\" (học thuộc lòng) → đổi D thành \"by chance\" để chỉ còn C theo KEY.",
+   "6": "⚠️ Đề gốc có B \"historic\" cũng dùng được với \"places\" → đổi B thành \"history\" để chỉ còn D (historical – liên quan đến lịch sử đã học) theo KEY."
+  },
+  "E3": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Mơ hồ: câu đầu cũng nêu \"a taste of Vietnamese educational history\", nên C cũng hợp lý. Giữ đáp án gốc B."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 12 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

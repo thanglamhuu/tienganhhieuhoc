@@ -1,0 +1,79 @@
+{
+ "title": "Bài IV (câu 1–4). Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. How old is Peter?",
+   "keyword": "",
+   "secondSentenceTemplate": "He is ______",
+   "answer": "He is 15 years old.",
+   "acceptedAnswers": [
+    "He is 15 years old.",
+    "15 years old.",
+    "He is 15.",
+    "15.",
+    "He is fifteen years old.",
+    "fifteen years old.",
+    "He is fifteen.",
+    "fifteen."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2008–2009 (đợt 2, ngày 22/6/2008), Sở GD&ĐT Bắc Giang (đề chính thức)\nCâu hỏi How old được trả lời bằng S + am/is/are + số tuổi (+ years old). Thông tin lấy trực tiếp từ câu thứ hai của đoạn văn.",
+   "hint": "Dùng cấu trúc chủ ngữ + to be + số tuổi (có thể kèm years old) để trả lời câu hỏi How old.",
+   "translation": "Dịch: Anh ấy 15 tuổi."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. How long has he lived in London?",
+   "keyword": "",
+   "secondSentenceTemplate": "He has lived ______",
+   "answer": "He has lived in London for ten years.",
+   "acceptedAnswers": [
+    "He has lived in London for ten years.",
+    "in London for ten years.",
+    "He has lived in London for 10 years.",
+    "in London for 10 years.",
+    "He has lived there for ten years.",
+    "there for ten years."
+   ],
+   "explanation": "Câu hỏi How long ở thì hiện tại hoàn thành được trả lời bằng for + khoảng thời gian hoặc since + mốc thời gian. Đoạn văn cho biết anh ấy đã sống ở London 10 năm.",
+   "hint": "Dùng thì hiện tại hoàn thành với for + khoảng thời gian để trả lời câu hỏi How long.",
+   "translation": "Dịch: Anh ấy đã sống ở London được mười năm."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. What does he love doing in his free time?",
+   "keyword": "",
+   "secondSentenceTemplate": "He loves ______",
+   "answer": "He loves learning Vietnamese in his free time.",
+   "acceptedAnswers": [
+    "He loves learning Vietnamese in his free time.",
+    "learning Vietnamese in his free time.",
+    "He loves learning Vietnamese.",
+    "learning Vietnamese."
+   ],
+   "explanation": "Động từ love có thể đi với V-ing để diễn tả sở thích. Câu viết lại giữ đúng thông tin về việc học tiếng Việt vào thời gian rảnh theo đoạn văn.",
+   "hint": "Dùng cấu trúc love + V-ing (hoặc to V) để nêu hoạt động yêu thích trong thời gian rảnh.",
+   "translation": "Dịch: Anh ấy thích học tiếng Việt vào thời gian rảnh."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 4. He is going to visit Ho Chi Minh City next summer, isn't he?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes, ______",
+   "answer": "Yes, he is.",
+   "acceptedAnswers": [
+    "Yes, he is.",
+    "he is."
+   ],
+   "explanation": "Câu hỏi đuôi dùng isn't he và khớp với thông tin trong đoạn văn nên trả lời ngắn khẳng định bằng Yes, + đại từ chủ ngữ + is.",
+   "hint": "Dùng câu trả lời ngắn khẳng định phù hợp với động từ to be trong câu hỏi đuôi.",
+   "translation": "Dịch: Vâng, đúng vậy."
+  }
+ ]
+}

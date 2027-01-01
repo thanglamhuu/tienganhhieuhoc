@@ -7,32 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -231,7 +206,7 @@
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. The most special experience was my visit to the top of Rockefeller Centre because I could view the whole city below.\nb. In the evening, we played board games and billiards.\nc. We had an enjoyable campus tour, attended English classes, and joined team activities.",
      [
       "b – a – c",
-      "c – a – b",
+      "b – c – a",
       "c – b – a",
       "a – b – c"
      ],
@@ -512,6 +487,41 @@
     "explain": "**landscape** chỉ cảnh quan, vùng địa hình rộng lớn (khớp với tên gọi và phần mô tả núi đá vôi, thung lũng). **View** là góc nhìn từ một điểm, **scene** là khung cảnh cụ thể, **sight** là điểm tham quan/vật nhìn thấy.",
     "hint": "Câu nói Tràng An nổi tiếng vì vẻ đẹp tự nhiên; chọn danh từ chỉ toàn bộ vùng núi, thung lũng, sông ngòi rộng lớn, không phải một góc nhìn hay một cảnh nhỏ."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Đi từ các hoạt động chung ban ngày sang buổi tối, rồi kết bằng trải nghiệm đáng nhớ nhất.",
+    "explain": "**c** liệt kê các hoạt động chính trong ngày, **b** (\"In the evening\") nối tiếp theo thời gian, **a** (\"The most special experience\") khép lại bằng điểm nhấn của cả khóa học. Đặt **b** lên đầu sai vì **In the evening** không thể mở đầu khi chưa nói đến hoạt động ban ngày; đặt **a** lên đầu thì điểm nhấn xuất hiện trước cả phần giới thiệu khóa học.",
+    "vi": "Tôi đã tham gia một khóa học hè khó quên ở Mỹ. Chúng tôi tham quan khuôn viên trường, học tiếng Anh và tham gia hoạt động nhóm. Buổi tối, chúng tôi chơi cờ bàn và bi-a. Trải nghiệm đặc biệt nhất là lên đỉnh Trung tâm Rockefeller vì tôi có thể ngắm toàn cảnh thành phố bên dưới."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 12 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

@@ -1,0 +1,71 @@
+{
+ "title": "Câu III (1–4). Đặt câu hỏi cho phần gạch chân",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu hỏi cho phần gạch chân, bắt đầu bằng từ cho sẵn.",
+ "questions": [
+  {
+   "id": "e3_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Uncle Ho was born <u>on May 19th, 1890</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "When ______",
+   "answer": "When was Uncle Ho born?",
+   "acceptedAnswers": [
+    "When was Uncle Ho born?",
+    "was Uncle Ho born?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Nghệ An (đề chính thức)\nĐặt câu hỏi cho thời gian nên dùng When, đảo was lên trước chủ ngữ Uncle Ho và giữ nguyên động từ phân từ born.",
+   "hint": "Dùng câu hỏi Wh- với trợ động từ to be đảo lên trước chủ ngữ ở thì quá khứ đơn.",
+   "translation": "Dịch: Bác Hồ sinh khi nào?"
+  },
+  {
+   "id": "e3_2",
+   "number": 2,
+   "firstSentence": "Câu 2. <u>Yes</u>. I like Korean music.",
+   "keyword": "",
+   "secondSentenceTemplate": "Do ______",
+   "answer": "Do you like Korean music?",
+   "acceptedAnswers": [
+    "Do you like Korean music?",
+    "you like Korean music?"
+   ],
+   "explanation": "Phần gạch chân là Yes nên cần đặt câu hỏi Yes/No ở thì hiện tại đơn, đổi I thành you và giữ nguyên động từ like.",
+   "hint": "Chuyển câu khẳng định ở thì hiện tại đơn thành câu hỏi Yes/No với trợ động từ phù hợp.",
+   "translation": "Dịch: Bạn có thích nhạc Hàn Quốc không?"
+  },
+  {
+   "id": "e3_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Mr. Huy is going to <u>visit his friend</u> next Sunday.",
+   "keyword": "",
+   "secondSentenceTemplate": "What ______",
+   "answer": "What is Mr. Huy going to do next Sunday?",
+   "acceptedAnswers": [
+    "What is Mr. Huy going to do next Sunday?",
+    "is Mr. Huy going to do next Sunday?",
+    "What's Mr. Huy going to do next Sunday?",
+    "'s Mr. Huy going to do next Sunday?"
+   ],
+   "explanation": "Phần gạch chân chỉ hành động nên dùng What + is + chủ ngữ + going to do + trạng từ thời gian.",
+   "hint": "Dùng cấu trúc hỏi hành động dự định với be going to do.",
+   "translation": "Dịch: Chủ nhật tới ông Huy định làm gì?"
+  },
+  {
+   "id": "e3_4",
+   "number": 4,
+   "firstSentence": "Câu 4. My English pronunciation is <u>very bad</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "How ______",
+   "answer": "How is your English pronunciation?",
+   "acceptedAnswers": [
+    "How is your English pronunciation?",
+    "is your English pronunciation?",
+    "How's your English pronunciation?",
+    "'s your English pronunciation?"
+   ],
+   "explanation": "Phần gạch chân là tính từ mô tả mức độ nên dùng How is, đổi My thành your và giữ nguyên cụm English pronunciation.",
+   "hint": "Dùng How + to be + tính từ sở hữu đổi ngôi + danh từ để hỏi mức độ hoặc chất lượng.",
+   "translation": "Dịch: Phát âm tiếng Anh của bạn thế nào?"
+  }
+ ]
+}

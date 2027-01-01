@@ -1,0 +1,82 @@
+{
+ "title": "Câu VI (1–5). Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu có nghĩa, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. journey / The / home village / my / is / to / interesting. / very",
+   "keyword": "",
+   "secondSentenceTemplate": "The journey ______",
+   "answer": "The journey to my home village is very interesting.",
+   "acceptedAnswers": [
+    "The journey to my home village is very interesting.",
+    "to my home village is very interesting."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2014–2015, Sở GD&ĐT Hưng Yên (đề chính thức, đề chung)\nCâu ghép từ danh từ chính \"The journey\", cụm giới từ \"to my home village\", động từ \"is\" và tính từ \"very interesting\".",
+   "hint": "Dùng cấu trúc chủ ngữ + động từ to be + tính từ sau cụm danh từ chỉ quãng đường đi.",
+   "translation": "Dịch: Chuyến đi về quê tôi rất thú vị."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mr Ba / young. / used to / when / go swimming / was / he",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr Ba ______",
+   "answer": "Mr Ba used to go swimming when he was young.",
+   "acceptedAnswers": [
+    "Mr Ba used to go swimming when he was young.",
+    "used to go swimming when he was young."
+   ],
+   "explanation": "\"Used to + động từ nguyên mẫu\" diễn tả hành động lặp lại trong quá khứ nhưng nay không còn, đi kèm mệnh đề \"when he was young\".",
+   "hint": "Dùng \"used to + V\" để diễn tả thói quen trong quá khứ kết hợp mệnh đề trạng ngữ chỉ thời gian với \"when\".",
+   "translation": "Dịch: Bác Ba thường đi bơi khi bác còn trẻ."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. interested / playing / in / is / football. / My friend",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend ______",
+   "answer": "My friend is interested in playing football.",
+   "acceptedAnswers": [
+    "My friend is interested in playing football.",
+    "is interested in playing football."
+   ],
+   "explanation": "Sau giới từ \"in\" trong cụm \"be interested in\" phải dùng danh động từ (V-ing) là \"playing football\".",
+   "hint": "Dùng cấu trúc \"be interested in + V-ing\" để diễn tả sở thích.",
+   "translation": "Dịch: Bạn tôi thích chơi bóng đá."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. tired / he / now / because / Nam / is / stayed up / last night. / late",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam ______",
+   "answer": "Nam is tired now because he stayed up late last night.",
+   "acceptedAnswers": [
+    "Nam is tired now because he stayed up late last night.",
+    "is tired now because he stayed up late last night."
+   ],
+   "explanation": "Mệnh đề chính dùng thì hiện tại đơn \"is tired now\" và mệnh đề nguyên nhân dùng quá khứ đơn \"stayed up late last night\".",
+   "hint": "Dùng liên từ \"because\" để nối mệnh đề chỉ kết quả ở hiện tại với mệnh đề chỉ nguyên nhân ở quá khứ đơn.",
+   "translation": "Dịch: Bây giờ Nam mệt vì tối qua cậu ấy thức khuya."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 5. I / enough money, / had / If / buy / I / would / this book.",
+   "keyword": "",
+   "secondSentenceTemplate": "If I ______",
+   "answer": "If I had enough money, I would buy this book.",
+   "acceptedAnswers": [
+    "If I had enough money, I would buy this book.",
+    "had enough money, I would buy this book."
+   ],
+   "explanation": "Mệnh đề \"If\" chia quá khứ đơn \"had enough money\" và mệnh đề chính dùng \"would buy this book\".",
+   "hint": "Dùng câu điều kiện loại 2 với \"If + S + V2/ed, S + would + V\" để nói về giả định trái hiện tại.",
+   "translation": "Dịch: Nếu tôi có đủ tiền, tôi sẽ mua cuốn sách này."
+  }
+ ]
+}

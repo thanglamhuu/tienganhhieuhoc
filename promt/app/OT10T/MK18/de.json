@@ -8,34 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 18), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "4": "⚠️ Mơ hồ: \"On arrival\" cũng đúng, và với người bị vây quanh thì \"crowded by reporters\" (bị phóng viên chen lấn) có thể tự nhiên hơn \"crowded with\" → C cũng hợp lý. Giữ đáp án gốc B."
-  },
-  "E3": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "5": "⚠️ Mơ hồ: \"basic ingredients\" (D) cũng là cụm phổ biến và hợp nghĩa. Giữ đáp án gốc C."
-  },
-  "E6": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Giữ KEY (C), nhưng bài không nói đến tính \"bền vững\" (sustainable); D \"The Story of Amy Wyke\" cũng có thể bị chọn – phân vân."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -127,7 +100,7 @@
      [
       "At - by",
       "Upon - with",
-      "On - by",
+      "On - of",
       "At - with"
      ],
      "B"
@@ -304,7 +277,7 @@
       "easy",
       "normal",
       "base",
-      "basic"
+      "basically"
      ],
      "C"
     ],
@@ -401,7 +374,7 @@
       "Fashion Trends among The Youth",
       "Fast Fashion",
       "Second-hand Fashion - a Sustainable Way",
-      "The Story of Amy Wyke"
+      "Shopping in Chain Stores"
      ],
      "C"
     ],
@@ -511,16 +484,14 @@
  "gem_override": {
   "E2": {
    "4": {
-    "answer": "B",
-    "hint": "Upon arrival = ngay khi đến; crowded with = đông nghịt.",
-    "explain": "**Upon** arrival (ngay khi vừa đến) + be crowded **with** (đông kín, vây kín bởi). Đáp án gốc chọn B."
+    "explain": "**Upon arrival** = ngay khi vừa đến; **be crowded with** = bị vây kín bởi. **A**, **D** sai vì không nói *at arrival*; **C** sai giới từ (*crowded of*).",
+    "answer": "B"
    }
   },
   "E5": {
    "5": {
-    "answer": "C",
-    "hint": "Chỗ trống bổ nghĩa cho \"ingredients\": nước tương, nước mắm, bạc hà, húng quế là những nguyên liệu làm nên hương vị chính của món ăn.",
-    "explain": "**base ingredients** – nguyên liệu nền tạo hương vị chính (nước tương, nước mắm, rau thơm). easy/normal không đi với ingredients theo nghĩa này."
+    "explain": "**base ingredients** = nguyên liệu nền tạo hương vị chính (nước tương, nước mắm, rau thơm). **easy**, **normal** không đi với *ingredients* theo nghĩa này; **basically** là trạng từ, không đứng trước danh từ.",
+    "answer": "C"
    }
   },
   "E7": {
@@ -528,7 +499,51 @@
     "answer": "B",
     "hint": "Đoạn 3: \"Amy is more optimistic\" và kết bằng \"which is great\".",
     "explain": "Sự lo ngại \"might run out of clothes\" là của tác giả; Amy thì lạc quan và nói \"**which is great**\", không bày tỏ nghi ngờ nào → **wholly optimistic**."
+   },
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Xác định chủ đề xuyên suốt cả ba đoạn: loại quần áo mà Amy kinh doanh và tương lai của nó.",
+    "explain": "Bài nói về việc kinh doanh quần áo cũ (\"the trend in second-hand clothing\"), các bài học của Amy và tương lai của thị trường này với xu hướng tái chế, thiết kế lại đồ cũ, nên **C** phù hợp nhất. **A** sai vì bài không nói riêng về giới trẻ, **B** (thời trang nhanh) trái với nội dung, **D** nói về chuỗi cửa hàng — thứ mà bài cho là đã làm mai một việc tự may vá.",
+    "vi": "Câu 31. Tiêu đề phù hợp nhất cho bài đọc là gì? — C. Thời trang đồ cũ – một lối đi bền vững."
    }
+  },
+  "E6": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Khi chuyển ý nghĩ sang gián tiếp, nhớ lùi thì và đổi trạng từ chỉ thời gian.",
+    "explain": "Câu gián tiếp cần **wondered what he should make** (shall → should) và **tonight → that night**, nên **B** đúng. **D** giữ nguyên **tonight** nên sai; **A** lùi sai thành **should have made**; **C** có cụm **thought to wonder** sai và cũng giữ **tonight**.",
+    "vi": "Daniel tự hỏi không biết nên nấu món gì cho bữa tối hôm đó."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Mơ hồ: \"On arrival\" cũng đúng, và với người bị vây quanh thì \"crowded by reporters\" (bị phóng viên chen lấn) có thể tự nhiên hơn \"crowded with\" → C cũng hợp lý. Giữ đáp án gốc B."
+  },
+  "E3": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "5": "⚠️ Mơ hồ: \"basic ingredients\" (D) cũng là cụm phổ biến và hợp nghĩa. Giữ đáp án gốc C."
+  },
+  "E6": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Giữ KEY (C), nhưng bài không nói đến tính \"bền vững\" (sustainable); D \"The Story of Amy Wyke\" cũng có thể bị chọn – phân vân."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 18 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

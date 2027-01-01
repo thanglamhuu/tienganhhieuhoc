@@ -1,5 +1,5 @@
 {
- "lesson": "Bộ 40 đề luyện vào 10 – Practice Test số 03",
+ "lesson": "Đề luyện vào 10 – Practice Test số 03",
  "order": 903,
  "description": "Đề luyện thi vào lớp 10 (đề thi thử số 3, form TP.HCM 40 câu, 2021–2022): 28 câu trắc nghiệm (ngữ âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu True/False) và 12 câu tự luận (dạng đúng của từ, sắp xếp câu, viết lại câu).",
  "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/PRACTICES TEST 3.docx (đề + đáp án cuối tệp)",
@@ -9,44 +9,7 @@
   "Câu 3–4 (trọng âm) đề gốc không gạch chân.",
   "Không bỏ câu nào (đề không có phần nghe, không có viết đoạn văn)."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E2": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E3": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022) ⚠️ Câu gốc có vẻ thiếu từ sau chỗ trống (kiểu “… ___ affairs”); giữ key A (current)."
-  },
-  "E4": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E5": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E6": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E7": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E8": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  },
-  "E9": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
-  }
- },
- "corrections": {
-  "E3": {
-   "7": "unit → until"
-  },
-  "E7": {
-   "3": "We’re had → We’ve had",
-   "4": "The books tries → The book tries"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -111,7 +74,7 @@
    "instruction": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
    "items": [
     [
-     "Câu 5. When I was in the university my studies were devoted almost entirely to ___",
+     "Câu 5. When I was in the university my studies were devoted almost entirely to ___ affairs.",
      [
       "current",
       "present",
@@ -481,5 +444,54 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022) ⚠️ Câu gốc có vẻ thiếu từ sau chỗ trống (kiểu “… ___ affairs”); giữ key A (current)."
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  },
+  "E9": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Practice Test số 03 (form TP.HCM 40 câu, 2021–2022)"
+  }
+ },
+ "corrections_internal": {
+  "E3": {
+   "7": "unit → until"
+  },
+  "E7": {
+   "3": "We’re had → We’ve had",
+   "4": "The books tries → The book tries"
+  }
+ },
+ "gem_override": {
+  "E3": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Chỗ trống đứng trước danh từ affairs; hãy nhớ cụm từ cố định chỉ các vấn đề thời sự.",
+    "explain": "**current affairs** là cụm cố định nghĩa là các vấn đề thời sự. **present** không kết hợp với *affairs* theo nghĩa này; **nowadays** là trạng từ, không đứng trước danh từ; **contemporary** (đương đại) thường đi với *art, music, literature*, không tạo thành cụm quen dùng với *affairs*.",
+    "vi": "Khi tôi học đại học, việc học của tôi gần như hoàn toàn dành cho các vấn đề thời sự."
+   }
+  }
+ }
 }

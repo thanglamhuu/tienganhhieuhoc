@@ -7,34 +7,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 6), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "4": "⚠️ Bảng đáp án gốc ghi D (out), nhưng \"watch out collapsed pavement\" sai ngữ pháp (phải là \"watch out for\"); bản gốc Red Cross ghi \"watch for collapsed pavement\" → đúng là C (for)."
-  },
-  "E4": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "6": "⚠️ Đề gốc có A (\"Our cars are faster, but our driving speed has decreased\") và C (\"People had more patience in the past…\") cũng đúng theo bài → sửa A, C thành ý sai để chỉ còn D đúng theo KEY."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -506,5 +479,44 @@
    ],
    "passage": "Jungle, evolving from a two-man project to an acclaimed eight-piece band (37) ___. Their fourth album, Volcano, (38) ___, and they are currently touring arenas with a diverse setlist featuring hits from their career. (39) ___, Jungle's visual elements have played a crucial role in their identity, but their current live performances have shifted focus to the music. (40) ___. Jungle's commitment to showcasing lesser-known rappers and their creative videography is evident in their recordings, but live shows have missed some of these elements, resulting in a solid yet less ambitious performance compared to their innovative studio work."
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Bảng đáp án gốc ghi D (out), nhưng \"watch out collapsed pavement\" sai ngữ pháp (phải là \"watch out for\"); bản gốc Red Cross ghi \"watch for collapsed pavement\" → đúng là C (for)."
+  },
+  "E4": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "6": "⚠️ Đề gốc có A (\"Our cars are faster, but our driving speed has decreased\") và C (\"People had more patience in the past…\") cũng đúng theo bài → sửa A, C thành ý sai để chỉ còn D đúng theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 6 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "gem_override": {
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Chú ý đại từ \"They\" ở câu b phải có danh từ chỉ người đứng trước nó.",
+    "explain": "**a** (\"Even Kent...\") nối tiếp ngay các vùng thấy cực quang rõ nhất ở câu dẫn. Sau đó **c** giới thiệu **Meteorologists**, rồi **b** dùng **They** để chỉ các nhà khí tượng đưa ra lời khuyên. Đặt **b** trước **c** thì **They** không có đối tượng để thay thế.",
+    "vi": "…Cực quang sáng nhất ở Scotland, Bắc Ireland và miền Bắc nước Anh. Ngay cả Kent cũng thoáng thấy sắc màu mờ nhạt. Các nhà khí tượng cho rằng một đợt yếu hơn có thể xuất hiện vào thứ Sáu. Họ khuyên mọi người nhìn về hướng bắc và dùng máy ảnh để quan sát rõ nhất."
+   }
+  }
+ }
 }

@@ -1,0 +1,45 @@
+{
+ "title": "Câu VI (1–2). Viết câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng từ gợi ý viết câu hoàn chỉnh, không thay đổi trật tự từ.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Yesterday / Mrs. Nga / suggest / go / beach.",
+   "keyword": "",
+   "secondSentenceTemplate": "Yesterday ______",
+   "answer": "Yesterday, Mrs. Nga suggested going to the beach.",
+   "acceptedAnswers": [
+    "Yesterday, Mrs. Nga suggested going to the beach.",
+    ", Mrs. Nga suggested going to the beach.",
+    "Yesterday Mrs. Nga suggested going to the beach.",
+    "Mrs. Nga suggested going to the beach.",
+    "Yesterday, Mrs. Nga suggested that we should go to the beach.",
+    ", Mrs. Nga suggested that we should go to the beach.",
+    "Yesterday, Mrs. Nga suggested that we go to the beach.",
+    ", Mrs. Nga suggested that we go to the beach."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Nghệ An (đề chính thức)\nDấu hiệu 'Yesterday' yêu cầu động từ chính 'suggest' ở thì quá khứ đơn ('suggested'). Sau 'suggest' có thể dùng 'V-ing' hoặc mệnh đề '(that) + S + (should) + V'.",
+   "hint": "Chia quá khứ đơn cho 'suggest' và dùng cấu trúc gợi ý (V-ing hoặc that-clause).",
+   "translation": "Dịch: Hôm qua, bà Nga đã gợi ý đi biển."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. My sister / want / become / good doctor / future.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister ______",
+   "answer": "My sister wants to become a good doctor in future.",
+   "acceptedAnswers": [
+    "My sister wants to become a good doctor in future.",
+    "wants to become a good doctor in future.",
+    "My sister wants to become a good doctor in the future.",
+    "wants to become a good doctor in the future."
+   ],
+   "explanation": "Chủ ngữ số ít 'My sister' đi với 'wants to become', trước danh từ đếm được số ít 'good doctor' có 'a'. Cụm chỉ tương lai chuẩn là 'in the future'.",
+   "hint": "Dùng cấu trúc 'want to V' ở hiện tại đơn và cụm trạng từ chỉ tương lai có mạo từ.",
+   "translation": "Dịch: Chị/em gái tôi muốn trở thành một bác sĩ giỏi trong tương lai."
+  }
+ ]
+}

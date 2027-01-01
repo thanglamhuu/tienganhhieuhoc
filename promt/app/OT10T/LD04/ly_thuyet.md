@@ -1,6 +1,6 @@
-# Bộ 40 đề luyện vào 10 – Practice Test số 04
+# Đề luyện vào 10 – Practice Test số 04
 
-**Nguồn:** Bộ 40 đề thi Tiếng Anh vào 10, tệp “PRACTICES TEST 4” (Đề thi thử số 4, đề luyện 2021–2022 theo form TP.HCM, có đáp án). **Thời gian:** 90 phút · 40 câu.
+**Thời gian:** 90 phút · 40 câu.
 
 | Câu | Dạng bài | Kiểu |
 |---|---|---|

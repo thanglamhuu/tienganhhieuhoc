@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: \"developed\" (C, nội động từ) cũng đúng ngữ pháp và nghĩa. Giữ đáp án gốc A (was developed)."
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -232,7 +206,7 @@
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Once these small goals become part of your routine, you can gradually add new goals.\nb. For example, limiting eating out to twice a week or incorporating weightlifting into your exercise routine.\nc. By doing this, you can monitor your progress and ensure that you stay on track.",
      [
       "b – c – a",
-      "c – b – a",
+      "b – a – c",
       "c – a – b",
       "a – c – b"
      ],
@@ -272,7 +246,7 @@
      [
       "was developed",
       "is developed",
-      "developed",
+      "developing",
       "will developed"
      ],
      "A"
@@ -509,10 +483,45 @@
  "gem_override": {
   "E5": {
    "2": {
-    "answer": "A",
-    "hint": "Mốc \"in the 20th century\" đã qua; chủ ngữ \"it\" (hình thức du lịch hàng không) do con người phát triển.",
-    "explain": "Mốc quá khứ *in the 20th century* và hình thức vận tải này được con người phát triển → bị động quá khứ **was developed**. **is developed** sai thì, **will developed** sai ngữ pháp. **developed** (nội động từ \"phát triển\") cũng có thể chấp nhận, nhưng đáp án của đề là **was developed**."
+    "explain": "Mốc quá khứ *in the 20th century*, hình thức vận tải này được con người phát triển → bị động quá khứ **was developed**. **is developed** sai thì, **developing** thiếu trợ động từ, **will developed** sai ngữ pháp.",
+    "answer": "A"
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Tìm câu có cụm \"By doing this\" chỉ lại việc viết nhật ký hoặc dùng ứng dụng ở câu dẫn.",
+    "explain": "**c** phải đứng ngay sau câu dẫn vì **By doing this** chỉ việc ghi nhật ký/dùng ứng dụng theo dõi; **a** nói khi các mục tiêu nhỏ thành thói quen thì thêm mục tiêu mới; **b** (\"For example...\") minh họa những mục tiêu mới đó. Các thứ tự không bắt đầu bằng **c** làm **By doing this** bị tách khỏi hành động nó thay thế.",
+    "vi": "Viết nhật ký hoặc dùng ứng dụng theo dõi trên điện thoại là cách tuyệt vời để đạt mục tiêu. Nhờ vậy, bạn có thể theo dõi tiến độ và giữ đúng hướng. Khi các mục tiêu nhỏ đã thành thói quen, bạn có thể dần thêm mục tiêu mới, chẳng hạn hạn chế ăn ngoài còn hai lần một tuần hoặc thêm cử tạ vào lịch tập."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"developed\" (C, nội động từ) cũng đúng ngữ pháp và nghĩa. Giữ đáp án gốc A (was developed)."
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 17 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

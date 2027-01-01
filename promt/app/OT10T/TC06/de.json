@@ -7,35 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
-   "4": "⚠️ Mơ hồ: \"at the City Museum shop\" (A) cũng đúng. Giữ đáp án gốc D (in)."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: \"I will never forget it.\" (D) cũng hợp, thậm chí sát ý \"unforgettable / exciting experiences\". Giữ đáp án gốc A."
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
-   "4": "⚠️ Đáp án gốc ghi B, đúng là D vì câu trước đã nói về cơ thể (overweight), \"also\" chỉ một thay đổi khác, câu sau nói về khả năng tập trung → brains."
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -214,7 +186,7 @@
     [
      "Câu 16. Chỗ trống (16)",
      [
-      "at",
+      "of",
       "to",
       "by",
       "in"
@@ -246,7 +218,7 @@
       "It was so relaxing.",
       "I am looking forward to seeing them.",
       "I will come back in the future.",
-      "I will never forget it."
+      "I didn't enjoy it at all."
      ],
      "A"
     ]
@@ -516,17 +488,44 @@
     "explain": "**another language** = một ngôn ngữ khác (ngoài tiếng mẹ đẻ/tiếng Anh), khớp với câu sau cần người nói tiếng Pháp, Tây Ban Nha hoặc Đức. **any language** và **a language** vô nghĩa vì ai cũng nói được ít nhất một ngôn ngữ; **some** không đi với danh từ đếm được số ít trong câu hỏi này."
    },
    "4": {
-    "answer": "D",
-    "hint": "Chọn giới từ chỉ vị trí làm việc bên trong cửa hàng của bảo tàng.",
-    "explain": "**in the City Museum shop** = làm việc trong cửa hàng của bảo tàng. **to** chỉ hướng, **by** chỉ bên cạnh/phương tiện. **at** cũng có thể dùng với địa điểm, nhưng đáp án của đề là **in**."
+    "explain": "**in the City Museum shop** = làm việc trong cửa hàng của bảo tàng. **of** không chỉ nơi làm việc, **to** chỉ hướng, **by** chỉ bên cạnh/phương tiện.",
+    "answer": "D"
    }
   },
   "E4": {
    "2": {
-    "answer": "A",
-    "hint": "Chọn câu nhận xét chung về chuyến đi, hợp với câu \"I haven't had many exciting experiences like that before.\"",
-    "explain": "**It was so relaxing.** khép lại đoạn bằng cảm nhận chung về chuyến cắm trại. **B** (mong gặp lại \"them\") không có người nào được nhắc đến, **C** nói về dự định. **D** cũng hợp nghĩa nhưng đáp án của đề là **A**."
+    "explain": "**It was so relaxing.** khép lại đoạn bằng cảm nhận chung về chuyến cắm trại. **B** (mong gặp lại \"them\") không có ai được nhắc đến, **C** nói về dự định, **D** mâu thuẫn với *exciting experiences*.",
+    "answer": "A"
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Mơ hồ: \"at the City Museum shop\" (A) cũng đúng. Giữ đáp án gốc D (in)."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"I will never forget it.\" (D) cũng hợp, thậm chí sát ý \"unforgettable / exciting experiences\". Giữ đáp án gốc A."
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Đáp án gốc ghi B, đúng là D vì câu trước đã nói về cơ thể (overweight), \"also\" chỉ một thay đổi khác, câu sau nói về khả năng tập trung → brains."
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 6 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

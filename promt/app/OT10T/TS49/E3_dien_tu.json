@@ -1,0 +1,69 @@
+{
+ "title": "Bài III (câu 1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Cho dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e3_1",
+   "sentence": "Câu 1. The accident happened because he drove [gap]. (care)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "carelessly"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2008–2009 (đợt 2, ngày 22/6/2008), Sở GD&ĐT Bắc Giang (đề chính thức) Động từ \"drove\" cần trạng từ bổ nghĩa, và ngữ cảnh \"accident\" (tai nạn) đòi hỏi nghĩa tiêu cực nên chọn \"carelessly\" (một cách bất cẩn)."
+    }
+   ],
+   "hint": "Vị trí sau động từ thường (drove) cần trạng từ chỉ thể thức kết hợp với ngữ cảnh gây ra tai nạn.",
+   "translation": "Dịch: Vụ tai nạn xảy ra vì anh ấy đã lái xe một cách bất cẩn."
+  },
+  {
+   "id": "e3_2",
+   "sentence": "Câu 2. We often take part in many [gap] activities at school. (culture)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "cultural"
+     ],
+     "explanation": "Trước danh từ \"activities\" cần một tính từ; chuyển danh từ \"culture\" thành \"cultural\" để chỉ các hoạt động thuộc về văn hóa."
+    }
+   ],
+   "hint": "Chỗ trống đứng trước danh từ \"activities\" nên cần tính từ để bổ nghĩa.",
+   "translation": "Dịch: Chúng tôi thường tham gia nhiều hoạt động văn hóa ở trường."
+  },
+  {
+   "id": "e3_3",
+   "sentence": "Câu 3. The Internet has helped students study more [gap]. (effective)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "effectively"
+     ],
+     "explanation": "Từ gốc \"effective\" đã là tính từ nên cần thêm hậu tố \"-ly\" thành trạng từ \"effectively\" để bổ nghĩa cho động từ \"study\"."
+    }
+   ],
+   "hint": "Sau \"study more\" cần một trạng từ để chỉ cách thức học tập.",
+   "translation": "Dịch: Internet đã giúp học sinh học tập hiệu quả hơn."
+  },
+  {
+   "id": "e3_4",
+   "sentence": "Câu 4. I bought an [gap] book last Sunday. (interest)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "interesting"
+     ],
+     "explanation": "Danh từ \"book\" là vật gây ra hứng thú nên dùng tính từ đuôi \"-ing\" là \"interesting\" (thú vị)."
+    }
+   ],
+   "hint": "Chỗ trống đứng trước danh từ chỉ vật \"book\" nên cần tính từ mang nghĩa chủ động/gây ra cảm xúc.",
+   "translation": "Dịch: Chủ nhật tuần trước tôi đã mua một cuốn sách thú vị."
+  }
+ ]
+}

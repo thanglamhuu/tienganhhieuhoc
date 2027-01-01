@@ -7,34 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: \"Experience the daily life\" (D) cũng tự nhiên. Giữ đáp án gốc C (Observe)."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026",
-   "6": "⚠️ Đề gốc bị thiếu phương án câu 24 (chỉ có chỗ trống (24) trong đoạn văn). Người soạn bổ sung 4 phương án theo từ loại; đáp án B (reasonable) khớp KEY."
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -196,7 +169,7 @@
       "Discover",
       "Appreciate",
       "Observe",
-      "Experience"
+      "Repair"
      ],
      "C"
     ],
@@ -510,9 +483,8 @@
  "gem_override": {
   "E3": {
    "2": {
-    "answer": "C",
-    "hint": "Chọn động từ phù hợp với hoạt động của khách khi đi thuyền qua chợ nổi, nhìn người dân buôn bán trên sông.",
-    "explain": "**Observe** (quan sát): khách du lịch đi thuyền ngắm nhìn đời sống thường ngày của người dân trên sông. **Discover** (khám phá ra điều chưa biết), **appreciate** (trân trọng) ít hợp; **experience** (trải nghiệm) cũng có thể dùng nhưng đáp án của đề là **observe**."
+    "explain": "**Observe the daily life** = quan sát đời sống thường ngày của người dân trên sông. **Discover** (khám phá điều chưa biết) và **appreciate** (trân trọng) ít hợp; **repair** (sửa chữa) sai nghĩa.",
+    "answer": "C"
    }
   },
   "E7": {
@@ -521,6 +493,34 @@
     "hint": "Tìm câu nói về việc tiết kiệm nước ở đoạn 1: câu đó giới thiệu tiết kiệm nước là một cách để làm gì?",
     "explain": "**D** đúng vì bài viết nêu tiết kiệm nước là một cách để bảo vệ môi trường (căn cứ: 'Another way to protect the environment is to save water.'). A, B và C không được đề cập trực tiếp làm lý do dùng nước hiệu quả."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"Experience the daily life\" (D) cũng tự nhiên. Giữ đáp án gốc C (Observe)."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026",
+   "6": "⚠️ Đề gốc bị thiếu phương án câu 24 (chỉ có chỗ trống (24) trong đoạn văn). Người soạn bổ sung 4 phương án theo từ loại; đáp án B (reasonable) khớp KEY."
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 1 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

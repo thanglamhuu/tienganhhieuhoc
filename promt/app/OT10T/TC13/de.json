@@ -7,32 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -231,7 +206,7 @@
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Learning then depended mostly on our teachers and textbooks.\nb. I learned simply by taking notes during class, memorising them, and doing the homework.\nc. We had no library or lab and the nearest bookshop was six kilometres away.",
      [
       "b – c – a",
-      "c – a – b",
+      "b – a – c",
       "c – b – a",
       "a – c – b"
      ],
@@ -504,5 +479,42 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 13 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "gem_override": {
+  "E4": {
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Bắt đầu bằng nhận xét chung về việc học thời đó, sau đó giải thích lý do và cách học cụ thể.",
+    "explain": "**a** nêu khái quát việc học \"then\" chủ yếu dựa vào thầy cô và sách giáo khoa; **c** giải thích lý do (không có thư viện, phòng thí nghiệm, hiệu sách ở xa); **b** nói cách học cụ thể của bản thân. Đặt **b** lên đầu sai vì cách học cụ thể xuất hiện trước khi nêu hoàn cảnh; **c – b – a** tách lời giải thích khỏi ý khái quát mà nó giải thích.",
+    "vi": "…Ngày nào tôi cũng dậy sớm đi bộ đến trường. Việc học khi ấy chủ yếu dựa vào thầy cô và sách giáo khoa. Chúng tôi không có thư viện hay phòng thí nghiệm, hiệu sách gần nhất cách sáu cây số. Tôi học đơn giản bằng cách ghi chép trên lớp, học thuộc và làm bài tập về nhà."
+   }
+  }
+ }
 }

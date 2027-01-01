@@ -8,33 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 5), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "5": "⚠️ Đề gốc có phương án A \"activate\" cũng đồng nghĩa với \"stimulate\" (hai đáp án đúng) → đổi A thành \"calm\" để chỉ còn đáp án B (encourage) theo KEY."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -400,7 +374,7 @@
       "Daily Dangers",
       "Everything Bad is Good for You",
       "Too Little Too Much",
-      "Best in Small Doses"
+      "Healthy Eating Habits"
      ],
      "B"
     ],
@@ -440,7 +414,7 @@
       "calm",
       "encourage",
       "delay",
-      "trigger"
+      "weaken"
      ],
      "B"
     ],
@@ -520,7 +494,66 @@
     "answer": "B",
     "hint": "Sau \"While ... ,\" cần một mệnh đề đầy đủ, bắt đầu bằng chữ thường.",
     "explain": "\"While some cities ... voluntary agreements, **the Hague's ban is legally binding** ...\" – đối lập: các nơi khác chỉ là thỏa thuận tự nguyện, còn lệnh cấm của The Hague có tính ràng buộc pháp lý. Phương án A và D là câu độc lập viết hoa, không nối được sau dấu phẩy; C là mệnh đề quan hệ."
+   },
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Vị trí (37) nằm ngay sau phần mô tả lệnh cấm, cần một câu nói về bối cảnh của động thái này.",
+    "explain": "Câu **D** (\"This move follows a call from UN Secretary-General...\") dùng **This move** để chỉ lại lệnh cấm vừa nêu, nên đứng ngay sau đó hợp lý. **B** viết thường đầu câu, là vế chính sau **While...** ở chỗ (38); **C** là mệnh đề quan hệ cho chỗ (39); **A** mang ý kết luận, hợp với chỗ (40) ở cuối đoạn.",
+    "vi": "Động thái này diễn ra sau lời kêu gọi của Tổng Thư ký Liên Hợp Quốc Antonio Guterres hồi đầu năm, đề nghị các chính phủ áp dụng lệnh cấm tương tự như đối với thuốc lá."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Tiếp nối thao tác nướng kẹo dẻo ở câu dẫn trước, rồi mới chuyển sang lịch sử món ăn theo thứ tự thời gian.",
+    "explain": "Câu dẫn đang tả cách làm nên **c** (\"When it's toasted...\") nối tiếp ngay việc nướng kẹo dẻo. Sau đó **b** nêu lần đầu món này xuất hiện (thập niên 1920), rồi **a** với **later** kể việc Hướng đạo sinh nữ phổ biến và đặt tên. Các thứ tự đặt **b** hoặc **a** lên đầu làm đứt mạch hướng dẫn cách làm.",
+    "vi": "…nướng kẹo dẻo trên lửa. Khi kẹo chín vừa ý, kẹp nó giữa hai miếng bánh quy graham cùng ít sô-cô-la. Món s'more xuất hiện lần đầu trong một cuốn sách nấu ăn thập niên 1920 với tên “bánh kẹp graham”. Về sau, các nữ Hướng đạo sinh làm nó phổ biến và gọi là “some more”, rồi thành “s'more”."
+   }
+  },
+  "E7": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Tìm điểm chung của cả ba thứ: người ta thường nghĩ chúng có hại nhưng bài lại chỉ ra điều gì.",
+    "explain": "Cả ba đoạn đều nói những thứ bị coi là có hại (cà phê, ánh nắng, trò chơi điện tử) thực ra lại có lợi: \"drinking coffee helps to prevent some illnesses\", \"these games can help us learn important skills\", nên **Everything Bad is Good for You** phù hợp nhất. **Daily Dangers** chỉ nói mặt hại, **Too Little Too Much** mơ hồ, **Healthy Eating Habits** sai vì bài không bàn về chế độ ăn.",
+    "vi": "Câu 31. Tiêu đề phù hợp nhất cho bài đọc là gì? — B. Mọi thứ có hại đều tốt cho bạn."
+   },
+   "5": {
+    "answer": "B",
+    "check": "",
+    "hint": "Đọc câu \"computer games ___ the brain\" và nghĩ xem trò chơi tác động thế nào đến hoạt động của não.",
+    "explain": "**Stimulate** nghĩa là kích thích, thúc đẩy hoạt động, gần nghĩa nhất với **encourage**; căn cứ: \"computer games stimulate the brain and... people who often play them are probably better at solving problems\". **Calm** (làm dịu), **delay** (trì hoãn) và **weaken** (làm suy yếu) đều mang nghĩa ngược lại.",
+    "vi": "Từ “stimulate” (kích thích) gần nghĩa nhất với B. encourage (khuyến khích, thúc đẩy)."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "5": "⚠️ Đề gốc có phương án A \"activate\" cũng đồng nghĩa với \"stimulate\" (hai đáp án đúng) → đổi A thành \"calm\" để chỉ còn đáp án B (encourage) theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 5 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

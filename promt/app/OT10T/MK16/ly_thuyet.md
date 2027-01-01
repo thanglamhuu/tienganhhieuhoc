@@ -1,7 +1,5 @@
 # Đề mock số 16
 
-📌 Nguồn: bộ "100 đề ôn thi vào 10 Hà Nội" – phần 25 đề mock (MOCK TEST 16); đáp án theo KEY kèm sách, đã tự giải lại để đối chiếu.
-
 ⏱️ Thời gian: **60 phút** – **40 câu trắc nghiệm** (form đề thi vào 10 Hà Nội).
 
 | Câu | Dạng bài |

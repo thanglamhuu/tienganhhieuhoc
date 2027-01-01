@@ -1,0 +1,71 @@
+{
+ "title": "Phần IV (câu 1–4). Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. How many regions is Malaysia divided into?",
+   "keyword": "",
+   "secondSentenceTemplate": "Malaysia is divided into ______",
+   "answer": "Malaysia is divided into two regions.",
+   "acceptedAnswers": [
+    "Malaysia is divided into two regions.",
+    "two regions.",
+    "Malaysia is divided into two regions, known as West Malaysia and East Malaysia.",
+    "two regions, known as West Malaysia and East Malaysia."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT Đà Nẵng, khóa ngày 21/06/2010 (năm học 2010–2011), ghi “ĐỀ CHÍNH THỨC”\nCâu hỏi hỏi số lượng nên dùng cấu trúc bị động 'be divided into + số lượng/danh từ'. Có thể thêm cụm phân từ quá khứ 'known as...' để nêu rõ tên hai vùng theo đoạn văn.",
+   "hint": "Dùng cấu trúc bị động hiện tại đơn với cụm số lượng và mệnh đề phân từ rút gọn để trả lời trực tiếp câu hỏi How many.",
+   "translation": "Dịch: Malaysia được chia thành hai khu vực, được gọi là Tây Malaysia và Đông Malaysia."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. What is the capital of Malaysia?",
+   "keyword": "",
+   "secondSentenceTemplate": "The capital of Malaysia is ______",
+   "answer": "The capital of Malaysia is Kuala Lumpur.",
+   "acceptedAnswers": [
+    "The capital of Malaysia is Kuala Lumpur.",
+    "Kuala Lumpur."
+   ],
+   "explanation": "Đây là câu trả lời trực tiếp dạng 'S + be + tên riêng' lấy thông tin từ câu thứ ba của đoạn văn. Cấu trúc đơn giản, không cần biến đổi động từ.",
+   "hint": "Điền tên riêng đóng vai trò bổ ngữ sau động từ to be ở thì hiện tại đơn.",
+   "translation": "Dịch: Thủ đô của Malaysia là Kuala Lumpur."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. In which year did Malaysia have a population of over 22 million?",
+   "keyword": "",
+   "secondSentenceTemplate": "Malaysia had ______",
+   "answer": "Malaysia had a population of over 22 million in 2001.",
+   "acceptedAnswers": [
+    "Malaysia had a population of over 22 million in 2001.",
+    "a population of over 22 million in 2001.",
+    "Malaysia had a population of over 22 million in the year 2001.",
+    "a population of over 22 million in the year 2001."
+   ],
+   "explanation": "Câu hỏi dùng trợ động từ 'did' nên câu trả lời chia quá khứ đơn 'had'. Đặt cụm thời gian 'in 2001' hoặc 'in the year 2001' ở cuối câu để hoàn chỉnh ý.",
+   "hint": "Dùng thì quá khứ đơn với cấu trúc 'have a population of + số lượng' kèm trạng ngữ chỉ thời gian ở cuối câu.",
+   "translation": "Dịch: Malaysia có dân số hơn 22 triệu người vào năm 2001."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Is Bahasa Malaysia the national language of Malaysia?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes, ______",
+   "answer": "Yes, it is.",
+   "acceptedAnswers": [
+    "Yes, it is.",
+    "it is."
+   ],
+   "explanation": "Với câu hỏi Yes/No bắt đầu bằng 'Is', câu trả lời ngắn chuẩn là 'Yes, + đại từ nhân xưng + is'. Trong văn viết trang trọng hơn có thể lặp lại đầy đủ chủ ngữ và vị ngữ.",
+   "hint": "Dùng câu trả lời ngắn khẳng định phù hợp với chủ ngữ số ít và động từ to be 'is' ở đầu câu hỏi.",
+   "translation": "Dịch: Đúng vậy, nó là ngôn ngữ quốc gia."
+  }
+ ]
+}

@@ -8,32 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 16), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E8": {
-   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -230,7 +205,7 @@
     [
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Each part lasts forty-five minutes.\nb. A football match often has two parts.\nc. The first part is the first half and the second part is the second half.",
      [
-      "b-c-a",
+      "a-b-c",
       "b-a-c",
       "a-c-b",
       "c-b-a"
@@ -520,6 +495,41 @@
     "hint": "So sánh kép: The + so sánh hơn ..., the + so sánh hơn ...",
     "explain": "\"The more words you understand, **the better** you will be able to read\" – càng biết nhiều từ, càng đọc **tốt** hơn (well → better). \"the best\" sai cấu trúc; \"more and more\" không dùng trong so sánh kép."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Bắt đầu bằng câu giới thiệu trận đấu gồm mấy phần, rồi mới nói chi tiết về từng phần.",
+    "explain": "**b** nêu trận bóng có hai phần, **a** (\"Each part...\") nói thời lượng mỗi phần, rồi **c** gọi tên phần đầu và phần sau. Thứ tự đặt **a** hoặc **c** lên đầu sai vì **Each part** và **The first part** cần câu **b** giới thiệu \"two parts\" trước.",
+    "vi": "…Một trận bóng đá thường có hai phần. Mỗi phần kéo dài 45 phút. Phần đầu là hiệp một và phần sau là hiệp hai."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E8": {
+   "1": "📌 Đề mock số 16 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

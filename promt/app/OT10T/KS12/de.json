@@ -1,5 +1,5 @@
 {
- "lesson": "Đề khảo sát THCS Trung Hòa (Cầu Giấy) 2026–2027 – đề minh họa",
+ "lesson": "Đề khảo sát 2026–2027 – số 12",
  "order": 212,
  "description": "Đề 40 câu trắc nghiệm theo form tuyển sinh vào 10 Hà Nội (60 phút).",
  "source": "ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 84-87",
@@ -8,38 +8,7 @@
   "Đáp án lấy theo phần tô đỏ/gạch chân chữ cái trong đề (tr. 84–87), đã tự giải lại toàn bộ; câu 31 trích lại từ gạch chân chữ C.",
   "⚠️ Câu 27: chỉnh phương án B để chỉ còn một đáp án."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E2": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E3": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E4": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E5": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E6": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "3": "⚠️ Đề gốc có phương án B \"The floodwaters rose rapidly when the first rescue boat arrived.\" cũng đúng ngữ pháp như đáp án C → đổi B thành \"...arrives\" (sai thì) để chỉ còn đáp án C."
-  },
-  "E7": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E8": {
-   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  }
- },
- "corrections": {
-  "E6": {
-   "3": "B: arrived → arrives"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -354,7 +323,7 @@
      [
       "The floodwaters rose rapidly when the first rescue boat was arriving.",
       "The floodwaters rose rapidly when the first rescue boat arrives.",
-      "The floodwater was rising rapidly when the first rescue boat arrived.",
+      "The floodwaters were rising rapidly when the first rescue boat arrived.",
       "The floodwaters rose rapidly when first rescue boat arrived."
      ],
      "C"
@@ -515,6 +484,47 @@
    "5": {
     "hint": "Đại từ They ở đoạn 3 thay cho chủ ngữ của câu ngay trước nó (loại mua bằng hình thức điện tử, giá rẻ)."
    }
+  },
+  "E6": {
+   "3": {
+    "answer": "C",
+    "check": "",
+    "hint": "Một hành động đang diễn ra thì hành động khác xen vào: hãy chọn cách phối thì phù hợp và kiểm tra mạo từ trước first.",
+    "explain": "Hành động đang diễn ra (nước lũ dâng) chia **quá khứ tiếp diễn** *were rising*, hành động xen vào (thuyền tới) chia **quá khứ đơn** *arrived*, và cần mạo từ **the** trước *first*. **A** đảo ngược cách chia thì (*was arriving*); **B** dùng sai hiện tại đơn *arrives*; **D** thiếu *the* trước *first rescue boat*.",
+    "vi": "Nước lũ đang dâng nhanh thì chiếc thuyền cứu hộ đầu tiên tới."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E2": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E3": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E4": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E5": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E6": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "3": "⚠️ Đề gốc có phương án B \"The floodwaters rose rapidly when the first rescue boat arrived.\" cũng đúng ngữ pháp như đáp án C → đổi B thành \"...arrives\" (sai thì) để chỉ còn đáp án C."
+  },
+  "E7": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E8": {
+   "1": "📌 Đề minh họa THCS Trung Hòa (Cầu Giấy) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  }
+ },
+ "corrections_internal": {
+  "E6": {
+   "3": "B: arrived → arrives"
   }
  }
 }

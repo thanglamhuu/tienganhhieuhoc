@@ -1,0 +1,87 @@
+{
+ "title": "Câu VII. Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. What is a volcano?",
+   "keyword": "",
+   "secondSentenceTemplate": "A volcano is ______",
+   "answer": "A volcano is a mountain that is open at the top.",
+   "acceptedAnswers": [
+    "A volcano is a mountain that is open at the top.",
+    "a mountain that is open at the top.",
+    "A volcano is a mountain that has a hole at the top.",
+    "a mountain that has a hole at the top.",
+    "A volcano is a mountain which is open at the top.",
+    "a mountain which is open at the top."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Phú Thọ (đề chính thức)\nCâu trả lời dùng cấu trúc S + be + N + mệnh đề quan hệ (that/which + V) để định nghĩa núi lửa đúng theo ngữ liệu.",
+   "hint": "Dùng mệnh đề quan hệ xác định (who/which/that) để bổ sung thông tin trực tiếp lấy từ đoạn văn.",
+   "translation": "Dịch: Núi lửa là một ngọn núi mở ở đỉnh."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Are the Mt. Vesuvius and the Mt. St. Helens both famous volcanoes in Italy?",
+   "keyword": "",
+   "secondSentenceTemplate": "No, ______",
+   "answer": "No, they aren’t.",
+   "acceptedAnswers": [
+    "No, they aren’t.",
+    "they aren’t.",
+    "No, they aren't.",
+    "they aren't.",
+    "No, they are not.",
+    "they are not."
+   ],
+   "explanation": "Câu hỏi đảo ngữ với Are cần đáp lại bằng No, S + aren't/are not; có thể thêm mệnh đề phủ định để làm rõ ý.",
+   "hint": "Dùng câu trả lời ngắn phủ định với thì hiện tại đơn của động từ to be, có thể mở rộng thêm vế giải thích.",
+   "translation": "Dịch: Không, chúng không phải là những ngọn núi lửa nổi tiếng ở Ý."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. What happened to the people in the town of Pompeii in 79 AD?",
+   "keyword": "",
+   "secondSentenceTemplate": "Everyone ______",
+   "answer": "Everyone in the town was killed.",
+   "acceptedAnswers": [
+    "Everyone in the town was killed.",
+    "in the town was killed.",
+    "Everyone was killed.",
+    "was killed.",
+    "Everyone in the town was killed by the Mt. Vesuvius volcano.",
+    "in the town was killed by the Mt. Vesuvius volcano.",
+    "Everyone in the town was killed in 79 AD.",
+    "in the town was killed in 79 AD.",
+    "Everyone in the town of Pompeii was killed.",
+    "in the town of Pompeii was killed."
+   ],
+   "explanation": "Câu sử dụng bị động thì quá khứ đơn (was killed) vì chủ ngữ Everyone chịu tác động của sự việc năm 79 SCN.",
+   "hint": "Dùng thể bị động quá khứ đơn (was/were + V3/ed) kèm trạng ngữ chỉ nơi chốn hoặc thời gian từ bài đọc.",
+   "translation": "Dịch: Mọi người trong thị trấn đã bị giết."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Did the Mt. St. Helens volcano kill everyone?",
+   "keyword": "",
+   "secondSentenceTemplate": "No, ______",
+   "answer": "No, it didn’t.",
+   "acceptedAnswers": [
+    "No, it didn’t.",
+    "it didn’t.",
+    "No, it didn't.",
+    "it didn't.",
+    "No, it did not.",
+    "it did not."
+   ],
+   "explanation": "Câu hỏi bắt đầu bằng Did nên trả lời phủ định dùng No, it didn't; có thể bổ sung vế ngắn theo ý đoạn văn.",
+   "hint": "Dùng câu trả lời ngắn phủ định với trợ động từ quá khứ đơn (didn't), có thể thêm vế đối lập ngắn.",
+   "translation": "Dịch: Không, nó đã không giết tất cả mọi người."
+  }
+ ]
+}

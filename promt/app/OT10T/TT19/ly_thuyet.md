@@ -1,7 +1,5 @@
 # Đề luyện tập tổng hợp số 19
 
-**Nguồn:** Practice Test 19 – *Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026* (đề luyện tập, không phải đề chính thức của Sở). Bộ đề không kèm đáp án, đáp án do người soạn tự giải.
-
 **Thời gian:** 60 phút · **40 câu** trắc nghiệm.
 
 | Câu | Dạng bài | Số câu |

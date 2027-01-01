@@ -1,0 +1,419 @@
+{
+ "lesson": "[TP.HCM] [2019–2020] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT TP.HCM",
+ "order": 834,
+ "description": "Đề tuyển sinh vào 10 THPT TP.HCM năm học 2019–2020 (khóa ngày 02/6/2019): trắc nghiệm, đọc hiểu, dạng từ, sắp xếp câu và viết lại câu, 60 phút.",
+ "source": "Đề thi vào 10-2022-2026/Đề TA 2024/Đề thi tiếng Anh vào lớp 10 năm 2019.pdf, tr. 9–13 (đề kèm bài giải)",
+ "notes": [
+  "Đề in “KÌ THI TUYỂN SINH LỚP 10 TRUNG HỌC PHỔ THÔNG – Khoá ngày 02 tháng 06 năm 2019 tại TP.HCM – Môn thi: ANH VĂN – Thời gian: 60 phút”; nguồn là bản đánh máy lại kèm bài giải của thầy Phạm Lê Phương Đoàn (Trường THPT Vĩnh Viễn, TP.HCM), không có dòng “SỞ GIÁO DỤC VÀ ĐÀO TẠO”. Gắn nhãn [TP.HCM] [2019–2020] vì đây là đề tuyển sinh chính thức của TP.HCM, khóa thi 02/6/2019 (theo yêu cầu soạn).",
+  "Đáp án theo bài giải in ngay dưới mỗi phần (Answers / Phần trả lời). Tự giải lại: câu 17, 18 nghi KEY sai/đảo (giữ KEY, ghi ⚠️); câu 25 chấp nhận thêm “temperatures”; câu 35 KEY viết “take care for”.",
+  "Chỉ sửa lỗi gõ máy hiển nhiên của bản đánh máy lại, không đổi nội dung: survelilance → surveillance (câu 6), summber → summer (câu 10), signficant → significant, maximun → maximum, woul;d → would, cal fired → coal fired (đoạn văn 19–24), felling → feeling (đáp án câu 34).",
+  "Câu 11 hỏi biển (A), câu 12 hỏi biển (B); hai biển cắt riêng từ trang 10. Câu 13–16 True/False → trắc nghiệm 2 phương án. Câu 25–30 đề in sẵn đáp án (in đậm) trong câu, đã đổi thành chỗ trống ___.",
+  "Đề 36 câu, 60 phút. Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)",
+   "5": "⚠️ KEY (bài giải GV Trường THPT Vĩnh Viễn) ghi C. Tự giải thấy B (Town crying, an extinct job) hợp ý chính hơn: cả bài nói về nghề rao tin đã biến mất; công nghệ hiện đại chỉ được nhắc 1 câu. Giữ KEY.",
+   "6": "⚠️ KEY ghi B, nhưng bài không có chi tiết nào về việc được chờ đón ở quảng trường; suy ra hợp lý là C (make loud deep sounds ← “an older gentleman with a booming voice… shouting the latest news”). Có thể KEY đảo đáp án câu 17–18. Giữ KEY."
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019) · ⚠️ Câu 25: KEY ghi “temperature”; dạng số nhiều “temperatures” tự nhiên hơn (have temperatures between…), chấp nhận cả hai."
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)",
+   "3": "⚠️ KEY ghi “should be taught to take care for the environment” (“take care for” không chuẩn; đúng là “care for” hoặc “take care of”). Giữ câu của KEY và chấp nhận thêm các biến thể đúng."
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–10. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn từ / cụm từ phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. My uncle, ___ is a computer programmer, works at New York's Columbia University.",
+     [
+      "whom",
+      "whose",
+      "who",
+      "which"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. The whole incident was captured ___ CCTV at the shopping mall yesterday.",
+     [
+      "at",
+      "on",
+      "in",
+      "above"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Internet users often suffer various risks, such as spam or ___ junk mail.",
+     [
+      "scientific",
+      "electric",
+      "electronic",
+      "traffic"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. In 2019 Brunei has a ___ of just over 439,300.",
+     [
+      "currency",
+      "collection",
+      "religion",
+      "population"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Last weekend, Ba invited Liz to join his family on a ___ to his home village.",
+     [
+      "two-days trip",
+      "two-day trip",
+      "trip of two-day",
+      "two-day's trip"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. The ___ lot is kept under video surveillance, so you needn't worry about your car.",
+     [
+      "parker",
+      "parking",
+      "parks",
+      "park-keeper"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. The Internet is available almost everywhere now ___, some people have never got access to it.",
+     [
+      "Although",
+      "So that",
+      "However",
+      "Therefore"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Most robots are empowered by artificial ___, or AI, and machine learning technology.",
+     [
+      "intelligence",
+      "internet",
+      "information",
+      "interest"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Hai Dang: “Do you think wearing uniforms is a good idea?”\nMinh Dan: “___”",
+     [
+      "Well done. You did it.",
+      "Yeah. You don't have to think of what to wear every day.",
+      "It's nice of you to say so.",
+      "Yes, I can. And so can all of my friends."
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Tim: “___”\nPaul: “I disagree. The course is too expensive for us.”",
+     [
+      "That academy isn't good.",
+      "That summer course is unaffordable.",
+      "Do you like that course?",
+      "Why not take that summer course?"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 11–12. Biển báo",
+   "instruction": "Nhìn biển báo và chọn đáp án đúng.",
+   "items": [
+    [
+     "Câu 11. What does the sign (A) say?\n[img:/img/ot10t/TS34_11.png]",
+     [
+      "You mustn't drive after drinking.",
+      "You shouldn't drive under the influence of drugs.",
+      "You must be careful with drunk drivers.",
+      "You should be careful as there is a pub ahead."
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. What does sign (B) say?\n[img:/img/ot10t/TS34_12.png]",
+     [
+      "Disabled people can stand here.",
+      "This is a forbidden area for the handicapped.",
+      "Facilities for disabled people are available here.",
+      "The handicapped must stay here at all times."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 13–18. Đọc hiểu",
+   "instruction": "Đọc đoạn văn. Câu 13–16: chọn True (đúng) hoặc False (sai); câu 17–18: chọn đáp án đúng.",
+   "passage": "There is a list of interesting jobs that we'll never have again, and a town crier is, of course, on the list. It's been a long time since town criers worked professionally, so there are not many people knowing who town criers were. Today we can only see them in the movies or at some old tourist sites. Before newspapers were invented, a town crier, who was usually an older gentleman with a booming voice, always dressed officially and had a little bell which he carried with him always. His job was to go through city streets ringing the bell and shouting the latest news as he was walking.\n\nThe occupation of the town crier was quickly replaced by radio, television, texting, internet, and all the marvels of modern technology. Today this occupation exists only for entertaining purposes and as local folklore. Competitions for the best town criers are still being held in some parts of the world like America, Australia, Canada and England.",
+   "items": [
+    [
+     "Câu 13. A lot of people now work as professional town criers.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Today people can get to know about town criers in films and at some tourist attractions.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. Town criers had worked professionally before mass media were invented.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. Town criers used to wear casual clothes when working.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. What is the passage mainly about?",
+     [
+      "The birth of town crying",
+      "Town crying, an extinct job",
+      "Town criers and modern technology",
+      "Town crying for entertainment"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. It can be inferred from the passage that town criers used to ___.",
+     [
+      "live in a town square",
+      "be waited and welcomed to town squares",
+      "make loud deep sounds",
+      "take part in competitions in western countries"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 19–24. Đọc điền từ",
+   "instruction": "Đọc đoạn văn và chọn từ phù hợp cho mỗi chỗ trống.",
+   "passage": "There are many ways to cut the (19) ___ of your power bill in your home. Take a look at the way we choose computers (a laptop or a desktop computer). A laptop is a computer that is small enough (20) ___ carried around easily and is flat when closed. While a desktop computer is the one that fits on a desk but that is not easily moved from place to place.\n\nRegardless of their convenience difference, choosing a laptop or a desktop computer may result in a significant difference in energy (21) ___. I'm writing this by using a laptop with power (22) ___ features switched on – using around 50 watts maximum. Back some years ago, I would work with a desktop computer with a 17'' CRT screen – around 300 watt all told.\n\nThe following are some rough (23) ___ based on coal fired power generation for just the computer aspect:\n\n- Laptop = 50w x 10 hours a day x 365 days = 185.5 kilowatt hours\n- Desktop = 300w x 10 hours a day x 365 = 1095 kilowatt hours\n\nIn the case of coal fired electricity, each kilowatt you save not only puts (24) ___ back into your pockets, but also avoids up to 1.5 pounds of carbon dioxide emission being generated.",
+   "items": [
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "energy",
+      "costs",
+      "households",
+      "power"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "having",
+      "being",
+      "to be",
+      "to have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "efficiency",
+      "affection",
+      "production",
+      "effect"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "consuming",
+      "lighting",
+      "saving",
+      "sleeping"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Chỗ trống (23)",
+     [
+      "innovations",
+      "productions",
+      "settings",
+      "calculations"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. Chỗ trống (24)",
+     [
+      "cash",
+      "debt",
+      "product",
+      "economy"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 25–30. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 25. Ha Noi will have ___ between 23°C and 27°C. (temperate)",
+     [
+      "temperature/temperatures"
+     ]
+    ],
+    [
+     "Câu 26. It's worrying that natural disasters are becoming ___ damaging. (increase)",
+     [
+      "increasingly"
+     ]
+    ],
+    [
+     "Câu 27. UFO stands for “___ Flying Object”, which is also known as a flying saucer. (identify)",
+     [
+      "Unidentified"
+     ]
+    ],
+    [
+     "Câu 28. Although robots have proved to be significant, they still have a few ___. (limit)",
+     [
+      "limitations"
+     ]
+    ],
+    [
+     "Câu 29. You can finish the work at home on Sunday if ___. (necessity)",
+     [
+      "necessary"
+     ]
+    ],
+    [
+     "Câu 30. The police ___ to the emergency quickly and the victims were rescued. (response)",
+     [
+      "responded"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "rewrite",
+   "title": "Câu 31–32. Sắp xếp nhóm từ thành câu",
+   "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+   "items": [
+    [
+     "Câu 31. India, downing trees / and power lines, causing / has hit / widespread damage / a powerful cyclone / .",
+     "A powerful cyclone",
+     [
+      "A powerful cyclone has hit India, downing trees and power lines, causing widespread damage."
+     ]
+    ],
+    [
+     "Câu 32. what would you do? / If you had / and playing games endlessly, / a 15-year-old boy staying up too late / .",
+     "If you had",
+     [
+      "If you had a 15-year-old boy staying up too late and playing games endlessly, what would you do?"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 33–36. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 33. Nowadays young people pay more attention to traditional festivals than they did some years ago.",
+     "Some years back young",
+     [
+      "Some years back young people did not pay as much attention to traditional festivals as they do nowadays.",
+      "Some years back young people didn't pay as much attention to traditional festivals as they do nowadays.",
+      "Some years back young people paid less attention to traditional festivals than they do nowadays."
+     ]
+    ],
+    [
+     "Câu 34. This is the first time they have experienced the wonderful feeling in space.",
+     "They have never",
+     [
+      "They have never experienced the wonderful feeling in space until now.",
+      "They have never experienced the wonderful feeling in space before.",
+      "They have never experienced such a wonderful feeling in space before."
+     ]
+    ],
+    [
+     "Câu 35. We should teach young children to care for the environment.",
+     "I suggest young children",
+     [
+      "I suggest young children should be taught to take care for the environment.",
+      "I suggest young children should be taught to care for the environment.",
+      "I suggest young children should be taught to take care of the environment.",
+      "I suggest young children be taught to care for the environment.",
+      "I suggest young children be taught to take care of the environment."
+     ]
+    ],
+    [
+     "Câu 36. Drivers and passengers must fasten the seat belt when travelling in cars.",
+     "It is compulsory for",
+     [
+      "It is compulsory for drivers and passengers to fasten the seat belt when travelling in cars.",
+      "It is compulsory for drivers and passengers to fasten their seat belts when travelling in cars."
+     ]
+    ]
+   ]
+  }
+ ]
+}

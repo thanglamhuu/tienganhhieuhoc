@@ -7,43 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
-   "4": "⚠️ Phương án C gốc “and” (… and we also play matches) cũng chấp nhận được; đã đổi C thành “because” để chỉ còn “but” đúng theo KEY."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
-   "5": "⚠️ \"you will see\" cũng đúng như \"you see\"; đổi phương án nhiễu A thành \"saw\". Đáp án B theo KEY."
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
-   "6": "⚠️ Phương án B gốc (“arrive … 10 minutes in advance”) đồng nghĩa với C; đã sửa B thành “10 minutes after the meeting starts” để chỉ còn đáp án C theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
-  }
- },
- "corrections": {
-  "E3": {
-   "4": "phương án C: and → because (tránh “and … also” cũng chấp nhận được)"
-  },
-  "E6": {
-   "6": "phương án B: You should arrive for that meeting 10 minutes in advance. → You should arrive 10 minutes after the meeting starts."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -529,6 +493,52 @@
     "hint": "“Come 10 minutes early” nghĩa là có mặt sớm hơn giờ hẹn 10 phút. Loại các phương án nói “trễ”, “sau khi bắt đầu” hoặc “hủy”.",
     "explain": "Thông báo: *Please come **10 minutes early** for your appointment* = hãy có mặt **trước giờ hẹn 10 phút** → **C** *You should be there 10 minutes before the meeting starts*. **A** (late) và **B** (sau khi cuộc họp bắt đầu) sai thời điểm; **D** (cancel) sai hành động."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Câu đề bài kết thúc bằng 'one problem' – câu tiếp theo phải nói ngay vấn đề đó là gì.",
+    "explain": "Sau **there was one problem**, câu **b** nêu ngay vấn đề (bít tết bị nấu quá chín), câu **a** kể cách giải quyết (báo bồi bàn, được xin lỗi và tặng tráng miệng), câu **c** khép lại bằng cảm nghĩ về nhà hàng mà mình đã mong đợi. Các thứ tự đặt **c** hoặc **a** ngay sau 'one problem' làm vấn đề không được nêu ra kịp thời, còn b – c – a chen câu c vào giữa sự cố và cách xử lý.",
+    "vi": "Hôm qua tôi đến một nhà hàng mới. Đồ ăn rất ngon nhưng có một vấn đề. Tôi gọi bít tết nhưng khi mang ra thì bị nấu quá chín. Tôi báo lỗi cho bồi bàn, anh ấy xin lỗi và mời tôi một món tráng miệng miễn phí. Tôi đã rất mong được thử nhà hàng này vì nghe nhiều lời khen về nó."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Phương án C gốc “and” (… and we also play matches) cũng chấp nhận được; đã đổi C thành “because” để chỉ còn “but” đúng theo KEY."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
+   "5": "⚠️ \"you will see\" cũng đúng như \"you see\"; đổi phương án nhiễu A thành \"saw\". Đáp án B theo KEY."
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026",
+   "6": "⚠️ Phương án B gốc (“arrive … 10 minutes in advance”) đồng nghĩa với C; đã sửa B thành “10 minutes after the meeting starts” để chỉ còn đáp án C theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 44 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "corrections_internal": {
+  "E3": {
+   "4": "phương án C: and → because (tránh “and … also” cũng chấp nhận được)"
+  },
+  "E6": {
+   "6": "phương án B: You should arrive for that meeting 10 minutes in advance. → You should arrive 10 minutes after the meeting starts."
   }
  }
 }

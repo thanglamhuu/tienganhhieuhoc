@@ -1,0 +1,57 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng cấu trúc trả lời trực tiếp với 'is + cụm số lượng' lấy từ đoạn văn.",
+  "explain": "Câu hỏi hỏi dân số London nên sau 'is' ta điền đúng thông tin 'over 8 million' (hoặc viết chữ 'over eight million'). Đây là dạng trả lời đọc hiểu bám sát ngữ liệu.",
+  "alt": [
+   "The population of London is more than 8 million.",
+   "The population of London is more than eight million."
+  ],
+  "vi": "Dân số của London là hơn 8 triệu người."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng cấu trúc bị động hiện tại đơn 'be divided into + số lượng + parts'.",
+  "explain": "Động từ chia ở thể bị động hiện tại đơn 'is divided into' theo đúng câu hỏi. Điền số lượng phần được nêu trong đoạn văn là 'four parts'.",
+  "alt": [
+   "London is divided into 4 parts.",
+   "London is divided into four parts."
+  ],
+  "vi": "London được chia thành bốn phần."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc bị động quá khứ đơn 'was designed by + tác nhân'.",
+  "explain": "Câu hỏi dùng bị động quá khứ đơn nên đáp án giữ nguyên 'was designed by' và điền tên kiến trúc sư. Lưu ý viết hoa đúng tên riêng.",
+  "alt": [
+   "It was designed by Sir Christopher Wren, one of the most famous English architects."
+  ],
+  "vi": "Nhà thờ St. Paul được thiết kế bởi Sir Christopher Wren."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng cấu trúc 'S + can see + tân ngữ + trạng ngữ chỉ nơi chốn (in + địa danh)'.",
+  "explain": "Câu viết lại giữ chủ ngữ và động từ khuyết thiếu 'can see', sau đó nêu tân ngữ và nơi chốn 'in Westminster'. Có thể thay tân ngữ bằng đại từ 'them' để tránh lặp.",
+  "alt": [
+   "We can see them in Westminster.",
+   "We can see the Houses of Parliament in Westminster."
+  ],
+  "vi": "Chúng ta có thể nhìn thấy Tòa nhà Quốc hội ở Westminster."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Dùng câu trả lời ngắn phủ định ở hiện tại đơn 'No, + S + don't' (kèm câu giải thích nếu cần).",
+  "explain": "Chủ ngữ 'rich people' tương ứng với đại từ 'they', trợ động từ hiện tại đơn phủ định là 'don't'. Trong đọc hiểu, có thể thêm một câu ngắn nêu đúng nơi họ sống.",
+  "alt": [
+   "No, they don't.",
+   "No, they do not.",
+   "No, they don't. They live in the West End."
+  ],
+  "vi": "Không, họ không sống ở đó. Họ sống ở khu West End."
+ }
+]

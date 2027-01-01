@@ -7,38 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Đề gốc có A, B, D đều có thể kết đoạn; đã sửa nhẹ A và D để chỉ còn B đúng."
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
-  }
- },
- "corrections": {
-  "E4": {
-   "2": "A: making dinner → making breakfast; D: \"It was a fun experience, and I learned some new cooking skills.\" → \"It was a fun experience, but in the end we ordered pizza instead.\" (đề gốc A, B, D đều hợp lý)"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -517,6 +486,38 @@
     "hint": "Câu cuối của đoạn (Câu 17) là nấu món ăn trên bếp. Câu kết phải tiếp nối mạch thời gian bữa TỐI và không mâu thuẫn với việc cả nhà đã tự nấu.",
     "explain": "Sau khi nấu xong (*cooked it on the stovetop*), việc tự nhiên tiếp theo là thưởng thức: **The meal was delicious and we enjoyed eating together** → **B**. **A** và **C** nói về *breakfast*, mâu thuẫn với *dinner last night*; **D** nói cuối cùng lại gọi pizza, mâu thuẫn với việc cả nhà đã nấu mì Ý thịt viên."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Đề gốc có A, B, D đều có thể kết đoạn; đã sửa nhẹ A và D để chỉ còn B đúng."
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 39 – bộ 50 đề form Hà Nội 2026"
+  }
+ },
+ "corrections_internal": {
+  "E4": {
+   "2": "A: making dinner → making breakfast; D: \"It was a fun experience, and I learned some new cooking skills.\" → \"It was a fun experience, but in the end we ordered pizza instead.\" (đề gốc A, B, D đều hợp lý)"
   }
  }
 }

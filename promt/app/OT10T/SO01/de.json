@@ -9,49 +9,7 @@
   "Câu 12 trong đề in nhầm \"Question 15\" → đánh lại số 12.",
   "Sửa: câu 3, 4, 30 chỉnh phương án nhiễu để còn một đáp án; câu 24, 26, 27 sửa đáp án tô màu sai (⚠️ trong item_notes)."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "3": "⚠️ Đề gốc phương án A là \"present\" (danh từ /ˈprez-/ trọng âm 1, động từ /prɪˈzent/ trọng âm 2) nên mơ hồ → đổi A thành \"prevent\" (trọng âm 2) để chỉ còn đáp án B (stressful).",
-   "4": "⚠️ Đề gốc phương án B là \"amenity\" /əˈmiːnəti/ cũng trọng âm âm 2 như \"discovery\" (không có đáp án duy nhất) → đổi B thành \"photograph\" (trọng âm 1, như bản đề minh họa gốc) để chỉ còn đáp án A."
-  },
-  "E2": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "8": "⚠️ Trong đề gốc câu này in nhầm số \"Question 15\" (đặt sau câu 11); đã đánh lại là câu 12."
-  },
-  "E3": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E4": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "2": "⚠️ Giữ đáp án tô màu A; phương án C (Despite the setbacks, I managed to explore some parts of the countryside) cũng khá hợp lý (bản đề tham khảo cùng nội dung chọn C)."
-  },
-  "E5": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "6": "⚠️ Đáp án gốc tô C (on), đúng là B (in) vì \"thrive in different places\" (phát triển ở nhiều nơi)."
-  },
-  "E6": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
-   "2": "⚠️ Đáp án gốc tô C, nhưng C sai ngữ pháp (\"try to cooking\"); đúng là A (How about we try to cook…), các phương án còn lại đều sai cấu trúc.",
-   "3": "⚠️ Đáp án gốc tô C, nhưng C sai (\"disagree with… work well with together\"); đúng là D (disagree about… work together well), khớp với từ gợi ý.",
-   "6": "⚠️ Đề gốc phương án D \"Only visitors who have checked in at the front desk can enter the building.\" cũng đúng nghĩa (hai đáp án) → đổi D thành \"Visitors can check in at the front desk after entering the building.\" để chỉ còn C."
-  },
-  "E7": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  },
-  "E8": {
-   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
-  }
- },
- "corrections": {
-  "E1": {
-   "3": "present → prevent",
-   "4": "amenity → photograph"
-  },
-  "E6": {
-   "6": "D: Only visitors who have checked in… → Visitors can check in … after entering the building."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -257,12 +215,12 @@
     [
      "Câu 18. Choose the sentence that can end the text (in Câu 17) most appropriately.",
      [
-      "Eventually, I found a small café where I could relax and enjoy the view.",
+      "Eventually, I found my map in my bag.",
       "Luckily, I was able to ask for directions from a passerby.",
       "Despite the setbacks, I managed to explore some parts of the countryside.",
-      "Unfortunately, I had to return to the city without seeing anything."
+      "Fortunately, all the shops in the village were open."
      ],
-     "A"
+     "C"
     ]
    ],
    "passage": "I had an interesting experience during my trip to Japan last month. Everything seemed to be going well until I decided to explore the countryside. ___."
@@ -522,5 +480,58 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "3": "⚠️ Đề gốc phương án A là \"present\" (danh từ /ˈprez-/ trọng âm 1, động từ /prɪˈzent/ trọng âm 2) nên mơ hồ → đổi A thành \"prevent\" (trọng âm 2) để chỉ còn đáp án B (stressful).",
+   "4": "⚠️ Đề gốc phương án B là \"amenity\" /əˈmiːnəti/ cũng trọng âm âm 2 như \"discovery\" (không có đáp án duy nhất) → đổi B thành \"photograph\" (trọng âm 1, như bản đề minh họa gốc) để chỉ còn đáp án A."
+  },
+  "E2": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "8": "⚠️ Trong đề gốc câu này in nhầm số \"Question 15\" (đặt sau câu 11); đã đánh lại là câu 12."
+  },
+  "E3": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E4": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "2": "⚠️ Giữ đáp án tô màu A; phương án C (Despite the setbacks, I managed to explore some parts of the countryside) cũng khá hợp lý (bản đề tham khảo cùng nội dung chọn C)."
+  },
+  "E5": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "6": "⚠️ Đáp án gốc tô C (on), đúng là B (in) vì \"thrive in different places\" (phát triển ở nhiều nơi)."
+  },
+  "E6": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027",
+   "2": "⚠️ Đáp án gốc tô C, nhưng C sai ngữ pháp (\"try to cooking\"); đúng là A (How about we try to cook…), các phương án còn lại đều sai cấu trúc.",
+   "3": "⚠️ Đáp án gốc tô C, nhưng C sai (\"disagree with… work well with together\"); đúng là D (disagree about… work together well), khớp với từ gợi ý.",
+   "6": "⚠️ Đề gốc phương án D \"Only visitors who have checked in at the front desk can enter the building.\" cũng đúng nghĩa (hai đáp án) → đổi D thành \"Visitors can check in at the front desk after entering the building.\" để chỉ còn C."
+  },
+  "E7": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  },
+  "E8": {
+   "1": "📌 Đề mẫu 01 (tiêu đề Sở GD&ĐT Hà Nội) – tài liệu đề mẫu các phường Hà Nội 2026–2027"
+  }
+ },
+ "corrections_internal": {
+  "E1": {
+   "3": "present → prevent",
+   "4": "amenity → photograph"
+  },
+  "E6": {
+   "6": "D: Only visitors who have checked in… → Visitors can check in … after entering the building."
+  }
+ },
+ "gem_override": {
+  "E4": {
+   "2": {
+    "hint": "Câu kết cần khép lại cả chuyến đi sau những sự cố vừa kể.",
+    "explain": "Sau hai trục trặc (quên bản đồ, làng đóng cửa vì lễ hội), câu kết hợp lý là **Despite the setbacks, I managed to explore some parts of the countryside.** – khép lại *interesting experience*. **A** mâu thuẫn với việc để quên bản đồ ở khách sạn, **D** mâu thuẫn với việc mọi thứ đều đóng cửa, **B** không khép lại câu chuyện.",
+    "vi": "Dù gặp trục trặc, tôi vẫn khám phá được một phần vùng nông thôn.",
+    "answer": "C"
+   }
+  }
+ }
 }

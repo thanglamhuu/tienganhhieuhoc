@@ -1,7 +1,5 @@
 # Đề mock số 09
 
-📌 Nguồn: bộ "100 đề ôn thi vào 10 Hà Nội" – phần 25 đề mock (MOCK TEST 9); đáp án theo KEY kèm sách, đã tự giải lại để đối chiếu.
-
 ⏱️ Thời gian: **60 phút** – **40 câu trắc nghiệm** (form đề thi vào 10 Hà Nội).
 
 | Câu | Dạng bài |
@@ -17,4 +15,3 @@
 
 💡 Mẹo: làm nhanh phần ngữ âm và câu ngắn (1–12) trong ~12 phút; với câu 37–40, đọc kỹ câu trước/sau chỗ trống để xem cần mệnh đề phụ (viết thường, không có chủ ngữ) hay câu hoàn chỉnh (viết hoa); dành thời gian dò lại câu đọc hiểu "NOT / TRUE".
 
-⚠️ Đã chỉnh so với đề / KEY gốc: câu 12 (sửa phương án nhiễu), câu 26 (sửa phương án nhiễu), câu 32 (sửa phương án nhiễu) (xem ghi chú ⚠️ ở từng câu).

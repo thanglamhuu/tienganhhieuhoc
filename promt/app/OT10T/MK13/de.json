@@ -8,33 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 13), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "4": "⚠️ Đề gốc có C \"rare\" cũng có thể coi là trái nghĩa với \"constant\" → đổi C thành \"regular\" để chỉ còn D (interrupted) theo KEY."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -513,6 +487,10 @@
     "answer": "A",
     "hint": "Đuôi -ed sau /t/, /d/ đọc /ɪd/.",
     "explain": "locat**ed** /ɪd/ (sau /t/); repair**ed**, fill**ed**, titl**ed** đều /d/ (sau âm hữu thanh)."
+   },
+   "1": {
+    "explain": "Chữ **e** gạch chân trong **affect** /əˈfekt/ nằm ở âm tiết được nhấn, đọc /e/; trong **urgent** /ˈɜːdʒənt/, **permit** /pəˈmɪt/ và **western** /ˈwestən/ chữ e gạch chân không được nhấn, đọc /ə/.",
+    "answer": "D"
    }
   },
   "E2": {
@@ -540,6 +518,42 @@
     "hint": "Câu sau bắt đầu \"When you select a topic\" → câu trước phải nói về các chủ đề được hiển thị.",
     "explain": "(40) **We will show up to five topics that are trending across the US** – nối tiếp việc duyệt chủ đề và dẫn sang \"When you select a topic\". Câu A (nơi tìm tính năng) đã dùng ở (38)."
    }
+  },
+  "E7": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Xem đoạn 2 và đoạn 3 cùng nói tới tác động của ứng dụng lên nhóm người dùng nào và về mặt gì.",
+    "explain": "Bài dẫn lời một bác sĩ tâm thần trẻ em: ứng dụng củng cố hành vi, làm tăng áp lực đồng trang lứa và khiến nhiều trẻ \"facing depression or anxiety-related issues\", nên **B** bao quát nhất. **A** và **C** chỉ là thông tin ở đoạn 1; **D** chỉ là một phần của đoạn 2, chưa nói tới trầm cảm, lo âu và não bộ chưa phát triển của người trẻ.",
+    "vi": "Câu 31. Ý chính của bài đọc là gì? — B. TikTok có ảnh hưởng đáng kể đến sức khỏe tinh thần của người dùng trẻ tuổi."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Đề gốc có C \"rare\" cũng có thể coi là trái nghĩa với \"constant\" → đổi C thành \"regular\" để chỉ còn D (interrupted) theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 13 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

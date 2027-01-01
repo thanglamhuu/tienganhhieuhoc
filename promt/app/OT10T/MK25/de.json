@@ -8,41 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 25), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "7": "⚠️ Đề gốc có D \"Though\" cũng đúng (nhượng bộ) → đổi D thành \"Because\" để chỉ còn B (While) theo KEY.",
-   "8": "⚠️ Đề gốc có C \"Provided\" và D \"Should\" (đảo ngữ \"Should you want…\") cũng đúng → đổi C, D thành \"Although\", \"Because of\" để chỉ còn B (If) theo KEY."
-  },
-  "E3": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc có A \"story\", B \"legend\" cũng điền được (\"Our best-known story/legend is about…\") → đổi A, B thành \"news\", \"lecture\" để chỉ còn C (tale) theo KEY.",
-   "4": "⚠️ Đề gốc có B \"shape\", D \"image\" cũng điền được (\"see the shape/image of a man\") → đổi B, D thành \"voice\", \"sound\" để chỉ còn A (shadow) theo KEY."
-  },
-  "E6": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Phương án C gốc \"…after he walked home in the heavy rain\" còn hợp lý hơn A → đổi C thành \"before\" (sai nghĩa) để chỉ còn A theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E8": {
-   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E7": {
-   "6": "Phương án A gốc \"unimportant\" không phải từ trái nghĩa của \"inevitable\" → thay bằng \"avoidable\" (đáp án vẫn là A)."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -521,6 +487,41 @@
     "hint": "Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ/.",
     "explain": "concentrat**es** /s/ (sau /t/); balanc**es**, attach**es**, experienc**es** đều /ɪz/."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "7": "⚠️ Đề gốc có D \"Though\" cũng đúng (nhượng bộ) → đổi D thành \"Because\" để chỉ còn B (While) theo KEY.",
+   "8": "⚠️ Đề gốc có C \"Provided\" và D \"Should\" (đảo ngữ \"Should you want…\") cũng đúng → đổi C, D thành \"Although\", \"Because of\" để chỉ còn B (If) theo KEY."
+  },
+  "E3": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc có A \"story\", B \"legend\" cũng điền được (\"Our best-known story/legend is about…\") → đổi A, B thành \"news\", \"lecture\" để chỉ còn C (tale) theo KEY.",
+   "4": "⚠️ Đề gốc có B \"shape\", D \"image\" cũng điền được (\"see the shape/image of a man\") → đổi B, D thành \"voice\", \"sound\" để chỉ còn A (shadow) theo KEY."
+  },
+  "E6": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội · ⚠️ Phương án C gốc \"…after he walked home in the heavy rain\" còn hợp lý hơn A → đổi C thành \"before\" (sai nghĩa) để chỉ còn A theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E8": {
+   "1": "📌 Đề mock số 25 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E7": {
+   "6": "Phương án A gốc \"unimportant\" không phải từ trái nghĩa của \"inevitable\" → thay bằng \"avoidable\" (đáp án vẫn là A)."
   }
  }
 }

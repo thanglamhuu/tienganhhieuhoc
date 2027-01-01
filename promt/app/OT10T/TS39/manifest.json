@@ -1,0 +1,62 @@
+{
+ "lesson": "[Đồng Nai] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đồng Nai",
+ "description": "Đề thi tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Đồng Nai năm học 2015–2016, dạng đề cũ (trắc nghiệm + tự luận), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu I (1–2). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu II (1–2). Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu III (1–8). Hoàn thành câu"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu IV (1–4). Nối câu hỏi với câu đáp"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu V (1–4). Điền từ cho sẵn vào đoạn văn"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu VI (1–4). Tìm lỗi sai"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu VII (1–2). Biển báo"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu VIII.1. Đọc hiểu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu VIII.2. Đọc hiểu"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu IX (1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu X (1–4). Viết lại câu"
+  }
+ ]
+}

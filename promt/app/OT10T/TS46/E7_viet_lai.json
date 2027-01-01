@@ -1,0 +1,79 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần như không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. The exercise was so difficult that we couldn’t do it.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such a difficult exercise that we couldn't do it.",
+   "acceptedAnswers": [
+    "It was such a difficult exercise that we couldn't do it.",
+    "such a difficult exercise that we couldn't do it.",
+    "It was such a difficult exercise that we could not do it.",
+    "such a difficult exercise that we could not do it.",
+    "It was such a difficult exercise that we couldn’t do it.",
+    "such a difficult exercise that we couldn’t do it."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT TP.HCM, khóa ngày 21/06/2011 (năm học 2011–2012), ghi “ĐỀ CHÍNH THỨC”\nCấu trúc 'It + be + such + (a/an) + adj + singular noun + that + clause' chuyển ý từ 'so + adj + that' sang nhấn mạnh danh từ. Lưu ý bỏ 'it' ở cuối mệnh đề sau 'that' vì đã được thay bằng 'exercise'.",
+   "hint": "Dùng cấu trúc đảo ngữ nguyên nhân - kết quả với 'such' đi kèm cụm danh từ đếm được số ít và mệnh đề 'that'.",
+   "translation": "Dịch: Đó là một bài tập khó đến mức chúng tôi không thể làm được."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. He is sorry he is not able to speak English well.",
+   "keyword": "",
+   "secondSentenceTemplate": "He wishes ______",
+   "answer": "He wishes he could speak English well.",
+   "acceptedAnswers": [
+    "He wishes he could speak English well.",
+    "he could speak English well.",
+    "He wishes he were able to speak English well.",
+    "he were able to speak English well.",
+    "He wishes he was able to speak English well.",
+    "he was able to speak English well."
+   ],
+   "explanation": "Cấu trúc 'wish + S + could + V' (hoặc 'were/was able to + V') dùng để ước một khả năng không có thật ở hiện tại. Đây là cách viết lại chuẩn của 'be sorry + S + be not able to + V'.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish' để diễn tả điều trái với khả năng hiện tại.",
+   "translation": "Dịch: Anh ấy ước mình có thể nói tiếng Anh giỏi."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Tom passed the test easily.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom had no ______",
+   "answer": "Tom had no difficulty passing the test.",
+   "acceptedAnswers": [
+    "Tom had no difficulty passing the test.",
+    "difficulty passing the test.",
+    "Tom had no difficulty in passing the test.",
+    "difficulty in passing the test."
+   ],
+   "explanation": "Cấu trúc 'have no difficulty (in) + V-ing' tương đương với việc hoàn thành điều gì đó dễ dàng. Thì quá khứ đơn 'passed' được giữ nguyên ở 'had'.",
+   "hint": "Dùng cụm danh từ 'no difficulty' kết hợp với danh động từ (V-ing) để diễn tả việc làm gì dễ dàng, không gặp trở ngại.",
+   "translation": "Dịch: Tom đã vượt qua bài kiểm tra mà không gặp khó khăn gì."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. My friend cannot run as fast as me.",
+   "keyword": "",
+   "secondSentenceTemplate": "I can ______",
+   "answer": "I can run faster than my friend.",
+   "acceptedAnswers": [
+    "I can run faster than my friend.",
+    "run faster than my friend.",
+    "I can run faster than my friend can.",
+    "run faster than my friend can."
+   ],
+   "explanation": "Khi 'A cannot run as fast as B', thì 'B' chạy nhanh hơn 'A' nên dùng dạng so sánh hơn 'faster than'. Có thể dùng tân ngữ hoặc mệnh đề rút gọn có trợ động từ ở cuối.",
+   "hint": "Đảo ngược chủ ngữ và chuyển từ so sánh bằng phủ định sang so sánh hơn với trạng từ 'fast'.",
+   "translation": "Dịch: Tôi có thể chạy nhanh hơn bạn của tôi."
+  }
+ ]
+}

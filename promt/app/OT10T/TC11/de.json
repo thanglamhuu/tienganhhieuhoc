@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026",
-   "3": "⚠️ Đáp án gốc ghi D (where), đúng là C (which) vì mệnh đề sau chỗ trống thiếu chủ ngữ (\"___ is now…\"); \"where\" cần đủ chủ ngữ + động từ."
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -512,7 +486,41 @@
     "answer": "C",
     "hint": "Sau chỗ trống là động từ \"is\", nên mệnh đề quan hệ đang thiếu thành phần nào?",
     "explain": "Mệnh đề quan hệ *___ is now a modern leisure centre* thiếu chủ ngữ, thay cho *a huge stadium* (vật) → **which**. **where** là trạng từ quan hệ, phía sau phải có đủ chủ ngữ (*where there is now…*); **there**, **what** không dùng làm đại từ quan hệ sau danh từ."
+   },
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Xét quan hệ nghĩa giữa việc cư xử tệ và việc bị phạt, rồi chú ý từ loại sau chỗ trống.",
+    "explain": "Bị phạt là kết quả của việc cư xử tệ, nên cần từ chỉ nguyên nhân; sau chỗ trống là cụm V-ing nên dùng giới từ **Because of**. **Despite** chỉ sự tương phản, sai nghĩa; **Although** và **Because** phải đi với mệnh đề.",
+    "vi": "Vì cư xử không ngoan, cậu ấy bị bố mẹ phạt."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026",
+   "3": "⚠️ Đáp án gốc ghi D (where), đúng là C (which) vì mệnh đề sau chỗ trống thiếu chủ ngữ (\"___ is now…\"); \"where\" cần đủ chủ ngữ + động từ."
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 11 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

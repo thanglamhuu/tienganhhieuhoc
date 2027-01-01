@@ -7,37 +7,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 1), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E7": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E8": {
-   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E6": {
-   "4": "Đề gốc in lỗi dấu \"/\" thành \"I\" (\"the way I teenagers … different I now\") → sửa lại thành \"/\"."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -508,5 +478,36 @@
    ],
    "passage": "Air pollution is a major global health threat, (37) ___. Scientific studies from the World Health Organization show that fine particulate matter (PM2.5) and harmful gases like nitrogen dioxide and sulfur dioxide contribute to respiratory and cardiovascular diseases. Urban areas with high traffic and industrial activities are especially affected, (38) ___. The implications are clear: to protect public health, governments need to implement stricter air quality regulations and invest in cleaner energy sources. (39) ___. On an individual level, people can contribute by reducing car use, supporting clean energy initiatives, and using energy-efficient appliances. (40) ___."
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E7": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E8": {
+   "1": "📌 Đề mock số 1 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E6": {
+   "4": "Đề gốc in lỗi dấu \"/\" thành \"I\" (\"the way I teenagers … different I now\") → sửa lại thành \"/\"."
+  }
+ }
 }

@@ -9,34 +9,7 @@
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 20), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua.",
   "Câu đầu bài đọc 31–36 trong tệp nguồn bị mất chữ (\"Powerhouse cities of Asia, becoming…\") → bổ sung \"Singapore has transformed itself into one of the powerhouse cities of Asia, …\"."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "6": "⚠️ Phương án B gốc \"The police closed the road.\" cũng khớp nghĩa biển → đổi B thành ý sai để chỉ còn D theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "3": "⚠️ Mơ hồ: vandalism là lý do của lệnh cấm kẹo cao su, không hẳn của luật chống xả rác; A (chi phí dọn kẹo cao su) cũng có thể suy ra. Giữ đáp án gốc B."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -404,7 +377,7 @@
       "The strict laws against littering in Singapore",
       "The overall quality of life and happiness of Singaporeans"
      ],
-     "B"
+     "C"
     ],
     [
      "Câu 32. The word \"<u>strictly</u>” is OPPOSITE in meaning to ___.",
@@ -417,9 +390,9 @@
      "A"
     ],
     [
-     "Câu 33. What is one of the reasons why Singapore has strict laws against littering?",
+     "Câu 33. Why did Singapore ban chewing gum in 1992?",
      [
-      "The high cost of cleaning up chewing gum",
+      "The low price of chewing gum",
       "The vandalism to the city's train network",
       "The desire to be one of the cleanest cities in the world",
       "The low level of citizen satisfaction with the city's cleanliness"
@@ -512,10 +485,64 @@
  "gem_override": {
   "E7": {
    "3": {
-    "answer": "B",
-    "hint": "Đoạn 3: điều gì \"forced the government to act\"?",
-    "explain": "Bài nêu **vandalism to the city's train network forced the government to act** (từ 1992) → lý do trực tiếp được nêu trong bài. A là lý do chung về chi phí ở Anh, C không được nói trực tiếp."
+    "hint": "Tìm mốc năm 1992 trong đoạn 3.",
+    "explain": "Đoạn 3: *the ban has been in place since 1992, where vandalism to the city's train network forced the government to act* → **B**. **A** không được nêu; **C** và **D** không phải lý do của lệnh cấm (bài còn nói người dân Singapore rất hài lòng).",
+    "vi": "Vì sao Singapore cấm kẹo cao su từ năm 1992? — Vì nạn phá hoại mạng lưới tàu điện của thành phố.",
+    "answer": "B"
+   },
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Xem đoạn 2, 3 và 4 cùng xoay quanh điều gì mà Singapore áp dụng.",
+    "explain": "Đoạn 2 nói về luật xả rác \"probably the harshest on the planet\", đoạn 3 về lệnh cấm nhập khẩu kẹo cao su, đoạn 4 bàn về việc \"these laws may seem harsh\", nên **C** là ý chính. **B** sai vì bài không nói tới tính bền vững; **A** và **D** chỉ là ý ở đoạn mở đầu và đoạn kết.",
+    "vi": "Câu 31. Ý chính của bài đọc là gì? — C. Những luật nghiêm khắc chống xả rác ở Singapore."
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "So sánh nguyên âm ngắn /e/ với nguyên âm dài /iː/ của chữ \"e\" gạch chân.",
+    "explain": "Chữ **e** gạch chân trong **complex** /ˈkɒmpleks/ đọc /e/. Ở **theme** /θiːm/, **amenity** /əˈmiːnəti/ và **concrete** /ˈkɒŋkriːt/, chữ **e** gạch chân đều đọc /iː/.",
+    "vi": "complex: phức tạp; theme: chủ đề; amenity: tiện nghi; concrete: bê tông, cụ thể."
+   }
+  },
+  "E4": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Chú ý đại từ \"it\" ở câu b cần có danh từ được nhắc đến trước đó.",
+    "explain": "**c** giới thiệu sợi dây chuyền trong hộp gỗ; **b** dùng **it** để chỉ sợi dây chuyền khi cô nhấc nó ra; **a** là cảm xúc khi nhớ lại câu chuyện của bà về ý nghĩa của nó. Đặt **b** lên đầu thì **it** và **the necklace** xuất hiện trước khi cô nhận ra nó, nên sai.",
+    "vi": "…cô tìm thấy một chiếc hộp cũ đầy bụi chứa những báu vật bị lãng quên. Tim cô đập rộn khi nhận ra sợi dây mảnh trong hộp gỗ – đó là chiếc vòng cổ thất lạc từ lâu. Đôi tay run run, cô cẩn thận nhấc nó ra; chiếc vòng bắt sáng lấp lánh như một ký ức bị lãng quên. Nước mắt hạnh phúc trào ra khi cô nhớ lại những câu chuyện bà kể về ý nghĩa của nó."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "6": "⚠️ Phương án B gốc \"The police closed the road.\" cũng khớp nghĩa biển → đổi B thành ý sai để chỉ còn D theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Mơ hồ: vandalism là lý do của lệnh cấm kẹo cao su, không hẳn của luật chống xả rác; A (chi phí dọn kẹo cao su) cũng có thể suy ra. Giữ đáp án gốc B."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 20 – bộ 100 đề ôn thi vào 10 Hà Nội"
   }
  }
 }

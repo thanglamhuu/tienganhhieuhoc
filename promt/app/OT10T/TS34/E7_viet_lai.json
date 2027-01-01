@@ -1,0 +1,85 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. Nowadays young people pay more attention to traditional festivals than they did some years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Some years back young ______",
+   "answer": "Some years back young people did not pay as much attention to traditional festivals as they do nowadays.",
+   "acceptedAnswers": [
+    "Some years back young people did not pay as much attention to traditional festivals as they do nowadays.",
+    "people did not pay as much attention to traditional festivals as they do nowadays.",
+    "Some years back young people didn't pay as much attention to traditional festivals as they do nowadays.",
+    "people didn't pay as much attention to traditional festivals as they do nowadays.",
+    "Some years back young people paid less attention to traditional festivals than they do nowadays.",
+    "people paid less attention to traditional festivals than they do nowadays."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)\nCâu dùng cấu trúc so sánh không bằng (not pay as much attention to ... as) hoặc so sánh kém (paid less attention to ... than) để đảo ngược mốc thời gian từ hiện tại về quá khứ. Các phương án đáp án đều đúng ngữ pháp và sát nghĩa.",
+   "hint": "Chuyển so sánh hơn ở hiện tại sang so sánh kém hoặc so sánh không bằng ở quá khứ đơn.",
+   "translation": "Dịch: Vài năm trước, giới trẻ không chú ý nhiều đến các lễ hội truyền thống như ngày nay."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. This is the first time they have experienced the wonderful feeling in space.",
+   "keyword": "",
+   "secondSentenceTemplate": "They have never ______",
+   "answer": "They have never experienced the wonderful feeling in space until now.",
+   "acceptedAnswers": [
+    "They have never experienced the wonderful feeling in space until now.",
+    "experienced the wonderful feeling in space until now.",
+    "They have never experienced the wonderful feeling in space before.",
+    "experienced the wonderful feeling in space before.",
+    "They have never experienced such a wonderful feeling in space before.",
+    "experienced such a wonderful feeling in space before."
+   ],
+   "explanation": "Cấu trúc 'This is the first time + S + have/has + V3/ed' tương đương 'S + have/has + never + V3/ed + before'. Trong chuỗi đáp án, 'until now' ít tự nhiên hơn 'before' nhưng vẫn chấp nhận được ở bài luyện thi.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định với 'never ... before' để thay cho 'This is the first time'.",
+   "translation": "Dịch: Họ chưa từng trải nghiệm cảm giác tuyệt vời đó trong không gian trước đây."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. We should teach young children to care for the environment.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest young children ______",
+   "answer": "I suggest young children should be taught to take care for the environment.",
+   "acceptedAnswers": [
+    "I suggest young children should be taught to take care for the environment.",
+    "should be taught to take care for the environment.",
+    "I suggest young children should be taught to care for the environment.",
+    "should be taught to care for the environment.",
+    "I suggest young children should be taught to take care of the environment.",
+    "should be taught to take care of the environment.",
+    "I suggest young children be taught to care for the environment.",
+    "be taught to care for the environment.",
+    "I suggest young children be taught to take care of the environment.",
+    "be taught to take care of the environment."
+   ],
+   "explanation": "⚠️ KEY ghi “should be taught to take care for the environment” (“take care for” không chuẩn; đúng là “care for” hoặc “take care of”). Giữ câu của KEY và chấp nhận thêm các biến thể đúng.\nCấu trúc 'suggest + (that) + S + (should) + be + V3/ed' dùng để đưa ra lời khuyên mang tính bị động. Đáp án có một biến thể lỗi ngữ pháp 'take care for' cần loại bỏ khi chấm.",
+   "hint": "Dùng mệnh đề giả định bị động sau 'suggest' với '(should) be + V3/ed'.",
+   "translation": "Dịch: Tôi đề nghị trẻ nhỏ nên được dạy cách quan tâm và bảo vệ môi trường."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. Drivers and passengers must fasten the seat belt when travelling in cars.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is compulsory for ______",
+   "answer": "It is compulsory for drivers and passengers to fasten the seat belt when travelling in cars.",
+   "acceptedAnswers": [
+    "It is compulsory for drivers and passengers to fasten the seat belt when travelling in cars.",
+    "drivers and passengers to fasten the seat belt when travelling in cars.",
+    "It is compulsory for drivers and passengers to fasten their seat belts when travelling in cars.",
+    "drivers and passengers to fasten their seat belts when travelling in cars."
+   ],
+   "explanation": "Cấu trúc 'It is compulsory for somebody to do something' diễn tả nghĩa tương đương với 'must + V'. Cả hai biến thể số ít/số nhiều của 'seat belt' đều đúng ngữ cảnh.",
+   "hint": "Dùng cấu trúc tính từ chỉ sự bắt buộc: 'It is compulsory for + O + to V'.",
+   "translation": "Dịch: Tài xế và hành khách bắt buộc phải thắt dây an toàn khi di chuyển bằng ô tô."
+  }
+ ]
+}

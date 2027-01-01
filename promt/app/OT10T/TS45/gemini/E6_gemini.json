@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "check": "Sai chính tả ở một số đáp án: trạng từ chỉ thời gian phải viết tách là 'every day' ('everyday' là tính từ).",
+  "hint": "Chuyển câu chủ động thì hiện tại đơn sang bị động: 'S + am/is/are + V3/ed (+ by O)'.",
+  "explain": "Chủ ngữ 'this room' số ít nên dùng 'is cleaned' ở thì hiện tại đơn bị động. Trạng ngữ chỉ tần suất 'every day' viết tách hai từ và thường đặt cuối câu.",
+  "alt": [
+   "This room is cleaned every day.",
+   "This room is cleaned by them every day."
+  ],
+  "vi": "Căn phòng này được dọn dẹp mỗi ngày."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chuyển so sánh hơn sang so sánh không bằng: 'S2 + be + not + as/so + adj + as + S1'.",
+  "explain": "Khi đảo 'Anne' lên làm chủ ngữ, nghĩa 'Mary cao hơn Anne' tương đương 'Anne không cao bằng Mary'. Giữ tính từ ở dạng nguyên mẫu 'tall' giữa 'as ... as'.",
+  "alt": [
+   "Anne is not as tall as Mary.",
+   "Anne is not as tall as Mary is."
+  ],
+  "vi": "Anne không cao bằng Mary."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển lời gợi ý 'Why don't we + V?' sang cấu trúc 'What about + V-ing?'.",
+  "explain": "Sau giới từ 'about' trong cấu trúc gợi ý 'What about...', động từ phải chia ở dạng V-ing ('watching'). Các thành phần chỉ vật và thời gian giữ nguyên.",
+  "alt": [
+   "What about watching a movie now?"
+  ],
+  "vi": "Hay là bây giờ chúng ta xem phim nhỉ?"
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển lời mời gián tiếp sang cấu trúc 'invite + tân ngữ + to + V'.",
+  "explain": "Câu hỏi 'Would you like to V...?' khi tường thuật bằng 'invited' dùng cấu trúc 'invite somebody to do something'. Động từ chính giữ ở thì quá khứ đơn 'invited'.",
+  "alt": [
+   "Tom invited Mary to have some coffee.",
+   "Tom invited Mary to drink some coffee."
+  ],
+  "vi": "Tom mời Mary uống một ít cà phê."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Dùng đại từ quan hệ sở hữu 'whose + N' để nối hai mệnh đề có quan hệ sở hữu, giữ mệnh đề chính ở cuối.",
+  "explain": "'The man's name' được thay bằng 'whose name' để tạo mệnh đề quan hệ bổ nghĩa cho chủ ngữ 'The man'. Động từ chính của câu là 'phoned me last night'.",
+  "alt": [
+   "The man whose name I cannot remember phoned me last night.",
+   "The man whose name I can't remember phoned me last night."
+  ],
+  "vi": "Người đàn ông mà tôi không thể nhớ tên đã gọi cho tôi tối qua."
+ }
+]

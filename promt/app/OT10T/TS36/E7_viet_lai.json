@@ -1,0 +1,81 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. “Why don't you clear up the garbage before leaving, Linh?” said Mai.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mai suggested that ______",
+   "answer": "Mai suggested that Linh clear up the garbage before leaving.",
+   "acceptedAnswers": [
+    "Mai suggested that Linh clear up the garbage before leaving.",
+    "Linh clear up the garbage before leaving.",
+    "Mai suggested that Linh should clear up the garbage before leaving.",
+    "Linh should clear up the garbage before leaving."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2020–2021 – Sở GD&ĐT TP.HCM (đề chính thức, thi tháng 7/2020)\nKhi chuyển câu đề nghị sang gián tiếp với 'suggest that', động từ trong mệnh đề sau thường giữ dạng nguyên mẫu (bàng thái cách) hoặc đi với 'should + V'.",
+   "hint": "Dùng cấu trúc gợi ý gián tiếp với 'suggest that + S + (should) + V nguyên mẫu'.",
+   "translation": "Dịch: Mai gợi ý rằng Linh nên dọn sạch rác trước khi rời đi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. We haven't used these machines for a long time.",
+   "keyword": "",
+   "secondSentenceTemplate": "It's been ______",
+   "answer": "It's been a long time since the last time we use these machines.",
+   "acceptedAnswers": [
+    "It's been a long time since the last time we use these machines.",
+    "a long time since the last time we use these machines.",
+    "It's been a long time since we last used these machines.",
+    "a long time since we last used these machines.",
+    "It's been a long time since we used these machines.",
+    "a long time since we used these machines.",
+    "It's been a long time since the last time we used these machines.",
+    "a long time since the last time we used these machines."
+   ],
+   "explanation": "⚠️ Câu 34: KEY ghi “since the last time we use these machines” (sai thì: sau since phải là quá khứ). Giữ câu của KEY và chấp nhận thêm “since we last used / since we used / since the last time we used these machines”.\nĐể chuyển từ hiện tại hoàn thành phủ định ('haven't used ... for') sang mốc thời gian đã qua, mệnh đề sau 'since' phải chia ở thì quá khứ đơn.",
+   "hint": "Dùng cấu trúc khoảng thời gian với 'It's been + khoảng thời gian + since + S + (last) + V2/ed'.",
+   "translation": "Dịch: Đã lâu lắm rồi kể từ lần cuối chúng tôi sử dụng những cỗ máy này."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Thu is the best tennis player in the club.",
+   "keyword": "",
+   "secondSentenceTemplate": "No-one else in the club can ______",
+   "answer": "No-one else in the club can play tennis better than Thu.",
+   "acceptedAnswers": [
+    "No-one else in the club can play tennis better than Thu.",
+    "play tennis better than Thu.",
+    "No-one else in the club can play tennis as well as Thu.",
+    "play tennis as well as Thu."
+   ],
+   "explanation": "Diễn đạt 'giỏi nhất' bằng 'không ai khác có thể làm tốt hơn' (comparative + than) hoặc 'không ai khác có thể làm tốt bằng' (as/so ... as).",
+   "hint": "Chuyển so sánh nhất sang so sánh hơn hoặc so sánh bằng phủ định với động từ 'play tennis'.",
+   "translation": "Dịch: Không ai khác trong câu lạc bộ có thể chơi quần vợt giỏi hơn Thu."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. It's a pity they are travelling on uncomfortable buses.",
+   "keyword": "",
+   "secondSentenceTemplate": "They wish they ______",
+   "answer": "They wish they were not travelling on uncomfortable buses.",
+   "acceptedAnswers": [
+    "They wish they were not travelling on uncomfortable buses.",
+    "were not travelling on uncomfortable buses.",
+    "They wish they weren't travelling on uncomfortable buses.",
+    "weren't travelling on uncomfortable buses.",
+    "They wish they were travelling on comfortable buses.",
+    "were travelling on comfortable buses."
+   ],
+   "explanation": "Vì tình huống đang diễn ra ở hiện tại ('are travelling'), câu ước dùng thì quá khứ giả định (thường dùng 'were/weren't' cho mọi ngôi).",
+   "hint": "Dùng câu ước trái với hiện tại ('wish + S + were/weren't + V-ing' hoặc tính từ trái nghĩa).",
+   "translation": "Dịch: Họ ước rằng họ không phải đang di chuyển trên những chiếc xe buýt không thoải mái."
+  }
+ ]
+}

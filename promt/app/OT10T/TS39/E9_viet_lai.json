@@ -1,0 +1,43 @@
+{
+ "title": "Câu VIII.2. Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu a. When did British families start going on holiday to the seaside?",
+   "keyword": "",
+   "secondSentenceTemplate": "They started ______",
+   "answer": "They started going on holiday to the seaside around the middle of the 19th century.",
+   "acceptedAnswers": [
+    "They started going on holiday to the seaside around the middle of the 19th century.",
+    "going on holiday to the seaside around the middle of the 19th century.",
+    "They started going to the seaside around the middle of the 19th century.",
+    "going to the seaside around the middle of the 19th century.",
+    "They started going on holiday to the seaside in the middle of the 19th century.",
+    "going on holiday to the seaside in the middle of the 19th century."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Đồng Nai\nCấu trúc 'start + V-ing/to V' ở thì quá khứ đơn giữ nguyên động từ chính của câu hỏi, sau đó thêm cụm chỉ thời gian 'around the middle of the 19th century'.",
+   "hint": "Dùng thì quá khứ đơn với cụm 'start + V-ing / to V' kết hợp trạng ngữ chỉ thời gian lấy từ đoạn đầu.",
+   "translation": "Dịch: Họ bắt đầu đi nghỉ ở bờ biển vào khoảng giữa thế kỷ 19."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu b. What did families do to increase their knowledge?",
+   "keyword": "",
+   "secondSentenceTemplate": "They attended ______",
+   "answer": "They attended concerts and read books from the library.",
+   "acceptedAnswers": [
+    "They attended concerts and read books from the library.",
+    "concerts and read books from the library.",
+    "They attended concerts and read books from the library to increase their knowledge.",
+    "concerts and read books from the library to increase their knowledge."
+   ],
+   "explanation": "Câu trả lời trực tiếp lược bỏ cụm chỉ mục đích 'to increase their knowledge' và liệt kê song song các động từ quá khứ đơn 'attended concerts and read books from the library'.",
+   "hint": "Dùng cấu trúc liệt kê song song ở thì quá khứ đơn nối bằng 'and' để trả lời trực tiếp cho câu hỏi 'What did... do?'.",
+   "translation": "Dịch: Họ đã tham dự các buổi hòa nhạc và đọc sách từ thư viện để nâng cao kiến thức."
+  }
+ ]
+}

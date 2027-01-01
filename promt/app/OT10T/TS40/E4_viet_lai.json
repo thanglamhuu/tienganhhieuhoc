@@ -1,0 +1,60 @@
+{
+ "title": "Câu IV (1–3). Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. What does Mary do?",
+   "keyword": "",
+   "secondSentenceTemplate": "She is ______",
+   "answer": "She is a nurse.",
+   "acceptedAnswers": [
+    "She is a nurse.",
+    "a nurse.",
+    "She is a nurse in a big hospital in the city.",
+    "a nurse in a big hospital in the city.",
+    "She is a nurse in a big hospital.",
+    "a nurse in a big hospital."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Nghệ An (đề chính thức)\nCâu hỏi nghề nghiệp được trả lời bằng She is + nghề nghiệp, có thể thêm cụm nơi làm việc để đầy đủ hơn.",
+   "hint": "Dùng cấu trúc She is + danh từ chỉ nghề nghiệp theo thông tin trong đoạn văn.",
+   "translation": "Dịch: Cô ấy là y tá ở một bệnh viện lớn trong thành phố."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Why do Tim and Mary drive to Essex?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because they ______",
+   "answer": "Because they like to go walking in the country at weekends.",
+   "acceptedAnswers": [
+    "Because they like to go walking in the country at weekends.",
+    "like to go walking in the country at weekends.",
+    "Because they like going walking in the country at weekends.",
+    "like going walking in the country at weekends.",
+    "Because they like to go walking in the country.",
+    "like to go walking in the country."
+   ],
+   "explanation": "Sau Because they giữ động từ chia ở thì hiện tại đơn like, kết hợp cụm chỉ sở thích đi bộ ở vùng quê vào cuối tuần.",
+   "hint": "Dùng mệnh đề chỉ lý do với like + to V hoặc V-ing theo ý đoạn văn.",
+   "translation": "Dịch: Bởi vì họ thích đi dạo ở vùng quê vào cuối tuần."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. They found the British accents easy to understand at first, didn't they?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes, ______",
+   "answer": "Yes, they did.",
+   "acceptedAnswers": [
+    "Yes, they did.",
+    "they did."
+   ],
+   "explanation": "⚠️ Đáp án gốc ghi “Yes, they did.” nhưng bài đọc nói “the different British accents can be difficult to understand” và “we had some problems at first” → lẽ ra là “No, they didn't.” Giữ KEY theo đáp án Sở, cần xem lại.\nCâu hỏi đuôi ở thì quá khứ đơn cần trả lời phủ định No, they didn't vì đoạn văn không xác nhận họ thấy giọng Anh dễ hiểu lúc đầu.",
+   "hint": "Kiểm tra lại thông tin đúng/sai trong bài đọc để chọn câu trả lời ngắn phù hợp với câu hỏi đuôi.",
+   "translation": "Dịch: Không, họ không thấy vậy."
+  }
+ ]
+}

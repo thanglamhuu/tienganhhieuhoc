@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: \"My family and friends loved the cookies…\" (D) và A cũng có thể làm câu kết. Giữ đáp án gốc B."
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -241,10 +215,10 @@
     [
      "Câu 18. Choose the sentence that can end the text (in Question 17) most appropriately.",
      [
-      "I learned that baking cookies can be a fun and rewarding experience.",
+      "I had never eaten a cookie before.",
       "The cookies turned out perfectly soft, chewy, and full of delicious chocolate chips.",
       "I made sure to let the cookies cool down completely before digging in.",
-      "My family and friends loved the cookies, and they were gone in no time."
+      "I decided not to bake the cookies at all."
      ],
      "B"
     ]
@@ -516,9 +490,8 @@
   },
   "E4": {
    "2": {
-    "answer": "B",
-    "hint": "Câu cuối đoạn (b) nói tác giả nóng lòng muốn nếm thử; câu kết nên nối tiếp ngay ý đó.",
-    "explain": "**The cookies turned out perfectly soft, chewy, and full of delicious chocolate chips.** nối tiếp *couldn't wait to taste them* bằng kết quả khi nếm bánh. **C** (để bánh nguội) lùi về trước lúc ăn; **A** là bài học chung chung. **D** cũng có thể làm câu kết nhưng đáp án của đề là **B**."
+    "explain": "**The cookies turned out perfectly soft, chewy, and full of delicious chocolate chips.** nối tiếp việc háo hức nếm thử bằng kết quả của mẻ bánh. **C** (để bánh nguội) lùi về trước lúc ăn; **A** không liên quan; **D** mâu thuẫn với việc đã nướng bánh.",
+    "answer": "B"
    }
   },
   "E5": {
@@ -540,7 +513,50 @@
     "answer": "C",
     "hint": "Câu trước nói lễ hội đánh dấu cuối năm theo lịch Khmer; chỗ trống cần một câu hoàn chỉnh về thời điểm diễn ra lễ hội.",
     "explain": "**Ok Om Bok occurs in mid-October according to the lunar calendar** nối tiếp ý *marks the end of the year of the Khmer calendar* và dẫn sang *When the moon is at its highest position…*. **B** (tên gọi khác) đặt ở (37) ngay sau khi giới thiệu lễ hội; **A**, **D** là cụm từ, dùng cho (39) và (40)."
+   },
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Chỗ trống (37) đứng ngay sau tên lễ hội; hãy nghĩ tới câu giới thiệu thêm về tên gọi, và để dành thông tin thời gian cho câu đứng trước 'When the moon is at its highest position'.",
+    "explain": "Sau khi giới thiệu lễ hội Ok Om Bok, câu **It is also called the Moon Worshipping Festival** nêu tên gọi khác, khớp với câu sau về việc **thank the Moon God**. Câu về thời gian (**mid-October**) hợp với (38) vì ngay sau là **When the moon is at its highest position**; **A** hợp (39) (take some young rice to feed children), **D** hợp (40) (see flying lantern contests).",
+    "vi": "Lễ hội này còn được gọi là Lễ hội Cúng Trăng."
    }
+  },
+  "E2": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Với 'Do you mind if + S ...?' ở thì hiện tại, động từ sau chủ ngữ chia thế nào?",
+    "explain": "Cấu trúc **Do you mind if + S + V (hiện tại đơn)?** dùng để xin phép, nên dùng **smoke**. **smoked** (quá khứ) đi với **Would you mind if ...?**, còn **smoking** và **to smoke** không đứng sau chủ ngữ I trong mệnh đề if.",
+    "vi": "Bạn có phiền nếu tôi hút thuốc ở đây không?"
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"My family and friends loved the cookies…\" (D) và A cũng có thể làm câu kết. Giữ đáp án gốc B."
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 35 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

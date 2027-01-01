@@ -1,0 +1,91 @@
+{
+ "title": "Câu V (câu 1–4). Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Where is Cornwall situated?",
+   "keyword": "",
+   "secondSentenceTemplate": "Cornwall is ______",
+   "answer": "Cornwall is situated in the south-west of England.",
+   "acceptedAnswers": [
+    "Cornwall is situated in the south-west of England.",
+    "situated in the south-west of England.",
+    "Cornwall is in the south-west of England.",
+    "in the south-west of England.",
+    "Cornwall is situated in England.",
+    "situated in England.",
+    "Cornwall is in England.",
+    "in England."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2011–2012, Sở GD&ĐT Nghệ An (đề chính thức)\nĐộng từ 'situated' đứng sau 'is' để chỉ vị trí địa lý của Cornwall. Cụm 'in the south-west of England' giữ nguyên để đảm bảo độ chính xác theo bài đọc.",
+   "hint": "Dùng cấu trúc bị động chỉ vị trí (be situated in / be located in) theo đúng thông tin đoạn văn.",
+   "translation": "Dịch: Cornwall nằm ở vùng tây nam nước Anh."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Why do many people still earn their living by fishing?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because there is not much industry.",
+   "acceptedAnswers": [
+    "Because there is not much industry.",
+    "there is not much industry.",
+    "Because there isn't much industry.",
+    "there isn't much industry.",
+    "Because there isn’t much industry.",
+    "there isn’t much industry.",
+    "Because there is not much industry in Cornwall.",
+    "there is not much industry in Cornwall.",
+    "Because there isn't much industry in Cornwall.",
+    "there isn't much industry in Cornwall."
+   ],
+   "explanation": "Liên từ 'Because' mở đầu mệnh đề chỉ lý do dựa trên câu 'There is not much industry'. Có thể rút gọn bằng 'little' nếu muốn diễn đạt tương đương.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ nguyên nhân với 'Because + S + V' và cấu trúc 'there is/isn't much + danh từ không đếm được'.",
+   "translation": "Dịch: Vì ở đó không có nhiều ngành công nghiệp."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Who are the hotels run by?",
+   "keyword": "",
+   "secondSentenceTemplate": "The hotels are run by ______",
+   "answer": "The hotels are run by family who lives there.",
+   "acceptedAnswers": [
+    "The hotels are run by family who lives there.",
+    "family who lives there.",
+    "The hotels are run by family who live there.",
+    "family who live there.",
+    "The hotels are run by family living there.",
+    "family living there.",
+    "The hotels are run by the family who lives there.",
+    "the family who lives there.",
+    "The hotels are run by families who live there.",
+    "families who live there."
+   ],
+   "explanation": "Danh từ chỉ tập thể/số nhiều trong ngữ cảnh thi vào 10 nên dùng 'the family who lives there' hoặc 'families who live there' để hòa hợp chủ - vị. Có thể dùng 'living there' làm cụm phân từ rút gọn.",
+   "hint": "Dùng câu bị động với 'by' kết hợp mệnh đề quan hệ (who + V) hoặc phân từ hiện tại (V-ing) để chỉ người điều hành.",
+   "translation": "Dịch: Các khách sạn nhỏ do gia đình sống ở đó điều hành."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 4. What is the weather like in Cornwall in summer?",
+   "keyword": "",
+   "secondSentenceTemplate": "The weather is ______",
+   "answer": "The weather is warm and sunny.",
+   "acceptedAnswers": [
+    "The weather is warm and sunny.",
+    "warm and sunny.",
+    "The weather is warm and sunny in summer.",
+    "warm and sunny in summer."
+   ],
+   "explanation": "Câu hỏi 'What is the weather like...?' được trả lời bằng tính từ sau động từ 'is'. Hai tính từ 'warm' và 'sunny' nối với nhau bằng 'and'.",
+   "hint": "Dùng cấu trúc 'S + be + adj + and + adj' để nêu tính chất thời tiết theo câu cuối đoạn văn.",
+   "translation": "Dịch: Thời tiết ở Cornwall vào mùa hè ấm áp và có nắng."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
-# Đề khảo sát THCS Yên Hòa (Cầu Giấy) 2026–2027 – đề minh họa số 2
+# Đề khảo sát 2026–2027 – số 16
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 107-115. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -15,4 +15,3 @@
 
 💡 **Mẹo làm bài:** làm nhanh phần ngữ âm và câu ngắn (khoảng 15 phút), dành thời gian cho đọc hiểu và điền câu; với câu sắp xếp, tìm câu mở đầu và các từ nối (First, Then, However…); với biển báo, chú ý từ khóa *must / mustn't / no*.
 
-⚠️ **Đã chỉnh so với đề gốc:** ⚠️ Câu 2: sửa phương án C để chỉ còn một đáp án; câu 34: sửa "paragraph 2/CLOSET" thành "paragraph 3/CLOSEST".

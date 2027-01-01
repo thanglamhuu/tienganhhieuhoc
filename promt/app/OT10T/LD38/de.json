@@ -1,44 +1,14 @@
 {
- "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18",
+ "lesson": "Đề luyện vào 10 – Đề thi thử 2022 số 18",
  "order": 938,
- "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 18 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 18 (form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
  "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/Đề thi thử vào 10 môn tiếng anh 2022 (18).docx (đề + đáp án cuối tệp)",
  "notes": [
   "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
   "Câu 28: bỏ cụm “in bold in line 4” (vị trí dòng không còn đúng khi hiển thị trên web).",
   "Đề in tiêu đề mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” để trống, là đề thi thử (“Đề theo cấu trúc mới Format 40 câu”), không phải đề của Sở → không gắn nhãn."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E2": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E3": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E4": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E5": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E6": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E7": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  },
-  "E8": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
-  }
- },
- "corrections": {
-  "E5": {
-   "6": "in bold in line 4 → in the passage"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -306,7 +276,7 @@
       "True",
       "False"
      ],
-     "B"
+     "A"
     ],
     [
      "Câu 24. There are two seasons in Japan: the rainy season and the dry season.",
@@ -461,5 +431,47 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E5": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 18 (form TP.HCM 40 câu)"
+  }
+ },
+ "corrections_internal": {
+  "E5": {
+   "6": "in bold in line 4 → in the passage"
+  }
+ },
+ "gem_override": {
+  "E5": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc câu đầu tiên của đoạn văn để xem Nhật Bản được mô tả là quốc gia thế nào và nằm ở đâu.",
+    "explain": "Câu đầu viết *\"Japan, an island nation in East Asia\"* – Nhật Bản là một **quốc đảo** ở **Đông Á**, tách khỏi lục địa, khớp với nhận định *an offshore island in eastern Asia*, nên chọn **True**. Không có chi tiết nào trong bài phủ nhận vị trí hay đặc điểm đảo quốc này.",
+    "vi": "Câu 23. Nhật Bản là một đảo quốc ngoài khơi ở Đông Á. — Đúng (True)."
+   }
+  }
+ }
 }

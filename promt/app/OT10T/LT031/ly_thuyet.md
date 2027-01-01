@@ -1,6 +1,6 @@
-# Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 031
+# Đề luyện vào 10 (form Hà Nội) – Practice Test 031
 
-**Nguồn:** Bộ 80 đề tiếng Anh ôn thi vào lớp 10 (Practice Test 031), đáp án theo KEY cuối tệp. **Thời gian:** 60 phút · 40 câu trắc nghiệm A–D.
+**Thời gian:** 60 phút · 40 câu trắc nghiệm A–D.
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|

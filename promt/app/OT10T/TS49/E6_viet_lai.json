@@ -1,0 +1,71 @@
+{
+ "title": "Bài VI (câu 1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu dựa vào từ hoặc cụm từ gợi ý sao cho nghĩa không đổi.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I'm sorry. I can't help you now.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could help you now.",
+   "acceptedAnswers": [
+    "I wish I could help you now.",
+    "I could help you now."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2008–2009 (đợt 2, ngày 22/6/2008), Sở GD&ĐT Bắc Giang (đề chính thức)\nKhi muốn diễn tả điều nuối tiếc trái với khả năng ở hiện tại, ta dùng wish + chủ ngữ + could + động từ nguyên thể. Trong câu này, can't đổi thành could.",
+   "hint": "Dùng câu ước ở hiện tại với cấu trúc wish + S + could + V nguyên thể.",
+   "translation": "Dịch: Tôi ước bây giờ tôi có thể giúp bạn."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. We started learning English four years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have ______",
+   "answer": "We have learned English for four years.",
+   "acceptedAnswers": [
+    "We have learned English for four years.",
+    "learned English for four years.",
+    "We have learnt English for four years.",
+    "learnt English for four years.",
+    "We have been learning English for four years.",
+    "been learning English for four years."
+   ],
+   "explanation": "Cấu trúc 'started V-ing/to V ... ago' tương đương với 'have/has (been) V-ing/V3 + for + khoảng thời gian'. Cả hai dạng hoàn thành và hoàn thành tiếp diễn đều chấp nhận được ở đây.",
+   "hint": "Chuyển từ quá khứ đơn với ago sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với for.",
+   "translation": "Dịch: Chúng tôi đã học tiếng Anh được bốn năm."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. \"What kind of books do you like best, Linda?\" asked Peter.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter asked ______",
+   "answer": "Peter asked Linda what kind of books she liked best.",
+   "acceptedAnswers": [
+    "Peter asked Linda what kind of books she liked best.",
+    "Linda what kind of books she liked best."
+   ],
+   "explanation": "Khi chuyển câu hỏi có từ để hỏi sang lời nói gián tiếp, ta giữ từ để hỏi, bỏ đảo ngữ và lùi thì từ hiện tại đơn (like) sang quá khứ đơn (liked). Đại từ you đổi thành she theo Linda.",
+   "hint": "Dùng câu tường thuật dạng Wh-question, lùi thì và đưa động từ về trật tự khẳng định.",
+   "translation": "Dịch: Peter hỏi Linda thích loại sách nào nhất."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. They will build a new school next month.",
+   "keyword": "",
+   "secondSentenceTemplate": "A new school ______",
+   "answer": "A new school will be built next month.",
+   "acceptedAnswers": [
+    "A new school will be built next month.",
+    "will be built next month."
+   ],
+   "explanation": "Tân ngữ 'a new school' trở thành chủ ngữ của câu bị động thì tương lai đơn. Cấu trúc chuẩn là will be + quá khứ phân từ (built).",
+   "hint": "Chuyển sang câu bị động ở thì tương lai đơn với will be + V3/ed.",
+   "translation": "Dịch: Một ngôi trường mới sẽ được xây dựng vào tháng tới."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "title": "Câu V (1–4). Điền từ cho sẵn vào đoạn văn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Chọn một từ trong khung điền vào mỗi chỗ trống.",
+ "wordBank": [
+  "with",
+  "as",
+  "grows",
+  "by",
+  "beautiful",
+  "for"
+ ],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. It often [gap] in tropical countries such as Vietnam, Thailand and Malaysia.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "grows"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Đồng Nai Động từ 'grows' chia ở thì hiện tại đơn cho chủ ngữ số ít 'It' cùng trạng từ 'often'."
+    }
+   ],
+   "hint": "Chủ ngữ ngôi thứ ba số ít đi kèm trạng từ tần suất 'often' trong câu miêu tả sự thật chung.",
+   "translation": "Dịch: Lúa thường được trồng ở các nước nhiệt đới như Việt Nam, Thái Lan và Malaysia."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. Then they are taken to fields covered [gap] muddy water called paddies.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Cụm 'covered with' thường dùng để chỉ bề mặt được bao phủ bởi chất lỏng, bùn hoặc lớp vật chất."
+    }
+   ],
+   "hint": "Chú ý giới từ đi sau phân từ chỉ trạng thái phủ đầy bởi chất lỏng hoặc vật liệu.",
+   "translation": "Dịch: Sau đó chúng được đưa ra các cánh đồng ngập nước bùn gọi là ruộng lúa."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. The fields of rice look very [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "beautiful"
+     ],
+     "explanation": "Động từ 'look' ở đây là liên động từ nên theo sau là tính từ 'beautiful' để miêu tả cánh đồng."
+    }
+   ],
+   "hint": "Sau động từ nối chỉ cảm nhận đi với trạng từ mức độ 'very', ta cần một tính từ miêu tả.",
+   "translation": "Dịch: Những cánh đồng lúa trông rất đẹp."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. However, they use two short sticks known [gap] chopsticks to put rice into their mouths.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Cụm 'known as' có nghĩa là được biết đến với tên gọi hoặc vai trò là đũa."
+    }
+   ],
+   "hint": "Chú ý giới từ cố định đi sau 'known' khi nêu tên gọi hoặc vai trò của sự vật.",
+   "translation": "Dịch: Tuy nhiên, họ dùng hai que ngắn được gọi là đũa để đưa cơm vào miệng."
+  }
+ ]
+}

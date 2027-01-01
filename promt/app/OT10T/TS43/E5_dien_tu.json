@@ -1,0 +1,69 @@
+{
+ "title": "Câu V (1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. President Barrack Obama was [gap] greeted by Vietnamese people. (warm)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "warmly"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Phú Thọ (đề chính thức) Từ 'warm' đổi thành trạng từ 'warmly' để bổ nghĩa cho động từ bị động 'was greeted', diễn tả sự đón tiếp nồng nhiệt."
+    }
+   ],
+   "hint": "Cần một trạng từ đứng trước quá khứ phân từ để bổ nghĩa cho cách thức đón tiếp.",
+   "translation": "Dịch: Tổng thống Barack Obama đã được người dân Việt Nam chào đón nồng nhiệt."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. One of the developments of television is [gap] TV. (act)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "interactive"
+     ],
+     "explanation": "Từ gốc 'act' chuyển thành tính từ 'interactive' để tạo cụm danh từ cố định 'interactive TV' (truyền hình tương tác)."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ 'TV' để chỉ loại hình truyền hình có tính tương tác hai chiều.",
+   "translation": "Dịch: Một trong những bước phát triển của truyền hình là truyền hình tương tác."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. Good [gap] is essential in a large organization. (communicate)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "communication"
+     ],
+     "explanation": "Động từ 'communicate' chuyển thành danh từ 'communication' làm chủ ngữ chính của câu."
+    }
+   ],
+   "hint": "Sau tính từ 'Good' và trước động từ 'is' cần một danh từ không đếm được chỉ quá trình trao đổi thông tin.",
+   "translation": "Dịch: Giao tiếp tốt là điều thiết yếu trong một tổ chức lớn."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. This village was [gap] three years ago. (electric)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "electrified"
+     ],
+     "explanation": "Từ 'electric' chuyển qua động từ 'electrify' rồi chia quá khứ phân từ 'electrified' trong câu bị động 'was electrified'."
+    }
+   ],
+   "hint": "Sau 'was' và trước mốc 'three years ago' cần quá khứ phân từ mang nghĩa bị động (được cấp điện).",
+   "translation": "Dịch: Ngôi làng này đã được kéo điện cách đây ba năm."
+  }
+ ]
+}

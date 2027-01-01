@@ -1,0 +1,37 @@
+{
+ "title": "Câu 31–32. Sắp xếp nhóm từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 31. India, downing trees / and power lines, causing / has hit / widespread damage / a powerful cyclone / .",
+   "keyword": "",
+   "secondSentenceTemplate": "A powerful cyclone ______",
+   "answer": "A powerful cyclone has hit India, downing trees and power lines, causing widespread damage.",
+   "acceptedAnswers": [
+    "A powerful cyclone has hit India, downing trees and power lines, causing widespread damage.",
+    "has hit India, downing trees and power lines, causing widespread damage."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT TP.HCM (đề chính thức, khóa ngày 02/6/2019)\nCấu trúc S + has/have + V3/ed kết hợp hai mệnh đề rút gọn dạng V-ing (downing..., causing...) diễn tả hành động và hệ quả đồng thời. Câu gốc và đáp án khớp đầy đủ trật tự từ và dấu câu.",
+   "hint": "Dùng thì hiện tại hoàn thành với chủ ngữ chính rồi thêm hai cụm phân từ hiện tại chỉ kết quả nối tiếp.",
+   "translation": "Dịch: Một cơn bão mạnh đã đổ bộ vào Ấn Độ, làm gãy đổ cây cối và đường dây điện, gây ra thiệt hại trên diện rộng."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 32. what would you do? / If you had / and playing games endlessly, / a 15-year-old boy staying up too late / .",
+   "keyword": "",
+   "secondSentenceTemplate": "If you had ______",
+   "answer": "If you had a 15-year-old boy staying up too late and playing games endlessly, what would you do?",
+   "acceptedAnswers": [
+    "If you had a 15-year-old boy staying up too late and playing games endlessly, what would you do?",
+    "a 15-year-old boy staying up too late and playing games endlessly, what would you do?"
+   ],
+   "explanation": "Cấu trúc If + S + V2/ed, would + S + V nguyên mẫu diễn tả tình huống giả định ở hiện tại. Cụm 'staying up too late and playing games endlessly' bổ nghĩa cho 'a 15-year-old boy'.",
+   "hint": "Dùng câu điều kiện loại 2 kết hợp cụm danh từ có V-ing làm bổ ngữ cho tân ngữ.",
+   "translation": "Dịch: Nếu bạn có một cậu bé 15 tuổi thức quá khuya và chơi game không ngừng nghỉ, bạn sẽ làm gì?"
+  }
+ ]
+}

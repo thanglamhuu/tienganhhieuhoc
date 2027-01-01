@@ -7,32 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -233,7 +208,7 @@
       "b – a – c",
       "c – b – a",
       "a – c – b",
-      "b – c – a"
+      "a – b – c"
      ],
      "A"
     ],
@@ -519,6 +494,41 @@
     "hint": "Nghĩa \"mỗi giờ\"; xét âm đầu khi đọc từ \"hour\" (chữ h có câm không?).",
     "explain": "**an hour** = mỗi giờ. Chữ *h* trong *hour* câm, từ bắt đầu bằng nguyên âm /aʊ/ nên dùng **an**, không dùng *a*. **each/every** không dùng trong cách nói giá theo đơn vị (£4.50 *an hour* / *per hour*)."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Bắt đầu bằng câu giới thiệu thần tượng để các đại từ \"him\", \"He\" phía sau có đối tượng thay thế.",
+    "explain": "**b** kể việc gặp thần tượng, **a** nói niềm vui vì được chụp ảnh cùng anh ấy, **c** bổ sung anh ấy thân thiện, đẹp trai và còn ôm mình. Các thứ tự đặt **a** hoặc **c** lên đầu sai vì **him**/**He** xuất hiện trước khi nhắc đến thần tượng.",
+    "vi": "Đêm qua tôi có một giấc mơ tuyệt vời. Trong mơ, khi đang đi dạo trên phố, tôi gặp thần tượng Hiếu Thứ Hai. Tôi rất vui vì được chụp ảnh cùng anh ấy. Anh ấy rất thân thiện, đẹp trai và còn ôm tôi nữa."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 18 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

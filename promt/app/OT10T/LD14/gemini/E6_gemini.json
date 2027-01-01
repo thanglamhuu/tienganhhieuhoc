@@ -1,11 +1,11 @@
 [
  {
   "n": 1,
-  "answer": "B",
-  "check": "Thiếu ảnh bản đồ dự báo thời tiết nên không đối chiếu trực tiếp được biểu tượng thời tiết từng vùng; đáp án suy theo cấu trúc đề đối lập với câu 25/28.",
-  "hint": "Đối chiếu biểu tượng thời tiết của khu vực Đông Nam (Southeast) ở cả hai khung MORNING và AFTERNOON trên bản đồ.",
-  "explain": "Đề bài thiếu **ảnh bản đồ** nên không thể xác nhận trực tiếp mưa hay nắng ở vùng Đông Nam. Trong dạng bài đọc bản đồ đối lập, nhận định 'khô ráo cả ngày' thường cần kiểm tra kỹ cả hai buổi trước khi chọn **True**.",
-  "vi": "Trời sẽ khô ráo ở vùng Đông Nam cả ngày. — Sai (cần đối chiếu ảnh bản đồ)."
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm vùng Đông Nam trên cả hai bản đồ buổi sáng và buổi chiều rồi so sánh biểu tượng thời tiết.",
+  "explain": "Ở vùng **Đông Nam** (góc dưới bên phải), bản đồ buổi sáng có biểu tượng **mặt trời** kèm 10 độ, bản đồ buổi chiều cũng là **mặt trời** kèm 18 độ. Không có biểu tượng mưa ở khu vực này cả ngày, nên nhận định trời khô ráo cả ngày là **True**.",
+  "vi": "Câu 23. Trời sẽ khô ráo ở vùng Đông Nam suốt cả ngày. — Đúng (True)."
  },
  {
   "n": 2,

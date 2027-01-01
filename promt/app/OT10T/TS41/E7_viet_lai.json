@@ -1,0 +1,101 @@
+{
+ "title": "Câu VII (1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. “Let’s go out for dinner” Mary said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary suggested ______",
+   "answer": "Mary suggested going out for dinner.",
+   "acceptedAnswers": [
+    "Mary suggested going out for dinner.",
+    "going out for dinner.",
+    "Mary suggested that they should go out for dinner.",
+    "that they should go out for dinner.",
+    "Mary suggested that they go out for dinner.",
+    "that they go out for dinner.",
+    "Mary suggested that we should go out for dinner.",
+    "that we should go out for dinner."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2014–2015, Sở GD&ĐT Hưng Yên (đề chính thức, đề chung)\nĐộng từ \"suggest\" có thể đi trực tiếp với V-ing hoặc mệnh đề giả định có \"should\"/động từ nguyên mẫu.",
+   "hint": "Chuyển lời rủ \"Let's + V\" sang câu gián tiếp với \"suggest + V-ing\" hoặc \"suggest (that) + S + (should) + V\".",
+   "translation": "Dịch: Mary đề nghị cả nhóm đi ăn tối ngoài."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. John is too young to understand the question.",
+   "keyword": "",
+   "secondSentenceTemplate": "John is not ______",
+   "answer": "John is not old enough to understand the question.",
+   "acceptedAnswers": [
+    "John is not old enough to understand the question.",
+    "old enough to understand the question.",
+    "John isn't old enough to understand the question."
+   ],
+   "explanation": "\"Too young\" (quá trẻ) tương đương \"not old enough\" (không đủ lớn tuổi) khi giữ nguyên ý không thể hiểu câu hỏi.",
+   "hint": "Chuyển \"too + adj + to V\" sang dạng phủ định với \"not + adj + enough + to V\" dùng tính từ trái nghĩa.",
+   "translation": "Dịch: John không đủ lớn để hiểu câu hỏi đó."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. The last time I heard from my sister was 5 months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven’t ______",
+   "answer": "I haven’t heard from my sister for 5 months.",
+   "acceptedAnswers": [
+    "I haven’t heard from my sister for 5 months.",
+    "heard from my sister for 5 months.",
+    "I haven't heard from my sister for 5 months.",
+    "I haven’t heard from my sister for five months.",
+    "heard from my sister for five months.",
+    "I haven't heard from my sister for five months."
+   ],
+   "explanation": "Khoảng thời gian \"5 months ago\" chuyển thành \"for 5 months\" đi với \"haven't heard\" để diễn tả hành động chưa xảy ra kéo dài đến hiện tại.",
+   "hint": "Chuyển \"The last time + S + V2/ed + was ... ago\" sang thì hiện tại hoàn thành phủ định với \"for\".",
+   "translation": "Dịch: Tôi đã không nhận được tin của chị/em gái mình được 5 tháng rồi."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Nobody in the factory works more carefully than Mr Thanh.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr Thanh is the ______",
+   "answer": "Mr Thanh is the most careful worker in the factory.",
+   "acceptedAnswers": [
+    "Mr Thanh is the most careful worker in the factory.",
+    "most careful worker in the factory.",
+    "Mr Thanh is the person who works most carefully in the factory.",
+    "person who works most carefully in the factory.",
+    "Mr Thanh is the most careful person in the factory.",
+    "most careful person in the factory."
+   ],
+   "explanation": "Trạng từ \"carefully\" ở câu gốc chuyển thành tính từ \"careful\" bổ nghĩa cho danh từ \"worker/person\" trong cấu trúc so sánh nhất.",
+   "hint": "Chuyển so sánh hơn dạng phủ định với \"Nobody\" sang so sánh nhất bằng danh từ chỉ người hoặc mệnh đề quan hệ.",
+   "translation": "Dịch: Ông Thanh là người làm việc cẩn thận nhất trong nhà máy."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 5. The box was so heavy that my son couldn’t carry it.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such a heavy box that my son couldn’t carry it.",
+   "acceptedAnswers": [
+    "It was such a heavy box that my son couldn’t carry it.",
+    "such a heavy box that my son couldn’t carry it.",
+    "It was such a heavy box that my son couldn't carry it.",
+    "such a heavy box that my son couldn't carry it.",
+    "It was such a heavy box that my son could not carry it.",
+    "such a heavy box that my son could not carry it."
+   ],
+   "explanation": "Cụm danh từ đếm được số ít \"a heavy box\" đứng sau \"such\" để giữ nguyên sắc thái nhấn mạnh nguyên nhân - kết quả.",
+   "hint": "Chuyển \"so + adj + that\" sang \"such + (a/an) + adj + N + that\" với chủ ngữ giả \"It\".",
+   "translation": "Dịch: Đó là một cái hộp nặng đến mức con trai tôi không thể mang nổi."
+  }
+ ]
+}

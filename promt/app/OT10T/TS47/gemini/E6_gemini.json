@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "check": "Câu gốc và đáp án thứ hai bị lỗi chính tả \"word\" (đúng là \"world\").",
+  "hint": "Chuyển câu chủ động thì hiện tại đơn sang câu bị động với to be + V3/ed.",
+  "explain": "Cấu trúc bị động thì hiện tại đơn là am/is/are + past participle. Với chủ ngữ số ít \"English\", dùng \"is spoken\" và bỏ \"by people\" nếu không cần nhấn mạnh.",
+  "alt": [
+   "English is spoken in almost every corner of the world (by people)."
+  ],
+  "vi": "Tiếng Anh được nói ở hầu hết mọi nơi trên thế giới."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án không có dấu phẩy hoặc dùng \"that\" chưa chuẩn vì \"This watch\" đã xác định (mệnh đề quan hệ không xác định).",
+  "hint": "Dùng đại từ quan hệ \"which\" kẹp giữa hai dấu phẩy để bổ sung thông tin cho danh từ đã xác định.",
+  "explain": "Khi danh từ đứng trước đã xác định rõ (\"This watch\"), ta dùng mệnh đề quan hệ không xác định với \"which\" và hai dấu phẩy, không dùng \"that\".",
+  "alt": [
+   "This watch, which was given to me on my 15th birthday, is a gift from someone."
+  ],
+  "vi": "Chiếc đồng hồ này, thứ được tặng cho tôi vào sinh nhật lần thứ 15, là một món quà."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc so sánh hơn với tính từ ngắn \"younger\" kèm khoảng chênh lệch tuổi.",
+  "explain": "Công thức so sánh hơn của tính từ ngắn là S1 + be + (số lượng/mức độ) + adj-er + than + S2. Hiệu số tuổi là 17 - 15 = 2 (two).",
+  "alt": [
+   "Lan is younger than Nam by two years."
+  ],
+  "vi": "Lan trẻ hơn Nam hai tuổi."
+ },
+ {
+  "n": 4,
+  "check": "Câu gốc đặt dấu phẩy sai vị trí so với ngoặc kép (thiếu dấu đóng ngoặc kép trước dấu phẩy).",
+  "hint": "Chuyển câu hỏi Yes/No sang gián tiếp bằng \"if/whether\", lùi thì và đổi đại từ/trạng từ chỉ nơi chốn.",
+  "explain": "Câu hỏi Yes/No ở thì hiện tại tiếp diễn khi chuyển sang gián tiếp dùng \"if/whether + S + was/were + V-ing\", đồng thời đổi \"here\" thành \"there\".",
+  "alt": [
+   "The teacher asked me whether or not I was having a wonderful time there."
+  ],
+  "vi": "Giáo viên hỏi tôi liệu tôi có đang có một khoảng thời gian tuyệt vời ở đó không."
+ }
+]

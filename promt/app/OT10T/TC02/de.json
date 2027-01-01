@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026",
-   "4": "⚠️ Đề gốc in C và D cùng là \"dive\"; sửa D thành \"dived\". Đáp án B (when diving) theo KEY."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -513,6 +487,42 @@
     "hint": "Phát âm từng từ, chú ý chữ e gạch chân ở âm tiết không nhấn thường đọc nhẹ thành /ɪ/.",
     "explain": "**level** /ˈlevl/: chữ e đọc là /e/. Ba từ còn lại chữ e đọc là /ɪ/: **effect** /ɪˈfekt/, **remind** /rɪˈmaɪnd/, **pocket** /ˈpɒkɪt/."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Tìm danh từ số nhiều chỉ người mà đại từ \"They\" ở câu c thay thế.",
+    "explain": "**b** nhắc tới các bộ sưu tập gốm thủ công của nghệ nhân, **c** dùng **They** chỉ các nghệ nhân vẫn giữ kỹ thuật truyền thống, **a** với **Today... also** mở rộng sang vai trò điểm du lịch. Đặt **c** đầu tiên thì **They** không có danh từ chỉ người nào để thay thế.",
+    "vi": "…Đi dạo quanh làng, ta có thể thấy những bộ sưu tập gốm làm thủ công của các nghệ nhân. Họ vẫn dùng một số kỹ thuật nguyên bản được truyền qua nhiều thế hệ. Ngày nay Denby còn là một điểm du lịch."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026",
+   "4": "⚠️ Đề gốc in C và D cùng là \"dive\"; sửa D thành \"dived\". Đáp án B (when diving) theo KEY."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 2 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

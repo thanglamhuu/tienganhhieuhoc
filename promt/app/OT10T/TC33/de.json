@@ -7,34 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026",
-   "3": "⚠️ Đề gốc có A (see) và D (watch) đều đúng (\"see/watch a show\"); đổi phương án nhiễu A thành \"look\". Đáp án D theo KEY."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026",
-   "6": "⚠️ Mơ hồ: \"Learn how to cook Italian food in a class.\" (B) cũng đúng nội dung thông báo. Giữ đáp án gốc D."
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -233,7 +206,7 @@
      "Câu 17. Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text.\na. Moreover, the people in my village are friendly and always willing to help each other.\nb. It is actually a national park, so the wildlife there can live and move about safely.\nc. We cultivate mainly rice and beans. We raise cows and buffaloes too. We can also enjoy nature in the nearby area.",
      [
       "b – c – a",
-      "c – b – a",
+      "b – a – c",
       "a – c – b",
       "c – a – b"
      ],
@@ -382,9 +355,9 @@
       "Sign up for a sporting event.",
       "Learn how to cook Italian food in a class.",
       "Join a language class.",
-      "Advertise an Italian cooking course."
+      "Sell Italian food at a restaurant."
      ],
-     "D"
+     "B"
     ]
    ]
   },
@@ -510,10 +483,53 @@
  "gem_override": {
   "E6": {
    "6": {
-    "answer": "D",
-    "hint": "Xét mục đích của tấm thông báo: nó được viết ra để làm gì với người đọc?",
-    "explain": "Thông báo giới thiệu lớp nấu món Ý và mời liên hệ đăng ký → mục đích là **quảng cáo một khóa học nấu ăn Ý**. **A** (sự kiện thể thao), **C** (lớp ngôn ngữ) sai chủ đề. **B** cũng mô tả nội dung, nhưng đáp án của đề là **D**."
+    "explain": "Thông báo mời tham gia lớp nấu ăn (*Learn to make delicious Italian dishes!*) → **B. Learn how to cook Italian food in a class.** **A** (sự kiện thể thao), **C** (lớp ngôn ngữ), **D** (bán đồ ăn ở nhà hàng) đều sai nội dung.",
+    "vi": "Thông báo nói gì? — Học nấu món Ý trong một lớp học.",
+    "answer": "B"
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "C",
+    "explain": "Chữ **e** gạch chân trong **behaviour** /bɪˈheɪvjə(r)/ đọc /ɪ/; trong **recipe** /ˈresəpi/, **regular** /ˈreɡjələ(r)/ và **exhibition** /ˌeksɪˈbɪʃn/ đọc /e/."
+   }
+  },
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Câu 'First, ...' đã nêu lý do thứ nhất; hãy tìm từ nối báo hiệu lý do tiếp theo và chú ý đại từ 'It' thay cho cụm danh từ nào.",
+    "explain": "Sau **First** (lý do thứ nhất), câu **a** với **Moreover** nêu lý do thứ hai; câu **c** kể công việc đồng áng và thiên nhiên **in the nearby area**, câu **b** dùng **It** để chỉ chính vùng lân cận đó (là vườn quốc gia). Vì vậy thứ tự đúng là a – c – b; các thứ tự đặt b trước c khiến **It** không có từ để thay thế, còn đặt **Moreover** ở cuối làm đứt mạch liệt kê.",
+    "vi": "Tôi sống ở một ngôi làng nhỏ ở Ninh Bình. Tôi yêu sự yên bình của làng quê. Thứ nhất, không khí trong lành và nhịp sống chậm rãi. Hơn nữa, người dân làng tôi thân thiện và luôn sẵn lòng giúp nhau. Chúng tôi chủ yếu trồng lúa và đậu, nuôi bò và trâu, và có thể tận hưởng thiên nhiên ở khu vực gần đó. Đó thực ra là một vườn quốc gia nên động vật hoang dã có thể sống và di chuyển an toàn."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026",
+   "3": "⚠️ Đề gốc có A (see) và D (watch) đều đúng (\"see/watch a show\"); đổi phương án nhiễu A thành \"look\". Đáp án D theo KEY."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026",
+   "6": "⚠️ Mơ hồ: \"Learn how to cook Italian food in a class.\" (B) cũng đúng nội dung thông báo. Giữ đáp án gốc D."
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 33 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

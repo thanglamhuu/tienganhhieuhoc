@@ -1,41 +1,10 @@
 {
- "lesson": "Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038",
+ "lesson": "Đề luyện vào 10 (form Hà Nội) – Practice Test 038",
  "order": 1038,
- "description": "Practice Test 038 trong bộ 80 đề ôn thi vào 10 (form Hà Nội cũ): 40 câu trắc nghiệm, 60 phút.",
+ "description": "Practice Test 038 – đề ôn thi vào 10 (form Hà Nội cũ): 40 câu trắc nghiệm, 60 phút.",
  "source": "_src2226/zip/BỘ 80 ĐỀ TIẾNG ANH VÀO 10/38. PRACTICE TEST 038.2020.doc (đề + KEY ở cuối tệp, đáp án tô đỏ)",
  "notes": [],
- "item_notes": {
-  "E1": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E2": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E4": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E5": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E6": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E7": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E8": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E9": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  },
-  "E10": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -411,10 +380,10 @@
    "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu.",
    "items": [
     [
-     "Câu 31. <u>Thousands of</u> people <u>are going</u> <u>starving</u> <u>because of</u> the failure of this year’s harvest.",
+     "Câu 31. <u>Thousands of</u> <u>people</u> are going <u>starving</u> <u>because of</u> the failure of this year’s harvest.",
      [
       "Thousands of",
-      "are going",
+      "people",
       "starving",
       "because of"
      ],
@@ -520,5 +489,48 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E2": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E3": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E4": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E5": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E6": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E7": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E8": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E9": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  },
+  "E10": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 038"
+  }
+ },
+ "gem_override": {
+  "E9": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Nhớ cụm cố định \"go + tính từ\" chỉ tình trạng thiếu ăn.",
+    "explain": "Cụm đúng là **go hungry** (bị đói), nên *starving* phải sửa thành **hungry**: *are going hungry*. **Thousands of**, **people** và **because of** (+ cụm danh từ) đều dùng đúng.",
+    "vi": "Hàng nghìn người đang bị đói vì vụ mùa năm nay thất bại."
+   }
+  }
+ }
 }

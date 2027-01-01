@@ -1,6 +1,6 @@
-# Đề khảo sát PTDL Hermann Gmeiner Hà Nội (Cầu Giấy) 2026–2027
+# Đề khảo sát 2026–2027 – số 03
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 21-25. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|

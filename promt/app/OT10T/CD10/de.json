@@ -7,41 +7,7 @@
   "Mỗi passage là một exercise (8 passage × 5 câu). Không có bài nào bị bỏ.",
   "Hai passage ví dụ trong phần lý thuyết (Spring Fair, Culture Shock) không đưa vào bài tập; nội dung chiến thuật đưa vào ly_thuyet.md."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 1"
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 2"
-  },
-  "BT3": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 3",
-   "3": "⚠️ Nguồn bị mất số (3) ở chỗ trống và thiếu \"to\" (\"travel ___ up 300 km/h\"); đã ghi lại thành \"travel (3) ___ up to 300 km/h\", đáp án at (at up to 300 km/h)."
-  },
-  "BT4": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 4",
-   "2": "⚠️ Đáp án gốc B (without); người có học \"ngoài sức lực này\" vẫn còn trí óc → A. with (\"with this strength\")."
-  },
-  "BT5": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 5"
-  },
-  "BT6": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 6"
-  },
-  "BT7": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 7",
-   "4": "⚠️ Đáp án gốc in C (on). Cụm tự nhiên là **behind the camera** (đứng sau ống kính, tức là chụp ảnh), nên sửa đáp án thành D."
-  },
-  "BT8": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 8",
-   "4": "⚠️ Đáp án gốc A (the); \"work well in ___ team environment\" là môi trường nhóm nói chung, lần đầu nhắc → C. a."
-  }
- },
- "corrections": {
-  "BT4": {
-   "1": "Đoạn văn: \"An educated man can only utilize his bodily strength\" → \"An uneducated man…\" (ý đối lập với câu sau); \"must also again an education\" → \"gain\"."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -515,5 +481,40 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 1"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 2"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 3",
+   "3": "⚠️ Nguồn bị mất số (3) ở chỗ trống và thiếu \"to\" (\"travel ___ up 300 km/h\"); đã ghi lại thành \"travel (3) ___ up to 300 km/h\", đáp án at (at up to 300 km/h)."
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 4",
+   "2": "⚠️ Đáp án gốc B (without); người có học \"ngoài sức lực này\" vẫn còn trí óc → A. with (\"with this strength\")."
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 5"
+  },
+  "BT6": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 6"
+  },
+  "BT7": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 7",
+   "4": "⚠️ Đáp án gốc in C (on). Cụm tự nhiên là **behind the camera** (đứng sau ống kính, tức là chụp ảnh), nên sửa đáp án thành D."
+  },
+  "BT8": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 10, Passage 8",
+   "4": "⚠️ Đáp án gốc A (the); \"work well in ___ team environment\" là môi trường nhóm nói chung, lần đầu nhắc → C. a."
+  }
+ },
+ "corrections_internal": {
+  "BT4": {
+   "1": "Đoạn văn: \"An educated man can only utilize his bodily strength\" → \"An uneducated man…\" (ý đối lập với câu sau); \"must also again an education\" → \"gain\"."
+  }
+ }
 }

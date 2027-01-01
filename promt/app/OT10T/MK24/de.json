@@ -8,33 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 24), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "6": "⚠️ Đề gốc có C \"The ice on the road is dangerous\" và D \"The road is frozen and full of danger\" cũng khớp biển \"nguy hiểm – đường đóng băng\" → sửa C, D thành ý sai để chỉ còn A theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E8": {
-   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -506,5 +480,43 @@
    ],
    "passage": "Trying new things can be undoubtedly daunting. The unfamiliar makes us nervous in a way that's hard to describe. (37) ___. We ask ourselves: “Should I be doing this? Can I do this? Do I look stupid? What am I doing!?” While it may not feel like it, this is normal-and it's good.\n\nAll too often we let the fear of the unknown stop us, but pushing ourselves out of our comfort zones is actually good for us. Trying new things not only helps us to get rid of those fears, (38) ___ -both about said new thing, and about ourselves.\n\n(39) ___. There's nothing quite like-or as memorable as-the thrill of a new experience. In fact, as reported by TIME in speaking with psychologist Rich Walker, who looked at countless event memories: “People who engage in a variety of experiences are more likely to retain positive emotions (40) ___ than people who have fewer experiences.”\n\n(Adapt from https://wanderlust.com/journal/why-you-should-try-new-things/)"
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "6": "⚠️ Đề gốc có C \"The ice on the road is dangerous\" và D \"The road is frozen and full of danger\" cũng khớp biển \"nguy hiểm – đường đóng băng\" → sửa C, D thành ý sai để chỉ còn A theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E8": {
+   "1": "📌 Đề mock số 24 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "gem_override": {
+  "E1": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Xác định âm tiết đầu của mỗi từ có được nhấn trọng âm hay không.",
+    "explain": "Ở **common** /ˈkɒmən/, **column** /ˈkɒləm/ và **comment** /ˈkɒment/, chữ **o** gạch chân thuộc âm tiết nhấn nên đọc /ɒ/. Riêng **collect** /kəˈlekt/ nhấn âm tiết thứ hai nên chữ **o** đọc /ə/.",
+    "vi": "common: phổ biến, chung; column: cột, chuyên mục; collect: thu thập; comment: bình luận."
+   }
+  }
+ }
 }

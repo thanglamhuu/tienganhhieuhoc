@@ -1,0 +1,102 @@
+{
+ "title": "Câu VI (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng cụm từ cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. They clean this room everyday.",
+   "keyword": "",
+   "secondSentenceTemplate": "This room ______",
+   "answer": "This room is cleaned everyday.",
+   "acceptedAnswers": [
+    "This room is cleaned everyday.",
+    "is cleaned everyday.",
+    "This room is cleaned every day.",
+    "is cleaned every day.",
+    "This room is cleaned everyday by them.",
+    "is cleaned everyday by them.",
+    "This room is cleaned by them everyday.",
+    "is cleaned by them everyday.",
+    "This room is cleaned every day by them.",
+    "is cleaned every day by them."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2011–2012, Sở GD&ĐT Nghệ An (đề chính thức)\nChủ ngữ 'this room' số ít nên dùng 'is cleaned' ở thì hiện tại đơn bị động. Trạng ngữ chỉ tần suất 'every day' viết tách hai từ và thường đặt cuối câu.",
+   "hint": "Chuyển câu chủ động thì hiện tại đơn sang bị động: 'S + am/is/are + V3/ed (+ by O)'.",
+   "translation": "Dịch: Căn phòng này được dọn dẹp mỗi ngày."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mary is taller than Anne.",
+   "keyword": "",
+   "secondSentenceTemplate": "Anne is not as ______",
+   "answer": "Anne is not as tall as Mary.",
+   "acceptedAnswers": [
+    "Anne is not as tall as Mary.",
+    "tall as Mary.",
+    "Anne isn't as tall as Mary.",
+    "Anne is not as tall as Mary is.",
+    "tall as Mary is.",
+    "Anne isn't as tall as Mary is."
+   ],
+   "explanation": "Khi đảo 'Anne' lên làm chủ ngữ, nghĩa 'Mary cao hơn Anne' tương đương 'Anne không cao bằng Mary'. Giữ tính từ ở dạng nguyên mẫu 'tall' giữa 'as ... as'.",
+   "hint": "Chuyển so sánh hơn sang so sánh không bằng: 'S2 + be + not + as/so + adj + as + S1'.",
+   "translation": "Dịch: Anne không cao bằng Mary."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Why don’t we watch a film now?",
+   "keyword": "",
+   "secondSentenceTemplate": "What about ______",
+   "answer": "What about watching a film now?",
+   "acceptedAnswers": [
+    "What about watching a film now?",
+    "watching a film now?"
+   ],
+   "explanation": "Sau giới từ 'about' trong cấu trúc gợi ý 'What about...', động từ phải chia ở dạng V-ing ('watching'). Các thành phần chỉ vật và thời gian giữ nguyên.",
+   "hint": "Chuyển lời gợi ý 'Why don't we + V?' sang cấu trúc 'What about + V-ing?'.",
+   "translation": "Dịch: Hay là bây giờ chúng ta xem phim nhỉ?"
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. “Would you like to have some coffee?”, said Tom to Mary.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom invited Mary ______",
+   "answer": "Tom invited Mary to have some coffee.",
+   "acceptedAnswers": [
+    "Tom invited Mary to have some coffee.",
+    "to have some coffee.",
+    "Tom invited Mary to drink some coffee.",
+    "to drink some coffee."
+   ],
+   "explanation": "Câu hỏi 'Would you like to V...?' khi tường thuật bằng 'invited' dùng cấu trúc 'invite somebody to do something'. Động từ chính giữ ở thì quá khứ đơn 'invited'.",
+   "hint": "Chuyển lời mời gián tiếp sang cấu trúc 'invite + tân ngữ + to + V'.",
+   "translation": "Dịch: Tom mời Mary uống một ít cà phê."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 5. I cannot remember the man’s name. He phoned me last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man whose ______",
+   "answer": "The man whose name I cannot remember phoned me last night.",
+   "acceptedAnswers": [
+    "The man whose name I cannot remember phoned me last night.",
+    "name I cannot remember phoned me last night.",
+    "The man whose name I can't remember phoned me last night.",
+    "name I can't remember phoned me last night.",
+    "The man whose name I can’t remember phoned me last night.",
+    "name I can’t remember phoned me last night.",
+    "The man whose name I forget phoned me last night.",
+    "name I forget phoned me last night."
+   ],
+   "explanation": "'The man's name' được thay bằng 'whose name' để tạo mệnh đề quan hệ bổ nghĩa cho chủ ngữ 'The man'. Động từ chính của câu là 'phoned me last night'.",
+   "hint": "Dùng đại từ quan hệ sở hữu 'whose + N' để nối hai mệnh đề có quan hệ sở hữu, giữ mệnh đề chính ở cuối.",
+   "translation": "Dịch: Người đàn ông mà tôi không thể nhớ tên đã gọi cho tôi tối qua."
+  }
+ ]
+}

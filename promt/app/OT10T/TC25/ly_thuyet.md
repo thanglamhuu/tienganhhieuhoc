@@ -1,6 +1,4 @@
-# Đề thực chiến số 25 – form Hà Nội 2026
-
-📌 Nguồn: bộ **50 ĐỀ THỰC CHIẾN Tuyển Sinh Tiếng Anh Vào 10 Hà Nội Form 2026** – đề số 25 (đáp án theo KEY của sách). Đề luyện, không phải đề chính thức của Sở.
+# Đề thực chiến số 25
 
 ⏱️ Thời gian: **60 phút** – **40 câu** trắc nghiệm A, B, C, D (mỗi câu 0,25 điểm).
 
@@ -21,4 +19,3 @@
 - Câu sắp xếp: tìm câu mở ý và các từ nối (First, Furthermore, However…).
 - Đọc hiểu: đọc câu hỏi trước, gạch chân từ khóa rồi tìm trong bài.
 
-⚠️ Ghi chú biên soạn: đã chỉnh câu 19; xem ghi chú ⚠️ ở từng câu.

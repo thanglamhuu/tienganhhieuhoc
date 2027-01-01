@@ -1,0 +1,85 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 33. “Let's help the homeless in the neighbourhood,” Maria said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Maria suggested ______",
+   "answer": "Maria suggested helping the homeless in the neighbourhood.",
+   "acceptedAnswers": [
+    "Maria suggested helping the homeless in the neighbourhood.",
+    "helping the homeless in the neighbourhood.",
+    "Maria suggested that they should help the homeless in the neighbourhood.",
+    "that they should help the homeless in the neighbourhood.",
+    "Maria suggested that they help the homeless in the neighbourhood.",
+    "that they help the homeless in the neighbourhood.",
+    "Maria suggested they should help the homeless in the neighbourhood.",
+    "they should help the homeless in the neighbourhood.",
+    "Maria suggested they help the homeless in the neighbourhood.",
+    "they help the homeless in the neighbourhood."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020 – Sở GD&ĐT Hà Nội (đề chính thức, mã đề 001, thi ngày 03/6/2019)\nĐộng từ suggest có thể đi trực tiếp với V-ing hoặc mệnh đề that + S + (should) + V nguyên thể. Cả hai cách đều giữ đúng nghĩa gợi ý của câu gốc.",
+   "hint": "Dùng cấu trúc câu tường thuật với động từ suggest theo sau bởi V-ing hoặc mệnh đề (should) + V nguyên thể.",
+   "translation": "Dịch: Maria gợi ý giúp đỡ những người vô gia cư trong khu phố."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 34. I last talked to him five months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't talked to him for five months.",
+   "acceptedAnswers": [
+    "I haven't talked to him for five months.",
+    "talked to him for five months.",
+    "I have not talked to him for five months.",
+    "I haven't talked to him since five months ago.",
+    "talked to him since five months ago.",
+    "I have not talked to him since five months ago."
+   ],
+   "explanation": "Cấu trúc S + last + V-ed + time ago tương đương với S + haven't/hasn't + Vpp + for + khoảng thời gian. Trong văn chuẩn lớp 10, dùng for five months tự nhiên và an toàn nhất.",
+   "hint": "Chuyển từ thì quá khứ đơn với ago sang hiện tại hoàn thành phủ định kết hợp với for hoặc since.",
+   "translation": "Dịch: Tôi đã không nói chuyện với anh ấy được năm tháng rồi."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Michael is not tall, so he cannot become a pilot.",
+   "keyword": "",
+   "secondSentenceTemplate": "Michael is not ______",
+   "answer": "Michael is not tall enough to become a pilot.",
+   "acceptedAnswers": [
+    "Michael is not tall enough to become a pilot.",
+    "tall enough to become a pilot.",
+    "Michael isn't tall enough to become a pilot.",
+    "Michael is not tall enough to be a pilot.",
+    "tall enough to be a pilot.",
+    "Michael isn't tall enough to be a pilot."
+   ],
+   "explanation": "Cấu trúc adj + enough + to V diễn tả mức độ đủ để làm gì. Khi chuyển sang phủ định, ta giữ nguyên tính từ tall và thay mệnh đề kết quả bằng to become/be a pilot.",
+   "hint": "Dùng cấu trúc tính từ với enough to-infinitive ở dạng phủ định để diễn đạt không đủ điều kiện.",
+   "translation": "Dịch: Michael không đủ cao để trở thành phi công."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 36. The students planted a lot of trees last school year.",
+   "keyword": "",
+   "secondSentenceTemplate": "A lot of trees ______",
+   "answer": "A lot of trees were planted by the students last school year.",
+   "acceptedAnswers": [
+    "A lot of trees were planted by the students last school year.",
+    "were planted by the students last school year.",
+    "A lot of trees were planted last school year by the students.",
+    "were planted last school year by the students."
+   ],
+   "explanation": "Tân ngữ a lot of trees (số nhiều) lên làm chủ ngữ nên dùng were planted. Trạng ngữ chỉ nơi chốn/tác nhân by the students thường đứng trước trạng ngữ thời gian last school year.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang câu bị động với was/were + Vpp.",
+   "translation": "Dịch: Rất nhiều cây đã được học sinh trồng vào năm học trước."
+  }
+ ]
+}

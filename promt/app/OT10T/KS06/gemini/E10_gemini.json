@@ -1,11 +1,11 @@
 [
  {
   "n": 1,
-  "answer": "B",
+  "answer": "C",
   "check": "",
-  "hint": "Sắp xếp theo trình tự chuyến đi: lên núi (d) -> trên đỉnh ăn trưa (c) -> sau bữa trưa về (b) -> xuống núi bị ngã (a).",
-  "explain": "Trình tự hợp lý là **d-a-c-b**? Khoan: đọc kỹ lại các câu d, a, c, b: d là 'On the way up', c là 'At the top', b là 'After lunch', a là 'As they were walking down'. Tuy nhiên trong các lựa chọn A–D không có d-c-b-a khớp với câu cuối 'Dad picked Emma up' nếu a đứng trước b; đối chiếu 4 đáp án A–D thì **B (d-a-c-b)** là lựa chọn gần nhất theo đề, dù thứ tự a và c bị đảo so với logic.",
-  "vi": "Trên đường lên, họ cùng hát và rất vui. Trên đường xuống núi, Emma bị ngã và đau chân. Trên đỉnh núi, họ ăn picnic. Sau bữa trưa, họ quyết định về nhà."
+  "hint": "Sắp xếp theo diễn biến chuyến đi: lên núi, ở trên đỉnh, rồi xuống núi, và nhìn câu cuối đoạn để biết sự việc kết thúc bằng gì.",
+  "explain": "Thứ tự **d – c – b – a**: **d** trên đường lên (On the way up), **c** lên tới đỉnh ăn picnic (At the top), **b** sau bữa trưa quyết định về (After lunch), **a** trên đường xuống Emma bị ngã – nối thẳng với câu cuối \"Dad picked Emma up and carried her down the hill\". Các thứ tự khác đặt việc xuống núi trước khi lên đỉnh hoặc tách câu Emma ngã khỏi câu bố bế em.",
+  "vi": "Chủ nhật tuần trước, Harry và em gái Emma đi bộ lên một ngọn núi gần nhà. Trên đường lên, hai anh em cùng hát và rất vui. Lên tới đỉnh, họ ăn picnic gồm bánh mì kẹp, bánh ngọt và nước chanh. Sau bữa trưa, họ quyết định về nhà. Khi đang xuống núi, Emma bị ngã và đau chân. Bố đã bế Emma xuống đồi."
  },
  {
   "n": 2,

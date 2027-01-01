@@ -1,0 +1,92 @@
+{
+ "title": "Phần D.II (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ gợi ý.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. “I come from Thanh Hoa,” Mr. Ba said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Ba said that ______",
+   "answer": "Mr. Ba said that he came from Thanh Hoa.",
+   "acceptedAnswers": [
+    "Mr. Ba said that he came from Thanh Hoa.",
+    "he came from Thanh Hoa."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Thanh Hóa (đề chính thức, đề B)\nKhi động từ tường thuật ở quá khứ (said), động từ trong mệnh đề gián tiếp lùi từ come thành came và đổi đại từ I thành he.",
+   "hint": "Dùng câu gián tiếp (reported speech) và lùi thì hiện tại đơn thành quá khứ đơn.",
+   "translation": "Dịch: Ông Ba nói rằng ông ấy đến từ Thanh Hóa."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. We don’t have a big house.",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish ______",
+   "answer": "We wish we had a big house.",
+   "acceptedAnswers": [
+    "We wish we had a big house.",
+    "we had a big house.",
+    "We wish to have a big house.",
+    "to have a big house."
+   ],
+   "explanation": "Câu gốc ở hiện tại đơn phủ định nên khi viết lại với wish, ta dùng quá khứ đơn (had) để thể hiện mong ước trái với thực tế.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại (wish + S + V2/ed) để diễn tả điều không có thật.",
+   "translation": "Dịch: Chúng tôi ước mình có một ngôi nhà lớn."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. It was too cold for us to go swimming.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was not ______",
+   "answer": "It was not warm enough for us to go swimming.",
+   "acceptedAnswers": [
+    "It was not warm enough for us to go swimming.",
+    "warm enough for us to go swimming.",
+    "It wasn't warm enough for us to go swimming.",
+    "It was not hot enough for us to go swimming.",
+    "hot enough for us to go swimming.",
+    "It wasn't hot enough for us to go swimming."
+   ],
+   "explanation": "Quá lạnh để đi bơi tương đương với không đủ ấm/nóng để đi bơi, giữ nguyên thì quá khứ đơn was.",
+   "hint": "Chuyển cấu trúc too + adj + (for O) + to V sang not + adj (trái nghĩa) + enough + (for O) + to V.",
+   "translation": "Dịch: Trời không đủ ấm để chúng tôi đi bơi."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. It’s very wonderful to spend a week in the countryside.",
+   "keyword": "",
+   "secondSentenceTemplate": "Spending ______",
+   "answer": "Spending a week in the countryside is very wonderful.",
+   "acceptedAnswers": [
+    "Spending a week in the countryside is very wonderful.",
+    "a week in the countryside is very wonderful."
+   ],
+   "explanation": "Cụm động từ nguyên mẫu to spend được đổi thành danh động từ Spending làm chủ ngữ số ít nên động từ chia là is.",
+   "hint": "Dùng danh động từ (V-ing) làm chủ ngữ thay cho cấu trúc giả chủ ngữ It is + adj + to V.",
+   "translation": "Dịch: Dành một tuần ở vùng quê thật tuyệt vời."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 5. In spite of having little money, they are very happy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although they have little money, they are very happy.",
+   "acceptedAnswers": [
+    "Although they have little money, they are very happy.",
+    "they have little money, they are very happy.",
+    "Although they have little money, they're very happy.",
+    "they have little money, they're very happy.",
+    "Although they have little money, they’re very happy.",
+    "they have little money, they’re very happy."
+   ],
+   "explanation": "Sau Although cần một mệnh đề đầy đủ có chủ ngữ và động từ chia thì (they have), giữ nguyên thì hiện tại đơn.",
+   "hint": "Chuyển giới từ nhượng bộ (In spite of + V-ing) thành liên từ Although + mệnh đề (S + V).",
+   "translation": "Dịch: Mặc dù họ có ít tiền nhưng họ vẫn rất vui."
+  }
+ ]
+}

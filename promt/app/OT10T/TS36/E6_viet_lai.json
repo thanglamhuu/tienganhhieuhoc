@@ -1,0 +1,37 @@
+{
+ "title": "Câu 31–32. Sắp xếp nhóm từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 31. have been added / fashionable / Modern patterns / to make it more / to the Ao dai / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Modern patterns ______",
+   "answer": "Modern patterns have been added to the Ao dai to make it more fashionable.",
+   "acceptedAnswers": [
+    "Modern patterns have been added to the Ao dai to make it more fashionable.",
+    "have been added to the Ao dai to make it more fashionable."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2020–2021 – Sở GD&ĐT TP.HCM (đề chính thức, thi tháng 7/2020)\nCâu sử dụng bị động hiện tại hoàn thành (have/has been + V3/ed) để nhấn mạnh hành động thêm họa tiết vào áo dài, theo sau là to + V để chỉ mục đích.",
+   "hint": "Dùng thể bị động của thì hiện tại hoàn thành kết hợp cụm động từ nguyên mẫu chỉ mục đích.",
+   "translation": "Dịch: Các họa tiết hiện đại đã được thêm vào áo dài để làm cho áo dài thời trang hơn."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 32. language is / Nowadays, / compulsory for / students of all ages / learning a foreign / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Nowadays, ______",
+   "answer": "Nowadays, learning a foreign language is compulsory for students of all ages.",
+   "acceptedAnswers": [
+    "Nowadays, learning a foreign language is compulsory for students of all ages.",
+    "learning a foreign language is compulsory for students of all ages."
+   ],
+   "explanation": "Cụm danh động từ 'learning a foreign language' đóng vai trò chủ ngữ số ít nên đi với 'is', theo sau là tính từ 'compulsory for + đối tượng'.",
+   "hint": "Dùng danh động từ (V-ing) làm chủ ngữ số ít đứng trước động từ to be.",
+   "translation": "Dịch: Ngày nay, việc học ngoại ngữ là bắt buộc đối với học sinh ở mọi lứa tuổi."
+  }
+ ]
+}

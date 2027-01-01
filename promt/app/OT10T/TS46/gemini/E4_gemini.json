@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc hai câu đầu của đoạn 1 để đối chiếu thông tin về chương trình trao đổi và bang Arizona.",
+  "explain": "Căn cứ: “My name is Phat, an exchange student... My host family lives in Tucson, Arizona.” Thông tin khớp hoàn toàn với nhận định nên chọn **True**.",
+  "vi": "Phat hiện đang ở Arizona theo chương trình trao đổi học tập. – Đúng."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối đoạn 1 nói về môn bóng chày.",
+  "explain": "Căn cứ: “I'm also learning how to play baseball and American football.” Bài không hề nói cậu ấy đã chơi lâu năm hay rất giỏi nên chọn **False**.",
+  "vi": "Phat đã chơi bóng chày từ lâu và chơi rất giỏi. – Sai."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu đầu đoạn 2 để kiểm tra quy định về đồng phục.",
+  "explain": "Căn cứ: “I'm finding the high school environment very relaxed and quite different from school back home: no uniform...” Trái với ý mặc đồng phục đẹp nên chọn **False**.",
+  "vi": "Học sinh ở trường của cậu ấy mặc đồng phục đẹp. – Sai."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối đoạn 2 để phân biệt môn tự chọn và môn bắt buộc.",
+  "explain": "Căn cứ: “I can choose seven of the subjects myself – the only compulsory one is American history.” Lịch sử Mỹ là môn bắt buộc chứ không phải tự chọn nên chọn **False**.",
+  "vi": "Lịch sử Mỹ là môn tự chọn ở trường của cậu ấy. – Sai."
+ }
+]

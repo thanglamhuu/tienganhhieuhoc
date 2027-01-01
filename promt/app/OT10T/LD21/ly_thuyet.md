@@ -1,6 +1,6 @@
-# Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 01
+# Đề luyện vào 10 – Đề thi thử 2022 số 01
 
-**Nguồn:** Bộ 40 đề thi Tiếng Anh vào 10 – Đề thi thử vào 10 môn Tiếng Anh 2022 số 1 (đề thi thử theo cấu trúc TP.HCM, có đáp án). **Thời gian:** 90 phút · 40 câu: 28 câu trắc nghiệm + 12 câu tự luận.
+**Thời gian:** 90 phút · 40 câu: 28 câu trắc nghiệm + 12 câu tự luận.
 
 | Câu | Dạng bài | Kiểu | Số câu |
 |---|---|---|---|

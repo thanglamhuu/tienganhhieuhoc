@@ -1,0 +1,94 @@
+{
+ "title": "Câu 26–30. Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 26. What is the population of London?",
+   "keyword": "",
+   "secondSentenceTemplate": "The population of London is ______",
+   "answer": "The population of London is over eight million.",
+   "acceptedAnswers": [
+    "The population of London is over eight million.",
+    "over eight million.",
+    "The population of London is over 8 million.",
+    "over 8 million."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Hải Dương (đề chính thức)\nCâu hỏi hỏi dân số London nên sau 'is' ta điền đúng thông tin 'over 8 million' (hoặc viết chữ 'over eight million'). Đây là dạng trả lời đọc hiểu bám sát ngữ liệu.",
+   "hint": "Dùng cấu trúc trả lời trực tiếp với 'is + cụm số lượng' lấy từ đoạn văn.",
+   "translation": "Dịch: Dân số của London là hơn 8 triệu người."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 27. How many parts is London divided into?",
+   "keyword": "",
+   "secondSentenceTemplate": "London is divided into ______",
+   "answer": "London is divided into four parts.",
+   "acceptedAnswers": [
+    "London is divided into four parts.",
+    "four parts.",
+    "London is divided into 4 parts.",
+    "4 parts."
+   ],
+   "explanation": "Động từ chia ở thể bị động hiện tại đơn 'is divided into' theo đúng câu hỏi. Điền số lượng phần được nêu trong đoạn văn là 'four parts'.",
+   "hint": "Dùng cấu trúc bị động hiện tại đơn 'be divided into + số lượng + parts'.",
+   "translation": "Dịch: London được chia thành bốn phần."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 28. By whom was St. Paul’s Cathedral designed?",
+   "keyword": "",
+   "secondSentenceTemplate": "It was designed by ______",
+   "answer": "It was designed by Sir Christopher Wren.",
+   "acceptedAnswers": [
+    "It was designed by Sir Christopher Wren.",
+    "Sir Christopher Wren."
+   ],
+   "explanation": "Câu hỏi dùng bị động quá khứ đơn nên đáp án giữ nguyên 'was designed by' và điền tên kiến trúc sư. Lưu ý viết hoa đúng tên riêng.",
+   "hint": "Dùng cấu trúc bị động quá khứ đơn 'was designed by + tác nhân'.",
+   "translation": "Dịch: Nhà thờ St. Paul được thiết kế bởi Sir Christopher Wren."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 29. In which part of London can we see the Houses of Parliament?",
+   "keyword": "",
+   "secondSentenceTemplate": "We can see ______",
+   "answer": "We can see the Houses of Parliament in Westminster.",
+   "acceptedAnswers": [
+    "We can see the Houses of Parliament in Westminster.",
+    "the Houses of Parliament in Westminster.",
+    "We can see them in Westminster.",
+    "them in Westminster."
+   ],
+   "explanation": "Câu viết lại giữ chủ ngữ và động từ khuyết thiếu 'can see', sau đó nêu tân ngữ và nơi chốn 'in Westminster'. Có thể thay tân ngữ bằng đại từ 'them' để tránh lặp.",
+   "hint": "Dùng cấu trúc 'S + can see + tân ngữ + trạng ngữ chỉ nơi chốn (in + địa danh)'.",
+   "translation": "Dịch: Chúng ta có thể nhìn thấy Tòa nhà Quốc hội ở Westminster."
+  },
+  {
+   "id": "e4_5",
+   "number": 5,
+   "firstSentence": "Câu 30. Do rich people live in the East End?",
+   "keyword": "",
+   "secondSentenceTemplate": "No, ______",
+   "answer": "No, they don't.",
+   "acceptedAnswers": [
+    "No, they don't.",
+    "they don't.",
+    "No, they do not.",
+    "they do not.",
+    "No, they don't. They live in the West End.",
+    "they don't. They live in the West End.",
+    "No, they do not. They live in the West End.",
+    "they do not. They live in the West End."
+   ],
+   "explanation": "Chủ ngữ 'rich people' tương ứng với đại từ 'they', trợ động từ hiện tại đơn phủ định là 'don't'. Trong đọc hiểu, có thể thêm một câu ngắn nêu đúng nơi họ sống.",
+   "hint": "Dùng câu trả lời ngắn phủ định ở hiện tại đơn 'No, + S + don't' (kèm câu giải thích nếu cần).",
+   "translation": "Dịch: Không, họ không sống ở đó. Họ sống ở khu West End."
+  }
+ ]
+}

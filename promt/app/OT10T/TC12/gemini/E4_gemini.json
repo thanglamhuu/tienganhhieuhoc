@@ -1,11 +1,11 @@
 [
  {
   "n": 1,
-  "answer": "B",
+  "answer": "C",
   "check": "",
-  "hint": "Sắp xếp theo trình tự thời gian/mức độ: hoạt động chung (c) -> điểm nhấn đặc biệt nhất (a) -> hoạt động buổi tối (b).",
-  "explain": "Câu **c** mở đầu bằng các hoạt động ban ngày (tham quan khuôn viên, học, hoạt động nhóm), **a** nối tiếp bằng trải nghiệm đặc biệt nhất ('The most special experience'), và **b** khép lại bằng buổi tối ('In the evening'). Các thứ tự A, C, D phá vỡ mạch thời gian hoặc mạch nhấn mạnh.",
-  "vi": "Tôi đã tham gia một khóa hè khó quên ở Mỹ. Chúng tôi có chuyến tham quan khuôn viên thú vị, học tiếng Anh và tham gia các hoạt động nhóm. Trải nghiệm đặc biệt nhất là chuyến lên đỉnh trung tâm Rockefeller vì tôi có thể ngắm toàn bộ thành phố bên dưới. Vào buổi tối, chúng tôi chơi cờ bàn và bi-a."
+  "hint": "Đi từ các hoạt động chung ban ngày sang buổi tối, rồi kết bằng trải nghiệm đáng nhớ nhất.",
+  "explain": "**c** liệt kê các hoạt động chính trong ngày, **b** (\"In the evening\") nối tiếp theo thời gian, **a** (\"The most special experience\") khép lại bằng điểm nhấn của cả khóa học. Đặt **b** lên đầu sai vì **In the evening** không thể mở đầu khi chưa nói đến hoạt động ban ngày; đặt **a** lên đầu thì điểm nhấn xuất hiện trước cả phần giới thiệu khóa học.",
+  "vi": "Tôi đã tham gia một khóa học hè khó quên ở Mỹ. Chúng tôi tham quan khuôn viên trường, học tiếng Anh và tham gia hoạt động nhóm. Buổi tối, chúng tôi chơi cờ bàn và bi-a. Trải nghiệm đặc biệt nhất là lên đỉnh Trung tâm Rockefeller vì tôi có thể ngắm toàn cảnh thành phố bên dưới."
  },
  {
   "n": 2,

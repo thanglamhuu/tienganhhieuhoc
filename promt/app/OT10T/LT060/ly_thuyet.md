@@ -1,6 +1,6 @@
-# Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 060
+# Đề luyện vào 10 (form Hà Nội) – Practice Test 060
 
-**Nguồn:** Practice Test 060, bộ 80 đề tiếng Anh ôn thi vào lớp 10 THPT (năm học 2020–2021), đáp án theo bản KEY cuối tệp. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D.
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D.
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -18,4 +18,3 @@
 
 💡 **Mẹo làm bài:** đọc kỹ dòng hướng dẫn mỗi phần (phát âm / trọng âm, đồng nghĩa / trái nghĩa); câu tìm lỗi sai soát lần lượt chia động từ, hòa hợp chủ – vị, mạo từ và dạng từ; câu viết lại chú ý thì và đại từ khi đổi sang lời nói gián tiếp.
 
-✏️ **Đã chỉnh so với đề gốc:** câu 2, 24 (KEY gốc sai hoặc phương án trùng / hai đáp án; xem ghi chú từng câu).

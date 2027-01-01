@@ -6,47 +6,7 @@
  "notes": [
   "Bộ đề không có đáp án: đáp án tự giải (giải từng câu, đối chiếu lại)."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026 ⚠️ \"content\" đọc là danh từ /ˈkɒntent/ (âm /ɒ/), khác combine, construct, connect (/ə/); nếu là tính từ /kənˈtent/ thì không có đáp án."
-  },
-  "E2": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E3": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E4": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E5": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E6": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E7": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E8": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E9": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E10": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E11": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E12": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  },
-  "E13": {
-   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -556,5 +516,66 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026 ⚠️ \"content\" đọc là danh từ /ˈkɒntent/ (âm /ɒ/), khác combine, construct, connect (/ə/); nếu là tính từ /kənˈtent/ thì không có đáp án."
+  },
+  "E2": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E3": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E4": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E5": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E6": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E7": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E8": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E9": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E10": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E11": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E12": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  },
+  "E13": {
+   "1": "📌 Practice Test 34 – Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026"
+  }
+ },
+ "gem_override": {
+  "E1": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Xác định trọng âm của từng từ: chữ 'o' ở âm tiết nhận trọng âm sẽ không đọc nhẹ.",
+    "explain": "**content** (danh từ) /ˈkɒntent/ có 'o' ở âm tiết trọng âm nên đọc **/ɒ/**. Ba từ còn lại trọng âm rơi vào âm tiết thứ hai nên 'o' đọc **/ə/**: **combine** /kəmˈbaɪn/, **construct** /kənˈstrʌkt/, **connect** /kəˈnekt/.",
+    "vi": "combine (kết hợp), construct (xây dựng), content (nội dung), connect (kết nối)."
+   }
+  },
+  "E5": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "'my cup of tea' là thành ngữ chỉ thứ mình yêu thích – tìm cụm mang nghĩa ngược lại.",
+    "explain": "**my cup of tea** nghĩa là thứ mình thích, hợp với mình, nên trái nghĩa là **thing I hate** (thứ tôi ghét). **my hobby** và **my wonderful thing** gần nghĩa với thành ngữ, còn **my different thing** không có nghĩa rõ ràng.",
+    "vi": "Đi du lịch theo tour không phải sở thích của tôi. Tôi thích đi du lịch bụi hơn."
+   }
+  }
+ }
 }

@@ -1,0 +1,32 @@
+{
+ "lesson": "[Hải Dương] [2016–2017] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Hải Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Hải Dương năm học 2016–2017, dạng đề cũ (trắc nghiệm + tự luận), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–15. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–20. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–25. Đọc điền từ"
+  },
+  {
+   "file": "E4_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 26–30. Đọc hiểu"
+  },
+  {
+   "file": "E5_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–35. Viết lại câu"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Đề ôn luyện 2026–2027 – Practice Test 15
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 190–195 (đáp án tr. 208–210). **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|
@@ -15,4 +15,3 @@
 
 💡 **Mẹo làm bài:** làm nhanh phần ngữ âm và câu ngắn (khoảng 15 phút), dành thời gian cho đọc hiểu và điền câu; với câu sắp xếp, tìm câu mở đầu và các từ nối (First, Then, However…); với biển báo, chú ý từ khóa *must / mustn't / no*.
 
-⚠️ **Đã chỉnh so với đề gốc:** Sửa câu 19, 26 (KEY sai) và câu 21 (phương án in trùng), xem ⚠️.

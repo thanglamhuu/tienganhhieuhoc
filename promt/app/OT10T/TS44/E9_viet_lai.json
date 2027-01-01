@@ -1,0 +1,56 @@
+{
+ "title": "Phần D.III (câu 1–3). Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ, cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. than / brother / more / drive / my / more carefully / I /.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I drive more carefully than my brother.",
+   "acceptedAnswers": [
+    "I drive more carefully than my brother.",
+    "drive more carefully than my brother."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Thanh Hóa (đề chính thức, đề B) | ⚠️ Đề gốc có thừa một từ “more” (vừa có “more” vừa có “more carefully”); đáp án gốc: I drive more carefully than my brother. Giữ nguyên đề.\nTrạng từ chỉ thể thức carefully dùng dạng so sánh hơn more carefully để so sánh cách lái xe giữa hai người.",
+   "hint": "Dùng trạng từ so sánh hơn (more + adv + than) đi với động từ thường drive.",
+   "translation": "Dịch: Tôi lái xe cẩn thận hơn anh/em trai tôi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. she / cook / sister / to / Your / how / does / know / doesn’t / , / ?",
+   "keyword": "",
+   "secondSentenceTemplate": "Your sister ______",
+   "answer": "Your sister doesn't know how to cook, does she?",
+   "acceptedAnswers": [
+    "Your sister doesn't know how to cook, does she?",
+    "doesn't know how to cook, does she?",
+    "Your sister does not know how to cook, does she?",
+    "does not know how to cook, does she?",
+    "Your sister doesn’t know how to cook, does she?",
+    "doesn’t know how to cook, does she?"
+   ],
+   "explanation": "Mệnh đề chính phủ định (doesn't know) nên câu hỏi đuôi dùng khẳng định (does she) theo chủ ngữ Your sister.",
+   "hint": "Kết hợp cấu trúc question word + to V (how to cook) với câu hỏi đuôi (tag question) trái dấu.",
+   "translation": "Dịch: Chị/Em gái bạn không biết nấu ăn, phải không?"
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. was / Everyone / had / the / good / finished / in / because / mood / they / a / course /.",
+   "keyword": "",
+   "secondSentenceTemplate": "Everyone ______",
+   "answer": "Everyone was in a good mood because they had finished the course.",
+   "acceptedAnswers": [
+    "Everyone was in a good mood because they had finished the course.",
+    "was in a good mood because they had finished the course."
+   ],
+   "explanation": "Hành động hoàn thành khóa học xảy ra trước trạng thái vui vẻ ở quá khứ nên dùng had finished sau because.",
+   "hint": "Dùng thành ngữ be in a good mood kết hợp mệnh đề nguyên nhân chia quá khứ hoàn thành (had + V3/ed).",
+   "translation": "Dịch: Mọi người đều có tâm trạng vui vẻ vì họ đã hoàn thành khóa học."
+  }
+ ]
+}

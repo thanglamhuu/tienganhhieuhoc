@@ -8,41 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 9), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "8": "⚠️ Đề gốc có cả C \"surprised\" và D \"amazed\" đều đúng (\"was surprised/amazed at\") → đổi C thành \"amazingly\" để chỉ còn D theo KEY."
-  },
-  "E3": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc có phương án A và C giống hệt nhau → sửa C thành \"you must to listen…\" (vẫn sai) cho khác nhau."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc có B \"According to legends\" và C \"A legend says that\" còn sát nghĩa hơn D, trong khi KEY chọn D \"It is reported that\" → đổi B, C thành \"It is certain that\", \"It is proven that\" để D là đáp án duy nhất.",
-   "4": "⚠️ Mơ hồ: lời ông Phúc nói về \"all communes and districts\" trong phạm vi tỉnh Hải Dương, không phải \"many northern provinces\"; C (no longer a children’s game) cũng có thể suy từ \"used to\". Giữ đáp án gốc B."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E2": {
-   "2": "Đề gốc \"recommended ___ that we should watch Inside Out 2\" bị lặp ý, không điền được → bỏ \"that we should watch\", thêm tân ngữ \"Inside Out 2\"."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -435,8 +401,8 @@
      "Câu 34. Which of the following statements is TRUE about clay firecracker game?",
      [
       "The festival is held between December and March of the following year.",
-      "The festival involves all communes and districts in many northern provinces.",
-      "The game is no longer a children’s game now.",
+      "Clay firecracker festivals are held in many northern localities.",
+      "The game is only played by children today.",
       "The bigger the clay firecrackers are, the more bountiful the crops will be next year."
      ],
      "B"
@@ -520,13 +486,20 @@
     "answer": "B",
     "hint": "So sánh /ɑː/ và /æ/ (giọng Anh).",
     "explain": "**army** /ˈɑːmi/ có /ɑː/; artis**a**n /ˌɑːtɪˈzæn/, f**a**ttening /ˈfætnɪŋ/, l**a**ck /læk/ đều /æ/ (theo phát âm Anh–Anh)."
+   },
+   "1": {
+    "answer": "A",
+    "check": "",
+    "hint": "Chú ý chữ \"o\" gạch chân ở âm tiết không được nhấn trọng âm.",
+    "explain": "Trong **promote** /prəˈməʊt/, chữ **o** gạch chân ở âm tiết đầu không nhấn nên đọc /ə/. Chữ **o** gạch chân ở **household** /ˈhaʊshəʊld/, **ecosystem** /ˈiːkəʊsɪstəm/ và **locate** /ləʊˈkeɪt/ đều đọc /əʊ/.",
+    "vi": "promote: thúc đẩy, thăng chức; household: hộ gia đình; ecosystem: hệ sinh thái; locate: xác định vị trí."
    }
   },
   "E7": {
    "4": {
-    "answer": "B",
-    "hint": "Đối chiếu từng phương án với đoạn 1 và lời ông Phúc ở đoạn 2.",
-    "explain": "Đoạn 1: lễ hội tổ chức ở **nhiều địa phương phía Bắc**; đoạn 2: lễ hội \"**involving all communes and districts**\" → B. A sai (tháng Giêng đến tháng Ba, không phải tháng 12); D sai (tiếng nổ càng to, không phải pháo càng to); C không được nói rõ – trò chơi trẻ em \"trở thành\" trò của người lớn, không có nghĩa trẻ em thôi chơi."
+    "explain": "Đoạn 1: *A clay firecracker festival is held in many northern localities every year* → **B** đúng. **A** sai (lễ hội diễn ra từ tháng Giêng đến cuối tháng Ba, không phải từ tháng 12); **C** sai vì trò chơi của trẻ em đã *became a game for adults*; **D** sai vì tiếng nổ càng to (không phải pháo càng to) thì mùa màng càng bội thu.",
+    "vi": "Điều nào sau đây đúng về trò chơi pháo đất? — Lễ hội pháo đất được tổ chức ở nhiều địa phương phía Bắc.",
+    "answer": "B"
    }
   },
   "E5": {
@@ -535,6 +508,41 @@
     "explain": "Cấu trúc chuẩn là **provide somebody with something** (cung cấp cho ai cái gì), nên chọn **with**. **to**, **for** và **by** không đúng giới từ trong cụm này.",
     "hint": "Động từ \"provide\" khi tân ngữ là người đứng trước thì cần giới từ nào trước vật được cung cấp?"
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "8": "⚠️ Đề gốc có cả C \"surprised\" và D \"amazed\" đều đúng (\"was surprised/amazed at\") → đổi C thành \"amazingly\" để chỉ còn D theo KEY."
+  },
+  "E3": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc có phương án A và C giống hệt nhau → sửa C thành \"you must to listen…\" (vẫn sai) cho khác nhau."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc có B \"According to legends\" và C \"A legend says that\" còn sát nghĩa hơn D, trong khi KEY chọn D \"It is reported that\" → đổi B, C thành \"It is certain that\", \"It is proven that\" để D là đáp án duy nhất.",
+   "4": "⚠️ Mơ hồ: lời ông Phúc nói về \"all communes and districts\" trong phạm vi tỉnh Hải Dương, không phải \"many northern provinces\"; C (no longer a children’s game) cũng có thể suy từ \"used to\". Giữ đáp án gốc B."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 9 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E2": {
+   "2": "Đề gốc \"recommended ___ that we should watch Inside Out 2\" bị lặp ý, không điền được → bỏ \"that we should watch\", thêm tân ngữ \"Inside Out 2\"."
   }
  }
 }

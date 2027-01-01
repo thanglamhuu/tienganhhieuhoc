@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026",
-   "2": "⚠️ Mơ hồ: \"After\" (B) cũng hợp nghĩa (sau khi được lập trình đúng). Giữ đáp án gốc C (Because)."
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -271,7 +245,7 @@
      "Câu 20. Chỗ trống (20)",
      [
       "Although",
-      "After",
+      "Unless",
       "Because",
       "So"
      ],
@@ -509,10 +483,36 @@
  "gem_override": {
   "E5": {
    "2": {
-    "answer": "C",
-    "hint": "Chọn từ nối nêu điều kiện/lý do giúp máy tính làm việc chính xác.",
-    "explain": "**Because** a computer is programmed properly, it can work accurately = vì được lập trình đúng nên máy tính làm việc chính xác. **Although** (tương phản), **So** (không đứng đầu mệnh đề phụ như vậy) sai. **After** cũng có thể hiểu theo trình tự thời gian, nhưng đáp án của đề là **Because**."
+    "explain": "**Because** a computer is programmed properly, it can work accurately = vì được lập trình đúng nên máy tính làm việc chính xác. **Although** (tương phản), **Unless** (trừ khi) sai nghĩa; **So** không đứng đầu mệnh đề phụ như vậy.",
+    "answer": "C"
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026",
+   "2": "⚠️ Mơ hồ: \"After\" (B) cũng hợp nghĩa (sau khi được lập trình đúng). Giữ đáp án gốc C (Because)."
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 31 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

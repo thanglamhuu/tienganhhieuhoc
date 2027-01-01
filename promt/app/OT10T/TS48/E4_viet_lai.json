@@ -1,0 +1,134 @@
+{
+ "title": "Phần III.B (câu 1–6). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa của câu thứ hai tương đương với câu đã cho, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. She doesn’t have time to revise the lesson.",
+   "keyword": "",
+   "secondSentenceTemplate": "She wishes ______",
+   "answer": "She wishes she had time to revise the lesson.",
+   "acceptedAnswers": [
+    "She wishes she had time to revise the lesson.",
+    "she had time to revise the lesson."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2010–2011, Sở GD&ĐT Bến Tre (đề chính thức)\nƯớc điều không có thật ở hiện tại dùng S + wish(es) + S + V2/ed (had). Động từ have chuyển thành had để giữ nguyên nghĩa.",
+   "hint": "Dùng câu ước trái với hiện tại với wish và lùi thì động từ sang quá khứ đơn.",
+   "translation": "Dịch: Cô ấy ước mình có thời gian ôn lại bài."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Ha Noi will be partially cloudy. It is the capital city of Viet Nam.",
+   "keyword": "",
+   "secondSentenceTemplate": "Ha Noi, ______",
+   "answer": "Ha Noi, which is the capital city of Viet Nam, will be partially cloudy.",
+   "acceptedAnswers": [
+    "Ha Noi, which is the capital city of Viet Nam, will be partially cloudy.",
+    "which is the capital city of Viet Nam, will be partially cloudy.",
+    "Ha Noi, the capital city of Viet Nam, will be partially cloudy.",
+    "the capital city of Viet Nam, will be partially cloudy."
+   ],
+   "explanation": "Danh từ riêng Ha Noi đã xác định nên dùng mệnh đề quan hệ không xác định với which, kẹp giữa hai dấu phẩy. Có thể rút gọn thành cụm danh từ đồng cách.",
+   "hint": "Nối hai câu bằng mệnh đề quan hệ không xác định có dấu phẩy dùng which.",
+   "translation": "Dịch: Hà Nội, thủ đô của Việt Nam, sẽ có mây rải rác."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. They have just produced a new kind of plants.",
+   "keyword": "",
+   "secondSentenceTemplate": "A new kind of plants ______",
+   "answer": "A new kind of plants has just been produced.",
+   "acceptedAnswers": [
+    "A new kind of plants has just been produced.",
+    "has just been produced."
+   ],
+   "explanation": "Bị động thì hiện tại hoàn thành có dạng have/has + been + V3/ed, giữ trạng từ just trước been. Chủ ngữ chính là kind (số ít) nên dùng has.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động với be + V3/ed.",
+   "translation": "Dịch: Một loại cây mới vừa được tạo ra."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 4. “What will you do to help your mother?”, they asked him.",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked ______",
+   "answer": "They asked him what he would do to help his mother.",
+   "acceptedAnswers": [
+    "They asked him what he would do to help his mother.",
+    "him what he would do to help his mother."
+   ],
+   "explanation": "Trong câu tường thuật với Wh-question, dùng trật tự khẳng định (what + S + V) và không dùng dấu hỏi. Will đổi thành would, you thành he, your thành his.",
+   "hint": "Đổi câu hỏi Wh- sang câu gián tiếp: giữ từ để hỏi, đổi trật tự thành S + V và lùi thì.",
+   "translation": "Dịch: Họ hỏi anh ấy sẽ làm gì để giúp mẹ."
+  },
+  {
+   "id": "e4_5",
+   "number": 5,
+   "firstSentence": "Câu 5. They started playing tennis in 2003.",
+   "keyword": "",
+   "secondSentenceTemplate": "They have ______",
+   "answer": "They have played tennis since 2003.",
+   "acceptedAnswers": [
+    "They have played tennis since 2003.",
+    "played tennis since 2003.",
+    "They have been playing tennis since 2003.",
+    "been playing tennis since 2003."
+   ],
+   "explanation": "Hành động bắt đầu từ mốc thời gian trong quá khứ và kéo dài đến hiện tại dùng since + mốc năm. Có thể dùng have + V3/ed hoặc have been + V-ing.",
+   "hint": "Chuyển từ quá khứ đơn với mốc năm sang hiện tại hoàn thành hoặc tiếp diễn với since.",
+   "translation": "Dịch: Họ đã chơi quần vợt từ năm 2003."
+  },
+  {
+   "id": "e4_6",
+   "number": 6,
+   "firstSentence": "Câu 6. If she had time, she would visit her friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "She won't ______",
+   "answer": "She won't visit her friends because she doesn't have time.",
+   "acceptedAnswers": [
+    "She won't visit her friends because she doesn't have time.",
+    "visit her friends because she doesn't have time.",
+    "She won't visit her friends because she does not have time.",
+    "visit her friends because she does not have time.",
+    "She will not visit her friends because she doesn't have time.",
+    "She won't visit her friends because she doesn’t have time.",
+    "visit her friends because she doesn’t have time.",
+    "She will not visit her friends because she doesn’t have time.",
+    "She won't visit her friends because she hasn't got time.",
+    "visit her friends because she hasn't got time.",
+    "She won't visit her friends because she has not got time.",
+    "visit her friends because she has not got time.",
+    "She will not visit her friends because she hasn't got time.",
+    "She won't visit her friends because she hasn’t got time.",
+    "visit her friends because she hasn’t got time.",
+    "She will not visit her friends because she hasn’t got time.",
+    "She won't visit her friend because she doesn't have time.",
+    "visit her friend because she doesn't have time.",
+    "She won't visit her friend because she does not have time.",
+    "visit her friend because she does not have time.",
+    "She will not visit her friend because she doesn't have time.",
+    "She won't visit her friend because she doesn’t have time.",
+    "visit her friend because she doesn’t have time.",
+    "She will not visit her friend because she doesn’t have time.",
+    "She won't visit her friend because she hasn't got time.",
+    "visit her friend because she hasn't got time.",
+    "She won't visit her friend because she has not got time.",
+    "visit her friend because she has not got time.",
+    "She will not visit her friend because she hasn't got time.",
+    "She won't visit her friend because she hasn’t got time.",
+    "visit her friend because she hasn’t got time.",
+    "She will not visit her friend because she hasn’t got time.",
+    "She won't visit her friends because she has no time.",
+    "visit her friends because she has no time.",
+    "She will not visit her friends because she has no time."
+   ],
+   "explanation": "Câu điều kiện loại 2 diễn tả tình huống trái hiện tại nên mệnh đề giải thích thực tế thường dùng hiện tại đơn (doesn't have). Dùng won't chỉ phù hợp nếu ngữ cảnh chuyển sang tương lai.",
+   "hint": "Nêu lý do thực tế trái với giả định ở hiện tại bằng because và hiện tại đơn.",
+   "translation": "Dịch: Cô ấy sẽ không đến thăm bạn bè vì cô ấy không có thời gian."
+  }
+ ]
+}

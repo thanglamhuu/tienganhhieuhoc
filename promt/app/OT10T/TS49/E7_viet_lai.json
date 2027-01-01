@@ -1,0 +1,75 @@
+{
+ "title": "Bài VII (câu 1–4). Viết câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Sử dụng các từ hoặc cụm từ gợi ý để viết thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. We / used / wear / uniforms / when / we / be / school.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We used to wear uniforms when we were at school.",
+   "acceptedAnswers": [
+    "We used to wear uniforms when we were at school.",
+    "used to wear uniforms when we were at school.",
+    "We used to wear uniforms when we were in school.",
+    "used to wear uniforms when we were in school."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2008–2009 (đợt 2, ngày 22/6/2008), Sở GD&ĐT Bắc Giang (đề chính thức)\nDiễn tả thói quen đã từng có trong quá khứ dùng 'used to + động từ nguyên thể'. Mệnh đề thời gian 'when we were at school' chia quá khứ đơn phù hợp với ngữ cảnh.",
+   "hint": "Dùng cấu trúc thói quen trong quá khứ 'used to + V' và chia thì quá khứ đơn cho mệnh đề phụ.",
+   "translation": "Dịch: Chúng tôi từng mặc đồng phục khi còn đi học."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. I / not / meet / my parents / since last Sunday.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I haven't met my parents since last Sunday.",
+   "acceptedAnswers": [
+    "I haven't met my parents since last Sunday.",
+    "haven't met my parents since last Sunday.",
+    "I have not met my parents since last Sunday.",
+    "have not met my parents since last Sunday.",
+    "I haven’t met my parents since last Sunday.",
+    "haven’t met my parents since last Sunday."
+   ],
+   "explanation": "Dấu hiệu 'since last Sunday' yêu cầu thì hiện tại hoàn thành. Với chủ ngữ 'I' ở dạng phủ định, ta dùng 'have not / haven't + quá khứ phân từ (met)'.",
+   "hint": "Chia thì hiện tại hoàn thành phủ định với 'since' để chỉ hành động chưa xảy ra từ một mốc quá khứ đến nay.",
+   "translation": "Dịch: Tôi chưa gặp bố mẹ từ chủ nhật tuần trước."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. He / say / he / be / back / following / day.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He said he would be back the following day.",
+   "acceptedAnswers": [
+    "He said he would be back the following day.",
+    "said he would be back the following day.",
+    "He said that he would be back the following day.",
+    "said that he would be back the following day."
+   ],
+   "explanation": "Động từ tường thuật ở quá khứ ('said') kéo theo việc lùi thì tương lai thành 'would be'. Cụm chỉ thời gian gián tiếp 'the following day' cần có mạo từ xác định 'the'.",
+   "hint": "Dùng câu tường thuật với động từ 'said', lùi 'will' thành 'would' và giữ mạo từ 'the' trước 'following day'.",
+   "translation": "Dịch: Anh ấy nói rằng anh ấy sẽ quay lại vào ngày hôm sau."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. She / wish / she / have / new computer.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She wishes she had a new computer.",
+   "acceptedAnswers": [
+    "She wishes she had a new computer.",
+    "wishes she had a new computer."
+   ],
+   "explanation": "Để diễn tả mong ước không có thật ở hiện tại, ta dùng 'wish(es) + S + V2/ed'. Với chủ ngữ số ít 'She', động từ chính là 'wishes' và mệnh đề sau dùng 'had'.",
+   "hint": "Dùng cấu trúc 'wish' ở hiện tại với động từ chia lùi về quá khứ đơn.",
+   "translation": "Dịch: Cô ấy ước mình có một chiếc máy tính mới."
+  }
+ ]
+}

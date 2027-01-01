@@ -1,0 +1,100 @@
+{
+ "title": "Câu III. Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e3_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Who was Mark Twain?",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was a famous American writer.",
+   "acceptedAnswers": [
+    "He was a famous American writer.",
+    "a famous American writer.",
+    "He was an American writer.",
+    "an American writer."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2014–2015, Sở GD&ĐT Hưng Yên (đề chính thức, đề chung)\nCâu hỏi Wh- với 'Who' ở thì quá khứ đơn được trả lời trực tiếp bằng 'He was' theo sau là danh từ xác định thân phận của nhân vật.",
+   "hint": "Dùng cấu trúc chủ ngữ + động từ to be (thì quá khứ đơn) kết hợp cụm danh từ chỉ nghề nghiệp và tính chất.",
+   "translation": "Dịch: Ông ấy là một nhà văn người Mỹ nổi tiếng."
+  },
+  {
+   "id": "e3_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Where was he born?",
+   "keyword": "",
+   "secondSentenceTemplate": "He was born ______",
+   "answer": "He was born in a small town on the Missouri River in the USA.",
+   "acceptedAnswers": [
+    "He was born in a small town on the Missouri River in the USA.",
+    "in a small town on the Missouri River in the USA.",
+    "He was born in a small town in the USA.",
+    "in a small town in the USA.",
+    "He was born in the USA.",
+    "in the USA.",
+    "He was born in a small town on the Missouri River.",
+    "in a small town on the Missouri River."
+   ],
+   "explanation": "Khi trả lời câu hỏi 'Where', giữ nguyên cụm 'He was born' và thêm trạng ngữ nơi chốn lấy từ đoạn văn.",
+   "hint": "Dùng cấu trúc bị động quá khứ đơn 'be born' đi kèm giới từ chỉ địa điểm theo thứ tự từ nhỏ đến lớn.",
+   "translation": "Dịch: Ông ấy sinh ra ở một thị trấn nhỏ bên sông Missouri ở Mỹ."
+  },
+  {
+   "id": "e3_3",
+   "number": 3,
+   "firstSentence": "Câu 3. How old was he when his father died?",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was twelve years old.",
+   "acceptedAnswers": [
+    "He was twelve years old.",
+    "twelve years old.",
+    "He was twelve.",
+    "twelve.",
+    "He was twelve years old when his father died.",
+    "twelve years old when his father died.",
+    "He was twelve when his father died.",
+    "twelve when his father died.",
+    "He was 12 years old.",
+    "12 years old."
+   ],
+   "explanation": "Câu hỏi 'How old' ở thì quá khứ đơn trả lời bằng số đếm chỉ tuổi sau 'He was', có thể kèm mệnh đề 'when his father died'.",
+   "hint": "Dùng cấu trúc 'S + was + số tuổi (+ years old)' hoặc thêm mệnh đề trạng ngữ chỉ thời gian với 'when'.",
+   "translation": "Dịch: Ông ấy mười hai tuổi khi cha mất."
+  },
+  {
+   "id": "e3_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Did the readers like his stories very much?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes, ______",
+   "answer": "Yes, they did.",
+   "acceptedAnswers": [
+    "Yes, they did.",
+    "they did.",
+    "Yes, the readers liked his stories very much.",
+    "the readers liked his stories very much."
+   ],
+   "explanation": "Với câu hỏi Yes/No dùng trợ động từ 'Did', sau 'Yes,' có thể dùng đại từ thay thế + 'did' hoặc viết lại đầy đủ mệnh đề khẳng định.",
+   "hint": "Dùng câu trả lời ngắn khẳng định với trợ động từ quá khứ đơn 'did' hoặc lặp lại mệnh đề khẳng định.",
+   "translation": "Dịch: Vâng, độc giả rất thích những truyện của ông ấy."
+  },
+  {
+   "id": "e3_5",
+   "number": 5,
+   "firstSentence": "Câu 5. When was his best novel published?",
+   "keyword": "",
+   "secondSentenceTemplate": "It was published ______",
+   "answer": "It was published in 1876.",
+   "acceptedAnswers": [
+    "It was published in 1876.",
+    "in 1876."
+   ],
+   "explanation": "Câu hỏi 'When' đã cho sẵn phần bị động ở thì quá khứ đơn nên chỉ cần bổ sung trạng ngữ thời gian 'in 1876'.",
+   "hint": "Dùng cấu trúc bị động quá khứ đơn 'was published' nối với giới từ 'in' trước năm xuất bản.",
+   "translation": "Dịch: Cuốn tiểu thuyết đó được xuất bản năm 1876."
+  }
+ ]
+}

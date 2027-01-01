@@ -8,39 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 14), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "2": "⚠️ Đề gốc có B \"speci<u>a</u>lty\" (/ə/) cũng khác các từ /æ/, tức 2 đáp án → thay B bằng \"f<u>a</u>mily\" (/æ/) để chỉ còn C (fragrance /eɪ/) theo KEY."
-  },
-  "E2": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E3": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "3": "⚠️ Đề gốc có B \"seriousness\" cũng đúng (\"regardless of its seriousness\") → đổi B thành \"safety\" để chỉ còn D (severity) theo KEY."
-  },
-  "E4": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "3": "⚠️ Phương án B gốc \"…sources allowing us to pursue our own interests\" cũng đúng ngữ pháp → sửa thành \"allowing us pursue\" (sai) để chỉ còn C theo KEY."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "4": "⚠️ Giữ KEY (C. mass media); \"which\" đứng ngay sau \"including social media\" nên B cũng có thể bị chọn – phân vân.",
-   "5": "⚠️ Đề gốc có B \"comprises\" cũng gần nghĩa \"constitutes\" → đổi B thành \"destroys\" để chỉ còn D (makes) theo KEY."
-  },
-  "E8": {
-   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "3": "⚠️ Bảng đáp án gốc ghi 39-D, 40-C, nhưng phần giải thích của KEY (và mạch văn: \"these steps\" phải đứng ngay sau các bước vừa nêu) cho 39-C, 40-D → chọn C.",
-   "4": "⚠️ Xem câu 39: theo phần giải thích của KEY, câu 40 là D (\"By prioritizing sleep…\" – kết quả, kết bài)."
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -434,7 +402,7 @@
      "Câu 34. The word “<u>which</u>” in paragraph 3 refers to ___.",
      [
       "teens",
-      "social media",
+      "body image",
       "mass media",
       "influences"
      ],
@@ -512,5 +480,46 @@
    ],
    "passage": "Recent studies show that getting enough sleep is crucial for overall health. Research from the National Sleep Foundation indicates that adults need 7 to 9 hours of sleep per night to function at their best. Lack of sleep can lead to various health problems, (37) ___, and increased risk of chronic conditions like heart disease and diabetes. To improve sleep quality, experts recommend establishing a regular sleep schedule, (38) ___. Additionally, maintaining a comfortable sleep environment - like a cool, dark room - can help enhance restfulness. (39) ___. (40) ___."
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "2": "⚠️ Đề gốc có B \"speci<u>a</u>lty\" (/ə/) cũng khác các từ /æ/, tức 2 đáp án → thay B bằng \"f<u>a</u>mily\" (/æ/) để chỉ còn C (fragrance /eɪ/) theo KEY."
+  },
+  "E2": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E3": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Đề gốc có B \"seriousness\" cũng đúng (\"regardless of its seriousness\") → đổi B thành \"safety\" để chỉ còn D (severity) theo KEY."
+  },
+  "E4": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Phương án B gốc \"…sources allowing us to pursue our own interests\" cũng đúng ngữ pháp → sửa thành \"allowing us pursue\" (sai) để chỉ còn C theo KEY."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Giữ KEY (C. mass media); \"which\" đứng ngay sau \"including social media\" nên B cũng có thể bị chọn – phân vân.",
+   "5": "⚠️ Đề gốc có B \"comprises\" cũng gần nghĩa \"constitutes\" → đổi B thành \"destroys\" để chỉ còn D (makes) theo KEY."
+  },
+  "E8": {
+   "1": "📌 Đề mock số 14 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "3": "⚠️ Bảng đáp án gốc ghi 39-D, 40-C, nhưng phần giải thích của KEY (và mạch văn: \"these steps\" phải đứng ngay sau các bước vừa nêu) cho 39-C, 40-D → chọn C.",
+   "4": "⚠️ Xem câu 39: theo phần giải thích của KEY, câu 40 là D (\"By prioritizing sleep…\" – kết quả, kết bài)."
+  }
+ },
+ "gem_override": {
+  "E7": {
+   "4": {
+    "explain": "*teens can be heavily influenced by mass media, including social media, which may have negative effects…* – cụm *including social media* chỉ là phần chen vào, **which** thay cho **mass media** (C). **teens**, **body image**, **influences** không phải thứ gây tác động tiêu cực được nói tới.",
+    "answer": "C"
+   }
+  }
+ }
 }

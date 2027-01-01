@@ -1,0 +1,57 @@
+{
+ "lesson": "[Nghệ An] [2020–2021] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Nghệ An (mã đề 317)",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Nghệ An năm học 2020–2021 (mã đề 317): 50 câu trắc nghiệm, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Câu gần nghĩa"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6. Từ trái nghĩa"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 7–10. Giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–12. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–17. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–36. Hoàn thành câu"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 37. Từ đồng nghĩa"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 38–40. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Đọc hiểu"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc điền từ"
+  }
+ ]
+}

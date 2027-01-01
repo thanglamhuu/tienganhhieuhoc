@@ -7,26 +7,7 @@
   "Mỗi passage là một exercise (6 passage × 5 câu). Không có bài nào bị bỏ.",
   "Bài đọc ví dụ \"Living on my own\" trong phần lý thuyết không đưa vào bài tập; cách giải từng dạng câu hỏi đưa vào ly_thuyet.md."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 1"
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 2"
-  },
-  "BT3": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 3"
-  },
-  "BT4": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 4"
-  },
-  "BT5": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 5"
-  },
-  "BT6": {
-   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 6"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -336,7 +317,7 @@
       "The History and Transformation of Con Dao Island",
       "Exploring the Pristine Beauty of Con Dao Island",
       "Uncovering the Dark Past of Con Dao Island",
-      "The Natural Wonders of Con Dao Island"
+      "The Endangered Sea Turtles of Con Dao Island"
      ],
      "B"
     ],
@@ -382,5 +363,36 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 1"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 2"
+  },
+  "BT3": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 3"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 4"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 5"
+  },
+  "BT6": {
+   "1": "📌 14 chuyên đề ôn thi vào lớp 10 – Phần 2: Bài tập có đáp án (bản giáo viên 2026), Chuyên đề 11, Passage 6"
+  }
+ },
+ "gem_override": {
+  "BT6": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Đọc đoạn 2–5 xem phần lớn bài nói về khía cạnh nào của hòn đảo đối với du khách.",
+    "explain": "Phần lớn bài giới thiệu Côn Đảo như một điểm du lịch: bãi biển hoang sơ, vườn quốc gia, hoạt động khám phá (\"a popular tourist destination renowned for its natural beauty\"), nên **Exploring the Pristine Beauty of Con Dao Island** bao quát nhất. **A** và **C** chỉ dựa vào vài câu về quá khứ nhà tù; **D** chỉ nói về một loài vật được nhắc thoáng qua nên quá hẹp.",
+    "vi": "Câu 1. Tiêu đề phù hợp nhất cho bài đọc là gì? — B. Khám phá vẻ đẹp hoang sơ của Côn Đảo."
+   }
+  }
+ }
 }

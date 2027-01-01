@@ -7,24 +7,7 @@
   "Lấy đủ 4 bài; bài IV có 50 câu nên tách đôi.",
   "Bài II, III: khung cụm động từ đưa vào passage."
  ],
- "item_notes": {
-  "BT1": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài I"
-  },
-  "BT2": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài II"
-  },
-  "BT3": {
-   "6": "⚠️ Đáp án gốc in sai chính tả \"carring out\" → \"carrying out\".",
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài III"
-  },
-  "BT4": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài IV"
-  },
-  "BT5": {
-   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài IV"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "BT1",
@@ -1035,7 +1018,25 @@
    ]
   }
  ],
- "corrections": {
+ "notes_internal": {
+  "BT1": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài I"
+  },
+  "BT2": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài II"
+  },
+  "BT3": {
+   "6": "⚠️ Đáp án gốc in sai chính tả \"carring out\" → \"carrying out\".",
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài III"
+  },
+  "BT4": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài IV"
+  },
+  "BT5": {
+   "1": "📌 14 chuyên đề ôn vào 10 – Chuyên đề 7, bài IV"
+  }
+ },
+ "corrections_internal": {
   "BT1": {
    "12": "phương án D back → off (cut back on cũng đúng nghĩa như cut down on)"
   }

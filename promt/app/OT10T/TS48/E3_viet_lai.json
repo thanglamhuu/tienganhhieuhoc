@@ -1,0 +1,73 @@
+{
+ "title": "Phần III.A (câu 1–4). Viết câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Sử dụng các từ gợi ý để viết thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e3_1",
+   "number": 1,
+   "firstSentence": "Câu 1. They / enjoy / watch action films.",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They enjoy watching action films.",
+   "acceptedAnswers": [
+    "They enjoy watching action films.",
+    "enjoy watching action films."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2010–2011, Sở GD&ĐT Bến Tre (đề chính thức)\nSau enjoy luôn dùng danh động từ (V-ing) để chỉ hoạt động yêu thích. Cấu trúc: S + enjoy + V-ing.",
+   "hint": "Dùng động từ theo sau enjoy ở dạng V-ing để diễn tả sở thích.",
+   "translation": "Dịch: Họ thích xem phim hành động."
+  },
+  {
+   "id": "e3_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Christmas Day / people / receive / greeting cards / friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "On Christmas Day ______",
+   "answer": "On Christmas Day, people receive greeting cards from their friends.",
+   "acceptedAnswers": [
+    "On Christmas Day, people receive greeting cards from their friends.",
+    ", people receive greeting cards from their friends.",
+    "On Christmas Day people receive greeting cards from their friends.",
+    "people receive greeting cards from their friends.",
+    "On Christmas Day, people receive greeting cards from friends.",
+    ", people receive greeting cards from friends."
+   ],
+   "explanation": "Ngày Giáng sinh dùng giới từ on, và nhận quà/thiệp từ ai dùng receive ... from. Câu chia ở thì hiện tại đơn theo thói quen.",
+   "hint": "Dùng giới từ On trước ngày lễ cụ thể và from trước người gửi để tạo câu hiện tại đơn.",
+   "translation": "Dịch: Vào ngày Giáng sinh, mọi người nhận thiệp chúc mừng từ bạn bè."
+  },
+  {
+   "id": "e3_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Do you mind / turn on / light?",
+   "keyword": "",
+   "secondSentenceTemplate": "Do you mind ______",
+   "answer": "Do you mind turning on the light?",
+   "acceptedAnswers": [
+    "Do you mind turning on the light?",
+    "turning on the light?"
+   ],
+   "explanation": "Cấu trúc Do you mind + V-ing dùng để nhờ vả hoặc xin phép làm gì một cách lịch sự. Động từ turn on đổi thành turning on.",
+   "hint": "Dùng V-ing sau cụm từ lịch sự yêu cầu làm gì với mind.",
+   "translation": "Dịch: Bạn có phiền bật đèn không?"
+  },
+  {
+   "id": "e3_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Nam / love / play / games.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam ______",
+   "answer": "Nam loves playing games.",
+   "acceptedAnswers": [
+    "Nam loves playing games.",
+    "loves playing games.",
+    "Nam loves to play games.",
+    "loves to play games."
+   ],
+   "explanation": "Chủ ngữ Nam là ngôi thứ ba số ít nên love thêm -s. Sau love có thể dùng cả V-ing lẫn to + V trong ngữ cảnh này.",
+   "hint": "Chia động từ love ở thì hiện tại đơn cho ngôi thứ ba số ít và dùng V-ing hoặc to V.",
+   "translation": "Dịch: Nam thích chơi trò chơi."
+  }
+ ]
+}

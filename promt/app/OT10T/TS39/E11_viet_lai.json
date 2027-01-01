@@ -1,0 +1,73 @@
+{
+ "title": "Câu X (1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Mary doesn't have enough free time to visit her old friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary wishes ______",
+   "answer": "Mary wishes she had enough free time to visit her old friends.",
+   "acceptedAnswers": [
+    "Mary wishes she had enough free time to visit her old friends.",
+    "she had enough free time to visit her old friends.",
+    "Mary wishes that she had enough free time to visit her old friends.",
+    "that she had enough free time to visit her old friends."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Đồng Nai\nCâu gốc ở hiện tại đơn nên khi viết lại với 'wishes', động từ chính lùi về quá khứ đơn ('had'). Có thể thêm 'that' sau 'wishes' nhưng không bắt buộc.",
+   "hint": "Dùng câu ước ở hiện tại (wish + S + V-ed/cột 2) để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Mary ước cô ấy có đủ thời gian rảnh để thăm những người bạn cũ."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “How much do you think it will cost?” he said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me how much I thought it would cost.",
+   "acceptedAnswers": [
+    "He asked me how much I thought it would cost.",
+    "how much I thought it would cost."
+   ],
+   "explanation": "Cấu trúc 'do you think' trong câu hỏi gián tiếp được giữ nguyên dạng lùi thì ('I thought'), còn mệnh đề sau lùi thì từ 'will cost' thành 'would cost'. Trật tự từ không đảo ngữ như câu hỏi trực tiếp.",
+   "hint": "Chuyển câu hỏi có từ để hỏi sang lời nói gián tiếp, giữ trật tự câu trần thuật và lùi thì.",
+   "translation": "Dịch: Anh ấy hỏi tôi rằng tôi nghĩ nó sẽ tốn bao nhiêu tiền."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 3. My uncle has just given me a new bicycle.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I have just been given a new bicycle by my uncle.",
+   "acceptedAnswers": [
+    "I have just been given a new bicycle by my uncle.",
+    "have just been given a new bicycle by my uncle.",
+    "I have just been given a new bicycle.",
+    "have just been given a new bicycle."
+   ],
+   "explanation": "Câu chủ động dùng 'has just given' nên bị động với chủ ngữ 'I' là 'have just been given'. Cụm tác nhân 'by my uncle' có thể giữ lại hoặc lược bỏ khi không cần nhấn mạnh.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động với tân ngữ gián tiếp 'I' làm chủ ngữ.",
+   "translation": "Dịch: Tôi vừa được chú tôi tặng một chiếc xe đạp mới."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 4. I haven't seen her for 15 years.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last time ______",
+   "answer": "The last time I saw her was 15 years ago.",
+   "acceptedAnswers": [
+    "The last time I saw her was 15 years ago.",
+    "I saw her was 15 years ago.",
+    "The last time I saw her was fifteen years ago.",
+    "I saw her was fifteen years ago."
+   ],
+   "explanation": "Khoảng thời gian 'for 15 years' ở thì hiện tại hoàn thành phủ định chuyển thành '15 years ago' ở thì quá khứ đơn. Động từ 'see' lùi thành 'saw'.",
+   "hint": "Dùng cấu trúc 'The last time + S + V-ed + was + khoảng thời gian + ago' để tương đương với hiện tại hoàn thành phủ định.",
+   "translation": "Dịch: Lần cuối cùng tôi gặp cô ấy là cách đây 15 năm."
+  }
+ ]
+}

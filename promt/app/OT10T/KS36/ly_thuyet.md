@@ -1,6 +1,6 @@
 # Đề ôn luyện 2026–2027 – Practice Test 18 (dạng đề TP.HCM)
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 202–206. **Thời gian:** 90 phút · **40 câu**, theo **dạng đề tuyển sinh vào 10 TP.HCM** (khác form Hà Nội 40 câu trắc nghiệm): có câu Đúng/Sai, biến đổi từ, tra mục từ điển và viết lại câu.
+**Thời gian:** 90 phút · **40 câu**, theo **dạng đề tuyển sinh vào 10 TP.HCM** (khác form Hà Nội 40 câu trắc nghiệm): có câu Đúng/Sai, biến đổi từ, tra mục từ điển và viết lại câu.
 
 | Câu | Dạng bài | Kiểu | Số câu |
 |---|---|---|---|

@@ -7,33 +7,7 @@
   "Đề luyện (không phải đề chính thức của Sở) nên không gắn nhãn [địa phương][năm].",
   "Đáp án theo KEY của sách; người soạn đã tự giải lại từng câu để đối chiếu."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E2": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E3": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026",
-   "3": "⚠️ Mơ hồ: \"so\" (B) cũng hợp nghĩa (đóng cửa nên đổi vé). Giữ đáp án gốc A (but)."
-  },
-  "E4": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E5": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E6": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E7": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  },
-  "E8": {
-   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -182,9 +156,9 @@
     [
      "Câu 13. Chỗ trống (13)",
      [
-      "May",
+      "may",
       "could",
-      "will",
+      "must",
       "can"
      ],
      "D"
@@ -203,7 +177,7 @@
      "Câu 15. Chỗ trống (15)",
      [
       "but",
-      "so",
+      "or",
       "for",
       "as"
      ],
@@ -509,10 +483,52 @@
  "gem_override": {
   "E3": {
    "3": {
-    "answer": "A",
-    "hint": "Bảo tàng định đến đóng cửa; câu sau đưa ra phương án thay thế với từ \"instead\".",
-    "explain": "**but** nối hai ý trái chiều: bảo tàng Khoa học đóng cửa, *nhưng* trường đã có vé tham quan bảo tàng khác thay thế. **for/as** nêu lý do (sai quan hệ). **so** cũng có thể hiểu là kết quả, nhưng đáp án của đề là **but**."
+    "explain": "**but** nối hai ý trái chiều: bảo tàng Khoa học đóng cửa, *nhưng* trường đã có vé tham quan bảo tàng khác thay thế. **or** (hoặc) sai nghĩa, **for/as** nêu lý do (sai quan hệ).",
+    "answer": "A"
+   },
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Cụm cố định khi mời ai đó tham gia: We hope you ___ come – chọn động từ khuyết thiếu chỉ khả năng.",
+    "explain": "**We hope you can come** là cách nói quen thuộc trong thư mời, nghĩa là mong các em có thể tham gia. **may** không dùng cho chủ ngữ you trong lời hy vọng, **could** lùi thì không hợp thông báo hiện tại, **must** (bắt buộc) mâu thuẫn với **hope**.",
+    "vi": "Chúng tôi hy vọng các em có thể tham gia chuyến đi của trường vào cuối tuần tới."
    }
+  },
+  "E4": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Tả khung cảnh, thời tiết trước, rồi kể theo trình tự lúc đến nơi và các hoạt động vui chơi.",
+    "explain": "Câu **c** tả thời tiết đẹp mở đầu chuyến đi, câu **b** kể việc đến bãi biển và tìm chỗ trải khăn, câu **a** kể các hoạt động vui chơi. Các thứ tự khác để việc chơi đùa (a) trước khi đến nơi (b) hoặc để câu tả thời tiết lạc lõng ở cuối đoạn.",
+    "vi": "Tôi rất mong được đi biển cùng gia đình. Thời tiết thật hoàn hảo, trời xanh trong và nắng ấm. Chúng tôi đến bãi biển và tìm một chỗ đẹp để trải khăn, dựng ô. Chúng tôi xây lâu đài cát, té nước và chơi bóng chuyền bãi biển."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E2": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E3": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026",
+   "3": "⚠️ Mơ hồ: \"so\" (B) cũng hợp nghĩa (đóng cửa nên đổi vé). Giữ đáp án gốc A (but)."
+  },
+  "E4": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E5": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E6": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E7": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
+  },
+  "E8": {
+   "1": "📌 Đề thực chiến số 28 – bộ 50 đề form Hà Nội 2026"
   }
  }
 }

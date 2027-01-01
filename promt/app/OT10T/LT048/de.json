@@ -1,42 +1,10 @@
 {
- "lesson": "Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048",
+ "lesson": "Đề luyện vào 10 (form Hà Nội) – Practice Test 048",
  "order": 1048,
- "description": "Practice Test 048 trong bộ 80 đề ôn thi vào 10 (form Hà Nội cũ): 40 câu trắc nghiệm, 60 phút.",
+ "description": "Practice Test 048 – đề ôn thi vào 10 (form Hà Nội cũ): 40 câu trắc nghiệm, 60 phút.",
  "source": "_src2226/zip/BỘ 80 ĐỀ TIẾNG ANH VÀO 10/48. PRACTICE TEST 048.2020.doc (đề + KEY ở cuối tệp, đáp án tô đỏ)",
  "notes": [],
- "item_notes": {
-  "E1": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E2": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E3": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E4": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E5": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E6": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E7": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E8": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E9": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
-  },
-  "E10": {
-   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048 ⚠️ Phương án B và C trong đề trùng nhau; lấy lại B theo bản KEY (“… a lot recently”).",
-   "6": "⚠️ Phương án B và C gốc trùng nhau → sửa B thành “After we had arrived, my father went home.”"
-  }
- },
+ "item_notes": {},
  "corrections": {},
  "exercises": [
   {
@@ -412,11 +380,11 @@
    "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu.",
    "items": [
     [
-     "Câu 31. She <u>is</u> no <u>longer young</u> <u>to enter</u> a <u>beautiful</u> contest.",
+     "Câu 31. She <u>is</u> no <u>longer young</u> <u>enough to enter</u> a <u>beautiful</u> contest.",
      [
       "is",
       "longer young",
-      "to enter",
+      "enough to enter",
       "beautiful"
      ],
      "D"
@@ -521,5 +489,49 @@
     ]
    ]
   }
- ]
+ ],
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E2": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E3": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E4": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E5": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E6": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E7": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E8": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E9": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048"
+  },
+  "E10": {
+   "1": "📌 Bộ 80 đề luyện vào 10 (form Hà Nội) – Practice Test 048 ⚠️ Phương án B và C trong đề trùng nhau; lấy lại B theo bản KEY (“… a lot recently”).",
+   "6": "⚠️ Phương án B và C gốc trùng nhau → sửa B thành “After we had arrived, my father went home.”"
+  }
+ },
+ "gem_override": {
+  "E9": {
+   "1": {
+    "answer": "D",
+    "check": "",
+    "hint": "Cuộc thi sắc đẹp dùng danh từ đứng trước contest chứ không dùng tính từ.",
+    "explain": "Cụm đúng là **beauty contest** (cuộc thi sắc đẹp), nên *beautiful* phải sửa thành **beauty**. **is**, **longer young** và **enough to enter** tạo thành cấu trúc đúng *no longer young enough to + V* (không còn đủ trẻ để...).",
+    "vi": "Cô ấy không còn đủ trẻ để tham gia cuộc thi sắc đẹp."
+   }
+  }
+ }
 }

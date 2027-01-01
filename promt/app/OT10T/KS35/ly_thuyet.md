@@ -1,6 +1,6 @@
 # Đề ôn luyện 2026–2027 – Practice Test 17 (dạng đề TP.HCM)
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 198–202. **Thời gian:** 90 phút · **40 câu**, theo **dạng đề tuyển sinh vào 10 TP.HCM** (khác form Hà Nội 40 câu trắc nghiệm): có câu Đúng/Sai, biến đổi từ, tra mục từ điển và viết lại câu.
+**Thời gian:** 90 phút · **40 câu**, theo **dạng đề tuyển sinh vào 10 TP.HCM** (khác form Hà Nội 40 câu trắc nghiệm): có câu Đúng/Sai, biến đổi từ, tra mục từ điển và viết lại câu.
 
 | Câu | Dạng bài | Kiểu | Số câu |
 |---|---|---|---|
@@ -14,4 +14,3 @@
 
 💡 **Mẹo làm bài:** biến đổi từ – xác định loại từ cần (danh từ sau tính từ/mạo từ, tính từ sau *be/look/feel*, trạng từ bổ nghĩa động từ hoặc cả câu) và chú ý số nhiều, nghĩa phủ định (*dis-, un-, mis-, -less*); câu từ điển – chép đúng cụm 2–3 từ trong ví dụ; viết lại câu – giữ nguyên nghĩa, kiểm tra thì và đại từ (câu tường thuật lùi thì, *tomorrow → the next day*).
 
-⚠️ **Đã chỉnh so với đề gốc:** câu 9 đổi phương án A (damage → damaged) vì đề gốc có hai đáp án đúng.

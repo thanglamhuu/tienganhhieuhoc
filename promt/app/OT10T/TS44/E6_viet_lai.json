@@ -1,0 +1,81 @@
+{
+ "title": "Phần C.II (câu 1–4). Đọc hiểu",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. What should you bring when invited to someone’s house for dinner in the United States?",
+   "keyword": "",
+   "secondSentenceTemplate": "We should bring ______",
+   "answer": "We should bring a gift, such as a bunch of flowers or a box of chocolates.",
+   "acceptedAnswers": [
+    "We should bring a gift, such as a bunch of flowers or a box of chocolates.",
+    "a gift, such as a bunch of flowers or a box of chocolates.",
+    "We should bring a gift such as a bunch of flowers or a box of chocolates.",
+    "a gift such as a bunch of flowers or a box of chocolates.",
+    "We should bring a gift.",
+    "a gift."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Thanh Hóa (đề chính thức, đề B)\nĐộng từ khuyết thiếu 'should' đi với động từ nguyên thể 'bring', theo sau là tân ngữ và cụm 'such as + N' để liệt kê ví dụ. Khi chuyển từ 'you' sang 'We', đại từ sở hữu/tân ngữ trong câu (nếu có) cũng cần giữ thống nhất.",
+   "hint": "Dùng cấu trúc 'should + V(nguyên thể)' kèm ví dụ minh họa lấy trực tiếp từ câu đầu đoạn văn.",
+   "translation": "Dịch: Chúng ta nên mang theo một món quà, chẳng hạn như một bó hoa hoặc một hộp sô-cô-la."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Is opening a present in front of the gift-giver considered polite?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes, ______",
+   "answer": "Yes, it is.",
+   "acceptedAnswers": [
+    "Yes, it is.",
+    "it is."
+   ],
+   "explanation": "Với câu hỏi đảo 'Is + S + V3/ed...?', câu trả lời ngắn khẳng định dùng 'Yes, S + is.' với 'it' thay thế cho danh động từ 'opening a present in front of the gift-giver'.",
+   "hint": "Dùng câu trả lời ngắn khẳng định cho câu hỏi Yes/No ở thì hiện tại đơn bị động với 'is'.",
+   "translation": "Dịch: Đúng vậy."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Why is it considered polite when opening a present in front of the gift-giver?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because it shows ______",
+   "answer": "Because it shows the host is excited about receiving the gift and wants to show his/her appreciation to you immediately.",
+   "acceptedAnswers": [
+    "Because it shows the host is excited about receiving the gift and wants to show his",
+    "the host is excited about receiving the gift and wants to show his",
+    "her appreciation to you immediately.",
+    "Because it shows the host is excited about receiving the gift and wants to show his appreciation to you immediately.",
+    "the host is excited about receiving the gift and wants to show his appreciation to you immediately.",
+    "Because it shows the host is excited about receiving the gift and wants to show her appreciation to you immediately.",
+    "the host is excited about receiving the gift and wants to show her appreciation to you immediately.",
+    "Because it shows that the host is excited about receiving the gift and wants to show his",
+    "that the host is excited about receiving the gift and wants to show his"
+   ],
+   "explanation": "Sau 'Because it shows', dùng mệnh đề chỉ sự hào hứng và mong muốn bày tỏ sự trân trọng của chủ nhà. Các động từ trong mệnh đề chia ở hiện tại đơn ngôi thứ ba số ít ('is', 'wants') để khớp với 'the host'.",
+   "hint": "Dùng mệnh đề danh từ (có hoặc không có 'that') sau 'shows' để nêu hai hành động song song ở thì hiện tại đơn.",
+   "translation": "Dịch: Bởi vì điều đó cho thấy chủ nhà rất hào hứng khi nhận quà và muốn bày tỏ sự trân trọng với bạn ngay lập tức."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. What should the host do if he/she does not like the gift?",
+   "keyword": "",
+   "secondSentenceTemplate": "He/She should ______",
+   "answer": "He/She should tell a “white-lie” and say how much they like the gift to prevent the guest from feeling bad.",
+   "acceptedAnswers": [
+    "He",
+    "She should tell a “white-lie” and say how much they like the gift to prevent the guest from feeling bad.",
+    "She should tell a white lie and say how much they like the gift to prevent the guest from feeling bad.",
+    "She should tell a white-lie and say how much he",
+    "she likes the gift to prevent the guest from feeling bad."
+   ],
+   "explanation": "Cấu trúc 'should + V1 and V2' diễn tả điều nên làm theo câu hỏi, còn 'to prevent someone from doing something' nêu mục đích tránh làm khách khó xử. Trong bài đọc, 'white lie' (lời nói dối vô hại) chuẩn hơn là 'white-lie'.",
+   "hint": "Dùng 'should + V(nguyên thể)' nối hai động từ bằng 'and', kết hợp cụm chỉ mục đích 'to prevent + O + from + V-ing'.",
+   "translation": "Dịch: Anh ấy/Cô ấy nên nói một lời nói dối vô hại và bày tỏ rằng họ thích món quà đến mức nào để khách không cảm thấy ngại."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng cấu trúc chủ ngữ + to be + số tuổi (có thể kèm years old) để trả lời câu hỏi How old.",
+  "explain": "Câu hỏi How old được trả lời bằng S + am/is/are + số tuổi (+ years old). Thông tin lấy trực tiếp từ câu thứ hai của đoạn văn.",
+  "alt": [
+   "He is 15.",
+   "He is fifteen years old.",
+   "He is fifteen."
+  ],
+  "vi": "Anh ấy 15 tuổi."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng thì hiện tại hoàn thành với for + khoảng thời gian để trả lời câu hỏi How long.",
+  "explain": "Câu hỏi How long ở thì hiện tại hoàn thành được trả lời bằng for + khoảng thời gian hoặc since + mốc thời gian. Đoạn văn cho biết anh ấy đã sống ở London 10 năm.",
+  "alt": [
+   "He has lived in London for 10 years.",
+   "He has lived there for ten years."
+  ],
+  "vi": "Anh ấy đã sống ở London được mười năm."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc love + V-ing (hoặc to V) để nêu hoạt động yêu thích trong thời gian rảnh.",
+  "explain": "Động từ love có thể đi với V-ing để diễn tả sở thích. Câu viết lại giữ đúng thông tin về việc học tiếng Việt vào thời gian rảnh theo đoạn văn.",
+  "alt": [
+   "He loves learning Vietnamese.",
+   "He loves to learn Vietnamese in his free time."
+  ],
+  "vi": "Anh ấy thích học tiếng Việt vào thời gian rảnh."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng câu trả lời ngắn khẳng định phù hợp với động từ to be trong câu hỏi đuôi.",
+  "explain": "Câu hỏi đuôi dùng isn't he và khớp với thông tin trong đoạn văn nên trả lời ngắn khẳng định bằng Yes, + đại từ chủ ngữ + is.",
+  "alt": [
+   "Yes, he is going to visit Ho Chi Minh City next summer."
+  ],
+  "vi": "Vâng, đúng vậy."
+ }
+]

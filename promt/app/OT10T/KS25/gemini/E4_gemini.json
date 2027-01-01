@@ -1,11 +1,11 @@
 [
  {
   "n": 1,
-  "answer": "D",
+  "answer": "A",
   "check": "",
-  "hint": "Sắp xếp các sự kiện lịch sử theo trình tự thời gian (1215 -> mid-20th century) và liên kết chuyển tiếp.",
-  "explain": "Thứ tự đúng là **a – c – b** (hoặc xét tính logic thời gian: Magna Carta 1215 -> Thế chiến II -> Cách mạng Công nghiệp). Tuy nhiên lưu ý **b** mở đầu bằng *\"Similarly\"* nên **check** ghi nhận có thể hơi cấn mốc thời gian/từ nối so với **a – c – b**.",
-  "vi": "Việc ký kết Đại hiến chương Magna Carta năm 1215 là bước ngoặt thiết lập pháp quyền; Thế chiến II thay đổi quan hệ quốc tế; tương tự, Cách mạng Công nghiệp làm biến đổi xã hội."
+  "hint": "Sắp xếp các sự kiện theo trình tự thời gian và chú ý từ nối \"Similarly\".",
+  "explain": "Thứ tự **a – b – c** đi theo thời gian: **a** Đại hiến chương Magna Carta (1215), **b** Cách mạng Công nghiệp (thế kỷ 18–19) mở đầu bằng **Similarly** nối với ý \"bước ngoặt\" ở a, **c** Chiến tranh thế giới thứ hai (giữa thế kỷ 20). **a – c – b** làm đảo trình tự thời gian; B, C đặt \"Similarly\" ở đầu hoặc đảo thời gian.",
+  "vi": "Việc ký Đại hiến chương năm 1215 là bước ngoặt trong việc thiết lập pháp quyền. Tương tự, Cách mạng Công nghiệp đã biến đổi xã hội nhờ công nghệ mới. Chiến tranh thế giới thứ hai giữa thế kỷ 20 mang lại thay đổi lớn trong quan hệ quốc tế và dẫn tới sự ra đời của Liên Hợp Quốc."
  },
  {
   "n": 2,

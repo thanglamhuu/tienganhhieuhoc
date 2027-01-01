@@ -1,0 +1,79 @@
+{
+ "title": "Câu V (1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I can't sing English songs.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish I ______",
+   "answer": "I wish I could sing English songs.",
+   "acceptedAnswers": [
+    "I wish I could sing English songs.",
+    "could sing English songs."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Nghệ An (đề chính thức)\nCấu trúc 'wish + S + could + V' diễn tả mong ước trái với khả năng ở hiện tại. Câu gốc ở hiện tại đơn phủ định nên khi lùi thì thành 'could'.",
+   "hint": "Dùng câu ước ở hiện tại với động từ khuyết thiếu dạng quá khứ.",
+   "translation": "Dịch: Tôi ước mình có thể hát các bài hát tiếng Anh."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “Where is your school?” Liz asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Liz asked me ______",
+   "answer": "Liz asked me where my school was.",
+   "acceptedAnswers": [
+    "Liz asked me where my school was.",
+    "where my school was."
+   ],
+   "explanation": "Khi chuyển câu hỏi Wh- sang gián tiếp, giữ từ để hỏi 'where', đưa chủ ngữ lên trước động từ và lùi thì từ 'is' thành 'was'. Đại từ 'your' đổi thành 'my' theo người nghe.",
+   "hint": "Dùng câu hỏi gián tiếp với từ để hỏi, đổi đại từ và lùi thì động từ.",
+   "translation": "Dịch: Liz hỏi tôi trường của tôi ở đâu."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. The woman taught us music. She is standing next to the door.",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman ______",
+   "answer": "The woman who is standing next to the door taught us music.",
+   "acceptedAnswers": [
+    "The woman who is standing next to the door taught us music.",
+    "who is standing next to the door taught us music.",
+    "The woman who taught us music is standing next to the door.",
+    "who taught us music is standing next to the door.",
+    "The woman that taught us music is standing next to the door.",
+    "that taught us music is standing next to the door.",
+    "The woman standing next to the door taught us music.",
+    "standing next to the door taught us music."
+   ],
+   "explanation": "Dùng đại từ quan hệ 'who/that' thay cho người hoặc rút gọn sang hiện tại phân từ ('standing') để bổ sung thông tin cho 'The woman'. Chú ý chia đúng động từ chính của câu.",
+   "hint": "Ghép hai câu bằng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ.",
+   "translation": "Dịch: Người phụ nữ đang đứng cạnh cửa đã dạy chúng tôi môn âm nhạc."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. People started to use this stadium 3 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "This stadium ______",
+   "answer": "This stadium started to be used 3 years ago.",
+   "acceptedAnswers": [
+    "This stadium started to be used 3 years ago.",
+    "started to be used 3 years ago.",
+    "This stadium started being used 3 years ago.",
+    "started being used 3 years ago.",
+    "This stadium started to be used three years ago.",
+    "started to be used three years ago.",
+    "This stadium has been used for 3 years.",
+    "has been used for 3 years."
+   ],
+   "explanation": "Cấu trúc bị động của 'start to V/V-ing' là 'start to be V3/ed' hoặc 'start being V3/ed'. Các đáp án 'started to be used / being used' giữ sát nghĩa gốc nhất.",
+   "hint": "Chuyển câu chủ động sang bị động, giữ đúng mốc thời gian quá khứ.",
+   "translation": "Dịch: Sân vận động này bắt đầu được đưa vào sử dụng cách đây 3 năm."
+  }
+ ]
+}

@@ -8,40 +8,7 @@
   "Đề luyện (mock), không phải đề chính thức của Sở; không gắn nhãn.",
   "Đáp án lấy theo KEY (bảng đáp án MOCK TEST 17), đã tự giải lại để đối chiếu. Phần tô màu [[…]] trong docx không phải đáp án nên bỏ qua."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E2": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "6": "⚠️ Đề gốc có B \"won’t you\" cũng dùng được cho câu mệnh lệnh → đổi B thành \"shall you\" để chỉ còn C (will you) theo KEY.",
-   "4": "⚠️ Mơ hồ: D \"haven't been getting – in\" (hiện tại hoàn thành tiếp diễn) cũng đúng ngữ pháp và tự nhiên với \"lately\". Giữ đáp án gốc B."
-  },
-  "E3": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E4": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E5": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E6": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
-   "4": "⚠️ Đề gốc có A và C giống hệt nhau → sửa C thành \"How long had it taken her…\" (vẫn sai) cho khác nhau."
-  },
-  "E7": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  },
-  "E8": {
-   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
-  }
- },
- "corrections": {
-  "E3": {
-   "4": "Phương án B gốc in lỗi \"though\" → sửa thành \"through\" (wade through the flood)."
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -133,7 +100,7 @@
       "hadn’t got - down",
       "haven't got – in",
       "haven’t been getting - up",
-      "haven’t been getting – in"
+      "haven’t been getting - on"
      ],
      "B"
     ],
@@ -516,10 +483,50 @@
  "gem_override": {
   "E2": {
    "4": {
-    "answer": "B",
-    "hint": "Cụm \"get exercise in\" = tranh thủ tập luyện.",
-    "explain": "\"I **haven't got** any exercise **in** lately\" – get (some exercise) in = sắp xếp được thời gian tập; \"lately\" đi với hiện tại hoàn thành. \"get up\" sai nghĩa; A sai thì (quá khứ hoàn thành)."
+    "explain": "**get in (some) exercise** = tranh thủ tập thể dục; với *lately* dùng hiện tại hoàn thành **haven't got – in**. **A** sai thì (quá khứ hoàn thành), **C** sai tiểu từ *up*, **D** sai tiểu từ *on*.",
+    "answer": "B"
    }
+  },
+  "E1": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "explain": "Chữ **o** gạch chân trong **opportunity** /ˌɒpəˈtjuːnəti/ đọc /ɒ/; trong **snorkel** /ˈsnɔːkl/, **before** /bɪˈfɔː(r)/ và **corner** /ˈkɔːnə(r)/ đọc /ɔː/ (o + r)."
+   }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E2": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "6": "⚠️ Đề gốc có B \"won’t you\" cũng dùng được cho câu mệnh lệnh → đổi B thành \"shall you\" để chỉ còn C (will you) theo KEY.",
+   "4": "⚠️ Mơ hồ: D \"haven't been getting – in\" (hiện tại hoàn thành tiếp diễn) cũng đúng ngữ pháp và tự nhiên với \"lately\". Giữ đáp án gốc B."
+  },
+  "E3": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E4": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E5": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E6": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội",
+   "4": "⚠️ Đề gốc có A và C giống hệt nhau → sửa C thành \"How long had it taken her…\" (vẫn sai) cho khác nhau."
+  },
+  "E7": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  },
+  "E8": {
+   "1": "📌 Đề mock số 17 – bộ 100 đề ôn thi vào 10 Hà Nội"
+  }
+ },
+ "corrections_internal": {
+  "E3": {
+   "4": "Phương án B gốc in lỗi \"though\" → sửa thành \"through\" (wade through the flood)."
   }
  }
 }

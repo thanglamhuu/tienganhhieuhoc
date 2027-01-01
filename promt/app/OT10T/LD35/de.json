@@ -1,7 +1,7 @@
 {
- "lesson": "Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15",
+ "lesson": "Đề luyện vào 10 – Đề thi thử 2022 số 15",
  "order": 935,
- "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 15 (bộ 40 đề, form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
+ "description": "Đề thi thử vào lớp 10 môn Tiếng Anh số 15 (form TP.HCM 40 câu): 28 câu trắc nghiệm (phát âm, trọng âm, hoàn thành câu, biển báo, đọc điền từ, đọc hiểu Đúng/Sai) và 12 câu tự luận (dạng từ, sắp xếp câu, viết lại câu).",
  "source": "_src2226/zip/BỘ 40 ĐỀ THI TIẾNG ANH VÀO 10/Đề thi thử vào 10 môn tiếng anh 2022 (15).docx (đề + đáp án cuối tệp)",
  "notes": [
   "Đáp án theo phần ĐÁP ÁN cuối tệp nguồn; đã tự giải lại từng câu.",
@@ -9,41 +9,7 @@
   "Sửa lỗi nhỏ: “There’s is” → “There is” (câu 15B), “This is complicated problem” → “This is a complicated problem”, “Human are” → “Humans are” (câu 28A).",
   "Đề in tiêu đề mẫu “SỞ GD – ĐT THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH VÀO LỚP 10 – KHÓA NGÀY……” để trống, là đề thi thử (“Đề theo cấu trúc mới Format 40 câu”), không phải đề của Sở → không gắn nhãn."
  ],
- "item_notes": {
-  "E1": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E2": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E3": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E4": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E5": {
-   "6": "⚠️ Giữ đáp án gốc A (suy từ câu cuối “Humans seem to be good at poisoning themselves”); phương án C cũng có cơ sở trong bài (đồ nhựa tồn tại lâu trong môi trường).",
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E6": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E7": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  },
-  "E8": {
-   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
-  }
- },
- "corrections": {
-  "E5": {
-   "1": "This is complicated problem → This is a complicated problem; câu 28 Human → Humans"
-  },
-  "E3": {
-   "1": "There’s is → There is"
-  }
- },
+ "item_notes": {},
  "exercises": [
   {
    "id": "E1",
@@ -350,12 +316,12 @@
     [
      "Câu 28. Which of the following can be inferred from the passage?",
      [
-      "Humans are dangerous.",
+      "Humans are good at protecting the environment.",
       "Factories that make or use chemicals are unnecessary for humans.",
       "Plastic things can be bad for the environment.",
       "Wood is as bad for the environment as plastic."
      ],
-     "A"
+     "C"
     ]
    ]
   },
@@ -473,6 +439,10 @@
     "answer": "A",
     "hint": "Tìm câu có mốc năm 1945 trong đoạn 2 và chú ý giới từ đứng trước năm đó: nó cho biết việc thử bom bắt đầu từ khi nào?",
     "explain": "Bài viết: ***Since 1945** several countries have been testing nuclear bombs* → việc thử bom hạt nhân bắt đầu từ năm 1945, tức lần thử đầu tiên là năm 1945 (thực tế: vụ thử Trinity tháng 7/1945) → **True** (A)."
+   },
+   "6": {
+    "explain": "Đoạn 2: đồ nhựa *stay in the environment, they are not like paper or wood that slowly disappear* → suy ra **đồ nhựa có thể gây hại cho môi trường** (C). **A** trái với ý bài (con người đang hủy hoại môi trường), **B** không được nêu, **D** trái với ý so sánh gỗ và nhựa.",
+    "answer": "C"
    }
   },
   "E4": {
@@ -481,6 +451,41 @@
     "hint": "Xem câu ngay trước: người học gạch chân hoặc tô sáng thứ gì? Chỗ trống nhắc lại đúng đối tượng ấy.",
     "explain": "Câu trước nhắc đến việc gạch chân/tô sáng các từ muốn học nên **words** là đáp án chính xác. Prepositions (giới từ), grammar (ngữ pháp) và pronunciation (phát âm) không khớp mạch ý."
    }
+  }
+ },
+ "notes_internal": {
+  "E1": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E2": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E3": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E4": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E5": {
+   "6": "⚠️ Giữ đáp án gốc A (suy từ câu cuối “Humans seem to be good at poisoning themselves”); phương án C cũng có cơ sở trong bài (đồ nhựa tồn tại lâu trong môi trường).",
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E6": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E7": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  },
+  "E8": {
+   "1": "📌 Bộ 40 đề luyện vào 10 – Đề thi thử 2022 số 15 (form TP.HCM 40 câu)"
+  }
+ },
+ "corrections_internal": {
+  "E5": {
+   "1": "This is complicated problem → This is a complicated problem; câu 28 Human → Humans"
+  },
+  "E3": {
+   "1": "There’s is → There is"
   }
  }
 }

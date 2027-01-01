@@ -1,4 +1,4 @@
-# Chuyên đề 8: Từ loại (Word form)
+# Chuyên đề 8: Từ loại
 
 Dạng bài: cho một từ gốc, em phải đổi sang **đúng loại từ** (danh từ, động từ, tính từ, trạng từ) để điền vào chỗ trống. Muốn làm đúng, em cần trả lời hai câu hỏi: **chỗ trống cần loại từ gì?** và **hậu tố nào tạo ra loại từ đó?**
 

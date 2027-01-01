@@ -1,7 +1,5 @@
 # Đề luyện tập tổng hợp số 28
 
-**Nguồn:** Practice Test 28 – *Tuyển tập bộ đề thi vào lớp 10 năm 2025–2026* (đề luyện tập, không phải đề chính thức của Sở). Bộ đề không kèm đáp án, đáp án do người soạn tự giải.
-
 **Thời gian:** 60 phút · **40 câu** trắc nghiệm.
 
 | Câu | Dạng bài | Số câu |
@@ -26,4 +24,3 @@
 - Đọc điền từ và đọc hiểu: đọc cả câu trước và sau chỗ trống; câu hỏi thường theo thứ tự đoạn văn.
 - Tìm lỗi sai: kiểm tra chia động từ, sự hòa hợp chủ ngữ – động từ, đại từ quan hệ, dạng từ.
 
-⚠️ Đã chỉnh nhẹ đề gốc ở câu 20 (xem ghi chú từng câu).

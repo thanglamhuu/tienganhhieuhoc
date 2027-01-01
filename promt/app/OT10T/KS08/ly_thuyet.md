@@ -1,6 +1,6 @@
-# Đề khảo sát THCS Cầu Giấy (Cầu Giấy) 2026–2027 – đề minh họa số 1
+# Đề khảo sát 2026–2027 – số 08
 
-**Nguồn:** ON THI VAO 10 2026-2027 _deMauCacPhuongHN.pdf, tr. 55-63. **Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
+**Thời gian:** 60 phút · **40 câu** trắc nghiệm A–D (form tuyển sinh vào 10 Hà Nội).
 
 | Câu | Dạng bài | Số câu |
 |---|---|---|

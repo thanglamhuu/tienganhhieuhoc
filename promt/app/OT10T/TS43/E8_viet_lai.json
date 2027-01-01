@@ -1,0 +1,93 @@
+{
+ "title": "Câu VIII (1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. He spent an hour watering the flowers yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It took him an hour to water the flowers yesterday.",
+   "acceptedAnswers": [
+    "It took him an hour to water the flowers yesterday.",
+    "took him an hour to water the flowers yesterday.",
+    "It took him one hour to water the flowers yesterday.",
+    "took him one hour to water the flowers yesterday."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Phú Thọ (đề chính thức)\nCấu trúc tương đương là It took + tân ngữ + khoảng thời gian + to + động từ nguyên mẫu.",
+   "hint": "Chuyển từ cấu trúc spend time V-ing sang cấu trúc It + take + O + time + to V ở thì quá khứ đơn.",
+   "translation": "Dịch: Anh ấy đã mất một tiếng để tưới hoa ngày hôm qua."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Anna types more carefully than me.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I don’t type as carefully as Anna.",
+   "acceptedAnswers": [
+    "I don’t type as carefully as Anna.",
+    "don’t type as carefully as Anna.",
+    "I don't type as carefully as Anna.",
+    "don't type as carefully as Anna.",
+    "I don’t type as carefully as Anna does.",
+    "don’t type as carefully as Anna does.",
+    "I don't type as carefully as Anna does.",
+    "don't type as carefully as Anna does.",
+    "I don’t type so carefully as Anna.",
+    "don’t type so carefully as Anna.",
+    "I don't type so carefully as Anna.",
+    "don't type so carefully as Anna.",
+    "I don’t type so carefully as Anna does.",
+    "don’t type so carefully as Anna does.",
+    "I don't type so carefully as Anna does.",
+    "don't type so carefully as Anna does.",
+    "I do not type as carefully as Anna.",
+    "do not type as carefully as Anna.",
+    "I do not type as carefully as Anna does.",
+    "do not type as carefully as Anna does.",
+    "I do not type so carefully as Anna.",
+    "do not type so carefully as Anna.",
+    "I do not type so carefully as Anna does.",
+    "do not type so carefully as Anna does."
+   ],
+   "explanation": "Khi đổi sang chủ ngữ yếu hơn trong so sánh trạng từ, dùng do/does not + V + as/so + trạng từ + as.",
+   "hint": "Đảo chủ ngữ sang I và chuyển so sánh hơn sang so sánh không bằng (not as/so + adv + as) ở thì hiện tại đơn.",
+   "translation": "Dịch: Tôi đánh máy không cẩn thận bằng Anna."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. People used to write everything by hand.",
+   "keyword": "",
+   "secondSentenceTemplate": "Everything ______",
+   "answer": "Everything used to be written by hand.",
+   "acceptedAnswers": [
+    "Everything used to be written by hand.",
+    "used to be written by hand."
+   ],
+   "explanation": "Dạng bị động của used to do là used to be + quá khứ phân từ, giữ nguyên cụm trạng từ chỉ cách thức.",
+   "hint": "Chuyển câu chủ động với used to V sang bị động với cấu trúc used to be + V3/ed.",
+   "translation": "Dịch: Mọi thứ từng được viết bằng tay."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. She hasn’t phoned me for three months.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last ______",
+   "answer": "The last time she phoned me was three months ago.",
+   "acceptedAnswers": [
+    "The last time she phoned me was three months ago.",
+    "time she phoned me was three months ago.",
+    "The last time she phoned me was 3 months ago.",
+    "time she phoned me was 3 months ago."
+   ],
+   "explanation": "Cấu trúc viết lại dùng mệnh đề quá khứ đơn sau The last time và đổi for three months thành three months ago.",
+   "hint": "Chuyển từ hiện tại hoàn thành với for + khoảng thời gian sang cấu trúc The last time + S + V(ed) + was + time + ago.",
+   "translation": "Dịch: Lần cuối cùng cô ấy gọi cho tôi là ba tháng trước."
+  }
+ ]
+}
