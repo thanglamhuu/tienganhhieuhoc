@@ -1,0 +1,100 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 36. I am sorry that I can’t go out with you tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could go out with you tonight.",
+   "acceptedAnswers": [
+    "I wish I could go out with you tonight.",
+    "I could go out with you tonight."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh (đề chính thức, mã đề 02)\nCấu trúc S + wish(es) + S + V2/ed (hoặc could + V) dùng để ước điều không có thật ở hiện tại. Khi câu gốc có can't, ta đổi thành could.",
+   "hint": "Dùng câu ước ở hiện tại với wish để diễn tả sự tiếc nuối cho tình huống trái với thực tế hiện tại.",
+   "translation": "Dịch: Tôi ước rằng tối nay tôi có thể ra ngoài cùng bạn."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 37. “What are you doing in the room?” said my mother.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother asked me ______",
+   "answer": "My mother asked me what I was doing in the room.",
+   "acceptedAnswers": [
+    "My mother asked me what I was doing in the room.",
+    "what I was doing in the room."
+   ],
+   "explanation": "Câu tường thuật dạng Wh-question có cấu trúc S + asked (+ O) + Wh-word + S + V (lùi thì). Trong câu này, are doing lùi thành was doing và đại từ you đổi thành I.",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp bằng cách lùi thì và đổi trật tự từ về dạng khẳng định.",
+   "translation": "Dịch: Mẹ tôi hỏi tôi đang làm gì ở trong phòng."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 38. I spend about 30 minutes cooking dinner for the whole family.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes me ______",
+   "answer": "It takes me about 30 minutes to cook dinner for the whole family.",
+   "acceptedAnswers": [
+    "It takes me about 30 minutes to cook dinner for the whole family.",
+    "about 30 minutes to cook dinner for the whole family."
+   ],
+   "explanation": "Cấu trúc It takes + O + time + to V tương đương với S + spend(s) + time + V-ing. Giữ nguyên thì hiện tại đơn (takes) và toàn bộ cụm tân ngữ, trạng ngữ.",
+   "hint": "Chuyển đổi cấu trúc spend + thời gian + V-ing sang cấu trúc It takes + tân ngữ + thời gian + to V.",
+   "translation": "Dịch: Tôi mất khoảng 30 phút để nấu bữa tối cho cả gia đình."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 39. This project is more practical than that one.",
+   "keyword": "",
+   "secondSentenceTemplate": "That project isn’t ______",
+   "answer": "That project isn’t as practical as this one.",
+   "acceptedAnswers": [
+    "That project isn’t as practical as this one.",
+    "as practical as this one.",
+    "That project isn't as practical as this one.",
+    "That project isn’t so practical as this one.",
+    "so practical as this one.",
+    "That project isn't so practical as this one."
+   ],
+   "explanation": "So sánh hơn A is more adj than B tương đương với B is not as/so adj as A. Khi đổi chủ ngữ thành That project, vế sau đổi thành this one.",
+   "hint": "Đảo hai vế so sánh và dùng dạng phủ định của so sánh bằng với as ... as.",
+   "translation": "Dịch: Dự án đó không thực tế bằng dự án này."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 40. I don’t mind which color we will choose.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is of ______",
+   "answer": "It is of no importance to me which color we will choose.",
+   "acceptedAnswers": [
+    "It is of no importance to me which color we will choose.",
+    "no importance to me which color we will choose.",
+    "It is of no importance which color we will choose.",
+    "no importance which color we will choose.",
+    "It is of no consequence to me which color we will choose.",
+    "no consequence to me which color we will choose.",
+    "It is of no consequence which color we will choose.",
+    "no consequence which color we will choose.",
+    "It is of little importance to me which color we will choose.",
+    "little importance to me which color we will choose.",
+    "It is of little importance which color we will choose.",
+    "little importance which color we will choose.",
+    "It is of little consequence to me which color we will choose.",
+    "little consequence to me which color we will choose.",
+    "It is of little consequence which color we will choose.",
+    "little consequence which color we will choose."
+   ],
+   "explanation": "Cấu trúc be of no/little importance (to somebody) có nghĩa là không quan trọng (đối với ai), tương đương với không bận tâm (don't mind). Đây là cách viết nâng cao của dạng đồng nghĩa từ vựng.",
+   "hint": "Dùng cụm danh từ trừu tượng đi với giới từ of sau to be để diễn đạt ý không quan trọng.",
+   "translation": "Dịch: Việc chúng ta sẽ chọn màu nào không quan trọng đối với tôi."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 36. They will widen this road next month.",
+   "keyword": "",
+   "secondSentenceTemplate": "This road ______",
+   "answer": "This road will be widened next month.",
+   "acceptedAnswers": [
+    "This road will be widened next month.",
+    "will be widened next month."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh (đề chính thức, mã đề 02)\nKhi chuyển sang bị động ở thì tương lai đơn, cấu trúc là will be + V-ed/PII. Tân ngữ 'this road' trở thành chủ ngữ và giữ nguyên trạng từ 'next month'.",
+   "hint": "Dùng câu bị động ở thì tương lai đơn với động từ khuyết thiếu will.",
+   "translation": "Dịch: Con đường này sẽ được mở rộng vào tháng tới."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 37. They last talked to each other in 2019.",
+   "keyword": "",
+   "secondSentenceTemplate": "They haven’t ______",
+   "answer": "They haven’t talked to each other since 2019.",
+   "acceptedAnswers": [
+    "They haven’t talked to each other since 2019.",
+    "talked to each other since 2019.",
+    "They haven't talked to each other since 2019.",
+    "They haven’t spoken to each other since 2019.",
+    "spoken to each other since 2019.",
+    "They haven't spoken to each other since 2019."
+   ],
+   "explanation": "Cấu trúc 'S last V-ed in + năm' tương đương 'S haven't/hasn't + PII + since + năm'. Động từ 'talk to' có thể thay bằng 'speak to' với nghĩa tương đương.",
+   "hint": "Chuyển từ 'last + V-ed + in + mốc thời gian' sang thì hiện tại hoàn thành phủ định với since.",
+   "translation": "Dịch: Họ đã không nói chuyện với nhau kể từ năm 2019."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 38. Mary is more intelligent than David.",
+   "keyword": "",
+   "secondSentenceTemplate": "David isn’t ______",
+   "answer": "David isn’t as intelligent as Mary.",
+   "acceptedAnswers": [
+    "David isn’t as intelligent as Mary.",
+    "as intelligent as Mary.",
+    "David isn't as intelligent as Mary.",
+    "David isn’t so intelligent as Mary.",
+    "so intelligent as Mary.",
+    "David isn't so intelligent as Mary.",
+    "David isn’t as intelligent as Mary is.",
+    "as intelligent as Mary is.",
+    "David isn't as intelligent as Mary is."
+   ],
+   "explanation": "So sánh hơn 'A is more adj than B' viết lại thành 'B isn't as/so adj as A'. Có thể lược bỏ hoặc giữ trợ động từ 'is' ở cuối vế sau.",
+   "hint": "Dùng cấu trúc so sánh bằng ở dạng phủ định (not as/so + adj + as) để đảo ngược hai chủ ngữ.",
+   "translation": "Dịch: David không thông minh bằng Mary."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 39. We were surprised at her outstanding performance.",
+   "keyword": "",
+   "secondSentenceTemplate": "What made ______",
+   "answer": "What made us surprised was her outstanding performance.",
+   "acceptedAnswers": [
+    "What made us surprised was her outstanding performance.",
+    "us surprised was her outstanding performance.",
+    "What made us surprised was her outstanding performance",
+    "us surprised was her outstanding performance"
+   ],
+   "explanation": "Cấu trúc nhấn mạnh 'What + S + V + was + N/NP' dùng để làm nổi bật đối tượng gây ra tác động. Với 'make + O', tính từ chỉ nguyên nhân thường là 'surprising' hoặc thêm 'feel' trước 'surprised'.",
+   "hint": "Dùng mệnh đề danh từ bắt đầu bằng What làm chủ ngữ nhấn mạnh nguyên nhân gây ra cảm xúc.",
+   "translation": "Dịch: Điều khiến chúng tôi ngạc nhiên là màn trình diễn xuất sắc của cô ấy."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 40. She is determined to make a success of this project.",
+   "keyword": "",
+   "secondSentenceTemplate": "She sets ______",
+   "answer": "She sets her mind to making a success of this project.",
+   "acceptedAnswers": [
+    "She sets her mind to making a success of this project.",
+    "her mind to making a success of this project."
+   ],
+   "explanation": "Cụm 'be determined to V' tương đương với thành ngữ 'set one's mind to V-ing' (quyết tâm làm gì). Sau giới từ 'to' ở đây dùng danh động từ 'making'.",
+   "hint": "Dùng thành ngữ 'set one's mind to + V-ing' để diễn đạt sự quyết tâm làm gì.",
+   "translation": "Dịch: Cô ấy quyết tâm làm cho dự án này thành công."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "lesson": "[Quảng Ninh] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ninh",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Quảng Ninh năm học 2023–2024: 30 câu trắc nghiệm, 5 câu biến đổi từ, 5 câu viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5. Từ đồng nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6. Từ trái nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 7–15. Hoàn thành câu"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–18. Tìm lỗi sai"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 19–23. Biến đổi từ"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–25. Giao tiếp"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Doing homework"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu: Water sports in Hawaii"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–40. Viết lại câu"
+  }
+ ]
+}

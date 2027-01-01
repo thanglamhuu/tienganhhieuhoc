@@ -1,0 +1,37 @@
+{
+ "title": "Câu 46–47. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 46. off/ when/ turning/ about/ electrical/ appliances/ them/ What/ not/ using/ ?/",
+   "keyword": "",
+   "secondSentenceTemplate": "What about ______",
+   "answer": "What about turning off electrical appliances when not using them?",
+   "acceptedAnswers": [
+    "What about turning off electrical appliances when not using them?",
+    "turning off electrical appliances when not using them?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Sóc Trăng (đề chính thức)\nSau 'What about' là cụm danh động từ turning off electrical appliances. Phần 'when not using them' là mệnh đề trạng ngữ rút gọn đồng chủ ngữ.",
+   "hint": "Dùng cấu trúc gợi ý 'What about + V-ing' kết hợp mệnh đề rút gọn 'when not using them'.",
+   "translation": "Dịch: Thế còn việc tắt các thiết bị điện khi không sử dụng thì sao?"
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 47. take/ She/ a/ in/ next/ campaign/ month/ will/ part/ ./",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She will take part in a campaign next month.",
+   "acceptedAnswers": [
+    "She will take part in a campaign next month.",
+    "will take part in a campaign next month."
+   ],
+   "explanation": "Cấu trúc chuẩn là S + will + take part in + tân ngữ + trạng từ thời gian. Cụm 'take part in' có nghĩa là tham gia.",
+   "hint": "Sắp xếp câu tương lai đơn với cụm động từ 'take part in' và trạng từ chỉ thời gian ở cuối.",
+   "translation": "Dịch: Cô ấy sẽ tham gia một chiến dịch vào tháng tới."
+  }
+ ]
+}

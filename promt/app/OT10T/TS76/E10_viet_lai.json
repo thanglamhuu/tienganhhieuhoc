@@ -1,0 +1,71 @@
+{
+ "title": "Câu 33–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 33. car / going / suggested / He / his / in",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He suggested going in his car.",
+   "acceptedAnswers": [
+    "He suggested going in his car.",
+    "suggested going in his car."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT công lập năm học 2025–2026 – Sở GD&ĐT Bến Tre (đề chính thức, môn Tiếng Anh chung, mã đề 301)\nCấu trúc 'suggest + V-ing' dùng để đề xuất làm gì đó. Cụm giới từ 'in his car' đứng cuối câu để chỉ phương tiện.",
+   "hint": "Dùng cấu trúc gợi ý hành động với động từ thêm -ing theo sau.",
+   "translation": "Dịch: Anh ấy gợi ý đi bằng xe của anh ấy."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 34. hot / The / so / it. / tea / can’t / drink / that / he / is",
+   "keyword": "",
+   "secondSentenceTemplate": "The ______",
+   "answer": "The tea is so hot that he can’t drink it.",
+   "acceptedAnswers": [
+    "The tea is so hot that he can’t drink it.",
+    "tea is so hot that he can’t drink it.",
+    "The tea is so hot that he can't drink it.",
+    "tea is so hot that he can't drink it."
+   ],
+   "explanation": "Cấu trúc 'S + be + so + adj + that + clause' diễn tả mức độ quá cao dẫn đến một kết quả. Mệnh đề sau 'that' nêu rõ khả năng không thể thực hiện hành động.",
+   "hint": "Dùng cấu trúc chỉ nguyên nhân - kết quả với 'so ... that ...'.",
+   "translation": "Dịch: Trà nóng đến mức anh ấy không thể uống được."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 35. city / that / safer / The / is / , / becomes. / liveable / more / the / it",
+   "keyword": "",
+   "secondSentenceTemplate": "The ______",
+   "answer": "The safer the city is, the more liveable it becomes.",
+   "acceptedAnswers": [
+    "The safer the city is, the more liveable it becomes.",
+    "safer the city is, the more liveable it becomes."
+   ],
+   "explanation": "Cấu trúc 'The + comparative + S + V, the + comparative + S + V' diễn tả hai vế biến đổi tỉ lệ thuận với nhau. Cặp 'the safer' và 'the more liveable' đặt ở đầu mỗi mệnh đề.",
+   "hint": "Dùng cấu trúc so sánh kép đồng tiến 'the + so sánh hơn ..., the + so sánh hơn ...'.",
+   "translation": "Dịch: Thành phố càng an toàn thì càng trở nên đáng sống hơn."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 36. know / how / solve / She / to / problem. / this / doesn’t",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She doesn’t know how to solve this problem.",
+   "acceptedAnswers": [
+    "She doesn’t know how to solve this problem.",
+    "doesn’t know how to solve this problem.",
+    "She doesn't know how to solve this problem.",
+    "doesn't know how to solve this problem."
+   ],
+   "explanation": "Cấu trúc 'do/does not know how to + V-inf' diễn tả sự thiếu kỹ năng hoặc phương pháp giải quyết vấn đề. Cụm 'this problem' làm tân ngữ cho động từ 'solve'.",
+   "hint": "Dùng cấu trúc 'know + từ để hỏi + to V' để diễn tả việc không nắm cách làm gì.",
+   "translation": "Dịch: Cô ấy không biết cách giải quyết vấn đề này."
+  }
+ ]
+}

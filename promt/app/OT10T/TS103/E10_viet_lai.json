@@ -1,0 +1,90 @@
+{
+ "title": "Câu 46–50. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ trong ngoặc (không đổi dạng từ đó).",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 46. Phong started studying English 6 years ago. (STUDIED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Phong ______",
+   "answer": "Phong has studied English for 6 years.",
+   "acceptedAnswers": [
+    "Phong has studied English for 6 years.",
+    "has studied English for 6 years.",
+    "Phong has studied English for six years.",
+    "has studied English for six years."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thanh Hóa (đề chính thức, thi ngày 13/6/2024)\nCấu trúc S + started + V-ing + khoảng thời gian ago viết lại thành S + have/has + V3/ed + for + khoảng thời gian. '6 years ago' đổi thành 'for 6 years'.",
+   "hint": "Chuyển từ mốc thời gian quá khứ sang thì hiện tại hoàn thành với khoảng thời gian.",
+   "translation": "Dịch: Phong đã học tiếng Anh được 6 năm."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 47. The woman was very kind. She helped me last week. (WHO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman ______",
+   "answer": "The woman who helped me last week was very kind.",
+   "acceptedAnswers": [
+    "The woman who helped me last week was very kind.",
+    "who helped me last week was very kind."
+   ],
+   "explanation": "Đại từ quan hệ 'who' thay thế cho 'She' để nối hai câu có chung danh từ chỉ người 'The woman'. Mệnh đề chính 'The woman was very kind' được tách ra bao quanh mệnh đề quan hệ.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ thay thế cho chủ ngữ chỉ người.",
+   "translation": "Dịch: Người phụ nữ đã giúp tôi tuần trước rất tốt bụng."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 48. The film is so long that they can't broadcast it in one night. (TOO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The film ______",
+   "answer": "The film is too long to be broadcasted in one night.",
+   "acceptedAnswers": [
+    "The film is too long to be broadcasted in one night.",
+    "is too long to be broadcasted in one night.",
+    "The film is too long to be broadcast in one night.",
+    "is too long to be broadcast in one night.",
+    "The film is too long for them to broadcast in one night.",
+    "is too long for them to broadcast in one night."
+   ],
+   "explanation": "Cấu trúc so...that (quá...đến nỗi không thể) chuyển sang too + adj + (for + O) + to V / to be V3/ed. Vì bộ phim được phát sóng nên ưu tiên dạng bị động 'to be broadcast'.",
+   "hint": "Dùng cấu trúc 'too ... to' kết hợp dạng bị động hoặc có chủ ngữ giả với 'for'.",
+   "translation": "Dịch: Bộ phim quá dài để có thể phát sóng trong một đêm."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 49. Paul can't stand the noise of the traffic anymore. (PUT)",
+   "keyword": "",
+   "secondSentenceTemplate": "Paul ______",
+   "answer": "Paul can't put up with the noise of the traffic anymore.",
+   "acceptedAnswers": [
+    "Paul can't put up with the noise of the traffic anymore.",
+    "can't put up with the noise of the traffic anymore.",
+    "Paul cannot put up with the noise of the traffic anymore.",
+    "cannot put up with the noise of the traffic anymore."
+   ],
+   "explanation": "Cụm động từ 'put up with + N' nghĩa là chịu đựng, tương đương với 'can't stand/bear'. Giữ nguyên trợ động từ phủ định và 'anymore' ở cuối câu.",
+   "hint": "Dùng cụm động từ 3 thành phần có nghĩa tương đương với 'can't stand'.",
+   "translation": "Dịch: Paul không thể chịu đựng thêm tiếng ồn của giao thông nữa."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 50. The cost of living has gone up considerably in the last few years. (RISE)",
+   "keyword": "",
+   "secondSentenceTemplate": "There ______",
+   "answer": "There has been a considerable rise in the cost of living in the last few years.",
+   "acceptedAnswers": [
+    "There has been a considerable rise in the cost of living in the last few years.",
+    "has been a considerable rise in the cost of living in the last few years."
+   ],
+   "explanation": "Cấu trúc 'There + has/have been + (a/an) + adj + rise + in + N' diễn đạt sự gia tăng tương đương với động từ 'go up'. Thì hiện tại hoàn thành được giữ nguyên.",
+   "hint": "Chuyển động từ chỉ sự tăng lên sang danh từ đếm được trong cấu trúc 'There + be'.",
+   "translation": "Dịch: Đã có sự gia tăng đáng kể về chi phí sinh hoạt trong vài năm gần đây."
+  }
+ ]
+}

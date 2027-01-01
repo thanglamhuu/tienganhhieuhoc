@@ -1,0 +1,52 @@
+{
+ "lesson": "[Đồng Tháp] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đồng Tháp (mã đề 223)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Đồng Tháp năm học 2025–2026 (mã đề 223, thi ngày 02/6/2025): 32 câu trắc nghiệm và 2 câu viết lại câu, 60 phút (bỏ phần viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–20. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Từ đồng nghĩa"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–24. Từ trái nghĩa"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Đọc điền từ: Choosing the right career"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–32. Đọc hiểu: Trash on Mount Everest"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section B – I. Viết lại câu (câu 1–2)"
+  }
+ ]
+}

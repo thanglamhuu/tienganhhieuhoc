@@ -1,0 +1,32 @@
+{
+ "lesson": "[Bạc Liêu] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bạc Liêu (mã đề 208)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh (không chuyên) tỉnh Bạc Liêu năm học 2025–2026 (mã đề 208, thi ngày 22/5/2025): 28 câu trắc nghiệm, 6 câu sắp xếp từ, 6 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–16. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–22. Đọc điền từ: A healthy lifestyle"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: Vietnam’s Top Hospitality Destinations"
+  },
+  {
+   "file": "E4_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–34. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E5_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–40. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "title": "Câu 60–63. Nối câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ / cụm từ trong ngoặc.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 60. I went to Malaysia last year. I wanted to experience a whole new world. (IN ORDER TO)",
+   "keyword": "",
+   "secondSentenceTemplate": "I went to Malaysia ______",
+   "answer": "I went to Malaysia last year in order to experience a whole new world.",
+   "acceptedAnswers": [
+    "I went to Malaysia last year in order to experience a whole new world.",
+    "last year in order to experience a whole new world."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Cà Mau (đề chính thức, không chuyên, thi ngày 14/6/2024)\nRút gọn mệnh đề chỉ mục đích 'I wanted to experience...' thành 'in order to experience...'. Câu viết lại mạch lạc và giữ đủ ý gốc.",
+   "hint": "Dùng cụm từ chỉ mục đích in order to + động từ nguyên mẫu để nối hai mệnh đề có cùng chủ ngữ.",
+   "translation": "Dịch: Năm ngoái tôi đã đi Malaysia để trải nghiệm một thế giới hoàn toàn mới."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 61. Jane was absent from class yesterday. She was sick. (BECAUSE)",
+   "keyword": "",
+   "secondSentenceTemplate": "Jane was absent ______",
+   "answer": "Jane was absent from class yesterday because she was sick.",
+   "acceptedAnswers": [
+    "Jane was absent from class yesterday because she was sick.",
+    "from class yesterday because she was sick."
+   ],
+   "explanation": "Liên từ 'because' đứng trước mệnh đề đầy đủ 'she was sick' để giải thích lý do vắng mặt. Câu đúng cấu trúc và tự nhiên.",
+   "hint": "Dùng liên từ because để nối mệnh đề kết quả với mệnh đề chỉ nguyên nhân.",
+   "translation": "Dịch: Hôm qua Jane vắng mặt ở lớp vì cô ấy bị ốm."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 62. It was raining heavily. They could not work in the fields. (SO ... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "It was raining ______",
+   "answer": "It was raining so heavily that they couldn’t work in the fields.",
+   "acceptedAnswers": [
+    "It was raining so heavily that they couldn’t work in the fields.",
+    "so heavily that they couldn’t work in the fields.",
+    "It was raining so heavily that they couldn't work in the fields.",
+    "so heavily that they couldn't work in the fields.",
+    "It was raining so heavily that they could not work in the fields.",
+    "so heavily that they could not work in the fields."
+   ],
+   "explanation": "Trạng từ 'heavily' đặt giữa 'so' và 'that', theo sau là mệnh đề chỉ kết quả không thể làm việc ngoài đồng. Cả dạng rút gọn 'couldn't' và đầy đủ 'could not' đều đúng.",
+   "hint": "Dùng cấu trúc so + trạng từ + that + mệnh đề kết quả để diễn tả mức độ gây ra hệ quả.",
+   "translation": "Dịch: Trời mưa to đến mức họ không thể làm việc ngoài đồng."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 63. Tina got good marks in the exam. This pleased her parents and teachers. (WHICH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tina got good marks ______",
+   "answer": "Tina got good marks in the exam, which pleased her parents and teachers.",
+   "acceptedAnswers": [
+    "Tina got good marks in the exam, which pleased her parents and teachers.",
+    "in the exam, which pleased her parents and teachers."
+   ],
+   "explanation": "Mệnh đề quan hệ không xác định với ', which' thay thế cho ý 'Tina got good marks in the exam' và làm chủ ngữ cho 'pleased'. Đáp án chính xác.",
+   "hint": "Dùng đại từ quan hệ which sau dấu phẩy để thay thế cho toàn bộ mệnh đề đứng trước.",
+   "translation": "Dịch: Tina đạt điểm cao trong kỳ thi, điều này làm bố mẹ và thầy cô của cô ấy vui lòng."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "Câu 34–36. Sắp xếp từ thành câu hoàn chỉnh",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ cho sẵn thành câu hoàn chỉnh (phần đầu câu đã cho sẵn).",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 34. your/ finished/ you/ tests/ yet?/ Have/",
+   "keyword": "",
+   "secondSentenceTemplate": "Have ______",
+   "answer": "Have you finished your tests yet?",
+   "acceptedAnswers": [
+    "Have you finished your tests yet?",
+    "you finished your tests yet?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đồng Nai (đề chính thức)\nĐảo 'Have' lên đầu câu, theo sau là chủ ngữ 'you', quá khứ phân từ 'finished', tân ngữ 'your tests' và 'yet'.",
+   "hint": "Dùng câu nghi vấn của thì hiện tại hoàn thành với trạng từ chỉ thời điểm ở cuối câu.",
+   "translation": "Dịch: Bạn đã làm xong các bài kiểm tra của mình chưa?"
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 35. to/ bullies/ it/ report/ you,/ the/ your/ teacher./ If/ someone/ should/",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If someone bullies you, you should report it to your teacher.",
+   "acceptedAnswers": [
+    "If someone bullies you, you should report it to your teacher.",
+    "someone bullies you, you should report it to your teacher.",
+    "If someone bullies you, you should report it to the teacher.",
+    "someone bullies you, you should report it to the teacher."
+   ],
+   "explanation": "⚠️ Danh sách từ của đề chỉ có một “you,” và thừa “the”; đáp án tham khảo: “If someone bullies you, you should report it to your teacher.” Giữ đáp án, chấp nhận thêm “…to the teacher.”\nMệnh đề 'If' chia hiện tại đơn ('bullies'), mệnh đề chính dùng 'should + V' và cụm 'report something to someone'.",
+   "hint": "Dùng câu điều kiện loại 1 với động từ khuyết thiếu 'should' để đưa ra lời khuyên.",
+   "translation": "Dịch: Nếu ai đó bắt nạt bạn, bạn nên báo lại cho giáo viên của mình."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 36. a/ way/ than just/ effective as/ no/ is/ Learning English/ more/ language./ students/ in/ need/ traditional/ a/ longer/",
+   "keyword": "",
+   "secondSentenceTemplate": "Learning English ______",
+   "answer": "Learning English in a traditional way is no longer effective as students need more than just a language.",
+   "acceptedAnswers": [
+    "Learning English in a traditional way is no longer effective as students need more than just a language.",
+    "in a traditional way is no longer effective as students need more than just a language."
+   ],
+   "explanation": "Chủ ngữ danh động từ 'Learning English in a traditional way' đi với 'is no longer effective' và vế giải thích 'as students need more than just a language'.",
+   "hint": "Kết hợp cụm trạng ngữ 'no longer' với mệnh đề chỉ nguyên nhân bắt đầu bằng 'as'.",
+   "translation": "Dịch: Việc học tiếng Anh theo cách truyền thống không còn hiệu quả vì học sinh cần nhiều hơn chỉ là một ngôn ngữ."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "title": "Câu 37–40. Hoàn thành câu với từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền 2–4 từ (có dùng từ trong ngoặc, không đổi dạng) để câu thứ hai cùng nghĩa với câu thứ nhất.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e11_1",
+   "sentence": "Câu 37. I can’t go to the cinema tonight. (COULD)\n→ I wish [gap] to the cinema tonight.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "I could go"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT công lập năm học 2025–2026 – Sở GD&ĐT Bến Tre (đề chính thức, môn Tiếng Anh chung, mã đề 301) Câu gốc diễn tả sự không thể ở hiện tại/tương lai nên dùng cấu trúc wish + S + could + V nguyên mẫu."
+    }
+   ],
+   "hint": "Dùng cấu trúc câu ước cho tình huống trái với hiện tại/tương lai với động từ khuyết thiếu chỉ khả năng.",
+   "translation": "Dịch: Tôi ước tối nay tôi có thể đi xem phim."
+  },
+  {
+   "id": "e11_2",
+   "sentence": "Câu 38. We met a lady. She is a famous doctor. (WHO)\n→ We met the lady [gap] a famous doctor.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "who is"
+     ],
+     "explanation": "Đại từ quan hệ 'who' thay cho danh từ chỉ người đứng trước, theo sau là 'is' để giữ nguyên thông tin ở thì hiện tại đơn."
+    }
+   ],
+   "hint": "Dùng đại từ quan hệ chỉ người để nối mệnh đề, giữ nguyên thì hiện tại đơn của động từ to be.",
+   "translation": "Dịch: Chúng tôi đã gặp người phụ nữ là một bác sĩ nổi tiếng."
+  },
+  {
+   "id": "e11_3",
+   "sentence": "Câu 39. “Do you want to come over and watch a movie?” she asked. (WANTED)\n→ She asked me if [gap] to come over and watch a movie.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "I wanted"
+     ],
+     "explanation": "Câu hỏi trực tiếp ở hiện tại đơn ('Do you want') lùi thì thành quá khứ đơn ('wanted') và đổi 'you' thành 'I' theo ngôi của người nghe."
+    }
+   ],
+   "hint": "Khi chuyển câu hỏi Yes/No sang gián tiếp, hãy đổi đại từ cho phù hợp và lùi thì động từ.",
+   "translation": "Dịch: Cô ấy hỏi tôi liệu tôi có muốn qua nhà xem phim không."
+  },
+  {
+   "id": "e11_4",
+   "sentence": "Câu 40. Because the weather was cold, we stayed home. (OF)\n→ Because [gap], we stayed home.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "of the cold weather",
+      "of cold weather"
+     ],
+     "explanation": "Cấu trúc 'because of + cụm danh từ' rút gọn mệnh đề 'the weather was cold' thành 'the cold weather' (hoặc 'cold weather')."
+    }
+   ],
+   "hint": "Sau cụm giới từ chỉ nguyên nhân là một cụm danh từ, không dùng mệnh đề có động từ chia thì.",
+   "translation": "Dịch: Vì thời tiết lạnh nên chúng tôi đã ở nhà."
+  }
+ ]
+}

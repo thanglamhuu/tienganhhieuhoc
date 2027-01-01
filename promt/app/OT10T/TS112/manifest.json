@@ -1,0 +1,42 @@
+{
+ "lesson": "[Lai Châu] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Lai Châu",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Lai Châu năm học 2023–2024 (môn chung, thi ngày 26/5/2023): 30 câu trắc nghiệm, 4 câu trả lời câu hỏi đọc hiểu, 6 câu viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–20. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Câu gần nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–25. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Tet"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–34. Đọc hiểu, trả lời câu hỏi: Vietnamese snacks"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–40. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Section B – I. Viết lại câu (câu 1–2)",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. John doesn’t have enough money to buy a new laptop.",
+   "keyword": "",
+   "secondSentenceTemplate": "John wishes ______",
+   "answer": "John wishes he had enough money to buy a new laptop.",
+   "acceptedAnswers": [
+    "John wishes he had enough money to buy a new laptop.",
+    "he had enough money to buy a new laptop.",
+    "John wishes that he had enough money to buy a new laptop.",
+    "that he had enough money to buy a new laptop."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đồng Tháp (đề chính thức, mã đề 223, thi ngày 02/6/2025)\nCâu gốc ở hiện tại đơn nên khi viết lại với wish, động từ trong mệnh đề sau lùi về quá khứ đơn (had). Có thể dùng hoặc lược bỏ liên từ that.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại với wish để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: John ước rằng anh ấy có đủ tiền để mua một chiếc laptop mới."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “Will you have time to read the book?” the teacher asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "The teacher asked me if ______",
+   "answer": "The teacher asked me if I would have time to read the book.",
+   "acceptedAnswers": [
+    "The teacher asked me if I would have time to read the book.",
+    "I would have time to read the book."
+   ],
+   "explanation": "Khi chuyển câu hỏi Yes/No sang gián tiếp với ask, giữ chủ ngữ đứng trước động từ và lùi thì will thành would. Đại từ you đổi thành I cho phù hợp với người nghe.",
+   "hint": "Dùng cấu trúc câu hỏi gián tiếp dạng Yes/No, đổi trật tự từ thành khẳng định và lùi thì.",
+   "translation": "Dịch: Cô giáo/Thầy giáo hỏi tôi liệu tôi có thời gian đọc cuốn sách đó không."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "title": "Tự luận II, câu 1–2. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I am not creative. I can’t design my own clothes.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I were creative, I could design my own clothes.",
+   "acceptedAnswers": [
+    "If I were creative, I could design my own clothes.",
+    "I were creative, I could design my own clothes.",
+    "If I was creative, I could design my own clothes.",
+    "I was creative, I could design my own clothes.",
+    "If I were creative, I would be able to design my own clothes.",
+    "I were creative, I would be able to design my own clothes."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang (đề chính thức, mã đề 201, thi ngày 03/6/2024)\nTình huống gốc ở hiện tại nên chuyển sang điều kiện loại 2: If + S + were/was + adj, S + could/would + V. Trong văn viết chuẩn thường ưu tiên were cho mọi ngôi.",
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+   "translation": "Dịch: Nếu tôi sáng tạo, tôi đã có thể tự thiết kế quần áo cho mình."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. No users are more active than teenagers on social media.",
+   "keyword": "",
+   "secondSentenceTemplate": "Teenagers ______",
+   "answer": "Teenagers are the most active users on social media.",
+   "acceptedAnswers": [
+    "Teenagers are the most active users on social media.",
+    "are the most active users on social media."
+   ],
+   "explanation": "Cấu trúc 'No + N + be + more adj + than...' tương đương nghĩa với so sánh nhất: S + be + the most + adj + N. Giữ nguyên cụm trạng ngữ chỉ nơi chốn ở cuối câu.",
+   "hint": "Chuyển cấu trúc so sánh hơn phủ định sang dạng so sánh nhất.",
+   "translation": "Dịch: Thanh thiếu niên là những người dùng tích cực nhất trên mạng xã hội."
+  }
+ ]
+}

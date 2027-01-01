@@ -1,0 +1,92 @@
+{
+ "title": "Câu 41–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 41. If you don't try to work hard, you will fail the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you try to work hard, you will fail the exam.",
+   "acceptedAnswers": [
+    "Unless you try to work hard, you will fail the exam.",
+    "you try to work hard, you will fail the exam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thanh Hóa (đề chính thức, thi ngày 13/6/2024)\nCấu trúc Unless + mệnh đề khẳng định tương đương với If + mệnh đề phủ định. Mệnh đề chính giữ nguyên thì tương lai đơn.",
+   "hint": "Dùng câu điều kiện loại 1 với liên từ thay thế cho 'if ... not' ở mệnh đề điều kiện.",
+   "translation": "Dịch: Trừ khi bạn cố gắng làm việc chăm chỉ, bạn sẽ trượt kỳ thi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 42. It's a pity that I can't speak Korean well.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could speak Korean well.",
+   "acceptedAnswers": [
+    "I wish I could speak Korean well.",
+    "I could speak Korean well."
+   ],
+   "explanation": "Cấu trúc I wish + S + could + V (nguyên mẫu) diễn tả mong ước không thể thực hiện ở hiện tại. 'Can't' được lùi thành 'could'.",
+   "hint": "Dùng cấu trúc câu ước cho điều không có thật ở hiện tại với động từ khiếm khuyết.",
+   "translation": "Dịch: Tôi ước mình có thể nói tiếng Hàn giỏi."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 43. She said: \"I'm going to Ho Chi Minh city next week\".",
+   "keyword": "",
+   "secondSentenceTemplate": "She said ______",
+   "answer": "She said she was going to Ho Chi Minh city the following week.",
+   "acceptedAnswers": [
+    "She said she was going to Ho Chi Minh city the following week.",
+    "she was going to Ho Chi Minh city the following week.",
+    "She said she was going to Ho Chi Minh city the next week.",
+    "she was going to Ho Chi Minh city the next week.",
+    "She said that she was going to Ho Chi Minh city the following week.",
+    "that she was going to Ho Chi Minh city the following week.",
+    "She said that she was going to Ho Chi Minh city the next week.",
+    "that she was going to Ho Chi Minh city the next week."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ (said), 'am going to' lùi thành 'was going to' và 'next week' đổi thành 'the following week' hoặc 'the next week'. Đại từ 'I' đổi thành 'she'.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì, đổi đại từ và trạng ngữ chỉ thời gian.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy sẽ đi Thành phố Hồ Chí Minh vào tuần sau."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 44. Walking in the rain gives my sister pleasure.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister is interested ______",
+   "answer": "My sister is interested in walking in the rain.",
+   "acceptedAnswers": [
+    "My sister is interested in walking in the rain.",
+    "in walking in the rain."
+   ],
+   "explanation": "Cấu trúc be interested in + V-ing diễn đạt sự yêu thích, tương đương với việc một hoạt động mang lại niềm vui. Chủ ngữ được đổi sang 'My sister'.",
+   "hint": "Dùng tính từ đi kèm giới từ 'in' theo sau là danh động từ.",
+   "translation": "Dịch: Chị/Em gái tôi thích đi dạo dưới mưa."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 45. The mechanic is fixing my father's car tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father is having ______",
+   "answer": "My father is having the mechanic fix his car tomorrow.",
+   "acceptedAnswers": [
+    "My father is having the mechanic fix his car tomorrow.",
+    "the mechanic fix his car tomorrow.",
+    "My father is having his car fixed by the mechanic tomorrow.",
+    "his car fixed by the mechanic tomorrow.",
+    "My father is having his car fixed tomorrow.",
+    "his car fixed tomorrow."
+   ],
+   "explanation": "Thể sai khiến dùng 'have + tân ngữ người + V (nguyên mẫu)' (chủ động) hoặc 'have + tân ngữ vật + V3/ed' (bị động). Thì hiện tại tiếp diễn chỉ kế hoạch tương lai được giữ nguyên.",
+   "hint": "Dùng thể sai khiến chủ động hoặc bị động với động từ 'have' cho kế hoạch tương lai.",
+   "translation": "Dịch: Ngày mai bố tôi sẽ nhờ thợ sửa xe cho ông ấy."
+  }
+ ]
+}

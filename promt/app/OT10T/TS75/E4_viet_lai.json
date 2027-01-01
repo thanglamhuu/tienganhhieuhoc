@@ -1,0 +1,99 @@
+{
+ "title": "Câu 29–34. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 29. they / visited / They/ Ha Noi / every / wish / year.",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They wish they visited Ha Noi every year.",
+   "acceptedAnswers": [
+    "They wish they visited Ha Noi every year.",
+    "wish they visited Ha Noi every year."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Bạc Liêu (đề chính thức, mã đề 208, thi ngày 22/5/2025)\nCấu trúc S + wish(es) + (that) + S + V2/V-ed (were) diễn tả mong ước không có thật ở hiện tại. Các từ còn lại sắp xếp đúng trật tự chủ ngữ - động từ - tân ngữ - trạng ngữ thời gian.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại với động từ chia quá khứ đơn sau mệnh đề ước.",
+   "translation": "Dịch: Họ ước rằng năm nào họ cũng đến thăm Hà Nội."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 30. together / They / enjoy / at / weekends. / watching / movies",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They enjoy watching movies together at weekends.",
+   "acceptedAnswers": [
+    "They enjoy watching movies together at weekends.",
+    "enjoy watching movies together at weekends.",
+    "They enjoy watching movies at weekends together.",
+    "enjoy watching movies at weekends together."
+   ],
+   "explanation": "Sau enjoy là V-ing (watching movies). Trạng từ chỉ cách thức (together) thường đứng trước trạng từ chỉ thời gian (at weekends).",
+   "hint": "Dùng cấu trúc danh động từ (V-ing) sau động từ chỉ sở thích và đặt trạng ngữ phù hợp.",
+   "translation": "Dịch: Họ thích cùng nhau xem phim vào cuối tuần."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 31. day. / asked / She / whether / that / by / bike / school / to / he / him / went",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She asked him whether he went to school by bike that day.",
+   "acceptedAnswers": [
+    "She asked him whether he went to school by bike that day.",
+    "asked him whether he went to school by bike that day."
+   ],
+   "explanation": "Câu gián tiếp dạng hỏi Yes/No dùng ask + O + whether/if + S + V (lùi thì), đổi đại từ và trạng ngữ thời gian (that day). Trật tự phương tiện - nơi chốn - thời gian giữ đúng chuẩn.",
+   "hint": "Dùng câu tường thuật dạng Yes/No với whether và lùi thì về quá khứ đơn.",
+   "translation": "Dịch: Cô ấy hỏi anh ấy liệu hôm đó anh ấy có đi học bằng xe đạp không."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 32. You / this / before / must / the deadline. / project / finish",
+   "keyword": "",
+   "secondSentenceTemplate": "You ______",
+   "answer": "You must finish this project before the deadline.",
+   "acceptedAnswers": [
+    "You must finish this project before the deadline.",
+    "must finish this project before the deadline."
+   ],
+   "explanation": "Sau must là động từ nguyên mẫu không to (finish), theo sau là tân ngữ (this project) và cụm giới từ chỉ thời hạn (before the deadline).",
+   "hint": "Dùng động từ khuyết thiếu chỉ sự bắt buộc theo sau là động từ nguyên mẫu không 'to'.",
+   "translation": "Dịch: Bạn phải hoàn thành dự án này trước thời hạn."
+  },
+  {
+   "id": "e4_5",
+   "number": 5,
+   "firstSentence": "Câu 33. Saturday. / We / back / came / our / from / hometown / last",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We came back from our hometown last Saturday.",
+   "acceptedAnswers": [
+    "We came back from our hometown last Saturday.",
+    "came back from our hometown last Saturday."
+   ],
+   "explanation": "Cụm come back from + địa điểm diễn tả trở về từ đâu. Trạng ngữ thời gian last Saturday đặt ở cuối câu.",
+   "hint": "Dùng cụm động từ chỉ sự quay trở về ở thì quá khứ đơn kết hợp cụm giới từ chỉ nơi chốn và thời gian.",
+   "translation": "Dịch: Chúng tôi đã trở về từ quê nhà vào thứ Bảy tuần trước."
+  },
+  {
+   "id": "e4_6",
+   "number": 6,
+   "firstSentence": "Câu 34. bought / book, / This / is / yesterday, / very / I / which / interesting.",
+   "keyword": "",
+   "secondSentenceTemplate": "This ______",
+   "answer": "This book, which I bought yesterday, is very interesting.",
+   "acceptedAnswers": [
+    "This book, which I bought yesterday, is very interesting.",
+    "book, which I bought yesterday, is very interesting."
+   ],
+   "explanation": "Cụm 'which I bought yesterday' là mệnh đề quan hệ bổ sung thông tin cho 'This book' nên được đặt giữa hai dấu phẩy. Động từ chính của câu là 'is'.",
+   "hint": "Dùng mệnh đề quan hệ không xác định có dấu phẩy để bổ sung thông tin cho danh từ xác định.",
+   "translation": "Dịch: Cuốn sách này, mà tôi đã mua hôm qua, rất thú vị."
+  }
+ ]
+}

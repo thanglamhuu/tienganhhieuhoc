@@ -1,0 +1,100 @@
+{
+ "title": "Câu 33–37. Đọc hiểu, trả lời câu hỏi: J.K. Rowling and the Harry Potter books",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi (không quá bảy từ), bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 33. When was J.K. Rowling born?",
+   "keyword": "",
+   "secondSentenceTemplate": "She was born ______",
+   "answer": "She was born on July 31st, 1965.",
+   "acceptedAnswers": [
+    "She was born on July 31st, 1965.",
+    "on July 31st, 1965.",
+    "She was born on July 31, 1965.",
+    "on July 31, 1965.",
+    "She was born on 31st July, 1965.",
+    "on 31st July, 1965."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Sóc Trăng (đề chính thức)\nKhi trả lời câu hỏi When ở thì quá khứ đơn, ta dùng cấu trúc S + was/were born + on + ngày, tháng, năm. Đáp án khớp chính xác thông tin trong đoạn văn.",
+   "hint": "Dùng câu trả lời trực tiếp với giới từ 'on' trước ngày tháng năm cụ thể.",
+   "translation": "Dịch: Cô ấy sinh ngày 31 tháng 7 năm 1965."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 34. How many books are there in the Harry Potter series?",
+   "keyword": "",
+   "secondSentenceTemplate": "There are ______",
+   "answer": "There are seven books.",
+   "acceptedAnswers": [
+    "There are seven books.",
+    "seven books.",
+    "There are seven.",
+    "seven.",
+    "There are 7 books.",
+    "7 books."
+   ],
+   "explanation": "Câu hỏi How many ở hiện tại đơn được trả lời bằng cấu trúc chủ ngữ giả There are. Cụm 'seven-book Harry Potter series' cho biết bộ truyện có 7 cuốn.",
+   "hint": "Dùng cấu trúc 'There are + số lượng + danh từ số nhiều' để nêu số tập truyện.",
+   "translation": "Dịch: Có bảy cuốn sách trong bộ truyện Harry Potter."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Was J.K. Rowling paid more than four million dollars for her first book of the Harry Potter series?",
+   "keyword": "",
+   "secondSentenceTemplate": "No ______",
+   "answer": "No, she wasn't.",
+   "acceptedAnswers": [
+    "No, she wasn't.",
+    ", she wasn't.",
+    "No, she was not.",
+    ", she was not."
+   ],
+   "explanation": "Câu hỏi Yes/No bắt đầu bằng Was được trả lời ngắn phủ định bằng No, S + wasn't. Đoạn văn nêu bà chỉ bán cuốn đầu với giá tương đương khoảng 4.000 USD.",
+   "hint": "Dùng câu trả lời ngắn phủ định ở thì quá khứ đơn với 'wasn't'.",
+   "translation": "Dịch: Không, cô ấy không được trả như vậy."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 36. How long was it from the publication of the first book to that of the last one?",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was ten years.",
+   "acceptedAnswers": [
+    "It was ten years.",
+    "ten years.",
+    "It was 10 years.",
+    "10 years.",
+    "It was about ten years.",
+    "about ten years."
+   ],
+   "explanation": "Để nêu khoảng thời gian trong quá khứ, ta dùng It was + khoảng thời gian. Từ tháng 6/1997 đến tháng 7/2007 là 10 năm.",
+   "hint": "Dùng cấu trúc 'It was + khoảng thời gian' để chỉ độ dài từ 1997 đến 2007.",
+   "translation": "Dịch: Khoảng cách đó là mười năm."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 37. What does the writer imply when mentioning \"Rowling has no plans for more Harry Potter books\"?",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She might not release the 8th book.",
+   "acceptedAnswers": [
+    "She might not release the 8th book.",
+    "might not release the 8th book.",
+    "She might not release the eighth book.",
+    "might not release the eighth book.",
+    "She may not write any more Harry Potter books.",
+    "may not write any more Harry Potter books."
+   ],
+   "explanation": "Từ 'hasn't entirely ruled out the possibility' cho thấy khả năng chưa chắc chắn nên dùng might/may not + V. Các đáp án phụ đều diễn đạt đúng sắc thái suy đoán này.",
+   "hint": "Dùng động từ khuyết thiếu chỉ khả năng ('might not' / 'may not') + động từ nguyên mẫu.",
+   "translation": "Dịch: Cô ấy có thể sẽ không phát hành tập thứ 8."
+  }
+ ]
+}

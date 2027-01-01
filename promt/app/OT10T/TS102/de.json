@@ -1,0 +1,449 @@
+{
+ "lesson": "[TP.HCM] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT TP.HCM",
+ "order": 867,
+ "description": "Đề chính thức tuyển sinh vào 10 THPT TP.HCM năm học 2024–2025 (thi ngày 06/6/2024): trắc nghiệm, biển báo, đọc điền từ, đọc hiểu đúng/sai, dạng từ, sắp xếp nhóm từ và viết lại câu; 90 phút.",
+ "source": "Đề chính thức Sở GD&ĐT TP.HCM 2024",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THÀNH PHỐ HỒ CHÍ MINH – ĐỀ CHÍNH THỨC – KÌ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2024 - 2025, KHÓA NGÀY 06, 07 tháng 6 năm 2024, MÔN THI: TIẾNG ANH” → gắn nhãn chính thức. Đề không in mã đề.",
+  "PDF là ảnh quét (không có chữ): chép đề từ ảnh các trang (render bằng PyMuPDF), đối chiếu bản Word đánh máy lại kèm theo; khi hai bản khác nhau thì theo ảnh đề gốc.",
+  "Đáp án theo đáp án của Sở (trang 5 của PDF). Ảnh biển báo câu 15 và thông báo câu 16 cắt từ trang 2.",
+  "Câu 23–26 True/False → trắc nghiệm 2 phương án. Đề 40 câu, 90 phút. Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–14. Ngữ âm, từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn từ / cụm từ / câu phù hợp nhất (câu 1–2: phát âm, câu 3–4: trọng âm).",
+   "items": [
+    [
+     "Câu 1. Which word has the underlined part pronounced differently from that of the others?",
+     [
+      "destroy<u>s</u>",
+      "control<u>s</u>",
+      "predict<u>s</u>",
+      "wander<u>s</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Which word has the underlined part pronounced differently from that of the others?",
+     [
+      "l<u>a</u>bel",
+      "c<u>a</u>mpus",
+      "n<u>a</u>tion",
+      "par<u>a</u>de"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Which word has a different stress pattern from that of the others?",
+     [
+      "deny",
+      "visit",
+      "behave",
+      "impress"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Which word has a different stress pattern from that of the others?",
+     [
+      "official",
+      "regular",
+      "violent",
+      "wonderful"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Helen: I've got to help my mom with the housework so I can't go out with you tonight.\nTam: What a pity! I wish you ___ with me.",
+     [
+      "goes",
+      "go",
+      "can go",
+      "could go"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Jane: There's a crack in the pipe in my kitchen. What should I do?\nAnnie: You should ___ a plumber check it tomorrow.",
+     [
+      "have",
+      "having",
+      "allow",
+      "allowing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. David: I'm interested ___ Geography and Science. How about you?\nOlivia: I love Arts and Maths.",
+     [
+      "with",
+      "to",
+      "in",
+      "of"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Marry: Do you still remember our plan for this weekend?\nAnn: We're going to pay a visit to the National Zoo, ___?",
+     [
+      "do we",
+      "don't we",
+      "are we",
+      "aren't we"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Teacher: Who was absent from class this morning, Peter?\nPeter: Sam was! He didn't come ___ he was sick.",
+     [
+      "so",
+      "but",
+      "because",
+      "though"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Mom: Don't forget ___ all the lights and fans before you leave home.\nTim: I sure will.",
+     [
+      "turning off",
+      "to turn off",
+      "turning on",
+      "to turn on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. Joanna: Do you know when Nathan will go to the Town Hall?\nSam: I've no idea. What I know is he ___ two days off.",
+     [
+      "has",
+      "going to have",
+      "was having",
+      "had"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Daisy: What a ___ painting!\nMike: Thanks. Maybe it's the best I've ever drawn.",
+     [
+      "terrific",
+      "terrible",
+      "silly",
+      "useless"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. Emma: Why don't we hold a farewell party for Jane?\nDaisy: ___",
+     [
+      "You're welcome.",
+      "That sounds great!",
+      "Don't worry about it.",
+      "Go ahead."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Phil: May I ask you something?\nMark: ___",
+     [
+      "No, thanks!",
+      "Don't mention it.",
+      "Of course, you can!",
+      "I completely agree."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo và thông báo",
+   "instruction": "Nhìn biển báo / thông báo và chọn đáp án đúng.",
+   "items": [
+    [
+     "Câu 15. What does the sign say?\n[img:/img/ot10t/TS102_15.png]",
+     [
+      "Throw all waste paper into the toilet.",
+      "Take out paper from the toilet.",
+      "Don't throw any kind of trash into the toilet.",
+      "Don't leave the toilet dirty after use."
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. What does the notice tell us?\n[img:/img/ot10t/TS102_16.png]",
+     [
+      "You have to book in advance to eat at Paradise Restaurant.",
+      "You mustn't book before hand to eat at Paradise Restaurant.",
+      "You can eat at Paradise Restaurant without calling.",
+      "You are requested to eat at Paradise Restaurant."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ: Da Nang",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ phù hợp cho mỗi chỗ trống.",
+   "passage": "Da Nang, a famous holiday destination in the centre of Vietnam, ranks as one of the best cities that are worth a visit. Beautiful natural landscapes and (17) ___ local people are contributory factors to this city's recognition. With the blue sea, sandy (18) ___ and spectacular mountains, Da Nang captivates not only domestic but also foreign tourists (19) ___ want to enjoy magnificent scenery. Visiting My Khe Beach and Ba Na Hills, which features the Golden Bridge, is considered a must when you are in Da Nang. In addition, attending Da Nang's International Fireworks (20) ___ is a memorable experience. With its annual spendid performances, this event is an unforgettable celebration. The locals' hospitality is (21) ___ factor that makes a deep impression (22) ___ visitors. They always receive a great welcome from enthusiastic, warm-hearted Quang people. There's no doubt that Da Nang is deservedly a popular tourist attraction.",
+   "items": [
+    [
+     "Câu 17. Chỗ trống (17)",
+     [
+      "strange",
+      "friendly",
+      "angry",
+      "disastrous"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Chỗ trống (18)",
+     [
+      "pools",
+      "buildings",
+      "beaches",
+      "spaces"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "whose",
+      "whom",
+      "which",
+      "who"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "Festival",
+      "Experiment",
+      "Flight",
+      "Adventure"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "the other",
+      "other",
+      "another",
+      "each other"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "in",
+      "into",
+      "for",
+      "on"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu: Conserving energy",
+   "instruction": "Đọc đoạn văn. Câu 23–26: chọn True (đúng) hoặc False (sai); câu 27–28: chọn đáp án đúng.",
+   "passage": "Conserving energy is really important for the environment as well as for your wallets. Doing simple things like turning off lights when you leave a room, unplugging electronics when you're not using **them**, and using energy-saving devices can help a great deal. You can also use renewable energy sources like solar or wind power to save more energy. Now scientists can convert sunlight directly into electricity, and this energy from the sun offers a clean and abundant source of power that can be harnessed almost anywhere on Earth. Wind farms, both onshore and offshore, have become a familiar sight in many regions, providing a reliable source of renewable power that can help reduce human dependence on fossil fuels and lessen the negative impacts of climate change. When you save energy, you're not just helping the planet, and you're also saving money on your electricity bill. Even small changes in your daily habits can make a big difference over time, which is good for both the Earth and your bank account. Remember, every little bit helps, so let us all do our part to conserve energy and make the world a better place for our future generations.",
+   "items": [
+    [
+     "Câu 23. Saving energy is unnecessary for the environment.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 24. Unplugging electronics when they're not in use helps save money.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. Solar energy is difficult to get and it is a limited source of power.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Making small changes in our daily habits leads to a great number of benefits.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What does the word \"**them**\" refer to?",
+     [
+      "lights",
+      "electronics",
+      "devices",
+      "wallets"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. What is the main idea of the paragraph?",
+     [
+      "You have to change your daily habits.",
+      "Scientists are finding more types of energy.",
+      "Let's save energy for a better world.",
+      "We live in an energetic and beautiful world."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 29. Food ___ is necessary for a camping trip. (prepare)",
+     [
+      "preparation"
+     ]
+    ],
+    [
+     "Câu 30. Mr Tam is a well-qualified and ___ teacher. (experience)",
+     [
+      "experienced"
+     ]
+    ],
+    [
+     "Câu 31. We need to ___ our house to welcome the new year. (beauty)",
+     [
+      "beautify"
+     ]
+    ],
+    [
+     "Câu 32. ___ communication is essential to better mutual understanding. (effect)",
+     [
+      "Effective"
+     ]
+    ],
+    [
+     "Câu 33. Thanks to my dad's ___, I now feel confident for the coming contest. (assist)",
+     [
+      "assistance"
+     ]
+    ],
+    [
+     "Câu 34. She ___ passed the test without having any difficulties. (succeed)",
+     [
+      "successfully"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "rewrite",
+   "title": "Câu 35–36. Sắp xếp nhóm từ thành câu",
+   "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+   "items": [
+    [
+     "Câu 35. Every one of us / our beloved leader / set by Uncle Ho, / should follow the example / .",
+     "Every one of us",
+     [
+      "Every one of us should follow the example set by Uncle Ho, our beloved leader."
+     ]
+    ],
+    [
+     "Câu 36. Studying abroad / opportunities to learn / gives students / about different cultures / .",
+     "Studying abroad",
+     [
+      "Studying abroad gives students opportunities to learn about different cultures."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. The children like making models of animals in their free time.",
+     "The children are keen",
+     [
+      "The children are keen on making models of animals in their free time."
+     ]
+    ],
+    [
+     "Câu 38. I advise you to go to the dentist twice a year.",
+     "If I were",
+     [
+      "If I were you, I would go to the dentist twice a year.",
+      "If I were you, I'd go to the dentist twice a year."
+     ]
+    ],
+    [
+     "Câu 39. She hasn't participated in a competition for two years.",
+     "It has been",
+     [
+      "It has been two years since she last participated in a competition.",
+      "It has been two years since she participated in a competition."
+     ]
+    ],
+    [
+     "Câu 40. Because of his good performances, he was nominated as Singer of The Year.",
+     "Because he",
+     [
+      "Because he performed well, he was nominated as Singer of The Year.",
+      "Because he performed well, he was nominated as Singer of the Year."
+     ]
+    ]
+   ]
+  }
+ ]
+}

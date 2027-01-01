@@ -1,0 +1,73 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 37. The children like making models of animals in their free time.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children are keen ______",
+   "answer": "The children are keen on making models of animals in their free time.",
+   "acceptedAnswers": [
+    "The children are keen on making models of animals in their free time.",
+    "on making models of animals in their free time."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)\nCấu trúc 'be keen on + V-ing' tương đương với 'like/enjoy + V-ing' để diễn đạt sở thích. Các thành phần chỉ tân ngữ và trạng ngữ thời gian giữ nguyên.",
+   "hint": "Dùng tính từ chỉ sở thích đi kèm giới từ 'on' và danh động từ (V-ing).",
+   "translation": "Dịch: Bọn trẻ thích làm mô hình các con vật vào thời gian rảnh."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 38. I advise you to go to the dentist twice a year.",
+   "keyword": "",
+   "secondSentenceTemplate": "If I were ______",
+   "answer": "If I were you, I would go to the dentist twice a year.",
+   "acceptedAnswers": [
+    "If I were you, I would go to the dentist twice a year.",
+    "you, I would go to the dentist twice a year.",
+    "If I were you, I'd go to the dentist twice a year.",
+    "you, I'd go to the dentist twice a year."
+   ],
+   "explanation": "Câu điều kiện loại 2 diễn tả giả thiết trái với hiện tại dùng 'If + S + were/V2, S + would/could + V'. Cụm 'If I were you, I would + V' dùng để chuyển đổi câu khuyên 'advise somebody to do something'.",
+   "hint": "Dùng câu điều kiện loại 2 với 'If I were you' để đưa ra lời khuyên.",
+   "translation": "Dịch: Nếu tôi là bạn, tôi sẽ đi khám nha sĩ hai lần mỗi năm."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 39. She hasn't participated in a competition for two years.",
+   "keyword": "",
+   "secondSentenceTemplate": "It has been ______",
+   "answer": "It has been two years since she last participated in a competition.",
+   "acceptedAnswers": [
+    "It has been two years since she last participated in a competition.",
+    "two years since she last participated in a competition.",
+    "It has been two years since she participated in a competition.",
+    "two years since she participated in a competition."
+   ],
+   "explanation": "Cấu trúc 'It has been + time + since + S + V(quá khứ đơn)' chuyển đổi từ thì hiện tại hoàn thành phủ định với 'for'. Thêm 'last' nhấn mạnh lần tham gia gần nhất trước khoảng thời gian đó.",
+   "hint": "Dùng cấu trúc khoảng thời gian với 'It has been + khoảng thời gian + since + S + V2/ed'.",
+   "translation": "Dịch: Đã hai năm kể từ lần cuối cô ấy tham gia một cuộc thi."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Because of his good performances, he was nominated as Singer of The Year.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because he ______",
+   "answer": "Because he performed well, he was nominated as Singer of The Year.",
+   "acceptedAnswers": [
+    "Because he performed well, he was nominated as Singer of The Year.",
+    "performed well, he was nominated as Singer of The Year.",
+    "Because he performed well, he was nominated as Singer of the Year.",
+    "performed well, he was nominated as Singer of the Year."
+   ],
+   "explanation": "Cụm danh từ 'his good performances' được chuyển thành mệnh đề 'he performed well' để phù hợp với liên từ 'Because'. Mệnh đề chính giữ nguyên thể bị động ở thì quá khứ đơn.",
+   "hint": "Đổi cụm 'Because of + danh từ' thành mệnh đề trạng ngữ chỉ nguyên nhân 'Because + S + V'.",
+   "translation": "Dịch: Vì anh ấy biểu diễn tốt nên anh ấy được đề cử là Ca sĩ của Năm."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Câu 41–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 41. My sister doesn’t have a laptop to study online.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister wishes she ______",
+   "answer": "My sister wishes she had a laptop to study online.",
+   "acceptedAnswers": [
+    "My sister wishes she had a laptop to study online.",
+    "had a laptop to study online."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa (đề chính thức, thi ngày 03/6/2025)\nCấu trúc S + wish(es) + (that) + S + V2/ed dùng cho mong ước trái với hiện tại. Đáp án chia 'had' là chính xác.",
+   "hint": "Dùng câu ước ở hiện tại với động từ chia ở quá khứ đơn để diễn tả điều không có thật.",
+   "translation": "Dịch: Chị gái tôi ước có một chiếc laptop để học trực tuyến."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 42. “I am going to travel to Ireland for vacation next month,” said John.",
+   "keyword": "",
+   "secondSentenceTemplate": "John said ______",
+   "answer": "John said he was going to travel to Ireland for vacation the following month.",
+   "acceptedAnswers": [
+    "John said he was going to travel to Ireland for vacation the following month.",
+    "he was going to travel to Ireland for vacation the following month.",
+    "John said he was going to travel to Ireland for vacation the next month.",
+    "he was going to travel to Ireland for vacation the next month.",
+    "John said he was going to travel to Ireland for vacation next month.",
+    "he was going to travel to Ireland for vacation next month.",
+    "John said that he was going to travel to Ireland for vacation the following month.",
+    "that he was going to travel to Ireland for vacation the following month.",
+    "John said that he was going to travel to Ireland for vacation the next month.",
+    "that he was going to travel to Ireland for vacation the next month.",
+    "John said that he was going to travel to Ireland for vacation next month.",
+    "that he was going to travel to Ireland for vacation next month."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ ('said'), 'am going to' lùi thành 'was going to' và 'next month' đổi thành 'the following month' hoặc 'the next month'. Các biến thể có 'that' hoặc giữ nguyên đều chấp nhận được trong thực tế.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: John nói rằng anh ấy sẽ đi du lịch Ireland vào kỳ nghỉ tháng sau."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 43. If you don’t hurry up, you will miss the bus.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you hurry up, you will miss the bus.",
+   "acceptedAnswers": [
+    "Unless you hurry up, you will miss the bus.",
+    "you hurry up, you will miss the bus."
+   ],
+   "explanation": "'Unless' mang nghĩa phủ định tương đương 'If ... not', nên mệnh đề theo sau dùng khẳng định ('you hurry up'). Mệnh đề kết quả giữ nguyên 'you will miss the bus'.",
+   "hint": "Dùng liên từ 'Unless' (= If ... not) kết hợp mệnh đề chính ở thì tương lai đơn.",
+   "translation": "Dịch: Trừ khi bạn nhanh lên, bạn sẽ lỡ xe buýt."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 44. Eating junk food is not good for teenagers.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is not ______",
+   "answer": "It is not good for teenagers to eat junk food.",
+   "acceptedAnswers": [
+    "It is not good for teenagers to eat junk food.",
+    "good for teenagers to eat junk food.",
+    "It isn't good for teenagers to eat junk food."
+   ],
+   "explanation": "Cấu trúc 'It + be + adj + (for somebody) + to-infinitive' thay thế cho danh động từ làm chủ ngữ. Đáp án dùng đúng trật tự từ và dạng 'to eat'.",
+   "hint": "Dùng chủ ngữ giả 'It' với cấu trúc tính từ và động từ nguyên mẫu có 'to'.",
+   "translation": "Dịch: Ăn đồ ăn vặt không tốt cho thanh thiếu niên."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 45. Though my mother was tired, she managed to finish her work.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tired ______",
+   "answer": "Tired as my mother was, she managed to finish her work.",
+   "acceptedAnswers": [
+    "Tired as my mother was, she managed to finish her work.",
+    "as my mother was, she managed to finish her work.",
+    "Tired though my mother was, she managed to finish her work.",
+    "though my mother was, she managed to finish her work.",
+    "Tired as she was, my mother managed to finish her work.",
+    "as she was, my mother managed to finish her work."
+   ],
+   "explanation": "Cấu trúc đảo ngữ nhượng bộ 'Adj + as/though + S + V' nhấn mạnh tính chất trái ngược với mệnh đề chính. Đáp án đúng ngữ pháp và giữ nguyên nghĩa.",
+   "hint": "Đảo tính từ lên đầu câu trước 'as' hoặc 'though' để diễn tả sự nhượng bộ.",
+   "translation": "Dịch: Dù mẹ tôi mệt nhưng bà vẫn cố gắng hoàn thành công việc."
+  }
+ ]
+}

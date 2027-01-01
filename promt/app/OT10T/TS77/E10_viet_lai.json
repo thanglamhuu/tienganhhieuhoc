@@ -1,0 +1,69 @@
+{
+ "title": "Tự luận câu 9–12. Dựng câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng các từ gợi ý viết thành câu hoàn chỉnh (chia động từ, thêm từ cần thiết).",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu TL9. Our class / go to the cinema / last week.",
+   "keyword": "",
+   "secondSentenceTemplate": "Our class ______",
+   "answer": "Our class went to the cinema last week.",
+   "acceptedAnswers": [
+    "Our class went to the cinema last week.",
+    "went to the cinema last week."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Cần Thơ (đề chính thức, mã đề 207, khóa ngày 05/6/2025)\nCụm last week là dấu hiệu của thì quá khứ đơn nên go đổi thành went. Các thành phần tân ngữ và trạng ngữ giữ nguyên trật tự.",
+   "hint": "Chia động từ ở thì quá khứ đơn vì câu có trạng từ chỉ thời điểm đã kết thúc trong quá khứ.",
+   "translation": "Dịch: Lớp chúng tôi đã đi xem phim vào tuần trước."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu TL10. The grandma / read stories to her grandson / 8 o’clock last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "The grandma ______",
+   "answer": "The grandma was reading stories to her grandson at 8 o’clock last night.",
+   "acceptedAnswers": [
+    "The grandma was reading stories to her grandson at 8 o’clock last night.",
+    "was reading stories to her grandson at 8 o’clock last night.",
+    "The grandma was reading stories to her grandson at 8 o'clock last night.",
+    "was reading stories to her grandson at 8 o'clock last night."
+   ],
+   "explanation": "Hành động đang diễn ra tại một thời điểm xác định trong quá khứ (8 o'clock last night) dùng quá khứ tiếp diễn (was reading). Giờ cụ thể đi với giới từ at.",
+   "hint": "Chia động từ ở thì quá khứ tiếp diễn với was/were + V-ing và thêm giới từ at trước giờ cụ thể.",
+   "translation": "Dịch: Bà đang kể chuyện cho cháu trai nghe lúc 8 giờ tối qua."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu TL11. Instead of / ride motorbikes, / many people should go to work / bus / reduce traffic jams.",
+   "keyword": "",
+   "secondSentenceTemplate": "Instead of ______",
+   "answer": "Instead of riding motorbikes, many people should go to work by bus to reduce traffic jams.",
+   "acceptedAnswers": [
+    "Instead of riding motorbikes, many people should go to work by bus to reduce traffic jams.",
+    "riding motorbikes, many people should go to work by bus to reduce traffic jams."
+   ],
+   "explanation": "Sau Instead of cần V-ing (riding), đi xe buýt dùng by bus, và mục đích giảm ùn tắc dùng động từ nguyên mẫu có to (to reduce). Cấu trúc khuyên nhủ should + go giữ nguyên.",
+   "hint": "Dùng danh động từ sau giới từ, giới từ by cho phương tiện và to + V để chỉ mục đích.",
+   "translation": "Dịch: Thay vì đi xe máy, nhiều người nên đi làm bằng xe buýt để giảm ùn tắc giao thông."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu TL12. The lady / be / such / kind person / she / always spend / her free time / help homeless people / her community.",
+   "keyword": "",
+   "secondSentenceTemplate": "The lady ______",
+   "answer": "The lady is such a kind person that she always spends her free time helping homeless people in her community.",
+   "acceptedAnswers": [
+    "The lady is such a kind person that she always spends her free time helping homeless people in her community.",
+    "is such a kind person that she always spends her free time helping homeless people in her community."
+   ],
+   "explanation": "Danh từ đếm được số ít kind person cần mạo từ a trong cấu trúc such a kind person that..., chia động từ hiện tại đơn (is, spends) cho phù hợp ngữ cảnh. Cụm spend time đi với V-ing (helping) và cộng đồng dùng in her community.",
+   "hint": "Dùng cấu trúc such + (a/an) + adj + N + that + mệnh đề, kết hợp spend + time + V-ing và giới từ in.",
+   "translation": "Dịch: Người phụ nữ đó tốt bụng đến mức cô ấy luôn dành thời gian rảnh giúp đỡ những người vô gia cư trong cộng đồng của mình."
+  }
+ ]
+}

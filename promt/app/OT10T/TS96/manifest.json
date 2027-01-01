@@ -1,0 +1,42 @@
+{
+ "lesson": "[Lai Châu] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Lai Châu",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Lai Châu năm học 2024–2025 (môn chung, thi ngày 25/6/2024): trắc nghiệm, tìm lỗi sai, đọc điền từ, đọc hiểu trả lời câu hỏi, viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–20. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Câu gần nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–25. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: English"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–34. Đọc hiểu, trả lời câu hỏi: Tet in Viet Nam"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–40. Viết lại câu"
+  }
+ ]
+}

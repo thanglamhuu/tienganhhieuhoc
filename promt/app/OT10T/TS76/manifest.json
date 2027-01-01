@@ -1,0 +1,62 @@
+{
+ "lesson": "[Bến Tre] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bến Tre (mã đề 301)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT công lập tỉnh Bến Tre năm học 2025–2026, môn Tiếng Anh chung (mã đề 301): 28 câu trắc nghiệm, 12 câu tự luận (biến đổi từ, sắp xếp câu, hoàn thành câu với từ cho sẵn), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–6. Từ đồng nghĩa – trái nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 7–16. Hoàn thành câu"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Giao tiếp"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–20. Tìm lỗi sai"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc điền từ: Career Choices"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Đọc hiểu: The Benefits and Problems of Tourism"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–32. Biến đổi từ"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 37–40. Hoàn thành câu với từ cho sẵn"
+  }
+ ]
+}

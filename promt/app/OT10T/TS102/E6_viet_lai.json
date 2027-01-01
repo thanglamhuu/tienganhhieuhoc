@@ -1,0 +1,37 @@
+{
+ "title": "Câu 35–36. Sắp xếp nhóm từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 35. Every one of us / our beloved leader / set by Uncle Ho, / should follow the example / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Every one of us ______",
+   "answer": "Every one of us should follow the example set by Uncle Ho, our beloved leader.",
+   "acceptedAnswers": [
+    "Every one of us should follow the example set by Uncle Ho, our beloved leader.",
+    "should follow the example set by Uncle Ho, our beloved leader."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2024)\nCấu trúc 'follow the example set by + N' dùng quá khứ phân từ rút gọn mang nghĩa bị động. Cụm 'our beloved leader' đứng sau dấu phẩy làm thành phần đồng cách giải thích cho 'Uncle Ho'.",
+   "hint": "Dùng mệnh đề phân từ rút gọn bị động để bổ nghĩa cho danh từ và thêm cụm đồng cách ở cuối câu.",
+   "translation": "Dịch: Mỗi người trong chúng ta nên noi theo tấm gương do Bác Hồ, vị lãnh tụ kính yêu của chúng ta, dựng nên."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Studying abroad / opportunities to learn / gives students / about different cultures / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Studying abroad ______",
+   "answer": "Studying abroad gives students opportunities to learn about different cultures.",
+   "acceptedAnswers": [
+    "Studying abroad gives students opportunities to learn about different cultures.",
+    "gives students opportunities to learn about different cultures."
+   ],
+   "explanation": "Danh động từ 'Studying abroad' làm chủ ngữ số ít đi với động từ 'gives'. Theo sau là tân ngữ 'students' và cụm 'opportunities to learn about + N' chỉ mục đích.",
+   "hint": "Dùng cấu trúc 'give somebody opportunities to do something' với chủ ngữ là danh động từ.",
+   "translation": "Dịch: Du học mang lại cho học sinh cơ hội tìm hiểu về các nền văn hóa khác nhau."
+  }
+ ]
+}

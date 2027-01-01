@@ -1,0 +1,57 @@
+{
+ "lesson": "[Cần Thơ] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cần Thơ (mã đề 207)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT TP Cần Thơ năm học 2025–2026 (mã đề 207, khóa ngày 05/6/2025): 28 câu trắc nghiệm, 12 câu tự luận (biến đổi từ, viết lại câu, dựng câu), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–9. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 10–11. Giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 12–13. Sắp xếp câu (thư, hội thoại)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 14–15. Thông báo và biển báo"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–20. Thông báo điền từ: The Duke of Edinburgh’s Award"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Nối câu và câu gần nghĩa"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–28. Đọc hiểu: TV and teenagers"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Tự luận câu 1–4. Biến đổi từ"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận câu 5–8. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận câu 9–12. Dựng câu từ từ gợi ý"
+  }
+ ]
+}

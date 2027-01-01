@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Bắt đầu bằng câu hỏi trải nghiệm (**b**), tiếp theo là câu trả lời kèm hỏi lại cảm nhận (**d**), rồi mô tả (**a**) và phản hồi (**c**).",
+  "explain": "Trình tự **b - d - a - c** tạo mạch hỏi - đáp - nhận xét - ngạc nhiên tự nhiên nhất. Các thứ tự khác đưa câu nhận xét **a** lên trước câu hỏi trải nghiệm **b**.",
+  "vi": "Anna: “Bạn đã từng đến Sapa vào mùa đông chưa?” – Brian: “Chưa bao giờ. Ở đó thế nào?” – Anna: “Lạnh nhưng đẹp. Bạn thậm chí có thể thấy tuyết.” – Brian: “Thật sao? Mình luôn muốn thấy tuyết ở Việt Nam.”"
+ },
+ {
+  "n": 2,
+  "answer": "D",
+  "check": "Lỗi đáp án: thứ tự đúng là b - a - c nhưng không có trong các lựa chọn A–D.",
+  "hint": "Tìm câu mở đầu bằng câu hỏi tần suất (**b**), sau đó mới tới câu trả lời của Hùng (**a**) và lời khen của Lan (**c**).",
+  "explain": "Hội thoại hợp lý phải là **b - a - c** (Lan hỏi tần suất, Hùng trả lời, Lan nhận xét), nhưng đề không có phương án **b - a - c**. Trong các lựa chọn hiện có, **D** giữ **b** ở đầu dù **c** chen trước **a**.",
+  "vi": "Lan: “Bạn đạp xe đi học thường xuyên không?” – Hùng: “Gần như mỗi ngày. Nó giúp mình giữ dáng.” – Lan: “Tuyệt thật! Và nó cũng tốt cho môi trường nữa.”"
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Mở đầu bằng câu hỏi đã thử quán cà phê chưa (**c**), xác nhận đã đi (**e**), hỏi cảm nhận (**a**), trả lời (**b**) và chốt kế hoạch (**d**).",
+  "explain": "Chuỗi **c - e - a - b - d** đảm bảo logic thời gian từ việc đã ghé quán đến đánh giá và dự định cuối tuần. Các phương án khác đảo lộn thứ tự hỏi cảm nhận và xác nhận trải nghiệm.",
+  "vi": "Mike: “Bạn đã thử quán cà phê mới trên đường Main chưa?” – Tina: “Rồi! Hôm qua mình vừa tới đó.” – Mike: “Thế nào?” – Tina: “Khá ổn. Mình thích không gian ở đó.” – Mike: “Hay đấy! Cuối tuần này mình sẽ ghé thử.”"
+ },
+ {
+  "n": 4,
+  "answer": "D",
+  "check": "",
+  "hint": "Đặt câu chủ đề (**b**) ở đầu, theo sau là ví dụ minh họa (**e**), ý bổ sung (**a**), hệ quả (**c**) và kết luận (**d**).",
+  "explain": "Trình tự **b - e - a - c - d** đi đúng cấu trúc đoạn văn: luận điểm chung, ví dụ với **For example**, bổ sung với **Also**, hệ quả với **As a result**, cuối cùng **In conclusion**. Các phương án khác sai liên kết chuyển ý.",
+  "vi": "Du lịch đến những nơi mới là một cách tuyệt vời để học hỏi và tận hưởng điều mới. Chẳng hạn, gặp gỡ người từ các nước khác có thể thay đổi cách bạn nghĩ về cuộc sống. Ngoài ra, lập kế hoạch trước chuyến đi giúp mọi người tiết kiệm thời gian và tránh rắc rối. Nhờ đó, những người đi du lịch thường xuyên trở nên cởi mở và thoải mái hơn trong tình huống mới. Tóm lại, du lịch giúp con người trưởng thành và hiểu thế giới tốt hơn."
+ }
+]

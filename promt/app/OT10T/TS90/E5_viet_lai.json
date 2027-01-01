@@ -1,0 +1,37 @@
+{
+ "title": "Tự luận I, câu 1–2. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. were/ The bottles/ by/ recycled/ the community.",
+   "keyword": "",
+   "secondSentenceTemplate": "The bottles ______",
+   "answer": "The bottles were recycled by the community.",
+   "acceptedAnswers": [
+    "The bottles were recycled by the community.",
+    "were recycled by the community."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang (đề chính thức, mã đề 201, thi ngày 03/6/2024)\nCâu sắp xếp theo trật tự bị động thì quá khứ đơn: S + was/were + V-ed/V3 + by + O. Chủ ngữ đã cho sẵn nên chỉ cần nối đúng cụm động từ và tác nhân.",
+   "hint": "Dùng cấu trúc câu bị động ở thì quá khứ đơn với chủ ngữ chỉ vật.",
+   "translation": "Dịch: Những chiếc chai đã được cộng đồng tái chế."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. asked me/ when/ She/ would/ the meeting/ start.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She asked me when the meeting would start.",
+   "acceptedAnswers": [
+    "She asked me when the meeting would start.",
+    "asked me when the meeting would start."
+   ],
+   "explanation": "Động từ tường thuật asked đi kèm mệnh đề Wh-clause theo trật tự khẳng định: S + asked (+ O) + when + S + would + V. Không đảo trợ động từ would lên trước chủ ngữ the meeting.",
+   "hint": "Dùng câu gián tiếp với từ để hỏi, giữ trật tự câu trần thuật (chủ ngữ trước động từ).",
+   "translation": "Dịch: Cô ấy đã hỏi tôi khi nào cuộc họp sẽ bắt đầu."
+  }
+ ]
+}

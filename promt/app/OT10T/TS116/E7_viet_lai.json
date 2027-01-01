@@ -1,0 +1,95 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 37. Change the way you learn vocabulary, and you can improve your English.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you change the way you learn vocabulary, you can improve your English.",
+   "acceptedAnswers": [
+    "If you change the way you learn vocabulary, you can improve your English.",
+    "change the way you learn vocabulary, you can improve your English.",
+    "If you change the way you learn vocabulary, you will improve your English.",
+    "change the way you learn vocabulary, you will improve your English.",
+    "If you change the way you learn vocabulary, your English will improve.",
+    "change the way you learn vocabulary, your English will improve.",
+    "If you change the way you learn vocabulary, your English can improve.",
+    "change the way you learn vocabulary, your English can improve.",
+    "If you change your way of learning vocabulary, you can improve your English.",
+    "change your way of learning vocabulary, you can improve your English.",
+    "If you change your way of learning vocabulary, you will improve your English.",
+    "change your way of learning vocabulary, you will improve your English.",
+    "If you change your way of learning vocabulary, your English will improve.",
+    "change your way of learning vocabulary, your English will improve.",
+    "If you change your way of learning vocabulary, your English can improve.",
+    "change your way of learning vocabulary, your English can improve."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2023)\nCâu điều kiện loại 1 có dạng \"If + S + V(hiện tại đơn), S + can/will + V\". Thay đổi cách học từ vựng là điều kiện dẫn đến việc cải thiện tiếng Anh.",
+   "hint": "Chuyển mệnh đề mệnh lệnh nối bằng \"and\" thành câu điều kiện loại 1 diễn tả khả năng hoặc kết quả có thật ở hiện tại/tương lai.",
+   "translation": "Dịch: Nếu bạn thay đổi cách học từ vựng, bạn có thể cải thiện tiếng Anh của mình."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 38. \"Why don't we collect those empty bottles for recycling?\" said Robert.",
+   "keyword": "",
+   "secondSentenceTemplate": "Robert suggested that those ______",
+   "answer": "Robert suggested that those empty bottles should be collected for recycling.",
+   "acceptedAnswers": [
+    "Robert suggested that those empty bottles should be collected for recycling.",
+    "empty bottles should be collected for recycling.",
+    "Robert suggested that those empty bottles be collected for recycling.",
+    "empty bottles be collected for recycling."
+   ],
+   "explanation": "Sau \"suggest that\", động từ dùng dạng giả định hoặc \"should + V\" nguyên mẫu. Do \"those empty bottles\" không tự thu gom nên chia bị động \"(should) be collected\".",
+   "hint": "Dùng câu tường thuật với \"suggest that + S + (should) + V\" ở dạng bị động vì tân ngữ là vật được thu gom.",
+   "translation": "Dịch: Robert đề nghị rằng những chai rỗng đó nên được thu gom để tái chế."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Because Tom is very lazy, he can't get good marks at school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom is very lazy, ______",
+   "answer": "Tom is very lazy, so he can't get good marks at school.",
+   "acceptedAnswers": [
+    "Tom is very lazy, so he can't get good marks at school.",
+    "so he can't get good marks at school.",
+    "Tom is very lazy, so he cannot get good marks at school.",
+    "so he cannot get good marks at school.",
+    "Tom is very lazy, which is why he can't get good marks at school.",
+    "which is why he can't get good marks at school.",
+    "Tom is very lazy, which is why he cannot get good marks at school.",
+    "which is why he cannot get good marks at school.",
+    "Tom is very lazy, which explains why he can't get good marks at school.",
+    "which explains why he can't get good marks at school.",
+    "Tom is very lazy, which explains why he cannot get good marks at school.",
+    "which explains why he cannot get good marks at school."
+   ],
+   "explanation": "Liên từ \"so\" nối trực tiếp mệnh đề chỉ kết quả sau dấu phẩy. Ngoài ra có thể dùng mệnh đề quan hệ \"which is why / which explains why\" để giải thích kết quả đó.",
+   "hint": "Chuyển mệnh đề chỉ nguyên nhân với \"Because\" sang mệnh đề chỉ kết quả sau dấu phẩy bằng liên từ hoặc mệnh đề quan hệ.",
+   "translation": "Dịch: Tom rất lười biếng, vì vậy cậu ấy không thể đạt điểm cao ở trường."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 40. Michael loves to play football after school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Michael is fond ______",
+   "answer": "Michael is fond of playing football after school.",
+   "acceptedAnswers": [
+    "Michael is fond of playing football after school.",
+    "of playing football after school.",
+    "Michael is fond of having a game of football after school.",
+    "of having a game of football after school."
+   ],
+   "explanation": "Cụm \"be fond of\" mang nghĩa thích làm gì, theo sau là danh động từ (V-ing). Các thành phần chỉ thời gian như \"after school\" giữ nguyên ở cuối câu.",
+   "hint": "Dùng tính từ ghép \"be fond of + V-ing\" để diễn đạt sở thích tương đương với \"love to V\".",
+   "translation": "Dịch: Michael thích chơi bóng đá sau giờ học."
+  }
+ ]
+}

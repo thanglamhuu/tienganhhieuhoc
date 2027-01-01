@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Chuyển câu mệnh lệnh nối bằng \"or\" sang câu điều kiện loại 1 diễn tả giả định trái với lời khuyên.",
+  "explain": "Câu gốc mang nghĩa \"nếu không giữ bình tĩnh thì sẽ không tìm ra giải pháp\", tương đương với **If + S + don't/doesn't + V, S + will not + V**. Phương án A bị lặp phủ định, C đảo ngược mệnh đề kết quả, còn D làm sai nghĩa điều kiện.",
+  "vi": "Nếu bạn không giữ bình tĩnh, bạn sẽ không tìm ra giải pháp tốt nhất cho vấn đề này."
+ },
+ {
+  "n": 2,
+  "answer": "D",
+  "check": "",
+  "hint": "Áp dụng cấu trúc so sánh kép \"càng... càng...\" và giữ đúng cụm danh từ đi sau tính từ so sánh hơn.",
+  "explain": "Cấu trúc so sánh kép là **The + comparative + S + V, the + comparative + S + V**, trong đó **discounts** phải đi ngay sau **bigger**. Phương án A đặt sai vị trí danh từ, B thiếu **the** ở vế sau, và C dùng sai **many/much**.",
+  "vi": "Siêu thị đưa ra mức giảm giá càng lớn thì càng có nhiều người mua sắm ở đó."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Thay liên từ kết hợp chỉ sự tương phản bằng liên từ phụ thuộc đúng ngữ pháp và không lặp từ nối.",
+  "explain": "**Although** đi trực tiếp với mệnh đề (S + V) để diễn tả sự tương phản tương đương **but**. Phương án B sai vì **Despite** không đi với mệnh đề, C sai vì dùng cả **Though** lẫn **but**, và D đảo sai quan hệ nguyên nhân - kết quả.",
+  "vi": "Mặc dù Mary rất bận rộn với công việc, cô ấy vẫn đọc truyện cho các con nghe mỗi tối."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Chuyển câu hỏi trực tiếp có từ để hỏi và động từ khuyết thiếu sang dạng gián tiếp rút gọn với động từ nguyên mẫu.",
+  "explain": "Cấu trúc **wonder + wh-word + to-V** diễn đạt đúng câu hỏi gián tiếp khi chủ ngữ hai vế trùng nhau. Phương án B sai đại từ và thì, C giữ dạng đảo ngữ câu hỏi sai quy tắc, còn D thiếu động từ chính.",
+  "vi": "Lisa tự hỏi phải làm gì để ngừng tranh cãi với chị/em gái mình."
+ }
+]

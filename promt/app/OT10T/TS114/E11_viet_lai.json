@@ -1,0 +1,90 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 36. “I am trying my best to prepare for the exam,” my brother said.\n→ My brother said ___",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother said ______",
+   "answer": "My brother said that he was trying his best to prepare for the exam.",
+   "acceptedAnswers": [
+    "My brother said that he was trying his best to prepare for the exam.",
+    "that he was trying his best to prepare for the exam.",
+    "My brother said he was trying his best to prepare for the exam.",
+    "he was trying his best to prepare for the exam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Quảng Ninh (đề chính thức)\nKhi động từ tường thuật ở quá khứ (said), ta lùi thì am trying thành was trying và đổi my thành his. Có thể lược bỏ that trong câu tường thuật thông thường.",
+   "hint": "Dùng câu gián tiếp (reported speech), lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi đại từ/tính từ sở hữu.",
+   "translation": "Dịch: Anh/em trai tôi nói rằng anh/em ấy đang cố gắng hết sức để chuẩn bị cho kỳ thi."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 37. Peter is too young to drive a car.\n→ Peter is not ___",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter is not ______",
+   "answer": "Peter is not old enough to drive a car.",
+   "acceptedAnswers": [
+    "Peter is not old enough to drive a car.",
+    "old enough to drive a car.",
+    "Peter isn't old enough to drive a car."
+   ],
+   "explanation": "Cấu trúc too young to V tương đương với not old enough to V khi đổi sang nghĩa phủ định. Giữ nguyên chủ ngữ và động từ nguyên mẫu phía sau.",
+   "hint": "Chuyển đổi cấu trúc too + adj + to V sang dạng phủ định với enough + to V và trái nghĩa tính từ.",
+   "translation": "Dịch: Peter không đủ tuổi để lái ô tô."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 38. I don’t have a map, so I can’t show you the way.\n→ If I had ___",
+   "keyword": "",
+   "secondSentenceTemplate": "If I had ______",
+   "answer": "If I had a map, I could show you the way.",
+   "acceptedAnswers": [
+    "If I had a map, I could show you the way.",
+    "a map, I could show you the way.",
+    "If I had a map, I would be able to show you the way.",
+    "a map, I would be able to show you the way."
+   ],
+   "explanation": "Vế nguyên nhân ở hiện tại đơn phủ định chuyển thành mệnh đề if ở quá khứ đơn khẳng định (had). Vế kết quả dùng could/would + V để chỉ khả năng không có thật.",
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại (if + quá khứ đơn, would/could + V).",
+   "translation": "Dịch: Nếu tôi có bản đồ, tôi đã có thể chỉ đường cho bạn."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 39. He has repaired the roof of my house.\n→ The roof ___",
+   "keyword": "",
+   "secondSentenceTemplate": "The roof ______",
+   "answer": "The roof of my house has been repaired by him.",
+   "acceptedAnswers": [
+    "The roof of my house has been repaired by him.",
+    "of my house has been repaired by him.",
+    "The roof of my house has been repaired.",
+    "of my house has been repaired."
+   ],
+   "explanation": "Tân ngữ chính the roof of my house làm chủ ngữ mới nên dùng trợ động từ has been repaired. Có thể lược bỏ by him khi tác nhân không cần nhấn mạnh.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động với cấu trúc have/has been + V3/ed.",
+   "translation": "Dịch: Mái nhà của tôi đã được anh ấy sửa."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 40. Many people can’t bear the constant noise of the traffic in the city.\n→ Many people can’t put ___",
+   "keyword": "",
+   "secondSentenceTemplate": "Many people can’t put ______",
+   "answer": "Many people can’t put up with the constant noise of the traffic in the city.",
+   "acceptedAnswers": [
+    "Many people can’t put up with the constant noise of the traffic in the city.",
+    "up with the constant noise of the traffic in the city.",
+    "Many people can't put up with the constant noise of the traffic in the city."
+   ],
+   "explanation": "Cụm từ put up with something đồng nghĩa với bear/tolerate something (chịu đựng). Giữ nguyên modal verb can't và tân ngữ phía sau.",
+   "hint": "Dùng cụm động từ (phrasal verb) mang nghĩa chịu đựng đi với giới từ up with.",
+   "translation": "Dịch: Nhiều người không thể chịu đựng được tiếng ồn liên tục của giao thông trong thành phố."
+  }
+ ]
+}

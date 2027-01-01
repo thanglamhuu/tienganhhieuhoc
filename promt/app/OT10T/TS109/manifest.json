@@ -1,0 +1,52 @@
+{
+ "lesson": "[Đồng Nai] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đồng Nai",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Đồng Nai năm học 2024–2025: ngữ âm, từ vựng – ngữ pháp, hội thoại, đọc hiểu, viết lại câu và sắp xếp câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–12. Từ vựng, ngữ pháp, giao tiếp, từ trái nghĩa, tìm lỗi sai"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 13–17. Hoàn thành hội thoại (chọn A–G)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–22. Đọc điền từ: Better ways to travel"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–27. Đọc hiểu: Travelling with my family"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–30. Tin nhắn, thông báo, văn bản ngắn"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–33. Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 34–36. Sắp xếp từ thành câu"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Câu 43–44. Phần IX: Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ trong ngoặc và bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 43. Peter works out in the gym for an hour every morning. (spends)\n→ Peter spends ___ out in the gym every morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter spends ______",
+   "answer": "Peter spends an hour working out in the gym every morning.",
+   "acceptedAnswers": [
+    "Peter spends an hour working out in the gym every morning.",
+    "an hour working out in the gym every morning.",
+    "Peter spends one hour working out in the gym every morning.",
+    "one hour working out in the gym every morning."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Đà Nẵng (đề chính thức)\nCấu trúc 'spend + time + V-ing' diễn tả việc dành bao nhiêu thời gian làm gì. 'For an hour' chuyển thành 'an hour' đặt trước 'working out'.",
+   "hint": "Áp dụng cấu trúc diễn tả lượng thời gian dành cho một hoạt động bằng danh động từ.",
+   "translation": "Dịch: Peter dành một tiếng tập luyện ở phòng gym mỗi sáng."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 44. People think that teachers can’t be replaced by IT. (thought)\n→ ___ that teachers can’t be replaced by IT.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is thought that teachers can’t be replaced by IT.",
+   "acceptedAnswers": [
+    "It is thought that teachers can’t be replaced by IT.",
+    "is thought that teachers can’t be replaced by IT.",
+    "It is thought that teachers can't be replaced by IT.",
+    "is thought that teachers can't be replaced by IT.",
+    "It is thought that teachers cannot be replaced by IT.",
+    "is thought that teachers cannot be replaced by IT."
+   ],
+   "explanation": "Cấu trúc bị động 'It + be + V3/ed (thought) + that + clause' dùng để viết lại 'People think that...'. Giữ nguyên mệnh đề phụ phía sau.",
+   "hint": "Dùng bị động không ngôi với động từ chỉ quan điểm theo sau bởi mệnh đề 'that'.",
+   "translation": "Dịch: Người ta cho rằng giáo viên không thể bị thay thế bởi công nghệ thông tin."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 36. They grow rice in tropical countries.",
+   "keyword": "",
+   "secondSentenceTemplate": "Rice ______",
+   "answer": "Rice is grown in tropical countries.",
+   "acceptedAnswers": [
+    "Rice is grown in tropical countries.",
+    "is grown in tropical countries."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Hà Nam (đề chính thức)\nChuyển tân ngữ 'rice' lên làm chủ ngữ và đổi động từ 'grow' sang dạng bị động 'is grown'. Cụm trạng ngữ chỉ nơi chốn giữ nguyên ở cuối câu.",
+   "hint": "Dùng câu bị động ở thì hiện tại đơn với cấu trúc am/is/are + V3/ed.",
+   "translation": "Dịch: Lúa gạo được trồng ở các nước nhiệt đới."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 37. She gets bad marks because she doesn’t revise the old lesson.",
+   "keyword": "",
+   "secondSentenceTemplate": "If she ______",
+   "answer": "If she revised the old lesson, she would get good marks.",
+   "acceptedAnswers": [
+    "If she revised the old lesson, she would get good marks.",
+    "revised the old lesson, she would get good marks.",
+    "If she revised the old lesson, she would not get bad marks.",
+    "revised the old lesson, she would not get bad marks.",
+    "If she revised the old lesson, she wouldn't get bad marks.",
+    "revised the old lesson, she wouldn't get bad marks.",
+    "If she revised the old lesson, she wouldn’t get bad marks.",
+    "revised the old lesson, she wouldn’t get bad marks.",
+    "If she revised the old lesson, she would get better marks.",
+    "revised the old lesson, she would get better marks."
+   ],
+   "explanation": "Vì mệnh đề gốc ở hiện tại đơn nên khi viết lại bằng câu điều kiện loại 2 ta lùi thì về quá khứ đơn ở mệnh đề If và dùng 'would + V' ở mệnh đề chính. Có thể đổi sang nghĩa tích cực ('get good marks' / 'get better marks') hoặc phủ định tương đương.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại: If + S + V2/ed, S + would/could + V.",
+   "translation": "Dịch: Nếu cô ấy ôn lại bài cũ thì cô ấy sẽ đạt điểm tốt."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 38. “I want to buy a landscape picture,” said Nick.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nick said ______",
+   "answer": "Nick said that he wanted to buy a landscape picture.",
+   "acceptedAnswers": [
+    "Nick said that he wanted to buy a landscape picture.",
+    "that he wanted to buy a landscape picture.",
+    "Nick said he wanted to buy a landscape picture.",
+    "he wanted to buy a landscape picture."
+   ],
+   "explanation": "Khi động từ tường thuật là 'said', ta đổi đại từ 'I' thành 'he' và lùi 'want' thành 'wanted'. Liên từ 'that' có thể giữ lại hoặc lược bỏ.",
+   "hint": "Dùng câu tường thuật (reported speech) và lùi thì hiện tại đơn về quá khứ đơn.",
+   "translation": "Dịch: Nick nói rằng anh ấy muốn mua một bức tranh phong cảnh."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 39. This is our library. It has recently been repainted. (dùng which để nối câu)",
+   "keyword": "",
+   "secondSentenceTemplate": "This is our library, ______",
+   "answer": "This is our library, which has recently been repainted.",
+   "acceptedAnswers": [
+    "This is our library, which has recently been repainted.",
+    "which has recently been repainted."
+   ],
+   "explanation": "'Our library' đã được xác định rõ nên dùng dấu phẩy và 'which' thay cho 'It'. Giữ nguyên thì hiện tại hoàn thành bị động 'has recently been repainted'.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với đại từ 'which' sau dấu phẩy để thay cho danh từ chỉ vật.",
+   "translation": "Dịch: Đây là thư viện của chúng tôi, nơi vừa được sơn lại gần đây."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 40. My sister started learning Japanese 5 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister has ______",
+   "answer": "My sister has been learning Japanese for 5 years.",
+   "acceptedAnswers": [
+    "My sister has been learning Japanese for 5 years.",
+    "been learning Japanese for 5 years.",
+    "My sister has learned Japanese for 5 years.",
+    "learned Japanese for 5 years.",
+    "My sister has been learning Japanese for five years.",
+    "been learning Japanese for five years."
+   ],
+   "explanation": "Khoảng thời gian '5 years' đi với giới từ 'for' để diễn tả hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại. Cả 'has learned' và 'has been learning' đều chấp nhận được.",
+   "hint": "Chuyển từ 'started + V-ing ... ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Chị gái tôi đã học tiếng Nhật được 5 năm."
+  }
+ ]
+}

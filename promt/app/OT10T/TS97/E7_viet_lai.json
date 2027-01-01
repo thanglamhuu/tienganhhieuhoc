@@ -1,0 +1,41 @@
+{
+ "title": "Phần VII (câu 1–2). Dựng câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng các từ / cụm từ gợi ý để viết câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Because/ she/ too busy, she/ can't/ go/ the cinema/ me/ tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because she is too busy, she can't go to the cinema with me tonight.",
+   "acceptedAnswers": [
+    "Because she is too busy, she can't go to the cinema with me tonight.",
+    "she is too busy, she can't go to the cinema with me tonight.",
+    "Because she is too busy, she cannot go to the cinema with me tonight.",
+    "she is too busy, she cannot go to the cinema with me tonight."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Long An (đề chính thức, công lập, thi ngày 06/6/2024)\nCấu trúc 'Because + S + V' nối với mệnh đề chính chỉ kết quả; cần bổ sung 'to' trước 'the cinema' và 'with' trước 'me'.",
+   "hint": "Dùng mệnh đề chỉ nguyên nhân 'Because + S + be + adj' và thêm giới từ 'to', 'with'.",
+   "translation": "Dịch: Vì cô ấy quá bận nên tối nay cô ấy không thể đi xem phim cùng tôi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. If/ the weather/ fine, we/ go on/ an excursion/ tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If the weather is fine, we will go on an excursion tomorrow.",
+   "acceptedAnswers": [
+    "If the weather is fine, we will go on an excursion tomorrow.",
+    "the weather is fine, we will go on an excursion tomorrow.",
+    "If the weather is fine, we'll go on an excursion tomorrow.",
+    "the weather is fine, we'll go on an excursion tomorrow."
+   ],
+   "explanation": "Sự việc có thể xảy ra ở tương lai ('tomorrow') dùng câu điều kiện loại 1 với 'is' ở mệnh đề If và 'will go' ở mệnh đề chính.",
+   "hint": "Dùng câu điều kiện loại 1: 'If + S + V(hiện tại đơn), S + will + V'.",
+   "translation": "Dịch: Nếu thời tiết đẹp, ngày mai chúng tôi sẽ đi dã ngoại."
+  }
+ ]
+}

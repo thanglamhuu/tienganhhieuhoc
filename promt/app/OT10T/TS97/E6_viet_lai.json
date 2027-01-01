@@ -1,0 +1,67 @@
+{
+ "title": "Phần VI (câu 1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Let's join hands to protect the environment!",
+   "keyword": "",
+   "secondSentenceTemplate": "Shall we ______",
+   "answer": "Shall we join hands to protect the environment?",
+   "acceptedAnswers": [
+    "Shall we join hands to protect the environment?",
+    "join hands to protect the environment?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Long An (đề chính thức, công lập, thi ngày 06/6/2024)\n'Let's + V' tương đương với câu hỏi đề nghị 'Shall we + V (nguyên mẫu)?' và kết thúc bằng dấu chấm hỏi.",
+   "hint": "Chuyển câu rủ 'Let's + V' sang câu hỏi gợi ý với 'Shall we + V + ...?'.",
+   "translation": "Dịch: Chúng ta cùng chung tay bảo vệ môi trường nhé?"
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Lan cannot run as fast as her friends.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan wishes she ______",
+   "answer": "Lan wishes she could run as fast as her friends.",
+   "acceptedAnswers": [
+    "Lan wishes she could run as fast as her friends.",
+    "could run as fast as her friends."
+   ],
+   "explanation": "Diễn tả điều không thể làm ở hiện tại ('cannot run'), cấu trúc 'wish' lùi thì thành 'could + V'.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish + S + could + V' cho khả năng không có thật.",
+   "translation": "Dịch: Lan ước cô ấy có thể chạy nhanh như các bạn của mình."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. People speak English in many countries.",
+   "keyword": "",
+   "secondSentenceTemplate": "English ______",
+   "answer": "English is spoken in many countries.",
+   "acceptedAnswers": [
+    "English is spoken in many countries.",
+    "is spoken in many countries."
+   ],
+   "explanation": "Tân ngữ 'English' thành chủ ngữ số ít nên dùng bị động hiện tại đơn 'is spoken' và lược bỏ tác nhân chung 'by people'.",
+   "hint": "Chuyển câu chủ động thì hiện tại đơn sang bị động 'am/is/are + V3/ed'.",
+   "translation": "Dịch: Tiếng Anh được nói ở nhiều quốc gia."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. The movie is very interesting. We saw it last week.",
+   "keyword": "",
+   "secondSentenceTemplate": "The movie which ______",
+   "answer": "The movie which we saw last week is very interesting.",
+   "acceptedAnswers": [
+    "The movie which we saw last week is very interesting.",
+    "we saw last week is very interesting."
+   ],
+   "explanation": "Đại từ quan hệ 'which' thay cho 'it' trong mệnh đề phụ, sau đó hoàn tất mệnh đề chính 'is very interesting'.",
+   "hint": "Ghép hai câu bằng mệnh đề quan hệ xác định với 'which' rồi thêm vị ngữ chính.",
+   "translation": "Dịch: Bộ phim mà chúng tôi xem tuần trước rất hay."
+  }
+ ]
+}

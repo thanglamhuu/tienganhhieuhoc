@@ -1,0 +1,81 @@
+{
+ "title": "Câu 31–34. Đọc hiểu, trả lời câu hỏi: Vietnamese snacks",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 31. When did Vietnamese farmers use to have lots of free time?",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They used to have a lot of free time after the busy crop time.",
+   "acceptedAnswers": [
+    "They used to have a lot of free time after the busy crop time.",
+    "used to have a lot of free time after the busy crop time.",
+    "They used to have lots of free time after the busy crop time.",
+    "used to have lots of free time after the busy crop time.",
+    "They used to have a lot of free time after the busy crop time passed.",
+    "used to have a lot of free time after the busy crop time passed."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Lai Châu (đề chính thức, môn chung, thi ngày 26/5/2023)\nCâu hỏi dùng 'did ... use to' nên khi trả lời khẳng định chuyển thành 'used to + V'. Phần trạng ngữ chỉ thời gian lấy trực tiếp từ ngữ cảnh bài đọc.",
+   "hint": "Dùng thì quá khứ với cụm 'used to + V' và trả lời thời điểm theo đoạn văn.",
+   "translation": "Dịch: Họ từng có nhiều thời gian rảnh sau mùa thu hoạch bận rộn."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 32. What is considered the most popular nosh in the countryside?",
+   "keyword": "",
+   "secondSentenceTemplate": "Sweet potato ______",
+   "answer": "Sweet potato is considered the most popular nosh in the countryside.",
+   "acceptedAnswers": [
+    "Sweet potato is considered the most popular nosh in the countryside.",
+    "is considered the most popular nosh in the countryside.",
+    "Sweet potato is.",
+    "is.",
+    "Sweet potato is the most popular nosh in the countryside.",
+    "is the most popular nosh in the countryside."
+   ],
+   "explanation": "Động từ 'consider' ở dạng bị động 'be considered' giữ nguyên từ câu hỏi. Bổ sung đầy đủ tân ngữ/bổ ngữ 'the most popular nosh in the countryside' để câu hoàn chỉnh.",
+   "hint": "Dùng cấu trúc bị động ở hiện tại đơn 'is considered + N' để trả lời trực tiếp câu hỏi What.",
+   "translation": "Dịch: Khoai lang được coi là món ăn vặt phổ biến nhất ở vùng nông thôn."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 33. What are the most typically Vietnamese snacks?",
+   "keyword": "",
+   "secondSentenceTemplate": "Boiled ______",
+   "answer": "Boiled sweet potato, cassava and peanuts are the most typically Vietnamese snacks.",
+   "acceptedAnswers": [
+    "Boiled sweet potato, cassava and peanuts are the most typically Vietnamese snacks.",
+    "sweet potato, cassava and peanuts are the most typically Vietnamese snacks.",
+    "Boiled sweet potato, cassava and peanuts are.",
+    "sweet potato, cassava and peanuts are.",
+    "Boiled sweet potato, cassava, and peanuts are the most typically Vietnamese snacks.",
+    "sweet potato, cassava, and peanuts are the most typically Vietnamese snacks."
+   ],
+   "explanation": "Chủ ngữ số nhiều gồm ba danh từ nối bằng 'and' nên dùng động từ to be dạng 'are'. Viết đủ vế sau giúp câu trả lời rõ nghĩa và chuẩn xác hơn.",
+   "hint": "Liệt kê đủ ba món ăn vặt theo đoạn văn rồi nối với động từ 'are' và phần bổ ngữ.",
+   "translation": "Dịch: Khoai lang luộc, sắn và lạc là những món ăn vặt tiêu biểu nhất của Việt Nam."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 34. Can blood soups be served in restaurants?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, they can.",
+   "acceptedAnswers": [
+    "Yes, they can.",
+    ", they can.",
+    "Yes, they can be served in restaurants.",
+    ", they can be served in restaurants."
+   ],
+   "explanation": "Với câu hỏi Yes/No bắt đầu bằng 'Can', câu trả lời khẳng định lặp lại 'can'. Dạng đầy đủ dùng bị động 'can be served in restaurants' khớp với ngữ cảnh đoạn văn.",
+   "hint": "Dùng câu trả lời khẳng định ngắn với trợ động từ 'can' hoặc câu bị động đầy đủ với 'can be served'.",
+   "translation": "Dịch: Có, chúng có thể được phục vụ trong các nhà hàng."
+  }
+ ]
+}

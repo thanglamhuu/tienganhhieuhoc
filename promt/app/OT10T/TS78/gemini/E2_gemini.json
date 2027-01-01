@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Xác định đối tượng được yêu cầu báo trước khi vắng mặt và tìm phương án khớp với nhóm người đó.",
+  "explain": "Lời nhắn yêu cầu báo trước cho giáo viên nếu không dự thi, nên hướng tới người vắng mặt ở kỳ thi. Các phương án B, C và D sai vì nhắc đến người đã ở lớp, đã có điểm hoặc chính giáo viên.",
+  "vi": "Lời nhắn này dành cho học sinh không thể tham dự kỳ thi."
+ },
+ {
+  "n": 2,
+  "answer": "D",
+  "check": "",
+  "hint": "Chú ý cụm điều kiện tuổi tối thiểu để trở thành thành viên mới của câu lạc bộ âm nhạc.",
+  "explain": "Thông báo quy định thành viên mới phải trên 11 tuổi mới được tham gia, đồng nghĩa với việc chưa đủ tuổi quy định thì không được vào. Phương án A bóp méo thành viên cũ, B sai về độ tuổi mọi thành viên, C phủ định ngược điều kiện.",
+  "vi": "Thông báo nói rằng những người dưới 11 tuổi không thể tham gia câu lạc bộ."
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Tính giá sau khi giảm 25% trên mức giá gốc rồi đối chiếu với ngày áp dụng ưu đãi.",
+  "explain": "Giá gốc 12 bảng giảm 25% còn 9 bảng và chỉ áp dụng vào thứ Sáu hằng tuần. Phương án A sai ngày, C bỏ qua mức giảm giá, D sai tỷ lệ phần trăm giảm.",
+  "vi": "Bạn trả 9 bảng Anh cho một chiếc bánh pizza vào thứ Sáu."
+ }
+]

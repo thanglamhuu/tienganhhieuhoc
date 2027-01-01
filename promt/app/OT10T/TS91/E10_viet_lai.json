@@ -1,0 +1,71 @@
+{
+ "title": "Câu 56–59. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 56. He began playing football ten years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "He has ______",
+   "answer": "He has played football for ten years.",
+   "acceptedAnswers": [
+    "He has played football for ten years.",
+    "played football for ten years.",
+    "He has been playing football for ten years.",
+    "been playing football for ten years."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Cà Mau (đề chính thức, không chuyên, thi ngày 14/6/2024)\nChuyển đổi từ 'began + V-ing + mốc thời gian ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for + khoảng thời gian'. Cả hai dạng đáp án đều đúng ngữ pháp và giữ nguyên nghĩa.",
+   "hint": "Dùng thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với giới từ for để diễn tả hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại.",
+   "translation": "Dịch: Anh ấy đã chơi bóng đá được mười năm rồi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 57. I am sorry I don’t have time to help you with your homework.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had time to help you with your homework.",
+   "acceptedAnswers": [
+    "I wish I had time to help you with your homework.",
+    "I had time to help you with your homework."
+   ],
+   "explanation": "Câu gốc nêu điều không có thật ở hiện tại nên dùng 'wish' theo sau là thì quá khứ đơn ('had'). Đáp án chính xác và phù hợp ngữ cảnh.",
+   "hint": "Dùng câu ước cho hiện tại với cấu trúc wish + chủ ngữ + động từ chia ở quá khứ đơn.",
+   "translation": "Dịch: Tôi ước mình có thời gian giúp bạn làm bài tập về nhà."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 58. Jack’s parents made him study harder for the entrance exam to high school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack was ______",
+   "answer": "Jack was made to study harder for the entrance exam to high school by his parents.",
+   "acceptedAnswers": [
+    "Jack was made to study harder for the entrance exam to high school by his parents.",
+    "made to study harder for the entrance exam to high school by his parents.",
+    "Jack was made to study harder for the entrance exam to high school.",
+    "made to study harder for the entrance exam to high school."
+   ],
+   "explanation": "Ở dạng bị động, 'make somebody do something' đổi thành 'be made to do something'. Đáp án có hoặc không có 'by his parents' đều đúng.",
+   "hint": "Dùng thể bị động của cấu trúc make somebody do something, chú ý thêm 'to' trước động từ nguyên mẫu.",
+   "translation": "Dịch: Jack bị bố mẹ bắt học chăm chỉ hơn cho kỳ thi tuyển sinh vào trung học phổ thông."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 59. They often went to school by bike but now they don’t.",
+   "keyword": "",
+   "secondSentenceTemplate": "They used ______",
+   "answer": "They used to go to school by bike.",
+   "acceptedAnswers": [
+    "They used to go to school by bike.",
+    "to go to school by bike."
+   ],
+   "explanation": "Cấu trúc 'used to + V' thay cho thói quen lặp lại trong quá khứ nhưng không còn ở hiện tại, nên không cần lặp lại vế 'but now they don't'. Đáp án chuẩn xác.",
+   "hint": "Dùng cấu trúc diễn tả thói quen trong quá khứ đã chấm dứt ở hiện tại với used to + động từ nguyên mẫu.",
+   "translation": "Dịch: Họ từng thường đi học bằng xe đạp."
+  }
+ ]
+}

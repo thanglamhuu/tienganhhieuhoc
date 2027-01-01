@@ -1,0 +1,58 @@
+{
+ "title": "Câu 34–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ cho sẵn thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 34. weather / What / like? / was / the",
+   "keyword": "",
+   "secondSentenceTemplate": "What ______",
+   "answer": "What was the weather like?",
+   "acceptedAnswers": [
+    "What was the weather like?",
+    "was the weather like?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Đồng Nai (đề chính thức)\nCấu trúc hỏi thời tiết ở quá khứ là 'What + was + the weather + like?'. Trợ động từ 'was' đảo lên trước chủ ngữ 'the weather'.",
+   "hint": "Dùng mẫu câu hỏi Wh- quen thuộc để hỏi về thời tiết trong quá khứ.",
+   "translation": "Dịch: Thời tiết hôm đó như thế nào?"
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 35. speak / English / more / His / fluently / him. / than / can / sister",
+   "keyword": "",
+   "secondSentenceTemplate": "His ______",
+   "answer": "His sister can speak English more fluently than him.",
+   "acceptedAnswers": [
+    "His sister can speak English more fluently than him.",
+    "sister can speak English more fluently than him."
+   ],
+   "explanation": "Trật tự chuẩn là 'S + can + V + O + more + adv + than + tân ngữ/mệnh đề so sánh'. Với trạng từ 'fluently', so sánh hơn dùng 'more fluently'.",
+   "hint": "Sắp xếp câu so sánh hơn với trạng từ dài đi kèm động từ khuyết thiếu 'can'.",
+   "translation": "Dịch: Chị/em gái anh ấy có thể nói tiếng Anh lưu loát hơn anh ấy."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 36. as / many people, / the / a matter / or / choice of / public one. / school / is / a / For / of / private / choosing between / just",
+   "keyword": "",
+   "secondSentenceTemplate": "For many people ______",
+   "answer": "For many people, choosing between a private school or a public one is just a matter of choice.",
+   "acceptedAnswers": [
+    "For many people, choosing between a private school or a public one is just a matter of choice.",
+    ", choosing between a private school or a public one is just a matter of choice.",
+    "For many people, choosing between a public school or a private one is just a matter of choice.",
+    ", choosing between a public school or a private one is just a matter of choice.",
+    "For many people, the choice of school is just a matter of choosing between a private or public one.",
+    ", the choice of school is just a matter of choosing between a private or public one.",
+    "For many people, the choice of school is just a matter of choosing between a private or a public one.",
+    ", the choice of school is just a matter of choosing between a private or a public one."
+   ],
+   "explanation": "⚠️ Bộ từ gợi ý có các mảnh “as”, “the”, “choice of” không khớp với đáp án kèm đề (“… choosing between a private school or a public one is just a matter of choice”). Chấp nhận cả đáp án gốc và cách ghép dùng hết từ gợi ý: “For many people, the choice of school is just a matter of choosing between a private or public one.”\nCụm 'choosing between ...' đóng vai trò danh động từ làm chủ ngữ số ít nên động từ chia là 'is'. Thành ngữ 'a matter of choice' nghĩa là vấn đề lựa chọn.",
+   "hint": "Đặt cụm trạng ngữ chỉ đối tượng lên đầu, theo sau là danh động từ làm chủ ngữ và cụm 'a matter of choice'.",
+   "translation": "Dịch: Đối với nhiều người, việc chọn giữa trường tư hay trường công chỉ là vấn đề lựa chọn."
+  }
+ ]
+}

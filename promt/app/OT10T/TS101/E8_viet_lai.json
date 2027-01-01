@@ -1,0 +1,88 @@
+{
+ "title": "Câu 41–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 41. Lisa began painting the picture two hours ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lisa has ______",
+   "answer": "Lisa has been painting the picture for two hours.",
+   "acceptedAnswers": [
+    "Lisa has been painting the picture for two hours.",
+    "been painting the picture for two hours.",
+    "Lisa has painted the picture for two hours.",
+    "painted the picture for two hours."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Sóc Trăng (đề chính thức)\nHành động bắt đầu ở quá khứ và kéo dài đến hiện tại được viết lại bằng has/have been + V-ing + for + khoảng thời gian. Đáp án gốc dùng đúng cấu trúc này.",
+   "hint": "Chuyển từ 'began + V-ing + khoảng thời gian ago' sang hiện tại hoàn thành tiếp diễn với 'for'.",
+   "translation": "Dịch: Lisa đã vẽ bức tranh được hai tiếng rồi."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 42. \"What kind of music are you listening to now?\" said Amy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Amy asked me ______",
+   "answer": "Amy asked me what kind of music I was listening to then.",
+   "acceptedAnswers": [
+    "Amy asked me what kind of music I was listening to then.",
+    "what kind of music I was listening to then.",
+    "Amy asked me what kind of music I was listening to at that time.",
+    "what kind of music I was listening to at that time."
+   ],
+   "explanation": "Trong câu hỏi gián tiếp, ta giữ từ để hỏi, đảo trật tự về S + V, lùi thì từ hiện tại tiếp diễn sang quá khứ tiếp diễn và đổi 'now' thành 'then' hoặc 'at that time'.",
+   "hint": "Dùng câu tường thuật Wh-question: lùi thì, đổi đại từ và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Amy hỏi tôi lúc đó tôi đang nghe thể loại nhạc gì."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 43. We grew the plants in the glasshouse with much care and attention.",
+   "keyword": "",
+   "secondSentenceTemplate": "The plants ______",
+   "answer": "The plants were grown in the glasshouse with much care and attention.",
+   "acceptedAnswers": [
+    "The plants were grown in the glasshouse with much care and attention.",
+    "were grown in the glasshouse with much care and attention.",
+    "The plants were grown in the glasshouse with much care and attention by us.",
+    "were grown in the glasshouse with much care and attention by us."
+   ],
+   "explanation": "Tân ngữ 'the plants' làm chủ ngữ mới và chia bị động quá khứ đơn là were grown. Có thể lược bỏ 'by us' vì là chủ ngữ không xác định.",
+   "hint": "Chuyển sang câu bị động thì quá khứ đơn: were + V3/ed.",
+   "translation": "Dịch: Những cây đó được trồng trong nhà kính với rất nhiều sự chăm sóc và chú ý."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 44. What a pity! I can't help you now.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could help you now.",
+   "acceptedAnswers": [
+    "I wish I could help you now.",
+    "I could help you now."
+   ],
+   "explanation": "Điều ước không có thật ở hiện tại dùng cấu trúc wish + quá khứ đơn hoặc could + V nguyên mẫu. Đáp án dùng 'could help' phù hợp với 'can't help' ở câu gốc.",
+   "hint": "Dùng câu ước cho hiện tại trái thực tế: 'I wish + S + could + V'.",
+   "translation": "Dịch: Tôi ước bây giờ tôi có thể giúp bạn."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 45. Many foreign visitors love Pho. Pho is a famous Vietnamese dish.",
+   "keyword": "",
+   "secondSentenceTemplate": "Many ______",
+   "answer": "Many foreign visitors love Pho, which is a famous Vietnamese dish.",
+   "acceptedAnswers": [
+    "Many foreign visitors love Pho, which is a famous Vietnamese dish.",
+    "foreign visitors love Pho, which is a famous Vietnamese dish."
+   ],
+   "explanation": "Vì 'Pho' là danh từ riêng đã xác định nên dùng mệnh đề quan hệ không xác định, có dấu phẩy trước which. Đại từ quan hệ which thay thế cho 'Pho'.",
+   "hint": "Nối hai câu bằng mệnh đề quan hệ không xác định với dấu phẩy và 'which'.",
+   "translation": "Dịch: Nhiều du khách nước ngoài thích Phở, một món ăn nổi tiếng của Việt Nam."
+  }
+ ]
+}

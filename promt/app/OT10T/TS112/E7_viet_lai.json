@@ -1,0 +1,124 @@
+{
+ "title": "Câu 35–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. I can’t answer all the questions.\n→ I wish ___",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could answer all the questions.",
+   "acceptedAnswers": [
+    "I wish I could answer all the questions.",
+    "I could answer all the questions.",
+    "I wish that I could answer all the questions.",
+    "that I could answer all the questions."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Lai Châu (đề chính thức, môn chung, thi ngày 26/5/2023)\nTình huống gốc dùng 'can't' ở hiện tại nên chuyển sang 'I wish + S + could + V'. Không cần 'that' nhưng có thể thêm để câu trang trọng hơn.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish + S + could + V' để trái với khả năng hiện tại.",
+   "translation": "Dịch: Tôi ước mình có thể trả lời tất cả các câu hỏi."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. You must tell me the whole truth or I won’t help you.\n→ Unless ___",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you tell me the whole truth, I won’t help you.",
+   "acceptedAnswers": [
+    "Unless you tell me the whole truth, I won’t help you.",
+    "you tell me the whole truth, I won’t help you.",
+    "Unless you tell me the whole truth, I won't help you.",
+    "you tell me the whole truth, I won't help you.",
+    "Unless you tell me the whole truth, I will not help you.",
+    "you tell me the whole truth, I will not help you."
+   ],
+   "explanation": "'Unless' mang nghĩa 'if ... not' nên mệnh đề sau 'Unless' giữ thể khẳng định ở hiện tại đơn. Mệnh đề chính giữ nguyên thì tương lai đơn 'won't help'.",
+   "hint": "Dùng 'Unless + S + V (hiện tại đơn)' thay cho vế điều kiện mang nghĩa phủ định.",
+   "translation": "Dịch: Trừ khi bạn nói cho tôi toàn bộ sự thật, tôi sẽ không giúp bạn."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 37. The last time I saw my uncle was in 1990.\n→ I haven’t ___",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven’t ______",
+   "answer": "I haven’t seen my uncle since 1990.",
+   "acceptedAnswers": [
+    "I haven’t seen my uncle since 1990.",
+    "seen my uncle since 1990.",
+    "I haven't seen my uncle since 1990."
+   ],
+   "explanation": "Cấu trúc 'The last time S + V2/ed + was + mốc thời gian' tương đương 'S + haven't/hasn't + V3/ed + since + mốc thời gian'. Dùng 'since 1990' vì 1990 là điểm bắt đầu.",
+   "hint": "Chuyển từ 'The last time ... was in + năm' sang hiện tại hoàn thành phủ định với 'since'.",
+   "translation": "Dịch: Tôi đã không gặp chú mình kể từ năm 1990."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 38. My brother isn’t old enough to ride a motorbike.\n→ My brother ___",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother ______",
+   "answer": "My brother is too young to ride a motorbike.",
+   "acceptedAnswers": [
+    "My brother is too young to ride a motorbike.",
+    "is too young to ride a motorbike."
+   ],
+   "explanation": "Câu gốc phủ định 'old enough' nên chuyển sang tính từ trái nghĩa 'young' đi với 'too ... to V'. Nghĩa tổng thể giữ nguyên là không đủ tuổi lái xe máy.",
+   "hint": "Đổi 'not + adj + enough to V' sang 'too + adj (trái nghĩa) + to V'.",
+   "translation": "Dịch: Anh/em trai tôi còn quá nhỏ để đi xe máy."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 39. “Why don’t you watch more English films?”\n→ He suggested ___",
+   "keyword": "",
+   "secondSentenceTemplate": "He suggested ______",
+   "answer": "He suggested watching more English films.",
+   "acceptedAnswers": [
+    "He suggested watching more English films.",
+    "watching more English films.",
+    "He suggested that I should watch more English films.",
+    "that I should watch more English films.",
+    "He suggested that I watch more English films.",
+    "that I watch more English films.",
+    "He suggested I should watch more English films.",
+    "I should watch more English films.",
+    "He suggested I watch more English films.",
+    "I watch more English films."
+   ],
+   "explanation": "Động từ 'suggest' không dùng 'to V' cho người nghe trực tiếp mà dùng 'V-ing' hoặc mệnh đề giả định. Cả hai cách đều chuẩn trong đề thi vào lớp 10.",
+   "hint": "Tường thuật lời gợi ý bằng 'suggest + V-ing' hoặc 'suggest (that) + S + (should) + V'.",
+   "translation": "Dịch: Anh ấy gợi ý nên xem thêm phim tiếng Anh."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 40. Although he has a very important job, he isn’t particularly well-paid.\n→ In spite of ___",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of having a very important job, he isn’t particularly well-paid.",
+   "acceptedAnswers": [
+    "In spite of having a very important job, he isn’t particularly well-paid.",
+    "having a very important job, he isn’t particularly well-paid.",
+    "In spite of having a very important job, he isn't particularly well-paid.",
+    "having a very important job, he isn't particularly well-paid.",
+    "In spite of his very important job, he isn’t particularly well-paid.",
+    "his very important job, he isn’t particularly well-paid.",
+    "In spite of his very important job, he isn't particularly well-paid.",
+    "his very important job, he isn't particularly well-paid.",
+    "In spite of the fact that he has a very important job, he isn’t particularly well-paid.",
+    "the fact that he has a very important job, he isn’t particularly well-paid.",
+    "In spite of the fact that he has a very important job, he isn't particularly well-paid.",
+    "the fact that he has a very important job, he isn't particularly well-paid.",
+    "In spite of having a very important job, he is not particularly well-paid.",
+    "having a very important job, he is not particularly well-paid."
+   ],
+   "explanation": "'In spite of' đi với danh từ hoặc cụm danh từ/V-ing, không đi trực tiếp với mệnh đề. Mệnh đề tương phản phía sau giữ nguyên cấu trúc và sắc thái nghĩa.",
+   "hint": "Dùng 'In spite of + V-ing / cụm danh từ / the fact that + mệnh đề' thay cho 'Although'.",
+   "translation": "Dịch: Mặc dù có một công việc rất quan trọng, anh ấy không được trả lương cao cho lắm."
+  }
+ ]
+}

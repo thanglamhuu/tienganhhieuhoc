@@ -1,0 +1,85 @@
+{
+ "title": "Tự luận câu 5–8. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu TL5. Ted was hard-working, so he got high marks.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because Ted was hard-working, he got high marks.",
+   "acceptedAnswers": [
+    "Because Ted was hard-working, he got high marks.",
+    "Ted was hard-working, he got high marks.",
+    "Because he was hard-working, Ted got high marks.",
+    "he was hard-working, Ted got high marks."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Cần Thơ (đề chính thức, mã đề 207, khóa ngày 05/6/2025)\nLiên từ so nối nguyên nhân với kết quả có thể đổi sang Because + mệnh đề nguyên nhân. Khi viết lại, nên giữ danh từ riêng Ted ở mệnh đề đầu để rõ chủ ngữ.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ nguyên nhân với Because + S + V để thay cho liên từ kết quả so.",
+   "translation": "Dịch: Vì Ted chăm chỉ nên cậu ấy đã đạt điểm cao."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu TL6. We don’t have free time to join the picnic.",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish that ______",
+   "answer": "We wish that we had free time to join the picnic.",
+   "acceptedAnswers": [
+    "We wish that we had free time to join the picnic.",
+    "we had free time to join the picnic."
+   ],
+   "explanation": "Mệnh đề gốc ở thì hiện tại đơn (don't have) nên khi chuyển sang câu ước trái hiện tại, động từ lùi về quá khứ đơn (had). Cấu trúc giữ nguyên phần chỉ mục đích phía sau.",
+   "hint": "Dùng câu ước ở hiện tại với wish + (that) + S + V(quá khứ đơn) để diễn tả điều trái với thực tế hiện tại.",
+   "translation": "Dịch: Chúng tôi ước rằng mình có thời gian rảnh để tham gia buổi dã ngoại."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu TL7. Put the garbage in the bins or our school will not be clean.",
+   "keyword": "",
+   "secondSentenceTemplate": "If we ______",
+   "answer": "If we don’t put the garbage in the bins, our school will not be clean.",
+   "acceptedAnswers": [
+    "If we don’t put the garbage in the bins, our school will not be clean.",
+    "don’t put the garbage in the bins, our school will not be clean.",
+    "If we don’t put the garbage in the bins, our school won't be clean.",
+    "don’t put the garbage in the bins, our school won't be clean.",
+    "If we don't put the garbage in the bins, our school will not be clean.",
+    "don't put the garbage in the bins, our school will not be clean.",
+    "If we don’t put the garbage in the bins, our school won’t be clean.",
+    "don’t put the garbage in the bins, our school won’t be clean.",
+    "If we don't put the garbage in the bins, our school won't be clean.",
+    "don't put the garbage in the bins, our school won't be clean.",
+    "If we do not put the garbage in the bins, our school will not be clean.",
+    "do not put the garbage in the bins, our school will not be clean.",
+    "If we do not put the garbage in the bins, our school won't be clean.",
+    "do not put the garbage in the bins, our school won't be clean."
+   ],
+   "explanation": "Mệnh lệnh phủ định ngầm với or tương đương điều kiện phủ định ở hiện tại đơn (don't put). Mệnh đề kết quả giữ nguyên dạng tương lai đơn chỉ hậu quả.",
+   "hint": "Dùng câu điều kiện loại 1 với If + S + V(hiện tại đơn), S + will/won't + V để diễn tả cảnh báo.",
+   "translation": "Dịch: Nếu chúng ta không bỏ rác vào thùng thì trường của chúng ta sẽ không sạch."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu TL8. Why don’t we take regular exercise to stay healthy?",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan suggested ______",
+   "answer": "Lan suggested taking regular exercise to stay healthy.",
+   "acceptedAnswers": [
+    "Lan suggested taking regular exercise to stay healthy.",
+    "taking regular exercise to stay healthy.",
+    "Lan suggested that we take regular exercise to stay healthy.",
+    "that we take regular exercise to stay healthy.",
+    "Lan suggested that we should take regular exercise to stay healthy.",
+    "that we should take regular exercise to stay healthy."
+   ],
+   "explanation": "Mẫu câu rủ rê Why don't we + V được chuyển sang gián tiếp bằng suggest + V-ing khi không nêu rõ chủ ngữ phụ. Trong chương trình phổ thông cũng chấp nhận mệnh đề that với (should) + V nguyên mẫu.",
+   "hint": "Dùng cấu trúc tường thuật lời đề nghị với suggest + V-ing hoặc suggest (that) + S + (should) + V.",
+   "translation": "Dịch: Lan đề nghị tập thể dục đều đặn để giữ gìn sức khỏe."
+  }
+ ]
+}

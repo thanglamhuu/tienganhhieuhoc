@@ -1,0 +1,105 @@
+{
+ "title": "Câu 35–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 35. I decided to reduce fast food and start cooking my own meals.",
+   "keyword": "",
+   "secondSentenceTemplate": "I decided to cut ______",
+   "answer": "I decided to cut down on fast food and start cooking my own meals.",
+   "acceptedAnswers": [
+    "I decided to cut down on fast food and start cooking my own meals.",
+    "down on fast food and start cooking my own meals."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Bạc Liêu (đề chính thức, mã đề 208, thi ngày 22/5/2025)\nCụm 'cut down on + N/V-ing' nghĩa là cắt giảm, tương đương với 'reduce'. Các vế còn lại giữ nguyên nghĩa và cấu trúc.",
+   "hint": "Dùng cụm động từ (phrasal verb) có nghĩa tương đương với 'reduce' (cắt giảm).",
+   "translation": "Dịch: Tôi đã quyết định cắt giảm đồ ăn nhanh và bắt đầu tự nấu ăn."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Some people like to watch the weather forecast program. It broadcasts at 8:00 p.m. every day.",
+   "keyword": "",
+   "secondSentenceTemplate": "The weather forecast program which ______",
+   "answer": "The weather forecast program which some people like to watch broadcasts at 8:00 p.m. every day.",
+   "acceptedAnswers": [
+    "The weather forecast program which some people like to watch broadcasts at 8:00 p.m. every day.",
+    "some people like to watch broadcasts at 8:00 p.m. every day."
+   ],
+   "explanation": "'which' thay thế cho 'the weather forecast program' làm tân ngữ của 'watch', nên mệnh đề 'some people like to watch' đứng ngay sau nó. Động từ chính 'broadcasts' chia theo chủ ngữ số ít.",
+   "hint": "Dùng đại từ quan hệ 'which' làm tân ngữ cho động từ trong mệnh đề phụ, giữ động từ chính chia ở cuối.",
+   "translation": "Dịch: Chương trình dự báo thời tiết mà một số người thích xem phát sóng lúc 8 giờ tối mỗi ngày."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 37. Place more garbage bins around here or people will throw trash on the ground.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you don’t place more garbage bins around here, people will throw trash on the ground.",
+   "acceptedAnswers": [
+    "If you don’t place more garbage bins around here, people will throw trash on the ground.",
+    "don’t place more garbage bins around here, people will throw trash on the ground.",
+    "If you don't place more garbage bins around here, people will throw trash on the ground.",
+    "don't place more garbage bins around here, people will throw trash on the ground.",
+    "If you place more garbage bins around here, people will not throw trash on the ground.",
+    "place more garbage bins around here, people will not throw trash on the ground.",
+    "If you place more garbage bins around here, people won't throw trash on the ground.",
+    "place more garbage bins around here, people won't throw trash on the ground.",
+    "If you place more garbage bins around here, people won’t throw trash on the ground.",
+    "place more garbage bins around here, people won’t throw trash on the ground."
+   ],
+   "explanation": "Câu điều kiện loại 1 có cấu trúc If + S + V(hiện tại đơn), S + will/won't + V. Phủ định vế điều kiện tương đương với khẳng định vế kết quả (hoặc ngược lại) để giữ đúng nghĩa gốc.",
+   "hint": "Chuyển câu mệnh lệnh nối với 'or' thành câu điều kiện loại 1 diễn tả kết quả thực tế.",
+   "translation": "Dịch: Nếu bạn không đặt thêm thùng rác quanh đây, mọi người sẽ vứt rác xuống đất."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 38. “Will you visit some natural wonders overseas this summer?”",
+   "keyword": "",
+   "secondSentenceTemplate": "Mi asked Nam whether ______",
+   "answer": "Mi asked Nam whether he would visit some natural wonders overseas that summer.",
+   "acceptedAnswers": [
+    "Mi asked Nam whether he would visit some natural wonders overseas that summer.",
+    "he would visit some natural wonders overseas that summer."
+   ],
+   "explanation": "Khi chuyển sang câu gián tiếp, đổi 'will' thành 'would', 'you' thành 'he', 'this summer' thành 'that summer' và đưa về trật tự khẳng định (S + V).",
+   "hint": "Dùng cấu trúc tường thuật câu hỏi Yes/No với 'whether', lùi thì 'will' thành 'would' và đổi 'this' thành 'that'.",
+   "translation": "Dịch: Mi hỏi Nam liệu mùa hè năm đó cậu ấy có đi thăm một số kỳ quan thiên nhiên ở nước ngoài không."
+  },
+  {
+   "id": "e5_5",
+   "number": 5,
+   "firstSentence": "Câu 39. Let’s use electricity economically.",
+   "keyword": "",
+   "secondSentenceTemplate": "What about ______",
+   "answer": "What about using electricity economically?",
+   "acceptedAnswers": [
+    "What about using electricity economically?",
+    "using electricity economically?"
+   ],
+   "explanation": "Cấu trúc 'What about + V-ing...?' dùng để đưa ra lời đề nghị, tương đương nghĩa với 'Let's + V...'.",
+   "hint": "Dùng mẫu câu gợi ý với 'What about + V-ing' thay cho 'Let's + V'.",
+   "translation": "Dịch: Sử dụng điện tiết kiệm thì sao?"
+  },
+  {
+   "id": "e5_6",
+   "number": 6,
+   "firstSentence": "Câu 40. The kitchen is small. However, it is beautifully designed.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the kitchen is small, it is beautifully designed.",
+   "acceptedAnswers": [
+    "Although the kitchen is small, it is beautifully designed.",
+    "the kitchen is small, it is beautifully designed."
+   ],
+   "explanation": "'Although' đi kèm một mệnh đề đầy đủ (S + V), thay thế cho trạng từ liên kết 'However' để diễn tả hai ý trái ngược nhau.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ 'Although' nối hai mệnh đề tương phản.",
+   "translation": "Dịch: Mặc dù nhà bếp nhỏ nhưng nó được thiết kế rất đẹp."
+  }
+ ]
+}

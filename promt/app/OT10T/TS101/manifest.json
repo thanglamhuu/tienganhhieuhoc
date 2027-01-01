@@ -1,0 +1,57 @@
+{
+ "lesson": "[Sóc Trăng] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Sóc Trăng",
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Sóc Trăng năm học 2024–2025: ngữ âm, trắc nghiệm, dạng từ, đọc điền từ, đọc hiểu trả lời câu hỏi, kết hợp câu, viết lại câu, sắp xếp từ, tìm lỗi sai; 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–24. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–27. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–32. Đọc điền từ: Pia cakes"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–37. Đọc hiểu, trả lời câu hỏi: J.K. Rowling and the Harry Potter books"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 38–40. Kết hợp câu với từ cho sẵn"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–45. Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–47. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 48–50. Tìm lỗi sai"
+  }
+ ]
+}

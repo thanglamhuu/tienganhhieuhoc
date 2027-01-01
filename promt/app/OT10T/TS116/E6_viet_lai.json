@@ -1,0 +1,39 @@
+{
+ "title": "Câu 35–36. Sắp xếp nhóm từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, viết tiếp sau phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 35. Nuclear power / to our environment / but also dangerous / is not only expensive / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Nuclear power ______",
+   "answer": "Nuclear power is not only expensive but also dangerous to our environment.",
+   "acceptedAnswers": [
+    "Nuclear power is not only expensive but also dangerous to our environment.",
+    "is not only expensive but also dangerous to our environment.",
+    "Nuclear power isn't only expensive but also dangerous to our environment.",
+    "isn't only expensive but also dangerous to our environment."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT TP.HCM (đề chính thức, thi ngày 06/6/2023)\nCấu trúc \"not only + adj + but also + adj\" nhấn mạnh hai đặc điểm của năng lượng hạt nhân. Cụm \"to our environment\" đặt ở cuối câu để chỉ tác động lên môi trường.",
+   "hint": "Dùng cấu trúc tương quan \"not only ... but also ...\" để nối hai tính từ bổ nghĩa cho chủ ngữ trước cụm giới từ chỉ đối tượng tác động.",
+   "translation": "Dịch: Năng lượng hạt nhân không chỉ đắt đỏ mà còn nguy hiểm đối với môi trường của chúng ta."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 36. The host band / a mashup of their hit songs / started off the concert / by presenting / .",
+   "keyword": "",
+   "secondSentenceTemplate": "The host band ______",
+   "answer": "The host band started off the concert by presenting a mashup of their hit songs.",
+   "acceptedAnswers": [
+    "The host band started off the concert by presenting a mashup of their hit songs.",
+    "started off the concert by presenting a mashup of their hit songs."
+   ],
+   "explanation": "\"Start off\" nghĩa là bắt đầu/mở màn, đi kèm \"by presenting\" chỉ phương tiện hoặc hành động thực hiện. Cụm tân ngữ \"a mashup of their hit songs\" giữ nguyên trật tự bổ ngữ.",
+   "hint": "Dùng cụm động từ \"start off + tân ngữ\" kết hợp với giới từ \"by + V-ing\" để diễn tả cách thức mở màn sự kiện.",
+   "translation": "Dịch: Ban nhạc chủ nhà đã mở màn buổi hòa nhạc bằng cách trình diễn một bản mashup các ca khúc hit của họ."
+  }
+ ]
+}

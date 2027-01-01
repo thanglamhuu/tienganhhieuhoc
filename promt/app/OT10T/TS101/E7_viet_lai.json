@@ -1,0 +1,60 @@
+{
+ "title": "Câu 38–40. Kết hợp câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một, dùng từ trong ngoặc.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 38. Long forgot to bring his raincoat. Therefore, he got wet. (BECAUSE)",
+   "keyword": "",
+   "secondSentenceTemplate": "Long ______",
+   "answer": "Long got wet because he forgot to bring his raincoat.",
+   "acceptedAnswers": [
+    "Long got wet because he forgot to bring his raincoat.",
+    "got wet because he forgot to bring his raincoat."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Sóc Trăng (đề chính thức)\nLiên từ because đứng trước mệnh đề nguyên nhân (S + V) và không cần dấu phẩy khi đứng giữa câu. Cấu trúc này thay thế cho cặp 'Therefore...'.",
+   "hint": "Dùng liên từ 'because' trước mệnh đề chỉ nguyên nhân để nối hai câu.",
+   "translation": "Dịch: Long bị ướt vì anh ấy quên mang áo mưa."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 39. Miss Jenny spoke slowly. However, I didn't understand what she was saying. (ALTHOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although Miss Jenny spoke slowly, I didn't understand what she was saying.",
+   "acceptedAnswers": [
+    "Although Miss Jenny spoke slowly, I didn't understand what she was saying.",
+    "Miss Jenny spoke slowly, I didn't understand what she was saying.",
+    "Although Miss Jenny spoke slowly, I did not understand what she was saying.",
+    "Miss Jenny spoke slowly, I did not understand what she was saying."
+   ],
+   "explanation": "Although + S + V diễn tả sự tương phản và khi đứng đầu câu cần có dấu phẩy ngăn cách với mệnh đề chính. Cách viết này thay thế cho 'However'.",
+   "hint": "Dùng liên từ nhượng bộ 'Although' ở đầu câu theo sau là mệnh đề đầy đủ.",
+   "translation": "Dịch: Mặc dù cô Jenny nói chậm, tôi vẫn không hiểu cô ấy đang nói gì."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 40. Don't eat too much sugar. Otherwise, you will get health problems. (IF)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you eat too much sugar, you will get health problems.",
+   "acceptedAnswers": [
+    "If you eat too much sugar, you will get health problems.",
+    "you eat too much sugar, you will get health problems.",
+    "If you don't eat too much sugar, you won't get health problems.",
+    "you don't eat too much sugar, you won't get health problems.",
+    "If you do not eat too much sugar, you won't get health problems.",
+    "you do not eat too much sugar, you won't get health problems.",
+    "If you don't eat too much sugar, you will not get health problems.",
+    "you don't eat too much sugar, you will not get health problems."
+   ],
+   "explanation": "Mệnh đề điều kiện loại 1 dùng thì hiện tại đơn sau If và mệnh đề chính dùng will + V nguyên mẫu. Câu này chuyển đổi từ mệnh lệnh kép với Otherwise.",
+   "hint": "Dùng câu điều kiện loại 1 (If + hiện tại đơn, will + V) để diễn tả kết quả có thể xảy ra.",
+   "translation": "Dịch: Nếu bạn ăn quá nhiều đường, bạn sẽ gặp các vấn đề về sức khỏe."
+  }
+ ]
+}

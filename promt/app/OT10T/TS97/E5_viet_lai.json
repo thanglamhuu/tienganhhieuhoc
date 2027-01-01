@@ -1,0 +1,75 @@
+{
+ "title": "Phần V (câu 1–4). Đọc hiểu: Giraffes",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn (câu 1–2: không quá ba từ).",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Where do giraffes live?",
+   "keyword": "",
+   "secondSentenceTemplate": "They live in ______",
+   "answer": "They live in eastern Africa.",
+   "acceptedAnswers": [
+    "They live in eastern Africa.",
+    "eastern Africa."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Long An (đề chính thức, công lập, thi ngày 06/6/2024)\nCâu hỏi Wh- về nơi chốn được trả lời bằng cụm giới từ chỉ địa điểm lấy trực tiếp từ đoạn 1.",
+   "hint": "Dùng cấu trúc trả lời trực tiếp địa điểm theo thông tin đoạn văn đầu tiên.",
+   "translation": "Dịch: Chúng sống ở miền Đông châu Phi."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. What do giraffes look like?",
+   "keyword": "",
+   "secondSentenceTemplate": "They have a short body, but their ______",
+   "answer": "They have a short body, but their legs and neck are very long.",
+   "acceptedAnswers": [
+    "They have a short body, but their legs and neck are very long.",
+    "legs and neck are very long.",
+    "They have a short body, but their neck and legs are very long.",
+    "neck and legs are very long."
+   ],
+   "explanation": "Liên từ 'but' nối hai vế tương phản, sau 'their' cần danh từ ghép hoặc cụm danh từ làm chủ ngữ cho động từ 'are'.",
+   "hint": "Hoàn chỉnh mệnh đề tương phản với tính từ mô tả độ dài của chân và cổ.",
+   "translation": "Dịch: Chúng có thân ngắn, nhưng chân và cổ của chúng rất dài."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 3. What do giraffes use to watch for danger?",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They use their good eyesight to watch for danger.",
+   "acceptedAnswers": [
+    "They use their good eyesight to watch for danger.",
+    "use their good eyesight to watch for danger.",
+    "They use their good eyesight.",
+    "use their good eyesight.",
+    "They use their eyesight to watch for danger.",
+    "use their eyesight to watch for danger."
+   ],
+   "explanation": "Động từ 'use' kết hợp với tân ngữ chỉ giác quan và động từ nguyên mẫu có 'to' để diễn đạt mục đích quan sát nguy hiểm.",
+   "hint": "Dùng cấu trúc 'use + N + to V' để nêu công cụ và mục đích cảnh giác.",
+   "translation": "Dịch: Chúng dùng thị lực tốt để canh chừng nguy hiểm."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 4. How long can a newborn usually follow its mother?",
+   "keyword": "",
+   "secondSentenceTemplate": "A newborn ______",
+   "answer": "A newborn can usually follow its mother around within hours.",
+   "acceptedAnswers": [
+    "A newborn can usually follow its mother around within hours.",
+    "can usually follow its mother around within hours.",
+    "A newborn can usually follow its mother within hours.",
+    "can usually follow its mother within hours."
+   ],
+   "explanation": "Câu trả lời giữ cấu trúc 'S + modal verb + adv + V' và thêm cụm trạng ngữ chỉ thời gian ngắn sau khi sinh.",
+   "hint": "Giữ nguyên động từ khuyết thiếu 'can' và trạng từ tần suất 'usually' theo đoạn 3.",
+   "translation": "Dịch: Con non thường có thể đi theo mẹ trong vòng vài giờ."
+  }
+ ]
+}

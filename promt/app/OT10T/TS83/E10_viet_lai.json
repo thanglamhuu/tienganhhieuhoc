@@ -1,0 +1,82 @@
+{
+ "title": "Câu 46–50. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, có dùng từ trong ngoặc (không đổi dạng từ đó).",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 46. My sister often collected dolls when she was young. (USED)",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister ______",
+   "answer": "My sister used to collect dolls when she was young.",
+   "acceptedAnswers": [
+    "My sister used to collect dolls when she was young.",
+    "used to collect dolls when she was young."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa (đề chính thức, thi ngày 03/6/2025)\nCấu trúc 'used to + V-inf' diễn tả hành động lặp lại nhiều lần trong quá khứ nhưng nay không còn. 'often collected' chuyển thành 'used to collect' là chuẩn xác.",
+   "hint": "Dùng cụm động từ chỉ thói quen trong quá khứ đã chấm dứt theo sau bởi động từ nguyên mẫu.",
+   "translation": "Dịch: Chị gái tôi thường sưu tầm búp bê khi còn nhỏ."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 47. I know a Japanese restaurant. The restaurant serves excellent sushi. (WHICH)",
+   "keyword": "",
+   "secondSentenceTemplate": "I know ______",
+   "answer": "I know a Japanese restaurant which serves excellent sushi.",
+   "acceptedAnswers": [
+    "I know a Japanese restaurant which serves excellent sushi.",
+    "a Japanese restaurant which serves excellent sushi."
+   ],
+   "explanation": "Đại từ quan hệ 'which' thay thế cho 'a Japanese restaurant' và làm chủ ngữ cho động từ 'serves'. Câu ghép gọn và giữ nguyên nghĩa gốc.",
+   "hint": "Nối hai câu bằng mệnh đề quan hệ xác định dùng đại từ thay thế cho danh từ chỉ vật.",
+   "translation": "Dịch: Tôi biết một nhà hàng Nhật Bản phục vụ món sushi rất ngon."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 48. The worker was so lazy that no manager wanted to hire him. (SUCH)",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was such a lazy worker that no manager wanted to hire him.",
+   "acceptedAnswers": [
+    "He was such a lazy worker that no manager wanted to hire him.",
+    "such a lazy worker that no manager wanted to hire him."
+   ],
+   "explanation": "Cấu trúc 'such + a + adj + singular countable noun + that' diễn tả nguyên nhân - kết quả. Đáp án đổi chủ ngữ thành 'He' và dùng đúng 'such a lazy worker'.",
+   "hint": "Chuyển 'so ... that' sang cấu trúc 'such + (a/an) + adj + noun + that'.",
+   "translation": "Dịch: Anh ấy là một công nhân lười biếng đến mức không quản lý nào muốn thuê."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 49. They had no bread left when I came to the local bakery yesterday. (RAN)",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They had run out of bread when I came to the local bakery yesterday.",
+   "acceptedAnswers": [
+    "They had run out of bread when I came to the local bakery yesterday.",
+    "had run out of bread when I came to the local bakery yesterday."
+   ],
+   "explanation": "'had no bread left' tương đương 'had run out of bread' (đã hết sạch bánh mì). Thì quá khứ hoàn thành phù hợp vì xảy ra trước 'when I came'.",
+   "hint": "Dùng cụm động từ 'run out of' chia ở thì quá khứ hoàn thành để diễn tả hành động xảy ra trước một mốc quá khứ.",
+   "translation": "Dịch: Họ đã hết bánh mì khi tôi đến tiệm bánh địa phương hôm qua."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 50. The aim of this charity organization is to prioritize the needs of street children. (GIVE)",
+   "keyword": "",
+   "secondSentenceTemplate": "The aim of this charity organization is ______",
+   "answer": "The aim of this charity organization is to give priority to the needs of street children.",
+   "acceptedAnswers": [
+    "The aim of this charity organization is to give priority to the needs of street children.",
+    "to give priority to the needs of street children."
+   ],
+   "explanation": "Cụm 'to give priority to something' tương đương nghĩa với 'to prioritize something'. Cấu trúc sau 'is' giữ nguyên 'to give priority to' là chính xác.",
+   "hint": "Dùng cụm danh từ cố định 'give priority to' thay cho động từ 'prioritize'.",
+   "translation": "Dịch: Mục đích của tổ chức từ thiện này là ưu tiên nhu cầu của trẻ em đường phố."
+  }
+ ]
+}

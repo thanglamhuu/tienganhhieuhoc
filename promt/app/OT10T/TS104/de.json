@@ -1,0 +1,621 @@
+{
+ "lesson": "[Thái Bình] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thái Bình (mã đề 701)",
+ "order": 869,
+ "description": "Đề chính thức tuyển sinh vào 10 THPT Thái Bình năm học 2024–2025 (mã đề 701, dành cho tất cả thí sinh): 50 câu trắc nghiệm, 60 phút.",
+ "source": "Đề chính thức Sở GD&ĐT Thái Bình 2024",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THÁI BÌNH – ĐỀ THI CHÍNH THỨC – ĐỀ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2024-2025, MÔN THI: TIẾNG ANH (Dành cho tất cả các thí sinh)”, mã đề 701 → gắn nhãn chính thức (đề chung, không phải đề chuyên).",
+  "Đáp án theo bảng đáp án kèm đề (trang 5). Gạch chân đọc từ PDF bằng PyMuPDF.",
+  "BỎ câu 22: thân câu in sai (“Last month he came back to my hometown ___ six years studying abroad.” với phương án come/came/are coming/have come, đáp án B) → chỗ trống không khớp phương án, không xác định được câu gốc.",
+  "Câu 6: đáp án của Sở ghi A (do you) là sai rõ ràng (câu khẳng định “You have lunch…” → đuôi “don't you”), đã sửa thành B.",
+  "Câu 9: đề in phương án B và D trùng nhau (“from”), đã bỏ D (còn 3 phương án); đáp án A giữ nguyên.",
+  "Đề còn 49 câu, 60 phút."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701) ⚠️ Đáp án của Sở ghi A (do you); mệnh đề chính khẳng định với động từ thường nên câu hỏi đuôi đúng ngữ pháp là B (don't you).",
+   "4": "⚠️ Đề gốc in phương án B và D trùng nhau (“from”), đã bỏ D."
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Thái Bình (đề chính thức, mã đề 701)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–5. Ngữ âm (phát âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "<u>k</u>nife",
+      "<u>k</u>nee",
+      "<u>k</u>now",
+      "<u>k</u>ey"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2.",
+     [
+      "arriv<u>ed</u>",
+      "follow<u>ed</u>",
+      "visit<u>ed</u>",
+      "pray<u>ed</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3.",
+     [
+      "h<u>i</u>t",
+      "t<u>i</u>me",
+      "s<u>i</u>lk",
+      "r<u>i</u>d"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "wonder<u>s</u>",
+      "problem<u>s</u>",
+      "region<u>s</u>",
+      "district<u>s</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5.",
+     [
+      "<u>ch</u>air",
+      "<u>ch</u>oose",
+      "s<u>ch</u>ool",
+      "tea<u>ch</u>"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 6–26. Hoàn thành câu",
+   "instruction": "Chọn từ / cụm từ phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 6. You have lunch with your family on Sundays, ___?",
+     [
+      "do you",
+      "don't you",
+      "have you",
+      "haven't you"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Where is the money ___ I gave you yesterday?",
+     [
+      "that",
+      "whom",
+      "who",
+      "where"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. A new sports complex ___ in our area next year.",
+     [
+      "will be building",
+      "has been built",
+      "will build",
+      "will be built"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. The Dien Bien Phu Campaign ended ___ 7th May, 1954.",
+     [
+      "on",
+      "from",
+      "in"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. After changing trains three times, we arrived at our ___ in the end.",
+     [
+      "tourism",
+      "package",
+      "destination",
+      "departure"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. This job requires people to work ___ together.",
+     [
+      "harmonious",
+      "harmoniously",
+      "harmony",
+      "harmonize"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Lily's mother bought her an ___ watch as a birthday gift.",
+     [
+      "blue Italian expensive",
+      "expensive Italian blue",
+      "Italian expensive blue",
+      "expensive blue Italian"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. We were ___ by the twenty-hour train journey to the beach.",
+     [
+      "exhausting",
+      "exhausted",
+      "exhaust",
+      "exhaustion"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. If she knew Japanese, they ___ her a good position in the company. In fact, she doesn't know.",
+     [
+      "would offer",
+      "wouldn't offer",
+      "will offer",
+      "won't offer"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. Nam wishes there ___ a swimming pool in his area so that he can go swimming in the summer.",
+     [
+      "is",
+      "were",
+      "will be",
+      "has been"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Talking to ___ speakers is a great way to improve your listening and speaking skills.",
+     [
+      "strange",
+      "local",
+      "famous",
+      "native"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. He denied ___ contact with the suspect.",
+     [
+      "to having",
+      "to have",
+      "having",
+      "have"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. ___, Joe stays in bed and reads magazines.",
+     [
+      "When it will be raining",
+      "As it will be raining",
+      "While it was raining",
+      "Whenever it rains"
+     ],
+     "D"
+    ],
+    [
+     "Câu 19. Singing English songs ___ a good way to learn English.",
+     [
+      "have been",
+      "is",
+      "are",
+      "were"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. I can't come now ___ the children are ill, and I have to look after them.",
+     [
+      "and",
+      "for",
+      "so",
+      "because"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. Normally, planes ___ on time but today there are delays due to the foggy weather.",
+     [
+      "bring about",
+      "get over",
+      "put on",
+      "take off"
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. Do you expect me ___ it to you a second time?",
+     [
+      "to explain",
+      "to explaining",
+      "explaining",
+      "explain"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Why don't you ___ a break? You've been working so hard recently.",
+     [
+      "bring",
+      "take",
+      "get",
+      "give"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. You ___ go out late at night. It may be dangerous.",
+     [
+      "can",
+      "must",
+      "shouldn't",
+      "should"
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. Ba wants to become ___ doctor, so he is focusing on studying Maths, Chemistry, and Biology.",
+     [
+      "the",
+      "no article",
+      "an",
+      "a"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 27–28. Từ đồng nghĩa",
+   "instruction": "Chọn từ / cụm từ GẦN nghĩa nhất với phần gạch chân.",
+   "items": [
+    [
+     "Câu 27. Many English words have been <u>simplified</u> over the centuries so that everyone can learn to use them.",
+     [
+      "decreased",
+      "increased",
+      "made more difficult",
+      "made easier"
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. She lives in a <u>picturesque</u> village in the North of the country with marvelous green mountains and borderless paddy fields.",
+     [
+      "modern",
+      "beautiful",
+      "nearby",
+      "noisy"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 29–30. Từ trái nghĩa",
+   "instruction": "Chọn từ / cụm từ TRÁI nghĩa với phần gạch chân.",
+   "items": [
+    [
+     "Câu 29. When preparing meals, you need to think about <u>variety</u> and taste as well as nutritional value.",
+     [
+      "advantage",
+      "similarity",
+      "diversity",
+      "arrangement"
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. I don't want to <u>break the bank on</u> this vacation, so I'm looking for affordable accommodation.",
+     [
+      "give away money",
+      "lend the bank money",
+      "borrow money from a bank",
+      "save money"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 31–32. Giao tiếp",
+   "instruction": "Chọn câu đáp phù hợp nhất.",
+   "items": [
+    [
+     "Câu 31. Rosy and Mitchell are talking about online learning.\n- Rosy: \"Online learning seems to be the best solution now.\"\n- Mitchell: \"___. It helps students keep learning while schools are closed.\"",
+     [
+      "You can say that again",
+      "I don't think that's a good idea.",
+      "I'm not sure",
+      "You must be kidding."
+     ],
+     "A"
+    ],
+    [
+     "Câu 32. At the party, Maive is thanking Liam for his birthday present.\n- Maive: \"Thanks for the dress. I've been looking for it for months.\"\n- Liam: \"___\"",
+     [
+      "I'm glad you like it.",
+      "I like reading books.",
+      "Sorry, I don't know.",
+      "Thank you for looking for it."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 33–35. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa.",
+   "items": [
+    [
+     "Câu 33. I <u>catch</u> a <u>cold</u> in school <u>a few</u> days ago and have been ill ever <u>since</u>.",
+     [
+      "a few",
+      "catch",
+      "cold",
+      "since"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. E-books are becoming <u>more</u> and more <u>popular</u> nowadays <u>because</u> of <u>its</u> convenience.",
+     [
+      "popular",
+      "because",
+      "its",
+      "more"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. Her grandfather is <u>forgettable</u> and often <u>repeats</u> <u>himself</u> when he <u>tells</u> a story.",
+     [
+      "himself",
+      "tells",
+      "forgettable",
+      "repeats"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 36–40. Đọc điền từ: Natural resources",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ phù hợp cho mỗi chỗ trống.",
+   "passage": "Natural resources are the useful things that occur (36) ___ in the environment. Some examples are oil, water, and trees. Humans use natural resources for every part of their lives, so we all must take care of them wisely.\n\nResources can be divided (37) ___ renewable and non-renewable resources. The difference is whether the resource recovers naturally over time. Renewable resources are usually living things like animals or plants. For example, trees are a renewable resource because they grow soon again after we cut them down. But oil is a non-renewable resource because it takes millions of years (38) ___ again.\n\nWe must try to save the non-renewable resources because once they are used up, we cannot get more. Natural resources can be traded between countries. They can create (39) ___ wealth for resource-rich countries. For example, Saudi Arabia, Iran, and Kuwait in the Middle East have a large amount of petroleum. They (40) ___ it to other countries and make good money.",
+   "items": [
+    [
+     "Câu 36. Chỗ trống (36)",
+     [
+      "naturally",
+      "nature",
+      "natural",
+      "naturalism"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. Chỗ trống (37)",
+     [
+      "from",
+      "between",
+      "into",
+      "for"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. Chỗ trống (38)",
+     [
+      "forms",
+      "to form",
+      "forming",
+      "form"
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. Chỗ trống (39)",
+     [
+      "a few",
+      "many",
+      "a lot of",
+      "few"
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. Chỗ trống (40)",
+     [
+      "manufacture",
+      "import",
+      "export",
+      "produce"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 41–45. Đọc hiểu: Travel advice",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng.",
+   "passage": "The price of holidays can fluctuate a great deal throughout the year, so you can save a lot if you are flexible with your travel dates and avoid peak holiday times. It can be also cheaper if you book well in advance. Before your departure, make sure you get as much information about your destination as you can. Find out if you require any special visas or permits to travel there. Think about spending money as well. Will you be able to access your own money easily enough or will you need to take cash with you? Think about eating larger lunches and smaller evening meals to help your money go further, as lunch is generally cheaper. Make sure that you keep sufficient identification with you at all times. It may also help to email a copy of your passport details to yourself, in case it is lost or stolen. Label your suitcases clearly so that they can be easily identified as yours. It can be useful to store a copy of your itinerary in a prominent place in your suitcase so that the airline will know where to find you if your luggage gets lost. Be sure to pack any medication or other essential items in your hand luggage. If your flight is delayed, or your luggage is lost, these can be difficult to obtain in an airport or foreign country.",
+   "items": [
+    [
+     "Câu 41. Which can be the best title for the passage?",
+     [
+      "Travel Advice",
+      "How to Adjust Travel Dates",
+      "Protect Your Luggage",
+      "Travel Procedures"
+     ],
+     "A"
+    ],
+    [
+     "Câu 42. Which one of these is NOT advisable according to the passage?",
+     [
+      "Saving money by not having dinner",
+      "Always bringing along identification",
+      "Applying for visas if necessary",
+      "Searching for information about your destination"
+     ],
+     "A"
+    ],
+    [
+     "Câu 43. According to the passage, your luggage should be ___.",
+     [
+      "tagged in case of being lost",
+      "painted a bright color",
+      "packed with your passport",
+      "stored in a safe place"
+     ],
+     "A"
+    ],
+    [
+     "Câu 44. The word \"delayed\" in the paragraph is closest in meaning to ___.",
+     [
+      "broke up",
+      "turned on",
+      "made out",
+      "put off"
+     ],
+     "D"
+    ],
+    [
+     "Câu 45. It can be inferred from the passage that ___.",
+     [
+      "larger lunches cost more than smaller ones",
+      "you must always take cash with you",
+      "you can't get back your lost luggage overseas",
+      "travelling may cost more in the peak season"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Câu 46–48. Câu gần nghĩa",
+   "instruction": "Chọn câu gần nghĩa nhất với câu đã cho.",
+   "items": [
+    [
+     "Câu 46. Alfred said to John, \"I didn't use your computer! Someone else did, not me.\"",
+     [
+      "Alfred refused he had used John's computer, saying that someone else had.",
+      "Alfred told John that he had used his computer, saying that someone else had.",
+      "Alfred denied having used John's computer, saying that someone else had.",
+      "Alfred said John he hadn't used his computer, saying that someone else had."
+     ],
+     "C"
+    ],
+    [
+     "Câu 47. People say that the American women are used to living independently.",
+     [
+      "The American women are said that they used to live independently.",
+      "The American women are said to be used to living independently.",
+      "It is said that the American women are used to live independently.",
+      "It was said that the American women are used to living independently."
+     ],
+     "B"
+    ],
+    [
+     "Câu 48. Watching a movie at the cinema is much better than watching it on television.",
+     [
+      "Watching a movie on television is the worst way to watch a movie.",
+      "Watching a movie on television is as good as watching a movie at the cinema.",
+      "Watching a movie on television isn't as good as watching a movie at the cinema.",
+      "Watching a movie at the cinema is the best way to watch a movie."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Câu 49–50. Kết hợp câu",
+   "instruction": "Chọn câu kết hợp đúng nhất mỗi cặp câu.",
+   "items": [
+    [
+     "Câu 49. The old man is working in this factory. I borrowed his bicycle yesterday.",
+     [
+      "The old man whom I borrowed his bicycle yesterday is working in this factory.",
+      "The old man whom is working in this factory, I borrowed his bicycle yesterday.",
+      "The old man whose bicycle I borrowed yesterday is working in this factory.",
+      "The old man is working in this factory which I borrowed his bicycle yesterday."
+     ],
+     "C"
+    ],
+    [
+     "Câu 50. Try to work hard. Otherwise, you will fail the final exam.",
+     [
+      "Unless you try to work hard, you will fail the final exam.",
+      "Unless you don't try to work hard, you will fail the final exam.",
+      "If you try to work hard, you will fail the final exam.",
+      "As long as you try to work hard, you will fail the final exam."
+     ],
+     "A"
+    ]
+   ]
+  }
+ ]
+}

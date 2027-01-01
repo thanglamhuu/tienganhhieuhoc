@@ -1,0 +1,82 @@
+{
+ "title": "Câu 41–45. Sắp xếp từ thành câu hoàn chỉnh",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ cho sẵn thành câu hoàn chỉnh (bắt đầu bằng phần cho sẵn).",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 41. more / Your school / beautiful / is / than / mine.",
+   "keyword": "",
+   "secondSentenceTemplate": "Your school ______",
+   "answer": "Your school is more beautiful than mine.",
+   "acceptedAnswers": [
+    "Your school is more beautiful than mine.",
+    "is more beautiful than mine."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Hà Nam (đề chính thức)\nSắp xếp theo trật tự chủ ngữ 'Your school', động từ 'is', cụm so sánh hơn 'more beautiful than' và đại từ sở hữu 'mine' (= my school).",
+   "hint": "Dùng cấu trúc so sánh hơn với tính từ dài: S1 + be + more + adj + than + đại từ sở hữu.",
+   "translation": "Dịch: Trường của bạn đẹp hơn trường của tôi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 42. he / The / moulded / the clay / could / make / artisan / so that / a mask.",
+   "keyword": "",
+   "secondSentenceTemplate": "The artisan ______",
+   "answer": "The artisan moulded the clay so that he could make a mask.",
+   "acceptedAnswers": [
+    "The artisan moulded the clay so that he could make a mask.",
+    "moulded the clay so that he could make a mask."
+   ],
+   "explanation": "Sau chủ ngữ 'The artisan' là động từ quá khứ 'moulded' và tân ngữ 'the clay'. Phần còn lại nối bằng 'so that' để chỉ mục đích tạo ra chiếc mặt nạ.",
+   "hint": "Dùng mệnh đề chỉ mục đích với 'so that + S + could + V'.",
+   "translation": "Dịch: Người thợ thủ công đã nặn đất sét để có thể làm một chiếc mặt nạ."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 43. that / was / you / gained / glad / the scholarship. / I",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I was glad that you gained the scholarship.",
+   "acceptedAnswers": [
+    "I was glad that you gained the scholarship.",
+    "was glad that you gained the scholarship."
+   ],
+   "explanation": "Đặt chủ ngữ 'I', cụm 'was glad' rồi đến mệnh đề 'that you gained the scholarship' để diễn tả sự vui mừng trước một việc đã xảy ra.",
+   "hint": "Dùng cấu trúc tính từ chỉ cảm xúc theo sau bởi mệnh đề danh từ: S + be + glad + (that) + S + V.",
+   "translation": "Dịch: Tôi rất vui vì bạn đã giành được học bổng."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 44. bare-footed / used to wear / Children in the past / to school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Children in the past ______",
+   "answer": "Children in the past used to wear bare-footed to school.",
+   "acceptedAnswers": [
+    "Children in the past used to wear bare-footed to school.",
+    "used to wear bare-footed to school."
+   ],
+   "explanation": "⚠️ Đáp án gốc “Children in the past used to wear bare-footed to school.” là cách duy nhất ghép các cụm cho sẵn nhưng không chuẩn (tự nhiên là “used to go barefoot to school”); giữ theo đáp án.\nCụm 'wear bare-footed' không tự nhiên và sai từ loại trong tiếng Anh. Trong đề chuẩn thường dùng 'go barefoot to school' hoặc 'walk barefoot to school'.",
+   "hint": "Dùng 'used to + V' để nói về thói quen trong quá khứ, kết hợp động từ chỉ sự di chuyển với trạng từ 'barefoot'.",
+   "translation": "Dịch: Trẻ em ngày xưa thường đi chân đất tới trường."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 45. protection / exploration / provide / astronauts / environmental / for / or / spacewalks / life support. / planetary / during / Spacesuits / and",
+   "keyword": "",
+   "secondSentenceTemplate": "Spacesuits ______",
+   "answer": "Spacesuits provide life support and environmental protection for astronauts during spacewalks or planetary exploration.",
+   "acceptedAnswers": [
+    "Spacesuits provide life support and environmental protection for astronauts during spacewalks or planetary exploration.",
+    "provide life support and environmental protection for astronauts during spacewalks or planetary exploration."
+   ],
+   "explanation": "Sau 'Spacesuits provide' là hai danh từ ghép song song nối bằng 'and' ('life support' và 'environmental protection'), tiếp theo là 'for astronauts' và cụm 'during spacewalks or planetary exploration'.",
+   "hint": "Dùng cấu trúc 'provide + tân ngữ (vật) + for + tân ngữ (người)' kèm cụm trạng ngữ chỉ thời điểm/hoàn cảnh.",
+   "translation": "Dịch: Bộ đồ du hành vũ trụ cung cấp hệ thống hỗ trợ sự sống và sự bảo vệ môi trường cho các phi hành gia trong các chuyến đi bộ ngoài không gian hoặc khám phá hành tinh."
+  }
+ ]
+}

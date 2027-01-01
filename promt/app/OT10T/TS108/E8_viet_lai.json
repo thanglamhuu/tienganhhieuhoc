@@ -1,0 +1,41 @@
+{
+ "title": "Câu 41–42. Phần VIII: Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 41. I find it difficult to do this exercise.\n→ It is ___",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is difficult for me to do this exercise.",
+   "acceptedAnswers": [
+    "It is difficult for me to do this exercise.",
+    "difficult for me to do this exercise."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Đà Nẵng (đề chính thức)\nCấu trúc 'It + be + adj + (for + sb) + to V' tương đương với 'find it + adj + to V'. Thêm 'for me' để giữ đúng chủ thể 'I'.",
+   "hint": "Dùng cấu trúc chủ ngữ giả với tính từ và cụm giới từ chỉ người thực hiện hành động.",
+   "translation": "Dịch: Tôi thấy bài tập này thật khó để làm."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 42. Mary asked me: “Are you going to the supermarket?”\n→ Mary asked me ___",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary asked me ______",
+   "answer": "Mary asked me if I was going to the supermarket.",
+   "acceptedAnswers": [
+    "Mary asked me if I was going to the supermarket.",
+    "if I was going to the supermarket.",
+    "Mary asked me whether I was going to the supermarket.",
+    "whether I was going to the supermarket.",
+    "Mary asked me whether or not I was going to the supermarket.",
+    "whether or not I was going to the supermarket."
+   ],
+   "explanation": "Khi tường thuật câu hỏi nghi vấn không có từ để hỏi, dùng 'if' hoặc 'whether'. Hiện tại tiếp diễn 'are going' lùi thành quá khứ tiếp diễn 'was going'.",
+   "hint": "Chuyển câu hỏi Yes/No sang câu tường thuật bằng liên từ phù hợp, lùi thì và đổi đại từ.",
+   "translation": "Dịch: Mary hỏi tôi liệu tôi có đang đi siêu thị hay không."
+  }
+ ]
+}

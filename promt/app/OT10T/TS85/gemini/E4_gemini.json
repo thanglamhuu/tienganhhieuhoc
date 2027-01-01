@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm câu chào và hỏi sở thích mở đầu (**c**), sau đó nối với câu trả lời về sở thích mới (**b**) rồi phản hồi hỏi thể loại (**a**).",
+  "explain": "**A** tạo hội thoại tự nhiên: Mai hỏi sở thích mới (**c**), John trả lời bắt đầu đọc sách (**b**), Mai khen và hỏi thể loại (**a**). Các thứ tự khác phá vỡ quan hệ hỏi – đáp.",
+  "vi": "Mai: Chào John! Gần đây cậu có bắt đầu sở thích mới nào không? – John: Chào Mai! Tớ vừa bắt đầu một sở thích mới là đọc sách. – Mai: Ồ, tuyệt đấy! Cậu thích đọc loại sách nào?"
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Xác định câu chủ đề khái quát (**c**), rồi sắp xếp các từ nối liệt kê theo trình tự **Firstly – Secondly – Finally**.",
+  "explain": "**C** đúng vì **c** giới thiệu việc học chủ động trong lớp học hiện đại, tiếp theo là **b** (*Firstly*), **a** (*Secondly*) và **d** (*Finally*). Các phương án khác đặt sai vị trí câu chủ đề hoặc đảo thứ tự liệt kê.",
+  "vi": "Trong các lớp học hiện đại, học sinh được khuyến khích tham gia học tập chủ động. Đầu tiên, thảo luận lớp khuyến khích tư duy sâu và nêu ý kiến rõ ràng. Thứ hai, làm việc nhóm giúp hợp tác và chia sẻ ý tưởng. Cuối cùng, dùng công nghệ làm bài học thú vị và tương tác hơn."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Trong thư xin thông tin trang trọng, mở đầu bằng mục đích viết thư (**d**), nêu lý do quan tâm và năng lực (**a**, **b**), đề nghị gửi thông tin (**e**) rồi kết thư (**c**).",
+  "explain": "**D** hợp logic nhất: nêu mục đích viết thư (**d**), lý do hứng thú (**a**), kỹ năng phù hợp (**b**), lời đề nghị cung cấp thêm thông tin (**e**) và câu chào kết (**c**). Các đáp án khác đặt **e** quá sớm hoặc tách rời **d** khỏi phần mở đầu.",
+  "vi": "Tôi viết thư này để hỏi thêm thông tin về chương trình du lịch tình nguyện của ABC Travel Group. Chương trình này rất thu hút tôi vì tôi thích học hỏi từ các chuyên gia du lịch. Tôi có kỹ năng giải quyết vấn đề và làm việc nhóm phù hợp với hướng dẫn viên. Tôi sẽ rất cảm kích nếu nhận được thêm thông tin. Tôi mong sớm nhận được phản hồi."
+ },
+ {
+  "n": 4,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng lời rủ đi dạo (**a**), theo sau là lời từ chối vì mệt (**c**), rồi câu hỏi đuôi về giấc ngủ (**d**) và lời giải thích (**b**).",
+  "explain": "**C** mạch lạc vì **a** rủ đi dạo, **c** từ chối do mệt, **d** hỏi lại chuyện thiếu ngủ và **b** giải thích thức trắng chơi game. Các phương án khác đưa câu hỏi về giấc ngủ trước khi biết đối phương mệt.",
+  "vi": "Ari: Này Matt, đi dạo nhé. – Matt: Xin lỗi Ari, hôm nay tớ không muốn đi dạo, tớ mệt quá. – Ari: Đêm qua cậu ngủ không đủ giấc phải không? – Matt: Ừ, tớ thức trắng chơi game với anh/em trai."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Sắp xếp câu chuyện dã ngoại theo trình tự thời gian và mức độ tệ đi: xuất phát (**c**) → đông đúc (**b**) → muỗi đốt (**d**) → trời nóng, thiếu nước (**e**) → dọn về sớm (**a**).",
+  "explain": "**D** đúng diễn biến: mở đầu chuyến dã ngoại (**c**), gặp sự cố hết bàn (**b**), bị muỗi đốt (**d**), cụm \"To make things worse\" tăng nặng vấn đề thời tiết và nước uống (**e**), cuối cùng dọn về và rút ra bài học (**a**). Các phương án khác đảo lộn mốc sự kiện.",
+  "vi": "Một cuối tuần, gia đình tôi đi dã ngoại ở công viên gần nhà. Tuy nhiên, công viên quá đông và không còn bàn. Sau khi tìm được bãi cỏ nhỏ, chúng tôi bị muỗi tấn công. Tệ hơn, trời nóng lên và chúng tôi quên mang thêm nước. Chúng tôi dọn về sớm và rút ra bài học về sự chuẩn bị."
+ }
+]

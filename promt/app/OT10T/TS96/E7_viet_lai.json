@@ -1,0 +1,121 @@
+{
+ "title": "Câu 35–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 35. I don't have enough money to buy this book.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I had enough money to buy this book.",
+   "acceptedAnswers": [
+    "I wish I had enough money to buy this book.",
+    "I had enough money to buy this book."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Lai Châu (đề chính thức, môn chung, thi ngày 25/6/2024)\nCâu gốc diễn tả điều không có thật ở hiện tại nên viết lại bằng I wish + S + V2/ed (had). Giữ nguyên phần tân ngữ chỉ mục đích phía sau.",
+   "hint": "Dùng cấu trúc câu ước cho hiện tại với động từ lùi thì quá khứ đơn.",
+   "translation": "Dịch: Tôi ước mình có đủ tiền để mua cuốn sách này."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Let's collect plastic bags to reduce garbage.",
+   "keyword": "",
+   "secondSentenceTemplate": "She suggests ______",
+   "answer": "She suggests collecting plastic bags to reduce garbage.",
+   "acceptedAnswers": [
+    "She suggests collecting plastic bags to reduce garbage.",
+    "collecting plastic bags to reduce garbage.",
+    "She suggests that we collect plastic bags to reduce garbage.",
+    "that we collect plastic bags to reduce garbage.",
+    "She suggests that we should collect plastic bags to reduce garbage.",
+    "that we should collect plastic bags to reduce garbage."
+   ],
+   "explanation": "Động từ suggest không dùng to-V mà dùng danh động từ V-ing hoặc mệnh đề giả định có (should) + V nguyên mẫu. Nghĩa gốc rủ rê được giữ nguyên.",
+   "hint": "Dùng cấu trúc gợi ý với suggest + V-ing hoặc suggest (that) + S + (should) + V.",
+   "translation": "Dịch: Cô ấy gợi ý thu gom túi ni lông để giảm rác thải."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 37. The last time I met my aunt's husband was 2 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "I haven't ______",
+   "answer": "I haven't met my aunt's husband for 2 years.",
+   "acceptedAnswers": [
+    "I haven't met my aunt's husband for 2 years.",
+    "met my aunt's husband for 2 years.",
+    "I have not met my aunt's husband for 2 years.",
+    "I haven't met my aunt's husband for two years.",
+    "met my aunt's husband for two years.",
+    "I have not met my aunt's husband for two years."
+   ],
+   "explanation": "Cấu trúc The last time + S + V2/ed + was + khoảng thời gian + ago tương đương S + haven't/hasn't + V3/ed + for + khoảng thời gian. Động từ meet chuyển thành met.",
+   "hint": "Chuyển từ The last time... ago sang hiện tại hoàn thành phủ định với for + khoảng thời gian.",
+   "translation": "Dịch: Tôi đã không gặp chồng của dì mình được 2 năm rồi."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 38. The tourist said to me \"How long does it take to get to Da Lat by private car?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "The tourist asked me ______",
+   "answer": "The tourist asked me how long it took to get to Da Lat by private car.",
+   "acceptedAnswers": [
+    "The tourist asked me how long it took to get to Da Lat by private car.",
+    "how long it took to get to Da Lat by private car.",
+    "The tourist asked me how long it took to get to Dalat by private car.",
+    "how long it took to get to Dalat by private car."
+   ],
+   "explanation": "Trong câu tường thuật hỏi gián tiếp, trật tự từ trở về khẳng định (how long it took) và không dùng dấu ngoặc kép. Động từ take lùi từ hiện tại đơn sang quá khứ đơn.",
+   "hint": "Chuyển câu hỏi Wh- sang gián tiếp: giữ từ để hỏi, bỏ đảo ngữ và lùi thì.",
+   "translation": "Dịch: Du khách hỏi tôi mất bao lâu để đi đến Đà Lạt bằng ô tô riêng."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 39. In spite of the fact that he had taken a taxi, he arrived late for the concert.",
+   "keyword": "",
+   "secondSentenceTemplate": "Though ______",
+   "answer": "Though he had taken a taxi, he arrived late for the concert.",
+   "acceptedAnswers": [
+    "Though he had taken a taxi, he arrived late for the concert.",
+    "he had taken a taxi, he arrived late for the concert."
+   ],
+   "explanation": "⚠️ Câu trả lời mẫu của Sở ghi nhầm “late for school”; đúng theo câu gốc là “late for the concert”.\nCụm In spite of the fact that + mệnh đề tương đương với Though + mệnh đề. Mệnh đề chính giữ nguyên thì quá khứ đơn để bảo toàn nghĩa.",
+   "hint": "Dùng liên từ nhượng bộ Though theo sau là mệnh đề đầy đủ S + V.",
+   "translation": "Dịch: Mặc dù anh ấy đã bắt taxi nhưng vẫn đến muộn buổi hòa nhạc."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 40. Peter doesn't learn hard, so his marks at school are bad.",
+   "keyword": "",
+   "secondSentenceTemplate": "If Peter ______",
+   "answer": "If Peter learned hard, his marks at school would not be bad.",
+   "acceptedAnswers": [
+    "If Peter learned hard, his marks at school would not be bad.",
+    "learned hard, his marks at school would not be bad.",
+    "If Peter learned hard, his marks at school wouldn't be bad.",
+    "learned hard, his marks at school wouldn't be bad.",
+    "If Peter learnt hard, his marks at school would not be bad.",
+    "learnt hard, his marks at school would not be bad.",
+    "If Peter learnt hard, his marks at school wouldn't be bad.",
+    "learnt hard, his marks at school wouldn't be bad.",
+    "If Peter learned hard, his marks at school would be good.",
+    "learned hard, his marks at school would be good.",
+    "If Peter learnt hard, his marks at school would be good.",
+    "learnt hard, his marks at school would be good.",
+    "If Peter learned hard, his marks at school would be not bad.",
+    "learned hard, his marks at school would be not bad.",
+    "If Peter learnt hard, his marks at school would be not bad.",
+    "learnt hard, his marks at school would be not bad."
+   ],
+   "explanation": "Tình huống hiện tại không có thật nên dùng điều kiện loại 2 với động từ chia quá khứ đơn ở mệnh đề If. Mệnh đề chính dùng would + V nguyên mẫu, tránh phủ định kép.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại: If + S + V2/ed, S + would (not) + V.",
+   "translation": "Dịch: Nếu Peter học chăm chỉ thì điểm số ở trường của cậu ấy đã không tệ."
+  }
+ ]
+}

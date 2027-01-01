@@ -1,0 +1,56 @@
+{
+ "title": "Câu 31–33. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 31. It is such an amazing book that I’ve read it twice.",
+   "keyword": "",
+   "secondSentenceTemplate": "The book is so ______",
+   "answer": "The book is so amazing that I’ve read it twice.",
+   "acceptedAnswers": [
+    "The book is so amazing that I’ve read it twice.",
+    "amazing that I’ve read it twice.",
+    "The book is so amazing that I've read it twice.",
+    "amazing that I've read it twice.",
+    "The book is so amazing that I have read it twice.",
+    "amazing that I have read it twice."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đồng Nai (đề chính thức)\nChuyển từ 'such + (a/an) + adj + noun + that' sang 'S + be + so + adj + that' để giữ nguyên sắc thái nhấn mạnh kết quả.",
+   "hint": "Dùng cấu trúc chỉ kết quả với tính từ đứng ngay sau 'so'.",
+   "translation": "Dịch: Cuốn sách hay đến mức tôi đã đọc nó hai lần."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 32. It rained all the time, but we had a great holiday in New Zealand.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although it rained all the time, we had a great holiday in New Zealand.",
+   "acceptedAnswers": [
+    "Although it rained all the time, we had a great holiday in New Zealand.",
+    "it rained all the time, we had a great holiday in New Zealand."
+   ],
+   "explanation": "'Although' thay cho 'but' để nối hai ý tương phản trong cùng một câu phức mà không dùng thêm liên từ kết hợp.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ đi kèm một mệnh đề đầy đủ (chủ ngữ + động từ).",
+   "translation": "Dịch: Mặc dù trời mưa suốt thời gian đó, chúng tôi vẫn có một kỳ nghỉ tuyệt vời ở New Zealand."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 33. “I work out at the gym to maintain my physical health,” said my brother.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother said that ______",
+   "answer": "My brother said that he worked out at the gym to maintain his physical health.",
+   "acceptedAnswers": [
+    "My brother said that he worked out at the gym to maintain his physical health.",
+    "he worked out at the gym to maintain his physical health."
+   ],
+   "explanation": "Đổi 'I' thành 'he', 'my' thành 'his', và lùi thì hiện tại đơn 'work out' thành quá khứ đơn 'worked out'.",
+   "hint": "Áp dụng câu gián tiếp với động từ tường thuật ở thì quá khứ nên cần lùi thì và đổi đại từ.",
+   "translation": "Dịch: Anh trai tôi nói rằng anh ấy tập thể dục ở phòng gym để duy trì sức khỏe thể chất."
+  }
+ ]
+}
