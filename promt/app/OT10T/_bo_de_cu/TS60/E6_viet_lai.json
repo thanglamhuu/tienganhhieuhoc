@@ -1,0 +1,99 @@
+{
+ "title": "Câu VI (câu 1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. “I’m working in a restaurant,” she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said ______",
+   "answer": "She said she was working in a restaurant.",
+   "acceptedAnswers": [
+    "She said she was working in a restaurant.",
+    "she was working in a restaurant.",
+    "She said that she was working in a restaurant.",
+    "that she was working in a restaurant."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)\nKhi động từ tường thuật ở quá khứ, \"am/is/are + V-ing\" lùi thành \"was/were + V-ing\" và đại từ đổi theo ngữ cảnh.",
+   "hint": "Dùng câu tường thuật lùi thì từ hiện tại tiếp diễn sang quá khứ tiếp diễn.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy đang làm việc trong một nhà hàng."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Hoa is busy now, so she can’t help her mother with the housework.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If Hoa weren't busy now, she could help her mother with the housework.",
+   "acceptedAnswers": [
+    "If Hoa weren't busy now, she could help her mother with the housework.",
+    "Hoa weren't busy now, she could help her mother with the housework.",
+    "If Hoa were not busy now, she could help her mother with the housework.",
+    "Hoa were not busy now, she could help her mother with the housework.",
+    "If Hoa weren’t busy now, she could help her mother with the housework.",
+    "Hoa weren’t busy now, she could help her mother with the housework.",
+    "If Hoa weren't busy, she could help her mother with the housework.",
+    "Hoa weren't busy, she could help her mother with the housework.",
+    "If Hoa were not busy, she could help her mother with the housework.",
+    "Hoa were not busy, she could help her mother with the housework.",
+    "If Hoa weren’t busy, she could help her mother with the housework.",
+    "Hoa weren’t busy, she could help her mother with the housework.",
+    "If Hoa wasn't busy now, she could help her mother with the housework.",
+    "Hoa wasn't busy now, she could help her mother with the housework.",
+    "If Hoa was not busy now, she could help her mother with the housework.",
+    "Hoa was not busy now, she could help her mother with the housework.",
+    "If Hoa wasn’t busy now, she could help her mother with the housework.",
+    "Hoa wasn’t busy now, she could help her mother with the housework.",
+    "If Hoa wasn't busy, she could help her mother with the housework.",
+    "Hoa wasn't busy, she could help her mother with the housework.",
+    "If Hoa was not busy, she could help her mother with the housework.",
+    "Hoa was not busy, she could help her mother with the housework.",
+    "If Hoa wasn’t busy, she could help her mother with the housework.",
+    "Hoa wasn’t busy, she could help her mother with the housework."
+   ],
+   "explanation": "Tình huống hiện tại trái thực tế nên dùng câu điều kiện loại 2 với \"weren't/wasn't\" và mệnh đề chính \"could help\".",
+   "hint": "Dùng câu điều kiện loại 2 trái với hiện tại: \"If + S + were/was, S + could/would + V\".",
+   "translation": "Dịch: Nếu bây giờ Hoa không bận, cô ấy đã có thể giúp mẹ làm việc nhà."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. They suggested banning advertisements on TV.",
+   "keyword": "",
+   "secondSentenceTemplate": "They suggested that advertisements ______",
+   "answer": "They suggested that advertisements should be banned on TV.",
+   "acceptedAnswers": [
+    "They suggested that advertisements should be banned on TV.",
+    "should be banned on TV.",
+    "They suggested that advertisements be banned on TV.",
+    "be banned on TV."
+   ],
+   "explanation": "Đưa \"advertisements\" làm chủ ngữ mệnh đề \"that\" nên dùng dạng bị động \"should be banned\" hoặc \"be banned\".",
+   "hint": "Dùng cấu trúc giả định bị động với suggest: \"suggest that + S + (should) be + V3/ed\".",
+   "translation": "Dịch: Họ đề nghị rằng quảng cáo nên bị cấm trên ti vi."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. He not only sings well but also dances beautifully.",
+   "keyword": "",
+   "secondSentenceTemplate": "Not only ______",
+   "answer": "Not only does he sing well but he also dances beautifully.",
+   "acceptedAnswers": [
+    "Not only does he sing well but he also dances beautifully.",
+    "does he sing well but he also dances beautifully.",
+    "Not only does he sing well, but he also dances beautifully.",
+    "does he sing well, but he also dances beautifully.",
+    "Not only does he sing well but also dances beautifully.",
+    "does he sing well but also dances beautifully.",
+    "Not only does he sing well, but also dances beautifully.",
+    "does he sing well, but also dances beautifully."
+   ],
+   "explanation": "Đặt \"Not only\" ở đầu câu đòi hỏi đảo \"does\" lên trước \"he\" ở mệnh đề thứ nhất, mệnh đề sau giữ trật tự thường.",
+   "hint": "Dùng đảo ngữ với \"Not only\": \"Not only + trợ động từ + S + V, but S + also + V\".",
+   "translation": "Dịch: Anh ấy không chỉ hát hay mà còn nhảy đẹp."
+  }
+ ]
+}

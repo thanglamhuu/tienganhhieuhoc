@@ -1,0 +1,101 @@
+{
+ "title": "Câu 6 (1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu bắt đầu bằng từ cho trước sao cho nghĩa không đổi.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My boss is sending the emails at the moment.",
+   "keyword": "",
+   "secondSentenceTemplate": "The emails ______",
+   "answer": "The emails are being sent by my boss at the moment.",
+   "acceptedAnswers": [
+    "The emails are being sent by my boss at the moment.",
+    "are being sent by my boss at the moment.",
+    "The emails are being sent at the moment by my boss.",
+    "are being sent at the moment by my boss."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Yên Bái (đề chính thức, ngày thi 02/6/2016)\nCâu chủ động ở thì hiện tại tiếp diễn nên khi chuyển sang bị động dùng 'are being sent'. Cụm tác nhân 'by my boss' có thể đứng trước hoặc sau trạng ngữ chỉ thời gian 'at the moment'.",
+   "hint": "Chuyển sang câu bị động ở thì hiện tại tiếp diễn với cấu trúc 'am/is/are + being + V3/ed'.",
+   "translation": "Dịch: Các email đang được sếp của tôi gửi vào lúc này."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mr Nam spends two hours playing with his daughter in the evening.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes Mr Nam two hours to play with his daughter in the evening.",
+   "acceptedAnswers": [
+    "It takes Mr Nam two hours to play with his daughter in the evening.",
+    "Mr Nam two hours to play with his daughter in the evening.",
+    "It takes Mr. Nam two hours to play with his daughter in the evening.",
+    "Mr. Nam two hours to play with his daughter in the evening."
+   ],
+   "explanation": "Cấu trúc 'sb spend(s) + time + V-ing' tương đương với 'It takes + sb + time + to V'. Câu gốc ở hiện tại đơn nên dùng 'takes' và giữ nguyên trạng ngữ 'in the evening'.",
+   "hint": "Chuyển từ 'spend + thời gian + V-ing' sang cấu trúc 'It takes + tân ngữ + thời gian + to V'.",
+   "translation": "Dịch: Anh Nam mất hai tiếng để chơi với con gái vào buổi tối."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. “What do you think of your impolite behaviour, Nam?”, Lan asked.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan asked Nam ______",
+   "answer": "Lan asked Nam what he thought of his impolite behaviour.",
+   "acceptedAnswers": [
+    "Lan asked Nam what he thought of his impolite behaviour.",
+    "what he thought of his impolite behaviour.",
+    "Lan asked Nam what he thought of his impolite behavior.",
+    "what he thought of his impolite behavior."
+   ],
+   "explanation": "Câu hỏi Wh- trong lời nói gián tiếp giữ từ để hỏi 'what', đảo về trật tự khẳng định và lùi thì từ 'think' thành 'thought'. Đại từ 'you' và 'your' đổi thành 'he' và 'his' theo Nam.",
+   "hint": "Chuyển câu hỏi có từ để hỏi sang lời nói gián tiếp, lùi thì và đổi đại từ/tính từ sở hữu.",
+   "translation": "Dịch: Lan hỏi Nam rằng anh ấy nghĩ gì về cách cư xử thiếu lịch sự của mình."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Lan failed the exam because she didn’t prepare for the lessons carefully.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of Lan’s ______",
+   "answer": "Because of Lan’s careless preparation for the lessons, she failed the exam.",
+   "acceptedAnswers": [
+    "Because of Lan’s careless preparation for the lessons, she failed the exam.",
+    "careless preparation for the lessons, she failed the exam.",
+    "Because of Lan's careless preparation for the lessons, she failed the exam.",
+    "Because of Lan’s not preparing for the lessons carefully, she failed the exam.",
+    "not preparing for the lessons carefully, she failed the exam.",
+    "Because of Lan's not preparing for the lessons carefully, she failed the exam.",
+    "Because of Lan’s careless preparation, she failed the exam.",
+    "careless preparation, she failed the exam.",
+    "Because of Lan's careless preparation, she failed the exam."
+   ],
+   "explanation": "Sau 'Because of' là cụm danh từ nên biến mệnh đề 'she didn't prepare... carefully' thành 'Lan's careless preparation for the lessons'. Mệnh đề chính 'she failed the exam' giữ nguyên thì quá khứ đơn.",
+   "hint": "Chuyển mệnh đề chỉ nguyên nhân sau 'because' thành cụm danh từ theo sau giới từ 'Because of'.",
+   "translation": "Dịch: Vì sự chuẩn bị bài thiếu cẩn thận của Lan nên cô ấy đã trượt kỳ thi."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 5. The tea is too hot for us to drink.",
+   "keyword": "",
+   "secondSentenceTemplate": "The tea is so ______",
+   "answer": "The tea is so hot that we can’t drink it.",
+   "acceptedAnswers": [
+    "The tea is so hot that we can’t drink it.",
+    "hot that we can’t drink it.",
+    "The tea is so hot that we can't drink it.",
+    "hot that we can't drink it.",
+    "The tea is so hot that we cannot drink it.",
+    "hot that we cannot drink it.",
+    "The tea is so hot that we can not drink it.",
+    "hot that we can not drink it."
+   ],
+   "explanation": "Cấu trúc 'too hot for us to drink' diễn đạt mức độ vượt quá khả năng nên đổi thành 'so hot that we can't drink it'. Cần thêm đại từ tân ngữ 'it' ở cuối để chỉ 'the tea'.",
+   "hint": "Đổi cấu trúc 'too + adj + (for sb) + to V' sang 'so + adj + that + mệnh đề phủ định'.",
+   "translation": "Dịch: Trà nóng đến mức chúng tôi không thể uống được."
+  }
+ ]
+}

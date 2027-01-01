@@ -1,0 +1,110 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần như không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. People don’t understand him because he doesn’t speak clearly.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If he spoke clearly, people would understand him.",
+   "acceptedAnswers": [
+    "If he spoke clearly, people would understand him.",
+    "he spoke clearly, people would understand him.",
+    "If he spoke more clearly, people would understand him.",
+    "he spoke more clearly, people would understand him.",
+    "If he spoke clearly, people could understand him.",
+    "he spoke clearly, people could understand him."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2013–2014, Sở GD&ĐT Quảng Ngãi (đề chính thức)\nCấu trúc câu điều kiện loại 2 là 'If + S + V2/ed, S + would/could + V'. Khi chuyển sang giả định, ta phủ định vế phủ định và khẳng định vế khẳng định ở hiện tại.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại.",
+   "translation": "Dịch: Nếu anh ấy nói rõ ràng hơn, mọi người sẽ hiểu anh ấy."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. The last time she went out with him was 2 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She hasn't ______",
+   "answer": "She hasn't gone out with him for 2 years.",
+   "acceptedAnswers": [
+    "She hasn't gone out with him for 2 years.",
+    "gone out with him for 2 years.",
+    "She has not gone out with him for 2 years.",
+    "She hasn't gone out with him for two years.",
+    "gone out with him for two years.",
+    "She has not gone out with him for two years.",
+    "She hasn't been out with him for 2 years.",
+    "been out with him for 2 years.",
+    "She has not been out with him for 2 years.",
+    "She hasn't been out with him for two years.",
+    "been out with him for two years.",
+    "She has not been out with him for two years."
+   ],
+   "explanation": "Cấu trúc 'The last time + S + V2/ed + was + khoảng thời gian + ago' tương đương 'S + hasn't/haven't + V3/ed + for + khoảng thời gian'. Nhớ lùi thì sang quá khứ phân từ 'gone' hoặc 'been'.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Cô ấy đã không đi chơi với anh ấy được 2 năm."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. He often went swimming when he was a boy.",
+   "keyword": "",
+   "secondSentenceTemplate": "He used ______",
+   "answer": "He used to go swimming when he was a boy.",
+   "acceptedAnswers": [
+    "He used to go swimming when he was a boy.",
+    "to go swimming when he was a boy.",
+    "He used to often go swimming when he was a boy.",
+    "to often go swimming when he was a boy."
+   ],
+   "explanation": "Cấu trúc 'S + used to + V' diễn tả một thói quen từng xảy ra trong quá khứ nhưng nay không còn. Không cần thêm 'often' ngay sau 'used to'.",
+   "hint": "Dùng cấu trúc thói quen trong quá khứ 'used to + V' và bỏ trạng từ thừa.",
+   "translation": "Dịch: Anh ấy từng đi bơi khi còn là một cậu bé."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. The test was not easy enough for her to do.",
+   "keyword": "",
+   "secondSentenceTemplate": "The test was too ______",
+   "answer": "The test was too difficult for her to do.",
+   "acceptedAnswers": [
+    "The test was too difficult for her to do.",
+    "difficult for her to do.",
+    "The test was too hard for her to do.",
+    "hard for her to do.",
+    "The test was too difficult for her.",
+    "difficult for her."
+   ],
+   "explanation": "Cấu trúc 'S + be + too + adj + (for O) + to V' diễn tả mức độ quá mức khiến không thể làm gì. Khi đổi sang 'too', cần đổi 'easy' thành tính từ trái nghĩa như 'difficult' hoặc 'hard'.",
+   "hint": "Chuyển 'not + adj + enough' sang cấu trúc 'too + adj trái nghĩa + (for sb) + to V'.",
+   "translation": "Dịch: Bài kiểm tra quá khó để cô ấy làm."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. “Are you writing to your pen pal now?”",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I was writing to my pen pal then.",
+   "acceptedAnswers": [
+    "He asked me if I was writing to my pen pal then.",
+    "if I was writing to my pen pal then.",
+    "He asked me whether I was writing to my pen pal then.",
+    "whether I was writing to my pen pal then.",
+    "He asked me if I was writing to my pen pal at that time.",
+    "if I was writing to my pen pal at that time.",
+    "He asked me whether I was writing to my pen pal at that time.",
+    "whether I was writing to my pen pal at that time.",
+    "He asked me if I was writing to my pen pal at that moment.",
+    "if I was writing to my pen pal at that moment."
+   ],
+   "explanation": "Câu hỏi gián tiếp dạng Yes/No dùng 'asked + O + if/whether + S + V (lùi thì)' và giữ trật tự câu khẳng định. 'Now' đổi thành 'then' hoặc 'at that time/moment'.",
+   "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp với 'if/whether', lùi thì và đổi trạng từ thời gian.",
+   "translation": "Dịch: Anh ấy hỏi tôi lúc đó tôi có đang viết thư cho bạn qua thư không."
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "lesson": "[An Giang] [2016–2017] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT An Giang",
+ "order": 863,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 môn Tiếng Anh tỉnh An Giang năm học 2016–2017 (khóa ngày 07/6/2016), dạng đề cũ: phát âm, hoàn thành câu, tìm lỗi, giới từ, dạng từ, đọc hiểu, đọc điền từ, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "source": "Đề TA 2024/de thi lop 10/Đề thi tuyển sinh vào lớp 10/de-thi-tuyen-sinh-vao-lop-10-mon-tieng-anh-nam-hoc-2016-2017-so-gd-dt-an-giang.doc (không kèm đáp án)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO AN GIANG – ĐỀ CHÍNH THỨC – ĐỀ THI TUYỂN SINH VÀO LỚP 10, năm học 2016–2017, khóa ngày 07/06/2016” → gắn nhãn chính thức.",
+  "Nguồn không có đáp án → tự giải: I 1D 2A 3B 4D; II 1C 2A 3B 4D 5D 6C 7C 8B; III 1B 2B 3B 4C; IV of, for, to, of; V natural, information, importance, going; VI 1D 2A 3D 4C; VII 1B 2C 3B 4C; VIII, IX theo đáp án mẫu trong de.json.",
+  "Gạch chân phần I, III lấy từ tệp .doc gốc.",
+  "Bản nguồn phần V in sẵn đáp án vào chỗ trống (natural, information, importance, going) → đã đổi thành ___. Phần II câu 4, 5 bản nguồn mất dấu chỗ trống → đã thêm ___. Sửa lỗi gõ: “Gteat” → “Great” (II.6).",
+  "Phần VIII câu 6 đề gốc viết “when he graduates” (chủ ngữ là My sister): giữ nguyên, chấp nhận cả he/she trong đáp án.",
+  "Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần I (câu 1–4). Phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "devot<u>ed</u>",
+      "suggest<u>ed</u>",
+      "provid<u>ed</u>",
+      "wish<u>ed</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2.",
+     [
+      "<u>i</u>dea",
+      "go<u>i</u>ng",
+      "w<u>i</u>ll",
+      "tr<u>i</u>p"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3.",
+     [
+      "h<u>ea</u>lth",
+      "app<u>ea</u>r",
+      "r<u>ea</u>dy",
+      "h<u>ea</u>vy"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4.",
+     [
+      "<u>th</u>at",
+      "<u>th</u>eir",
+      "<u>th</u>e",
+      "<u>th</u>ank"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Phần II (câu 1–8). Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn từ / cụm từ phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. The party will finish ___ 9 p.m. and 9.30.",
+     [
+      "among",
+      "at",
+      "between",
+      "from"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. We ___ this computer for over ten years.",
+     [
+      "have used",
+      "were using",
+      "used",
+      "are using"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Traditionally, the Ao dai ___ by both men and women.",
+     [
+      "frequently wore",
+      "was frequently worn",
+      "was frequently wearing",
+      "has frequently worn"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. My sister studied hard, ___ she completed her exam successfully.",
+     [
+      "although",
+      "but",
+      "because",
+      "so"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Your sister works in a foreign company, ___ she?",
+     [
+      "isn't",
+      "didn't",
+      "wasn't",
+      "doesn't"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. – “I think we should take a shower instead of a bath to save energy.”\n– “___”",
+     [
+      "Great! Don't do that.",
+      "Well done!",
+      "That's a good idea.",
+      "OK. I don't want to."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. As soon as he ___ a certificate in English, he will apply for a job.",
+     [
+      "would get",
+      "got",
+      "gets",
+      "will get"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. She has worked as a secretary ___ she graduated from college.",
+     [
+      "before",
+      "since",
+      "while",
+      "until"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Phần III (câu 1–4). Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 1. I <u>haven't got</u> <u>some</u> money <u>to buy</u> that <u>English book</u>.",
+     [
+      "haven't got",
+      "some",
+      "to buy",
+      "English book"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. <u>If</u> I <u>am</u> you, I <u>would take</u> a taxi <u>to</u> the airport.",
+     [
+      "If",
+      "am",
+      "would take",
+      "to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Tam Dao <u>is</u> one of the <u>mountainously</u> <u>areas</u> <u>of</u> Vinh Phuc province.",
+     [
+      "is",
+      "mountainously",
+      "areas",
+      "of"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. <u>There's</u> the <u>woman</u> <u>who she</u> sold <u>me</u> the handbag.",
+     [
+      "There's",
+      "woman",
+      "who she",
+      "me"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Phần IV (câu 1–4). Điền giới từ",
+   "instruction": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 1. My sister is very fond ___ eating chocolate candy.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "Câu 2. She is looking ___ the key of the house that she lost yesterday.",
+     [
+      "for"
+     ]
+    ],
+    [
+     "Câu 3. In order to be a good student, you have ___ listen to what the teacher explains carefully.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Câu 4. I had to take care ___ all the dogs when my uncle went away for some days.",
+     [
+      "of"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Phần V (câu 1–4). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. My friends are interested in the ___ beauty of Ha Long Bay. (nature)",
+     [
+      "natural"
+     ]
+    ],
+    [
+     "Câu 2. Have you got any ___ about the graduation exam? (inform)",
+     [
+      "information"
+     ]
+    ],
+    [
+     "Câu 3. Do you know the ___ of English now? (important)",
+     [
+      "importance"
+     ]
+    ],
+    [
+     "Câu 4. My brother suggested ___ to the cinema by taxi last night. (go)",
+     [
+      "going"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Phần VI (câu 1–4). Đọc hiểu: Mother's Day and Father's Day",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng.",
+   "passage": "In the United States, people celebrate Mother's Day and Father's Day. Mother's Day is celebrated on the second Sunday in May. On this occasion, mother usually receives greeting cards and gifts from her husband and children. The best gift of all for an American Mom is a day of leisure. The majority of American mothers have outside jobs as well as housework, so their working days are often very hard. The working mother enjoys the traditional Mother's Day custom of breakfast (or brunch) cooked by her family and served to her on a tray in bed. Later in the day, it is also traditional for the extended family group to get together for dinner, either in a restaurant or in one of their homes. Flowers are an important part of Mother's Day. Mothers are often given a corsage or plant for the occasion, particularly if they are elderly.\n\nFather's Day is celebrated throughout the United States and Canada on the third Sunday in June. The holiday customs are similar to Mother's Day. Dad also receives greeting cards and gifts from his family and enjoys a day of leisure.",
+   "items": [
+    [
+     "Câu 1. According to the passage, where do people celebrate Father's Day?",
+     [
+      "In Viet Nam",
+      "In the USA",
+      "In many countries",
+      "In the USA and Canada"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. When is Mother's Day celebrated?",
+     [
+      "On the second Sunday in May",
+      "On the third Sunday in June",
+      "On October 20th",
+      "On March 8th"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Why are the working days of most American mothers often very hard?",
+     [
+      "Because they have to do all the housework.",
+      "Because they have outside jobs.",
+      "Because they receive greeting cards and gifts.",
+      "Because they have outside jobs as well as housework."
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. What is the best gift for a mother on Mother's Day?",
+     [
+      "a corsage or plant",
+      "a flower",
+      "a day of leisure",
+      "a greeting card"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Phần VII (câu 1–4). Đọc điền từ: A student program in Australia",
+   "instruction": "Đọc đoạn văn và chọn từ phù hợp cho mỗi chỗ trống.",
+   "passage": "I went to Australia on a student program last year and I like to (1) ___ you about it. I was very (2) ___ when I knew I was going to Australia because I had never been there before. I didn't think about the problems of speaking English (3) ___ I met my host family. At first I couldn't communicate with them because my English was so bad. All the five years I had been learning English wasn't much used at all (4) ___ we didn't have real practice at school. Even though my grammar was good, my pronunciation wasn't. My problem is pronouncing 'l' and 'r'. For example, Australian people often asked \"What do you eat in Vietnam?\" I wanted to tell them that we eat rice, but they didn't understand when I said \"We eat lice\"...",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "say",
+      "tell",
+      "talk",
+      "speak"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "exciting",
+      "excites",
+      "excited",
+      "excite"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "after",
+      "until",
+      "when",
+      "while"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "although",
+      "even",
+      "because",
+      "so"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Phần VIII (câu 1–6). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. My parents will sell the house in the country.",
+     "The house in the country",
+     [
+      "The house in the country will be sold by my parents.",
+      "The house in the country will be sold."
+     ]
+    ],
+    [
+     "Câu 2. I'm sorry David cannot be in Hue for the festival.",
+     "I wish",
+     [
+      "I wish David could be in Hue for the festival.",
+      "I wish David were in Hue for the festival.",
+      "I wish David was in Hue for the festival."
+     ]
+    ],
+    [
+     "Câu 3. If the man doesn't arrive, we will start the conference without him.",
+     "Unless",
+     [
+      "Unless the man arrives, we will start the conference without him.",
+      "Unless the man arrives, we'll start the conference without him.",
+      "Unless the man arrives, we’ll start the conference without him."
+     ]
+    ],
+    [
+     "Câu 4. My boyfriend is now in the hospital. He was injured in the accident.",
+     "My boyfriend, who",
+     [
+      "My boyfriend, who was injured in the accident, is now in the hospital.",
+      "My boyfriend, who was injured in the accident, is in the hospital now."
+     ]
+    ],
+    [
+     "Câu 5. “I'm working in a restaurant,” she said.",
+     "She said that",
+     [
+      "She said that she was working in a restaurant."
+     ]
+    ],
+    [
+     "Câu 6. My sister will continue studying English when he graduates in law.",
+     "My sister will go",
+     [
+      "My sister will go on studying English when he graduates in law.",
+      "My sister will go on studying English when she graduates in law."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Phần IX (câu 1–2). Viết câu từ gợi ý",
+   "instruction": "Dùng từ / cụm từ gợi ý viết thành câu hoàn chỉnh.",
+   "items": [
+    [
+     "Câu 1. Many people / be / interested / read / science books.",
+     "Many people",
+     [
+      "Many people are interested in reading science books."
+     ]
+    ],
+    [
+     "Câu 2. My mother / be / used / getting up / early / morning.",
+     "My mother",
+     [
+      "My mother is used to getting up early in the morning.",
+      "My mother is used to getting up early in the mornings."
+     ]
+    ]
+   ]
+  }
+ ]
+}

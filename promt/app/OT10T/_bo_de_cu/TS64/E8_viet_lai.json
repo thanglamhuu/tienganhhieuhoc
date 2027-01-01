@@ -1,0 +1,59 @@
+{
+ "title": "Phần IX (câu 1–2). Viết câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng từ / cụm từ gợi ý viết thành câu có nghĩa.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My father / used / go / work / bus.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father ______",
+   "answer": "My father used to go to work by bus.",
+   "acceptedAnswers": [
+    "My father used to go to work by bus.",
+    "used to go to work by bus.",
+    "My father is used to going to work by bus.",
+    "is used to going to work by bus.",
+    "My father was used to going to work by bus.",
+    "was used to going to work by bus.",
+    "My father gets used to going to work by bus.",
+    "gets used to going to work by bus.",
+    "My father got used to going to work by bus.",
+    "got used to going to work by bus."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Bắc Giang (đề chính thức, ngày thi 08/6/2016)\nCụm gợi ý 'used / go / work / bus' chuẩn nhất cho dạng 'used to + V' chỉ thói quen đã chấm dứt trong quá khứ. Các dạng 'be/get used to + V-ing' chỉ nên coi là phương án mở rộng nếu đề chấp nhận.",
+   "hint": "Dùng cấu trúc 'used to + V_inf' cho thói quen trong quá khứ và thêm giới từ 'to' trước 'work', 'by' trước 'bus'.",
+   "translation": "Dịch: Bố tôi từng đi làm bằng xe buýt."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The girl / you / meet / last night / be / my best friend.",
+   "keyword": "",
+   "secondSentenceTemplate": "The girl ______",
+   "answer": "The girl you met last night is my best friend.",
+   "acceptedAnswers": [
+    "The girl you met last night is my best friend.",
+    "you met last night is my best friend.",
+    "The girl who you met last night is my best friend.",
+    "who you met last night is my best friend.",
+    "The girl whom you met last night is my best friend.",
+    "whom you met last night is my best friend.",
+    "The girl that you met last night is my best friend.",
+    "that you met last night is my best friend.",
+    "The girl you met last night was my best friend.",
+    "you met last night was my best friend.",
+    "The girl who you met last night was my best friend.",
+    "who you met last night was my best friend.",
+    "The girl whom you met last night was my best friend.",
+    "whom you met last night was my best friend.",
+    "The girl that you met last night was my best friend.",
+    "that you met last night was my best friend."
+   ],
+   "explanation": "Cụm 'last night' buộc động từ trong mệnh đề quan hệ chia quá khứ đơn ('met'), còn động từ chính có thể dùng 'is' hoặc 'was' tùy ngữ cảnh. Tất cả đáp án đã cho đều đúng ngữ pháp.",
+   "hint": "Dùng mệnh đề quan hệ xác định (có thể lược đại từ quan hệ tân ngữ) và chia động từ quá khứ đơn cho hành động 'last night'.",
+   "translation": "Dịch: Cô gái mà bạn gặp tối qua là bạn thân nhất của tôi."
+  }
+ ]
+}

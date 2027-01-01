@@ -1,0 +1,37 @@
+{
+ "lesson": "[Vĩnh Phúc] [2011–2012] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Vĩnh Phúc",
+ "description": "Đề tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Vĩnh Phúc năm học 2011–2012 (ngày thi 22/6/2011): 40 câu trắc nghiệm (phát âm, tìm lỗi, câu gần nghĩa, hoàn thành câu, đọc điền từ, đọc hiểu); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–7. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 8–10. Câu gần nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–30. Hoàn thành câu"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Sydney"
+  }
+ ]
+}

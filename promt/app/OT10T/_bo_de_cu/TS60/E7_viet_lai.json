@@ -1,0 +1,97 @@
+{
+ "title": "Câu VII (câu 1–4). Viết câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng từ / cụm từ gợi ý viết thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. It / be / necessary / learn / English / nowadays.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It is necessary to learn English nowadays.",
+   "acceptedAnswers": [
+    "It is necessary to learn English nowadays.",
+    "is necessary to learn English nowadays.",
+    "It's necessary to learn English nowadays.",
+    "'s necessary to learn English nowadays.",
+    "It’s necessary to learn English nowadays.",
+    "’s necessary to learn English nowadays."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)\nCụm \"It is necessary\" kết hợp động từ nguyên mẫu có \"to\" (\"to learn\") để diễn đạt sự cần thiết.",
+   "hint": "Dùng cấu trúc chủ ngữ giả với tính từ: \"It is + adj + to V\".",
+   "translation": "Dịch: Ngày nay việc học tiếng Anh là cần thiết."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. My sister / fail / exam / because / laziness.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister ______",
+   "answer": "My sister failed the exam because of her laziness.",
+   "acceptedAnswers": [
+    "My sister failed the exam because of her laziness.",
+    "failed the exam because of her laziness.",
+    "My sister failed her exam because of her laziness.",
+    "failed her exam because of her laziness.",
+    "My sister failed the exam because of laziness.",
+    "failed the exam because of laziness."
+   ],
+   "explanation": "Sự việc đã xảy ra nên chia quá khứ đơn \"failed\", và \"laziness\" là danh từ nên đi với \"because of\".",
+   "hint": "Dùng thì quá khứ đơn và cụm \"because of + danh từ/cụm danh từ\".",
+   "translation": "Dịch: Chị/em gái tôi đã trượt kỳ thi vì sự lười biếng của cô ấy."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. If / you / study hard / you fail / exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you study hard, you won't fail the exam.",
+   "acceptedAnswers": [
+    "If you study hard, you won't fail the exam.",
+    "study hard, you won't fail the exam.",
+    "If you study hard, you will not fail the exam.",
+    "study hard, you will not fail the exam.",
+    "If you study hard, you won’t fail the exam.",
+    "study hard, you won’t fail the exam.",
+    "If you don't study hard, you will fail the exam.",
+    "don't study hard, you will fail the exam.",
+    "If you do not study hard, you will fail the exam.",
+    "do not study hard, you will fail the exam.",
+    "If you don’t study hard, you will fail the exam.",
+    "don’t study hard, you will fail the exam.",
+    "If you don't study hard, you'll fail the exam.",
+    "don't study hard, you'll fail the exam.",
+    "If you do not study hard, you'll fail the exam.",
+    "do not study hard, you'll fail the exam.",
+    "If you don’t study hard, you’ll fail the exam.",
+    "don’t study hard, you’ll fail the exam."
+   ],
+   "explanation": "⚠️ Gợi ý đề gốc “If / you / study hard / you fail / exam” thiếu “not”: chấp nhận cả “If you study hard, you won’t fail the exam” và “If you don’t study hard, you will fail the exam”.\nMệnh đề \"If\" chia hiện tại đơn \"study hard\", mệnh đề chính dùng \"won't fail\" để thể hiện kết quả phủ định đúng nghĩa.",
+   "hint": "Dùng câu điều kiện loại 1: \"If + S + V(hiện tại đơn), S + will/won't + V\".",
+   "translation": "Dịch: Nếu bạn học chăm chỉ, bạn sẽ không trượt kỳ thi."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Watch / television / may discourage / people / take exercises / play sports.",
+   "keyword": "",
+   "secondSentenceTemplate": "Watching ______",
+   "answer": "Watching television may discourage people from taking exercise and playing sports.",
+   "acceptedAnswers": [
+    "Watching television may discourage people from taking exercise and playing sports.",
+    "television may discourage people from taking exercise and playing sports.",
+    "Watching television may discourage people from taking exercises and playing sports.",
+    "television may discourage people from taking exercises and playing sports.",
+    "Watching television may discourage people from taking exercise or playing sports.",
+    "television may discourage people from taking exercise or playing sports.",
+    "Watching television may discourage people from taking exercises or playing sports.",
+    "television may discourage people from taking exercises or playing sports."
+   ],
+   "explanation": "\"Watching\" làm chủ ngữ V-ing, đi với \"discourage + O + from + V-ing\" để diễn tả việc làm ai nản lòng không làm gì.",
+   "hint": "Dùng danh động từ làm chủ ngữ và cấu trúc \"discourage somebody from doing something\".",
+   "translation": "Dịch: Xem ti vi có thể làm mọi người nản lòng không tập thể dục và chơi thể thao."
+  }
+ ]
+}

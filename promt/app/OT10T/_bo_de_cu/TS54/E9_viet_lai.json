@@ -1,0 +1,39 @@
+{
+ "title": "Part 8 (câu 1–2). Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. have / that / I’m / people / spoiled / this / disappointed / area.",
+   "keyword": "",
+   "secondSentenceTemplate": "I'm ______",
+   "answer": "I'm disappointed that people have spoiled this area.",
+   "acceptedAnswers": [
+    "I'm disappointed that people have spoiled this area.",
+    "disappointed that people have spoiled this area."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Bình Định (đề chính thức, khóa ngày 18/6/2015)\nCấu trúc 'be disappointed that + S + V' diễn tả sự thất vọng về một sự việc. Thì hiện tại hoàn thành 'have spoiled' giữ nguyên để nối với 'I'm'.",
+   "hint": "Ghép cụm tính từ chỉ cảm xúc với mệnh đề danh từ theo sau bằng 'that'.",
+   "translation": "Dịch: Tôi thất vọng vì mọi người đã làm hỏng khu vực này."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. students / uniforms / makes / comfortable / feel / equal / Wearing / and.",
+   "keyword": "",
+   "secondSentenceTemplate": "Wearing ______",
+   "answer": "Wearing uniforms makes students feel equal and comfortable.",
+   "acceptedAnswers": [
+    "Wearing uniforms makes students feel equal and comfortable.",
+    "uniforms makes students feel equal and comfortable.",
+    "Wearing uniforms makes students feel comfortable and equal.",
+    "uniforms makes students feel comfortable and equal."
+   ],
+   "explanation": "Cấu trúc 'make + tân ngữ + động từ nguyên mẫu không to' diễn tả tác động lên người khác. Hai tính từ 'equal' và 'comfortable' nối bằng 'and' có thể đảo thứ tự.",
+   "hint": "Dùng danh động từ làm chủ ngữ kết hợp cấu trúc gây khiến 'make + O + V_inf'.",
+   "translation": "Dịch: Mặc đồng phục giúp học sinh cảm thấy bình đẳng và thoải mái."
+  }
+ ]
+}

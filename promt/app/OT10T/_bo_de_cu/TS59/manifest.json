@@ -1,0 +1,47 @@
+{
+ "lesson": "[Bắc Ninh] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bắc Ninh (mã đề 134)",
+ "description": "Đề tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bắc Ninh năm học 2015–2016 (mã đề 134), 50 câu trắc nghiệm: hoàn thành câu, câu đồng nghĩa, ngữ âm, đọc điền từ, câu dựng từ gợi ý, tìm lỗi, đọc hiểu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–15. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–20. Câu đồng nghĩa"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Trọng âm"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–32. Đọc điền từ: Malaysia"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–35. Phát âm"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Câu dựng từ gợi ý"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Tìm lỗi sai"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc hiểu: The Kobe earthquake"
+  }
+ ]
+}

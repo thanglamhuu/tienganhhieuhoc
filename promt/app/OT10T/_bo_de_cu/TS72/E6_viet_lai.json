@@ -1,0 +1,69 @@
+{
+ "title": "Câu V (1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I can’t remember the answers to these questions.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I could remember the answers to these questions.",
+   "acceptedAnswers": [
+    "I wish I could remember the answers to these questions.",
+    "I could remember the answers to these questions."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Nghệ An (đề chính thức)\nCấu trúc 'I wish + S + could + V' diễn tả mong muốn có khả năng làm điều gì đó không đúng với thực tế hiện tại. Khi câu gốc dùng 'can't', ta lùi thì thành 'could'.",
+   "hint": "Dùng câu ước ở hiện tại với động từ khuyết thiếu chỉ khả năng.",
+   "translation": "Dịch: Tôi ước mình có thể nhớ được đáp án cho những câu hỏi này."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. It is very wonderful to spend the weekend in the countryside.",
+   "keyword": "",
+   "secondSentenceTemplate": "Spending ______",
+   "answer": "Spending the weekend in the countryside is very wonderful.",
+   "acceptedAnswers": [
+    "Spending the weekend in the countryside is very wonderful.",
+    "the weekend in the countryside is very wonderful."
+   ],
+   "explanation": "Cấu trúc 'V-ing + ... + is/was + adj' thay thế cho 'It is/was + adj + to V'. Danh động từ làm chủ ngữ luôn chia động từ ở dạng số ít.",
+   "hint": "Dùng danh động từ làm chủ ngữ số ít cho câu.",
+   "translation": "Dịch: Dành cuối tuần ở vùng quê thật tuyệt vời."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Mr. Brown’s team has lost the game. He looks very sad.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Brown, whose ______",
+   "answer": "Mr. Brown, whose team has lost the game, looks very sad.",
+   "acceptedAnswers": [
+    "Mr. Brown, whose team has lost the game, looks very sad.",
+    "team has lost the game, looks very sad."
+   ],
+   "explanation": "Đại từ quan hệ 'whose' thay thế cho tính từ sở hữu trước danh từ 'team'. Vì 'Mr. Brown' là danh từ riêng nên mệnh đề quan hệ cần đặt giữa hai dấu phẩy.",
+   "hint": "Dùng mệnh đề quan hệ không xác định chỉ sự sở hữu chen giữa chủ ngữ và vị ngữ.",
+   "translation": "Dịch: Ông Brown, người có đội vừa thua trận, trông rất buồn."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Nga spends four hours a day practising English with her friend.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes Nga four hours a day to practise English with her friend.",
+   "acceptedAnswers": [
+    "It takes Nga four hours a day to practise English with her friend.",
+    "Nga four hours a day to practise English with her friend.",
+    "It takes Nga four hours a day to practice English with her friend.",
+    "Nga four hours a day to practice English with her friend."
+   ],
+   "explanation": "Cấu trúc 'It takes + O + time + to V' tương đương với 'S + spend(s) + time + V-ing'. Lưu ý giữ nguyên thì hiện tại đơn 'takes' theo động từ 'spends'.",
+   "hint": "Chuyển từ cấu trúc 'spend time V-ing' sang cấu trúc thời gian với 'It takes'.",
+   "translation": "Dịch: Nga mất bốn tiếng mỗi ngày để luyện tiếng Anh cùng bạn."
+  }
+ ]
+}

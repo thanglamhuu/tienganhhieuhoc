@@ -1,0 +1,42 @@
+{
+ "lesson": "[Hà Nam] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Hà Nam",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Hà Nam năm học 2015–2016, dạng đề cũ: phát âm, hoàn thành câu, chia động từ, điền từ vào đoạn văn, đọc hiểu, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu I (câu 1–4). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu II (câu 1–10). Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu III (câu 1–8). Chia động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu IV (câu 1–6). Điền từ vào đoạn văn"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu V (câu 1–4). Đọc hiểu: Sydney"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu VI (câu 1–4). Viết lại câu"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu VII (câu 1–4). Viết câu từ gợi ý"
+  }
+ ]
+}

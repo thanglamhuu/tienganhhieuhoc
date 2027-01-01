@@ -1,0 +1,83 @@
+{
+ "title": "Part 7 (câu 1–4). Viết lại câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai có nghĩa tương tự câu thứ nhất, dùng từ in đậm trong ngoặc (không đổi dạng từ đó).",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I can’t go on a trip with my family. (**could**)",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish I ______",
+   "answer": "I wish I could go on a trip with my family.",
+   "acceptedAnswers": [
+    "I wish I could go on a trip with my family.",
+    "could go on a trip with my family."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Bình Định (đề chính thức, khóa ngày 18/6/2015)\nCâu gốc diễn tả khả năng không có ở hiện tại nên dùng 'wish + S + could + V'. Từ 'could' cho sẵn thay thế cho 'can't'.",
+   "hint": "Dùng cấu trúc câu ước ở hiện tại với wish để diễn tả điều không có thật ở hiện tại.",
+   "translation": "Dịch: Tôi ước tôi có thể đi du lịch cùng gia đình."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. We are making efforts to protect our environment. (**made**)",
+   "keyword": "",
+   "secondSentenceTemplate": "Efforts ______",
+   "answer": "Efforts are being made to protect our environment.",
+   "acceptedAnswers": [
+    "Efforts are being made to protect our environment.",
+    "are being made to protect our environment."
+   ],
+   "explanation": "Cấu trúc bị động thì hiện tại tiếp diễn là 'am/is/are + being + V3/ed'. Chủ ngữ số nhiều 'Efforts' đi với 'are being made'.",
+   "hint": "Chuyển câu chủ động ở thì hiện tại tiếp diễn sang dạng bị động tương ứng.",
+   "translation": "Dịch: Những nỗ lực đang được thực hiện để bảo vệ môi trường của chúng ta."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. In spite of trying hard, he didn’t succeed. (**although**)",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He didn't succeed although he tried hard.",
+   "acceptedAnswers": [
+    "He didn't succeed although he tried hard.",
+    "didn't succeed although he tried hard.",
+    "He did not succeed although he tried hard.",
+    "did not succeed although he tried hard.",
+    "He didn’t succeed although he tried hard.",
+    "didn’t succeed although he tried hard.",
+    "He didn't succeed although he tried very hard.",
+    "didn't succeed although he tried very hard.",
+    "He did not succeed although he tried very hard.",
+    "did not succeed although he tried very hard.",
+    "He didn’t succeed although he tried very hard.",
+    "didn’t succeed although he tried very hard."
+   ],
+   "explanation": "Cấu trúc 'In spite of + V-ing' được đổi thành 'although + S + V'. Động từ trong câu quá khứ chia ở thì quá khứ đơn 'tried'.",
+   "hint": "Thay cụm danh từ chỉ sự nhượng bộ bằng mệnh đề trạng ngữ chỉ sự nhượng bộ có chủ ngữ và động từ chia thì.",
+   "translation": "Dịch: Anh ấy đã không thành công mặc dù anh ấy đã cố gắng rất nhiều."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Lan said, “Let’s come here tomorrow.” (**coming**)",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan suggested ______",
+   "answer": "Lan suggested coming there the day after.",
+   "acceptedAnswers": [
+    "Lan suggested coming there the day after.",
+    "coming there the day after.",
+    "Lan suggested coming here the day after.",
+    "coming here the day after.",
+    "Lan suggested coming there the next day.",
+    "coming there the next day.",
+    "Lan suggested coming there the following day.",
+    "coming there the following day."
+   ],
+   "explanation": "Cấu trúc 'suggest + V-ing' dùng để tường thuật lời rủ 'Let's...'. Trong câu gián tiếp, 'here' thường đổi thành 'there' và 'tomorrow' đổi thành 'the day after/the next day'.",
+   "hint": "Chuyển lời rủ sang câu tường thuật với động từ suggest và lùi trạng từ chỉ nơi chốn, thời gian.",
+   "translation": "Dịch: Lan đề nghị hôm sau đến chỗ đó."
+  }
+ ]
+}

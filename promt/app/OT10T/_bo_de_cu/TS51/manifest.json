@@ -1,0 +1,42 @@
+{
+ "lesson": "[TP.HCM] [2009–2010] Đề thi tuyển sinh vào lớp 10 (khóa ngày 24/06/2009)",
+ "description": "Đề tuyển sinh lớp 10 THPT môn Tiếng Anh TP.HCM khóa ngày 24/06/2009, dạng đề cũ: 22 câu trắc nghiệm (hoàn thành câu, tìm lỗi, đọc điền từ, đúng/sai) + 14 câu tự luận (dạng từ, chia động từ, viết lại câu); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–10. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–12. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–18. Đọc điền từ: thư phản ánh"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–22. Đọc hiểu: đúng / sai"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 23–28. Dạng đúng của từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–32. Chia động từ"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

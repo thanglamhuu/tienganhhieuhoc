@@ -1,0 +1,70 @@
+{
+ "title": "Phần VI (câu 1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e6_1",
+   "sentence": "Câu 1. She is [gap] in her job, so she is very rich. (SUCCESS)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "successful"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015) Cần tính từ \"successful\" (thành công) sau \"is\" để phù hợp với vế sau \"so she is very rich\"."
+    }
+   ],
+   "hint": "Sau động từ to be \"is\" thường cần một tính từ để miêu tả trạng thái của chủ ngữ.",
+   "translation": "Dịch: Cô ấy thành công trong công việc nên rất giàu có."
+  },
+  {
+   "id": "e6_2",
+   "sentence": "Câu 2. In a few year's time, our houses will be [gap] by solar energy. (HOT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "heated"
+     ],
+     "explanation": "Động từ \"heat\" (làm nóng) chuyển thành quá khứ phân từ \"heated\" trong câu bị động \"will be heated by solar energy\"."
+    }
+   ],
+   "hint": "Cấu trúc bị động tương lai đơn \"will be + V3/ed\" đi với \"by\" đòi hỏi quá khứ phân từ phù hợp nghĩa.",
+   "translation": "Dịch: Trong vài năm nữa, nhà của chúng ta sẽ được sưởi ấm bằng năng lượng mặt trời."
+  },
+  {
+   "id": "e6_3",
+   "sentence": "Câu 3. [gap] are now very interested in tidal power. (SCIENCE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Scientists",
+      "scientists"
+     ],
+     "explanation": "Cần danh từ chỉ người số nhiều \"scientists\" (các nhà khoa học) làm chủ ngữ cho động từ \"are\"."
+    }
+   ],
+   "hint": "Động từ \"are\" chia ở số nhiều cho thấy chủ ngữ đứng đầu câu là danh từ chỉ người số nhiều.",
+   "translation": "Dịch: Các nhà khoa học hiện rất quan tâm đến thủy điện."
+  },
+  {
+   "id": "e6_4",
+   "sentence": "Câu 4. She [gap] disagreed with what we said. (VIOLENT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "violently"
+     ],
+     "explanation": "Tính từ \"violent\" thêm hậu tố \"-ly\" thành trạng từ \"violently\" (một cách gay gắt, dữ dội) để bổ nghĩa cho \"disagreed\"."
+    }
+   ],
+   "hint": "Cần một trạng từ đứng trước động từ thường \"disagreed\" để chỉ mức độ hoặc cách thức.",
+   "translation": "Dịch: Cô ấy đã phản đối gay gắt những gì chúng tôi nói."
+  }
+ ]
+}

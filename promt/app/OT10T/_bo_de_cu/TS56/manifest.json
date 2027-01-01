@@ -1,0 +1,37 @@
+{
+ "lesson": "[Đắk Nông] [2010–2011] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Đắk Nông (mã đề 139)",
+ "description": "Đề tuyển sinh lớp 10 THPT môn Tiếng Anh tỉnh Đắk Nông khóa ngày 21/6/2010 (năm học 2010–2011), mã đề 139: 40 câu trắc nghiệm (hoàn thành câu, câu gần nghĩa, ngữ âm, đọc hiểu, tìm lỗi); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–25. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–27. Câu gần nghĩa"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–30. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu: A trip to the countryside"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–37. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 38–40. Tìm lỗi sai"
+  }
+ ]
+}

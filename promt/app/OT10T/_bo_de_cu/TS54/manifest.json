@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bình Định] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Định",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bình Định năm học 2015–2016 (khóa ngày 18/6/2015), dạng tự luận: phát âm, chọn từ trong ngoặc, chia động từ, dạng từ, đọc hiểu, điền cụm từ, viết lại câu, sắp xếp câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part 1 (từ 1–5). Ngữ âm: đuôi -s đọc /z/"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part 2 (câu 1–8). Chọn từ / cụm từ trong ngoặc"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 3 (câu 1–6). Chia động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 4 (câu 1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 5A (câu 1–4). Điền từ vào đoạn văn: The Golden Gate Bridge"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Part 5B (câu 1–2). Đọc hiểu: trả lời câu hỏi"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 6 (câu 1–4). Điền cụm từ vào đoạn văn (chọn A–F)"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Part 7 (câu 1–4). Viết lại câu dùng từ cho sẵn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Part 8 (câu 1–2). Sắp xếp từ thành câu"
+  }
+ ]
+}

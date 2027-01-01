@@ -1,0 +1,75 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. I think that no city in the world is more beautiful than Paris.",
+   "keyword": "",
+   "secondSentenceTemplate": "I think Paris ______",
+   "answer": "I think Paris is the most beautiful city in the world.",
+   "acceptedAnswers": [
+    "I think Paris is the most beautiful city in the world.",
+    "is the most beautiful city in the world."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Phú Yên (đề chính thức)\nCấu trúc \"no + N + be + more adj + than + A\" tương đương với \"A + be + the most + adj + N\". Câu giữ nguyên thì hiện tại đơn.",
+   "hint": "Chuyển cấu trúc so sánh hơn phủ định với \"no city\" sang so sánh nhất (the most + tính từ dài).",
+   "translation": "Dịch: Tôi nghĩ Paris là thành phố đẹp nhất trên thế giới."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. It is necessary that I post this letter tonight.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I have to post this letter tonight.",
+   "acceptedAnswers": [
+    "I have to post this letter tonight.",
+    "have to post this letter tonight.",
+    "I must post this letter tonight.",
+    "must post this letter tonight.",
+    "I need to post this letter tonight.",
+    "need to post this letter tonight."
+   ],
+   "explanation": "\"It is necessary that S + V\" diễn tả sự cần thiết, có thể viết lại bằng \"S + have to / must / need to + V-inf\". Ở đây dùng \"have to\" phù hợp với nghĩa bắt buộc thực tế.",
+   "hint": "Dùng động từ khuyết thiếu hoặc bán khuyết thiếu chỉ sự cần thiết/bắt buộc (have to / must / need to) + động từ nguyên mẫu.",
+   "translation": "Dịch: Tôi phải gửi bức thư này tối nay."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. You’d better not touch that switch.",
+   "keyword": "",
+   "secondSentenceTemplate": "If I ______",
+   "answer": "If I were you, I wouldn’t touch that switch.",
+   "acceptedAnswers": [
+    "If I were you, I wouldn’t touch that switch.",
+    "were you, I wouldn’t touch that switch.",
+    "If I were you, I wouldn't touch that switch.",
+    "were you, I wouldn't touch that switch.",
+    "If I were you, I would not touch that switch.",
+    "were you, I would not touch that switch."
+   ],
+   "explanation": "\"Had better not + V-inf\" dùng để khuyên ai không nên làm gì; khi chuyển sang câu điều kiện loại 2 giả định, dùng \"If I were you, I wouldn't + V-inf\".",
+   "hint": "Dùng câu điều kiện loại 2 \"If I were you, I wouldn't + V-inf\" để đưa ra lời khuyên không nên làm gì.",
+   "translation": "Dịch: Nếu tôi là bạn, tôi sẽ không chạm vào công tắc đó."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. People used to believe that the earth was flat.",
+   "keyword": "",
+   "secondSentenceTemplate": "It used ______",
+   "answer": "It used to be believed that the earth was flat.",
+   "acceptedAnswers": [
+    "It used to be believed that the earth was flat.",
+    "to be believed that the earth was flat."
+   ],
+   "explanation": "Với \"used to + V-inf\" ở mệnh đề chính, dạng bị động không ngôi là \"It used to be + PII + that + S + V\". Mệnh đề phụ \"that the earth was flat\" giữ nguyên.",
+   "hint": "Chuyển mệnh đề tường thuật sang bị động không ngôi với \"used to be + V3/ed + that-clause\".",
+   "translation": "Dịch: Người ta từng tin rằng Trái Đất phẳng."
+  }
+ ]
+}

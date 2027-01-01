@@ -1,0 +1,102 @@
+{
+ "title": "Câu 5 (1–5). Đọc hiểu: trả lời câu hỏi",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. How can you travel around London?",
+   "keyword": "",
+   "secondSentenceTemplate": "You can ______",
+   "answer": "You can travel around London by taxi, bus or by the underground.",
+   "acceptedAnswers": [
+    "You can travel around London by taxi, bus or by the underground.",
+    "travel around London by taxi, bus or by the underground.",
+    "You can travel around London by taxi, bus or underground.",
+    "travel around London by taxi, bus or underground.",
+    "You can go around by taxi, bus or by the underground.",
+    "go around by taxi, bus or by the underground.",
+    "You can travel by taxi, bus or by the underground.",
+    "travel by taxi, bus or by the underground."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Yên Bái (đề chính thức, ngày thi 02/6/2016)\nCâu hỏi hỏi cách đi lại ở London nên trả lời trực tiếp bằng cấu trúc 'by + phương tiện'. Các phương án liệt kê trong đáp án đều bám sát thông tin câu đầu đoạn.",
+   "hint": "Dùng động từ chỉ cách di chuyển theo sau bởi giới từ 'by' và các phương tiện nêu trong đoạn văn.",
+   "translation": "Dịch: Bạn có thể đi lại quanh London bằng taxi, xe buýt hoặc tàu điện ngầm."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Why are the taxis and buses slower than the underground?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because there are so many cars and buses in London that one can not drive along the road quickly without many stops.",
+   "acceptedAnswers": [
+    "Because there are so many cars and buses in London that one can not drive along the road quickly without many stops.",
+    "there are so many cars and buses in London that one can not drive along the road quickly without many stops.",
+    "Because there are so many cars and buses in London that one cannot drive along the road quickly without many stops.",
+    "there are so many cars and buses in London that one cannot drive along the road quickly without many stops.",
+    "Because there are so many cars and buses in London that one can't drive along the road quickly without many stops.",
+    "there are so many cars and buses in London that one can't drive along the road quickly without many stops.",
+    "Because there are so many cars and buses in London.",
+    "there are so many cars and buses in London."
+   ],
+   "explanation": "Liên từ 'Because' mở đầu mệnh đề chỉ lý do trực tiếp trích từ câu thứ ba của đoạn văn. Đáp án đầy đủ giữ nguyên cấu trúc 'so many + danh từ đếm được số nhiều + that'.",
+   "hint": "Dùng mệnh đề nguyên nhân với 'so... that...' để nêu tình trạng giao thông đông đúc làm cản trở việc lái xe.",
+   "translation": "Dịch: Bởi vì ở London có quá nhiều ô tô và xe buýt đến mức người ta không thể lái xe dọc đường nhanh chóng nếu không dừng lại nhiều lần."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Is taking a taxi more expensive or cheaper than taking the underground or a bus?",
+   "keyword": "",
+   "secondSentenceTemplate": "Taking a taxi ______",
+   "answer": "Taking a taxi is more expensive than taking the underground or a bus.",
+   "acceptedAnswers": [
+    "Taking a taxi is more expensive than taking the underground or a bus.",
+    "is more expensive than taking the underground or a bus.",
+    "Taking a taxi is much more expensive than taking the underground or a bus.",
+    "is much more expensive than taking the underground or a bus.",
+    "Taking a taxi is more expensive.",
+    "is more expensive."
+   ],
+   "explanation": "Chủ ngữ 'Taking a taxi' là danh động từ số ít nên chia động từ 'is' theo sau bởi so sánh hơn 'more expensive than'. Đáp án phản ánh đúng câu so sánh trong bài đọc.",
+   "hint": "Dùng dạng so sánh hơn của tính từ 'expensive' kết hợp với 'than' để so sánh hai danh động từ.",
+   "translation": "Dịch: Đi taxi đắt hơn nhiều so với đi tàu điện ngầm hoặc xe buýt."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 4. If you go by the underground, how can you find your way?",
+   "keyword": "",
+   "secondSentenceTemplate": "You can ______",
+   "answer": "You can find your way by using good maps which tell you the names of the stations and show you how to get to them.",
+   "acceptedAnswers": [
+    "You can find your way by using good maps which tell you the names of the stations and show you how to get to them.",
+    "find your way by using good maps which tell you the names of the stations and show you how to get to them.",
+    "You can find your way by using the good maps on the underground.",
+    "find your way by using the good maps on the underground.",
+    "You can use good maps which tell you the names of the stations and show you how to get to them.",
+    "use good maps which tell you the names of the stations and show you how to get to them."
+   ],
+   "explanation": "Trả lời câu hỏi 'how' bằng cụm giới từ chỉ cách thức 'by using...' kết hợp mệnh đề quan hệ 'which...'. Ý nghĩa khớp với câu cuối của đoạn văn.",
+   "hint": "Dùng cấu trúc 'by + V-ing' để chỉ phương thức tìm đường dựa vào bản đồ ở ga tàu điện ngầm.",
+   "translation": "Dịch: Bạn có thể tìm đường bằng cách sử dụng các bản đồ tốt cho biết tên các nhà ga và chỉ cách đi đến đó."
+  },
+  {
+   "id": "e5_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Which means of transport mentioned in the passage does the author prefer?",
+   "keyword": "",
+   "secondSentenceTemplate": "The author ______",
+   "answer": "The author prefers the underground.",
+   "acceptedAnswers": [
+    "The author prefers the underground.",
+    "prefers the underground."
+   ],
+   "explanation": "Chủ ngữ 'The author' là ngôi thứ ba số ít nên động từ 'prefers' thêm 's'. Đáp án rút gọn đúng trọng tâm câu hỏi lựa chọn.",
+   "hint": "Chia động từ 'prefer' ở thì hiện tại đơn số ít theo chủ ngữ 'The author' và nêu tên phương tiện được chọn.",
+   "translation": "Dịch: Tác giả thích đi tàu điện ngầm hơn."
+  }
+ ]
+}

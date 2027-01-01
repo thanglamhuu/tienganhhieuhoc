@@ -1,0 +1,47 @@
+{
+ "lesson": "[Bắc Giang] [2016–2017] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bắc Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bắc Giang năm học 2016–2017 (ngày thi 08/6/2016), có hướng dẫn chấm: phát âm, hoàn thành câu, chia động từ, hội thoại, điền từ, đọc hiểu, viết lại câu (bỏ phần nghe và viết đoạn văn); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–4). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III (câu 1–6). Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV (câu 1–4). Chia động từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần V (câu 1–4). Hoàn thành đoạn hội thoại"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần VI (câu 1–4). Điền từ vào đoạn văn: Festivals in Bac Giang"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VII (câu 1–4). Đọc hiểu: Rocker Tran Lap"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VIII (câu 1–2). Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần IX (câu 1–2). Viết câu từ gợi ý"
+  }
+ ]
+}

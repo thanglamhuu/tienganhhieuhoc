@@ -1,0 +1,69 @@
+{
+ "title": "Câu 25–28. Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 25. You are very [gap] from your brother. (DIFFER)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "different"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Bình Phước (đề chính thức, môn Tiếng Anh chung, ngày thi 11/6/2016) Cấu trúc 'be different from' nghĩa là khác với; sau 'are very' cần tính từ 'different' thay cho gốc từ DIFFER."
+    }
+   ],
+   "hint": "Sau động từ tobe và trạng từ chỉ mức độ 'very' trước giới từ 'from', cần một tính từ.",
+   "translation": "Dịch: Bạn rất khác với anh/em trai của bạn."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 26. I hope my French will [gap] when I go to France. (IMPROVEMENT)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "improve"
+     ],
+     "explanation": "Sau 'will' phải dùng động từ nguyên mẫu 'improve' (cải thiện), chuyển từ danh từ IMPROVEMENT."
+    }
+   ],
+   "hint": "Sau trợ động từ 'will', cần một động từ nguyên mẫu.",
+   "translation": "Dịch: Tôi hy vọng tiếng Pháp của tôi sẽ cải thiện khi tôi sang Pháp."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 27. He finished his formal [gap] in 2015. (EDUCATE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "education"
+     ],
+     "explanation": "Cụm danh từ 'formal education' (giáo dục chính quy) đòi hỏi danh từ 'education', chuyển từ động từ EDUCATE."
+    }
+   ],
+   "hint": "Sau tính từ sở hữu 'his' và tính từ 'formal', cần một danh từ.",
+   "translation": "Dịch: Anh ấy đã hoàn thành nền giáo dục chính quy của mình vào năm 2015."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 28. The Internet has helped students study more [gap]. (EFFECTIVE)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "effectively"
+     ],
+     "explanation": "Để bổ nghĩa cho động từ 'study' ở dạng so sánh hơn với 'more', cần trạng từ 'effectively' (hiệu quả), chuyển từ tính từ EFFECTIVE."
+    }
+   ],
+   "hint": "Sau động từ 'study' và 'more', cần một trạng từ chỉ cách thức.",
+   "translation": "Dịch: Internet đã giúp học sinh học tập hiệu quả hơn."
+  }
+ ]
+}

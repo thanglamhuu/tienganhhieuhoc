@@ -1,0 +1,87 @@
+{
+ "title": "Tự luận – Câu 1–5. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. “Don’t go to bed too late.”, my mother said to me.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother asked ______",
+   "answer": "My mother asked me not to go to bed too late.",
+   "acceptedAnswers": [
+    "My mother asked me not to go to bed too late.",
+    "me not to go to bed too late."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Vĩnh Phúc (đề chính thức, mã đề 432)\nKhi chuyển câu mệnh lệnh phủ định trực tiếp sang gián tiếp với \"ask\", ta đổi đại từ, bỏ dấu ngoặc kép và dùng \"not to + động từ nguyên mẫu\".",
+   "hint": "Dùng câu tường thuật dạng yêu cầu phủ định với động từ ask + tân ngữ + not to V.",
+   "translation": "Dịch: Mẹ tôi dặn tôi không nên đi ngủ quá muộn."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Although his leg was broken, he managed to get out of the car.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of his ______",
+   "answer": "In spite of his broken leg, he managed to get out of the car.",
+   "acceptedAnswers": [
+    "In spite of his broken leg, he managed to get out of the car.",
+    "broken leg, he managed to get out of the car.",
+    "In spite of his leg being broken, he managed to get out of the car.",
+    "leg being broken, he managed to get out of the car."
+   ],
+   "explanation": "Mệnh đề nhượng bộ với \"Although\" được rút gọn sang \"In spite of\" bằng cách biến mệnh đề thành cụm danh từ \"his broken leg\" hoặc cấu trúc sở hữu + V-ing.",
+   "hint": "Dùng cụm giới từ chỉ sự nhượng bộ theo sau bởi cụm danh từ hoặc danh động từ.",
+   "translation": "Dịch: Mặc dù chân bị gãy, anh ấy vẫn xoay xở thoát ra khỏi xe được."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. If someone doesn’t put the coal in, the fire will go out.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless someone puts the coal in, the fire will go out.",
+   "acceptedAnswers": [
+    "Unless someone puts the coal in, the fire will go out.",
+    "someone puts the coal in, the fire will go out."
+   ],
+   "explanation": "\"Unless\" mang nghĩa \"trừ khi\" và tương đương với \"If ... not\", nên động từ theo sau chia ở thể khẳng định hiện tại đơn.",
+   "hint": "Dùng liên từ điều kiện phủ định thay cho \"If ... not\" ở câu điều kiện loại 1.",
+   "translation": "Dịch: Trừ khi có người bỏ than vào, ngọn lửa sẽ tắt."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. They said I was too old to learn the piano.",
+   "keyword": "",
+   "secondSentenceTemplate": "They said I wasn’t ______",
+   "answer": "They said I wasn’t young enough to learn the piano.",
+   "acceptedAnswers": [
+    "They said I wasn’t young enough to learn the piano.",
+    "young enough to learn the piano.",
+    "They said I wasn't young enough to learn the piano."
+   ],
+   "explanation": "\"Too old\" (quá già) tương đương với \"not young enough\" (không đủ trẻ) khi giữ nguyên mệnh đề tường thuật và cụm \"to learn the piano\".",
+   "hint": "Chuyển cấu trúc \"too + tính từ + to V\" sang dạng phủ định với \"not + tính từ trái nghĩa + enough + to V\".",
+   "translation": "Dịch: Họ nói rằng tôi không đủ trẻ để học chơi đàn piano."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 5. They will translate this book into English.",
+   "keyword": "",
+   "secondSentenceTemplate": "This book ______",
+   "answer": "This book will be translated into English.",
+   "acceptedAnswers": [
+    "This book will be translated into English.",
+    "will be translated into English.",
+    "This book will be translated into English by them.",
+    "will be translated into English by them."
+   ],
+   "explanation": "Tân ngữ \"this book\" trở thành chủ ngữ mới và động từ \"will translate\" đổi thành \"will be translated\", có thể lược bỏ \"by them\".",
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang câu bị động với \"will be + V3/ed\".",
+   "translation": "Dịch: Cuốn sách này sẽ được dịch sang tiếng Anh."
+  }
+ ]
+}

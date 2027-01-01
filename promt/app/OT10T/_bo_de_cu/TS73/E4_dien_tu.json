@@ -1,0 +1,84 @@
+{
+ "title": "Câu 4 (1–5). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e4_1",
+   "sentence": "Câu 1. My daughter plays the piano very [gap]. (good)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "well"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Yên Bái (đề chính thức, ngày thi 02/6/2016) Từ loại cần điền là trạng từ chỉ cách thức bổ nghĩa cho plays, nên chuyển good thành well."
+    }
+   ],
+   "hint": "Cần một trạng từ để bổ nghĩa cho động từ plays đứng trước nó.",
+   "translation": "Dịch: Con gái tôi chơi đàn piano rất giỏi."
+  },
+  {
+   "id": "e4_2",
+   "sentence": "Câu 2. The Internet is a wonderful [gap] of the modern life. (invent)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "invention"
+     ],
+     "explanation": "Vị trí sau tính từ wonderful và mạo từ a cần danh từ chỉ phát minh, nên dùng invention."
+    }
+   ],
+   "hint": "Sau cụm mạo từ và tính từ 'a wonderful' cần một danh từ đếm được số ít chỉ sự vật.",
+   "translation": "Dịch: Internet là một phát minh tuyệt vời của cuộc sống hiện đại."
+  },
+  {
+   "id": "e4_3",
+   "sentence": "Câu 3. We are all [gap] in learning English. (interest)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "interested"
+     ],
+     "explanation": "Chủ ngữ We chỉ người nên dùng tính từ đuôi -ed (interested) đi với giới từ in để diễn tả sự hứng thú."
+    }
+   ],
+   "hint": "Sau động từ to be (are) và trước giới từ in cần tính từ mang nghĩa bị động chỉ cảm xúc của người.",
+   "translation": "Dịch: Tất cả chúng tôi đều hứng thú với việc học tiếng Anh."
+  },
+  {
+   "id": "e4_4",
+   "sentence": "Câu 4. I have a number of [gap] about the service in this hotel. (complain)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "complaints"
+     ],
+     "explanation": "Cụm a number of đi với danh từ đếm được số nhiều nên chuyển động từ complain thành danh từ complaints."
+    }
+   ],
+   "hint": "Sau cụm 'a number of' cần một danh từ đếm được số nhiều.",
+   "translation": "Dịch: Tôi có một số lời phàn nàn về dịch vụ ở khách sạn này."
+  },
+  {
+   "id": "e4_5",
+   "sentence": "Câu 5. Parents should encourage [gap] in their children. (depend)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "independence"
+     ],
+     "explanation": "Sau encourage cần danh từ chỉ phẩm chất; xét ngữ cảnh nuôi dạy con nên dùng danh từ independence (tính tự lập)."
+    }
+   ],
+   "hint": "Sau ngoại động từ encourage cần một danh từ làm tân ngữ, hợp nghĩa với ngữ cảnh giáo dục con cái.",
+   "translation": "Dịch: Cha mẹ nên khuyến khích tính tự lập ở con cái."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "title": "Phần VII (câu 1–4). Đọc hiểu: Rocker Tran Lap",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Who is Tran Lap?",
+   "keyword": "",
+   "secondSentenceTemplate": "Tran Lap ______",
+   "answer": "Tran Lap is a Vietnamese rocker and songwriter.",
+   "acceptedAnswers": [
+    "Tran Lap is a Vietnamese rocker and songwriter.",
+    "is a Vietnamese rocker and songwriter.",
+    "Tran Lap is a rocker and songwriter.",
+    "is a rocker and songwriter.",
+    "Tran Lap is the leader of the rock band Buc Tuong (The Wall).",
+    "is the leader of the rock band Buc Tuong (The Wall).",
+    "Tran Lap is the leader of the rock band Buc Tuong.",
+    "is the leader of the rock band Buc Tuong.",
+    "Tran Lap is the one who turned Buc Tuong from a student rock group into Vietnam's most successful rock band.",
+    "is the one who turned Buc Tuong from a student rock group into Vietnam's most successful rock band.",
+    "Tran Lap is the one who turned Buc Tuong from a student rock group into Vietnam’s most successful rock band.",
+    "is the one who turned Buc Tuong from a student rock group into Vietnam’s most successful rock band.",
+    "Tran Lap is a Vietnamese rocker and songwriter, leader of the country's most famous rock band.",
+    "is a Vietnamese rocker and songwriter, leader of the country's most famous rock band.",
+    "Tran Lap is a Vietnamese rocker and songwriter, leader of the country’s most famous rock band.",
+    "is a Vietnamese rocker and songwriter, leader of the country’s most famous rock band."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Bắc Giang (đề chính thức, ngày thi 08/6/2016)\nCâu hỏi 'Who is...?' yêu cầu nêu nghề nghiệp, vai trò hoặc đặc điểm nổi bật của Trần Lập dựa trên đoạn văn. Các đáp án cho sẵn đều đúng ngữ pháp và bám sát thông tin.",
+   "hint": "Dùng thì hiện tại đơn với cấu trúc S + be + danh từ/cụm danh từ mô tả danh tính nhân vật theo ngữ cảnh bài đọc.",
+   "translation": "Dịch: Trần Lập là nhạc sĩ kiêm ca sĩ rock người Việt Nam, trưởng nhóm nhạc rock nổi tiếng nhất cả nước."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. When did he begin his artistic career?",
+   "keyword": "",
+   "secondSentenceTemplate": "He began ______",
+   "answer": "He began his artistic career from 1993 to 1997.",
+   "acceptedAnswers": [
+    "He began his artistic career from 1993 to 1997.",
+    "his artistic career from 1993 to 1997.",
+    "He began his artistic career in 1993.",
+    "his artistic career in 1993.",
+    "He began his artistic career with performances at the Department of Theater, Hanoi College of Art from 1993 to 1997.",
+    "his artistic career with performances at the Department of Theater, Hanoi College of Art from 1993 to 1997.",
+    "He began his artistic career with performances at the Department of Theater, Hanoi College of Art in 1993.",
+    "his artistic career with performances at the Department of Theater, Hanoi College of Art in 1993.",
+    "He began it in 1993.",
+    "it in 1993."
+   ],
+   "explanation": "Đoạn văn nêu rõ ông bắt đầu sự nghiệp nghệ thuật từ năm 1993 đến 1997 tại Khoa Sân khấu, Trường Cao đẳng Nghệ thuật Hà Nội. Các đáp án đã cho đều chấp nhận được trong đọc hiểu.",
+   "hint": "Dùng động từ quá khứ đơn 'began' kèm cụm giới từ chỉ thời gian (in + năm hoặc from ... to ...) theo đoạn văn.",
+   "translation": "Dịch: Ông bắt đầu sự nghiệp nghệ thuật với các buổi biểu diễn tại Khoa Sân khấu, Trường Cao đẳng Nghệ thuật Hà Nội từ năm 1993 đến năm 1997."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Which university did he graduate from?",
+   "keyword": "",
+   "secondSentenceTemplate": "He graduated ______",
+   "answer": "He graduated from Hanoi National University.",
+   "acceptedAnswers": [
+    "He graduated from Hanoi National University.",
+    "from Hanoi National University.",
+    "He graduated from the Department of Economics, Hanoi National University.",
+    "from the Department of Economics, Hanoi National University."
+   ],
+   "explanation": "Câu hỏi 'Which university...' cần tên trường đại học kèm khoa nếu có để đầy đủ thông tin. Đáp án đã cho đúng ngữ pháp và sát với đoạn văn.",
+   "hint": "Giữ nguyên cấu trúc 'graduate from + tên khoa/trường' và có thể thêm mốc thời gian 'in 2001' ở cuối câu.",
+   "translation": "Dịch: Ông tốt nghiệp Khoa Kinh tế, Đại học Quốc gia Hà Nội."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Was he the leader of Buc Tuong for more than 10 years?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, he was.",
+   "acceptedAnswers": [
+    "Yes, he was.",
+    ", he was."
+   ],
+   "explanation": "Nhóm Bức Tường thành lập năm 1995 và tan rã năm 2006 (11 năm), nên khẳng định 'Yes, he was.' là chính xác. Câu hỏi Yes/No trong đọc hiểu thường chỉ cần dạng trả lời ngắn.",
+   "hint": "Dùng câu trả lời ngắn Yes/No với trợ động từ 'was' vì 1995 đến 2006 là 11 năm (nhiều hơn 10 năm).",
+   "translation": "Dịch: Đúng, ông ấy đã vậy."
+  }
+ ]
+}

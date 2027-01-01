@@ -1,0 +1,89 @@
+{
+ "title": "Phần VII (câu 1–4). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Let's invite the Browns to the party on Sunday.",
+   "keyword": "",
+   "secondSentenceTemplate": "He suggested ______",
+   "answer": "He suggested inviting the Browns to the party on Sunday.",
+   "acceptedAnswers": [
+    "He suggested inviting the Browns to the party on Sunday.",
+    "inviting the Browns to the party on Sunday.",
+    "He suggested that we invite the Browns to the party on Sunday.",
+    "that we invite the Browns to the party on Sunday.",
+    "He suggested that we should invite the Browns to the party on Sunday.",
+    "that we should invite the Browns to the party on Sunday."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)\nCấu trúc 'suggest + V-ing' hoặc 'suggest (that) + S + (should) + V_nguyên' dùng để diễn đạt lời đề nghị. Cả ba đáp án đã cho đều đúng ngữ pháp và giữ nguyên nghĩa gốc.",
+   "hint": "Dùng cấu trúc tường thuật lời rủ với động từ gợi ý theo sau bởi V-ing hoặc mệnh đề that.",
+   "translation": "Dịch: Anh ấy đề nghị mời nhà Browns đến dự bữa tiệc vào Chủ nhật."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. How long have you worked as a designer?",
+   "keyword": "",
+   "secondSentenceTemplate": "When did you ______",
+   "answer": "When did you start working as a designer?",
+   "acceptedAnswers": [
+    "When did you start working as a designer?",
+    "start working as a designer?",
+    "When did you start to work as a designer?",
+    "start to work as a designer?",
+    "When did you begin working as a designer?",
+    "begin working as a designer?",
+    "When did you begin to work as a designer?",
+    "begin to work as a designer?",
+    "When did you first work as a designer?",
+    "first work as a designer?"
+   ],
+   "explanation": "Câu hỏi 'How long have you + V3/ed...?' tương đương với 'When did you start/begin + V-ing/to V...?' để hỏi mốc khởi đầu. Các đáp án đã cho đều chuẩn xác.",
+   "hint": "Chuyển câu hỏi thời gian kéo dài ở thì hiện tại hoàn thành sang câu hỏi thời điểm bắt đầu ở quá khứ đơn.",
+   "translation": "Dịch: Bạn bắt đầu làm nhà thiết kế từ khi nào?"
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. I don't know enough about the machine, so I can't mend it myself.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I knew enough about the machine, I could mend it myself.",
+   "acceptedAnswers": [
+    "If I knew enough about the machine, I could mend it myself.",
+    "I knew enough about the machine, I could mend it myself.",
+    "If I knew enough about the machine, I would be able to mend it myself.",
+    "I knew enough about the machine, I would be able to mend it myself.",
+    "If I knew more about the machine, I could mend it myself.",
+    "I knew more about the machine, I could mend it myself."
+   ],
+   "explanation": "Tình huống hiện tại không có thật nên dùng 'If + S + V2/ed, S + could/would + V_nguyên'. Đáp án đã cho chính xác và tự nhiên.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với hiện tại ở mệnh đề if và mệnh đề chính.",
+   "translation": "Dịch: Nếu tôi biết đủ về chiếc máy này, tôi đã có thể tự sửa nó."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. His brother invited all the students in my class to his party.",
+   "keyword": "",
+   "secondSentenceTemplate": "All the students in my class ______",
+   "answer": "All the students in my class were invited to his party by his brother.",
+   "acceptedAnswers": [
+    "All the students in my class were invited to his party by his brother.",
+    "were invited to his party by his brother.",
+    "All the students in my class were invited to his brother's party.",
+    "were invited to his brother's party.",
+    "All the students in my class were invited to his brother’s party.",
+    "were invited to his brother’s party.",
+    "All the students in my class were invited to the party by his brother.",
+    "were invited to the party by his brother."
+   ],
+   "explanation": "Câu bị động thì quá khứ đơn có dạng 'S + was/were + V3/ed + (by O)'. Các phương án đáp án đều đúng ngữ pháp.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang câu bị động với tân ngữ làm chủ ngữ.",
+   "translation": "Dịch: Tất cả học sinh trong lớp tôi được anh trai cậu ấy mời đến dự tiệc."
+  }
+ ]
+}

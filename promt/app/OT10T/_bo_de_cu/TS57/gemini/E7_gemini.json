@@ -1,0 +1,57 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại.",
+  "explain": "Cấu trúc câu điều kiện loại 2 là 'If + S + V2/ed, S + would/could + V'. Khi chuyển sang giả định, ta phủ định vế phủ định và khẳng định vế khẳng định ở hiện tại.",
+  "alt": [
+   "If he spoke more clearly, people would understand him.",
+   "If he spoke clearly, people could understand him."
+  ],
+  "vi": "Nếu anh ấy nói rõ ràng hơn, mọi người sẽ hiểu anh ấy."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng thì hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+  "explain": "Cấu trúc 'The last time + S + V2/ed + was + khoảng thời gian + ago' tương đương 'S + hasn't/haven't + V3/ed + for + khoảng thời gian'. Nhớ lùi thì sang quá khứ phân từ 'gone' hoặc 'been'.",
+  "alt": [
+   "She hasn't gone out with him for two years.",
+   "She hasn't been out with him for 2 years.",
+   "She hasn't been out with him for two years."
+  ],
+  "vi": "Cô ấy đã không đi chơi với anh ấy được 2 năm."
+ },
+ {
+  "n": 3,
+  "check": "Phương án 'He used to often go...' bị lặp/lấn cấn nghĩa vì 'used to' đã hàm ý thói quen trong quá khứ.",
+  "hint": "Dùng cấu trúc thói quen trong quá khứ 'used to + V' và bỏ trạng từ thừa.",
+  "explain": "Cấu trúc 'S + used to + V' diễn tả một thói quen từng xảy ra trong quá khứ nhưng nay không còn. Không cần thêm 'often' ngay sau 'used to'.",
+  "alt": [],
+  "vi": "Anh ấy từng đi bơi khi còn là một cậu bé."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển 'not + adj + enough' sang cấu trúc 'too + adj trái nghĩa + (for sb) + to V'.",
+  "explain": "Cấu trúc 'S + be + too + adj + (for O) + to V' diễn tả mức độ quá mức khiến không thể làm gì. Khi đổi sang 'too', cần đổi 'easy' thành tính từ trái nghĩa như 'difficult' hoặc 'hard'.",
+  "alt": [
+   "The test was too hard for her to do.",
+   "The test was too difficult for her."
+  ],
+  "vi": "Bài kiểm tra quá khó để cô ấy làm."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp với 'if/whether', lùi thì và đổi trạng từ thời gian.",
+  "explain": "Câu hỏi gián tiếp dạng Yes/No dùng 'asked + O + if/whether + S + V (lùi thì)' và giữ trật tự câu khẳng định. 'Now' đổi thành 'then' hoặc 'at that time/moment'.",
+  "alt": [
+   "He asked me whether I was writing to my pen pal then.",
+   "He asked me if I was writing to my pen pal at that time.",
+   "He asked me whether I was writing to my pen pal at that time.",
+   "He asked me if I was writing to my pen pal at that moment."
+  ],
+  "vi": "Anh ấy hỏi tôi lúc đó tôi có đang viết thư cho bạn qua thư không."
+ }
+]

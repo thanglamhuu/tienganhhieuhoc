@@ -1,0 +1,111 @@
+{
+ "title": "Phần VIII (câu 1–6). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My parents will sell the house in the country.",
+   "keyword": "",
+   "secondSentenceTemplate": "The house in the country ______",
+   "answer": "The house in the country will be sold by my parents.",
+   "acceptedAnswers": [
+    "The house in the country will be sold by my parents.",
+    "will be sold by my parents.",
+    "The house in the country will be sold.",
+    "will be sold."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016)\nDùng cấu trúc bị động thì tương lai đơn: will be + V3/ed (by + tân ngữ). Động từ sell chuyển thành sold.",
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang câu bị động tương ứng.",
+   "translation": "Dịch: Ngôi nhà ở vùng quê sẽ được bố mẹ tôi bán."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. I'm sorry David cannot be in Hue for the festival.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish David could be in Hue for the festival.",
+   "acceptedAnswers": [
+    "I wish David could be in Hue for the festival.",
+    "David could be in Hue for the festival.",
+    "I wish David were in Hue for the festival.",
+    "David were in Hue for the festival.",
+    "I wish David was in Hue for the festival.",
+    "David was in Hue for the festival."
+   ],
+   "explanation": "Sau I wish ở hiện tại, dùng could + V nguyên mẫu hoặc were/was để diễn tả mong ước trái với thực tế hiện tại. Trong văn viết trang trọng, ưu tiên were hoặc could.",
+   "hint": "Dùng câu ước ở hiện tại để diễn tả điều không có thật hoặc không thể xảy ra.",
+   "translation": "Dịch: Tôi ước David có thể ở Huế tham dự lễ hội."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. If the man doesn't arrive, we will start the conference without him.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless the man arrives, we will start the conference without him.",
+   "acceptedAnswers": [
+    "Unless the man arrives, we will start the conference without him.",
+    "the man arrives, we will start the conference without him.",
+    "Unless the man arrives, we'll start the conference without him.",
+    "the man arrives, we'll start the conference without him.",
+    "Unless the man arrives, we’ll start the conference without him.",
+    "the man arrives, we’ll start the conference without him."
+   ],
+   "explanation": "Unless = If ... not, nên mệnh đề theo sau Unless chia ở dạng khẳng định thì hiện tại đơn (arrives). Mệnh đề chính giữ nguyên thì tương lai đơn.",
+   "hint": "Thay mệnh đề điều kiện phủ định bằng liên từ mang nghĩa 'trừ khi'.",
+   "translation": "Dịch: Trừ khi người đàn ông đó đến, chúng tôi sẽ bắt đầu hội nghị mà không có anh ấy."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. My boyfriend is now in the hospital. He was injured in the accident.",
+   "keyword": "",
+   "secondSentenceTemplate": "My boyfriend, who ______",
+   "answer": "My boyfriend, who was injured in the accident, is now in the hospital.",
+   "acceptedAnswers": [
+    "My boyfriend, who was injured in the accident, is now in the hospital.",
+    "was injured in the accident, is now in the hospital.",
+    "My boyfriend, who was injured in the accident, is in the hospital now.",
+    "was injured in the accident, is in the hospital now."
+   ],
+   "explanation": "Dùng đại từ quan hệ who thay cho danh từ chỉ người (my boyfriend) và đặt mệnh đề phụ giữa hai dấu phẩy. Trạng từ now thường đứng trước cụm giới từ in the hospital.",
+   "hint": "Ghép hai câu bằng mệnh đề quan hệ không xác định có dấu phẩy.",
+   "translation": "Dịch: Bạn trai tôi, người bị thương trong vụ tai nạn, hiện đang ở bệnh viện."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 5. “I'm working in a restaurant,” she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said that ______",
+   "answer": "She said that she was working in a restaurant.",
+   "acceptedAnswers": [
+    "She said that she was working in a restaurant.",
+    "she was working in a restaurant."
+   ],
+   "explanation": "Trong câu tường thuật với động từ quá khứ said, lùi thì từ hiện tại tiếp diễn (am working) sang quá khứ tiếp diễn (was working). Đại từ I đổi thành she.",
+   "hint": "Chuyển lời nói trực tiếp thì hiện tại tiếp diễn sang câu gián tiếp.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy đang làm việc trong một nhà hàng."
+  },
+  {
+   "id": "e8_6",
+   "number": 6,
+   "firstSentence": "Câu 6. My sister will continue studying English when he graduates in law.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister will go ______",
+   "answer": "My sister will go on studying English when he graduates in law.",
+   "acceptedAnswers": [
+    "My sister will go on studying English when he graduates in law.",
+    "on studying English when he graduates in law.",
+    "My sister will go on studying English when she graduates in law.",
+    "on studying English when she graduates in law."
+   ],
+   "explanation": "Cụm động từ go on + V-ing có nghĩa là tiếp tục làm gì, tương đương với continue + V-ing. Mệnh đề thời gian với when giữ nguyên thì hiện tại đơn.",
+   "hint": "Thay cụm động từ đồng nghĩa với 'continue + V-ing'.",
+   "translation": "Dịch: Chị/em gái tôi sẽ tiếp tục học tiếng Anh khi cô ấy tốt nghiệp ngành luật."
+  }
+ ]
+}

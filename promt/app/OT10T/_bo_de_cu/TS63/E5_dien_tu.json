@@ -1,0 +1,69 @@
+{
+ "title": "Phần V (câu 1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. My friends are interested in the [gap] beauty of Ha Long Bay. (nature)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "natural"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2016–2017, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 07/6/2016) Trước danh từ 'beauty' cần tính từ để bổ nghĩa; từ 'nature' đổi thành tính từ 'natural' (thuộc về tự nhiên, thiên nhiên)."
+    }
+   ],
+   "hint": "Đứng trước danh từ 'beauty' và sau mạo từ 'the' cần một tính từ miêu tả nguồn gốc.",
+   "translation": "Dịch: Các bạn tôi rất thích vẻ đẹp tự nhiên của vịnh Hạ Long."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. Have you got any [gap] about the graduation exam? (inform)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "information"
+     ],
+     "explanation": "Sau 'any' cần danh từ; từ 'inform' chuyển thành danh từ không đếm được 'information' (thông tin)."
+    }
+   ],
+   "hint": "Sau lượng từ 'any' cần một danh từ chỉ nội dung được cung cấp hoặc trao đổi.",
+   "translation": "Dịch: Bạn có thông tin gì về kỳ thi tốt nghiệp không?"
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. Do you know the [gap] of English now? (important)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "importance"
+     ],
+     "explanation": "Cấu trúc 'the + N + of' đòi hỏi danh từ; 'important' đổi thành danh từ 'importance' (tầm quan trọng)."
+    }
+   ],
+   "hint": "Sau mạo từ xác định 'the' và trước giới từ 'of' cần danh từ trừu tượng.",
+   "translation": "Dịch: Bạn có biết tầm quan trọng của tiếng Anh hiện nay không?"
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. My brother suggested [gap] to the cinema by taxi last night. (go)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "going"
+     ],
+     "explanation": "Cấu trúc 'suggest + V-ing' dùng để đề nghị cùng làm gì, nên chia 'go' thành 'going'."
+    }
+   ],
+   "hint": "Động từ 'suggest' khi không có tân ngữ chỉ người thường kéo theo dạng V-ing.",
+   "translation": "Dịch: Tối qua anh/em trai tôi đề nghị đi xem phim bằng taxi."
+  }
+ ]
+}

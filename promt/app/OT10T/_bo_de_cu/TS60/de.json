@@ -1,0 +1,448 @@
+{
+ "lesson": "[Hà Nam] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Hà Nam",
+ "order": 860,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Hà Nam năm học 2015–2016, dạng đề cũ: phát âm, hoàn thành câu, chia động từ, điền từ vào đoạn văn, đọc hiểu, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "source": "Đề TA 2024/de thi lop 10/Đề thi tuyển sinh vào lớp 10/de-thi-tuyen-sinh-vao-lop-10-mon-tieng-anh-nam-hoc-2015-2016-so-gd-dt-ha-nam.doc (2 trang, không kèm đáp án)",
+ "notes": [
+  "Đề in “UBND TỈNH HÀ NAM – SỞ GIÁO DỤC ĐÀO TẠO – ĐỀ CHÍNH THỨC – THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC 2015–2016” → gắn nhãn chính thức.",
+  "Nguồn không có đáp án → tự giải: I 1B 2A 3C 4D; II 1D 2A 3A 4C 5A 6C 7B 8B 9C 10D; III take, talking, is raining, has worked/has been working, didn’t smoke, could, was repainted, goes; IV in, fond, forests, watching, where, or; V 1D 2A 3C 4D; VI, VII theo đáp án mẫu trong de.json.",
+  "Gạch chân câu I lấy từ tệp .doc gốc.",
+  "Sửa lỗi gõ hiển nhiên, không đổi nội dung: resourees → resources (II.3), “do the” → “do they” (II.4), “Jonh didn’t bgo the party” → “John didn’t go to the party” (II.7), phương án II.7 D “as well the morning” → “as well” (chữ thừa dính từ câu 8), refesr → refers, mean → means (V). Đoạn IV: chỗ (4) đề in thiếu dấu trống, đã thêm ___; chỗ (5) đặt sau dấu phẩy.",
+  "Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Hà Nam (đề chính thức)",
+   "3": "⚠️ Gợi ý đề gốc “If / you / study hard / you fail / exam” thiếu “not”: chấp nhận cả “If you study hard, you won’t fail the exam” và “If you don’t study hard, you will fail the exam”."
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu I (câu 1–4). Phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "see<u>s</u>",
+      "sport<u>s</u>",
+      "pool<u>s</u>",
+      "train<u>s</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "enjoy<u>ed</u>",
+      "invit<u>ed</u>",
+      "mend<u>ed</u>",
+      "last<u>ed</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3.",
+     [
+      "pl<u>ea</u>se",
+      "<u>ea</u>sy",
+      "pl<u>ea</u>sure",
+      "t<u>ea</u>cher"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4.",
+     [
+      "men<u>tion</u>",
+      "op<u>tion</u>",
+      "federa<u>tion</u>",
+      "ques<u>tion</u>"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu II (câu 1–10). Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn phương án (A, B, C hoặc D) phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. He’s not really interested in ___ on the farm.",
+     [
+      "to work",
+      "work",
+      "worked",
+      "working"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. The air is polluted ___ there is too much traffic.",
+     [
+      "because",
+      "therefore",
+      "however",
+      "but"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. We need to protect our ___ resources.",
+     [
+      "natural",
+      "nature",
+      "naturally",
+      "natures"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. The children have to come back before dark, ___?",
+     [
+      "do they",
+      "have they",
+      "don’t they",
+      "haven’t they"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Do you know the man ___ we met at the party last night?",
+     [
+      "whom",
+      "which",
+      "what",
+      "where"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. – “Would you like a glass of green tea?”\n– “___”",
+     [
+      "No, let’s not",
+      "No, I don’t.",
+      "No, thanks.",
+      "No, I wouldn’t."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. John didn’t go to the party last night, and Peter didn’t ___.",
+     [
+      "too",
+      "either",
+      "also",
+      "as well"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. I often have breakfast ___ 6.00 ___ the morning.",
+     [
+      "in – at",
+      "at – in",
+      "on – to",
+      "at – on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. I asked him ___ he came from.",
+     [
+      "how",
+      "when",
+      "where",
+      "why"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. We bought some ___.",
+     [
+      "German lovely old glasses",
+      "old lovely German glasses",
+      "German old lovely glasses",
+      "lovely old German glasses"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Câu III (câu 1–8). Chia động từ",
+   "instruction": "Viết dạng đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. He used to ___ bus to his office. (take)",
+     [
+      "take"
+     ]
+    ],
+    [
+     "Câu 2. The man ___ to John over there is my teacher of English. (talk)",
+     [
+      "talking"
+     ]
+    ],
+    [
+     "Câu 3. I can’t go home because it ___ now. (rain)",
+     [
+      "is raining/'s raining/’s raining"
+     ]
+    ],
+    [
+     "Câu 4. My father ___ for this company since 1994. (work)",
+     [
+      "has worked/has been working/’s worked/’s been working"
+     ]
+    ],
+    [
+     "Câu 5. I’d rather you ___ here. (not, smoke)",
+     [
+      "didn’t smoke/didn't smoke/did not smoke"
+     ]
+    ],
+    [
+     "Câu 6. She wishes she ___ speak English fluently. (can)",
+     [
+      "could"
+     ]
+    ],
+    [
+     "Câu 7. That old house ___ last year. (repaint)",
+     [
+      "was repainted"
+     ]
+    ],
+    [
+     "Câu 8. George as well as his brothers ___ to the cinema very often. (go)",
+     [
+      "goes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Câu IV (câu 1–6). Điền từ vào đoạn văn",
+   "instruction": "Chọn một từ thích hợp trong khung điền vào mỗi chỗ trống.",
+   "passage": "**Từ cho sẵn:** watching – where – or – in – fond – forests\n\nThere are many ways of spending free time (1) ___ Australia. Some people are (2) ___ of skiing in Snowy Mountain or riding a surfboard in Queensland. Others love watching Kangaroos and Koalas in the wild (3) ___. My sister says she only enjoys (4) ___ Sydney from the skywalk. But I like going to Sydney Opera House, (5) ___ the great opera singers of the world can be heard. If you are bored with listening to opera singing, there will always be at least two (6) ___ three other shows to suit your taste.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1): ___",
+     [
+      "in"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2): ___",
+     [
+      "fond"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3): ___",
+     [
+      "forests"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4): ___",
+     [
+      "watching"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5): ___",
+     [
+      "where"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6): ___",
+     [
+      "or"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu V (câu 1–4). Đọc hiểu: Sydney",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng.",
+   "passage": "Sydney is Australia’s most exciting city. The history of Australia begins here. In 1788 Captain Arthur Philips arrived in Sydney with 11 ships and 1624 passengers from Britain (including 770 prisoners). Today there are about 3.6 million people in Sydney. It is the biggest city in Australia, the busiest port in the South Pacific and one of the most beautiful cities in the world. In Sydney, the buildings are higher, the colors are brighter and the nightlife is more exciting.\n\nThere are over 20 excellent beaches close to Sydney and its warm climate and cool winter have made it a favorite city for immigrants from overseas. There are two things that make Sydney famous; its beautiful harbor, Sydney Harbor Bridge, which was built in 1932 and Sydney Opera House. It was opened in 1973.",
+   "items": [
+    [
+     "Câu 1. Where did Captain Arthur Philips arrive in 1788?",
+     [
+      "South Pacific",
+      "Sydney Harbor",
+      "Britain",
+      "Sydney"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Which of the following statements is NOT true about Sydney?",
+     [
+      "Sydney is not a favorite city for immigrants from overseas.",
+      "Sydney is one of the most beautiful cities in the world.",
+      "Sydney is the most exciting city in Australia.",
+      "Sydney is the busiest port in the South Pacific."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. The word “overseas” in the second paragraph mostly means ___.",
+     [
+      "in the country",
+      "homeland",
+      "abroad",
+      "hometown"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. The word “It” in the second paragraph refers to ___.",
+     [
+      "Sydney’s beautiful harbor",
+      "Sydney",
+      "Sydney Harbor Bridge",
+      "Sydney Opera House"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "rewrite",
+   "title": "Câu VI (câu 1–4). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. “I’m working in a restaurant,” she said.",
+     "She said",
+     [
+      "She said she was working in a restaurant.",
+      "She said that she was working in a restaurant."
+     ]
+    ],
+    [
+     "Câu 2. Hoa is busy now, so she can’t help her mother with the housework.",
+     "If",
+     [
+      "If Hoa weren't busy now, she could help her mother with the housework.",
+      "If Hoa weren’t busy now, she could help her mother with the housework.",
+      "If Hoa weren't busy, she could help her mother with the housework.",
+      "If Hoa weren’t busy, she could help her mother with the housework.",
+      "If Hoa wasn't busy now, she could help her mother with the housework.",
+      "If Hoa wasn’t busy now, she could help her mother with the housework.",
+      "If Hoa wasn't busy, she could help her mother with the housework.",
+      "If Hoa wasn’t busy, she could help her mother with the housework.",
+      "If Hoa were not busy now, she could help her mother with the housework.",
+      "If Hoa were not busy, she could help her mother with the housework.",
+      "If Hoa was not busy now, she could help her mother with the housework.",
+      "If Hoa was not busy, she could help her mother with the housework."
+     ]
+    ],
+    [
+     "Câu 3. They suggested banning advertisements on TV.",
+     "They suggested that advertisements",
+     [
+      "They suggested that advertisements should be banned on TV.",
+      "They suggested that advertisements be banned on TV."
+     ]
+    ],
+    [
+     "Câu 4. He not only sings well but also dances beautifully.",
+     "Not only",
+     [
+      "Not only does he sing well but he also dances beautifully.",
+      "Not only does he sing well, but he also dances beautifully.",
+      "Not only does he sing well but also dances beautifully.",
+      "Not only does he sing well, but also dances beautifully."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu VII (câu 1–4). Viết câu từ gợi ý",
+   "instruction": "Dùng từ / cụm từ gợi ý viết thành câu hoàn chỉnh.",
+   "items": [
+    [
+     "Câu 1. It / be / necessary / learn / English / nowadays.",
+     "It",
+     [
+      "It is necessary to learn English nowadays.",
+      "It's necessary to learn English nowadays.",
+      "It’s necessary to learn English nowadays."
+     ]
+    ],
+    [
+     "Câu 2. My sister / fail / exam / because / laziness.",
+     "My sister",
+     [
+      "My sister failed the exam because of her laziness.",
+      "My sister failed her exam because of her laziness.",
+      "My sister failed the exam because of laziness."
+     ]
+    ],
+    [
+     "Câu 3. If / you / study hard / you fail / exam.",
+     "If you",
+     [
+      "If you study hard, you won't fail the exam.",
+      "If you study hard, you won’t fail the exam.",
+      "If you study hard, you will not fail the exam.",
+      "If you don't study hard, you will fail the exam.",
+      "If you don’t study hard, you will fail the exam.",
+      "If you do not study hard, you will fail the exam.",
+      "If you don't study hard, you'll fail the exam.",
+      "If you don’t study hard, you’ll fail the exam."
+     ]
+    ],
+    [
+     "Câu 4. Watch / television / may discourage / people / take exercises / play sports.",
+     "Watching",
+     [
+      "Watching television may discourage people from taking exercise and playing sports.",
+      "Watching television may discourage people from taking exercises and playing sports.",
+      "Watching television may discourage people from taking exercise or playing sports.",
+      "Watching television may discourage people from taking exercises or playing sports."
+     ]
+    ]
+   ]
+  }
+ ]
+}

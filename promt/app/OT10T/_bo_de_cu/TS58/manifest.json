@@ -1,0 +1,47 @@
+{
+ "lesson": "[An Giang] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT An Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh An Giang năm học 2015–2016 (khóa ngày 18/6/2015), dạng đề cũ: phát âm, trọng âm, hoàn thành câu, đọc hiểu, đọc điền từ, dạng từ, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần I (câu 1–2). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–2). Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III (câu 1–8). Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần IV (câu 1–4). Đọc hiểu: Moon Cake Festival"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần V (câu 1–4). Đọc điền từ: The media"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần VI (câu 1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VII (câu 1–4). Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VIII (câu 1–4). Viết câu hoàn chỉnh (lá thư)"
+  }
+ ]
+}

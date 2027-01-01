@@ -1,0 +1,106 @@
+{
+ "title": "Câu 46–50. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, có dùng từ cho sẵn trong ngoặc (không đổi dạng của từ); phần đầu câu cho sẵn trên web.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 46. Nga likes playing basketball in the morning. (INTERESTED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Nga ______",
+   "answer": "Nga is interested in playing basketball in the morning.",
+   "acceptedAnswers": [
+    "Nga is interested in playing basketball in the morning.",
+    "is interested in playing basketball in the morning."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020, Sở GD&ĐT Thanh Hóa (ngày thi 06/06/2019)\nCụm be interested in + V-ing/N có nghĩa tương đương với like + V-ing. Chia động từ to be theo chủ ngữ Nga và thì hiện tại đơn.",
+   "hint": "Dùng tính từ ghép với giới từ theo sau là danh động từ V-ing để diễn đạt sở thích.",
+   "translation": "Dịch: Nga thích chơi bóng rổ vào buổi sáng."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 47. “Shall we go for a walk now?” said Peter. (SUGGESTED)",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter ______",
+   "answer": "Peter suggested going for a walk then.",
+   "acceptedAnswers": [
+    "Peter suggested going for a walk then.",
+    "suggested going for a walk then.",
+    "Peter suggested going for a walk.",
+    "suggested going for a walk.",
+    "Peter suggested that they should go for a walk then.",
+    "suggested that they should go for a walk then.",
+    "Peter suggested that they go for a walk then.",
+    "suggested that they go for a walk then.",
+    "Peter suggested that we should go for a walk then.",
+    "suggested that we should go for a walk then."
+   ],
+   "explanation": "Động từ suggest đi với V-ing hoặc that + S + (should) + V nguyên mẫu khi tường thuật lời rủ Shall we...?. Trạng từ now đổi thành then theo quy tắc lùi thời gian.",
+   "hint": "Chuyển lời rủ sang câu tường thuật với động từ gợi ý, kèm V-ing hoặc mệnh đề that và lùi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Peter đề nghị lúc đó đi dạo."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 48. Learning English is not as difficult as learning Chinese. (MORE)",
+   "keyword": "",
+   "secondSentenceTemplate": "Learning Chinese ______",
+   "answer": "Learning Chinese is more difficult than learning English.",
+   "acceptedAnswers": [
+    "Learning Chinese is more difficult than learning English.",
+    "is more difficult than learning English."
+   ],
+   "explanation": "Cấu trúc so sánh không bằng (not as + adj + as) khi đảo vị trí hai vế chuyển thành so sánh hơn (more + adj + than). Giữ nguyên cụm danh động từ làm chủ ngữ.",
+   "hint": "Đảo hai đối tượng so sánh và dùng dạng so sánh hơn của tính từ dài với than.",
+   "translation": "Dịch: Học tiếng Trung khó hơn học tiếng Anh."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 49. The weather was so bad that we couldn’t go camping. (SUCH)",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was such bad weather that we couldn’t go camping.",
+   "acceptedAnswers": [
+    "It was such bad weather that we couldn’t go camping.",
+    "such bad weather that we couldn’t go camping.",
+    "It was such bad weather that we couldn't go camping.",
+    "such bad weather that we couldn't go camping.",
+    "It was such bad weather that we could not go camping.",
+    "such bad weather that we could not go camping."
+   ],
+   "explanation": "Cấu trúc so + adj + that chuyển sang such + (a/an) + adj + N + that; vì weather là danh từ không đếm được nên không dùng mạo từ. Mệnh đề kết quả giữ nguyên thì quá khứ.",
+   "hint": "Dùng cấu trúc kết quả với danh từ không đếm được đi kèm tính từ và mệnh đề that.",
+   "translation": "Dịch: Thời tiết tệ đến mức chúng tôi không thể đi cắm trại."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 50. I have read all of her books but one. (WHICH)",
+   "keyword": "",
+   "secondSentenceTemplate": "There is ______",
+   "answer": "There is only one of her books which I haven’t read.",
+   "acceptedAnswers": [
+    "There is only one of her books which I haven’t read.",
+    "only one of her books which I haven’t read.",
+    "There is only one of her books which I haven't read.",
+    "only one of her books which I haven't read.",
+    "There is one of her books which I haven’t read.",
+    "one of her books which I haven’t read.",
+    "There is one of her books which I haven't read.",
+    "one of her books which I haven't read.",
+    "There is only one book of hers which I haven’t read.",
+    "only one book of hers which I haven’t read.",
+    "There is only one book of hers which I haven't read.",
+    "only one book of hers which I haven't read.",
+    "There is only one of her books which I have not read.",
+    "only one of her books which I have not read."
+   ],
+   "explanation": "Cấu trúc There is + danh từ + mệnh đề quan hệ với which dùng để nêu phần ngoại lệ còn lại. Thì hiện tại hoàn thành phủ định giữ nguyên nghĩa so với câu gốc.",
+   "hint": "Dùng cấu trúc tồn tại kết hợp mệnh đề quan hệ phủ định ở thì hiện tại hoàn thành.",
+   "translation": "Dịch: Chỉ có một cuốn sách của cô ấy mà tôi chưa đọc."
+  }
+ ]
+}

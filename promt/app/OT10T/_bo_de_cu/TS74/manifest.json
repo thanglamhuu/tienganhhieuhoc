@@ -1,0 +1,57 @@
+{
+ "lesson": "[Thanh Hóa] [2019–2020] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thanh Hóa",
+ "description": "Đề thi tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Thanh Hóa năm học 2019–2020 (ngày thi 06/06/2019): 50 câu gồm trắc nghiệm, chia động từ, dạng từ, điền từ, đọc hiểu và viết lại câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Trọng âm"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 6–10. Dạng đúng của động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 11–15. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–25. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Điền từ trong khung vào đoạn văn"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu: Supermarkets"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc điền từ: Mother’s Day"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–45. Viết lại câu với từ gợi ý"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 46–50. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "title": "Câu 41–45. Viết lại câu với từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ gợi ý.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 41. Because Alex was lazy, he didn’t pass the final exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of his laziness, Alex didn’t pass the final exam.",
+   "acceptedAnswers": [
+    "Because of his laziness, Alex didn’t pass the final exam.",
+    "his laziness, Alex didn’t pass the final exam.",
+    "Because of his laziness, Alex didn't pass the final exam.",
+    "his laziness, Alex didn't pass the final exam.",
+    "Because of Alex’s laziness, he didn’t pass the final exam.",
+    "Alex’s laziness, he didn’t pass the final exam.",
+    "Because of Alex's laziness, he didn't pass the final exam.",
+    "Alex's laziness, he didn't pass the final exam.",
+    "Because of being lazy, Alex didn’t pass the final exam.",
+    "being lazy, Alex didn’t pass the final exam.",
+    "Because of being lazy, Alex didn't pass the final exam.",
+    "being lazy, Alex didn't pass the final exam.",
+    "Because of his laziness, Alex did not pass the final exam.",
+    "his laziness, Alex did not pass the final exam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2019–2020, Sở GD&ĐT Thanh Hóa (ngày thi 06/06/2019)\nCấu trúc Because of + N/NP/V-ing dùng để rút gọn mệnh đề chỉ nguyên nhân có cùng chủ ngữ hoặc giữ nguyên ý tương đương. Trong bài, tính từ lazy được chuyển thành danh từ laziness hoặc V-ing.",
+   "hint": "Dùng cụm giới từ chỉ nguyên nhân theo sau là danh từ, cụm danh từ hoặc V-ing, giữ nguyên mệnh đề kết quả.",
+   "translation": "Dịch: Vì sự lười biếng của Alex, cậu ấy đã không vượt qua kỳ thi cuối kỳ."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 42. If you don’t take a rest, you will be ill.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless you take a rest, you will be ill.",
+   "acceptedAnswers": [
+    "Unless you take a rest, you will be ill.",
+    "you take a rest, you will be ill."
+   ],
+   "explanation": "Unless tương đương với If... not trong câu điều kiện loại 1, nên mệnh đề sau Unless dùng thì hiện tại đơn khẳng định. Mệnh đề chính giữ nguyên thì tương lai đơn.",
+   "hint": "Dùng liên từ điều kiện phủ định thay cho if + mệnh đề phủ định ở vế điều kiện.",
+   "translation": "Dịch: Trừ khi bạn nghỉ ngơi, bạn sẽ bị ốm."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 43. She started reading this book 2 weeks ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She has ______",
+   "answer": "She has been reading this book for 2 weeks.",
+   "acceptedAnswers": [
+    "She has been reading this book for 2 weeks.",
+    "been reading this book for 2 weeks.",
+    "She has read this book for 2 weeks.",
+    "read this book for 2 weeks.",
+    "She has been reading this book for two weeks.",
+    "been reading this book for two weeks.",
+    "She has read this book for two weeks.",
+    "read this book for two weeks."
+   ],
+   "explanation": "Cấu trúc started + V-ing + khoảng thời gian ago chuyển sang have/has been + V-ing (hoặc have/has + V3/ed) + for + khoảng thời gian. Dạng tiếp diễn nhấn mạnh quá trình đọc vẫn đang kéo dài.",
+   "hint": "Chuyển từ mốc thời gian quá khứ sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với giới từ chỉ khoảng thời gian.",
+   "translation": "Dịch: Cô ấy đã đang đọc cuốn sách này được 2 tuần."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 44. My brother spends two hours doing his homework every day.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes my brother two hours to do his homework every day.",
+   "acceptedAnswers": [
+    "It takes my brother two hours to do his homework every day.",
+    "my brother two hours to do his homework every day."
+   ],
+   "explanation": "Cấu trúc S + spend(s) + time + V-ing viết lại thành It takes + O + time + to V. Giữ nguyên thì hiện tại đơn và trạng từ chỉ tần suất ở cuối câu.",
+   "hint": "Dùng cấu trúc chủ ngữ giả chỉ thời gian kết hợp tân ngữ chỉ người và động từ nguyên mẫu có to.",
+   "translation": "Dịch: Anh trai tôi mất hai tiếng mỗi ngày để làm bài tập về nhà."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 45. She is very talented but she doesn’t play the piano professionally.",
+   "keyword": "",
+   "secondSentenceTemplate": "Talented ______",
+   "answer": "Talented as she is, she doesn’t play the piano professionally.",
+   "acceptedAnswers": [
+    "Talented as she is, she doesn’t play the piano professionally.",
+    "as she is, she doesn’t play the piano professionally.",
+    "Talented as she is, she doesn't play the piano professionally.",
+    "as she is, she doesn't play the piano professionally.",
+    "Talented though she is, she doesn’t play the piano professionally.",
+    "though she is, she doesn’t play the piano professionally.",
+    "Talented though she is, she doesn't play the piano professionally.",
+    "though she is, she doesn't play the piano professionally.",
+    "Talented as she is, she does not play the piano professionally.",
+    "as she is, she does not play the piano professionally."
+   ],
+   "explanation": "Cấu trúc Adj/Adv + as/though + S + V, mệnh đề chính dùng để nhấn mạnh sự nhượng bộ thay cho but. Câu giữ nguyên thì hiện tại đơn ở cả hai vế.",
+   "hint": "Dùng cấu trúc đảo tính từ lên đầu câu với as hoặc though để diễn đạt sự tương phản.",
+   "translation": "Dịch: Dù tài năng như vậy, cô ấy vẫn không chơi đàn piano chuyên nghiệp."
+  }
+ ]
+}

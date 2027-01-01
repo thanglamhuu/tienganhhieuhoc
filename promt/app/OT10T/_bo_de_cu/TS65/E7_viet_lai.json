@@ -1,0 +1,73 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu theo yêu cầu trong ngoặc sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. We will buy a new car. (Chuyển sang câu bị động)",
+   "keyword": "",
+   "secondSentenceTemplate": "A new car ______",
+   "answer": "A new car will be bought.",
+   "acceptedAnswers": [
+    "A new car will be bought.",
+    "will be bought.",
+    "A new car will be bought by us.",
+    "will be bought by us."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Bình Phước (đề chính thức, môn Tiếng Anh chung, ngày thi 11/6/2016)\nCâu bị động thì tương lai đơn có dạng will + be + V3/V-ed; với chủ ngữ đại từ mơ hồ như we, có thể lược bỏ hoặc giữ cụm by us.",
+   "hint": "Dùng cấu trúc câu bị động ở thì tương lai đơn với động từ khuyết thiếu will.",
+   "translation": "Dịch: Một chiếc ô tô mới sẽ được mua."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. “I like to do the quiz very much,” she said. (Chuyển sang câu gián tiếp)",
+   "keyword": "",
+   "secondSentenceTemplate": "She said ______",
+   "answer": "She said she liked to do the quiz very much.",
+   "acceptedAnswers": [
+    "She said she liked to do the quiz very much.",
+    "she liked to do the quiz very much.",
+    "She said that she liked to do the quiz very much.",
+    "that she liked to do the quiz very much."
+   ],
+   "explanation": "Động từ tường thuật ở quá khứ (said) yêu cầu lùi thì từ like thành liked và đổi I thành she (có thể thêm liên từ that).",
+   "hint": "Chuyển câu trực tiếp sang câu gián tiếp bằng cách lùi thì hiện tại đơn về quá khứ đơn và đổi đại từ cho phù hợp.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy rất thích làm bài trắc nghiệm."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. The show was excellent. We all enjoyed it. (Dùng “such … that”)",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It was such an excellent show that we all enjoyed it.",
+   "acceptedAnswers": [
+    "It was such an excellent show that we all enjoyed it.",
+    "was such an excellent show that we all enjoyed it."
+   ],
+   "explanation": "Danh từ show đếm được số ít đi với mạo từ an trước tính từ excellent, sau đó nối với mệnh đề kết quả bằng that.",
+   "hint": "Dùng cấu trúc such + (a/an) + tính từ + danh từ đếm được số ít + that + mệnh đề chỉ kết quả.",
+   "translation": "Dịch: Đó là một buổi biểu diễn xuất sắc đến mức tất cả chúng tôi đều thích."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. It takes Tom 3 hours to do his homework every day. (Dùng “spends”)",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom spends ______",
+   "answer": "Tom spends 3 hours doing his homework every day.",
+   "acceptedAnswers": [
+    "Tom spends 3 hours doing his homework every day.",
+    "3 hours doing his homework every day.",
+    "Tom spends three hours doing his homework every day.",
+    "three hours doing his homework every day."
+   ],
+   "explanation": "Cấu trúc It takes + tân ngữ + thời gian + to V tương đương với S + spend(s) + thời gian + V-ing; vì Tom là ngôi thứ ba số ít nên dùng spends.",
+   "hint": "Chuyển sang cấu trúc chủ ngữ chỉ người + spend + thời gian + V-ing ở thì hiện tại đơn.",
+   "translation": "Dịch: Tom dành 3 giờ làm bài tập về nhà mỗi ngày."
+  }
+ ]
+}

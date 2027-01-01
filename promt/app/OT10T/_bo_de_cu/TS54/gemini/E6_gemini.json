@@ -1,0 +1,23 @@
+[
+ {
+  "n": 1,
+  "check": "Câu hỏi thiếu từ 'Bay' ('the San Francisco' thay vì 'the San Francisco Bay'); đáp án phủ định chấp nhận được.",
+  "hint": "Dùng câu trả lời ngắn phủ định ở thì hiện tại đơn với trợ động từ 'does' và có thể bổ sung ý đính chính.",
+  "explain": "Với câu hỏi Yes/No ở thì hiện tại đơn dùng 'Does', câu trả lời phủ định chuẩn là 'No, it doesn't.'. Có thể thêm câu đính chính danh từ đúng trong bài là 'the San Francisco Bay'.",
+  "alt": [
+   "No, it does not.",
+   "No, it doesn't. It crosses the San Francisco Bay."
+  ],
+  "vi": "Không, nó không bắc qua. Nó bắc qua vịnh San Francisco."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng động từ ở thì quá khứ đơn ('started' hoặc 'began') theo sau là cụm giới từ chỉ thời gian 'in 1933'.",
+  "explain": "Câu hỏi dùng 'When did ... start?' nên khi viết lại cần chia động từ ở thì quá khứ đơn. Trong đoạn văn có 'began in 1933', tương đương với 'started in 1933'.",
+  "alt": [
+   "Construction of the bridge began in 1933."
+  ],
+  "vi": "Việc xây dựng cây cầu bắt đầu vào năm 1933."
+ }
+]

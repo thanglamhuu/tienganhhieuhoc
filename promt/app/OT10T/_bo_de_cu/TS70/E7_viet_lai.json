@@ -1,0 +1,80 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần nhất với câu đã cho, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. What a pity! We cannot try all the special food of the village.",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish we ______",
+   "answer": "We wish we could try all the special food of the village.",
+   "acceptedAnswers": [
+    "We wish we could try all the special food of the village.",
+    "could try all the special food of the village."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT TP.HCM (đề chính thức, ngày thi 11/6/2016)\nCấu trúc 'S + wish(es) + S + could + V' dùng để ước một khả năng trái với hiện tại. 'Cannot try' chuyển thành 'could try' khi đưa vào mệnh đề ước.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish' và động từ khuyết thiếu 'could' để diễn tả điều không thể thực hiện.",
+   "translation": "Dịch: Chúng tôi ước mình có thể thử hết các món đặc sản của ngôi làng."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. “I want to send my son to a university in the UK”, she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said that ______",
+   "answer": "She said that she wanted to send her son to a university in the UK.",
+   "acceptedAnswers": [
+    "She said that she wanted to send her son to a university in the UK.",
+    "she wanted to send her son to a university in the UK."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ yêu cầu lùi thì 'want' thành 'wanted'. Đại từ 'I' và 'my' đổi thành 'she' và 'her' theo ngôi của người nói.",
+   "hint": "Chuyển câu trực tiếp sang câu gián tiếp bằng cách lùi thì động từ và đổi đại từ, tính từ sở hữu cho phù hợp.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy muốn gửi con trai mình đến một trường đại học ở Anh."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. You will pass this entrance examination with enough hard work.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you don’t work ______",
+   "answer": "If you don’t work hard enough, you won’t pass this entrance examination.",
+   "acceptedAnswers": [
+    "If you don’t work hard enough, you won’t pass this entrance examination.",
+    "hard enough, you won’t pass this entrance examination.",
+    "If you don't work hard enough, you won't pass this entrance examination.",
+    "If you don’t work hard enough, you will not pass this entrance examination.",
+    "hard enough, you will not pass this entrance examination.",
+    "If you don’t work hard enough, you won't pass this entrance examination.",
+    "hard enough, you won't pass this entrance examination.",
+    "If you don't work hard enough, you will not pass this entrance examination.",
+    "If you don’t work hard enough, you won’t pass the entrance examination.",
+    "hard enough, you won’t pass the entrance examination.",
+    "If you don't work hard enough, you won't pass the entrance examination."
+   ],
+   "explanation": "Cấu trúc 'If + S + don't + V, S + will not/won't + V' diễn tả kết quả ở tương lai nếu điều kiện không xảy ra. Trạng từ 'hard' đứng trước 'enough' thành 'hard enough'.",
+   "hint": "Dùng câu điều kiện loại 1 với mệnh đề phủ định 'don't work hard enough' và đặt trạng từ 'enough' sau tính từ/trạng từ.",
+   "translation": "Dịch: Nếu bạn không làm việc đủ chăm chỉ, bạn sẽ không đỗ kỳ thi tuyển sinh này."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. The Prime Minister will open three more new schools in the town next autumn.",
+   "keyword": "",
+   "secondSentenceTemplate": "Three more new schools will ______",
+   "answer": "Three more new schools will be opened in the town next autumn by the Prime Minister.",
+   "acceptedAnswers": [
+    "Three more new schools will be opened in the town next autumn by the Prime Minister.",
+    "be opened in the town next autumn by the Prime Minister.",
+    "Three more new schools will be opened in the town by the Prime Minister next autumn.",
+    "be opened in the town by the Prime Minister next autumn.",
+    "Three more new schools will be opened by the Prime Minister in the town next autumn.",
+    "be opened by the Prime Minister in the town next autumn."
+   ],
+   "explanation": "Cấu trúc bị động thì tương lai đơn là 'will be + past participle'. Thứ tự trạng từ phổ biến là nơi chốn trước thời gian ('in the town next autumn'), cụm 'by + tác nhân' có thể đứng cuối hoặc trước thời gian.",
+   "hint": "Chuyển sang câu bị động ở thì tương lai đơn với 'will be + V3/ed' và đặt trạng từ chỉ nơi chốn trước thời gian.",
+   "translation": "Dịch: Ba ngôi trường mới nữa sẽ được Thủ tướng khánh thành ở thị trấn vào mùa thu tới."
+  }
+ ]
+}

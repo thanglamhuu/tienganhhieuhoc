@@ -1,0 +1,45 @@
+{
+ "title": "Phần VIII (câu 1–2). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My teacher asked me: “Which school are you applying for?”",
+   "keyword": "",
+   "secondSentenceTemplate": "My teacher asked me ______",
+   "answer": "My teacher asked me which school I was applying for.",
+   "acceptedAnswers": [
+    "My teacher asked me which school I was applying for.",
+    "which school I was applying for."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Bắc Giang (đề chính thức, ngày thi 08/6/2016)\nTrong câu tường thuật Wh-question, trật tự từ trở về dạng khẳng định (S + V) và lùi thì khi động từ tường thuật ở quá khứ. Đáp án đã cho hoàn toàn chính xác.",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp: bỏ dấu ngoặc kép, lùi thì (are -> was) và đưa động từ về sau chủ ngữ (I was applying).",
+   "translation": "Dịch: Thầy/Cô giáo tôi hỏi tôi rằng tôi đang nộp hồ sơ vào trường nào."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Although Facebook has many benefits, it is time-consuming and risky.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite ______",
+   "answer": "In spite of having many benefits, Facebook is time-consuming and risky.",
+   "acceptedAnswers": [
+    "In spite of having many benefits, Facebook is time-consuming and risky.",
+    "of having many benefits, Facebook is time-consuming and risky.",
+    "In spite of having benefits, Facebook is time-consuming and risky.",
+    "of having benefits, Facebook is time-consuming and risky.",
+    "In spite of its many benefits, Facebook is time-consuming and risky.",
+    "of its many benefits, Facebook is time-consuming and risky.",
+    "In spite of its benefits, Facebook is time-consuming and risky.",
+    "of its benefits, Facebook is time-consuming and risky.",
+    "In spite of the fact that Facebook has many benefits, it is time-consuming and risky.",
+    "of the fact that Facebook has many benefits, it is time-consuming and risky."
+   ],
+   "explanation": "Để chuyển từ 'Although' sang 'In spite of', ta dùng V-ing, cụm danh từ hoặc 'the fact that + mệnh đề' mà vẫn giữ nguyên chủ ngữ chính. Các đáp án đầy đủ ý đều đúng.",
+   "hint": "Dùng cấu trúc 'In spite of + V-ing / cụm danh từ' để diễn đạt ý nhượng bộ tương đương với 'Although + mệnh đề'.",
+   "translation": "Dịch: Mặc dù có nhiều lợi ích, Facebook vẫn tốn thời gian và tiềm ẩn rủi ro."
+  }
+ ]
+}

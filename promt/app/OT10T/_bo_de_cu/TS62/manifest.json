@@ -1,0 +1,47 @@
+{
+ "lesson": "[Thừa Thiên Huế] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thừa Thiên Huế",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Thừa Thiên Huế năm học 2015–2016, 50 câu trắc nghiệm: tìm lỗi, hoàn thành câu, đọc hiểu, ngữ âm, đọc điền từ, câu dựng từ gợi ý, câu gần nghĩa; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Tìm lỗi sai"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–26. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 27–31. Đọc hiểu: Footprints on the Moon"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 32–33. Phát âm"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 34–35. Trọng âm"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–45. Đọc điền từ: Will our planet survive?"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–48. Câu dựng từ gợi ý"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 49–50. Câu gần nghĩa"
+  }
+ ]
+}

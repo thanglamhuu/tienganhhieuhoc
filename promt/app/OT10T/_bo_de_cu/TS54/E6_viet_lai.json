@@ -1,0 +1,55 @@
+{
+ "title": "Part 5B (câu 1–2). Đọc hiểu: trả lời câu hỏi",
+ "type": "key_word_transformation",
+ "instruction": "Dựa vào đoạn văn ở Part 5A (The Golden Gate Bridge), trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Does the Golden Gate Bridge cross the San Francisco?",
+   "keyword": "",
+   "secondSentenceTemplate": "No ______",
+   "answer": "No, it doesn't.",
+   "acceptedAnswers": [
+    "No, it doesn't.",
+    ", it doesn't.",
+    "No, it does not.",
+    ", it does not.",
+    "No, it doesn’t.",
+    ", it doesn’t.",
+    "No, it doesn't. It crosses the San Francisco Bay.",
+    ", it doesn't. It crosses the San Francisco Bay.",
+    "No, it does not. It crosses the San Francisco Bay.",
+    ", it does not. It crosses the San Francisco Bay.",
+    "No, it doesn’t. It crosses the San Francisco Bay.",
+    ", it doesn’t. It crosses the San Francisco Bay.",
+    "No.",
+    "."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2015–2016, Sở GD&ĐT Bình Định (đề chính thức, khóa ngày 18/6/2015)\nVới câu hỏi Yes/No ở thì hiện tại đơn dùng 'Does', câu trả lời phủ định chuẩn là 'No, it doesn't.'. Có thể thêm câu đính chính danh từ đúng trong bài là 'the San Francisco Bay'.",
+   "hint": "Dùng câu trả lời ngắn phủ định ở thì hiện tại đơn với trợ động từ 'does' và có thể bổ sung ý đính chính.",
+   "translation": "Dịch: Không, nó không bắc qua. Nó bắc qua vịnh San Francisco."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. When did construction of the bridge start?",
+   "keyword": "",
+   "secondSentenceTemplate": "Construction of the bridge ______",
+   "answer": "Construction of the bridge started in 1933.",
+   "acceptedAnswers": [
+    "Construction of the bridge started in 1933.",
+    "started in 1933.",
+    "Construction of the bridge began in 1933.",
+    "began in 1933.",
+    "Construction of the bridge started in 1933",
+    "started in 1933",
+    "Construction of the bridge began in 1933",
+    "began in 1933"
+   ],
+   "explanation": "Câu hỏi dùng 'When did ... start?' nên khi viết lại cần chia động từ ở thì quá khứ đơn. Trong đoạn văn có 'began in 1933', tương đương với 'started in 1933'.",
+   "hint": "Dùng động từ ở thì quá khứ đơn ('started' hoặc 'began') theo sau là cụm giới từ chỉ thời gian 'in 1933'.",
+   "translation": "Dịch: Việc xây dựng cây cầu bắt đầu vào năm 1933."
+  }
+ ]
+}

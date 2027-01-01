@@ -1,0 +1,93 @@
+{
+ "title": "Câu 31–35. Đọc hiểu: New York City",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 31. When was New York founded?",
+   "keyword": "",
+   "secondSentenceTemplate": "It was ______",
+   "answer": "It was founded in 1624.",
+   "acceptedAnswers": [
+    "It was founded in 1624.",
+    "founded in 1624.",
+    "It was founded by the Dutch in 1624.",
+    "founded by the Dutch in 1624.",
+    "It was in 1624.",
+    "in 1624."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2013–2014, Sở GD&ĐT Quảng Ngãi (đề chính thức)\nCấu trúc 'It was founded + (by ...) + in + năm' diễn tả sự việc thành lập trong quá khứ. 'Found' nghĩa là tìm thấy nên không phù hợp với ngữ cảnh lịch sử của thành phố.",
+   "hint": "Dùng thể bị động thì quá khứ đơn với động từ thành lập và mốc thời gian.",
+   "translation": "Dịch: Nó được thành lập vào năm 1624."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 32. What was the city called at first?",
+   "keyword": "",
+   "secondSentenceTemplate": "At first ______",
+   "answer": "At first it was called Fort Amsterdam.",
+   "acceptedAnswers": [
+    "At first it was called Fort Amsterdam.",
+    "it was called Fort Amsterdam.",
+    "At first, it was called Fort Amsterdam.",
+    ", it was called Fort Amsterdam.",
+    "At first the city was called Fort Amsterdam.",
+    "the city was called Fort Amsterdam.",
+    "At first, the city was called Fort Amsterdam.",
+    ", the city was called Fort Amsterdam."
+   ],
+   "explanation": "Cấu trúc 'At first + S + was/were called + tên gọi' dùng để nêu tên gọi lúc đầu trong quá khứ. Dấu phẩy sau 'At first' có thể dùng hoặc lược bỏ tùy văn phong.",
+   "hint": "Dùng trạng từ chỉ thời điểm ban đầu kết hợp bị động quá khứ đơn.",
+   "translation": "Dịch: Lúc đầu nó được gọi là Pháo đài Amsterdam."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 34. How many parts are there in the city?",
+   "keyword": "",
+   "secondSentenceTemplate": "There are ______",
+   "answer": "There are five parts in the city.",
+   "acceptedAnswers": [
+    "There are five parts in the city.",
+    "five parts in the city.",
+    "There are five parts.",
+    "five parts.",
+    "There are 5 parts in the city.",
+    "5 parts in the city.",
+    "There are 5 parts.",
+    "5 parts.",
+    "There are five parts: Manhattan, the Bronx, Brooklyn, Queens and Staten Island.",
+    "five parts: Manhattan, the Bronx, Brooklyn, Queens and Staten Island."
+   ],
+   "explanation": "Câu hỏi 'How many parts are there...' được trả lời bằng cấu trúc tồn tại 'There are + số lượng + parts + nơi chốn'. Có thể liệt kê thêm tên 5 quận nếu muốn đầy đủ thông tin.",
+   "hint": "Dùng cấu trúc 'There are + số lượng + danh từ số nhiều' để trả lời câu hỏi 'How many'.",
+   "translation": "Dịch: Có năm phần trong thành phố."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 35. What can tourists also visit in New York?",
+   "keyword": "",
+   "secondSentenceTemplate": "They can ______",
+   "answer": "They can also visit some world-famous art galleries and museums.",
+   "acceptedAnswers": [
+    "They can also visit some world-famous art galleries and museums.",
+    "also visit some world-famous art galleries and museums.",
+    "They can also visit some world famous art galleries and museums.",
+    "also visit some world famous art galleries and museums.",
+    "They can visit some world-famous art galleries and museums.",
+    "visit some world-famous art galleries and museums.",
+    "They can visit some world famous art galleries and museums.",
+    "visit some world famous art galleries and museums.",
+    "They can also visit world-famous art galleries and museums.",
+    "also visit world-famous art galleries and museums."
+   ],
+   "explanation": "Cấu trúc 'S + can + also + V' diễn tả khả năng hoặc hoạt động bổ sung mà du khách có thể thực hiện. Giữ nguyên cụm danh từ 'world-famous art galleries and museums'.",
+   "hint": "Dùng động từ khuyết thiếu 'can' kèm trạng từ 'also' và động từ nguyên mẫu.",
+   "translation": "Dịch: Họ cũng có thể tham quan một số phòng trưng bày nghệ thuật và bảo tàng nổi tiếng thế giới."
+  }
+ ]
+}

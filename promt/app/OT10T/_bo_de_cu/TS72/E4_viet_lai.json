@@ -1,0 +1,73 @@
+{
+ "title": "Câu IV.A (1–4). Đọc hiểu: trả lời câu hỏi",
+ "type": "key_word_transformation",
+ "instruction": "Đọc lá thư và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Where are Janet & Jackson staying?",
+   "keyword": "",
+   "secondSentenceTemplate": "They are ______",
+   "answer": "They are staying at a nice hotel.",
+   "acceptedAnswers": [
+    "They are staying at a nice hotel.",
+    "staying at a nice hotel.",
+    "They are staying at a nice hotel in a very quiet part of the town.",
+    "staying at a nice hotel in a very quiet part of the town.",
+    "They are staying at a nice hotel – a very quiet part of the town.",
+    "staying at a nice hotel – a very quiet part of the town."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Nghệ An (đề chính thức)\nTrả lời câu hỏi Where ở thì hiện tại tiếp diễn bằng They are staying + cụm giới từ chỉ nơi chốn. Thông tin lấy từ câu đầu đoạn văn.",
+   "hint": "Giữ nguyên thì hiện tại tiếp diễn are staying và nêu địa điểm lưu trú theo đoạn văn.",
+   "translation": "Dịch: Janet và Jackson đang ở tại một khách sạn đẹp."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. What are the people in the city like?",
+   "keyword": "",
+   "secondSentenceTemplate": "They are ______",
+   "answer": "They are very kind, hospitable and friendly.",
+   "acceptedAnswers": [
+    "They are very kind, hospitable and friendly.",
+    "very kind, hospitable and friendly.",
+    "They are kind, hospitable and friendly.",
+    "kind, hospitable and friendly."
+   ],
+   "explanation": "Câu hỏi What + be + S + like? hỏi về tính cách hoặc đặc điểm của người. Đáp án liệt kê các tính từ có trong đoạn văn.",
+   "hint": "Dùng cấu trúc They are + các tính từ miêu tả tính cách để trả lời câu hỏi What ... like?",
+   "translation": "Dịch: Họ rất tốt bụng, hiếu khách và thân thiện."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Has the weather been very good there?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, it has.",
+   "acceptedAnswers": [
+    "Yes, it has.",
+    ", it has."
+   ],
+   "explanation": "Với câu hỏi Yes/No mở đầu bằng Has, câu trả lời ngắn khẳng định dùng cấu trúc Yes, + đại từ + has. Đoạn văn có ý We have had such nice weather.",
+   "hint": "Dùng câu trả lời ngắn khẳng định của thì hiện tại hoàn thành với chủ ngữ it.",
+   "translation": "Dịch: Đúng vậy, thời tiết ở đó rất đẹp."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 4. What does the word “it” (in line 8) refer to?",
+   "keyword": "",
+   "secondSentenceTemplate": "It refers ______",
+   "answer": "It refers to the bill.",
+   "acceptedAnswers": [
+    "It refers to the bill.",
+    "to the bill."
+   ],
+   "explanation": "Cấu trúc refer to + N nêu đối tượng mà đại từ thay thế. Trong câu When the bill came, we could hardly believe in it, it thay cho the bill.",
+   "hint": "Dùng cụm động từ refers to theo sau là danh từ được đại từ thay thế trong ngữ cảnh.",
+   "translation": "Dịch: Nó ám chỉ hóa đơn."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần như không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 33. Ba said to Tung, “Would you like a cup of tea?”",
+   "keyword": "",
+   "secondSentenceTemplate": "Ba offered ______",
+   "answer": "Ba offered Tung a cup of tea.",
+   "acceptedAnswers": [
+    "Ba offered Tung a cup of tea.",
+    "Tung a cup of tea.",
+    "Ba offered a cup of tea to Tung.",
+    "a cup of tea to Tung.",
+    "Ba offered to make Tung a cup of tea.",
+    "to make Tung a cup of tea.",
+    "Ba offered to give Tung a cup of tea.",
+    "to give Tung a cup of tea."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT TP.HCM năm học 2009–2010, khóa ngày 24/6/2009\nCâu mời \"Would you like...?\" chuyển sang gián tiếp với \"offer\" theo dạng offer + O + N (hoặc offer + N + to + O) hoặc offer + to-V. Các phương án đều giữ đúng nghĩa gốc.",
+   "hint": "Dùng động từ tường thuật offer với tân ngữ gián tiếp hoặc cấu trúc nguyên thể có to để diễn đạt lời mời.",
+   "translation": "Dịch: Ba mời Tùng một tách trà."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 34. They did the work excellently.",
+   "keyword": "",
+   "secondSentenceTemplate": "The work ______",
+   "answer": "The work was done excellently.",
+   "acceptedAnswers": [
+    "The work was done excellently.",
+    "was done excellently.",
+    "The work was done excellently by them.",
+    "was done excellently by them.",
+    "The work was excellently done.",
+    "was excellently done."
+   ],
+   "explanation": "Động từ \"did\" ở thì quá khứ đơn chuyển thành \"was done\" để hợp với chủ ngữ số ít \"The work\". Trạng từ \"excellently\" có thể đứng cuối câu hoặc trước động từ chính.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang bị động với trạng từ chỉ cách thức.",
+   "translation": "Dịch: Công việc đã được hoàn thành xuất sắc."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Hue, the former capital of Vietnam, is acknowledged as the World’s Cultural Heritage.",
+   "keyword": "",
+   "secondSentenceTemplate": "Hue, which is ______",
+   "answer": "Hue, which is the former capital of Vietnam, is acknowledged as the World's Cultural Heritage.",
+   "acceptedAnswers": [
+    "Hue, which is the former capital of Vietnam, is acknowledged as the World's Cultural Heritage.",
+    "the former capital of Vietnam, is acknowledged as the World's Cultural Heritage.",
+    "Hue, which is the former capital of Vietnam, is acknowledged as the World’s Cultural Heritage.",
+    "the former capital of Vietnam, is acknowledged as the World’s Cultural Heritage.",
+    "Hue, which is the former capital of Vietnam, is acknowledged as the World Cultural Heritage.",
+    "the former capital of Vietnam, is acknowledged as the World Cultural Heritage."
+   ],
+   "explanation": "Cụm danh từ đồng cách \", the former capital of Vietnam,\" được mở rộng thành mệnh đề quan hệ không xác định \", which is the former capital of Vietnam,\". Phần mệnh đề chính giữ nguyên thì hiện tại đơn bị động.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với \"which is\" để thay cho cụm đồng cách giải thích.",
+   "translation": "Dịch: Huế, kinh đô cũ của Việt Nam, được công nhận là Di sản Văn hóa Thế giới."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 36. She is always a better performer than her mother used to.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her mother never used to give ______",
+   "answer": "Her mother never used to give such good performances as she does.",
+   "acceptedAnswers": [
+    "Her mother never used to give such good performances as she does.",
+    "such good performances as she does.",
+    "Her mother never used to give such a good performance as she does.",
+    "such a good performance as she does.",
+    "Her mother never used to give as good a performance as she does.",
+    "as good a performance as she does.",
+    "Her mother never used to give as good performances as she does.",
+    "as good performances as she does."
+   ],
+   "explanation": "Ý \"cô ấy luôn biểu diễn tốt hơn mẹ trước đây\" tương đương với việc mẹ trước đây chưa từng biểu diễn tốt bằng cô ấy. Dùng trợ động từ \"does\" ở vế sau để tránh lặp động từ.",
+   "hint": "Đổi so sánh hơn sang cấu trúc so sánh ngang bằng phủ định với \"as... as\" hoặc \"such... as\".",
+   "translation": "Dịch: Mẹ của cô ấy chưa bao giờ từng biểu diễn hay được như cô ấy bây giờ."
+  }
+ ]
+}

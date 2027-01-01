@@ -1,0 +1,45 @@
+{
+ "title": "Câu VI (1–2). Viết câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng từ gợi ý viết câu hoàn chỉnh, không thay đổi trật tự từ.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. It / be / such / cold day / yesterday / we / decide / not / go out /",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It was such a cold day yesterday that we decided not to go out.",
+   "acceptedAnswers": [
+    "It was such a cold day yesterday that we decided not to go out.",
+    "was such a cold day yesterday that we decided not to go out."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Nghệ An (đề chính thức)\nCấu trúc 'It + be + such + (a/an) + adj + N (singular) + that + clause' diễn tả nguyên nhân dẫn đến kết quả. Động từ 'decide' đi với 'not to V'.",
+   "hint": "Dùng cấu trúc chỉ kết quả với 'such' và mạo từ cho danh từ đếm được số ít.",
+   "translation": "Dịch: Hôm qua trời lạnh đến mức chúng tôi quyết định không ra ngoài."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. If / it / not rain / tomorrow / I / go / camping / my classmates.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If it doesn’t rain tomorrow, I will go camping with my classmates.",
+   "acceptedAnswers": [
+    "If it doesn’t rain tomorrow, I will go camping with my classmates.",
+    "it doesn’t rain tomorrow, I will go camping with my classmates.",
+    "If it doesn't rain tomorrow, I will go camping with my classmates.",
+    "it doesn't rain tomorrow, I will go camping with my classmates.",
+    "If it does not rain tomorrow, I will go camping with my classmates.",
+    "it does not rain tomorrow, I will go camping with my classmates.",
+    "If it doesn’t rain tomorrow, I’ll go camping with my classmates.",
+    "it doesn’t rain tomorrow, I’ll go camping with my classmates.",
+    "If it doesn't rain tomorrow, I'll go camping with my classmates.",
+    "it doesn't rain tomorrow, I'll go camping with my classmates."
+   ],
+   "explanation": "Câu điều kiện loại 1 có dạng 'If + S + V (hiện tại đơn), S + will + V (nguyên mẫu)'. Mệnh đề phủ định với 'rain' dùng 'doesn't rain'.",
+   "hint": "Dùng câu điều kiện loại 1 để nói về khả năng xảy ra ở tương lai.",
+   "translation": "Dịch: Nếu ngày mai trời không mưa, tôi sẽ đi cắm trại với các bạn cùng lớp."
+  }
+ ]
+}

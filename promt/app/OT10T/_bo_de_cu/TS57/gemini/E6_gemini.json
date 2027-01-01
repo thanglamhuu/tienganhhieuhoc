@@ -1,0 +1,48 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án có 'found' (quá khứ của find) là sai ngữ nghĩa; đúng phải là 'founded' (được thành lập).",
+  "hint": "Dùng thể bị động thì quá khứ đơn với động từ thành lập và mốc thời gian.",
+  "explain": "Cấu trúc 'It was founded + (by ...) + in + năm' diễn tả sự việc thành lập trong quá khứ. 'Found' nghĩa là tìm thấy nên không phù hợp với ngữ cảnh lịch sử của thành phố.",
+  "alt": [
+   "It was founded in 1624.",
+   "It was founded by the Dutch in 1624."
+  ],
+  "vi": "Nó được thành lập vào năm 1624."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng trạng từ chỉ thời điểm ban đầu kết hợp bị động quá khứ đơn.",
+  "explain": "Cấu trúc 'At first + S + was/were called + tên gọi' dùng để nêu tên gọi lúc đầu trong quá khứ. Dấu phẩy sau 'At first' có thể dùng hoặc lược bỏ tùy văn phong.",
+  "alt": [
+   "At first, it was called Fort Amsterdam.",
+   "At first the city was called Fort Amsterdam.",
+   "At first, the city was called Fort Amsterdam."
+  ],
+  "vi": "Lúc đầu nó được gọi là Pháo đài Amsterdam."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc 'There are + số lượng + danh từ số nhiều' để trả lời câu hỏi 'How many'.",
+  "explain": "Câu hỏi 'How many parts are there...' được trả lời bằng cấu trúc tồn tại 'There are + số lượng + parts + nơi chốn'. Có thể liệt kê thêm tên 5 quận nếu muốn đầy đủ thông tin.",
+  "alt": [
+   "There are five parts.",
+   "There are 5 parts in the city.",
+   "There are five parts: Manhattan, the Bronx, Brooklyn, Queens, and Staten Island."
+  ],
+  "vi": "Có năm phần trong thành phố."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng động từ khuyết thiếu 'can' kèm trạng từ 'also' và động từ nguyên mẫu.",
+  "explain": "Cấu trúc 'S + can + also + V' diễn tả khả năng hoặc hoạt động bổ sung mà du khách có thể thực hiện. Giữ nguyên cụm danh từ 'world-famous art galleries and museums'.",
+  "alt": [
+   "They can visit some world-famous art galleries and museums.",
+   "They can also visit world-famous art galleries and museums."
+  ],
+  "vi": "Họ cũng có thể tham quan một số phòng trưng bày nghệ thuật và bảo tàng nổi tiếng thế giới."
+ }
+]

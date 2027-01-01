@@ -1,0 +1,92 @@
+{
+ "title": "Câu 3 (1–5). Thì, dạng đúng của động từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết thì hoặc dạng đúng của động từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e3_1",
+   "sentence": "Câu 1. I enjoy [gap] in the rain. (walk)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "walking"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Yên Bái (đề chính thức, ngày thi 02/6/2016) Động từ enjoy đi kèm danh động từ (V-ing) để chỉ hoạt động yêu thích, nên dùng walking."
+    }
+   ],
+   "hint": "Sau động từ chỉ sở thích như enjoy thường dùng dạng V-ing.",
+   "translation": "Dịch: Tôi thích đi dạo dưới mưa."
+  },
+  {
+   "id": "e3_2",
+   "sentence": "Câu 2. I began to study English when I [gap] six. (be)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Chủ ngữ là I và mốc thời gian thuộc quá khứ nên động từ to be chia là was."
+    }
+   ],
+   "hint": "Mệnh đề trạng ngữ chỉ thời gian với when kể mốc tuổi trong quá khứ dùng thì quá khứ đơn.",
+   "translation": "Dịch: Tôi bắt đầu học tiếng Anh khi tôi lên sáu."
+  },
+  {
+   "id": "e3_3",
+   "sentence": "Câu 3. [gap] you [gap] when I phoned you last night? (cook)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Were",
+      "were"
+     ],
+     "explanation": "Câu hỏi đảo ngữ với chủ ngữ you ở thì quá khứ tiếp diễn dùng trợ động từ Were (viết hoa đầu câu)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Động từ chính theo sau trợ động từ ở thì quá khứ tiếp diễn chia dạng cooking."
+    }
+   ],
+   "hint": "Hành động đang diễn ra tại một thời điểm trong quá khứ thì bị hành động khác xen vào dùng quá khứ tiếp diễn.",
+   "translation": "Dịch: Bạn đang nấu ăn lúc tôi gọi cho bạn tối qua phải không?"
+  },
+  {
+   "id": "e3_4",
+   "sentence": "Câu 4. Last week, Lan expected [gap] at the airport. (meet)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "to be met"
+     ],
+     "explanation": "Sau expect thường dùng to-infinitive; vì Lan được đón ở sân bay nên dùng dạng bị động to be met."
+    }
+   ],
+   "hint": "Chủ ngữ Lan là đối tượng chịu tác động của hành động đón nên cần dạng bị động sau expect.",
+   "translation": "Dịch: Tuần trước, Lan mong được đón ở sân bay."
+  },
+  {
+   "id": "e3_5",
+   "sentence": "Câu 5. They won’t go home until it [gap] raining. (stop)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "stops"
+     ],
+     "explanation": "Mệnh đề trạng ngữ chỉ thời gian với until có chủ ngữ giả it (số ít) nên động từ chia ở hiện tại đơn là stops."
+    }
+   ],
+   "hint": "Trong mệnh đề chỉ thời gian bắt đầu bằng until nói về tương lai, không dùng will mà dùng hiện tại đơn.",
+   "translation": "Dịch: Họ sẽ không về nhà cho đến khi trời tạnh mưa."
+  }
+ ]
+}

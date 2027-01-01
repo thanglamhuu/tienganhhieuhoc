@@ -1,0 +1,408 @@
+{
+ "lesson": "[An Giang] [2015–2016] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT An Giang",
+ "order": 858,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh An Giang năm học 2015–2016 (khóa ngày 18/6/2015), dạng đề cũ: phát âm, trọng âm, hoàn thành câu, đọc hiểu, đọc điền từ, dạng từ, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "source": "Đề TA 2024/de thi lop 10/Đề thi tuyển sinh vào lớp 10/de-thi-tuyen-sinh-vao-lop-10-mon-tieng-anh-nam-hoc-2015-2016-so-gd-dt-an-giang.pdf (2 trang, không kèm đáp án)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO AN GIANG – ĐỀ CHÍNH THỨC – ĐỀ THI TUYỂN SINH VÀO LỚP 10, năm học 2015–2016, khóa ngày 18/6/2015” → gắn nhãn chính thức.",
+  "Nguồn không có đáp án → tự giải: I 1C 2A; II 1C 2A; III 1B 2D 3D 4C 5C 6C 7A 8A; IV 1D 2A 3A 4D; V 1B 2D 3A 4D; VI successful, heated, Scientists, violently; VII, VIII theo đáp án mẫu trong de.json.",
+  "Gạch chân phần I lấy bằng cách render trang PDF gốc (PDF mất gạch chân khi trích chữ).",
+  "Phần VIII (viết lá thư từ từ gợi ý) soạn dạng rewrite, phần cho sẵn là chữ đầu câu.",
+  "Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2015–2016, Sở GD&ĐT An Giang (đề chính thức, khóa ngày 18/6/2015)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần I (câu 1–2). Phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "tr<u>i</u>p",
+      "r<u>i</u>ver",
+      "l<u>i</u>fe",
+      "c<u>i</u>ty"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2.",
+     [
+      "rest<u>ed</u>",
+      "hik<u>ed</u>",
+      "dress<u>ed</u>",
+      "advanc<u>ed</u>"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Phần II (câu 1–2). Trọng âm",
+   "instruction": "Chọn từ có trọng âm chính khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "city",
+      "poem",
+      "advice",
+      "children"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2.",
+     [
+      "uniform",
+      "assistant",
+      "collection",
+      "professor"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Phần III (câu 1–8). Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn phương án (A, B, C hoặc D) phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. Neil Armstrong, who first walked ___ the moon, lived in the USA.",
+     [
+      "in",
+      "on",
+      "at",
+      "above"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. My grandmother used to ___ us folktales.",
+     [
+      "tells",
+      "told",
+      "telling",
+      "tell"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. This bicycle ___ ten years ago.",
+     [
+      "makes",
+      "made",
+      "is made",
+      "was made"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. – “Hello. You must be Maryam.”\n– “___”",
+     [
+      "That's all right. Thanks",
+      "That's OK. I must be.",
+      "That's right. I am",
+      "Oh, yes, very much."
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. I am very proud ___ my school.",
+     [
+      "from",
+      "at",
+      "of",
+      "off"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. ___ a dentist, Mike is very concerned about having healthy teeth.",
+     [
+      "Because",
+      "He is",
+      "As",
+      "That he is"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. – “I have an idea. Let's go for a swim on Sunday afternoon.”\n– “___”",
+     [
+      "OK, what time?",
+      "You're kidding",
+      "I know",
+      "I'm sure"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. I'd love to play football ___ I have to complete an assignment.",
+     [
+      "but",
+      "and",
+      "because",
+      "or"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Phần IV (câu 1–4). Đọc hiểu: Moon Cake Festival",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng.",
+   "passage": "Among the festivals celebrated by some of Asian people is the Moon Cake Festival, also known as the Mid-August Festival. A large number of small round moon cakes are eaten on this day, and children enjoy carrying colorful paper lanterns that come in all shapes; the more popular ones are shaped like fish, rabbits and butterflies. According to them, the moon shines brightest on the night of the Moon Cake Festival. As the moon rises, tables are placed outside the house and women make offerings of fruit and moon cakes to the Moon Goddess.",
+   "items": [
+    [
+     "Câu 1. What does the passage mainly discuss?",
+     [
+      "Festivals",
+      "Rice-cooking festival",
+      "Lunar new year",
+      "Mid-August Festival"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. The phrase “Mid-August Festival” can be replaced by ___.",
+     [
+      "Mid-Autumn Festival",
+      "Early-Autumn Festival",
+      "Late-Autumn Festival",
+      "Autumn Festival"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. What types of food do Asian people usually eat on this day?",
+     [
+      "moon cakes",
+      "sticky-rice cake",
+      "fruit",
+      "fish"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. What is NOT mentioned in the passage?",
+     [
+      "paper lanterns",
+      "moon shines",
+      "moon cakes",
+      "lion-dancing"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Phần V (câu 1–4). Đọc điền từ: The media",
+   "instruction": "Đọc đoạn văn và chọn phương án đúng cho mỗi chỗ trống.",
+   "passage": "Newspapers, magazines, and books are the written media. Newspapers are one of the main sources for spreading news and events (1) ___ the world.\n\nRadio and television supply information and entertainment to the public. Motion pictures are one of the most (2) ___ forms of entertainment. Movies can also teach people many other subjects.\n\nThe multimedia computer helps students learn about a particular topic in a (3) ___ of ways. When we use the Internet, we can give and get a lot of information very (4) ___.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1)",
+     [
+      "all",
+      "throughout",
+      "out",
+      "on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2)",
+     [
+      "right",
+      "interested",
+      "expensive",
+      "popular"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3)",
+     [
+      "variety",
+      "difference",
+      "change",
+      "kind"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chỗ trống (4)",
+     [
+      "exactly",
+      "correctly",
+      "secretly",
+      "quickly"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Phần VI (câu 1–4). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. She is ___ in her job, so she is very rich. (SUCCESS)",
+     [
+      "successful"
+     ]
+    ],
+    [
+     "Câu 2. In a few year's time, our houses will be ___ by solar energy. (HOT)",
+     [
+      "heated"
+     ]
+    ],
+    [
+     "Câu 3. ___ are now very interested in tidal power. (SCIENCE)",
+     [
+      "Scientists/scientists"
+     ]
+    ],
+    [
+     "Câu 4. She ___ disagreed with what we said. (VIOLENT)",
+     [
+      "violently"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Phần VII (câu 1–4). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. Let's invite the Browns to the party on Sunday.",
+     "He suggested",
+     [
+      "He suggested inviting the Browns to the party on Sunday.",
+      "He suggested that we invite the Browns to the party on Sunday.",
+      "He suggested that we should invite the Browns to the party on Sunday."
+     ]
+    ],
+    [
+     "Câu 2. How long have you worked as a designer?",
+     "When did you",
+     [
+      "When did you start working as a designer?",
+      "When did you start to work as a designer?",
+      "When did you begin working as a designer?",
+      "When did you begin to work as a designer?",
+      "When did you first work as a designer?"
+     ]
+    ],
+    [
+     "Câu 3. I don't know enough about the machine, so I can't mend it myself.",
+     "If",
+     [
+      "If I knew enough about the machine, I could mend it myself.",
+      "If I knew enough about the machine, I would be able to mend it myself.",
+      "If I knew more about the machine, I could mend it myself."
+     ]
+    ],
+    [
+     "Câu 4. His brother invited all the students in my class to his party.",
+     "All the students in my class",
+     [
+      "All the students in my class were invited to his party by his brother.",
+      "All the students in my class were invited to his brother's party.",
+      "All the students in my class were invited to his brother’s party.",
+      "All the students in my class were invited to the party by his brother."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Phần VIII (câu 1–4). Viết câu hoàn chỉnh (lá thư)",
+   "instruction": "Dùng từ / cụm từ gợi ý viết thành câu hoàn chỉnh trong lá thư (Dear Liz, … Yours, Mary).",
+   "items": [
+    [
+     "Câu 1. It / be / long time / since / I / last / hear / you.",
+     "It",
+     [
+      "It has been a long time since I last heard from you.",
+      "It's been a long time since I last heard from you.",
+      "It’s been a long time since I last heard from you.",
+      "It is a long time since I last heard from you."
+     ]
+    ],
+    [
+     "Câu 2. You / like / come / stay / me / cottage / countryside?",
+     "Would you like",
+     [
+      "Would you like to come and stay with me at my cottage in the countryside?",
+      "Would you like to come to stay with me at my cottage in the countryside?",
+      "Would you like to come and stay with me in my cottage in the countryside?",
+      "Would you like to come to stay with me in my cottage in the countryside?"
+     ]
+    ],
+    [
+     "Câu 3. What about / come / end / next month?",
+     "What about",
+     [
+      "What about coming at the end of next month?",
+      "What about coming at the end of the next month?"
+     ]
+    ],
+    [
+     "Câu 4. I / looking / forward / see / you.",
+     "I",
+     [
+      "I am looking forward to seeing you.",
+      "I'm looking forward to seeing you.",
+      "I’m looking forward to seeing you."
+     ]
+    ]
+   ]
+  }
+ ]
+}

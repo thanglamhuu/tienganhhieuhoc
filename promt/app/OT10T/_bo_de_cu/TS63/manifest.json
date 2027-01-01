@@ -1,0 +1,52 @@
+{
+ "lesson": "[An Giang] [2016–2017] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT An Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 môn Tiếng Anh tỉnh An Giang năm học 2016–2017 (khóa ngày 07/6/2016), dạng đề cũ: phát âm, hoàn thành câu, tìm lỗi, giới từ, dạng từ, đọc hiểu, đọc điền từ, viết lại câu, viết câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần I (câu 1–4). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–8). Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III (câu 1–4). Tìm lỗi sai"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV (câu 1–4). Điền giới từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần V (câu 1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI (câu 1–4). Đọc hiểu: Mother's Day and Father's Day"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VII (câu 1–4). Đọc điền từ: A student program in Australia"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VIII (câu 1–6). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần IX (câu 1–2). Viết câu từ gợi ý"
+  }
+ ]
+}

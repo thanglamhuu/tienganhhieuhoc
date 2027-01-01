@@ -1,0 +1,73 @@
+{
+ "title": "Câu III (1–4). Đặt câu hỏi cho phần gạch chân",
+ "type": "key_word_transformation",
+ "instruction": "Viết câu hỏi cho phần gạch chân, bắt đầu bằng từ cho sẵn.",
+ "questions": [
+  {
+   "id": "e3_1",
+   "number": 1,
+   "firstSentence": "Câu 1. The film lasts <u>for 30 minutes</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "How long ______",
+   "answer": "How long does the film last?",
+   "acceptedAnswers": [
+    "How long does the film last?",
+    "does the film last?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT Nghệ An (đề chính thức)\nHỏi khoảng thời gian kéo dài ở thì hiện tại đơn dùng cấu trúc How long + do/does + S + V(nguyên mẫu)? Động từ lasts bỏ s khi mượn trợ động từ does.",
+   "hint": "Dùng cấu trúc câu hỏi thời lượng với How long và trợ động từ does theo thì hiện tại đơn của động từ lasts.",
+   "translation": "Dịch: Bộ phim kéo dài bao lâu?"
+  },
+  {
+   "id": "e3_2",
+   "number": 2,
+   "firstSentence": "Câu 2. My friend arrived in Vinh city <u>yesterday</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "When ______",
+   "answer": "When did your friend arrive in Vinh city?",
+   "acceptedAnswers": [
+    "When did your friend arrive in Vinh city?",
+    "did your friend arrive in Vinh city?",
+    "When did your friend arrive in Vinh City?",
+    "did your friend arrive in Vinh City?"
+   ],
+   "explanation": "Hỏi thời điểm xảy ra sự việc trong quá khứ dùng When + did + S + V(nguyên mẫu)? Khi chuyển sang câu hỏi, tính từ sở hữu my đổi thành your.",
+   "hint": "Dùng cấu trúc câu hỏi thời điểm với When và trợ động từ did vì động từ arrived ở thì quá khứ đơn.",
+   "translation": "Dịch: Bạn của bạn đã đến thành phố Vinh khi nào?"
+  },
+  {
+   "id": "e3_3",
+   "number": 3,
+   "firstSentence": "Câu 3. I didn’t go abroad for a holiday <u>because I couldn’t afford it</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "Why ______",
+   "answer": "Why didn’t you go abroad for a holiday?",
+   "acceptedAnswers": [
+    "Why didn’t you go abroad for a holiday?",
+    "didn’t you go abroad for a holiday?",
+    "Why didn't you go abroad for a holiday?",
+    "didn't you go abroad for a holiday?",
+    "Why did not you go abroad for a holiday?",
+    "did not you go abroad for a holiday?"
+   ],
+   "explanation": "Hỏi lý do cho một hành động không xảy ra trong quá khứ dùng Why + didn't + S + V(nguyên mẫu)? Đại từ I đổi thành you.",
+   "hint": "Dùng cấu trúc câu hỏi nguyên nhân với Why và đảo trợ động từ phủ định quá khứ đơn trước chủ ngữ.",
+   "translation": "Dịch: Tại sao bạn đã không đi nước ngoài nghỉ mát?"
+  },
+  {
+   "id": "e3_4",
+   "number": 4,
+   "firstSentence": "Câu 4. She sings <u>very beautifully</u>.",
+   "keyword": "",
+   "secondSentenceTemplate": "How ______",
+   "answer": "How does she sing?",
+   "acceptedAnswers": [
+    "How does she sing?",
+    "does she sing?"
+   ],
+   "explanation": "Hỏi cách thức thực hiện hành động ở thì hiện tại đơn dùng How + do/does + S + V(nguyên mẫu)? Cụm trạng từ chỉ cách thức very beautifully được lược bỏ.",
+   "hint": "Dùng cấu trúc câu hỏi cách thức với How và trợ động từ does ở thì hiện tại đơn.",
+   "translation": "Dịch: Cô ấy hát như thế nào?"
+  }
+ ]
+}

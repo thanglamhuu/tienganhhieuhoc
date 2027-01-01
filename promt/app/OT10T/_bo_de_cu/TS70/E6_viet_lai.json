@@ -1,0 +1,39 @@
+{
+ "title": "Câu 31–32. Sắp xếp nhóm từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các nhóm từ thành câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 31. considerable progress / our parents were / all of us had made / happy to hear / .",
+   "keyword": "",
+   "secondSentenceTemplate": "Our parents were ______",
+   "answer": "Our parents were happy to hear all of us had made considerable progress.",
+   "acceptedAnswers": [
+    "Our parents were happy to hear all of us had made considerable progress.",
+    "happy to hear all of us had made considerable progress.",
+    "Our parents were happy to hear that all of us had made considerable progress.",
+    "happy to hear that all of us had made considerable progress."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2016–2017, Sở GD&ĐT TP.HCM (đề chính thức, ngày thi 11/6/2016)\nCấu trúc 'be happy to hear (that) + S + had + V3/ed' diễn tả niềm vui khi biết một hành động đã hoàn tất trước đó. Lược bỏ 'that' vẫn đúng ngữ pháp và tự nhiên.",
+   "hint": "Dùng cấu trúc tính từ chỉ cảm xúc đi với to-infinitive và mệnh đề danh từ (có hoặc không có that) lùi thì quá khứ hoàn thành.",
+   "translation": "Dịch: Ba mẹ chúng tôi rất vui khi nghe rằng tất cả chúng tôi đã đạt được tiến bộ đáng kể."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 32. and friendly environment / to practise your English / offers you a good / the Academy of Language / .",
+   "keyword": "",
+   "secondSentenceTemplate": "The Academy of Language ______",
+   "answer": "The Academy of Language offers you a good and friendly environment to practise your English.",
+   "acceptedAnswers": [
+    "The Academy of Language offers you a good and friendly environment to practise your English.",
+    "offers you a good and friendly environment to practise your English."
+   ],
+   "explanation": "Câu sử dụng cấu trúc 'S + offer + O1 + O2 + to V' để nêu lợi ích mà nơi học mang lại. Tính từ ghép 'good and friendly' bổ nghĩa trực tiếp cho 'environment'.",
+   "hint": "Dùng động từ 'offer' với tân ngữ gián tiếp/trực tiếp và cụm 'to-infinitive' chỉ mục đích.",
+   "translation": "Dịch: Học viện Ngôn ngữ mang đến cho bạn một môi trường tốt và thân thiện để luyện tập tiếng Anh."
+  }
+ ]
+}
