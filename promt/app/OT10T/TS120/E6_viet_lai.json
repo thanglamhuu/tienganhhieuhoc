@@ -1,0 +1,67 @@
+{
+ "title": "Phần IV. Câu 1–4. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. I broke the computer. I bought it last year. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": "I broke the computer ______",
+   "answer": "I broke the computer which I bought last year.",
+   "acceptedAnswers": [
+    "I broke the computer which I bought last year.",
+    "which I bought last year."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Trị (đề chính thức)\nMệnh đề quan hệ với 'which' thay thế cho danh từ chỉ vật 'the computer' để bổ sung thông tin. Trong chuẩn ngữ pháp chặt chẽ, mệnh đề không xác định cần dấu phẩy ngăn cách.",
+   "hint": "Dùng đại từ quan hệ 'which' để nối hai mệnh đề và bỏ đại từ tân ngữ 'it' đã lặp lại.",
+   "translation": "Dịch: Tôi đã làm hỏng chiếc máy tính mà tôi mua năm ngoái."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mr. Tom is friendly so many students love him. (so…that…)",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Tom is ______",
+   "answer": "Mr. Tom is so friendly that many students love him.",
+   "acceptedAnswers": [
+    "Mr. Tom is so friendly that many students love him.",
+    "so friendly that many students love him."
+   ],
+   "explanation": "Cấu trúc 'S + be + so + adj + that + S + V' nhấn mạnh mức độ của tính từ và nêu kết quả đi kèm. Câu đáp án giữ nguyên nghĩa so với câu gốc dùng 'so'.",
+   "hint": "Dùng cấu trúc 'so + tính từ + that + mệnh đề' để diễn tả nguyên nhân - kết quả.",
+   "translation": "Dịch: Thầy Tom thân thiện đến mức nhiều học sinh yêu mến thầy."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Hoa was sick, but she still went to school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although Hoa was sick, she still went to school.",
+   "acceptedAnswers": [
+    "Although Hoa was sick, she still went to school.",
+    "Hoa was sick, she still went to school."
+   ],
+   "explanation": "'Although + S + V' diễn tả sự tương phản tương đương với 'but', không dùng kèm 'but' trong cùng câu ghép. Câu đáp án đúng cấu trúc và nghĩa.",
+   "hint": "Chuyển liên từ kết hợp 'but' sang liên từ phụ thuộc 'Although' đứng đầu mệnh đề nhượng bộ.",
+   "translation": "Dịch: Mặc dù Hoa bị ốm nhưng bạn ấy vẫn đi học."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 4. “Can I go to the campsite by bike?”",
+   "keyword": "",
+   "secondSentenceTemplate": "Mai wanted to know if ______",
+   "answer": "Mai wanted to know if she could go to the campsite by bike.",
+   "acceptedAnswers": [
+    "Mai wanted to know if she could go to the campsite by bike.",
+    "she could go to the campsite by bike."
+   ],
+   "explanation": "Với động từ tường thuật quá khứ 'wanted to know', 'can' lùi thành 'could' và 'I' đổi thành 'she' theo chủ ngữ Mai. Trật tự từ trở về dạng khẳng định.",
+   "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp với 'if', lùi thì động từ và đổi đại từ nhân xưng.",
+   "translation": "Dịch: Mai muốn biết liệu bạn ấy có thể đến khu cắm trại bằng xe đạp không."
+  }
+ ]
+}

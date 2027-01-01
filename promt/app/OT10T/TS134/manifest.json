@@ -1,0 +1,42 @@
+{
+ "lesson": "[Bắc Giang] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bắc Giang (mã đề 202)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Bắc Giang năm học 2025–2026 (mã đề 202): 32 câu trắc nghiệm ngữ pháp, ngữ âm, đọc điền từ, quảng cáo, sắp xếp câu và đọc hiểu, 60 phút (bỏ phần nghe).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 9–20. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–24. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–29. Đọc điền từ: How smart is your home?"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 30–32. Quảng cáo điền từ: Grand Opening Sale"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–34. Sắp xếp câu thành lá thư / đoạn văn"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 35–40. Đọc hiểu: Ways to learn quickly"
+  }
+ ]
+}

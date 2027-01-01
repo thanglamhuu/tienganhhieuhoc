@@ -1,0 +1,62 @@
+{
+ "lesson": "[Quảng Bình] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Bình (mã đề 01)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Quảng Bình năm học 2025–2026 (mã đề 01): ngữ âm, trắc nghiệm, dạng từ, chia động từ, biển báo, điền từ cho sẵn, đọc hiểu, viết lại câu và viết câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–12. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 13–14. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 15–20. Chia dạng đúng của động từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Biển báo và thông báo"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 23–27. Điền từ cho sẵn: Ao Dai"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–30. Đọc hiểu: Package tourism"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–33. Câu gần nghĩa và nối câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 34–38. Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 39–40. Viết câu từ gợi ý"
+  }
+ ]
+}

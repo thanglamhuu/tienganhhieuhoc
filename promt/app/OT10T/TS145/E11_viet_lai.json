@@ -1,0 +1,69 @@
+{
+ "title": "Câu 37–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 37. It took me half an hour to wash the dishes yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "I spent ______",
+   "answer": "I spent half an hour washing the dishes yesterday.",
+   "acceptedAnswers": [
+    "I spent half an hour washing the dishes yesterday.",
+    "half an hour washing the dishes yesterday."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Khánh Hòa (đề chính thức)\nCấu trúc 'S + spend + thời gian + V-ing' diễn tả ai đó dành bao nhiêu thời gian làm việc gì. Thì quá khứ đơn 'took' chuyển thành 'spent' và 'to wash' chuyển thành 'washing'.",
+   "hint": "Dùng cấu trúc spend + thời gian + V-ing để thay cho It takes/took + ai + thời gian + to V.",
+   "translation": "Dịch: Hôm qua tôi đã dành nửa tiếng để rửa bát."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 38. If she doesn't watch TV every day, she won't know much news.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless she watches TV every day, she won't know much news.",
+   "acceptedAnswers": [
+    "Unless she watches TV every day, she won't know much news.",
+    "she watches TV every day, she won't know much news.",
+    "Unless she watches TV every day, she will not know much news.",
+    "she watches TV every day, she will not know much news."
+   ],
+   "explanation": "'Unless' mang nghĩa 'trừ khi' nên thay thế cho 'If ... not' và động từ theo sau chia ở dạng khẳng định ('watches'). Mệnh đề kết quả ở tương lai đơn giữ nguyên nghĩa.",
+   "hint": "Dùng liên từ Unless (= If ... not) với mệnh đề khẳng định ở hiện tại đơn và giữ nguyên mệnh đề chính.",
+   "translation": "Dịch: Trừ khi cô ấy xem TV mỗi ngày, cô ấy sẽ không biết nhiều tin tức."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 39. Although they have a car, they seldom use it.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of having a car, they seldom use it.",
+   "acceptedAnswers": [
+    "In spite of having a car, they seldom use it.",
+    "having a car, they seldom use it."
+   ],
+   "explanation": "'Although' đi với mệnh đề, còn 'In spite of' đi với cụm danh từ hoặc V-ing. Khi chủ ngữ hai vế giống nhau ('they'), ta đổi 'have' thành 'having' và giữ nguyên mệnh đề sau.",
+   "hint": "Dùng giới từ In spite of + V-ing (hoặc cụm danh từ / the fact that + mệnh đề) để chỉ sự tương phản.",
+   "translation": "Dịch: Mặc dù họ có ô tô nhưng họ hiếm khi sử dụng nó."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 40. They asked him, \"How do Vietnamese people express those words?\"",
+   "keyword": "",
+   "secondSentenceTemplate": "They asked him ______",
+   "answer": "They asked him how Vietnamese people expressed those words.",
+   "acceptedAnswers": [
+    "They asked him how Vietnamese people expressed those words.",
+    "how Vietnamese people expressed those words."
+   ],
+   "explanation": "Trong câu hỏi gián tiếp với từ để hỏi 'how', ta bỏ dấu ngoặc kép, đảo từ 'do' và lùi thì 'express' thành 'expressed'. Trật tự từ trở về dạng khẳng định: chủ ngữ 'Vietnamese people' đứng trước động từ.",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp theo trật tự khẳng định (S + V) và lùi thì hiện tại đơn thành quá khứ đơn.",
+   "translation": "Dịch: Họ hỏi anh ấy rằng người Việt Nam diễn đạt những từ đó như thế nào."
+  }
+ ]
+}

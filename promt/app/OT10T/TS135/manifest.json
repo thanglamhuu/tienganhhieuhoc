@@ -1,0 +1,32 @@
+{
+ "lesson": "[Bà Rịa – Vũng Tàu] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bà Rịa – Vũng Tàu (mã đề 201)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Bà Rịa – Vũng Tàu năm học 2025–2026 (mã đề 201), phần trắc nghiệm: 24 câu hoàn thành câu, tìm lỗi sai, thông báo, quảng cáo và đọc hiểu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–11. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 12. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–15. Thông báo điền từ: Travel Advice"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–18. Quảng cáo điền từ: Face2Face"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–24. Đọc hiểu: London – the city I love"
+  }
+ ]
+}

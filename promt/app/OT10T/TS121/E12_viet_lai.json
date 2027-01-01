@@ -1,0 +1,112 @@
+{
+ "title": "Câu 46–50. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 46. “I am working as a volunteer teacher in Vietnam now”, he said.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He said that he was working as a volunteer teacher in Vietnam then.",
+   "acceptedAnswers": [
+    "He said that he was working as a volunteer teacher in Vietnam then.",
+    "said that he was working as a volunteer teacher in Vietnam then.",
+    "He said he was working as a volunteer teacher in Vietnam then.",
+    "said he was working as a volunteer teacher in Vietnam then."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Ninh (đề chính thức)\nKhi chuyển lời nói trực tiếp sang gián tiếp với động từ 'said', ta lùi 'am working' thành 'was working' và đổi 'now' thành 'then'. Liên từ 'that' có thể giữ hoặc lược bỏ.",
+   "hint": "Dùng câu gián tiếp với động từ tường thuật ở thì quá khứ, lùi thì hiện tại tiếp diễn và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Anh ấy nói rằng khi đó anh ấy đang làm giáo viên tình nguyện ở Việt Nam."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 47. The room is so small that we don’t have enough space for the meeting.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is such ______",
+   "answer": "It is such a small room that we don’t have enough space for the meeting.",
+   "acceptedAnswers": [
+    "It is such a small room that we don’t have enough space for the meeting.",
+    "a small room that we don’t have enough space for the meeting.",
+    "It is such a small room that we don't have enough space for the meeting.",
+    "a small room that we don't have enough space for the meeting.",
+    "It is such a small room that we do not have enough space for the meeting.",
+    "a small room that we do not have enough space for the meeting."
+   ],
+   "explanation": "Cấu trúc 'so small' được đổi thành cụm danh từ 'such a small room' vì 'room' là danh từ đếm được số ít. Mệnh đề chỉ kết quả 'that we don't have...' giữ nguyên.",
+   "hint": "Chuyển cấu trúc 'so + adj + that' sang cấu trúc 'such + (a/an) + adj + noun + that' để giữ nguyên mệnh đề chỉ kết quả.",
+   "translation": "Dịch: Căn phòng nhỏ đến mức chúng tôi không có đủ chỗ cho cuộc họp."
+  },
+  {
+   "id": "e12_3",
+   "number": 3,
+   "firstSentence": "Câu 48. Unless we follow the instructions, the machine won’t work properly.",
+   "keyword": "",
+   "secondSentenceTemplate": "If we ______",
+   "answer": "If we don’t follow the instructions, the machine won’t work properly.",
+   "acceptedAnswers": [
+    "If we don’t follow the instructions, the machine won’t work properly.",
+    "don’t follow the instructions, the machine won’t work properly.",
+    "If we don't follow the instructions, the machine won't work properly.",
+    "don't follow the instructions, the machine won't work properly.",
+    "If we do not follow the instructions, the machine will not work properly.",
+    "do not follow the instructions, the machine will not work properly.",
+    "If we don't follow the instructions, the machine will not work properly.",
+    "don't follow the instructions, the machine will not work properly.",
+    "If we do not follow the instructions, the machine won't work properly.",
+    "do not follow the instructions, the machine won't work properly.",
+    "If we do not follow the instructions, the machine won’t work properly.",
+    "do not follow the instructions, the machine won’t work properly.",
+    "If we don't follow the instructions, the machine won’t work properly.",
+    "don't follow the instructions, the machine won’t work properly.",
+    "If we don’t follow the instructions, the machine will not work properly.",
+    "don’t follow the instructions, the machine will not work properly.",
+    "If we don’t follow the instructions, the machine won't work properly.",
+    "don’t follow the instructions, the machine won't work properly."
+   ],
+   "explanation": "'Unless + mệnh đề khẳng định' tương đương với 'If + mệnh đề phủ định' ở thì hiện tại đơn. Mệnh đề chính giữ nguyên thì tương lai đơn chỉ kết quả.",
+   "hint": "Thay 'Unless' bằng câu điều kiện loại 1 với 'If' ở dạng phủ định ở mệnh đề điều kiện.",
+   "translation": "Dịch: Nếu chúng tôi không làm theo hướng dẫn, máy sẽ không hoạt động bình thường."
+  },
+  {
+   "id": "e12_4",
+   "number": 4,
+   "firstSentence": "Câu 49. I think it’s a good idea to access the Internet to find more information for our assignment.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest accessing the Internet to find more information for our assignment.",
+   "acceptedAnswers": [
+    "I suggest accessing the Internet to find more information for our assignment.",
+    "accessing the Internet to find more information for our assignment.",
+    "I suggest that we access the Internet to find more information for our assignment.",
+    "that we access the Internet to find more information for our assignment.",
+    "I suggest that we should access the Internet to find more information for our assignment.",
+    "that we should access the Internet to find more information for our assignment.",
+    "I suggest we access the Internet to find more information for our assignment.",
+    "we access the Internet to find more information for our assignment.",
+    "I suggest we should access the Internet to find more information for our assignment.",
+    "we should access the Internet to find more information for our assignment."
+   ],
+   "explanation": "Động từ 'suggest' dùng để diễn đạt lời đề nghị, có thể đi với danh động từ 'accessing' hoặc mệnh đề giả định có/không có 'should'. Các phần bổ sung mục đích giữ nguyên.",
+   "hint": "Dùng cấu trúc gợi ý với 'suggest' theo sau bởi V-ing hoặc mệnh đề '(that) + S + (should) + V'.",
+   "translation": "Dịch: Tôi đề nghị truy cập Internet để tìm thêm thông tin cho bài tập của chúng ta."
+  },
+  {
+   "id": "e12_5",
+   "number": 5,
+   "firstSentence": "Câu 50. The local council postponed the meeting about new public services.",
+   "keyword": "",
+   "secondSentenceTemplate": "The local councils ______",
+   "answer": "The local councils put off the meeting about new public services.",
+   "acceptedAnswers": [
+    "The local councils put off the meeting about new public services.",
+    "put off the meeting about new public services."
+   ],
+   "explanation": "Cụm động từ 'put off' có nghĩa tương đương với 'postpone' (trì hoãn) và được chia ở quá khứ đơn để khớp với ngữ cảnh. Tuy nhiên, phần mở đầu gợi ý đang làm đổi số của chủ ngữ so với câu gốc.",
+   "hint": "Thay cụm động từ 'postponed' bằng cụm động từ đồng nghĩa mang nghĩa trì hoãn trong thì quá khứ đơn.",
+   "translation": "Dịch: Các hội đồng địa phương đã hoãn cuộc họp về các dịch vụ công mới."
+  }
+ ]
+}

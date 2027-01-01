@@ -1,0 +1,47 @@
+{
+ "lesson": "[Quảng Ngãi] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ngãi",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Quảng Ngãi năm học 2025–2026: ngữ âm, trắc nghiệm hoàn thành câu, dạng đúng của từ, hai bài đọc điền từ, đọc hiểu trả lời câu hỏi và viết lại câu, 60 phút (bỏ câu viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–15. Hoàn thành câu"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 16–20. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Đọc điền từ cho sẵn: Career choices for teenagers"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Edinburgh"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–35. Đọc hiểu, trả lời câu hỏi: Keeping fit and healthy"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–45. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "lesson": "[Bình Dương] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Bình Dương năm học 2025–2026: ngữ âm, hoàn thành hội thoại, ngữ pháp – từ vựng, đọc điền từ và đọc hiểu (30 câu, bỏ phần nghe và viết đoạn văn); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–14. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 15–20. Hoàn thành hội thoại: At the doctor’s"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–30. Ngữ pháp và từ vựng"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ: Record Number of People in Space"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Jobs of the future"
+  }
+ ]
+}

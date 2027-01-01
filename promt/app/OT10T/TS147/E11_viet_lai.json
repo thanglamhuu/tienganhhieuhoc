@@ -1,0 +1,22 @@
+{
+ "title": "Câu 39. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 39. I/have/never/ film / seen/that/before.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I have never seen that film before.",
+   "acceptedAnswers": [
+    "I have never seen that film before.",
+    "have never seen that film before."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Nam (đề chính thức)\nTrật tự chuẩn là S + have/has + never + V3/ed + O + before. Cụm 'that film' đóng vai trò tân ngữ trực tiếp của 'seen'.",
+   "hint": "Dùng thì hiện tại hoàn thành với trạng từ 'never ... before' để diễn tả trải nghiệm.",
+   "translation": "Dịch: Tôi chưa từng xem bộ phim đó trước đây."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "title": "Câu 34–38. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 34. I am a more careful driver than my father is.",
+   "keyword": "",
+   "secondSentenceTemplate": "I drive more ______",
+   "answer": "I drive more carefully than my father does.",
+   "acceptedAnswers": [
+    "I drive more carefully than my father does.",
+    "carefully than my father does.",
+    "I drive more carefully than my father.",
+    "carefully than my father."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Bình (đề chính thức, mã đề 01)\nDùng cấu trúc so sánh hơn với trạng từ: S + V + more + adv + than + S + trợ động từ (hoặc đại từ). Trạng từ của careful là carefully.",
+   "hint": "Chuyển tính từ và danh từ sang trạng từ chỉ cách thức kết hợp so sánh hơn.",
+   "translation": "Dịch: Tôi lái xe cẩn thận hơn bố tôi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 35. Although he works hard, he can’t support his large family.",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite working hard, he can’t support his large family.",
+   "acceptedAnswers": [
+    "Despite working hard, he can’t support his large family.",
+    "working hard, he can’t support his large family.",
+    "Despite working hard, he can't support his large family.",
+    "working hard, he can't support his large family.",
+    "Despite working hard, he cannot support his large family.",
+    "working hard, he cannot support his large family."
+   ],
+   "explanation": "Despite + V-ing / Noun phrase diễn tả sự tương phản tương đương với Although + mệnh đề. Chủ ngữ hai vế giống nhau nên rút gọn thành working hard.",
+   "hint": "Dùng giới từ chỉ sự nhượng bộ theo sau bởi danh động từ (V-ing) hoặc cụm danh từ.",
+   "translation": "Dịch: Mặc dù làm việc chăm chỉ, anh ấy vẫn không thể nuôi nổi gia đình đông con của mình."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 36. If we don’t manage our time well, we may feel stressed out.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless we ______",
+   "answer": "Unless we manage our time well, we may feel stressed out.",
+   "acceptedAnswers": [
+    "Unless we manage our time well, we may feel stressed out.",
+    "manage our time well, we may feel stressed out."
+   ],
+   "explanation": "Unless mang nghĩa 'trừ khi' (= If ... not), theo sau là mệnh đề khẳng định ở thì hiện tại đơn. Vế kết quả giữ nguyên 'we may feel stressed out'.",
+   "hint": "Thay mệnh đề phủ định 'If ... not' bằng liên từ 'Unless' với động từ khẳng định.",
+   "translation": "Dịch: Trừ khi chúng ta quản lý thời gian tốt, chúng ta có thể cảm thấy căng thẳng."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 37. The weather is not fine today.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish the weather were fine today.",
+   "acceptedAnswers": [
+    "I wish the weather were fine today.",
+    "the weather were fine today.",
+    "I wish the weather was fine today.",
+    "the weather was fine today."
+   ],
+   "explanation": "Cấu trúc 'I wish + S + V-ed/were' diễn tả điều ước không có thật ở hiện tại. Trong văn viết trang trọng và thi cử, 'were' được ưu tiên cho mọi ngôi.",
+   "hint": "Dùng câu ước trái với hiện tại với thì quá khứ giả định (were/was).",
+   "translation": "Dịch: Tôi ước hôm nay thời tiết đẹp."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 38. Because of getting stuck in the heavy traffic, he missed the train.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because he got stuck in the heavy traffic, he missed the train.",
+   "acceptedAnswers": [
+    "Because he got stuck in the heavy traffic, he missed the train.",
+    "he got stuck in the heavy traffic, he missed the train."
+   ],
+   "explanation": "Because + S + V thay thế cho Because of + V-ing/N. Mạo từ 'the' trước 'heavy traffic' giữ nguyên theo ngữ cảnh gốc, động từ chia quá khứ đơn 'got'.",
+   "hint": "Chuyển cụm giới từ 'Because of + V-ing' thành mệnh đề trạng ngữ chỉ nguyên nhân có đầy đủ chủ ngữ và động từ.",
+   "translation": "Dịch: Vì bị kẹt trong giao thông đông đúc, anh ấy đã lỡ tàu."
+  }
+ ]
+}

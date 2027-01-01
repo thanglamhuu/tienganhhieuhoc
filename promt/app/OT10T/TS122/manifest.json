@@ -1,0 +1,52 @@
+{
+ "lesson": "[Thái Bình] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Thái Bình (mã đề 102)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Thái Bình năm học 2025–2026 (mã đề 102): 40 câu trắc nghiệm gồm hoàn thành câu, sắp xếp hội thoại, từ đồng nghĩa / trái nghĩa, câu gần nghĩa, nối câu, quảng cáo và thông báo điền từ, đọc hiểu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–17. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–20. Sắp xếp hội thoại"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Từ đồng nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–24. Từ trái nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–27. Câu gần nghĩa"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–29. Nối câu"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 30–32. Quảng cáo điền từ: Summer English Camp"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–35. Thông báo điền từ: Clothes Donation Drive"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Is it always good to be young?"
+  }
+ ]
+}

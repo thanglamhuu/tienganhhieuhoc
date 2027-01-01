@@ -1,0 +1,81 @@
+{
+ "title": "Phần IV. Câu 1–4. Sắp xếp lời thoại thành hội thoại",
+ "type": "word_bank_gap_fill",
+ "instruction": "Sắp xếp các lời thoại thành hội thoại hợp lý; gõ thứ tự các chữ cái, ví dụ: c-a-b-d.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. Conversation 1:\na. Peter: Interesting! Why do you like this job?\nb. Lili: I want to be a teacher.\nc. Peter: What do you want to be in the future, Lili?\nd. Lili: Because I’m keen on teaching for children.\nThứ tự: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "c-b-a-d",
+      "c – b – a – d",
+      "c - b - a - d",
+      "c, b, a, d"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Trị (đề chính thức) Peter mở đầu bằng câu hỏi nghề nghiệp (c), Lili trả lời nghề mong muốn (b), Peter khen và hỏi lý do (a), rồi Lili giải thích (d)."
+    }
+   ],
+   "hint": "Bắt đầu bằng câu hỏi nghề nghiệp tương lai, sau đó nối cặp hỏi-đáp về lý do thích công việc đó.",
+   "translation": "Dịch: Peter: Tương lai bạn muốn làm nghề gì vậy, Lili? - Lili: Mình muốn làm giáo viên. - Peter: Thú vị đấy! Sao bạn thích công việc này? - Lili: Vì mình thích dạy học cho trẻ nhỏ."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. Conversation 2:\na. Peter: Where did you go yesterday, Huy?\nb. Huy: I went sightseeing and took some pictures.\nc. Peter: What did you do there?\nd. Huy: I went to Trang Tien Bridge and Thien Mu Pagoda.\nThứ tự: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a-d-c-b",
+      "a – d – c – b",
+      "a - d - c - b",
+      "a, d, c, b"
+     ],
+     "explanation": "Peter hỏi nơi chốn (a), Huy nêu địa danh (d), sau đó Peter hỏi hoạt động cụ thể tại đó (c) và Huy kể lại (b)."
+    }
+   ],
+   "hint": "Xác định địa điểm đi hôm qua trước, rồi mới hỏi và kể các hoạt động đã làm ở đó.",
+   "translation": "Dịch: Peter: Hôm qua bạn đã đi đâu thế, Huy? - Huy: Mình đã đến cầu Tràng Tiền và chùa Thiên Mụ. - Peter: Bạn đã làm gì ở đó? - Huy: Mình đi ngắm cảnh và chụp vài bức ảnh."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. Conversation 3:\na. Emma: Hello Dan, it’s Emma here.\nb. Dan: Hi.\nc. Emma: Thanks Dan, I’ll call her tonight.\nd. Dan: Yes, it’s 0225 345 353.\ne. Emma: I’m phoning to ask about your guitar lessons. Have you got teacher’s phone number?\nThứ tự: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "a-b-e-d-c",
+      "a – b – e – d – c",
+      "a - b - e - d - c",
+      "a, b, e, d, c"
+     ],
+     "explanation": "Emma chào và giới thiệu (a), Dan đáp lại (b), Emma nêu lý do gọi và hỏi số điện thoại (e), Dan đưa số (d), cuối cùng Emma cảm ơn (c)."
+    }
+   ],
+   "hint": "Chào hỏi mở đầu cuộc gọi, nêu mục đích và câu hỏi xin số, trả lời số điện thoại rồi cảm ơn kết thúc.",
+   "translation": "Dịch: Emma: Chào Dan, Emma đây. - Dan: Chào bạn. - Emma: Mình gọi để hỏi về các buổi học guitar của bạn. Bạn có số điện thoại của cô giáo không? - Dan: Có, là 0225 345 353. - Emma: Cảm ơn Dan, tối nay mình sẽ gọi cho cô ấy."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. Conversation 4:\na. Teacher: You should go to bed early and do some physical exercise.\nb. Linh: Thanks for your advice.\nc. Teacher: What’s the matter with you, Linh?\nd. Linh: Yeah, I couldn’t sleep until 2 a.m.\ne. Teacher: Did you stay up late?\nf. Linh: I’m really tired.\nThứ tự: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "c-f-e-d-a-b",
+      "c – f – e – d – a – b",
+      "c - f - e - d - a - b",
+      "c, f, e, d, a, b"
+     ],
+     "explanation": "Giáo viên hỏi thăm (c), Linh nêu tình trạng mệt mỏi (f), giáo viên hỏi thêm về việc thức khuya (e), Linh xác nhận (d), giáo viên đưa lời khuyên (a) và Linh cảm ơn (b)."
+    }
+   ],
+   "hint": "Hỏi thăm tình trạng sức khỏe trước, tiếp nối bằng nguyên nhân thức khuya rồi đến lời khuyên và cảm ơn.",
+   "translation": "Dịch: Giáo viên: Bạn bị sao thế, Linh? - Linh: Em thật sự rất mệt. - Giáo viên: Bạn đã thức khuya à? - Linh: Vâng, em không ngủ được cho đến 2 giờ sáng. - Giáo viên: Bạn nên đi ngủ sớm và tập thể dục. - Linh: Cảm ơn lời khuyên của thầy/cô."
+  }
+ ]
+}

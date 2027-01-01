@@ -1,0 +1,52 @@
+{
+ "lesson": "[An Giang] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT An Giang (mã đề 001)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh An Giang năm học 2025–2026 (mã đề 001): 28 câu trắc nghiệm và 6 câu viết lại / nối câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–12. Hoàn thành câu"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–14. Sắp xếp câu thành hội thoại / lá thư"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–19. Đọc điền từ: The street party"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 20–24. Đọc hiểu: Light pollution – one city turns off its lights"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Tìm lỗi sai"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–32. Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–34. Nối câu (viết)"
+  }
+ ]
+}

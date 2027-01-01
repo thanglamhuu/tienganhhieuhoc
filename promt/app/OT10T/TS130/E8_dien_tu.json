@@ -1,0 +1,72 @@
+{
+ "title": "Câu 31–34. Hoàn thành câu gần nghĩa (không quá bốn từ)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng KHÔNG QUÁ BỐN TỪ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 31. “Do you know the way to the Italian restaurant?” Mary asked Peter.\n→ Mary asked Peter if [gap] to the Italian restaurant.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "he knew the way"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Bình Định (đề chính thức) Câu hỏi trực tiếp 'Do you know...' ở hiện tại đơn lùi thành quá khứ đơn 'knew', đổi 'you' thành 'he' (chỉ Peter), giữ cấu trúc 'the way'."
+    }
+   ],
+   "hint": "Khi chuyển câu hỏi Yes/No sang câu gián tiếp, hãy lùi thì động từ và đổi đại từ cho phù hợp với người được hỏi.",
+   "translation": "Dịch: Mary hỏi Peter liệu anh ấy có biết đường đến nhà hàng Ý hay không."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 32. It’s raining heavily outside so we can’t leave now.\n→ We can’t leave now [gap] heavily outside.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because it’s raining",
+      "because it's raining",
+      "because it is raining"
+     ],
+     "explanation": "Câu gốc dùng 'so' nêu kết quả; khi viết lại bắt đầu bằng vế kết quả, ta dùng liên từ chỉ nguyên nhân kèm mệnh đề 'it's raining' (3 từ)."
+    }
+   ],
+   "hint": "Đổi liên từ chỉ kết quả 'so' sang liên từ chỉ nguyên nhân đứng trước mệnh đề có đủ chủ ngữ và động từ, đảm bảo gọn trong 4 từ.",
+   "translation": "Dịch: Bây giờ chúng tôi không thể rời đi vì trời đang mưa to ở bên ngoài."
+  },
+  {
+   "id": "e8_3",
+   "sentence": "Câu 33. Venus, the second planet from the Sun, is sometimes called the Earth’s sister.\n→ The second planet from the Sun is Venus, [gap] the Earth’s sister.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which is sometimes called"
+     ],
+     "explanation": "Sau dấu phẩy thay cho 'Venus', dùng đại từ quan hệ 'which' kết hợp thể bị động 'is sometimes called' để giữ nguyên nghĩa."
+    }
+   ],
+   "hint": "Dùng mệnh đề quan hệ không xác định sau dấu phẩy để giữ nguyên nghĩa bị động của câu gốc.",
+   "translation": "Dịch: Hành tinh thứ hai tính từ Mặt Trời là sao Kim, hành tinh đôi khi được gọi là chị em của Trái Đất."
+  },
+  {
+   "id": "e8_4",
+   "sentence": "Câu 34. Do exercise regularly and your health will improve.\n→ Your health will improve [gap] regularly.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "if you do exercise",
+      "if you exercise"
+     ],
+     "explanation": "Cấu trúc mệnh lệnh + 'and' tương đương câu điều kiện loại 1; dùng 'if you do exercise' (hoặc 'if you exercise') ở hiện tại đơn."
+    }
+   ],
+   "hint": "Chuyển mệnh lệnh + 'and' sang mệnh đề điều kiện loại 1 với 'if', giữ đúng giới hạn tối đa 4 từ.",
+   "translation": "Dịch: Sức khỏe của bạn sẽ cải thiện nếu bạn tập thể dục thường xuyên."
+  }
+ ]
+}

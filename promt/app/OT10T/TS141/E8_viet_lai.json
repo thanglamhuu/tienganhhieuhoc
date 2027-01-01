@@ -1,0 +1,170 @@
+{
+ "title": "Câu 36–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 36. “Will you buy a new electric bike next week?” Anna asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "Anna asked me ______",
+   "answer": "Anna asked me if I would buy a new electric bike the following week.",
+   "acceptedAnswers": [
+    "Anna asked me if I would buy a new electric bike the following week.",
+    "if I would buy a new electric bike the following week.",
+    "Anna asked me whether I would buy a new electric bike the following week.",
+    "whether I would buy a new electric bike the following week."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Ngãi (đề chính thức)\nTrong câu tường thuật Yes/No, dùng 'if/whether + S + V (lùi thì)', đổi 'will' thành 'would' và 'next week' thành 'the following week'.",
+   "hint": "Chuyển câu hỏi Yes/No gián tiếp với 'if/whether', lùi thì động từ và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Anna hỏi tôi liệu tuần sau đó tôi có mua một chiếc xe đạp điện mới không."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 37. The project was so challenging that no one could complete it on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "It was such ______",
+   "answer": "It was such a challenging project that no one could complete it on time.",
+   "acceptedAnswers": [
+    "It was such a challenging project that no one could complete it on time.",
+    "a challenging project that no one could complete it on time."
+   ],
+   "explanation": "Danh từ đếm được số ít 'project' đi với mạo từ 'a' trong cấu trúc 'such a + adj + N + that + clause' để diễn đạt kết quả.",
+   "hint": "Chuyển từ 'so + adj + that' sang cấu trúc 'such + (a/an) + adj + N + that'.",
+   "translation": "Dịch: Đó là một dự án đầy thử thách đến mức không ai có thể hoàn thành đúng hạn."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 38. My mother was cooking dinner when my father came home from work.",
+   "keyword": "",
+   "secondSentenceTemplate": "While my mother ______",
+   "answer": "While my mother was cooking dinner, my father came home from work.",
+   "acceptedAnswers": [
+    "While my mother was cooking dinner, my father came home from work.",
+    "was cooking dinner, my father came home from work."
+   ],
+   "explanation": "Liên từ 'While' nhấn mạnh hành động đang diễn ra ở quá khứ (was cooking), vế còn lại dùng quá khứ đơn (came).",
+   "hint": "Dùng 'While' với thì quá khứ tiếp diễn cho hành động kéo dài, kết hợp quá khứ đơn cho hành động xen vào.",
+   "translation": "Dịch: Trong khi mẹ tôi đang nấu bữa tối thì bố tôi đi làm về."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 39. Let’s take part in a volunteer group to help the poor.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest that we ______",
+   "answer": "I suggest that we take part in a volunteer group to help the poor.",
+   "acceptedAnswers": [
+    "I suggest that we take part in a volunteer group to help the poor.",
+    "take part in a volunteer group to help the poor.",
+    "I suggest that we should take part in a volunteer group to help the poor.",
+    "should take part in a volunteer group to help the poor."
+   ],
+   "explanation": "Cấu trúc giả định sau 'suggest that' dùng động từ nguyên thể không 'to' hoặc 'should + V' cho mọi ngôi.",
+   "hint": "Chuyển 'Let's + V' sang câu đề nghị gián tiếp với 'suggest that + S + (should) + V nguyên thể'.",
+   "translation": "Dịch: Tôi đề nghị chúng ta tham gia một nhóm tình nguyện để giúp đỡ người nghèo."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 40. There isn’t a public library in our neighborhood.",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish ______",
+   "answer": "We wish there were a public library in our neighborhood.",
+   "acceptedAnswers": [
+    "We wish there were a public library in our neighborhood.",
+    "there were a public library in our neighborhood."
+   ],
+   "explanation": "Ước điều không có thật ở hiện tại dùng quá khứ giả định; với cấu trúc 'there is/are', văn chuẩn thường dùng 'there were'.",
+   "hint": "Dùng câu ước trái với hiện tại với 'wish + there were/was' cho tình huống không có thật ở hiện tại.",
+   "translation": "Dịch: Chúng tôi ước khu phố mình có một thư viện công cộng."
+  },
+  {
+   "id": "e8_6",
+   "number": 6,
+   "firstSentence": "Câu 41. She last visited her old school ten years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "She hasn’t ______",
+   "answer": "She hasn’t visited her old school for ten years.",
+   "acceptedAnswers": [
+    "She hasn’t visited her old school for ten years.",
+    "visited her old school for ten years.",
+    "She hasn't visited her old school for ten years."
+   ],
+   "explanation": "Hành động không xảy ra trong một khoảng thời gian kéo dài tới hiện tại dùng 'hasn't + V3/ed + for + khoảng thời gian'.",
+   "hint": "Chuyển từ quá khứ đơn với 'last ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Cô ấy đã không thăm trường cũ của mình được mười năm rồi."
+  },
+  {
+   "id": "e8_7",
+   "number": 7,
+   "firstSentence": "Câu 42. My best friend gave me a book about wildlife on my last birthday. It is very interesting.",
+   "keyword": "",
+   "secondSentenceTemplate": "The book about wildlife which ______",
+   "answer": "The book about wildlife which my best friend gave me on my last birthday is very interesting.",
+   "acceptedAnswers": [
+    "The book about wildlife which my best friend gave me on my last birthday is very interesting.",
+    "my best friend gave me on my last birthday is very interesting."
+   ],
+   "explanation": "Mệnh đề quan hệ 'which my best friend gave me on my last birthday' bổ nghĩa cho 'The book about wildlife', sau đó là vị ngữ 'is very interesting'.",
+   "hint": "Nối hai câu bằng mệnh đề quan hệ xác định với 'which' và đưa động từ chính của câu thứ hai về cuối.",
+   "translation": "Dịch: Cuốn sách về động vật hoang dã mà bạn thân tôi tặng vào sinh nhật trước rất thú vị."
+  },
+  {
+   "id": "e8_8",
+   "number": 8,
+   "firstSentence": "Câu 43. He trained hard, but he didn’t win the competition.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although he trained hard, he didn’t win the competition.",
+   "acceptedAnswers": [
+    "Although he trained hard, he didn’t win the competition.",
+    "he trained hard, he didn’t win the competition.",
+    "Although he trained hard, he didn't win the competition.",
+    "he trained hard, he didn't win the competition."
+   ],
+   "explanation": "Cấu trúc 'Although + S + V, S + V' diễn tả hai vế tương phản nhau mà không dùng thêm 'but'.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ 'Although' đứng đầu mệnh đề tương phản thay cho 'but'.",
+   "translation": "Dịch: Mặc dù anh ấy đã tập luyện chăm chỉ, anh ấy vẫn không giành chiến thắng trong cuộc thi."
+  },
+  {
+   "id": "e8_9",
+   "number": 9,
+   "firstSentence": "Câu 44. The local people were very friendly and hospitable. We met them last summer.",
+   "keyword": "",
+   "secondSentenceTemplate": "The local people ______",
+   "answer": "The local people we met last summer were very friendly and hospitable.",
+   "acceptedAnswers": [
+    "The local people we met last summer were very friendly and hospitable.",
+    "we met last summer were very friendly and hospitable.",
+    "The local people whom we met last summer were very friendly and hospitable.",
+    "whom we met last summer were very friendly and hospitable.",
+    "The local people who we met last summer were very friendly and hospitable.",
+    "who we met last summer were very friendly and hospitable.",
+    "The local people that we met last summer were very friendly and hospitable.",
+    "that we met last summer were very friendly and hospitable."
+   ],
+   "explanation": "Vì 'them' là tân ngữ chỉ người trong mệnh đề sau, ta dùng 'whom/who/that' hoặc lược bỏ đại từ quan hệ rồi giữ nguyên vị ngữ chính.",
+   "hint": "Dùng mệnh đề quan hệ làm tân ngữ (có thể lược bỏ đại từ hoặc dùng 'whom/who/that') bổ nghĩa cho 'The local people'.",
+   "translation": "Dịch: Người dân địa phương mà chúng tôi gặp vào mùa hè năm ngoái rất thân thiện và hiếu khách."
+  },
+  {
+   "id": "e8_10",
+   "number": 10,
+   "firstSentence": "Câu 45. Nam often looks after his younger brother after school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam often takes ______",
+   "answer": "Nam often takes care of his younger brother after school.",
+   "acceptedAnswers": [
+    "Nam often takes care of his younger brother after school.",
+    "care of his younger brother after school."
+   ],
+   "explanation": "Cụm động từ 'look after' (chăm sóc) tương đương nghĩa trực tiếp với 'take care of'.",
+   "hint": "Thay cụm động từ 'look after' bằng thành ngữ đồng nghĩa 'take care of' giữ nguyên thì hiện tại đơn.",
+   "translation": "Dịch: Nam thường chăm sóc em trai sau giờ học."
+  }
+ ]
+}

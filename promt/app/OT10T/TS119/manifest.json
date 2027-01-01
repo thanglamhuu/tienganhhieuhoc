@@ -1,0 +1,57 @@
+{
+ "lesson": "[Sóc Trăng] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Sóc Trăng",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Sóc Trăng năm học 2025–2026: ngữ âm, hoàn thành câu, sắp xếp câu, đọc điền từ, đọc hiểu đúng/sai và trắc nghiệm, nối câu và viết lại câu (46 câu, bỏ 4 câu viết tự do); 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Hoàn thành câu"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–20. Sắp xếp hội thoại, lá thư và đoạn văn"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Đọc điền từ cho sẵn: Soc Trang"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Changing diets"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc hiểu đúng/sai: Tips for using less plastic"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: FOMO – Fear Of Missing Out"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 41–43. Kết hợp câu với từ cho sẵn"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 44–46. Viết lại câu"
+  }
+ ]
+}

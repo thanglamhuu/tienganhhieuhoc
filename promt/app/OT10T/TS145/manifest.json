@@ -1,0 +1,62 @@
+{
+ "lesson": "[Khánh Hòa] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Khánh Hòa",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Khánh Hòa năm học 2025–2026: 32 câu trắc nghiệm (hoàn thành câu, tìm lỗi sai, sắp xếp câu, biển báo, đọc điền từ, đọc hiểu) và 8 câu tự luận (dạng từ, viết lại câu); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–10. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–12. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–14. Sắp xếp câu thành đoạn văn"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17. Giao tiếp"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–19. Biển báo và thông báo"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 20–23. Đọc điền từ: If You Smell Gas at Home"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–27. Điền cụm từ / câu vào đoạn văn"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–32. Đọc hiểu: Teenagers and online shopping"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 33–36. Dạng đúng của từ"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–40. Viết lại câu"
+  }
+ ]
+}

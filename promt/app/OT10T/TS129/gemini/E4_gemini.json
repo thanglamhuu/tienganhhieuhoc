@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "answer": "D",
+  "check": "",
+  "hint": "Tìm câu mở đầu nêu bối cảnh chuyến đi, sau đó sắp xếp theo trình tự thời gian (đã ở 3 ngày -> hôm qua -> ngày mai -> lời chào cuối thư).",
+  "explain": "**b** mở đầu hợp lý sau lời chào, **a** nêu trải nghiệm 3 ngày, **d** kể việc hôm qua, **c** nói kế hoạch ngày mai và **e** kết thư. Các phương án khác sai trình tự thời gian hoặc đưa lời chào cuối thư lên quá sớm.",
+  "vi": "Mình mong bạn khỏe. Mình đang có khoảng thời gian tuyệt vời ở Mộc Châu. Mình ở đây được ba ngày rồi, đã thăm nhiều danh lam thắng cảnh và thử các món ngon địa phương. Hôm qua mình thăm vườn mận đẹp và hái mận chín suốt buổi chiều. Ngày mai bọn mình sẽ tới nông trại thú và nông trại chè. Hồi âm sớm và kể cho mình nghe về kỳ nghỉ của bạn nhé."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng lời rủ đi chơi của Chris, nối tiếp bằng lời từ chối kèm lý do của Ava, cuối cùng là lời chúc của Chris.",
+  "explain": "**b** đưa ra lời rủ, **a** từ chối và nêu lý do phải ôn bài, **c** đáp lại bằng lời chúc và tạm biệt. Các đáp án khác làm đứt mạch hỏi – đáp tự nhiên.",
+  "vi": "Chris: Chào Ava. Chiều nay đi mua sắm và xem phim nhé. Ava: Mình xin lỗi. Mình phải ở nhà ôn bài kiểm tra Ngữ văn ngày mai. Chris: Ồ, chúc may mắn nhé. Tạm biệt."
+ },
+ {
+  "n": 3,
+  "answer": "A",
+  "check": "",
+  "hint": "Chú ý câu chủ đề giới thiệu cuộc sống xưa, các từ nối liệt kê (To begin with, Furthermore, also) và cụm kết luận (In summary).",
+  "explain": "**c** mở đoạn giới thiệu chuyện bà kể, **d** triển khai ý đầu tiên với *To begin with*, **a** nối tiếp bằng *Furthermore*, **e** bổ sung bằng *also*, và **b** tổng kết với *In summary*. Các lựa chọn khác đảo lộn cấu trúc đoạn văn.",
+  "vi": "Bà mình kể rằng cuộc sống ngày xưa rất khác ngày nay. Đầu tiên, mọi người làm việc vất vả cả ngày; họ chủ yếu trồng trọt và làm đồ thủ công. Hơn nữa, mọi người sống ở những ngôi làng nhỏ nơi ai cũng biết nhau. Họ cũng giúp nhau làm nông và dành nhiều thời gian bên nhau. Tóm lại, dù cuộc sống khó khăn, mọi người vẫn tìm thấy niềm vui trong những thói quen giản dị và mối quan hệ gắn bó."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Nam xin lỗi vì về muộn trước, mẹ hỏi nguyên nhân, Nam giải thích, rồi mẹ dặn dò lần sau.",
+  "explain": "**d** là lời xin lỗi mở đầu, **a** là phản ứng lo lắng và câu hỏi của mẹ, **c** giải thích lý do làm dự án khoa học, **b** là lời dặn kết thúc. Các phương án khác sai trật tự giao tiếp.",
+  "vi": "Nam: Hôm nay con thực sự xin lỗi vì về muộn. Mẹ: Mẹ đã rất lo. Có chuyện gì xảy ra với con vậy? Nam: Con phải làm dự án khoa học sau giờ học và quên báo trước cho mẹ. Mẹ: Mẹ hiểu rồi. Nhớ cho mẹ biết vào lần sau nhé."
+ },
+ {
+  "n": 5,
+  "answer": "D",
+  "check": "",
+  "hint": "Xác định câu chủ đề tổng quát, nối các ý theo thứ tự Firstly – Secondly – Thirdly, rồi đặt câu In summary ở cuối.",
+  "explain": "**d** nêu lợi ích chung của việc tập thể dục, tiếp theo là **e** (*Firstly*), **a** (*Secondly*), **c** (*Thirdly*), và **b** (*In summary*) chốt lại đoạn. Các phương án khác đặt câu kết luận sai chỗ hoặc đảo thứ tự liệt kê.",
+  "vi": "Tập thể dục thường xuyên mang lại nhiều lợi ích cho cả sức khỏe thể chất lẫn tinh thần. Thứ nhất, nó giúp mọi người giữ dáng và phát triển cơ bắp. Thứ hai, nó giúp giảm nguy cơ mắc bệnh tim và tiểu đường. Thứ ba, tập thể dục có thể cải thiện sức khỏe tinh thần bằng cách giảm căng thẳng và lo âu. Tóm lại, tập thể dục rất cần thiết để duy trì sức khỏe tốt."
+ }
+]

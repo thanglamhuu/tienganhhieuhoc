@@ -1,0 +1,27 @@
+{
+ "lesson": "[Tuyên Quang] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Tuyên Quang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Tuyên Quang năm học 2025–2026: 40 câu trắc nghiệm (đọc điền từ, từ vựng – ngữ pháp, giao tiếp, phát âm, đọc hiểu); 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Đọc điền từ: Natural Wonders of the World"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–32. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–35. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Đọc hiểu: Reducing Plastic Waste – A Shared Responsibility"
+  }
+ ]
+}

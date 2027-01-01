@@ -1,0 +1,64 @@
+{
+ "title": "Câu 46–48. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 46. The Sahara Desert is larger than the Gobi Desert.",
+   "keyword": "",
+   "secondSentenceTemplate": "The Gobi Desert ______",
+   "answer": "The Gobi Desert isn’t as large as the Sahara Desert.",
+   "acceptedAnswers": [
+    "The Gobi Desert isn’t as large as the Sahara Desert.",
+    "isn’t as large as the Sahara Desert.",
+    "The Gobi Desert isn't as large as the Sahara Desert.",
+    "isn't as large as the Sahara Desert.",
+    "The Gobi Desert isn’t so large as the Sahara Desert.",
+    "isn’t so large as the Sahara Desert.",
+    "The Gobi Desert isn't so large as the Sahara Desert.",
+    "isn't so large as the Sahara Desert.",
+    "The Gobi Desert is not as large as the Sahara Desert.",
+    "is not as large as the Sahara Desert.",
+    "The Gobi Desert is not so large as the Sahara Desert.",
+    "is not so large as the Sahara Desert."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Lào Cai (đề chính thức)\nSo sánh hơn với tính từ ngắn (larger than) khi đảo vế sang chủ ngữ nhỏ hơn được chuyển thành phủ định của cấu trúc as + adj + as.",
+   "hint": "Dùng cấu trúc so sánh không bằng ở dạng phủ định với tính từ gốc.",
+   "translation": "Dịch: Sa mạc Gobi không lớn bằng sa mạc Sahara."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 47. If Jane doesn't take a rest, she will be exhausted.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless Jane ______",
+   "answer": "Unless Jane takes a rest, she will be exhausted.",
+   "acceptedAnswers": [
+    "Unless Jane takes a rest, she will be exhausted.",
+    "takes a rest, she will be exhausted."
+   ],
+   "explanation": "⚠️ Đáp án của Sở ghi “takes the rest”; lỗi gõ hiển nhiên (câu gốc “take a rest”) → dùng “takes a rest”.\nUnless tương đương với if ... not nên mệnh đề sau unless chia ở khẳng định (takes) để giữ đúng nghĩa điều kiện loại 1.",
+   "hint": "Dùng liên từ chỉ điều kiện mang nghĩa 'trừ khi' đi với động từ khẳng định ở thì hiện tại đơn.",
+   "translation": "Dịch: Trừ khi Jane nghỉ ngơi, cô ấy sẽ kiệt sức."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 48. \"I will hold an event about green lifestyle tomorrow,\" Mary said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary said ______",
+   "answer": "Mary said she would hold an event about green lifestyle the following day.",
+   "acceptedAnswers": [
+    "Mary said she would hold an event about green lifestyle the following day.",
+    "she would hold an event about green lifestyle the following day.",
+    "Mary said that she would hold an event about green lifestyle the following day.",
+    "that she would hold an event about green lifestyle the following day."
+   ],
+   "explanation": "Trong câu gián tiếp, will lùi thành would, I đổi thành she và tomorrow đổi thành the following day (hoặc the next day).",
+   "hint": "Chuyển câu tường thuật trực tiếp sang gián tiếp: lùi thì, đổi đại từ và đổi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Mary nói rằng cô ấy sẽ tổ chức một sự kiện về lối sống xanh vào ngày hôm sau."
+  }
+ ]
+}

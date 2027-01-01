@@ -1,0 +1,73 @@
+{
+ "title": "Câu 29–32. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ trong ngoặc.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 29. It took me 4 hours to read the first chapter of the book. (SPENT)",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I spent 4 hours reading the first chapter of the book.",
+   "acceptedAnswers": [
+    "I spent 4 hours reading the first chapter of the book.",
+    "spent 4 hours reading the first chapter of the book.",
+    "I spent four hours reading the first chapter of the book.",
+    "spent four hours reading the first chapter of the book."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Ninh Thuận (đề chính thức)\nCấu trúc 'It takes/took + O + thời gian + to V' tương đương với 'S + spend/spent + thời gian + V-ing'. Các đáp án đã cho đều đúng ngữ pháp và giữ nguyên nghĩa.",
+   "hint": "Dùng cấu trúc spend + thời gian + V-ing để diễn tả ai đó dành bao lâu làm gì.",
+   "translation": "Dịch: Tôi đã dành 4 giờ để đọc chương đầu tiên của cuốn sách."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 30. We had the barbecue as planned in spite of the cold weather. (ALTHOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the weather was cold, we had the barbecue as planned.",
+   "acceptedAnswers": [
+    "Although the weather was cold, we had the barbecue as planned.",
+    "the weather was cold, we had the barbecue as planned."
+   ],
+   "explanation": "Cụm 'in spite of the cold weather' được chuyển thành mệnh đề 'Although the weather was cold' với thì quá khứ đơn phù hợp ngữ cảnh. Mệnh đề chính giữ nguyên nghĩa.",
+   "hint": "Dùng mệnh đề nhượng bộ với Although + S + V thay cho cụm danh từ sau in spite of.",
+   "translation": "Dịch: Mặc dù thời tiết lạnh, chúng tôi vẫn tổ chức tiệc nướng như dự kiến."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 31. Work hard or you will fail the coming exam. (IF)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you don’t work hard, you will fail the coming exam.",
+   "acceptedAnswers": [
+    "If you don’t work hard, you will fail the coming exam.",
+    "you don’t work hard, you will fail the coming exam.",
+    "If you don't work hard, you will fail the coming exam.",
+    "you don't work hard, you will fail the coming exam.",
+    "If you do not work hard, you will fail the coming exam.",
+    "you do not work hard, you will fail the coming exam."
+   ],
+   "explanation": "Mệnh đề mệnh lệnh/lựa chọn 'Work hard or...' được viết lại thành câu điều kiện loại 1 phủ định ở mệnh đề If. Đáp án đúng và tự nhiên.",
+   "hint": "Dùng câu điều kiện loại 1 (If + S + V hiện tại đơn, S + will + V) để diễn tả cảnh báo.",
+   "translation": "Dịch: Nếu bạn không chăm chỉ học tập, bạn sẽ trượt kỳ thi sắp tới."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 32. It was such an interesting TV series that I watched it all in two days. (SO ... THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "The TV series ______",
+   "answer": "The TV series was so interesting that I watched it all in two days.",
+   "acceptedAnswers": [
+    "The TV series was so interesting that I watched it all in two days.",
+    "was so interesting that I watched it all in two days."
+   ],
+   "explanation": "Cấu trúc 'such + (a/an) + adj + N + that' đổi sang 'S + be + so + adj + that' khi đưa danh từ chính lên làm chủ ngữ. Đáp án chính xác.",
+   "hint": "Chuyển sang cấu trúc so + tính từ + that + mệnh đề chỉ kết quả với chủ ngữ là danh từ chỉ vật.",
+   "translation": "Dịch: Bộ phim truyền hình đó hay đến mức tôi đã xem hết trong hai ngày."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lesson": "[Ninh Thuận] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Ninh Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Ninh Thuận năm học 2025–2026: 28 câu trắc nghiệm, 8 câu viết lại câu, 60 phút (bỏ bài viết email).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Đọc quảng cáo điền từ: Summer Sports Camp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–10. Đọc tờ rơi điền từ: Start jogging!"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–13. Biển báo, thông báo"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 14–18. Đọc hiểu: Technology and the environment"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–23. Đọc hiểu: Healthy living for teenagers"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–28. Sắp xếp câu thành hội thoại / lá thư / đoạn văn"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–32. Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

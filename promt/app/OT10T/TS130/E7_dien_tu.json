@@ -1,0 +1,53 @@
+{
+ "title": "Câu 29–30. Tìm và sửa lỗi sai",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có một lỗi sai: viết từ sai vào chỗ trống thứ nhất và từ sửa đúng vào chỗ trống thứ hai.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 29. We were very tiring after the long walk in the mountains.\nLỗi sai: [gap] → Sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "tiring"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Bình Định (đề chính thức) Tính từ đuôi -ing ('tiring') diễn tả tính chất gây mệt mỏi, không hợp với chủ ngữ 'We' chỉ cảm xúc."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "tired"
+     ],
+     "explanation": "Đổi sang tính từ đuôi -ed ('tired') để diễn tả trạng thái mệt mỏi của con người."
+    }
+   ],
+   "hint": "Chủ ngữ là người đang cảm nhận trạng thái mệt mỏi sau chuyến đi bộ đường dài, không phải vật gây ra cảm giác đó.",
+   "translation": "Dịch: Chúng tôi đã rất mệt sau chuyến đi bộ dài trên núi."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 30. Typical English cuisine has developed since many centuries.\nLỗi sai: [gap] → Sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "'Since' đi với mốc thời gian, không dùng trực tiếp trước khoảng thời gian 'many centuries'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Dùng giới từ 'for' trước khoảng thời gian kéo dài trong thì hiện tại hoàn thành."
+    }
+   ],
+   "hint": "Phía sau là khoảng thời gian nhiều thế kỷ chứ không phải một mốc thời gian cụ thể trong quá khứ.",
+   "translation": "Dịch: Ẩm thực đặc trưng của Anh đã phát triển trong nhiều thế kỷ."
+  }
+ ]
+}

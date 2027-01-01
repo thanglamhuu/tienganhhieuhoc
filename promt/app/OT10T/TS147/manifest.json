@@ -1,0 +1,72 @@
+{
+ "lesson": "[Quảng Nam] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Nam",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Quảng Nam năm học 2025–2026: ngữ âm, hoàn thành câu, tìm lỗi sai, từ đồng nghĩa – trái nghĩa, giao tiếp, dạng từ, đọc điền từ, đọc hiểu (đúng/sai, trả lời câu hỏi), sắp xếp câu, viết lại câu và viết câu từ gợi ý; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–20. Hoàn thành câu"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 22–23. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–25. Giao tiếp"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Dạng đúng của từ"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ: Discover Niagara Falls, Canada"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36. Đọc hiểu: Roles of technology in the future (đúng / sai)"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 37–38. Đọc hiểu: Roles of technology in the future (trả lời câu hỏi)"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 39. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 40–41. Viết lại câu"
+  },
+  {
+   "file": "E13_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 42–43. Viết câu từ từ gợi ý"
+  }
+ ]
+}

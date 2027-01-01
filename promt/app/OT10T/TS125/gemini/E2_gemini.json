@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Bắt đầu bằng câu hỏi quê quán (c), trả lời quê quán (b), sau đó hỏi cảm nhận về nơi đó (e), mô tả (a) và phản hồi (d).",
+  "explain": "Trình tự **c – b – e – a – d** tạo thành hội thoại tự nhiên: hỏi xuất xứ → đáp → hỏi đặc điểm Huế → tả thành phố xanh → khen ngợi. Các phương án khác làm đứt mạch hỏi – đáp hoặc đặt câu khen trước câu mô tả.",
+  "vi": "Tommy: Bạn đến từ đâu vậy, Trang? – Trang: À, mình sinh ra ở thành phố Huế, Việt Nam. – Tommy: Mình chưa từng đến Huế. Ở đó thế nào? – Trang: Đó thực sự là một thành phố xanh. Đi xe đạp hay đi bộ ven sông mỗi ngày ở đây rất dễ chịu. – Tommy: Nghe thích thật đấy. Có vẻ là nơi đáng sống."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "Lỗi in tên nhân vật: cả 3 lượt lời đều ghi 'Bella:' (lẽ ra phải có người hỏi/chỉ đường), nhưng mạch hội thoại vẫn rõ nhất ở phương án A.",
+  "hint": "Sắp xếp theo thứ tự: hỏi đường (b) → chỉ đường (a) → cảm ơn (c).",
+  "explain": "Đáp án **A (b – a – c)** đúng trình tự giao tiếp: mở lời hỏi tiệm bánh → hướng dẫn đường đi → cảm ơn sự giúp đỡ. Các phương án khác đảo lộn lời cảm ơn lên trước hoặc cuối thiếu logic.",
+  "vi": "Xin lỗi! Bạn có thể chỉ giúp mình tiệm bánh gần nhất ở đâu không? – Cứ đi thẳng con đường này rồi rẽ phải ở ngã tư đầu tiên. Nó sẽ nằm ở bên trái bạn. – Cảm ơn bạn rất nhiều! Mình thực sự trân trọng sự giúp đỡ của bạn."
+ }
+]

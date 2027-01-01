@@ -1,0 +1,42 @@
+{
+ "lesson": "[Yên Bái] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Yên Bái",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Yên Bái năm học 2025–2026: 40 câu trắc nghiệm gồm hoàn thành câu, đọc điền từ, phát âm, câu gần nghĩa, tìm lỗi sai, sắp xếp hội thoại và đọc hiểu.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–18. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–22. Đọc điền từ: Living on the moon"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 23–26. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 27–30. Câu gần nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–34. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 35–36. Sắp xếp hội thoại"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 37–40. Đọc hiểu: Getting fit by jogging"
+  }
+ ]
+}

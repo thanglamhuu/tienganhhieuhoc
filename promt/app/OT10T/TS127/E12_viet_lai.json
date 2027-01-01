@@ -1,0 +1,39 @@
+{
+ "title": "Câu 43–44. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 43. “I am doing an entrance examination test now.” Lan said. (Use: Reported speech)",
+   "keyword": "",
+   "secondSentenceTemplate": "Lan said ______",
+   "answer": "Lan said she was doing an entrance examination test then.",
+   "acceptedAnswers": [
+    "Lan said she was doing an entrance examination test then.",
+    "she was doing an entrance examination test then.",
+    "Lan said that she was doing an entrance examination test then.",
+    "that she was doing an entrance examination test then."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Bình Phước (đề chính thức)\nCâu tường thuật lùi 'am doing' thành 'was doing', đổi 'I' thành 'she' và 'now' thành 'then'. Có thể thêm 'that' sau 'said' mà không đổi nghĩa.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì, đổi đại từ và trạng từ chỉ thời gian.",
+   "translation": "Dịch: Lan nói rằng lúc đó cô ấy đang làm bài kiểm tra thi tuyển sinh."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 44. We don’t have enough money to buy a new car. (Use: Wish sentence)",
+   "keyword": "",
+   "secondSentenceTemplate": "We wish ______",
+   "answer": "We wish we had enough money to buy a new car.",
+   "acceptedAnswers": [
+    "We wish we had enough money to buy a new car.",
+    "we had enough money to buy a new car."
+   ],
+   "explanation": "Cấu trúc S + wish(es) + (that) + S + V-ed/V2 diễn tả điều ước không có thật ở hiện tại. Vì vế gốc là 'don't have', ta chuyển thành 'had'.",
+   "hint": "Dùng câu ước cho tình huống trái với hiện tại với động từ chia ở quá khứ đơn.",
+   "translation": "Dịch: Chúng tôi ước mình có đủ tiền để mua một chiếc ô tô mới."
+  }
+ ]
+}

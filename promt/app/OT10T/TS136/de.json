@@ -1,0 +1,450 @@
+{
+ "lesson": "[TP.HCM] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT TP.HCM",
+ "order": 901,
+ "description": "Đề chính thức tuyển sinh vào 10 THPT TP.HCM năm học 2025–2026: trắc nghiệm, biển báo, đọc điền từ, đọc hiểu đúng/sai, dạng từ, dùng mục từ điển và viết lại câu; 90 phút.",
+ "source": "Đề chính thức Sở GD&ĐT TP.HCM 2025",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THÀNH PHỐ HỒ CHÍ MINH – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025 - 2026 – ĐỀ CHÍNH THỨC – Môn thi: TIẾNG ANH, 90 phút”, không in mã đề → gắn nhãn chính thức.",
+  "Đáp án theo bản PDF có đáp án (phương án đúng tô vàng, phần tự luận ghi đáp án trong ô ANSWERS; đọc bằng PyMuPDF). Gạch chân câu 1–2 đọc từ docx, đối chiếu ảnh PDF (câu 1 phương án C đề gốc gạch chân “red” trong remembered, giữ nguyên).",
+  "Ảnh biển báo câu 15 và thông báo câu 16 cắt từ trang 2 của PDF (ảnh trong docx là ảnh chụp màn hình bị crop nên không dùng).",
+  "Sửa lỗi gõ hiển nhiên: câu 10 “ciy” → “city”; đoạn văn câu 17–22 “give the mthe fresh food” → “give them the fresh food”; câu 27 “reponsibilities” → “responsibilities”.",
+  "Câu 23–26 True/False → trắc nghiệm 2 phương án. Đề 40 câu, 90 phút. Không bỏ câu nào."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP.HCM (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–14. Ngữ âm, từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn từ / cụm từ / câu phù hợp nhất (câu 1–2: phát âm, câu 3–4: trọng âm).",
+   "items": [
+    [
+     "Câu 1. Which word has the underlined part pronounced differently from that of the others?",
+     [
+      "delay<u>ed</u>",
+      "frighten<u>ed</u>",
+      "remembe<u>red</u>",
+      "attack<u>ed</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Which word has the underlined part pronounced differently from that of the others?",
+     [
+      "pl<u>a</u>ne",
+      "tr<u>a</u>ining",
+      "l<u>a</u>ck",
+      "t<u>a</u>ble"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Which word has a different stress pattern from that of the others?",
+     [
+      "answer",
+      "repeat",
+      "surprise",
+      "decide"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Which word has a different stress pattern from that of the others?",
+     [
+      "brilliant",
+      "tradition",
+      "dangerous",
+      "serious"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Henry: I have found some difficult words in this reading passage!\nSophy: You should ___ in the dictionary for their meanings.",
+     [
+      "look them for",
+      "look them up",
+      "look them at",
+      "look them on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. Tony: When do people celebrate Father’s Day in America?\nJane: It is annually celebrated ___ the third Sunday of June.",
+     [
+      "on",
+      "in",
+      "at",
+      "from"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Minh: Have you ever been to Hanoi?\nHoang: Yes, I ___ there last year with my family.",
+     [
+      "go",
+      "am going",
+      "went",
+      "have gone"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Duy: Which place is usually favored for photo shooting, the mountain or the sea?\nKhang: I ___ the mountain. The views there are often amazing!",
+     [
+      "like more",
+      "prefer",
+      "love more",
+      "dislike"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Jack: Did everything go well with your presentation yesterday?\nLucy: I had prepared everything carefully, ___ the projector didn’t work, unfortunately.",
+     [
+      "because",
+      "so",
+      "although",
+      "but"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Ms Mai: What’s your favorite holiday destination, Lan?\nMs Lan: I love a town or city ___ has quiet streets and a lot of museums.",
+     [
+      "who",
+      "whom",
+      "that",
+      "whose"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. Mark: Hey, Alice! You look really happy today. What’s going on?\nAlice: Hi, Mark! I’m so ___ about our school trip this Saturday.",
+     [
+      "amazed",
+      "confused",
+      "worried",
+      "excited"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. John: What’s the weather like today?\nSam: It’s sunny and warm – a perfect day ___ a walk!",
+     [
+      "for",
+      "on",
+      "in",
+      "through"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. Danny: Are you free after work? Shall we do some shopping together?\nEmma: ___",
+     [
+      "Oh, I need to buy something. Let’s do it!",
+      "I’m not sure. Don’t worry about the time.",
+      "Perfect! I can’t make it for this evening.",
+      "OK, have a good time there"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. Anna: ___\nBen: It starts at 7:15 pm. Don’t be late!",
+     [
+      "How long does the film last?",
+      "We’re arriving there at 7:15, aren’t we?",
+      "What time does the movie start?",
+      "When did you reach the theatre yesterday?"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 15–16. Biển báo và thông báo",
+   "instruction": "Nhìn biển báo / thông báo và chọn đáp án đúng.",
+   "items": [
+    [
+     "Câu 15. What does the sign say?\n[img:/img/ot10t/TS136_15.png]",
+     [
+      "You are not allowed to jump into the water",
+      "You must be careful when jumping up and down",
+      "Jumping into the water alone is great fun",
+      "Before you jump into the water, ask for help"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. What does the notice tell us?\n[img:/img/ot10t/TS136_16.png]",
+     [
+      "You buy milk tea and get a free cookie every day",
+      "Milk tea and cookies are always free on Tuesday",
+      "You will get a free cookie when you buy milk tea on Tuesday",
+      "You get milk tea and a cookie for 35,000 VND every day"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 17–22. Đọc điền từ: A letter to Mai",
+   "instruction": "Đọc lá thư và chọn từ phù hợp cho mỗi chỗ trống.",
+   "passage": "Dear Mai,\n\nI hope this letter finds you well. Thanks to your lovely letter, which advised me to do something (17) ___ a hobby but still beneficial for others in the community, I’m delighted to let you know that I have (18) ___ the school cooking club. Now I cook meals for old people in our neighborhood every Friday. We usually make simple dishes such as rice, soup, fish, and vegetables. We also come to the homes of those who find it difficult to go out and about and give them the fresh food. (19) ___ the elderly who live alone feel very happy to see us.\n\nI love their smiles when they receive the meals. They often share their favorite (20) ___, which helps us enrich our offered menu. Sometimes, we even sing songs together to create a joyful atmosphere.\n\nI enjoy talking with them and (21) ___ to their stories. Interestingly, they are willing to tell us about their families and how optimistic they are about their grandchildren’s future. It’s always great to help others and learn kindness. I know you are doing the same thing at your school too. Let’s both try to make our community (22) ___!\n\nLove,\nLan",
+   "items": [
+    [
+     "Câu 17. Chỗ trống (17)",
+     [
+      "on",
+      "as",
+      "with",
+      "like"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. Chỗ trống (18)",
+     [
+      "got",
+      "listed",
+      "joined",
+      "taken"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Chỗ trống (19)",
+     [
+      "Some of",
+      "Some",
+      "A lot",
+      "Few"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. Chỗ trống (20)",
+     [
+      "cookers",
+      "travels",
+      "pastimes",
+      "recipes"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. Chỗ trống (21)",
+     [
+      "learning",
+      "hearing",
+      "listening",
+      "finding"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. Chỗ trống (22)",
+     [
+      "harder",
+      "better",
+      "worse",
+      "weaker"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 23–28. Đọc hiểu: The benefits of playing sports",
+   "instruction": "Đọc đoạn văn. Câu 23–26: chọn True (đúng) hoặc False (sai); câu 27–28: chọn đáp án đúng.",
+   "passage": "Today, many teenagers are attracted to screen-based activities such as online games, social media or web surfing. But if they haven’t tried playing a sport yet, now is the perfect time to give it a try!\n\nPlaying sports offers numerous benefits for teenagers, both physically and mentally. It helps them stay healthy by keeping their bodies active. Physical activities make teens’ hearts stronger and give them more energy. Sports help the brain work better, so teens can focus and learn more easily at school. Through sports, teens develop teamwork and sportsmanship. Team sports teach them that the team’s success depends on how well the players work together. They learn to prioritise the team’s interests over their own. Good discipline is also important. It is a key to doing well at school – it’s useful in everyday life too. Moreover, sports help teens manage their everyday life so they can become more organized and responsible. Also, playing sports is a great way to reduce stress. Spending time with friends while playing sports makes teens feel happier and socially connected.\n\nTo conclude, playing sports helps teenagers be physically fitter, think more positively, and build better relationships. Therefore, teenagers should take up a sport today!",
+   "items": [
+    [
+     "Câu 23. A lot of young boys and girls are now fond of online activities.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Sports have some bad effects on teen’s concentration in class.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. Playing sports is stressful because of its competition.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Building relationships is one of the benefits of playing sports.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What is the main idea of the passage?",
+     [
+      "The negative side of screen-based activities",
+      "The benefits of playing sports for teens",
+      "The effectiveness of time management in sports",
+      "Teenagers’ responsibilities in society"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. Which of the following is NOT mentioned in the text?",
+     [
+      "Having a balanced diet makes teenagers much healthier",
+      "Playing sports improves teens’ focus on their schoolwork",
+      "Sports help teens develop both physically and mentally",
+      "Playing with friends through games is quite relaxing"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 29–34. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 29. The amusement park is a popular ___ for children in summer. (attract)",
+     [
+      "attraction"
+     ]
+    ],
+    [
+     "Câu 30. They are glad to move into a new house with ___ surroundings. (please)",
+     [
+      "pleasant"
+     ]
+    ],
+    [
+     "Câu 31. To have a successful gala, we spent weeks ___ for the music performances. (prepare)",
+     [
+      "preparing"
+     ]
+    ],
+    [
+     "Câu 32. ___, the new employee finished the project ahead of schedule. (amaze)",
+     [
+      "Amazingly"
+     ]
+    ],
+    [
+     "Câu 33. The students had a beneficial meeting with leading ___ on conservation. (science)",
+     [
+      "scientists"
+     ]
+    ],
+    [
+     "Câu 34. Climate change has caused ___ storms around the world. (damage)",
+     [
+      "damaging"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 35–36. Dùng mục từ điển: provide",
+   "instruction": "Đọc mục từ điển của từ “provide” và điền cụm từ (2–3 từ) để hoàn thành câu.",
+   "passage": "**provide** /prəˈvaɪd/ (verb)\n\n1. to give something to somebody or make it available for them to use — **SYNONYM:** supply\n- Please **provide** the following **information**.\n- The exhibition **provides an opportunity** for local artists to show their work.\n- She did not **provide any evidence** to substantiate the claims.\n- We are here to **provide a service** for the public.\n- We **provide financial support** to low-income families.",
+   "items": [
+    [
+     "Câu 35. Volunteers are ready to ___ about how to get to the museum.",
+     [
+      "provide information"
+     ]
+    ],
+    [
+     "Câu 36. The summer program ___ for learners to better their English skills.",
+     [
+      "provides an opportunity"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Câu 37–40. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 37. Something went wrong with our car on the way to the beach.",
+     "Our car broke",
+     [
+      "Our car broke down on the way to the beach."
+     ]
+    ],
+    [
+     "Câu 38. If he doesn’t catch the first metro, he will be late for the conference.",
+     "Unless he",
+     [
+      "Unless he catches the first metro, he will be late for the conference.",
+      "Unless he catches the first metro, he’ll be late for the conference.",
+      "Unless he catches the first metro, he'll be late for the conference."
+     ]
+    ],
+    [
+     "Câu 39. The last time she wrote to her grandparents was last April.",
+     "She hasn’t",
+     [
+      "She hasn’t written to her grandparents since last April."
+     ]
+    ],
+    [
+     "Câu 40. The weather was so awful that we couldn’t go picnicking as planned.",
+     "It was such",
+     [
+      "It was such awful weather that we couldn’t go picnicking as planned.",
+      "It was such awful weather that we could not go picnicking as planned.",
+      "It was such awful weather that we couldn't go picnicking as planned."
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "title": "Câu 40–41. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 40. If Lan doesn't want to gain weight, she shouldn't eat too much fatty food.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless Lan wants to gain weight, she shouldn't eat too much fatty food.",
+   "acceptedAnswers": [
+    "Unless Lan wants to gain weight, she shouldn't eat too much fatty food.",
+    "Lan wants to gain weight, she shouldn't eat too much fatty food.",
+    "Unless Lan wants to gain weight, she should not eat too much fatty food.",
+    "Lan wants to gain weight, she should not eat too much fatty food."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Nam (đề chính thức)\n'Unless' đã mang nghĩa phủ định nên mệnh đề sau nó không dùng 'doesn't'. Mệnh đề chính giữ nguyên lời khuyên với 'shouldn't / should not'.",
+   "hint": "Dùng 'Unless' (= If ... not) với động từ chia ở thể khẳng định hiện tại đơn.",
+   "translation": "Dịch: Trừ khi Lan muốn tăng cân, cô ấy không nên ăn quá nhiều đồ ăn nhiều dầu mỡ."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 41. \"Did you watch the detective film on television yesterday, Tom?\", asked Daisy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Daisy asked Tom ______",
+   "answer": "Daisy asked Tom if he had watched the detective film on television the day before.",
+   "acceptedAnswers": [
+    "Daisy asked Tom if he had watched the detective film on television the day before.",
+    "if he had watched the detective film on television the day before.",
+    "Daisy asked Tom if he had watched the detective film on television the previous day.",
+    "if he had watched the detective film on television the previous day.",
+    "Daisy asked Tom whether he had watched the detective film on television the day before.",
+    "whether he had watched the detective film on television the day before.",
+    "Daisy asked Tom whether he had watched the detective film on television the previous day.",
+    "whether he had watched the detective film on television the previous day."
+   ],
+   "explanation": "Khi tường thuật câu hỏi nghi vấn, đảo ngữ được bỏ về trật tự xuôi (S + V) và lùi thì từ 'did watch' thành 'had watched'. 'Yesterday' đổi thành 'the day before' hoặc 'the previous day'.",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với 'if/whether', lùi thì quá khứ đơn thành quá khứ hoàn thành và đổi 'yesterday'.",
+   "translation": "Dịch: Daisy hỏi Tom liệu hôm trước cậu ấy có xem phim trinh thám trên ti vi không."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Xem câu trả lời của bệnh nhân liệt kê bữa sáng, đồ ăn nhanh và mì ăn liền để chọn câu hỏi phù hợp.",
+  "explain": [
+   "Bệnh nhân trả lời chi tiết về các món ăn hằng ngày nên câu hỏi đúng phải hỏi về thói quen ăn uống."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bác sĩ: “Tôi hiểu rồi. Hằng ngày bạn ăn gì?”"
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chú ý câu tiếp theo nhận xét mì ăn liền và đồ ăn nhanh nhiều chất béo, muối để tìm câu nhận định chung.",
+  "explain": [
+   "Câu nhận xét chế độ ăn chưa tốt nối mạch hợp lý với giải thích về hàm lượng chất béo và muối trong các món ăn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bác sĩ: “Đó không phải là một chế độ ăn tốt. Mì ăn liền và đồ ăn nhanh có nhiều chất béo và muối.”"
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Bệnh nhân vừa đặt câu hỏi nghi vấn về nguyên nhân đau bụng, hãy tìm lời xác nhận tương ứng.",
+  "explain": [
+   "Câu trả lời đồng tình xác nhận nguyên nhân gây đau bụng, khớp với giải thích về thói quen ăn uống và căng thẳng ở vế sau."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bác sĩ: “Đúng vậy, đó có thể là nguyên nhân. Thói quen ăn uống xấu và quá nhiều căng thẳng có thể làm bạn đau bụng.”"
+ },
+ {
+  "n": 4,
+  "check": "Đáp án sai (đảo chỗ với E2.5: đúng ra là F).",
+  "hint": "Đoạn này bác sĩ đang đưa ra lời khuyên sinh hoạt nối tiếp sau lời khuyên ăn uống.",
+  "explain": [
+   "Đáp án cho là E nhưng E nói về việc tái khám nếu còn đau; mạch lời khuyên về nghỉ ngơi và ngủ đủ giấc sau ăn uống phải là F."
+  ],
+  "alt": [
+   [
+    "F"
+   ]
+  ],
+  "vi": "Bác sĩ: “… và đừng ăn quá nhiều đồ ăn nhanh. Nếu bụng bạn vẫn đau, khi đó chúng ta sẽ kiểm tra lại.”"
+ },
+ {
+  "n": 5,
+  "check": "Đáp án sai (đảo chỗ với E2.4: đúng ra là E).",
+  "hint": "Sau lời hẹn tái khám sau một tuần, câu tiếp theo thường nêu điều kiện kiểm tra lại.",
+  "explain": [
+   "Đáp án cho là F nhưng F là lời khuyên học tập/ngủ nghỉ; câu bổ sung tự nhiên sau lịch hẹn tái khám một tuần phải là E."
+  ],
+  "alt": [
+   [
+    "E"
+   ]
+  ],
+  "vi": "Bác sĩ: “Tốt. Hãy quay lại sau một tuần nữa. Ngoài ra, hãy nghỉ giải lao ngắn khi học và cố gắng ngủ đủ giấc.”"
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Bệnh nhân vừa nói lời cảm ơn ở lượt trước, hãy chọn câu đáp lại lịch sự.",
+  "explain": [
+   "Câu đáp lại chuẩn mực sau lời cảm ơn của bệnh nhân là “You're welcome.”."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Bác sĩ: “Không có gì. Giữ gìn sức khỏe nhé!”"
+ }
+]

@@ -1,0 +1,61 @@
+{
+ "title": "Câu 44–46. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 44. People read many books. They increase much knowledge.",
+   "keyword": "",
+   "secondSentenceTemplate": "The more ______",
+   "answer": "The more books people read, the more knowledge they increase.",
+   "acceptedAnswers": [
+    "The more books people read, the more knowledge they increase.",
+    "books people read, the more knowledge they increase."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)\nCấu trúc so sánh đồng tiến diễn tả mối quan hệ nhân quả tăng dần giữa số sách đọc được và lượng kiến thức. Trong tiếng Anh chuẩn, tăng kiến thức thường dùng gain, broaden hoặc expand knowledge.",
+   "hint": "Dùng cấu trúc so sánh kép The + comparative + S + V, the + comparative + S + V với danh từ đếm được/không đếm được đi kèm.",
+   "translation": "Dịch: Người ta càng đọc nhiều sách thì càng tích lũy được nhiều kiến thức."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 45. “I will visit Ha Long Bay after the exam”, Nam said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam said ______",
+   "answer": "Nam said he would visit Ha Long Bay after the exam.",
+   "acceptedAnswers": [
+    "Nam said he would visit Ha Long Bay after the exam.",
+    "he would visit Ha Long Bay after the exam.",
+    "Nam said that he would visit Ha Long Bay after the exam.",
+    "that he would visit Ha Long Bay after the exam."
+   ],
+   "explanation": "Khi động từ tường thuật said ở quá khứ đơn, câu gián tiếp lùi thì từ tương lai đơn sang tương lai trong quá khứ. Có thể thêm hoặc lược bỏ that sau said.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: lùi thì will thành would và đổi đại từ nhân xưng I thành he.",
+   "translation": "Dịch: Nam nói rằng cậu ấy sẽ đi thăm vịnh Hạ Long sau kỳ thi."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 46. Linh is more hardworking than most of her classmates.",
+   "keyword": "",
+   "secondSentenceTemplate": "Most of Linh’s ______",
+   "answer": "Most of Linh’s classmates are less hardworking than her.",
+   "acceptedAnswers": [
+    "Most of Linh’s classmates are less hardworking than her.",
+    "classmates are less hardworking than her.",
+    "Most of Linh's classmates are less hardworking than her.",
+    "Most of Linh’s classmates are less hardworking than she is.",
+    "classmates are less hardworking than she is.",
+    "Most of Linh's classmates are less hardworking than she is.",
+    "Most of Linh’s classmates are less hardworking than Linh.",
+    "classmates are less hardworking than Linh.",
+    "Most of Linh's classmates are less hardworking than Linh."
+   ],
+   "explanation": "Nếu A hơn B (more hardworking than), thì B kém hơn A (less hardworking than). Giữ nguyên động từ to be số nhiều are phù hợp với chủ ngữ classmates.",
+   "hint": "Đảo chủ ngữ sang 'Most of Linh’s classmates' và đổi so sánh hơn sang so sánh kém hơn (less + adj + than).",
+   "translation": "Dịch: Phần lớn bạn cùng lớp của Linh chăm chỉ kém hơn cô ấy."
+  }
+ ]
+}

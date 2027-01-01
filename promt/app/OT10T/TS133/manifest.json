@@ -1,0 +1,52 @@
+{
+ "lesson": "[Phú Thọ] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Phú Thọ",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Phú Thọ năm học 2025–2026: 30 câu trắc nghiệm, 4 câu chia động từ, 4 câu trả lời câu hỏi, 6 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–14. Hoàn thành câu"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–16. Biển báo và thông báo"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 17–20. Dạng đúng của động từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc điền từ: Our school library"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Đọc hiểu: Music in our lives"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–32. Đọc hiểu, trả lời câu hỏi: Setting health goals"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–34. Câu dựng từ gợi ý"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 35–40. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Sau mạo từ 'a' và trước mệnh đề chỉ lý do cần một danh từ chỉ nghề nghiệp.",
+  "explain": [
+   "Sau mạo từ 'a' cần danh từ đếm được số ít chỉ người làm nghề; từ TEACH chuyển thành 'teacher' (giáo viên)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chị/Em gái tôi muốn trở thành giáo viên vì cô ấy thích trẻ em."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Cần một trạng từ để bổ nghĩa cho động từ 'speak' ở cuối mệnh đề.",
+  "explain": [
+   "Động từ 'speak' cần trạng từ chỉ cách thức đi kèm; thêm hậu tố '-ly' vào tính từ FLUENT tạo thành 'fluently' (trôi chảy)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Lan có thể nói tiếng Anh và tiếng Pháp một cách trôi chảy."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Trước danh từ 'information' cần một tính từ sở hữu/chỉ tính chất phù hợp ngữ cảnh bảo mật.",
+  "explain": [
+   "Vị trí trước danh từ 'information' cần tính từ; biến đổi danh từ PERSON thành 'personal' (cá nhân)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Việc bảo vệ thông tin cá nhân của chúng ta hiện nay quan trọng hơn bao giờ hết."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Sau trợ động từ tình thái 'will' cần một động từ nguyên mẫu.",
+  "explain": [
+   "Cấu trúc 'will + V(bare)' đòi hỏi động từ nguyên mẫu; chuyển danh từ DESTRUCTION về động từ 'destroy' (phá hủy)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Họ sử dụng những hóa chất sẽ phá hủy môi trường."
+ },
+ {
+  "n": 5,
+  "check": "Đáp án sai nghĩa: vế trước là 'hates' nên cần dạng trái nghĩa 'uncomfortable'.",
+  "hint": "Sau 'are so' là vị trí tính từ, hãy đối chiếu sắc thái cảm xúc với 'hates' ở câu trước.",
+  "explain": [
+   "Đáp án 'comfortable' không hợp nghĩa vì mẹ ghét đôi giày đó; dạng đúng phải là 'uncomfortable' (không thoải mái, khó chịu)."
+  ],
+  "alt": [
+   [
+    "uncomfortable"
+   ]
+  ],
+  "vi": "Mẹ ghét đôi giày đó. Chúng thật sự thoải mái."
+ }
+]

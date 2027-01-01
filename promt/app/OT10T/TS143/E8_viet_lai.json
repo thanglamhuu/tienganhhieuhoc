@@ -1,0 +1,37 @@
+{
+ "title": "Câu 49–50. Nối câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ cho sẵn trong ngoặc.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 49. My dad has a busy schedule. He tries to make time for his hobbies. (ALTHOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although my dad has a busy schedule, he tries to make time for his hobbies.",
+   "acceptedAnswers": [
+    "Although my dad has a busy schedule, he tries to make time for his hobbies.",
+    "my dad has a busy schedule, he tries to make time for his hobbies."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Lào Cai (đề chính thức) ⚠️ Đáp án của Sở ghi “…make time for his children.”; câu gốc là “his hobbies” → lỗi gõ, dùng “hobbies”.\nAlthough đứng đầu mệnh đề nhượng bộ để nối hai ý tương phản, mệnh đề chính giữ nguyên thì hiện tại đơn.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ theo sau là một mệnh đề đầy đủ (S + V).",
+   "translation": "Dịch: Mặc dù bố tôi có lịch trình bận rộn, ông vẫn cố gắng dành thời gian cho sở thích của mình."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 50. The old man used to be a soldier. His trip to Ho Chi Minh City by motorbike is inspiring. (WHOSE)",
+   "keyword": "",
+   "secondSentenceTemplate": "The old man ______",
+   "answer": "The old man whose trip to Ho Chi Minh City by motorbike is inspiring used to be a soldier.",
+   "acceptedAnswers": [
+    "The old man whose trip to Ho Chi Minh City by motorbike is inspiring used to be a soldier.",
+    "whose trip to Ho Chi Minh City by motorbike is inspiring used to be a soldier."
+   ],
+   "explanation": "Whose thay thế cho tính từ sở hữu his trước trip, đặt ngay sau the old man rồi nối với động từ chính used to be.",
+   "hint": "Dùng đại từ quan hệ chỉ sự sở hữu ngay sau danh từ chỉ người để lồng mệnh đề phụ.",
+   "translation": "Dịch: Ông lão có chuyến đi tới Thành phố Hồ Chí Minh bằng xe máy đầy truyền cảm hứng từng là bộ đội."
+  }
+ ]
+}

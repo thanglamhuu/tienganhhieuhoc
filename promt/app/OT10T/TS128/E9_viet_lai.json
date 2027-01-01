@@ -1,0 +1,41 @@
+{
+ "title": "Câu 33–34. Nối câu (viết)",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ cho sẵn trong ngoặc.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 33. The student is from the UK. He sits next to me. (WHO)",
+   "keyword": "",
+   "secondSentenceTemplate": "The student ______",
+   "answer": "The student who sits next to me is from the UK.",
+   "acceptedAnswers": [
+    "The student who sits next to me is from the UK.",
+    "who sits next to me is from the UK."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT An Giang (đề chính thức, mã đề 001)\nMệnh đề quan hệ xác định 'who sits next to me' bổ nghĩa trực tiếp cho 'The student', sau đó giữ nguyên động từ chính 'is from the UK'.",
+   "hint": "Dùng đại từ quan hệ 'who' thay cho 'He' để nối hai mệnh đề có chung chủ ngữ chỉ người.",
+   "translation": "Dịch: Học sinh ngồi cạnh tôi đến từ Vương quốc Anh."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 34. My sister is very busy. She can’t attend any outdoor activities. (SO … THAT)",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister ______",
+   "answer": "My sister is so busy that she can’t attend any outdoor activities.",
+   "acceptedAnswers": [
+    "My sister is so busy that she can’t attend any outdoor activities.",
+    "is so busy that she can’t attend any outdoor activities.",
+    "My sister is so busy that she can't attend any outdoor activities.",
+    "is so busy that she can't attend any outdoor activities.",
+    "My sister is so busy that she cannot attend any outdoor activities.",
+    "is so busy that she cannot attend any outdoor activities."
+   ],
+   "explanation": "Thay trạng từ 'very' trước tính từ 'busy' bằng 'so', rồi nối mệnh đề chỉ kết quả 'she can’t attend any outdoor activities' sau 'that'.",
+   "hint": "Dùng cấu trúc 'so + adj + that + mệnh đề kết quả' để nối nguyên nhân và hệ quả.",
+   "translation": "Dịch: Chị gái tôi bận đến mức không thể tham gia bất kỳ hoạt động ngoài trời nào."
+  }
+ ]
+}

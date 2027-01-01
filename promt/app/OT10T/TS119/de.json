@@ -1,0 +1,568 @@
+{
+ "lesson": "[Sóc Trăng] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Sóc Trăng",
+ "order": 884,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Sóc Trăng năm học 2025–2026: ngữ âm, hoàn thành câu, sắp xếp câu, đọc điền từ, đọc hiểu đúng/sai và trắc nghiệm, nối câu và viết lại câu (46 câu, bỏ 4 câu viết tự do); 90 phút.",
+ "source": "Đề chính thức Sở GD&ĐT Sóc Trăng 2025",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO SÓC TRĂNG – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025 - 2026, Môn thi: TIẾNG ANH”, thời gian 90 phút, không in mã đề → gắn nhãn chính thức (đề đại trà, dù thư mục nguồn ghi “chuyên”).",
+  "Đáp án theo bản GV (docx, đáp án tô màu / điền sẵn); đã tự giải lại từng câu. Câu 44 đáp án gõ “increase..”, câu 45 “exam..”, câu 9 “cáfe” → sửa lỗi gõ; câu viết có thêm biến thể tương đương (dấu phẩy câu 41, could not / cannot, that, than she is).",
+  "Câu 31–35 True/False → trắc nghiệm 2 phương án. Câu 21–25 điền từ cho sẵn (2 từ thừa) → bài fill.",
+  "BỎ câu 47–50 (hoàn thành câu bằng ý của mình – viết tự do, đáp án chỉ là gợi ý). Bài luyện giữ 46 câu.",
+  "Giữ đáp án của Sở nhưng ghi ⚠️ ở câu 1 (party), câu 20 (thứ tự đoạn văn), câu 30 (many)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức) | ⚠️ Câu 1: Đáp án của Sở ghi C (party); theo phát âm, father /ɑː/, party /ɑː/, banana /ɑː/, còn table /eɪ/ nên B mới khác. Giữ đáp án của Sở."
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)",
+   "4": "⚠️ Đáp án của Sở ghi C (c – b – a – d); thứ tự tự nhiên hơn là c – d – a – b nhưng không có trong các phương án. Giữ đáp án của Sở."
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)",
+   "5": "⚠️ Đáp án của Sở ghi D (many); “a ___ wider choice” cần trạng từ nhấn mạnh so sánh hơn “much” (A). Giữ đáp án của Sở.",
+   "2": "⚠️ Đáp án của Sở ghi A (organize); theo ngữ pháp, \"governments and other organizations now offer…\" (B) mới hợp lí."
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–2. Ngữ âm (phát âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Choose a word whose underlined part is pronounced differently from the others.",
+     [
+      "f<u>a</u>ther",
+      "t<u>a</u>ble",
+      "p<u>a</u>rty",
+      "ban<u>a</u>na"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Choose a word whose underlined part is pronounced differently from the others.",
+     [
+      "<u>th</u>ank",
+      "<u>th</u>ing",
+      "<u>th</u>at",
+      "ma<u>th</u>"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)",
+   "instruction": "Chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 3. Choose a word whose main stress position is different from the others.",
+     [
+      "attract",
+      "begin",
+      "decide",
+      "listen"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Choose a word whose main stress position is different from the others.",
+     [
+      "pollution",
+      "festival",
+      "company",
+      "confidence"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 5–16. Hoàn thành câu",
+   "instruction": "Chọn từ / cụm từ phù hợp nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 5. My mum ___ dinner in the kitchen when I arrived home from school.",
+     [
+      "cooks",
+      "cooked",
+      "is cooking",
+      "was cooking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Mai ___ her beloved teacher since she left school.",
+     [
+      "hasn’t met",
+      "won’t meet",
+      "doesn’t meet",
+      "didn’t meet"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Students ___ communicate either by look or by voice in the exam room. It’s strictly prohibited.",
+     [
+      "should",
+      "must",
+      "would",
+      "mustn’t"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. If the weather is fine tomorrow, I ___ the new fruit farm in the countryside.",
+     [
+      "visited",
+      "will visit",
+      "would visit",
+      "would have visited"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. After finishing their homework, many teenagers like to ___ their friends at the café.",
+     [
+      "cut down on",
+      "come down with",
+      "look down on",
+      "hang out with"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. We should avoid ___ alcohol because it is harmful to our health.",
+     [
+      "drink",
+      "drinking",
+      "to drink",
+      "to drinking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. Students ___ only revise the night before the exam don’t usually get good grades.",
+     [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. To save energy, we should remember ___ the lights before going out.",
+     [
+      "turn off",
+      "turning off",
+      "to turn off",
+      "to turning off"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. My dad is always busy with his work. I wish he ___ more free time to play with me.",
+     [
+      "has",
+      "had",
+      "had had",
+      "is having"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. ___ April 30th, 2025, a grand parade was held in Ho Chi Minh City to celebrate the 50th anniversary of the country reunification.",
+     [
+      "In",
+      "Of",
+      "At",
+      "On"
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. Hoa is 1.60 metres tall, and her sister is 1.65 metres tall. Hoa is ___ than her sister.",
+     [
+      "shorter",
+      "taller",
+      "older",
+      "younger"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. Minh asked me ___ to visit Son Doong Cave.",
+     [
+      "if I want",
+      "that you wanted",
+      "whether I wanted",
+      "whether you want"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 17–20. Sắp xếp hội thoại, lá thư và đoạn văn",
+   "instruction": "Chọn cách sắp xếp đúng nhất các câu để tạo thành hội thoại / lá thư / đoạn văn có nghĩa.",
+   "items": [
+    [
+     "Câu 17.\na. Lan: Hi, Minh. Would you like to go to the book fair this Sunday?\nb. Lan: Great! There will be some book signings too.\nc. Minh: Hi, Lan. That sounds interesting. I love reading!",
+     [
+      "a – b – c",
+      "a – c – b",
+      "b – a – c",
+      "b – c – a"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18.\na. Secondly, rinse the rice with clean water until the water becomes clear.\nb. Finally, let the rice sit for 10 minutes after cooking before serving.\nc. To cook rice properly, you need to follow some simple steps. Firstly, measure the right amount of rice.\nd. Then, put the rice and water into a rice cooker and turn it on.",
+     [
+      "c – a – d – b",
+      "a – d – b – c",
+      "c – d – a – b",
+      "d – a – c – b"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19.\nHi An,\na. There will be lots of fun activities like singing karaoke, playing board games. Of course, we will enjoy delicious food and drinks.\nb. I’m writing to invite you to my birthday party on June 8th. It will take place at my house at 5 p.m.\nc. I really hope you can make it. Please let me know if you're coming!\nd. How are things going? I haven’t seen you for a while since we finished the school year.\nHope to see you soon!\nYour friend,\nMinh",
+     [
+      "d – a – b – c",
+      "b – a – d – c",
+      "c – b – a – d",
+      "d – b – a – c"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20.\na. That’s why it’s important for them to seek advice from teachers, parents, or career counselors to gain more clarity and confidence.\nb. Therefore, making the right choice from the beginning can motivate students and provide a strong foundation for their academic journey ahead.\nc. In Vietnam, students entering Grade 10 must choose a subject combination that matches their abilities, personal interests, and future career goals.\nd. However, many students feel confused when making this decision, as they are still uncertain about the future career.",
+     [
+      "d – a – c – b",
+      "a – c – b – d",
+      "c – b – a – d",
+      "a – c – d – b"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 21–25. Đọc điền từ cho sẵn: Soc Trang",
+   "instruction": "Đọc đoạn văn và chọn từ trong danh sách điền vào mỗi chỗ trống. Có 2 từ không dùng đến.",
+   "passage": "**Từ cho sẵn:** traditions · explore · orchards · follow · comfortably · market · village\n\nSoc Trang is one of the leading tourist attractions in the Mekong Delta. Not only is Soc Trang famous for its delicious food, but its tourist destinations also attract visitors to (21) ___. Tourists can enjoy many interesting places like Doi Pagoda with flying bats, Clay Pagoda with hundreds of statues, and the colorful Nga Nam floating (22) ___. You can also walk slowly through green rice fields or visit fruit (23) ___ full of sweet and fresh fruits.\n\nIn Soc Trang, three main ethnic groups of people including the Kinh, Khmer, and Hoa live together. This mix makes the culture special, with various religions and (24) ___.\n\nAlthough Soc Trang does not have an airport, you can travel easily and (25) ___ by bus from Ho Chi Minh City or Can Tho. It is a quiet and friendly place that is perfect for a relaxing holiday.",
+   "items": [
+    [
+     "Câu 21. … also attract visitors to (21) ___.",
+     [
+      "explore"
+     ]
+    ],
+    [
+     "Câu 22. … and the colorful Nga Nam floating (22) ___.",
+     [
+      "market"
+     ]
+    ],
+    [
+     "Câu 23. … or visit fruit (23) ___ full of sweet and fresh fruits.",
+     [
+      "orchards"
+     ]
+    ],
+    [
+     "Câu 24. … with various religions and (24) ___.",
+     [
+      "traditions"
+     ]
+    ],
+    [
+     "Câu 25. … you can travel easily and (25) ___ by bus from Ho Chi Minh City or Can Tho.",
+     [
+      "comfortably"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 26–30. Đọc điền từ: Changing diets",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ phù hợp cho mỗi chỗ trống.",
+   "passage": "**Changing diets**\n\nEven in quite traditional societies, eating habits are changing. In the past, people used to prepare good filling meals from fresh ingredients and what was readily available in markets, but now convenience food (26) ___ popular. Research shows that eating some types of food too often may cause health problems, so governments and others (27) ___ now offer information about diet and nutrition. They hope that it will discourage people from eating too much of the same thing and have a generally more (28) ___ diet.\n\nHowever, some people argue that despite the disappearance of many traditional dishes from our menus, (29) ___ our diets are not as repetitive as they used to be. There are a (30) ___ wider choice of products available in supermarkets and other shops than there was 20 years ago.",
+   "items": [
+    [
+     "Câu 26. Chỗ trống (26)",
+     [
+      "become",
+      "became",
+      "is becoming",
+      "was becoming"
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. Chỗ trống (27)",
+     [
+      "organize",
+      "organizations",
+      "organizational",
+      "organizationally"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. Chỗ trống (28)",
+     [
+      "balanced",
+      "processed",
+      "boring",
+      "preparing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. Chỗ trống (29)",
+     [
+      "because",
+      "in contrast",
+      "because of",
+      "in general"
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. Chỗ trống (30)",
+     [
+      "much",
+      "plenty",
+      "few",
+      "many"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 31–35. Đọc hiểu đúng/sai: Tips for using less plastic",
+   "instruction": "Đọc đoạn văn và chọn True (đúng) hoặc False (sai) cho mỗi câu.",
+   "passage": "**Tips for using less plastic**\n\nThe world has a plastic problem and it is increasing. Scientists are working to find a long-term solution by making plastic more biodegradable. But in the meantime, here are five things you can do to reduce plastic waste now.\n\n**Quit using plastic bags.** Instead, take your own reusable shopping bag to the store. People use 1,000 billion plastic bags worldwide every year. About 10 percent of them are used in the United States alone. That is almost one bag per American per day. In contrast, the average Dane uses four single-use bags per year thanks to a plastic bag tax introduced in 1993.\n\n**Skip the straw.** Today, around 8.3 billion plastic straws pollute the world’s beaches. So when you order a drink, say no to the straw, or bring your own reusable one. In 2018, Seattle became the first major U.S. city to ban plastic straws, with many other cities set to follow its example.\n\n**Do not use plastic bottles.** Buy a reusable bottle and fill it with any type of beverage you like. Some cities in Australia have completely or partially banned bottled water. Globally, however, people still buy nearly a million plastic bottles every minute.\n\n**Avoid plastic packaging.** Buy bar soap instead of liquid soap in plastic containers. Do not buy fruit or vegetables in plastic packaging. In the United Kingdom, leaders are calling for supermarkets to have plastic-free areas.\n\n**Recycle.** We cannot recycle all plastic items, but it is possible to recycle most bottles and milk or juice cartons. Today, Norway recycles 97 percent of its plastic bottles. How? Machines at most supermarkets take the bottles and give a refund of up to 2.5 kroner per bottle.",
+   "items": [
+    [
+     "Câu 31. About 100 billion plastic bags are used in the United States every year.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 32. Plastic straws were banned in Seattle in 1993.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 33. People around the world buy about a million plastic bottles every day.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. In the United Kingdom, consumers are not encouraged to buy liquid soap in plastic containers.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 35. Norway uses machines to collect plastic bottles in the supermarkets.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 36–40. Đọc hiểu: FOMO – Fear Of Missing Out",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
+   "passage": "How often do you check your phone every day? Twenty, fifty, eighty times? Surveys have shown that the average person checks their phone about seventy times a day. You might not believe it but some people spend up to nine hours a day using social media or online video or music.\n\nWe all want to post comments, follow celebrities and know what is going on with our friends. Social media can make our lives full and exciting. However, research also shows a worrying trend. Some people cannot stop checking their social media sites. **<u>They</u>** do it all the time – sometimes hundreds of times a day. Lots of people look at our phones too often and try to control it. But when you really cannot stop checking, it is a problem. It distracts us from other things and it can make us stressed. Scientists have given this problem a name. It is called FOMO. This stands for Fear Of Missing Out! Three children in every classroom today may have this problem.\n\nPeople who have FOMO feel they need to check their social media sites all the time. They have a real fear that they will miss something new, interesting or important. Perhaps a friend has met a new boyfriend, a celebrity has talked about his new film or there is a funny video about a new dance craze trending? This problem is that on social media there is always something new, so this person needs to check again and again. A habit has turned into an obsession.\n\nDo you know someone who starts and finishes their day with social media updates? Do they get **<u>irritated</u>** and dissatisfied with their lives? Do they get anxious if they cannot check their phone? Then this person probably has FOMO. And they may need help.",
+   "items": [
+    [
+     "Câu 36. What is the passage mainly about?",
+     [
+      "The benefits of using social media",
+      "The effects of spending too much time on social media",
+      "The reasons people enjoy using their phones",
+      "The attraction of social media to young people"
+     ],
+     "B"
+    ],
+    [
+     "Câu 37. Who do many people want to follow on social media?",
+     [
+      "scientists",
+      "celebrities",
+      "researchers",
+      "children"
+     ],
+     "B"
+    ],
+    [
+     "Câu 38. The word “<u>They</u>” in paragraph 2 refers to ___.",
+     [
+      "people",
+      "lives",
+      "friends",
+      "sites"
+     ],
+     "A"
+    ],
+    [
+     "Câu 39. The word “<u>irritated</u>” in paragraph 4 is closest in meaning to ___.",
+     [
+      "happy",
+      "bored",
+      "excited",
+      "angry"
+     ],
+     "D"
+    ],
+    [
+     "Câu 40. When do people with FOMO get anxious?",
+     [
+      "When they cannot sleep well",
+      "When they forget to do homework",
+      "When they cannot check their phones",
+      "When they see their friends offline"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 41–43. Kết hợp câu với từ cho sẵn",
+   "instruction": "Nối hai câu thành một, dùng từ trong ngoặc, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 41. This is Sarah. Her brother is a famous football player. (WHOSE)",
+     "This is Sarah",
+     [
+      "This is Sarah whose brother is a famous football player.",
+      "This is Sarah, whose brother is a famous football player."
+     ]
+    ],
+    [
+     "Câu 42. Peter worked all night. He couldn’t finish the report in time. (ALTHOUGH)",
+     "Although",
+     [
+      "Although Peter worked all night, he couldn’t finish the report in time.",
+      "Although Peter worked all night, he could not finish the report in time."
+     ]
+    ],
+    [
+     "Câu 43. My brother has to do a lot of homework. He can’t go camping with us. (BECAUSE)",
+     "My brother",
+     [
+      "My brother can’t go camping with us because he has to do a lot of homework.",
+      "My brother cannot go camping with us because he has to do a lot of homework."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 44–46. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 44. People read many books. They increase much knowledge.",
+     "The more",
+     [
+      "The more books people read, the more knowledge they increase."
+     ]
+    ],
+    [
+     "Câu 45. “I will visit Ha Long Bay after the exam”, Nam said.",
+     "Nam said",
+     [
+      "Nam said he would visit Ha Long Bay after the exam.",
+      "Nam said that he would visit Ha Long Bay after the exam."
+     ]
+    ],
+    [
+     "Câu 46. Linh is more hardworking than most of her classmates.",
+     "Most of Linh’s",
+     [
+      "Most of Linh’s classmates are less hardworking than her.",
+      "Most of Linh’s classmates are less hardworking than she is.",
+      "Most of Linh’s classmates are less hardworking than Linh."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E6": {
+   "2": {
+    "answer": "A",
+    "check": "",
+    "hint": "Xét cụm \"governments and others (27) ___ now offer\": chỗ trống đứng giữa chủ ngữ và động từ \"offer\".",
+    "explain": "Đáp án của Sở là **A. organize**. Về ngữ pháp, nếu câu gốc là *governments and other ___ now offer*, thì **B. organizations** (các tổ chức) mới là danh từ hợp lí, song song với *governments*. **C** là tính từ, **D** là trạng từ nên không phù hợp."
+   }
+  },
+  "E8": {
+   "3": {
+    "hint": "Tìm trong đoạn 2 câu đứng ngay trước câu có từ được hỏi, xem chủ ngữ số nhiều của câu đó là gì."
+   }
+  }
+ }
+}

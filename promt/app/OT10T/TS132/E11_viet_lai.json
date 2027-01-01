@@ -1,0 +1,39 @@
+{
+ "title": "Câu 39–40. Viết câu từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng các từ / cụm từ gợi ý để viết thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 39. John / fancy / become / computer programmer / when / he / young?",
+   "keyword": "",
+   "secondSentenceTemplate": "Did ______",
+   "answer": "Did John fancy becoming a computer programmer when he was young?",
+   "acceptedAnswers": [
+    "Did John fancy becoming a computer programmer when he was young?",
+    "John fancy becoming a computer programmer when he was young?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Bình (đề chính thức, mã đề 01)\nCâu hỏi quá khứ đơn có dạng 'Did + S + V (nguyên mẫu)?', trong đó 'fancy' luôn đi với danh động từ (V-ing). Mệnh đề phụ chỉ thời gian chia quá khứ đơn 'was'.",
+   "hint": "Dùng câu hỏi nghi vấn quá khứ đơn với 'Did', sau đó dùng 'fancy + V-ing'.",
+   "translation": "Dịch: Có phải John từng thích trở thành lập trình viên máy tính khi còn trẻ không?"
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 40. In the past, / people / rarely / travel / far / because / transportation / limited.",
+   "keyword": "",
+   "secondSentenceTemplate": "In the past, ______",
+   "answer": "In the past, people rarely travelled far because transportation was limited.",
+   "acceptedAnswers": [
+    "In the past, people rarely travelled far because transportation was limited.",
+    "people rarely travelled far because transportation was limited.",
+    "In the past, people rarely traveled far because transportation was limited.",
+    "people rarely traveled far because transportation was limited."
+   ],
+   "explanation": "Dùng thì quá khứ đơn cho sự việc trong quá khứ, đặt 'rarely' trước động từ thường (travelled/traveled). Mệnh đề nguyên nhân thêm 'was' trước tính từ 'limited'.",
+   "hint": "Kết hợp trạng từ tần suất 'rarely' ở thì quá khứ đơn với mệnh đề chỉ nguyên nhân dùng 'because'.",
+   "translation": "Dịch: Trong quá khứ, mọi người hiếm khi đi xa vì giao thông còn hạn chế."
+  }
+ ]
+}

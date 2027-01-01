@@ -1,0 +1,92 @@
+{
+ "title": "Câu 29–32. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 29. I don’t live near the beach.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish I lived near the beach.",
+   "acceptedAnswers": [
+    "I wish I lived near the beach.",
+    "I lived near the beach."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT An Giang (đề chính thức, mã đề 001)\nCâu gốc ở hiện tại đơn khẳng định nên khi viết lại với wish, ta lùi thì về quá khứ đơn (lived) để diễn tả điều ước trái với thực tế hiện tại.",
+   "hint": "Dùng câu ước ở hiện tại với wish + S + V2/ed (hoặc were).",
+   "translation": "Dịch: Tôi ước mình sống gần bãi biển."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 30. The last time Lucy visited her uncle was two years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Lucy has not ______",
+   "answer": "Lucy has not visited her uncle for two years.",
+   "acceptedAnswers": [
+    "Lucy has not visited her uncle for two years.",
+    "visited her uncle for two years.",
+    "Lucy hasn't visited her uncle for two years."
+   ],
+   "explanation": "Cấu trúc 'The last time S + V2/ed + was + khoảng thời gian + ago' tương đương với 'S + have/has not + V3/ed + for + khoảng thời gian'.",
+   "hint": "Chuyển từ 'The last time ... was ... ago' sang thì hiện tại hoàn thành phủ định với 'for'.",
+   "translation": "Dịch: Lucy đã không thăm chú của cô ấy được hai năm rồi."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 31. “Do you like working in sales?” John asked her.",
+   "keyword": "",
+   "secondSentenceTemplate": "John asked her ______",
+   "answer": "John asked her if she liked working in sales.",
+   "acceptedAnswers": [
+    "John asked her if she liked working in sales.",
+    "if she liked working in sales.",
+    "John asked her whether she liked working in sales.",
+    "whether she liked working in sales."
+   ],
+   "explanation": "Khi tường thuật câu hỏi Yes/No ở hiện tại đơn, ta dùng if hoặc whether, đổi đại từ và lùi thì 'do you like' thành 'she liked' theo trật tự câu khẳng định.",
+   "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp dùng if/whether và lùi thì.",
+   "translation": "Dịch: John hỏi cô ấy có thích làm việc trong lĩnh vực bán hàng không."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 32. Go right now or you’ll be late for the bus.",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you don’t go now, you’ll be late for the bus.",
+   "acceptedAnswers": [
+    "If you don’t go now, you’ll be late for the bus.",
+    "don’t go now, you’ll be late for the bus.",
+    "If you don't go now, you'll be late for the bus.",
+    "don't go now, you'll be late for the bus.",
+    "If you do not go now, you'll be late for the bus.",
+    "do not go now, you'll be late for the bus.",
+    "If you don’t go right now, you’ll be late for the bus.",
+    "don’t go right now, you’ll be late for the bus.",
+    "If you don't go right now, you'll be late for the bus.",
+    "don't go right now, you'll be late for the bus.",
+    "If you do not go right now, you'll be late for the bus.",
+    "do not go right now, you'll be late for the bus.",
+    "If you don’t go now, you will be late for the bus.",
+    "don’t go now, you will be late for the bus.",
+    "If you don't go now, you will be late for the bus.",
+    "don't go now, you will be late for the bus.",
+    "If you don’t go right now, you will be late for the bus.",
+    "don’t go right now, you will be late for the bus.",
+    "If you don't go right now, you will be late for the bus.",
+    "don't go right now, you will be late for the bus.",
+    "If you do not go now, you will be late for the bus.",
+    "do not go now, you will be late for the bus.",
+    "If you do not go right now, you will be late for the bus.",
+    "do not go right now, you will be late for the bus."
+   ],
+   "explanation": "Cấu trúc 'Mệnh lệnh + or + kết quả' đổi thành câu điều kiện loại 1 mang nghĩa phủ định ở mệnh đề If để chỉ điều kiện nếu không hành động kịp.",
+   "hint": "Viết lại mệnh lệnh nối với 'or' thành câu điều kiện loại 1 với 'If you don't...'.",
+   "translation": "Dịch: Nếu bạn không đi ngay bây giờ, bạn sẽ bị trễ xe buýt."
+  }
+ ]
+}

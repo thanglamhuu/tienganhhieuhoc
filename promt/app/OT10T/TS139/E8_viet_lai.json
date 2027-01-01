@@ -1,0 +1,81 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 33. Mr. Brown’s team has lost the game and he looks very sad.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Brown, whose ______",
+   "answer": "Mr. Brown, whose team has lost the game, looks very sad.",
+   "acceptedAnswers": [
+    "Mr. Brown, whose team has lost the game, looks very sad.",
+    "team has lost the game, looks very sad."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Ninh Thuận (đề chính thức)\nĐại từ quan hệ 'whose' thay cho tính từ sở hữu trước 'team', đặt giữa hai dấu phẩy vì 'Mr. Brown' là danh từ riêng đã xác định. Đáp án chuẩn.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với whose để chỉ sự sở hữu của Mr. Brown.",
+   "translation": "Dịch: Ông Brown, người có đội vừa thua trận, trông rất buồn."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 34. My sister started learning English 5 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister has ______",
+   "answer": "My sister has learned English for 5 years.",
+   "acceptedAnswers": [
+    "My sister has learned English for 5 years.",
+    "learned English for 5 years.",
+    "My sister has learnt English for 5 years.",
+    "learnt English for 5 years.",
+    "My sister has learned English for five years.",
+    "learned English for five years.",
+    "My sister has learnt English for five years.",
+    "learnt English for five years.",
+    "My sister has been learning English for 5 years.",
+    "been learning English for 5 years.",
+    "My sister has been learning English for five years.",
+    "been learning English for five years."
+   ],
+   "explanation": "Hành động bắt đầu ở quá khứ và kéo dài đến hiện tại dùng thì hiện tại hoàn thành (hoặc tiếp diễn) kèm 'for + khoảng thời gian'. Các đáp án đã cho đều hợp lệ.",
+   "hint": "Chuyển từ quá khứ đơn với ago sang hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với for.",
+   "translation": "Dịch: Chị/em gái tôi đã học tiếng Anh được 5 năm."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 35. “You will be fined if you litter while walking along the coast,” the guard said to us.",
+   "keyword": "",
+   "secondSentenceTemplate": "The guard told ______",
+   "answer": "The guard told us that we would be fined if we littered while walking along the coast.",
+   "acceptedAnswers": [
+    "The guard told us that we would be fined if we littered while walking along the coast.",
+    "us that we would be fined if we littered while walking along the coast.",
+    "The guard told us we would be fined if we littered while walking along the coast.",
+    "us we would be fined if we littered while walking along the coast."
+   ],
+   "explanation": "⚠️ Đáp án của Sở ghi “The guard told to us (that) we would be fined if you littered while walking along the coast.” (lỗi gõ “to”, “you”); đã sửa thành “told us (that) we would be fined if we littered …”.\nĐộng từ tường thuật 'told' ở quá khứ yêu cầu lùi thì trong mệnh đề gián tiếp, kể cả mệnh đề điều kiện loại 1 trong lời nói trực tiếp. Cả hai cách viết có/không có 'that' đều đúng.",
+   "hint": "Lùi thì trong câu gián tiếp (will -> would, hiện tại đơn -> quá khứ đơn) và đổi đại từ nhân xưng.",
+   "translation": "Dịch: Người bảo vệ nói với chúng tôi rằng chúng tôi sẽ bị phạt nếu xả rác khi đi dạo dọc bờ biển."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 36. No other players of the school team can play better than Peter.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter is the ______",
+   "answer": "Peter is the best player in the school team.",
+   "acceptedAnswers": [
+    "Peter is the best player in the school team.",
+    "best player in the school team.",
+    "Peter is the best player of the school team.",
+    "best player of the school team."
+   ],
+   "explanation": "Câu phủ định với so sánh hơn ('No other... better than...') tương đương cấu trúc so sánh nhất 'the best'. Giới từ 'in' hoặc 'of' trong ngữ cảnh này đều được chấp nhận.",
+   "hint": "Dùng so sánh nhất (the best) để diễn đạt ý không ai chơi giỏi hơn Peter.",
+   "translation": "Dịch: Peter là cầu thủ giỏi nhất trong đội tuyển của trường."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "check": "Thiếu dấu phẩy trước which nếu xét mệnh đề quan hệ không xác định (vì 'the computer' đã được xác định qua 'it').",
+  "hint": "Dùng đại từ quan hệ 'which' để nối hai mệnh đề và bỏ đại từ tân ngữ 'it' đã lặp lại.",
+  "explain": "Mệnh đề quan hệ với 'which' thay thế cho danh từ chỉ vật 'the computer' để bổ sung thông tin. Trong chuẩn ngữ pháp chặt chẽ, mệnh đề không xác định cần dấu phẩy ngăn cách.",
+  "alt": [
+   "I broke the computer, which I bought last year."
+  ],
+  "vi": "Tôi đã làm hỏng chiếc máy tính mà tôi mua năm ngoái."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng cấu trúc 'so + tính từ + that + mệnh đề' để diễn tả nguyên nhân - kết quả.",
+  "explain": "Cấu trúc 'S + be + so + adj + that + S + V' nhấn mạnh mức độ của tính từ và nêu kết quả đi kèm. Câu đáp án giữ nguyên nghĩa so với câu gốc dùng 'so'.",
+  "alt": [],
+  "vi": "Thầy Tom thân thiện đến mức nhiều học sinh yêu mến thầy."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển liên từ kết hợp 'but' sang liên từ phụ thuộc 'Although' đứng đầu mệnh đề nhượng bộ.",
+  "explain": "'Although + S + V' diễn tả sự tương phản tương đương với 'but', không dùng kèm 'but' trong cùng câu ghép. Câu đáp án đúng cấu trúc và nghĩa.",
+  "alt": [],
+  "vi": "Mặc dù Hoa bị ốm nhưng bạn ấy vẫn đi học."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển câu hỏi Yes/No sang câu gián tiếp với 'if', lùi thì động từ và đổi đại từ nhân xưng.",
+  "explain": "Với động từ tường thuật quá khứ 'wanted to know', 'can' lùi thành 'could' và 'I' đổi thành 'she' theo chủ ngữ Mai. Trật tự từ trở về dạng khẳng định.",
+  "alt": [
+   "Mai wanted to know if she could go to the campsite by bike."
+  ],
+  "vi": "Mai muốn biết liệu bạn ấy có thể đến khu cắm trại bằng xe đạp không."
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "lesson": "[Tây Ninh] [2025–2026] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Tây Ninh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Tây Ninh năm học 2025–2026: 40 câu trắc nghiệm (từ đồng nghĩa / trái nghĩa, tìm lỗi sai, ngữ âm, đọc hiểu, câu gần nghĩa, hoàn thành câu, đọc điền từ, giao tiếp), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1. Từ đồng nghĩa"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 2–4. Tìm lỗi sai"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–6. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 7–11. Đọc hiểu: English – the most popular language"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 12–14. Câu gần nghĩa và nối câu"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–30. Hoàn thành câu"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Đọc điền từ: A healthy lifestyle"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–37. Giao tiếp"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 38. Từ trái nghĩa"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 39–40. Ngữ âm (phát âm)"
+  }
+ ]
+}

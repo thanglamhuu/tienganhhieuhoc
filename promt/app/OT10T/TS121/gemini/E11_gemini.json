@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc câu mở đầu của đoạn 1 và câu mở đầu của đoạn 2 để nắm ý bao quát toàn bài.",
+  "explain": "**the development and future of computers** bao quát cả hai mảng chính của bài: sự phát triển của máy tính hiện nay và triển vọng tương lai. Các lựa chọn khác chỉ nói một khía cạnh hẹp hoặc sai nội dung (*disadvantages* không phải trọng tâm).",
+  "vi": "Câu hỏi: Đoạn văn chủ yếu nói về điều gì? — Đáp án: sự phát triển và tương lai của máy tính."
+ },
+ {
+  "n": 2,
+  "answer": "A",
+  "check": "",
+  "hint": "Tìm câu ở đoạn 1 có nhắc đến cảm xúc *frustrated* khi máy tính bị *down*.",
+  "explain": "Bài viết nêu rõ: \"People rely on computers so heavily that many of them get frustrated and cannot work when computers are 'down'.\" Các lý do về giá cả, độ khó sử dụng hay sửa chữa không được đề cập.",
+  "vi": "Câu hỏi: Theo đoạn văn, tại sao mọi người bực bội khi máy tính gặp sự cố? — Đáp án: Vì họ phụ thuộc vào máy tính cho nhiều công việc."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Đối chiếu đặc điểm máy tính hiện đại ở nửa sau đoạn 1 với từng phương án.",
+  "explain": "Đoạn 1 có câu: \"Users can work from a variety of settings thanks to notebook computers...\" Các đáp án còn lại trái thông tin: máy tính hiện đại nhỏ hơn và rẻ hơn trước, ngày càng phổ biến.",
+  "vi": "Câu hỏi: Điều nào ĐÚNG về máy tính hiện đại? — Đáp án: Chúng cho phép người dùng làm việc ở nhiều địa điểm khác nhau."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu ngay trước câu chứa từ **They** ở đoạn 2 để xác định danh từ chủ ngữ.",
+  "explain": "Câu trước viết \"Future computers will be smaller and faster than current models\", nên **They** quy chiếu trực tiếp tới **future computers**. Các lựa chọn khác không phải chủ thể đang được mô tả kích thước và tốc độ.",
+  "vi": "Câu hỏi: Từ \"They\" ở đoạn thứ hai/ba ám chỉ điều gì? — Đáp án: máy tính tương lai."
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "",
+  "hint": "Quét danh sách các ứng dụng ở câu cuối đoạn 2 để tìm cụm từ không xuất hiện.",
+  "explain": "Bài có nhắc \"Wearable computers\", \"virtual reality gadgets\" và \"quantum computers\", nhưng không hề nhắc tới **Self-repairing**. Vì vậy đây là đáp án đúng cho câu hỏi phủ định *NOT mentioned*.",
+  "vi": "Câu hỏi: Điều nào sau đây KHÔNG được nhắc đến như một ứng dụng máy tính tương lai? — Đáp án: Tự sửa chữa."
+ },
+ {
+  "n": 6,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc cụm *cutting-edge applications that are emerging today* ở cuối đoạn 2 để đoán sắc thái.",
+  "explain": "**cutting-edge** (tiên tiến, đi đầu) đồng nghĩa với **advanced**. **outdated** (lỗi thời) trái nghĩa, còn **unnecessary** (không cần thiết) và **simple** (đơn giản) không đúng nghĩa.",
+  "vi": "Câu hỏi: Từ \"cutting-edge\" gần nghĩa nhất với từ nào? — Đáp án: tiên tiến."
+ },
+ {
+  "n": 7,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc các câu nói về trí tuệ nhân tạo và kích thước của máy tính tương lai ở đoạn 2.",
+  "explain": "Đoạn 2 cho biết máy tính tương lai có thể sở hữu các tính năng AI tiên tiến như nhận diện mẫu mạng nơ-ron hay ngôn ngữ tự nhiên. Các phương án còn lại trái với thông tin *smaller*, *faster* và đa dụng trong bài.",
+  "vi": "Câu hỏi: Có thể suy ra điều gì về máy tính tương lai? — Đáp án: Chúng sẽ có các tính năng AI tiên tiến hơn."
+ }
+]
