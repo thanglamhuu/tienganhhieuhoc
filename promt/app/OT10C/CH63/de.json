@@ -1,0 +1,665 @@
+{
+ "lesson": "[Thái Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Thái Bình",
+ "order": 63,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Thái Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False và viết lại câu; không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Thái Bình 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Hướng dẫn chấm in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THÁI BÌNH – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025-2026 – ĐÁP ÁN VÀ HƯỚNG DẪN CHẤM, Môn thi: TIẾNG ANH (Dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn)” → gắn nhãn chính thức; là đề môn Tiếng Anh CHUYÊN. Tệp đề là bản gõ lại (tiêu đề “ĐỀ CHUYÊN ANH THÁI BÌNH 2025-2026”, không có khung tiêu đề Sở, không ghi ngày thi), nội dung khớp từng câu với hướng dẫn chấm.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF; từ in đậm (constricted, exacerbations, they) lấy từ định dạng span.",
+  "Đáp án theo HƯỚNG DẪN CHẤM chính thức của Sở (đủ các biến thể HDC cho phép ở câu 42, 76–80).",
+  "Bỏ SECTION A. LISTENING (câu 1–20) vì không có file nghe. Bỏ Section D Part 3 (viết đoạn văn khoảng 150 từ về lợi ích của việc cho trẻ tự do theo đuổi đam mê) vì là bài viết tự do. Còn 60 câu (21–80).",
+  "Câu 41–45 (tìm và sửa lỗi theo câu đánh số): viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi. Câu 66–70 (chọn tiêu đề i–x): soạn dạng điền số La Mã. Câu 71–75: True/False soạn dạng trắc nghiệm 2 phương án.",
+  "Sửa lỗi gõ hiển nhiên: “Picassos’ palette” → “Picasso's palette”. Bỏ dòng nguồn (Adapted from …, đường link) trong bài đọc."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 21–35. Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 21. ___, she went back to her room.",
+     [
+      "There was no cause for alarm",
+      "Without having cause for alarm",
+      "There being no cause for alarm",
+      "Being no cause for alarm"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. It is an ___ that the most talented artists often go completely unrecognized in their lifetime.",
+     [
+      "irregularity",
+      "eccentricity",
+      "anomaly",
+      "abnormality"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. My father supposes, ___, that he will be retiring at sixty.",
+     [
+      "like most people did",
+      "like most people will",
+      "as are most people",
+      "as do most people"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. The committee was insistent that the decision ___ to avoid potential consequences.",
+     [
+      "be reversed",
+      "was reversed",
+      "will be reversed",
+      "should reverse"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. ___ results that differed from previous experiments, the researchers were shocked at the most recent data.",
+     [
+      "Since the expectation of",
+      "While they expected",
+      "Although the expected",
+      "Expected though they were"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Rebecca Crittenden wrote several successful novels, ___ her beautifully illustrated children's books that she is most famous for.",
+     [
+      "yet they are",
+      "and is it",
+      "so these are",
+      "but it is"
+     ],
+     "D"
+    ],
+    [
+     "Câu 27. He must have taken a wrong turn; otherwise, he ___ here an hour ago.",
+     [
+      "would be arriving",
+      "should arrive",
+      "would have arrived",
+      "arrived"
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. Duke Ellington's orchestra, ___ his own often complex compositions, made many innovations in jazz.",
+     [
+      "he played",
+      "playing",
+      "that it played",
+      "was playing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. Until a ___ agreement has been reached, I am not committed to accepting the offer.",
+     [
+      "hard",
+      "stable",
+      "firm",
+      "fickle"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. Their solution was both innovative and ___, allowing for long-term sustainability.",
+     [
+      "profound",
+      "viable",
+      "ambitious",
+      "illegible"
+     ],
+     "B"
+    ],
+    [
+     "Câu 31. In Europe, ___ most cities are still designed for the old modes of transport; adaptation to ___ motor car has involved adding ring roads, one-way systems and parking lots.",
+     [
+      "the / a",
+      "the / no article",
+      "no article / the",
+      "no article / a"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. The cyberattack that caused a lot of damage is believed ___ by a group of hackers targeting financial institutions.",
+     [
+      "to be launched",
+      "to have launched",
+      "to have been launched",
+      "to be launching"
+     ],
+     "C"
+    ],
+    [
+     "Câu 33. Instead of taking responsibility for the failure of the project, the manager tried to ___ to his subordinates, which only worsened the team's morale.",
+     [
+      "call it a day",
+      "pass the buck",
+      "read between the lines",
+      "sit on the fence"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. The Red Cross is ___ an international aid organization.",
+     [
+      "intriguingly",
+      "intrusively",
+      "intrinsically",
+      "intrepidly"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. Crops are often completely destroyed by ___ of locusts.",
+     [
+      "bands",
+      "troupes",
+      "swarms",
+      "flocks"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Câu 36–40. Dạng đúng của từ: Pablo Picasso",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "Pablo Picasso (1881-1973) is generally considered to be the (36) ___ (MOST) figure of the 20th century art. Trained by his father, an art professor, he was a technically skilled draftsman and painter from an early age, and went on to produce an incredible number and range of works, including sculptures, drawings, ceramics and designs for theatrical production. Picasso's works all show great originality and he was an influential figure for his contemporaries as well as later artists.\n\nIt is (37) ___ (CUSTOM) to discuss Picasso's works in terms of a series of periods. In his Blue Period (1901 – 1904), Picasso's paintings depicted social (38) ___ (CAST), such as beggars and prostitutes, and these melancholy paintings are characterized by the use of the color blue in various shades. In the Rose Periods, beginning around 1904, Picasso's palette (39) ___ (BRIGHT) to include pinks and beige, and his choice of subjects also showed more warmth and optimism. Breaking with traditional ideas of artistic harmony, Picasso went on to develop the Cubist style, in collaboration with his friend Georges Braque. His early cubist pictures show the (40) ___ (INSPIRE) of primitive African statues, with figures with mask-like faces and flat, angular shapes.",
+   "items": [
+    [
+     "Câu 36. Chỗ trống (36) ___ (MOST)",
+     [
+      "foremost"
+     ]
+    ],
+    [
+     "Câu 37. Chỗ trống (37) ___ (CUSTOM)",
+     [
+      "customary"
+     ]
+    ],
+    [
+     "Câu 38. Chỗ trống (38) ___ (CAST)",
+     [
+      "outcasts"
+     ]
+    ],
+    [
+     "Câu 39. Chỗ trống (39) ___ (BRIGHT)",
+     [
+      "brightened"
+     ]
+    ],
+    [
+     "Câu 40. Chỗ trống (40) ___ (INSPIRE)",
+     [
+      "inspiration"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Câu 41–45. Tìm và sửa lỗi sai trong đoạn văn: A professional sports person",
+   "instruction": "Đoạn văn có 5 lỗi sai (chưa kể câu mẫu (0): <u>is</u> → are). Tìm từ sai và sửa lại; câu 41–45 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "(0) What <u>is</u> the abilities that a professional sports person needs? (1) To guarantee that opponents can be overcome, speed, stamina, and agility are essential, not to mention outstanding natural talent. (2) Both a rigorous and comprehensive fitness regime and a highly nutritional diet are vital for top-level performance. (3) It is carbohydrates, rather than proteins, that provide athletes with the endurance they need to compete. (4) This means that pasta is more beneficial than eggs or meat. (5) Such a diet enables them to move very energetically when requiring. (6) Failure to follow a sensible diet can result in the ability to maintain stamina. (7) Regular training to increase muscular strength is also a vital part of a professional's regime, and this is typical done by exercising with weights. (8) Sports people are prone for injuries but a quality training regime can ensure that the severity of these can be minimised.",
+   "items": [
+    [
+     "Câu 41. Lỗi thứ 1: ___ → ___",
+     [
+      "nutritional",
+      "nutritious"
+     ]
+    ],
+    [
+     "Câu 42. Lỗi thứ 2: ___ → ___",
+     [
+      "requiring",
+      "required/being required/they are required"
+     ]
+    ],
+    [
+     "Câu 43. Lỗi thứ 3: ___ → ___",
+     [
+      "ability",
+      "inability"
+     ]
+    ],
+    [
+     "Câu 44. Lỗi thứ 4: ___ → ___",
+     [
+      "typical",
+      "typically"
+     ]
+    ],
+    [
+     "Câu 45. Lỗi thứ 5: ___ → ___",
+     [
+      "for",
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 46–50. Đọc điền từ: The media",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "The media has a big (46) ___ on what people think and how they behave. That's why it is important to think carefully about the information we read, watch, or listen to. (47) ___, the media can give us news, entertain us, and try to change our opinions.\n\nOne of the main purposes of the media is to provide people with important information about what is happening around them. (48) ___. The media also has the power to influence people's opinions and behaviors. For example, news stories can change the way people think about social or political issues. By reporting on current events, the media keeps the public informed and helps to hold those in power accountable.\n\nIn addition to informing, the media also entertains. (49) ___. Whether it's through movies, music or video games, the media offers a variety of forms of entertainment that can help people relax, escape and connect with others.\n\nHowever, the media also has the potential to be misused. By reporting on current events, the media can shape public opinion. The media can be used to entertain and inspire. By evaluating the credibility of sources, identifying biases and seeking diverse perspectives, individuals can make (50) ___ decisions and avoid being manipulated.",
+   "items": [
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "reaction",
+      "consequence",
+      "impact",
+      "intention"
+     ],
+     "C"
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "Whether it is newspapers, television, or online platforms",
+      "That it is newspapers, television, or online platforms",
+      "Which includes newspapers, television, or online platforms",
+      "Whatever platform it uses, which includes newspapers, television, and the internet"
+     ],
+     "A"
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "This helps people understand the world and make better decisions in their daily lives.",
+      "That helps people understand the world and make better decisions in their daily lives.",
+      "While it helps people understand the world and make better decisions in their daily lives.",
+      "What helps people understand the world and make better decisions in their daily lives."
+     ],
+     "A"
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "Entertainment content is a powerful aspect of modern media.",
+      "A powerful aspect is an entertainment content of modern media.",
+      "Modern media has an entertainment content of powerful aspect.",
+      "Modern media consists of entertainment content and a powerful aspect."
+     ],
+     "A"
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "aware",
+      "informed",
+      "confident",
+      "active"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 51–55. Điền một từ vào đoạn văn: The Power of Saying Sorry",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**The Power of Saying Sorry**\n\nSaying sorry is not something (51) ___ comes easily to many people. I know I couldn't for a very long time. I was too self-righteous and arrogant to be able to apologize. I learned how to behave like this from my father, and then I met my match - a boyfriend who made me look at my own actions. Now I've learned that not only do we all make mistakes but what a magnificent gift it is to be able to admit them, and then apologize as well.\n\nOf course, not all apologizing is powerful. The British tend to say sorry too often, as a way of pleasing other people. It's glib and without any real feeling, but it's a polite formula in certain (52) ___ situations. Powerful saying sorry is about real (53) ___ - it's honest and heartfelt. Traditionally, in Britain, saying sorry has been taken to mean backing (54) ___, losing the argument or being weak - I've certainly been guilty of thinking this in the past. But there are real signs that times are changing. \"As a society, we know more about psychology\", says counsellor Paula Hall. \"We are learning that saying sorry is about allowing yourself to be vulnerable, which is actually a sign of strength, not (55) ___. You learn from experience that saying sorry increases people's respect for you, rather than diminishing it.\"",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "that"
+     ]
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "social"
+     ]
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "communication"
+     ]
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "down"
+     ]
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "weakness"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 56–65. Đọc hiểu: Asthma",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "No longer is asthma considered a condition with isolated, acute episodes of bronchospasm. Rather, asthma is now understood to be a chronic inflammatory disorder of the airways - that is, inflammation makes the airways chronically sensitive. This shift in understanding has changed how asthma is diagnosed and treated. When these hyperresponsive airways are irritated, airflow is limited, and attacks of coughing, wheezing, chest tightness and breathing difficulty occur.\n\nAsthma involves complex interactions among inflammatory cells, mediators, and the cells and tissues in the airways. The interactions result in airflow limitation from acute bronchoconstriction, swelling of the airway wall, increased mucus secretion, and airway remodeling. The inflammation also causes an increase in airway responsiveness. During an asthma attack, the patient attempts to compensate by breathing at a higher lung volume in order to keep the air flowing through the **constricted** airways, and the greater the airway limitation, the higher the lung volume must be to keep airways open. The morphologic changes that occur in asthma include bronchial infiltration by inflammatory cells. Key effector cells in the inflammatory response are the mast cells, T lymphocytes, and eosinophils. Mast cells and eosinophils are also significant participants in allergic responses, hence the similarities between allergic reactions and asthma attacks. Other changes include mucus plugging of the airways, interstitial edema, and microvascular leakage. Destruction of bronchial epithelium and thickening of the subbasement membrane are also characteristic. In addition, there may be hypertrophy and hyperplasia of airway smooth muscle, increase in goblet cell number, and enlargement of submucous glands.\n\nAlthough causes of the initial tendency toward inflammation in the airways of patients with asthma are not yet certain to date, the strongest identified risk factor is atopy. [I] This inherited familial tendency to have allergic reactions includes increased sensitivity to allergens that are risk factors for developing asthma. [II] Some of these allergens include domestic dust mites, animals with fur, cockroaches, pollens, and molds. [III] By avoiding these allergens and triggers, a person with asthma lowers his or her risk of irritating sensitive airways. [IV] A few avoidance techniques include: keeping the home clean and well ventilated, using an air conditioner in the summer months when pollen and mold counts are high, and getting an annual influenza vaccination. Of course, asthma sufferers should avoid tobacco smoke altogether. Cigar, cigarette, or pipe smoke is a trigger whether the patient smokes or inhales the smoke from others. Smoke increases the risk of allergic sensitization in children, increases the severity of symptoms, and may be fatal in children who already have asthma.\n\nMany of the risk factors for developing asthma may also provoke asthma attacks, and people with asthma may have one or more triggers, which vary from individual to individual. The risk can be further reduced by taking medications that decrease airway inflammation. Most exacerbations can be prevented by the combination of avoiding triggers and taking anti-inflammatory medications. An exception is physical activity, which is a common trigger of **exacerbations** in asthma patients. However, asthma patients should not necessarily avoid all physical exertion, because some types of activity have been proven to reduce symptoms. Rather, **they** should work in conjunction with a doctor to design a proper training regimen, which includes the use of medication.\n\nIn order to diagnose asthma, a healthcare professional must appreciate the underlying disorder that leads to asthma symptoms and understand how to recognize the condition through information gathered from the patient's history, physical examination, measurements of lung function, and allergic status. Because asthma symptoms vary throughout the day, the respiratory system may appear normal during physical examination. Clinical signs are more likely to be present when a patient is experiencing symptoms; however, the absence of symptoms upon examination does not exclude the diagnosis of asthma.",
+   "items": [
+    [
+     "Câu 56. What is the main idea of the passage?",
+     [
+      "Asthma is a mild condition best treated through physical exercise and does not require long-term medication from doctors' management.",
+      "Asthma is a chronic disease with inflammatory, genetic, and environmental causes, requiring personalized diagnosis and management.",
+      "Asthma mainly results from viral infections and should be confirmed through continuous physical monitoring.",
+      "Asthma patients should avoid exercise entirely and rely mainly on environmental control to reduce attacks."
+     ],
+     "B"
+    ],
+    [
+     "Câu 57. What physiological response occurs in asthma patients to compensate for restricted airways during an attack?",
+     [
+      "They reduce their breathing rate to stabilize oxygen levels.",
+      "They breathe at a higher lung volume to maintain airflow.",
+      "Their airways begin to dilate naturally without medical intervention.",
+      "Their immune system produces antibodies to restore airflow."
+     ],
+     "B"
+    ],
+    [
+     "Câu 58. Which of the following is OPPOSITE in meaning to the word **constricted** in paragraph 2?",
+     [
+      "narrow",
+      "restricted",
+      "dilated",
+      "hollow"
+     ],
+     "C"
+    ],
+    [
+     "Câu 59. Why is atopy considered a major concern in asthma development?",
+     [
+      "It leads to increased lung capacity in asthma patients.",
+      "It suppresses the immune system and allows allergens to accumulate.",
+      "It causes heightened sensitivity to allergens that are asthma triggers.",
+      "It protects children from developing respiratory infections."
+     ],
+     "C"
+    ],
+    [
+     "Câu 60. Where in paragraph 3 does the following sentence best fit?\n\"Additionally, asthma may be triggered by viral respiratory infections, especially in children.\"",
+     [
+      "[I]",
+      "[II]",
+      "[III]",
+      "[IV]"
+     ],
+     "C"
+    ],
+    [
+     "Câu 61. According to paragraph 3, which of the following is NOT recommended for people with asthma?",
+     [
+      "Keeping homes well-ventilated",
+      "Using air conditioners in summer",
+      "Getting vaccinated for influenza",
+      "Engaging in any kind of physical activity"
+     ],
+     "D"
+    ],
+    [
+     "Câu 62. Which of the following would be the best replacement for the word **exacerbations** in paragraph 4?",
+     [
+      "allergies",
+      "attacks",
+      "triggers",
+      "allergens"
+     ],
+     "B"
+    ],
+    [
+     "Câu 63. The word **they** in paragraph 4 refers to ___.",
+     [
+      "patients",
+      "triggers",
+      "medications",
+      "symptoms"
+     ],
+     "A"
+    ],
+    [
+     "Câu 64. Which of the following can be inferred from the passage?",
+     [
+      "All people with asthma share the same triggers when they try to compensate for the air.",
+      "Asthma symptoms always appear during physical examinations.",
+      "Asthma is best diagnosed based solely on physical signs such as coughing and breathing difficulty.",
+      "Diagnosis of asthma can be difficult because symptoms vary throughout the day."
+     ],
+     "D"
+    ],
+    [
+     "Câu 65. According to the passage, which of the following is TRUE about physical activity in asthma patients?",
+     [
+      "Asthma patients should avoid all forms of physical activity to prevent severe exacerbations.",
+      "Physical activity never triggers asthma attacks if the patient is taking medication.",
+      "Physical activity can trigger asthma but may also help reduce symptoms when managed properly.",
+      "Doctors generally recommend that asthma patients stop exercising altogether to avoid health risks."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 66–70. Chọn tiêu đề cho đoạn: Why computer games are good for your child?",
+   "instruction": "Chọn tiêu đề phù hợp (i–x) cho mỗi đoạn A–E. Điền số La Mã (vd: vi).",
+   "passage": "**Why computer games are good for your child?**\n\n**A.** The idea of bringing computer games in the classroom seems likely to provoke detentions rather than learning. But that's slowly changing. To some, they may be playing Sim City, to others, they are learning geography. To some, they are playing fantasy football; to others they are learning maths and strategy skills. Gaming whether online, on a console or on a computer is thought by many teachers and parents to be the classic signs of a modern wasted youth. Where once it was snooker halls, now it's Lara Croft and her legions of imitators as the classic signs of a life frittered away.\n\n**B.** But some educationalists beg to differ, saying that gaming extends and improves a whole range of skills and aptitudes and can benefit learning. Indeed, in a survey for the technology and investment company Nesta Futurelab, earlier this year, a third of teachers are already using computer games and believe they improved skills. Out of the survey of 1000 teachers, 91% thought they developed motor and cognitive skills, and 60% believed they would develop thinking skills and acquire specific knowledge. We are faced with a gaming generation of children who spend their time and money on online and computer games. At the very least, this makes them technically literate - often more so than their teachers, who can feel embarrassed on occasion by a perceived lack of skills compared to the kids in front of them. A report last year by the University of Bristol found that teachers were happy using computers at home, but would not take the risk of getting it wrong in front of a class of pupils and, partly as a result, some 30% of teachers surveyed failed to make good use of computers in the classroom. But there is a growing feeling that games can be useful learning tools and do, in fact, help children develop and can even build social skills (children prefer gaming in small groups). For one thing, as any adult who has tried them will tell you, the games themselves are actually hard, requiring a significant number of skills - hand-eye coordination, multi-tasking, strategy and the management of complex variables, communication, literacy and problem-solving, on top of the necessary computer skills.\n\n**C.** Specific games can be used for specific subjects - schools do use Sim City (the simulation planning and strategy game), either as special education versions or as the commercial product, to help teaching geography. Others prefer to use games developed specifically for learning purposes. Researchers at the technology developers Nesta Futurelab have, for example, developed Astroversity, a space rescue mission that gets children to collaborate in order to rescue victims after a disaster in a space station. Even a football management game requires the ability to interrogate huge databases of information and make complex decisions, and usually without the child noticing.\n\n**D.** And that can be the beauty of games in the classroom - the problem of motivating students can disappear when they are confronted with familiar and enjoyable tasks. It becomes far less difficult to persuade them to work on their own and even in their own time. Pride and satisfaction become drivers in motivating children to perform well against each other and provides a way for children to interact with each other (off-screen) with gaming leagues and the like. Of course, assessment of game-based coursework can be difficult (not least if you insist that it isn't the winning that matters) and the application of games to the national curriculum can be tenuous.\n\n**E.** Of course, trying to co-opt games into the classroom is not without problems. For one, the games are built to obsess users - getting them so absorbed that turning away is a real problem. Engagement can be great - up to a point. Getting them to turn back to mainstream educational methods can be a problem and introducing such a youth culture into the classroom can be an issue - pupils may take it less seriously and parents could be horrified. The selection of games too can be an issue. Teaching citizenship via Grand Theft Auto may be a winner with some of the pupils but is likely to provoke a rather unhappy reaction elsewhere. Violence generally is a problem of the selection process and needs policing - in the same way as allowing children access to the web. Issues of the role of women in such games need to be addressed before large-bosomed heroines with machine guns become teaching aids. \n\n**List of headings**\n\ni. Educational applications of subject-specific games\n\nii. How gaming reduces the importance of academic competition\n\niii. Teachers rejecting gaming due to skill deficiency\n\niv. Difficulties in using games in school\n\nv. Gaming completely replaces traditional learning methods\n\nvi. Shifting perceptions of gaming in the classroom\n\nvii. Simulation games for educational development and classroom discussion\n\nviii. The future of education technology\n\nix. Motivational benefits and challenges of games in education\n\nx. The educational value and challenges of game-based learning",
+   "items": [
+    [
+     "Câu 66. Paragraph A: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 67. Paragraph B: ___",
+     [
+      "x"
+     ]
+    ],
+    [
+     "Câu 68. Paragraph C: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 69. Paragraph D: ___",
+     [
+      "ix"
+     ]
+    ],
+    [
+     "Câu 70. Paragraph E: ___",
+     [
+      "iv"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 71–75. True / False: Modern and post-modern sculpture",
+   "instruction": "Đọc bài và cho biết mỗi nhận định là TRUE (đúng) hay FALSE (sai) theo bài đọc.",
+   "passage": "**MODERN AND POST-MODERN SCULPTURE**\n\nModern sculpture has its origins in the work of Frenchman Auguste Rodin. Born into a modest family in 1840, Rodin began his creative journey in the 1860s, a journey that would lead to him being remembered as the 'bridge' between traditional and modern sculpture. Before Rodin, sculpture told stories about the past: religion, history, myth and literature. Sculptures typically left little to the imagination. Figures tended to be idealised in some way to avoid any imperfections of the model. Rodin can be considered a realist in that he refused to improve on what he saw in front of him. He considered all of nature beautiful and if a model was old and wrinkled, he would be portrayed as such. Moreover, like much of the art that he helped inspire for later generations, his work spoke to the emotions and imagination: both his and his viewers'. The stories he told were internal and conceptual and there was no right or wrong way to interpret them.\n\nRodin was inspired by the fragments of Greek and Roman sculpture that were being discovered by archaeologists during his time. He was one of the first sculptors to treat fragments or parts of figures as complete works of art. One of his most famous works is *Large hand of a pianist*. In this piece he demonstrated one of the characteristics of Modern Art - to make visible things that are not, such as energy, sound and rhythm. He sculpted elongated fingers to make visible music being played effortlessly. Groundbreaking for its time, this concept has been taken forward by sculptors right up to the present day.\n\nRodin worked mainly in bronze and was fascinated by the effect of light on irregular surfaces. In particular, he realised that light bouncing off textured bronze surfaces could create the illusion of movement. He pioneered two new techniques: marcottage and assemblage. Marcottage means creating a new work by putting together pieces from different existing works. Assemblage, which was further developed later by artists like Picasso, began with Rodin's technique of repeatedly casting the same figure and using multiple casts to create a new piece.",
+   "items": [
+    [
+     "Câu 71. Before Rodin, sculpture was very realistic.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ],
+    [
+     "Câu 72. Rodin expected people to interpret his sculptures in their own way.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "A"
+    ],
+    [
+     "Câu 73. Rodin felt that incomplete figures were still artistic works.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "A"
+    ],
+    [
+     "Câu 74. The techniques called Marcottage and assemblage had been devised before Rodin developed them.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ],
+    [
+     "Câu 75. Rodin believed the surfaces of sculptures should be smooth.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 76–78. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 76. They believed that Oliver failed his exam because he was nervous.\n→ Oliver's failure in his exam was put ___.",
+     "Oliver's failure in his exam was put",
+     [
+      "Oliver's failure in his exam was put down to the fact that he was nervous.",
+      "Oliver's failure in his exam was put down to his nervousness."
+     ]
+    ],
+    [
+     "Câu 77. Without her colleagues' assistance, she could not have finished her work.\n→ Had ___.",
+     "Had",
+     [
+      "Had it not been for her colleagues' assistance, she could not have finished her work.",
+      "Had it not been for her colleagues' help, she could not have finished her work.",
+      "Had her colleagues not helped her, she could not have finished her work.",
+      "Had her colleagues not assisted her, she could not have finished her work."
+     ]
+    ],
+    [
+     "Câu 78. Tim can't believe that his brother passed the exam.\n→ Tim finds ___.",
+     "Tim finds",
+     [
+      "Tim finds it hard to believe that his brother passed the exam.",
+      "Tim finds it difficult to believe that his brother passed the exam.",
+      "Tim finds it unbelievable that his brother passed the exam."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 79–80. Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn trong ngoặc (không đổi dạng từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 79. It is recommended that you take water with you as wells and springs are few and far between in this area. (LEST)\n→ Travelers to this area are ___ unable to find a well or spring.",
+     "Travelers to this area are",
+     [
+      "Travelers to this area are advised to carry water lest they be unable to find a well or spring.",
+      "Travelers to this area are advised to carry water lest they should be unable to find a well or spring.",
+      "Travelers to this area are advised to take water with them lest they be unable to find a well or spring.",
+      "Travelers to this area are advised to take water with them lest they should be unable to find a well or spring.",
+      "Travelers to this area are advised to bring water with them lest they be unable to find a well or spring.",
+      "Travelers to this area are advised to bring water with them lest they should be unable to find a well or spring.",
+      "Travelers to this area are recommended to carry water lest they be unable to find a well or spring.",
+      "Travelers to this area are recommended to carry water lest they should be unable to find a well or spring.",
+      "Travelers to this area are recommended to take water with them lest they be unable to find a well or spring.",
+      "Travelers to this area are recommended to take water with them lest they should be unable to find a well or spring.",
+      "Travelers to this area are recommended to bring water with them lest they be unable to find a well or spring.",
+      "Travelers to this area are recommended to bring water with them lest they should be unable to find a well or spring."
+     ]
+    ],
+    [
+     "Câu 80. Sally became known throughout the country as a result of her popular TV series. (HOUSEHOLD)\n→ Sally ___ a result of her popular TV series.",
+     "Sally",
+     [
+      "Sally became a household name as a result of her popular TV series.",
+      "Sally became a household word as a result of her popular TV series."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E5": {},
+  "E7": {},
+  "E6": {
+   "5": {
+    "hint": "Xem các vị trí đánh dấu ở đoạn 3; câu cần chèn phải nối tiếp ý về nhóm tác nhân gây kích ứng."
+   }
+  }
+ }
+}

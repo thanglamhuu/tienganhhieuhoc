@@ -1,0 +1,857 @@
+{
+ "lesson": "[Bình Thuận] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bình Thuận",
+ "order": 33,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bình Thuận năm học 2025–2026, môn Tiếng Anh chuyên – đề dành cho thí sinh dự thi chuyên Tiếng Anh: ngữ âm, từ vựng – ngữ pháp, giao tiếp, đồng nghĩa – trái nghĩa, tìm lỗi sai, đọc điền từ, đọc hiểu, điền câu vào đoạn văn, dạng đúng của từ, điền một từ và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe.",
+ "source": "Đề chính thức Sở GD&ĐT Bình Thuận 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO BÌNH THUẬN – ĐỀ CHÍNH THỨC (Đề này có 08 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT CÔNG LẬP NĂM HỌC 2025 - 2026, Môn thi: Tiếng Anh (Đề dành cho thí sinh dự thi chuyên Tiếng Anh), Thời gian: 150 phút” → gắn nhãn chính thức; là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF; gạch chân / in đậm câu 11–12, 40–45 xem trên ảnh trang 2 và 4.",
+  "Không có hướng dẫn chấm của Sở và không có lời giải kèm theo: đáp án tự giải (đáp án tham khảo, đã tự giải lại từng câu).",
+  "Bỏ phần nghe câu 1–10 (phỏng vấn Leanne Wilson; thông báo Arts Festival) vì không có file nghe. Đề không có bài viết luận. Còn 80 câu (11–90).",
+  "Sửa lỗi gõ hiển nhiên: bài đọc coffee “until the 1914” → “until 1914”; đặt tiêu đề bài đọc câu 54–60 (đề không có tiêu đề) là “The history of coffee”. Từ “it” và “lucrative” trong bài được in đậm để dễ tìm (đề gốc không đánh dấu).",
+  "Câu 75 nhận did/tried, câu 78 nhận would/could; câu 81–90 thêm biến thể viết tắt/không viết tắt và các cách diễn đạt tương đương (was due out / was due to come out; over the moon about/at/to learn; take/get/be given (the) credit for the success)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bình Thuận, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh dự thi chuyên Tiếng Anh)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 11–14. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Câu 11–12: chọn từ có phần gạch chân phát âm khác; câu 13–14: chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 11. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "h<u>a</u>bitat",
+      "tr<u>a</u>nslation",
+      "h<u>a</u>ndicraft",
+      "<u>a</u>rtisan"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "offi<u>c</u>ial",
+      "inno<u>c</u>ent",
+      "effi<u>c</u>ient",
+      "suspi<u>c</u>ious"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Chọn từ có trọng âm chính khác.",
+     [
+      "memorise",
+      "accomplish",
+      "determine",
+      "endanger"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. Chọn từ có trọng âm chính khác.",
+     [
+      "photographer",
+      "destination",
+      "participant",
+      "community"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 15–39. Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 15. According to the result of the vote, 24 students chose Nancy as the class monitor while ___ were in favour of Mike.",
+     [
+      "another",
+      "other",
+      "the others",
+      "the other"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. As a young boy, my nephew used to spend a lot of time looking at ___ of ants.",
+     [
+      "schools",
+      "flocks",
+      "flights",
+      "colonies"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. The better the weather is, ___.",
+     [
+      "the more the beaches get crowded",
+      "the beaches get more and more crowded",
+      "the more crowded the beaches get",
+      "more and more crowded the beaches get"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. ___, the accident would not have happened.",
+     [
+      "Were you to follow the policeman’s instructions",
+      "Unless you had followed the policeman’s instructions",
+      "But for your following the policeman’s instructions",
+      "Had you followed the policeman’s instructions"
+     ],
+     "D"
+    ],
+    [
+     "Câu 19. ___ about the results, they still talk merrily.",
+     [
+      "Whoever the children are disappointed",
+      "Whatever the children are disappointing",
+      "Disappointing though the children are",
+      "However disappointed the children are"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. You will not understand the importance of foreign language learning ___.",
+     [
+      "as soon as you went to university",
+      "when you went to university",
+      "after you had gone to university",
+      "until you go to university"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. The facilities of the new hospital are ___.",
+     [
+      "better and modern than those of the old hospital",
+      "more modern and better than the old hospital",
+      "better and more modern than those of the old hospital",
+      "more modern and better than that of the old hospital"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. They are not buying any coal because they expect ___ in their home by the end of September.",
+     [
+      "having installed a gas heating system",
+      "having to install a gas heating system",
+      "to have a gas heating system installed",
+      "to have a gas heating system install"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Michael’s score on the test is the highest in the class. He ___ hard last night.",
+     [
+      "must have studied",
+      "should have studied",
+      "ought to have studied",
+      "need have studied"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Nothing she did was right, ___?",
+     [
+      "did she",
+      "didn’t she",
+      "was it",
+      "wasn’t it"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. I think you should ___ your ideas more clearly so that readers don’t get confused.",
+     [
+      "take up",
+      "give in",
+      "set out",
+      "go over"
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. I paid the assistant and took the music player but then stupidly left the electronics store without waiting for my ___.",
+     [
+      "cash",
+      "fee",
+      "cheque",
+      "change"
+     ],
+     "D"
+    ],
+    [
+     "Câu 27. One of the biggest problems of tourism is the ___ of certain tourist places, especially old historical ones.",
+     [
+      "degradation",
+      "evaluation",
+      "reservation",
+      "circulation"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. After a lengthy investigation, the committee found no ___ of wrongdoing.",
+     [
+      "reliance",
+      "convenience",
+      "coincidence",
+      "evidence"
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. A survey was ___ to study the effects of smoking on young adults.",
+     [
+      "commented",
+      "composed",
+      "conducted",
+      "carried"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. We took ___ of the fine weather and spent the day on the beach.",
+     [
+      "action",
+      "advantage",
+      "occasion",
+      "effect"
+     ],
+     "B"
+    ],
+    [
+     "Câu 31. The project aims at providing all students with all-round education ___ race, religion, or sex.",
+     [
+      "regardless of",
+      "with a view to",
+      "in charge of",
+      "with reference to"
+     ],
+     "A"
+    ],
+    [
+     "Câu 32. The restaurant has a ___ reputation for excellent customer service.",
+     [
+      "well-done",
+      "well-earned",
+      "well-trained",
+      "well-fed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 33. She had to borrow her sister’s car because hers was ___.",
+     [
+      "out of work",
+      "out of order",
+      "out of touch",
+      "out of stock"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. When it comes to maths, Tony is a natural. He always solves problems ___.",
+     [
+      "at a loss",
+      "on no condition",
+      "by no means",
+      "in a flash"
+     ],
+     "D"
+    ],
+    [
+     "Câu 35. Today, some students tend to ___ the importance of soft skills as they only focus on academic subjects at school.",
+     [
+      "overlook",
+      "acknowledge",
+      "emphasise",
+      "implement"
+     ],
+     "A"
+    ],
+    [
+     "Câu 36. Under the ___ of the contract, tenants must give six months’ notice if they intend to leave.",
+     [
+      "terms",
+      "views",
+      "accounts",
+      "licences"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. Even though my brother tried to ___ me into going fishing with him at the weekend, I refused.",
+     [
+      "bug",
+      "badger",
+      "hound",
+      "beaver"
+     ],
+     "B"
+    ],
+    [
+     "Câu 38. Jenny and Jimmy are talking about university education.\n- Jenny: “I think having a university degree is the only way to succeed in life.”\n- Jimmy: “___. There were successful people without a degree.”",
+     [
+      "You can say that again",
+      "I don’t quite agree",
+      "I can’t agree more",
+      "There’s no doubt about it"
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. Nancy is talking to her teacher about her homework.\n- Nancy: “I’m sorry. I was sick yesterday, so I haven’t finished my homework yet.”\n- Mr. David: “___. You can do it now.”",
+     [
+      "That’s correct",
+      "Not my fault",
+      "That’s alright",
+      "Your mistake"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 40–43. Từ đồng nghĩa, trái nghĩa",
+   "instruction": "Câu 40–41: chọn từ / cụm từ GẦN NGHĨA NHẤT với phần gạch chân; câu 42–43: chọn từ / cụm từ TRÁI NGHĨA với phần gạch chân.",
+   "items": [
+    [
+     "Câu 40. (Closest in meaning) Many young children are spending a large amount of time watching TV without being aware of its <u>deleterious</u> effects on their schoolwork.",
+     [
+      "favourable",
+      "detrimental",
+      "salutary",
+      "aggressive"
+     ],
+     "B"
+    ],
+    [
+     "Câu 41. (Closest in meaning) People started leaving rubbish in the park, so the council introduced fines to <u>nip it in the bud</u>.",
+     [
+      "make rapid progress",
+      "behave in a better way",
+      "avoid talking about it",
+      "stop it from spreading"
+     ],
+     "D"
+    ],
+    [
+     "Câu 42. (Opposite in meaning) After their long-standing conflict had been resolved, the two families decided to <u>bury the hatchet</u>.",
+     [
+      "reach an agreement",
+      "become friends",
+      "become enemies",
+      "give up weapons"
+     ],
+     "C"
+    ],
+    [
+     "Câu 43. (Opposite in meaning) It was said that some terms in the law were <u>ambiguous</u>, but the way the legal expert interpreted them was reasonable.",
+     [
+      "indistinct",
+      "confusing",
+      "straightforward",
+      "complicated"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 44–45. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa.",
+   "items": [
+    [
+     "Câu 44. Insulin, <u>using</u> <u>to treat</u> diabetes, <u>is secured</u> chiefly from <u>the pancreas</u> of cattle.",
+     [
+      "using",
+      "to treat",
+      "is secured",
+      "the pancreas"
+     ],
+     "A"
+    ],
+    [
+     "Câu 45. It will require a <u>collectable</u> effort from the government, <u>individuals</u>, and the media <u>to tackle</u> the environmental <u>issues</u> in our community.",
+     [
+      "collectable",
+      "individuals",
+      "to tackle",
+      "issues"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 46–53. Đọc điền từ: The Amazon’s “boiling” river",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**The Amazon’s “boiling” river**\n\nDeep in the Amazon rainforest runs the most spectacular thermal river, which locals refer to as *Shanay-timpishka* – boiled with the heat of the sun.\n\nThough it starts off as a cold stream, there is a six-kilometre-long section of the river where (46) ___ steam rises from the surface – a result of the water having an average temperature of 86 degrees Celsius. While scientists are aware of other boiling rivers across the globe, these tend to be associated (47) ___ with volcanic activity. As *Shanay-timpishka* is 700 kilometres away from the closest volcano, its close-to-boiling temperatures have nothing to (48) ___ with volcanic activity. In fact, it was recently found that heated water from deep (49) ___ the earth travels upwards through cracks and is fed into the river from fault-led hot springs.\n\nThe *Shanay-timpishka* is honoured for its beauty, mystery and charm, (50) ___ it can be extremely dangerous. Dipping a hand in the water would give you third-degree burns in less than half a second. Animals unfortunate enough to have fallen in have been cooked on the (51) ___. Regrettably, given the river’s location, deforestation could pose a significant threat to its very existence. So could tourism, if the (52) ___ decides it’s the new ‘hot’ destination for adventure holidays. Therefore, ensuring that this incredible natural phenomenon doesn’t suffer irreversible environmental (53) ___ is of utmost importance.",
+   "items": [
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "persistent",
+      "shadowy",
+      "finite",
+      "visible"
+     ],
+     "D"
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "solely",
+      "finely",
+      "fairly",
+      "hardly"
+     ],
+     "A"
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "keep",
+      "be",
+      "make",
+      "do"
+     ],
+     "D"
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "off",
+      "toward",
+      "down",
+      "within"
+     ],
+     "D"
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "nor",
+      "yet",
+      "thus",
+      "for"
+     ],
+     "B"
+    ],
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "spot",
+      "mark",
+      "stripe",
+      "cross"
+     ],
+     "A"
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "people",
+      "society",
+      "public",
+      "population"
+     ],
+     "C"
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "deprivation",
+      "devastation",
+      "desertification",
+      "exaggeration"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 54–60. Đọc hiểu: The history of coffee",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Coffee, one of the world’s most widely consumed beverages, was not always so ubiquitous or popular. At times a carefully guarded secret, at others a banned drink, nature’s pick-me-up has spread from its place of origin in Ethiopia to every corner of the world.\n\nAccording to legend, coffee was discovered in the 9th century by an attentive Ethiopian goatherd who noticed a frenzy overcoming his herd after they ate the ripe berry. From Ethiopia coffee moved to Yemen, where **it** was cultivated for centuries before it arrived in Turkey in the 15th century. In Turkey the seeds were roasted and then mashed and mixed with water, creating a beverage similar to modern coffee. Introduced to Europe in the 17th century thanks to Italian traders, coffee had sailed to India and Indonesia with Dutch merchants by the beginning of the 18th century. Coffee made its way to Brazil in 1727, hidden in a bouquet of flowers, and quickly spread throughout the rest of Latin America, and by 1823 had spread to Hawaii. In 1893 coffee returned home to Africa where it settled as a **lucrative** cash crop in Kenya and Tanzania. After almost a millennium of travelling, coffee had circumnavigated the globe.\n\nToday, Brazil is the largest producer of this important commodity, harvesting more than 1 billion kilograms annually. Vietnam, which did not start growing coffee until 1914, is among the largest producers. Two types of coffee are produced worldwide, Arabica and Robusta. Arabica, which takes its name from its origins in the Arabian peninsula, accounts for three-quarters of world production and was once grown almost exclusively in South America. Robusta, which has a higher caffeine content, accounts for one quarter of world production and is found mainly in Africa, Asia and Indonesia, where its hardiness can withstand a broader range of climates better than Arabica.",
+   "items": [
+    [
+     "Câu 54. What is the primary purpose of the text?",
+     [
+      "to explain why coffee is preferred around the world",
+      "to destroy any myths regarding the discovery of coffee",
+      "to describe how different countries use coffee",
+      "to outline how coffee became an international drink"
+     ],
+     "D"
+    ],
+    [
+     "Câu 55. According to the text, what is TRUE about coffee?",
+     [
+      "It spread to Ethiopia after being banned.",
+      "It was introduced to Europe by Dutch traders.",
+      "At some time in the past, it was prohibited.",
+      "It got its present-day form from the Ethiopians."
+     ],
+     "C"
+    ],
+    [
+     "Câu 56. What does the word “it” in paragraph 2 refer to?",
+     [
+      "coffee",
+      "legend",
+      "goatherd",
+      "berry"
+     ],
+     "A"
+    ],
+    [
+     "Câu 57. What can be inferred about the introduction of coffee to Brazil?",
+     [
+      "It travelled there through Latin America.",
+      "The plant was originally introduced as a flower.",
+      "It was brought into the country in secrecy.",
+      "It travelled there as a product of trade."
+     ],
+     "C"
+    ],
+    [
+     "Câu 58. The word “lucrative” in paragraph 2 is closest in meaning to ___.",
+     [
+      "confidential",
+      "profitable",
+      "nutritional",
+      "irrelevant"
+     ],
+     "B"
+    ],
+    [
+     "Câu 59. According to the text, what can be understood about the spread of coffee?",
+     [
+      "It took a long while to spread across the whole world.",
+      "It was limited to South America and Africa.",
+      "It created conflict in every country where it was introduced.",
+      "Most stages of its history remain obscure."
+     ],
+     "A"
+    ],
+    [
+     "Câu 60. Why is Robusta coffee plant more common in certain parts of the world?",
+     [
+      "It has more caffeine than Arabica.",
+      "It can grow in any climate.",
+      "It is considered to be better than Arabica.",
+      "It is a more resilient plant than Arabica."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 61–65. Điền câu vào đoạn văn: Building the Meccano bridge in Liverpool",
+   "instruction": "Năm câu đã bị lược khỏi bài. Chọn câu A–F phù hợp cho mỗi chỗ trống; có MỘT câu không dùng. Điền chữ cái.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "passage": "**Building the Meccano bridge in Liverpool**\n\nMeccano is an educational toy that encourages children to construct models out of metal. Anything from a robot to a bridge or a plane can be made using this toy, whose basic parts consist of long strips and flat plates of metal, together with the nuts and bolts that are needed to put them together.\n\nThe idea for Meccano began in a small shop in Liverpool in 1898, when Franck Hornby invented a construction game for his children using screws and nuts. This gave rise to the Meccano system at the very beginning of the 20th century. (61) ___. Some 66 years later, the factory here closed and production was moved to France, and later, also to China.\n\nIt was no accident therefore that Liverpool was chosen as the place where a life-size bridge made solely from pieces of Meccano would be built. The project formed part of a TV series called *James May's Toy Stories*, which featured ambitious constructions out of some of Britain's best-loved toys. (62) ___.\n\nIf the total length of Meccano used in the bridge was laid end to end, it would stretch over 5 kilometres. Around 100,000 individual pieces were needed and it took 11 weeks to build the bridge. That was the amount of time needed once the preliminary planning and design work had been done.\n\nFor the earlier stage, Liverpool University was approached by the television company and asked to run a bridge design competition. (63) ___. The winning proposal was drawn up by three of their most talented students, whose ideas were then taken forward by a structural engineering consultant and turned into professional drawings. Engineering students at Liverpool University were largely responsible for the bridge's construction assisted by members of the North East Meccano Guild. (64) ___. They also organise regular museum visits and were eager to participate in the bridge-building project.\n\nThe Meccano bridge spans a canal and is in two sections. (65) ___. One of the pair looks a bit like a canal lock gate and swings out horizontally. The other rolls out vertically and both sections meet over the middle of the canal to form a level platform. At the public opening, TV presenter James May had to walk the whole way across the bridge. He admitted to feeling nervous as a big crowd encouraged him to take his first steps. However, there was no need for concern as the bridge supported his weight without problems.\n\n**Các câu cho sẵn:**\n\n- **A.** Five teams from the School of Architecture took part in this and some excellent work was produced.\n- **B.** One of the first places where it was made was the British city of Liverpool.\n- **C.** This is a club where fans of the product get together to share ideas.\n- **D.** These are connected by a series of pulleys and work together.\n- **E.** This canal extension runs from Liverpool to Leeds and the new bridge sits five metres above it.\n- **F.** Other programmes included the building of a real house from Lego and a life-size model plane.",
+   "items": [
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "D"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Câu 66–73. Dạng đúng của từ: Acidifying the oceans",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "**Acidifying the oceans**\n\nOver recent decades, the oceans have absorbed an unprecedented amount of carbon dioxide released through the burning of fossil fuels. This has altered the water’s chemistry and resulted in it becoming (66) ___ (PROGRESS) more acidic – a process known as ocean acidification.\n\nThe future (67) ___ (IMPLY) for marine life could not be more serious, as many species will struggle to adapt fast enough to a rapidly changing habitat. This new, acidic environment is especially (68) ___ (THREAT) for animals with shells because it hinders their ability to build and maintain their protective structures. Given the interconnected nature of marine ecosystems, any depletion in one animal group could mean the (69) ___ (DETERIORATE) of all marine life.\n\nWhat is more, if the oceans continue to acidify at their current rate, the (70) ___ (DIRECT) effect on human societies is likely to be great. With less sea life populating the oceans, it is deemed (71) ___ (AVOID) that the commercial fishing industry, which countless communities around the planet depend upon as an important food source, will be hurt. Considering the range and scale of undesirable consequences associated with ocean acidification, it is unsurprising that (72) ___ (ENVIRONMENT) continue to underscore the urgency to limit carbon (73) ___ (EMIT) further, before it’s too late.",
+   "items": [
+    [
+     "Câu 66. Chỗ trống (66) ___ (PROGRESS)",
+     [
+      "progressively"
+     ]
+    ],
+    [
+     "Câu 67. Chỗ trống (67) ___ (IMPLY)",
+     [
+      "implications"
+     ]
+    ],
+    [
+     "Câu 68. Chỗ trống (68) ___ (THREAT)",
+     [
+      "threatening"
+     ]
+    ],
+    [
+     "Câu 69. Chỗ trống (69) ___ (DETERIORATE)",
+     [
+      "deterioration"
+     ]
+    ],
+    [
+     "Câu 70. Chỗ trống (70) ___ (DIRECT)",
+     [
+      "indirect"
+     ]
+    ],
+    [
+     "Câu 71. Chỗ trống (71) ___ (AVOID)",
+     [
+      "unavoidable"
+     ]
+    ],
+    [
+     "Câu 72. Chỗ trống (72) ___ (ENVIRONMENT)",
+     [
+      "environmentalists"
+     ]
+    ],
+    [
+     "Câu 73. Chỗ trống (73) ___ (EMIT)",
+     [
+      "emissions"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Câu 74–80. Điền một từ vào đoạn văn: Charles Dickens' childhood experiences",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**Charles Dickens' childhood experiences**\n\nCharles Dickens was one of the greatest nineteenth-century English novelists. At the time of his death in 1870 he was a wealthy man, in (74) ___ to the poverty of his early days. His parents (75) ___ their best to look after him but were always in difficulties with money. Eventually, his father owed (76) ___ a large amount of money that he was sent to prison for three months.\n\nTwo days after his twelfth birthday, Dickens was taken away from school by his parents and made (77) ___ work in a factory to increase the family income. Factories could be dangerous places in those days and some employers were cruel. Charles was not only extremely unhappy, but also ashamed of working there, and he (78) ___ never forget that period of his life. In his novels Dickens showed just how shocking working and living conditions were.\n\nWorking in the factory affected him so deeply that he found it too painful to speak about in later life. His own wife and children knew (79) ___ at all about the unhappiness of his childhood while Dickens was still alive. However, shortly after his death, a publisher released a biography in (80) ___ Dickens' terrible childhood experiences in the factory were revealed for the first time.",
+   "items": [
+    [
+     "Câu 74. Chỗ trống (74) ___",
+     [
+      "contrast"
+     ]
+    ],
+    [
+     "Câu 75. Chỗ trống (75) ___",
+     [
+      "did/tried"
+     ]
+    ],
+    [
+     "Câu 76. Chỗ trống (76) ___",
+     [
+      "such"
+     ]
+    ],
+    [
+     "Câu 77. Chỗ trống (77) ___",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Câu 78. Chỗ trống (78) ___",
+     [
+      "would/could"
+     ]
+    ],
+    [
+     "Câu 79. Chỗ trống (79) ___",
+     [
+      "nothing"
+     ]
+    ],
+    [
+     "Câu 80. Chỗ trống (80) ___",
+     [
+      "which"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 81–90. Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào từ 3 đến 6 từ. Viết cả câu.",
+   "items": [
+    [
+     "Câu 81. I find driving on the left in England very strange. (ACCUSTOMED)\n→ I ___ on the left in England.",
+     "I",
+     [
+      "I am not accustomed to driving on the left in England.",
+      "I'm not accustomed to driving on the left in England.",
+      "I am not yet accustomed to driving on the left in England.",
+      "I'm not yet accustomed to driving on the left in England."
+     ]
+    ],
+    [
+     "Câu 82. They have had reports that the President is paying a visit to Ho Chi Minh City. (BE)\n→ The President ___ a visit to Ho Chi Minh City.",
+     "The President",
+     [
+      "The President has been reported to be paying a visit to Ho Chi Minh City.",
+      "The President is reported to be paying a visit to Ho Chi Minh City."
+     ]
+    ],
+    [
+     "Câu 83. They were supposed to publish my book this month but it's been delayed. (DUE)\n→ Although my book ___ this month, it's been delayed.",
+     "Although my book",
+     [
+      "Although my book was due to be published this month, it's been delayed.",
+      "Although my book was due to come out this month, it's been delayed.",
+      "Although my book was due out this month, it's been delayed."
+     ]
+    ],
+    [
+     "Câu 84. You should avoid being connected with the rumours going around, or you will end up in deep water. (DISTANCE)\n→ You had ___ the rumours going around, or you will end up in deep water.",
+     "You had",
+     [
+      "You had better distance yourself from the rumours going around, or you will end up in deep water."
+     ]
+    ],
+    [
+     "Câu 85. Information about the new opening time was sent to all customers last week. (INFORMED)\n→ All customers ___ in the opening time last week.",
+     "All customers",
+     [
+      "All customers were informed of the change in the opening time last week.",
+      "All customers were informed about the change in the opening time last week.",
+      "All customers were informed of the changes in the opening time last week.",
+      "All customers were informed about the changes in the opening time last week."
+     ]
+    ],
+    [
+     "Câu 86. She realised she’d lost her keys as soon as she arrived home. (HAD)\n→ No sooner ___ she realised she’d lost her keys.",
+     "No sooner",
+     [
+      "No sooner had she arrived home than she realised she'd lost her keys.",
+      "No sooner had she got home than she realised she'd lost her keys."
+     ]
+    ],
+    [
+     "Câu 87. We all agreed with my father’s proposal apart from Joy. (EXCEPTION)\n→ With ___, we all agreed with my father’s proposal.",
+     "With",
+     [
+      "With the exception of Joy, we all agreed with my father's proposal."
+     ]
+    ],
+    [
+     "Câu 88. The author was extremely happy when he knew how much influence his writings had on later generations. (OVER)\n→ The author ___ the extent of his writings’ influence on later generations.",
+     "The author",
+     [
+      "The author was over the moon about the extent of his writings' influence on later generations.",
+      "The author was over the moon at the extent of his writings' influence on later generations.",
+      "The author was over the moon to learn the extent of his writings' influence on later generations.",
+      "The author was over the moon to know the extent of his writings' influence on later generations."
+     ]
+    ],
+    [
+     "Câu 89. Fortunately, the doctor said that I was completely healthy. (BILL)\n→ Fortunately, I was ___ by the doctor.",
+     "Fortunately, I was",
+     [
+      "Fortunately, I was given a clean bill of health by the doctor."
+     ]
+    ],
+    [
+     "Câu 90. It's mostly thanks to John that the project succeeded. (CREDIT)\n→ It's John who should ___ of the project.",
+     "It's John who should",
+     [
+      "It's John who should take the credit for the success of the project.",
+      "It's John who should get the credit for the success of the project.",
+      "It's John who should be given the credit for the success of the project.",
+      "It's John who should take credit for the success of the project.",
+      "It's John who should get credit for the success of the project.",
+      "It's John who should be given credit for the success of the project."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E6": {
+   "3": {
+    "hint": "Tìm câu chứa it ở đoạn 2 và xem danh từ nào vừa được nhắc tới ngay trước đó (thứ được đưa từ Ethiopia sang Yemen)."
+   }
+  }
+ }
+}

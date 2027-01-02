@@ -1,0 +1,77 @@
+{
+ "lesson": "[TP. Hồ Chí Minh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – ĐHQG TP.HCM (Phổ thông Năng khiếu – ĐHQG TP.HCM)",
+ "description": "Đề chính thức tuyển sinh lớp 10 Trường Phổ thông Năng khiếu (ĐHQG TP.HCM) năm 2025 (năm học 2025–2026), môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, đọc điền từ, điền một từ, đọc hiểu (tìm đoạn, nối câu, True/False/Not Given, tóm tắt), điền đoạn vào bài, dạng đúng của từ, tìm và sửa lỗi, viết lại câu với từ cho sẵn; đề gốc 150 phút, 130 câu, không có phần nghe.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Language use – Grammar and vocabulary (câu 1–40). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Language use – Guided cloze 1 (câu 41–50). Đọc điền từ: Black Mirror"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Language use – Guided cloze 2 (câu 51–60). Đọc điền từ: The Mohana fishermen"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Language use – Open cloze 1 (câu 61–70). Điền một từ: African American newspapers in the 1930s"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Language use – Open cloze 2 (câu 71–80). Điền một từ: The Japanese sword"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Passage 1 (câu 81–85). Tìm đoạn chứa thông tin: The Science Behind 'Cute Aggression'"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Passage 1 (câu 86–88). Nối phần kết câu: The Science Behind 'Cute Aggression'"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Passage 2 (câu 89–92). True / False / Not Given: Why we find human-like robots and dolls so creepy"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Passage 2 (câu 93–96). Hoàn thành tóm tắt: Why we find human-like robots and dolls so creepy"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Passage 2 (câu 97–98). Đọc hiểu: Why we find human-like robots and dolls so creepy"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Passage 3 (câu 99–105). Điền đoạn vào bài: Anne Frank's Diaries"
+  },
+  {
+   "file": "E12_dien_tu.json",
+   "type": "wordbank",
+   "title": "Writing – Word formation (câu 106–115). Dạng đúng của từ: AI and surveillance"
+  },
+  {
+   "file": "E13_dien_tu.json",
+   "type": "wordbank",
+   "title": "Writing – Error correction (câu 116–120). Tìm và sửa lỗi sai trong đoạn văn: Environmental laws"
+  },
+  {
+   "file": "E14_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Sentence transformation (câu 121–130). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

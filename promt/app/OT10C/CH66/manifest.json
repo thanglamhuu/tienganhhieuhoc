@@ -1,0 +1,47 @@
+{
+ "lesson": "[Tây Ninh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Tây Ninh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Tây Ninh năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 05/6/2025): trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi, dạng đúng của từ, đọc hiểu, nối thông tin với đoạn, đọc điền từ, điền một từ và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Lexico-grammar – Part 1 (câu 21–30). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Part 2 (câu 31–35). Tìm và sửa lỗi sai trong đoạn văn: Natural wonders of Japan"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Part 3 (câu 36–45). Dạng đúng của từ: City life"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 1 (câu 46–51). Đọc hiểu: The Rise of Bubble Tea"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 2 (câu 52–60). Nối thông tin với đoạn: Healthy Habits: A Family Affair"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 3 (câu 61–65). Đọc điền từ: The Ultimate Teen Music Mash-Up"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 4 (câu 66–75). Điền một từ vào đoạn văn: Green habits"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part 1 (câu 76–80). Viết lại câu"
+  }
+ ]
+}

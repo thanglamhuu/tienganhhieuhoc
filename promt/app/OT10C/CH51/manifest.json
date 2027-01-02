@@ -1,0 +1,52 @@
+{
+ "lesson": "[Ninh Thuận] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Ninh Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Ninh Thuận năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (khóa ngày 07/6/2025): điền một từ, dạng đúng của từ, đọc điền từ và điền câu, đọc hiểu, sắp xếp câu, viết lại câu với từ cho sẵn và viết lại câu; đề gốc 120 phút, không có phần nghe (đã bỏ phần nghe và đoạn văn nêu ý kiến).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section 2 – Part 1 (câu 21–24). Điền một từ vào đoạn văn: Collecting stamps"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section 2 – Part 2 (câu 25–28). Dạng đúng của từ: Ninh Thuan nuclear power plants"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 2 – Part 4 (câu 35–40). Đọc điền từ (tờ rơi): What to do in a crisis"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 2 – Part 5 (câu 41–45). Đọc điền câu/cụm từ: Woolly mice"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 3 – Part 1 (câu 46–50). Đọc hiểu: Social and emotional changes in adolescence"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 3 – Part 2 (câu 51–60). Đọc hiểu: Artificial intelligence in e-governance"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 4 – Part 1 (câu 61–64). Sắp xếp câu thành hội thoại/đoạn văn/thư"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Section 4 – Part 2 (câu 65–68). Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section 4 – Part 3 (câu 69–72). Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": "Câu 79–80. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn trong ngoặc (không đổi dạng từ đó). Viết cả câu.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 79. It is recommended that you take water with you as wells and springs are few and far between in this area. (LEST)\n→ Travelers to this area are ___ unable to find a well or spring.",
+   "keyword": "",
+   "secondSentenceTemplate": "Travelers to this area are ______",
+   "answer": "Travelers to this area are advised to carry water lest they be unable to find a well or spring.",
+   "acceptedAnswers": [
+    "Travelers to this area are advised to carry water lest they be unable to find a well or spring.",
+    "advised to carry water lest they be unable to find a well or spring.",
+    "Travelers to this area are advised to carry water lest they should be unable to find a well or spring.",
+    "advised to carry water lest they should be unable to find a well or spring.",
+    "Travelers to this area are advised to take water with them lest they be unable to find a well or spring.",
+    "advised to take water with them lest they be unable to find a well or spring.",
+    "Travelers to this area are advised to take water with them lest they should be unable to find a well or spring.",
+    "advised to take water with them lest they should be unable to find a well or spring.",
+    "Travelers to this area are advised to bring water with them lest they be unable to find a well or spring.",
+    "advised to bring water with them lest they be unable to find a well or spring.",
+    "Travelers to this area are advised to bring water with them lest they should be unable to find a well or spring.",
+    "advised to bring water with them lest they should be unable to find a well or spring.",
+    "Travelers to this area are recommended to carry water lest they be unable to find a well or spring.",
+    "recommended to carry water lest they be unable to find a well or spring.",
+    "Travelers to this area are recommended to carry water lest they should be unable to find a well or spring.",
+    "recommended to carry water lest they should be unable to find a well or spring.",
+    "Travelers to this area are recommended to take water with them lest they be unable to find a well or spring.",
+    "recommended to take water with them lest they be unable to find a well or spring.",
+    "Travelers to this area are recommended to take water with them lest they should be unable to find a well or spring.",
+    "recommended to take water with them lest they should be unable to find a well or spring.",
+    "Travelers to this area are recommended to bring water with them lest they be unable to find a well or spring.",
+    "recommended to bring water with them lest they be unable to find a well or spring.",
+    "Travelers to this area are recommended to bring water with them lest they should be unable to find a well or spring.",
+    "recommended to bring water with them lest they should be unable to find a well or spring."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)\nCụm 'be advised/recommended to V' diễn đạt lời khuyên ở dạng bị động. Liên từ 'lest' mang nghĩa 'e rằng/vì sợ rằng' và thường đi với động từ nguyên mẫu không 'to' (thức giả định) hoặc 'should + V'.",
+   "hint": "Kết hợp bị động của động từ khuyên bảo với liên từ 'lest' theo sau bởi thức giả định hoặc 'should'.",
+   "translation": "Dịch: Du khách đến khu vực này được khuyên nên mang theo nước vì sợ rằng họ sẽ không tìm được giếng hay suối."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 80. Sally became known throughout the country as a result of her popular TV series. (HOUSEHOLD)\n→ Sally ___ a result of her popular TV series.",
+   "keyword": "",
+   "secondSentenceTemplate": "Sally ______",
+   "answer": "Sally became a household name as a result of her popular TV series.",
+   "acceptedAnswers": [
+    "Sally became a household name as a result of her popular TV series.",
+    "became a household name as a result of her popular TV series.",
+    "Sally became a household word as a result of her popular TV series.",
+    "became a household word as a result of her popular TV series."
+   ],
+   "explanation": "Thành ngữ 'a household name' (hoặc 'a household word') chỉ người, thương hiệu hoặc tác phẩm được mọi người biết đến rộng rãi. Cấu trúc giữ nguyên thì quá khứ đơn 'became' của câu gốc.",
+   "hint": "Dùng thành ngữ danh từ ghép với 'household' chỉ người hoặc vật nổi tiếng khắp cả nước.",
+   "translation": "Dịch: Sally đã trở thành cái tên quen thuộc với mọi nhà nhờ loạt phim truyền hình nổi tiếng của cô."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "lesson": "[Quảng Ngãi] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ngãi",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Quảng Ngãi năm học 2025–2026, môn Tiếng Anh hệ chuyên (ngày thi 06/6/2025): đọc điền từ trắc nghiệm, điền một từ vào đoạn văn và đọc hiểu; không có phần nghe (đã bỏ phần viết tóm tắt và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part B – Reading – Section I (câu 21–30). Đọc điền từ: Computer hacking"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part B – Reading – Section II (câu 31–40). Điền một từ vào đoạn văn: Parent-teen relationships"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part B – Reading – Section III (câu 41–50). Đọc hiểu: Ocean pollution"
+  }
+ ]
+}

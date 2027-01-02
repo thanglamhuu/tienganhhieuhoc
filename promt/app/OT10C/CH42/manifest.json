@@ -1,0 +1,57 @@
+{
+ "lesson": "[Hải Dương] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hải Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Hải Dương năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 05/6/2025): trắc nghiệm từ vựng – ngữ pháp, đọc điền từ, tìm và sửa lỗi, dạng đúng của từ, điền câu vào đoạn văn, đọc điền cụm từ, đọc hiểu, viết lại câu với từ cho sẵn và viết lại câu; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài viết email và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–29. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 30–32. Đọc điền từ: A job at Wimbledon"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–35. Đọc điền từ: Weather news"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Tìm và sửa lỗi sai trong đoạn văn: Marie Curie"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–45. Dạng đúng của từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 46–50. Điền câu vào đoạn văn: World Book Day"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–60. Đọc điền cụm từ / câu: Technology in the classroom"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 61–70. Đọc hiểu: Blue spaces"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 71–72. Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 73–75. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Câu 71–72. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai cho nghĩa tương tự câu thứ nhất, dùng từ in hoa trong ngoặc (không đổi từ đó), phần thêm vào KHÔNG QUÁ NĂM từ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 71. She decided to lose some weight for fear of chronic diseases. (PROMPTED)\n→ The fear of chronic diseases ___ some weight.",
+   "keyword": "",
+   "secondSentenceTemplate": "The fear of chronic diseases ______",
+   "answer": "The fear of chronic diseases prompted her to lose some weight.",
+   "acceptedAnswers": [
+    "The fear of chronic diseases prompted her to lose some weight.",
+    "prompted her to lose some weight."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hải Dương, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/6/2025)\nCấu trúc 'prompt somebody to do something' diễn tả việc gì đó thúc đẩy hoặc khiến ai quyết định làm gì. Câu gốc ở quá khứ nên dùng 'prompted'.",
+   "hint": "Dùng cấu trúc động từ gợi ý/thúc đẩy ai đó làm gì ở thì quá khứ đơn.",
+   "translation": "Dịch: Nỗi lo mắc các bệnh mãn tính đã thúc đẩy cô ấy giảm cân."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 72. It was wrong of the prosecution lawyer to make negative influence on the jury about her. (PREJUDICED)\n→ The prosecution lawyer should not ___ her.",
+   "keyword": "",
+   "secondSentenceTemplate": "The prosecution lawyer should not ______",
+   "answer": "The prosecution lawyer should not have prejudiced the jury against her.",
+   "acceptedAnswers": [
+    "The prosecution lawyer should not have prejudiced the jury against her.",
+    "have prejudiced the jury against her.",
+    "The prosecution lawyer shouldn't have prejudiced the jury against her."
+   ],
+   "explanation": "'Should not have + V3/ed' dùng để phê phán việc lẽ ra không nên làm trong quá khứ. Cụm 'prejudice somebody against somebody/something' có nghĩa là làm ai có thành kiến tiêu cực với đối tượng nào.",
+   "hint": "Dùng động từ khiếm khuyết phê phán hành động đã xảy ra trong quá khứ kết hợp cụm định kiến chống lại ai.",
+   "translation": "Dịch: Công tố viên lẽ ra không nên khiến bồi thẩm đoàn có thành kiến chống lại cô ấy."
+  }
+ ]
+}

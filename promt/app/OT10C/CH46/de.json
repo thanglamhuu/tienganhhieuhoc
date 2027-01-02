@@ -1,0 +1,597 @@
+{
+ "lesson": "[Kon Tum] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Kon Tum",
+ "order": 46,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Kon Tum năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi, dạng đúng của từ, điền một từ, đọc hiểu, đọc chọn đoạn, điền câu vào đoạn văn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Kon Tum 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “UBND TỈNH KON TUM – SỞ GIÁO DỤC VÀ ĐÀO TẠO – KỲ THI TUYỂN SINH 10 NĂM HỌC 2025 – 2026, Môn: TIẾNG ANH (Chuyên), Thời gian: 150 phút, Ngày thi: 04/06/2025 – ĐỀ CHÍNH THỨC (Đề thi gồm 14 trang)” → gắn nhãn chính thức, đúng là đề Tiếng Anh CHUYÊN.",
+  "PDF có lớp chữ: chép theo chữ trích bằng PyMuPDF; gạch chân câu 1–2 (phát âm) xem trên ảnh trang 3. Mỗi section đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Không có hướng dẫn chấm của Sở và không có lời giải tham khảo → tự giải toàn bộ (đáp án tự giải). Câu điền từ, viết lại câu: đưa thêm các biến thể đúng.",
+  "Bỏ câu 1 (phát âm: ec<u>o</u>system /əʊ/, techn<u>o</u>logy /ɒ/, econ<u>o</u>mic /ɒ/, <u>o</u>rientation /ɔː/): hai phương án A và D cùng khác B, C → không chắc một đáp án.",
+  "Use of Language Part 2 (tìm và sửa 10 lỗi theo dòng): bỏ cột số dòng, viết dạng điền 2 ô theo thứ tự lỗi. Bộ 10 lỗi tự xác định: exposing→exposed, self-express→self-expression, great→greater, (Researches) have showed→(Research has) shown (nhận cả hai cách ghi), how reading→how to read, following→to follow, mathematics→mathematical, Participate→Participating, universe→universal, with→into. Phân vân: “sets up time” (tự nhiên hơn là “sets aside time”) không tính là lỗi vì đề nói đúng 10 lỗi.",
+  "Reading Part 3 (chọn đoạn A–D) soạn dạng trắc nghiệm 4 phương án là tên 4 đoạn. Reading Part 4 (điền câu A–G, có ví dụ 00 = E) soạn dạng điền chữ cái vì có 7 câu cho sẵn; danh sách câu đặt cuối đoạn văn. Câu F của đề in thiếu chữ (“…more important than catching”) → giữ nguyên (là câu thừa).",
+  "Sửa lỗi gõ hiển nhiên trong bài Reading Part 1: “there have no water disposal costs” → “there are no water disposal costs”; “a (n)” → “a(n)” ở câu 28.",
+  "Bỏ I. LISTENING (câu 1–15) vì không có file nghe. Bỏ Writing Part 2 (bài luận ít nhất 150 từ: học sinh có nên dùng AI như ChatGPT làm bài tập) vì là bài viết tự do.",
+  "Bỏ cả bài Use of Language Part 2 (câu 16–25, sửa 10 lỗi): không có đáp án, bộ 10 lỗi tự xác định chưa chắc (có thể lệch thứ tự ô)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Use of Language – Part 1 (câu 2–4). Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Câu 2: chọn từ có phần gạch chân phát âm khác; câu 3–4: chọn từ có trọng âm chính khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 2. (Phát âm) Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "con<u>s</u>iderable",
+      "repre<u>s</u>ent",
+      "atmo<u>s</u>phere",
+      "cu<u>s</u>tomer"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. (Trọng âm) Chọn từ có trọng âm chính khác.",
+     [
+      "feature",
+      "reserve",
+      "burden",
+      "railroad"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. (Trọng âm) Chọn từ có trọng âm chính khác.",
+     [
+      "combination",
+      "academic",
+      "scientific",
+      "astronomy"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Use of Language – Part 1 (câu 5–15). Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 5. Traveling abroad is an excellent way to ___ different cultures.",
+     [
+      "integrate",
+      "explore",
+      "watch",
+      "practice"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. City planners should create more walking ___ in urban areas to promote a healthier lifestyle among residents.",
+     [
+      "ways",
+      "routes",
+      "paths",
+      "alleys"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. This job requires strong ___ skills as you have to do many things at the same time.",
+     [
+      "multitasking",
+      "IT",
+      "teamwork",
+      "problem-solving"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. We hired a ___ to take pictures of the farm from the sky.",
+     [
+      "3D printing technician",
+      "vertical farmer",
+      "drone pilot",
+      "virtual security guard"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Air, food and water are ___ to human beings.",
+     [
+      "unquestionable",
+      "indispensable",
+      "undeniable",
+      "indebted"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. You will have to ___ if you want to pass the final exam.",
+     [
+      "pull your socks up",
+      "work miracles",
+      "take the trouble",
+      "have a hand in"
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. By the time you receive this letter, I ___ for Quang Ngai.",
+     [
+      "have left",
+      "will have left",
+      "would have left",
+      "will leave"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. She has a collection of ___ coins.",
+     [
+      "old valuable Vietnamese",
+      "old Vietnamese valuable",
+      "valuable Vietnamese old",
+      "valuable old Vietnamese"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. Earl was one of the first American artists ___ landscapes.",
+     [
+      "painting",
+      "painted",
+      "to paint",
+      "for painting"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. The higher the pollution becomes, ___ animals lose their natural habitats.",
+     [
+      "many",
+      "more",
+      "the more",
+      "the most"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. The teacher recommended that he ___ his composition as soon as possible.",
+     [
+      "finish writing",
+      "finished writing",
+      "should finish to write",
+      "finishes writing"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Use of Language – Part 3 (câu 26–30). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 26. The effective operation of the social services depends on ___ qualified social workers. (PROFESSION)",
+     [
+      "professionally"
+     ]
+    ],
+    [
+     "Câu 27. The United States of America is an increasingly ___ society with residents from all over the world. (CULTURE)",
+     [
+      "multicultural"
+     ]
+    ],
+    [
+     "Câu 28. She's a(n) ___ teacher who makes learning fun. (ENTHUSE)",
+     [
+      "enthusiastic"
+     ]
+    ],
+    [
+     "Câu 29. Good job opportunities seem to be a main ___ for many people who choose to live in the city. (PRIORITIZE)",
+     [
+      "priority"
+     ]
+    ],
+    [
+     "Câu 30. Whatever happens, don't let this failure ___ you. (HEART)",
+     [
+      "dishearten"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Reading – Part 1 (câu 1–5). Điền một từ vào đoạn văn: Biodiesel from algae oil",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "We all want to live in a clean and green world and breathe fresh (1) ___. For this kind of environment, we desperately need a fossil fuel-free world. Scientists are toiling hard to come up (2) ___ alternative fuels which can replace conventional ones. One such study was presented at the 237th National Meeting of the American Chemical Society. This study throws interesting light on the first economical, eco-friendly process to (3) ___ algae oil into biodiesel fuel. The scientists are quite hopeful that one day America will become independent from fossil fuels. Ben Wen is the lead researcher of this study and vice president of United Environment and Energy LLC, Horseheads, New York. (4) ___ to him, “This is the first economical way to produce biodiesel from algae oil. It (5) ___ much less than conventional processes because you would need a much smaller factory, there are no water disposal costs, and the process is considerably faster.”",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "air"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "with"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "convert/turn/transform/change/make"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "According"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "costs"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – Part 2 (câu 6–10). Đọc hiểu: Invisible culture",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "In most discussions of cultural diversity, attention has focused on visible explicit aspects of culture, such as languages, dresses, foods, religions, music, and social rituals. Although they are important, these visible expressions of culture, which are taught deliberately and learned consciously, are only the tip of the iceberg of culture. Much of culture is taught and learned implicitly, or outside awareness. Thus, neither cultural insiders nor cultural outsiders are aware that certain invisible aspects of their culture exist.\n\nInvisible elements of culture are important to us. For example, how long we can be late before being impolite, what topics we should avoid in a conversation, how we show interest or attention through listening behaviour, what we consider beautiful or ugly. These are all aspects of culture that we learn and use without being aware of it. When we meet other people whose invisible cultural assumptions differ from those we have learned implicitly, we usually do not recognize their behaviours as cultural in origin.\n\nDifferences in invisible culture can cause problems in cross-cultural relations. Conflicts may arise when we are unable to recognize others’ behavioural differences as cultural rather than personal. We tend to misinterpret that we are experiencing cultural rather than individual differences.\n\nFormal organizations and institutions such as schools, hospitals, workplaces, governments, and the legal systems are collection sites for invisible cultural misunderstandings. For example, if we met a man in a courthouse who was wearing exotic clothes, speaking a language other than ours, and carrying food that looked strange, we would not assume that we understood his thoughts and feelings or that he understood ours. Yet when such a man is dressed similarly to us, speaks our language, and does not differ from us in other obvious ways, we may fail to recognize the invisible cultural differences between us. As a result, mutual misunderstandings may arise.",
+   "items": [
+    [
+     "Câu 6. What is the main purpose of the passage?",
+     [
+      "To explain the importance of invisible aspects of culture.",
+      "To describe cultural diversity as an unavoidable feature of the modern society.",
+      "To explain why cross-cultural conflicts occur.",
+      "To point out that much of culture is learned consciously and formally."
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The phrase “the tip of the iceberg” in paragraph 1 means that ___.",
+     [
+      "other cultures seem too cold to us",
+      "visible aspects of culture are learned in formal environment",
+      "we usually focus on the highest forms of culture",
+      "most aspects of culture cannot be seen"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. The word “those” in paragraph 2 refers to ___.",
+     [
+      "people from a different culture",
+      "topics that should be avoided",
+      "people who speak a different language",
+      "invisible cultural assumptions"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. It can be inferred from paragraph 3 that conflicts arise when ___.",
+     [
+      "people think cultural differences are personal",
+      "people compete with those from other cultures",
+      "one culture is more invisible than another culture",
+      "some people recognize more cultural differences than others"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Which of the following conclusions does the passage support?",
+     [
+      "Cultural diversity has nothing to do with such aspects as languages, religions and foods.",
+      "Misunderstandings often result from different cultural behaviours to the same things.",
+      "Schools are one of the places where the cultural differences hardly cause problems.",
+      "Behavioural differences should be considered something personal and subjective."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Reading – Part 3 (câu 11–20). Đọc bài và chọn đoạn A–D: Food",
+   "instruction": "Đọc bài gồm bốn đoạn A–D. Mỗi nội dung dưới đây được nhắc đến trong đoạn nào? Mỗi đoạn có thể được chọn nhiều lần.",
+   "passage": "**A. Monosodium Glutamate**\n\nGood food is one of life’s pleasures and even 1,200 years ago, oriental cooks knew that food tasted better when prepared with a soup stock made from a type of seaweed. But it was only in 1908 that Japanese scientists identified the ingredient responsible for enhancing flavour.\n\nThat ingredient is known today by its scientific name, monosodium glutamate. It is often referred to as MSG and it is an amino acid found in virtually all foods. The bound glutamate content increases during ripening, bringing out a fuller taste in many foods and is made as a flavour enhancer by a fermentation process similar to that used for making soy sauce and vinegar.\n\nPeople have long known about the four basic tastes - sweet, sour, salty, and bitter. But now a fifth basic taste called umami has been recognized. This is imparted to foods by glutamate and is responsible for the savoury taste of many foods, such as tomatoes and cheese.\n\n**B. Organic Food & Business!**\n\nOrganic farmers pride themselves on fostering sustainable agriculture, but it remains to be seen if the industry’s rapid growth is in fact sustainable. One challenge facing the industry is to bring the price of organic products more in line with those of conventional products. The price of organic ingredients is improving but demand still outpaces supply. However, supply issues are overshadowed by the fact that the organic foods sector continues to grow faster than the food industry as a whole, fundamentally due to the natural alliance between organic crops and processed foods. Firstly, organic foods earmarked for processing do not have to be as cosmetically perfect as their fresh counterparts. In addition, freezing or tinning reduces many of the shelf-life problems associated with fresh produce. It was only a question of time before mainstream food companies woke up to these synergies.\n\nThe pioneers of the organic food industry view the growing presence of major food companies in their markets as a mixed blessing. Many smaller companies fear that the ideals of organic agriculture will be compromised. Others think major food companies will help persuade consumers to buy organic products through the power of their branding.\n\n**C. Chillis**\n\nCapsicums, commonly known as chillis, come in all dimensions and colours from the tiny, pointed, extremely hot, bird’s eye chillis, to the large, mild, fleshy peppers like the Anaheim. Indigenous to Central and South America, and the West Indies, they were cultivated long before the Spanish conquest, which was the eventual cause of their introduction to Europe. Chillis along with tomatoes, avocados, vanilla and chocolate changed the flavours of the known world. Today, there are around 400 different varieties of chillis grown. They are easy to cultivate and are one of the world’s most widely distributed crops, available for sale at most food outlets.\n\nIn 1902, a method was developed for measuring the strength of a given variety of capsicum, ranking it on a predetermined scale. This originally meant tasting the peppers, but nowadays it can be done more accurately with the help of computers to rate the peppers in units to indicate parts per millions of capsaicin. This potent chemical not only causes the fiery sensation, but also triggers the brain to produce endorphins, natural painkillers that promote a sense of well-being.\n\n**D. Writing about Cooking**\n\nTwo cookery writers are often credited with the present revival of interest in food and cooking. Elizabeth David discovered her taste for good food when she lived with a French family for two years. After returning to England, she learnt to cook so that she could reproduce some of the food that she had come to appreciate in France. Her first book appeared when rationing was still in force after the war and most of the ingredients she had so lovingly described were not available. At the time her book was read rather than used, and it created a yearning for good ingredients and for a way of life that saw more in food than mere sustenance. Her later books confirmed her position as the most inspirational and influential cookery writer in the English language. She shared with Jane Grigson an absorbing interest in the literature of cookery.\n\nJane Grigson was brought up in the north-east of England, where there is a strong tradition of good eating, but it was not until she began to spend time in France that she became really interested in food. She was renowned for her fine writing on food and cookery, often catching the imagination with a deftly chosen fragment of history or poetry, but never failing to explain the ‘why’ as well as the ‘how’ of cookery.",
+   "items": [
+    [
+     "Câu 11. In which section is this mentioned: a group of foods that changed the way an area of the world cooked?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. In which section is this mentioned: a period of time when access to food was restricted?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. In which section is this mentioned: a comparison of the process of producing a substance with that used for some other foods, too?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. In which section is this mentioned: the global popularity of a particular food?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. In which section is this mentioned: an interest in discovering more about unfamiliar types of food?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. In which section is this mentioned: the discrepancy between the amount of a type of food produced and the demand for it?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. In which section is this mentioned: a substance that reinforces the savoury aspect of food?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. In which section is this mentioned: a way of determining the strength of a foodstuff?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. In which section is this mentioned: using literary forms to talk about food dishes?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. In which section is this mentioned: worries about the ethical future of a food industry?",
+     [
+      "Monosodium Glutamate",
+      "Organic Food & Business!",
+      "Chillis",
+      "Writing about Cooking"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Reading – Part 4 (câu 21–25). Điền câu vào đoạn văn: Somebody is watching you",
+   "instruction": "Chọn câu A–G phù hợp cho mỗi chỗ trống (21–25); có một câu thừa, câu E đã dùng cho ví dụ (00). Điền chữ cái.",
+   "passage": "**SOMEBODY IS WATCHING YOU**\n\nThe first CCTV cameras appeared in Britain in 1953, and by the 1960s there were already a few cameras in major streets in London. (00) **E**. There’s one camera for every fourteen people. The cameras are there to film dangerous or illegal behaviours.\n\nWith new software they can automatically recognize the faces of known criminals, and a new kind of CCTV in the Netherlands can detect angry voices and automatically warn the police of trouble. (21) ___. Every time we go into a shop, or use a cash point machine, or travel on public transport a camera records our actions.\n\nThe amount of surveillance in towns and cities across Britain is increasing. Some goods in shops now have RFID (Radio Frequency Identification) tags attached to them. When you pick up one of these items, the RFID tag sends a radio message to a CCTV camera and the camera starts filming you. (22) ___.\n\nCameras and tags are not the only ways of monitoring our actions. Every time you make or receive a call on your mobile phone, the phone company knows the number of the phone you are calling and how long the call lasts. (23) ___. The police often use this information when they're investigating serious crimes.\n\nAnd what about satellites? Are they watching us from space? How much can they see? Anybody with a computer can download Google Earth and get satellite photos of the entire world. (24) ___.\n\nEven when you are at home, you are not necessarily safe from surveillance. When you use your computer to visit websites, you are probably sending and receiving cookies without realizing it. Cookies transfer information from your computer to the website and, in theory, could record which websites you visit. Or perhaps somebody has secretly installed a keystroke logging program on your computer. (25) ___. Modern technology is making it easier and easier to stay in contact, but it is also making it nearly impossible for us to hide.\n\n---\n\n**Các câu cho sẵn (E đã dùng cho ví dụ 00):**\n\nA. These record every letter that you type on the keyboard: your passwords, your e-mails, your bank account numbers and more\n\nB. Perhaps, governments are using even more powerful satellites to watch their citizens.\n\nC. But these cameras don’t just watch criminals; they watch all of us, almost all of the time\n\nD. Shops say that this technology helps to catch shoplifters - but only by treating everybody as a potential criminal.\n\nE. Today, there are more than four million CCTV cameras across the country\n\nF. It is clear that personal privacy is more important than catching\n\nG. It is even possible to work out your exact location.",
+   "items": [
+    [
+     "Câu 21. Chỗ trống (21) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 22. Chỗ trống (22) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___",
+     [
+      "A"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Writing – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. I realized how much I loved Kon Tum after I had left it.",
+     "Only after",
+     [
+      "Only after I had left Kon Tum did I realize how much I loved it.",
+      "Only after I left Kon Tum did I realize how much I loved it.",
+      "Only after leaving Kon Tum did I realize how much I loved it.",
+      "Only after having left Kon Tum did I realize how much I loved it.",
+      "Only after I had left Kon Tum did I realise how much I loved it.",
+      "Only after I left Kon Tum did I realise how much I loved it.",
+      "Only after leaving Kon Tum did I realise how much I loved it.",
+      "Only after I had left it did I realize how much I loved Kon Tum."
+     ]
+    ],
+    [
+     "Câu 2. People think that the company is planning a new advertising campaign.",
+     "The company",
+     [
+      "The company is thought to be planning a new advertising campaign."
+     ]
+    ],
+    [
+     "Câu 3. You may be very intelligent, but you should be careful about this test.",
+     "No matter how",
+     [
+      "No matter how intelligent you may be, you should be careful about this test.",
+      "No matter how intelligent you are, you should be careful about this test.",
+      "No matter how intelligent you might be, you should be careful about this test."
+     ]
+    ],
+    [
+     "Câu 4. “You didn’t pay attention to what I said,” the teacher said to the boy.",
+     "The teacher accused",
+     [
+      "The teacher accused the boy of not paying attention to what he had said.",
+      "The teacher accused the boy of not paying attention to what she had said.",
+      "The teacher accused the boy of not having paid attention to what he had said.",
+      "The teacher accused the boy of not having paid attention to what she had said.",
+      "The teacher accused the boy of not paying attention to what he said.",
+      "The teacher accused the boy of not paying attention to what she said."
+     ]
+    ],
+    [
+     "Câu 5. They constantly encouraged her, which made her job easier.",
+     "Their",
+     [
+      "Their constant encouragement made her job easier.",
+      "Their constant encouragement of her made her job easier."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Writing – Part 1 (câu 6–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào KHÔNG QUÁ NĂM TỪ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 6. My brother gets on well with his classmates. (TERMS)\n→ My brother is ___ his classmates.",
+     "My brother is",
+     [
+      "My brother is on good terms with his classmates."
+     ]
+    ],
+    [
+     "Câu 7. My sister got some builders to repair and decorate her house this summer. (UP)\n→ My sister ___ by some builders this summer.",
+     "My sister",
+     [
+      "My sister had her house done up by some builders this summer.",
+      "My sister got her house done up by some builders this summer."
+     ]
+    ],
+    [
+     "Câu 8. It's possible that someone stole your purse when we were in the restaurant. (MIGHT)\n→ Your purse ___ when we were in the restaurant.",
+     "Your purse",
+     [
+      "Your purse might have been stolen when we were in the restaurant."
+     ]
+    ],
+    [
+     "Câu 9. In the next few years, we’ll probably hear more about the environmental issues. (LIKELY)\n→ In the next few years, we ___ more about the environmental issues.",
+     "In the next few years, we",
+     [
+      "In the next few years, we are likely to hear more about the environmental issues.",
+      "In the next few years, we're likely to hear more about the environmental issues."
+     ]
+    ],
+    [
+     "Câu 10. She managed to catch the bus at the last possible moment. (TEETH)\n→ She managed to catch the bus by ___.",
+     "She managed to catch the bus by",
+     [
+      "She managed to catch the bus by the skin of her teeth."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E4": {},
+  "E5": {},
+  "E8": {}
+ }
+}

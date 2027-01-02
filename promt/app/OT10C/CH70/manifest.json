@@ -1,0 +1,82 @@
+{
+ "lesson": "[Đồng Nai] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đồng Nai",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đồng Nai năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, trắc nghiệm từ vựng – ngữ pháp, cụm động từ, tìm lỗi sai, dạng đúng của từ, điền một từ, đọc điền từ, điền đoạn vào bài, Yes/No/Not Given, hoàn thành tóm tắt, sắp xếp câu, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, 96 câu, không có phần nghe (đã bỏ đoạn văn viết tự do).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–3. Ngữ âm: phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–5. Ngữ âm: trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–20. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Cụm động từ (chọn trong khung)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 31–40. Dạng đúng của từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–47. Điền một từ vào đoạn văn: Fit for sports"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 48–57. Đọc điền từ: Food for astronauts"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 58–64. Điền đoạn vào bài: Timing a talk"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 65–68. Yes / No / Not Given: Attitudes to language"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 69–71. Hoàn thành tóm tắt: Attitudes to language"
+  },
+  {
+   "file": "E12_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 72. Đọc hiểu: Attitudes to language"
+  },
+  {
+   "file": "E13_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 73–75. Sắp xếp câu thành đoạn hội thoại / đoạn văn"
+  },
+  {
+   "file": "E14_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 76–85. Viết lại câu"
+  },
+  {
+   "file": "E15_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 86–95. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

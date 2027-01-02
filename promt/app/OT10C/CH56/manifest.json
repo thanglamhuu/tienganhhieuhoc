@@ -1,0 +1,62 @@
+{
+ "lesson": "[Quảng Ninh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ninh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long (Sở GD&ĐT Quảng Ninh) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, điền tiểu từ, dạng từ, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Lexico-grammar – Part 1 (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Lexico-grammar – Part 2 (câu 21–25). Tìm lỗi sai trong câu"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "B. Lexico-grammar – Part 3 (câu 26–30). Điền tiểu từ (giới từ / trạng từ)"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "B. Lexico-grammar – Part 4 (câu 31–39). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Reading – Part 1 (câu 1–7). Đọc điền từ: Translation technology"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Reading – Part 2 (câu 8–14). Điền một từ vào đoạn văn: Confidence tricks"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Reading – Part 3 (câu 15–22). Đọc hiểu: A history of energy use"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Reading – Part 4 (câu 23–27). Chọn tiêu đề cho đoạn văn: Food advertising on children"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Reading – Part 4 (câu 28–30). Yes / No / Not Given: Food advertising on children"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "D. Writing – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "D. Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

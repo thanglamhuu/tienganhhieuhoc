@@ -1,0 +1,62 @@
+{
+ "lesson": "[Hải Phòng] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hải Phòng",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên thành phố Hải Phòng năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: dạng đúng của từ, giới từ – tiểu từ, tìm và sửa lỗi, điền một từ, viết lại câu, viết lại câu với từ cho sẵn, ngữ âm, trắc nghiệm từ vựng – ngữ pháp, đọc điền từ, sắp xếp câu và đọc hiểu; đề gốc 150 phút (trên web không có phần nghe).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section One – Part Two I (câu 1–10). Dạng đúng của từ"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section One – Part Two II (câu 1–10). Giới từ và tiểu từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section One – Part Two III (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Route 66"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section One – Part Three (câu 1–10). Điền một từ vào đoạn văn: Antibiotics"
+  },
+  {
+   "file": "E5_viet_lai.json",
+   "type": "keyword",
+   "title": "Section One – Part Four I (câu 1–10). Viết lại câu"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Section One – Part Four II (câu 1–5). Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part One (câu 1–10). Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part Two (câu 11–30). Từ vựng, ngữ pháp, giao tiếp và từ gần nghĩa"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part Three I (câu 31–40). Đọc điền từ: Smart contact lenses"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part Three II (câu 41–45). Sắp xếp câu thành đoạn hội thoại / đoạn văn"
+  },
+  {
+   "file": "E11_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part Three III (câu 46–55). Đọc hiểu: The fall of the Roman Empire"
+  }
+ ]
+}

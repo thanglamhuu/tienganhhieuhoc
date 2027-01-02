@@ -1,0 +1,54 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng mệnh đề quan hệ xác định hoặc không xác định để nối hai câu có cùng chủ ngữ chỉ người.",
+  "explain": "Câu dùng đại từ quan hệ 'who' (hoặc 'that' trong mệnh đề xác định) để thay thế cho 'He' và nối thông tin về Robert Pattinson. Cũng có thể chèn mệnh đề quan hệ giữa chủ ngữ và động từ chính.",
+  "alt": [
+   "Robert Pattinson is a British actor that plays Edward Cullen in the Twilight saga.",
+   "Robert Pattinson, who plays Edward Cullen in the Twilight saga, is a British actor."
+  ],
+  "vi": "Robert Pattinson là một nam diễn viên người Anh, người đóng vai Edward Cullen trong loạt phim Chạng vạng."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng động từ tường thuật 'threaten' với cấu trúc phủ định nguyên mẫu có 'to' kèm mệnh đề điều kiện.",
+  "explain": "Động từ 'threaten' đi với 'not to + V' để diễn tả lời đe dọa không làm gì. Khi chuyển sang câu gián tiếp, thì và đại từ được lùi phù hợp, có thể dùng 'if + phủ định' hoặc 'unless + khẳng định'.",
+  "alt": [
+   "The manager threatened not to select Brian for the team if he did not train harder.",
+   "The manager threatened not to select Brian for the team unless he trained harder."
+  ],
+  "vi": "Người quản lý đã đe dọa sẽ không chọn Brian vào đội nếu anh ấy không tập luyện chăm chỉ hơn."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển từ hiện tại hoàn thành phủ định với 'for' sang mẫu câu 'It has been + khoảng thời gian + since + S + V-ed'.",
+  "explain": "Cấu trúc 'It has been + khoảng thời gian + since + mệnh đề quá khứ đơn' tương đương với việc đã bao lâu kể từ lần cuối ai đó làm gì. Thêm 'last' giúp nhấn mạnh tính chất 'lần cuối'.",
+  "alt": [
+   "It has been about six months since she last went to this restaurant.",
+   "It has been about 6 months since she went to this restaurant.",
+   "It has been about 6 months since she last came to this restaurant."
+  ],
+  "vi": "Đã khoảng 6 tháng kể từ lần cuối cô ấy đến nhà hàng này."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Đưa 'Nothing' lên làm chủ ngữ câu bị động ở hiện tại đơn và điều chỉnh câu hỏi đuôi cho phù hợp.",
+  "explain": "Câu gốc chuyển sang bị động với chủ ngữ 'Nothing' (mang nghĩa phủ định nên câu hỏi đuôi ở dạng khẳng định). Với đại từ bất định 'nothing', câu hỏi đuôi dùng đại từ 'it'.",
+  "alt": [],
+  "vi": "Chẳng có gì được biết về lai lịch của anh ấy cả, phải không?"
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Chuyển từ cấu trúc 'find + O + adj' sang chủ ngữ chỉ người kết hợp tính từ đuôi '-ed' và giới từ phù hợp.",
+  "explain": "Khi đổi sang chủ ngữ chỉ người cảm nhận ('feel'), ta dùng tính từ đuôi '-ed' ('interested') thay vì '-ing'. 'Interested' thường đi với giới từ 'in'.",
+  "alt": [
+   "The children usually feel interested in animal shows."
+  ],
+  "vi": "Bọn trẻ thường cảm thấy hứng thú với các buổi biểu diễn động vật."
+ }
+]

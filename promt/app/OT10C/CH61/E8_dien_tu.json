@@ -1,0 +1,122 @@
+{
+ "title": "Error Correction (câu 1–5). Tìm và sửa lỗi sai trong đoạn văn: Publishing on demand",
+ "type": "word_bank_gap_fill",
+ "instruction": "Đoạn văn có NĂM lỗi sai. Tìm từ sai và sửa lại; câu 1–5 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa (lỗi thiếu từ: ghi từ đứng ngay sau chỗ thiếu, rồi ghi lại kèm từ thêm vào).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 1. Lỗi thứ 1: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "gradual",
+      "gradual shift"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT TP. Hồ Chí Minh, môn chuyên Tiếng Anh (đề chính thức, thi ngày 07/6/2025) 'Shift' là danh từ đếm được số ít nên cần mạo từ 'a' trước cụm 'gradual shift'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "a gradual",
+      "a gradual shift"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Danh từ đếm được số ít 'shift' đứng sau 'caused' đang thiếu mạo từ.",
+   "translation": "Dịch: Kỷ nguyên số đã tạo ra sự dịch chuyển dần dần trong xu hướng mua sách."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 2. Lỗi thứ 2: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "necessary"
+     ],
+     "explanation": "Khi sách được mua và tải dễ dàng trên thiết bị cầm tay, việc in ấn thực tế trở nên không cần thiết ('unnecessary')."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "unnecessary"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Đối chiếu ý nghĩa việc tải sách rẻ trên mạng với nhu cầu in ấn thực tế.",
+   "translation": "Dịch: Ngày nay, nhiều sách có thể được mua rẻ trực tuyến rồi tải xuống thiết bị cầm tay, khiến phần lớn việc in ấn thực tế trở nên không cần thiết."
+  },
+  {
+   "id": "e8_3",
+   "sentence": "Câu 3. Lỗi thứ 3: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "overpace"
+     ],
+     "explanation": "'Overpace' không phải động từ chuẩn trong ngữ cảnh này; dùng 'outpace' hoặc 'overtake' để chỉ vượt qua."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "outpace",
+      "overtake"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Kiểm tra tiền tố/từ ghép chuẩn trong tiếng Anh khi so sánh tốc độ tăng doanh số.",
+   "translation": "Dịch: Tuy nhiên, cần lưu ý rằng dù một số nhà phân tích dự đoán doanh số sách số sẽ sớm vượt qua sách in, vẫn có nhiều độc giả trung thành với việc đọc trên giấy."
+  },
+  {
+   "id": "e8_4",
+   "sentence": "Câu 4. Lỗi thứ 4: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "read"
+     ],
+     "explanation": "Trong cụm 'loyal to + V-ing', 'to' là giới từ nên động từ phải chia ở dạng 'reading'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "reading"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Xác định 'to' trong 'loyal to' là giới từ hay trợ động từ nguyên mẫu.",
+   "translation": "Dịch: Tuy nhiên, sự thay đổi thực sự đang diễn ra ở nơi khác, trong thứ được gọi là xuất bản theo yêu cầu (POD)."
+  },
+  {
+   "id": "e8_5",
+   "sentence": "Câu 5. Lỗi thứ 5: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "Cấu trúc 'allow for + N + to be + V3/ed' chuẩn hơn 'being + V3/ed' trong văn phong này."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to be"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Nhớ cấu trúc bị động sau 'allow + tân ngữ + ...'.",
+   "translation": "Dịch: Đây là giải pháp thay thế tiết kiệm chi phí cho xuất bản truyền thống và cho phép nhiều ý tưởng hơn được xuất bản."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "lesson": "[Hà Nam] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Nam",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Hà Nam) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, chia động từ, cụm động từ, điền một từ, đọc điền từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ phần nghe và đoạn văn tự luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section B – Phonetics – Part I (câu 1–4). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section B – Phonetics – Part II (câu 1–5). Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section C – Lexico and grammar – Part I (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Lexico and grammar – Part II (câu 1–10). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Lexico and grammar – Part III (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Lexico and grammar – Part IV (câu 1–5). Chia động từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Lexico and grammar – Part V (câu 1–10). Cụm động từ"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section D – Reading – Part I (câu 1–10). Điền một từ vào đoạn văn: Computer skills in the office"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section D – Reading – Part II (câu 1–10). Đọc điền từ: How to complain in shops"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section D – Reading – Part III (câu 1–5). Đọc hiểu: Extinction"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section D – Reading – Part IV (câu 1–5). Chọn tiêu đề cho đoạn văn: Round-the-world yachting race"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Section E – Writing – Part I (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E13_viet_lai.json",
+   "type": "keyword",
+   "title": "Section E – Writing – Part II (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

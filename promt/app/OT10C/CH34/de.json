@@ -1,0 +1,809 @@
+{
+ "lesson": "[Bắc Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bắc Giang",
+ "order": 34,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026, môn Tiếng Anh chuyên (thi ngày 05/6/2025) – bản dành cho thí sinh thi lớp chuyên Anh: từ vựng – ngữ pháp, điền một từ, tìm và sửa lỗi, dạng đúng của từ, đọc điền từ, đọc hiểu, True/False, ghép thông tin, chọn tiêu đề cho đoạn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Bắc Giang 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO BẮC GIANG – ĐỀ CHÍNH THỨC (Đề thi có 11 trang) – ĐỀ THI TUYỂN SINH LỚP 10 THPT CHUYÊN BẮC GIANG NĂM HỌC 2025 - 2026, BÀI THI: TIẾNG ANH 1,2,3,4,5, Ngày thi: 05/06/2025, Thời gian làm bài: 150 phút” → gắn nhãn chính thức. Đây là bài thi môn chuyên (150 phút, có nghe, bài luận) dùng chung cho các lớp chuyên ngoại ngữ; phần I–IX và XII chung, phần X–XI có 5 bản riêng (1. Chuyên Anh, 2. Chuyên Pháp, 3. Chuyên Trung, 4. Chuyên Hàn, 5. Chuyên Nhật). Chỉ lấy bản “1. CHUYÊN ANH” cho phần X–XI; bỏ các bản còn lại.",
+  "Bản scan (PDF 10 trang, không có lớp chữ): render ảnh 150 dpi, chép tay từ ảnh. Trang 11/11 không có trong tệp nhưng trang 10 đã có đề bài luận (phần XII) và các dòng kẻ để viết, nên không thiếu câu hỏi nào.",
+  "Không có hướng dẫn chấm của Sở và không có lời giải kèm theo: đáp án tự giải (đáp án tham khảo, đã tự giải lại từng câu). Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ phần I. LISTENING (Part 1 điền ghi chú “Goodbye party for John” 10 câu, Part 2 ghép 5 người nói, Part 3 phỏng vấn Dr. Patterson 5 câu) vì không có file nghe. Bỏ phần XII Writing (bài luận khoảng 250 từ về tác hại của việc học sinh lạm dụng công cụ AI) vì là bài viết tự do.",
+  "Phần IV (tìm và sửa 7 lỗi theo dòng): bỏ cột sửa lỗi, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi trong đoạn; lỗi thứ 4 nhận cả “compare” và “to compare”. Phần IV và V đề không có tiêu đề → đặt tên “The bristlecone pine”, “Global warming”.",
+  "Sửa lỗi gõ hiển nhiên: bài Into the future “sunpowers” → “superpowers”, “let technology and your bodies mix” → “our bodies”. Giữ nguyên chữ của đề “Their experience often prompt them” (bài Secret Millionaire).",
+  "Đáp án có nhiều biến thể: III.3 due/owing, III.4 hold/be; V.1 activity/activities/action/actions, V.6 industrialised/industrialized; X, XI thêm các cách viết tương đương (rumor/rumour, no truth in/to; finished his speech/speech ended; exploded/went off; got/entered into an argument; were given/had no choice/alternative but to; subject to delay(s))."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 05/6/2025; phần X–XI lấy bản Chuyên Anh)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần II (câu 1–10). Từ vựng, ngữ pháp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Although he was completely ___ as a furniture maker, he produced the most beautiful chairs.",
+     [
+      "unable",
+      "untrained",
+      "incapable",
+      "uneducated"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. ___ to the national park before, Le Hoang was amazed to see the breathtaking view of the geyser at the foot of the mountain.",
+     [
+      "Being not",
+      "Not having been",
+      "Not being",
+      "Have not been"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. It is time the authorities had students wear ___ helmets whenever they ride their electric bikes.",
+     [
+      "safety",
+      "security",
+      "welfare",
+      "protection"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. The curriculum at the public school is as good ___ of any private school.",
+     [
+      "or better than",
+      "as or better than that",
+      "as or better that",
+      "as or better than those"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. I think you may mistake Daisy for her sister as it is ___ impossible to tell the twins apart.",
+     [
+      "virtually",
+      "realistically",
+      "closely",
+      "extremely"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. I'm sorry to hear that Peter and Dick have ___ recently. They were such good friends.",
+     [
+      "dropped out",
+      "fallen against",
+      "fallen out",
+      "dropped against"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. I don’t like to ask people for help as a rule but I wonder if you could ___ me a favour.",
+     [
+      "make",
+      "pick",
+      "do",
+      "find"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Tony didn't study hard for the end-term test. His answers ___ from someone else during the test.",
+     [
+      "should have been copied",
+      "must have been copied",
+      "can have copied",
+      "would have copied"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. James never shows his emotions; no matter what happens, he always keeps a stiff upper ___.",
+     [
+      "mouth",
+      "eye",
+      "head",
+      "lip"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. The Earth is the only place we know in the universe that can support human life, ___ human influences are making the planet less fit to live on.",
+     [
+      "yet",
+      "because",
+      "moreover",
+      "since"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Phần III (câu 1–6). Điền một từ vào đoạn văn: Humour across cultures",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**HUMOUR ACROSS CULTURES**\n\nHumour is a unique human quality that enables people to connect, break boundaries and share common ideas. However, as many know through bitter experience, it does not always translate well across cultures. This is because much of (1) ___ we find amusing is culturally determined.\n\nThe norms of humour that are familiar to the people of one nation can seem impenetrable to those of (2) ___. However, research shows that universal elements exist. These can cross cultural boundaries and tap into a mutual understanding of the world, irrespective of where we grew up.\n\nWhile many people think being funny requires a certain sophistication or intellectual ability, apparently anyone can make others laugh. This is (3) ___ to the fact that human beings are naturally predisposed to humour. Researchers have discovered that something commonly considered to be funny is composed of two elements. Firstly, it must subvert the listener's expectations – in other words, be surprising – and, also, it must not be threatening. As this appears to (4) ___ true across cultures, the topics are where the differences lie. For example, in some countries people enjoy telling jokes about (5) ___ competitive relationships with neighbouring nations while, in other parts of the world people like comedy that is directed at themselves, or like using wordplay, storytelling or satire.\n\nWhatever the topic, though, it turns out that understanding the things that make any of us crack (6) ___ isn't actually that difficult.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "what"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "another"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "due/owing"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "hold/be"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "their"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Phần IV (câu 1–7). Tìm và sửa lỗi sai trong đoạn văn: The bristlecone pine",
+   "instruction": "Đoạn văn có BẢY lỗi sai (chưa kể lỗi mẫu (0): learning → to learn). Tìm từ sai và sửa lại; câu 1–7 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "People are often surprised <u>learning</u> (0) just how long some varieties of trees can live. If asked to estimate the age of the oldest living trees on Earth, they often come up with guests in the neighborhood of two or perhaps three hundred years. The real answer is considerably larger than that, more than five thousand years.\n\nThe tree that wins the prize for its considerable maturity was the bristlecone pine of California. This venerable pine predates wonder of the ancient world such as the pyramids of Egypt, the hanging Gardens of Babylon, and the Colossus of Rhodes. It is not nearly as tall as the giant redwood that is found in California, and, in fact, it is actually not very tall to compare with many other trees, often a little more than five meters in height. This relatively short height may be one of the factors that aid the bristlecone pine about living to a ripe old age – high winds and inclement weather cannot easily reach the shorter trees and cause damage. A additional factor that contributes to the long life of the bristlecone is that this type of tree has a high percentage of resin, who prevents rot from developing in the tree trunk and branches.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "guests",
+      "guesses"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "was",
+      "is"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "wonder",
+      "wonders"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "compare/to compare",
+      "compared"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "about",
+      "in"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "A",
+      "An"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "who",
+      "which"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Phần V (câu 1–7). Dạng đúng của từ: Global warming",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "Admittedly, climate changes have occurred on our planet. For example, there have been several ice ages or glacial periods. The changes currently being monitored are said to be the result not of natural causes, but of human (1) ___ (ACT). Furthermore, the rate of change is becoming alarmingly rapid. The major problem is that the planet appears to be warming up. According to some experts, this warming process, known as global warming, is occurring at a(n) (2) ___ (PRECEDENT) high rate in the last 10,000 years. The implications for the planet are very serious. Rising global temperatures could give rise to (3) ___ (ECOLOGY) disasters. These in turn could have a harmful effect on agriculture. It is thought that this unusual warming of the Earth has been caused by so-called greenhouse gases. Such gases not only (4) ___ (ADDITION) to the pollution of the atmosphere, but also create a greenhouse effect. (5) ___ (POLITICS) are also concerned about climate change and there are now regular summits on the subject. The summits were attended by representatives from around 180 of the world's (6) ___ (INDUSTRY) countries. There it was agreed that most countries would try to reduce the volume of greenhouse gas (7) ___ (EMIT). It was also suggested that more forests should be planted to create so-called sinks to absorb greenhouse gases.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (ACT)",
+     [
+      "activity/activities/action/actions"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (PRECEDENT)",
+     [
+      "unprecedentedly"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (ECOLOGY)",
+     [
+      "ecological"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (ADDITION)",
+     [
+      "add"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (POLITICS)",
+     [
+      "Politicians"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___ (INDUSTRY)",
+     [
+      "industrialised/industrialized"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___ (EMIT)",
+     [
+      "emissions"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Phần VI (câu 1–7). Đọc điền từ: Low-energy bulbs",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Many of us still use traditional bulbs around the house. But simply replacing one traditional 100-watt bulb in your home with a low-energy (1) ___ will do wonders. This helps to save you the (2) ___ of electricity required to make 1,200 cups of tea. It will also reduce your annual electricity bill, so as well as using less energy, you'll be paying less money. This is because traditional bulbs only use 10% of the electrical energy to produce light, while the (3) ___ 90% is wasted as heat. Low-energy bulbs, which are also known as Compact Fluorescent Lamps, or CFLs, are more efficient because most of the electrical energy is used to (4) ___ actual light instead. CFLs are more expensive to buy, costing a(n) (5) ___ of £6 each compared to 40p for a traditional one, but they (6) ___ cheaper in the long run because they use less electricity and are much more durable, lasting at least six times longer. However, they do have some drawbacks. (7) ___, they can have a slow start-up, taking some time to reach their full brightness, so you are recommended to use them where they will be left on for longer periods, such as your living room or hallway. This also avoids frequent switching on and off, which may also shorten the life of the bulbs.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "similarity",
+      "equivalent",
+      "equality",
+      "balance"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "number",
+      "sum",
+      "amount",
+      "total"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "maintaining",
+      "including",
+      "remaining",
+      "compromising"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "generate",
+      "reproduce",
+      "compensate",
+      "exploit"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "means",
+      "mode",
+      "average",
+      "medium"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "figure out",
+      "work out",
+      "come out",
+      "take out"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "For example",
+      "Instead",
+      "Therefore",
+      "In case"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Phần VII (câu 1–8). Đọc hiểu: The principle of use and disuse",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "The principle of use and disuse states that those parts of organisms' bodies that are used grow larger. Those parts that are not tend to <u>wither away</u>. It is an observed fact that when you exercise particular muscles, they grow. <u>Those</u> that are never used diminish. By examining a man's body, we can tell which muscles he uses and which he doesn't. We may even be able to guess his profession or his reaction. Enthusiasts of the \"body-building\" cult make use of the principle of use and disuse to \"build\" their bodies, almost like a piece of sculpture, into whatever unnatural shape demanded by fashion in this peculiar minority culture. Muscles are not the only parts of the body that respond to use in this kind of way. Walk barefoot and you acquire harder skin on your soles. It is easy to tell a farmer from a bank teller by looking at their hands alone. The farmer's hands are horny, hardened by long exposure to rough work. The teller's hands are relatively soft.\n\nThe principle of use and disuse enables animals to become better at the job of surviving in their world, progressively better during their lifetime as a result of living in that world. Humans, through direct exposure to sunlight, or lack of it, develop a skin color which equips them better to survive in the particular local conditions.\n\nToo much sunlight is dangerous. Enthusiastic sunbathers with very fair skins are <u>susceptible</u> to skin cancer. Too little sunlight, on the other hand, leads to vitamin-D deficiency and rickets. The brown pigment melanin, which is synthesized under the influence of sunlight, makes a screen to protect the underlying tissues from the harmful effects of further sunlight. If a suntanned person moves to a less sunny climate, the melanin disappears, and the body is able to benefit from what little sun there is. This can be represented as an instance of the principle of use and disuse: skin goes brown when it is \"used\", and fades to white when it is not.",
+   "items": [
+    [
+     "Câu 1. What does the passage mainly discuss?",
+     [
+      "How the principles of use and disuse change people's concepts of themselves.",
+      "The way in which people change themselves to conform to fashion.",
+      "The changes that occur according to the principle of use and disuse.",
+      "The effects of the sun on the principle of use and disuse."
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. The phrase “<u>wither away</u>” in paragraph 1 is CLOSEST in meaning to ___.",
+     [
+      "split",
+      "rot",
+      "perish",
+      "shrink"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. The word “<u>Those</u>” in paragraph 1 refers to ___.",
+     [
+      "organisms",
+      "bodies",
+      "parts",
+      "muscles"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. From the passage, it can be inferred that author views body building ___.",
+     [
+      "with enthusiasm",
+      "as an artistic form",
+      "with scientific interest",
+      "of doubtful benefit"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. It can be inferred from the passage that the principle of use and disuse enables organisms to ___.",
+     [
+      "change their existence",
+      "automatically benefit",
+      "survive in any condition",
+      "improve their lifetime"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. The author suggests that melanin ___.",
+     [
+      "is necessary for the production of vitamin-D",
+      "is beneficial in sunless climates",
+      "helps protect fair-skinned people",
+      "is a synthetic product"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. In the third paragraph, the author mentions sun tanning as an example of ___.",
+     [
+      "humans improving their local condition",
+      "humans surviving in adverse conditions",
+      "humans using the principle of use and disuse",
+      "humans running the risk of skin cancer"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. The word “<u>susceptible</u>” in paragraph 3 is OPPOSITE in meaning to ___.",
+     [
+      "vulnerable",
+      "resistant",
+      "allergic",
+      "suggestible"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Phần VIII (câu 1–5). True / False: Secret Millionaire",
+   "instruction": "Đọc phần giới thiệu của bài và cho biết mỗi câu là TRUE (đúng) hay FALSE (sai).",
+   "passage": "**SECRET MILLIONAIRE**\n\n***Secret Millionaire* is a reality TV show with a difference. The participants come on the programme to possibly give away thousands of pounds.**\n\nIn the programme, millionaires go undercover to deprived areas of Britain, where they volunteer in the local community. For a fortnight they give up their affluent lifestyle and live with little money in substandard accommodation. Their experience often prompt them to hand over life-changing sums of money to deserving individuals and institutions. At the end, they reveal who they actually are.\n\nThere have been eight series of the programme in the UK so far with millions of pounds being given away to good causes. While watching the programmes, it's sometimes hard to tell who is benefiting most from the relationship. All of the people involved have talked about how it has changed their lives. But interestingly, it seemed that it was the millionaires who found their experiences the most rewarding. Some discovered that there are more important things in life than making money, and forged lasting relationships with the people they met.\n\n**A. HILARY DEVEY**, who, as a single mother, risked everything to start up a now hugely successful transport company, lives on her own in her enormous mansion. She returned incognito to the place she grew up in, and one of the projects she got involved in was a local community support centre which was in danger of closing. The centre provides marriage counselling, support for single parents and homeless people and so on. She funded the centre and provided more facilities for it. Hilary is still a regular visitor to the centre, and feels she now has friends who value her for the person she is, not her money.\n\n**B. NICK LESLAU** is one of Britain's wealthiest property tycoons and lives in luxury with his family in London. He went to Glasgow and worked in a poor area with severely disabled people. He was astonished at how friendly and kind everyone was, even though they didn't know anything about him. Although he has always donated money to various charities, he found it immensely rewarding to get involved directly for once. He said he felt privileged to have met some of society's genuine heroes – people who work tirelessly to help others.\n\n**C. KAVITA OBEROI** is a 38-year-old IT millionaire whose sole interest in life, apart from her family, was making money. Her views completely changed when she went to a centre for disadvantaged girls in Manchester. She used to believe that people were poor because they didn't try to improve their lives. When she got involved with the girls' centre, she realised that people often need help and support to do their best. She realised that her own mother had sacrificed a lot so that Kavita could have a good education. Kavita became a director of the group and is helping it to go national to support more young women.\n\n**D. JAMES BENAMORE**, a tough financial dealer now worth £77 million, used to have a drug problem himself. He waved goodbye to his wife and children and went to a crime-ridden area of Manchester. He worked in a centre for teenagers who were excluded from mainstream education and found that they had no confidence in themselves, nor any belief that any effort they made would make any difference. James donated money to the centre so that children who worked hard earned rewards in the form of trips and outings. He also offered some teenagers a month's work experience at his company. He was delighted to see how their attitudes changed, and has set up the scheme permanently.",
+   "items": [
+    [
+     "Câu 1. The people who meet the millionaires know that they are rich straight away.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The millionaires have to live differently for a while.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. The millionaires have to donate lots of money.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The socially disadvantaged people benefit more than the rich people in the programme.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. The millionaires don't stay in touch with the people they meet.",
+     [
+      "TRUE",
+      "FALSE"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Phần VIII (câu 6–10). Ghép thông tin với nhân vật: Secret Millionaire",
+   "instruction": "Đọc các đoạn A–D và cho biết nhân vật nào ứng với mỗi câu hỏi. Điền chữ cái A–D; một chữ cái có thể dùng nhiều lần. (0) làm mẫu: had to overcome addiction problems in his/her youth? → D.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "passage": "**SECRET MILLIONAIRE**\n\n***Secret Millionaire* is a reality TV show with a difference. The participants come on the programme to possibly give away thousands of pounds.**\n\nIn the programme, millionaires go undercover to deprived areas of Britain, where they volunteer in the local community. For a fortnight they give up their affluent lifestyle and live with little money in substandard accommodation. Their experience often prompt them to hand over life-changing sums of money to deserving individuals and institutions. At the end, they reveal who they actually are.\n\nThere have been eight series of the programme in the UK so far with millions of pounds being given away to good causes. While watching the programmes, it's sometimes hard to tell who is benefiting most from the relationship. All of the people involved have talked about how it has changed their lives. But interestingly, it seemed that it was the millionaires who found their experiences the most rewarding. Some discovered that there are more important things in life than making money, and forged lasting relationships with the people they met.\n\n**A. HILARY DEVEY**, who, as a single mother, risked everything to start up a now hugely successful transport company, lives on her own in her enormous mansion. She returned incognito to the place she grew up in, and one of the projects she got involved in was a local community support centre which was in danger of closing. The centre provides marriage counselling, support for single parents and homeless people and so on. She funded the centre and provided more facilities for it. Hilary is still a regular visitor to the centre, and feels she now has friends who value her for the person she is, not her money.\n\n**B. NICK LESLAU** is one of Britain's wealthiest property tycoons and lives in luxury with his family in London. He went to Glasgow and worked in a poor area with severely disabled people. He was astonished at how friendly and kind everyone was, even though they didn't know anything about him. Although he has always donated money to various charities, he found it immensely rewarding to get involved directly for once. He said he felt privileged to have met some of society's genuine heroes – people who work tirelessly to help others.\n\n**C. KAVITA OBEROI** is a 38-year-old IT millionaire whose sole interest in life, apart from her family, was making money. Her views completely changed when she went to a centre for disadvantaged girls in Manchester. She used to believe that people were poor because they didn't try to improve their lives. When she got involved with the girls' centre, she realised that people often need help and support to do their best. She realised that her own mother had sacrificed a lot so that Kavita could have a good education. Kavita became a director of the group and is helping it to go national to support more young women.\n\n**D. JAMES BENAMORE**, a tough financial dealer now worth £77 million, used to have a drug problem himself. He waved goodbye to his wife and children and went to a crime-ridden area of Manchester. He worked in a centre for teenagers who were excluded from mainstream education and found that they had no confidence in themselves, nor any belief that any effort they made would make any difference. James donated money to the centre so that children who worked hard earned rewards in the form of trips and outings. He also offered some teenagers a month's work experience at his company. He was delighted to see how their attitudes changed, and has set up the scheme permanently.",
+   "items": [
+    [
+     "Câu 6. Which millionaire met young people who believed they were unable to improve their lives? ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 7. Which millionaire had changed his/her opinions by the end of the programme? ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 8. Which millionaire found it was better to get involved rather than just donate money? ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 9. Which millionaire went back to his/her hometown? ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 10. Which millionaire was surprised that people who didn't know him/her were so nice to him/her? ___",
+     [
+      "B"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Phần IX (câu 1–5). Chọn tiêu đề cho đoạn: Into the future",
+   "instruction": "Chọn tiêu đề (A–G) phù hợp cho mỗi đoạn 1–5; có HAI tiêu đề không dùng. Điền chữ cái.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "passage": "**List of headings**\n\n- **A.** Artificial intelligence\n- **B.** The future of entertainment\n- **C.** Shopping in the 25th century\n- **D.** A multimedia experience\n- **E.** Half human, half machine\n- **F.** Homes of the future\n- **G.** Science fiction films of the future\n\n**INTO THE FUTURE**\n\n**1** ___. A new exhibition at the Museum of Liverpool opens on July 1st. It looks at current trends in four different areas and asks where they are heading. It includes videos, interactive displays and virtual reality exhibits.\n\n**2** ___. Computers are becoming more and more powerful each year. Will they soon be more intelligent than people? If the answer is yes, then how will that change our relationship with computers? Might there be dangers for the human race? This part of exhibition explores this question and other related issues.\n\n**3** ___. What will the kitchen of the future look like? Will domestic robots finally become a reality? In this part of the exhibition you can find out what day-to-day life may be like fifty years from now. From a fridge that does your shopping online, to a wardrobe that tells you what to wear, it seems certain that everything around us will soon be “smart”, not just our phone!\n\n**4** ___. At the moment, 3D TV and films are a new and exciting development. But what will the next development be? Will TV become genuinely interactive? Or perhaps nobody will watch TV or films at all. Instead, they will put on a headset and find themselves a new world of virtual reality. These technologies already exist; come and try them, and get a taste of the future. The fun has only just started …\n\n**5** ___. We all know about superheroes from comic books and science fiction films. As science advances, will some of their “superpowers” be found in ordinary humans? Perhaps – if we are prepared to let technology and our bodies mix. In this part of the exhibition, you can try out a bionic hand and let a mind-reading computer explore your thoughts. You'll be amazed!",
+   "items": [
+    [
+     "Câu 1. Đoạn 1: ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 2. Đoạn 2: ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 3. Đoạn 3: ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 4. Đoạn 4: ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 5. Đoạn 5: ___",
+     [
+      "E"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Phần X (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. The police are advising the locals not to go out on their own at night, as there have been more robberies lately.\n→ Due to an ___.",
+     "Due to an",
+     [
+      "Due to an increase in robberies lately, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in the number of robberies lately, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in robberies recently, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in the number of robberies recently, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in robberies, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in the number of robberies, the police are advising the locals not to go out on their own at night.",
+      "Due to an increase in robberies lately, the police are advising the locals not to go out alone at night."
+     ]
+    ],
+    [
+     "Câu 2. That reminds me of the time I climbed to the top of Mount Fuji.\n→ That takes ___.",
+     "That takes",
+     [
+      "That takes me back to the time I climbed to the top of Mount Fuji."
+     ]
+    ],
+    [
+     "Câu 3. That rumor about the politician and the construction contract is absolutely false.\n→ There is ___.",
+     "There is",
+     [
+      "There is no truth in that rumor about the politician and the construction contract.",
+      "There is no truth in that rumour about the politician and the construction contract.",
+      "There is no truth to that rumor about the politician and the construction contract.",
+      "There is no truth to that rumour about the politician and the construction contract.",
+      "There is absolutely no truth in that rumor about the politician and the construction contract.",
+      "There is absolutely no truth in that rumour about the politician and the construction contract.",
+      "There is not a grain of truth in that rumor about the politician and the construction contract.",
+      "There is not a grain of truth in that rumour about the politician and the construction contract."
+     ]
+    ],
+    [
+     "Câu 4. We're getting into trouble by violating the traffic rule like this.\n→ We're skating ___.",
+     "We're skating",
+     [
+      "We're skating on thin ice by violating the traffic rule like this."
+     ]
+    ],
+    [
+     "Câu 5. The bomb explosion took place right after the chairman's speech.\n→ No sooner ___.",
+     "No sooner",
+     [
+      "No sooner had the chairman finished his speech than the bomb exploded.",
+      "No sooner had the chairman finished his speech than the bomb went off.",
+      "No sooner had the chairman finished his speech than the bomb explosion took place.",
+      "No sooner had the chairman's speech ended than the bomb exploded.",
+      "No sooner had the chairman's speech ended than the bomb went off.",
+      "No sooner had the chairman's speech ended than the bomb explosion took place.",
+      "No sooner had the chairman made his speech than the bomb exploded.",
+      "No sooner had the chairman given his speech than the bomb exploded."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Phần XI (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào KHÔNG QUÁ SÁU từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Can you suggest a way of turning dreams into reality for the secondary students taking the recruitment exam to Bac Giang gifted school? (TRUE)\n→ Can you suggest how ___ for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+     "Can you suggest how",
+     [
+      "Can you suggest how dreams can come true for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+      "Can you suggest how to make dreams come true for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+      "Can you suggest how their dreams can come true for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+      "Can you suggest how to make their dreams come true for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+      "Can you suggest how dreams could come true for the secondary students taking the recruitment exam to Bac Giang gifted school?",
+      "Can you suggest how dreams come true for the secondary students taking the recruitment exam to Bac Giang gifted school?"
+     ]
+    ],
+    [
+     "Câu 2. Peter and his friends started arguing about the hot topic of bullying at school. (INTO)\n→ Peter ___ his friends about the hot topic of bullying at school.",
+     "Peter",
+     [
+      "Peter got into an argument with his friends about the hot topic of bullying at school.",
+      "Peter entered into an argument with his friends about the hot topic of bullying at school.",
+      "Peter got into arguments with his friends about the hot topic of bullying at school."
+     ]
+    ],
+    [
+     "Câu 3. My husband is obsessed with football; it's the only thing he ever thinks about. (BRAIN)\n→ My husband ___; it's the only thing he ever thinks about.",
+     "My husband",
+     [
+      "My husband has football on the brain; it's the only thing he ever thinks about.",
+      "My husband has got football on the brain; it's the only thing he ever thinks about."
+     ]
+    ],
+    [
+     "Câu 4. The students were told to either keep quiet or leave the art gallery. (NO)\n→ The students ___ keep quiet or leave the art gallery.",
+     "The students",
+     [
+      "The students were given no choice but to keep quiet or leave the art gallery.",
+      "The students were given no alternative but to keep quiet or leave the art gallery.",
+      "The students had no choice but to keep quiet or leave the art gallery.",
+      "The students had no alternative but to keep quiet or leave the art gallery."
+     ]
+    ],
+    [
+     "Câu 5. Because of the appalling weather conditions, some trains will be delayed. (SUBJECT)\n→ Some trains ___ because of the appalling weather conditions.",
+     "Some trains",
+     [
+      "Some trains will be subject to delay because of the appalling weather conditions.",
+      "Some trains will be subject to delays because of the appalling weather conditions."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E5": {
+   "6": {
+    "answer": "B",
+    "check": "",
+    "hint": "Cụm động từ nào đi với tính từ chỉ giá cả, nghĩa là “rốt cuộc tốn (bao nhiêu)”?",
+    "explain": "Chọn **work out**: *work out + adj/amount* nghĩa là rốt cuộc thành ra, tính ra – *they work out cheaper in the long run* (về lâu dài tính ra lại rẻ hơn). *Figure out* (hiểu ra), *come out* (xuất hiện, được công bố), *take out* (lấy ra) không dùng với *cheaper* theo nghĩa này."
+   }
+  },
+  "E6": {
+   "5": {
+    "answer": "D",
+    "check": "",
+    "hint": "Đọc câu đầu đoạn 2, chú ý cụm *during their lifetime*.",
+    "explain": "Chọn **improve their lifetime**: đoạn 2 nói quy luật này giúp sinh vật *become better at the job of surviving in their world, progressively better during their lifetime* – ngày càng sống tốt hơn trong suốt cuộc đời. A (*change their existence*) không được nhắc; B (*automatically benefit*) và C (*survive in any condition*) quá tuyệt đối, bài chỉ nói thích nghi với điều kiện cụ thể tại chỗ (*particular local conditions*)."
+   }
+  },
+  "E2": {},
+  "E3": {
+   "1": {
+    "explain": [
+     "'Guests' (khách mời) là lỗi chính tả/nhầm từ do đồng âm gần âm; cần sửa thành 'guesses' (những phỏng đoán).",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "2": {
+    "explain": [
+     "Đoạn văn dùng thì hiện tại đơn để nêu sự thật khoa học, nên 'was' cần sửa thành 'is'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "3": {
+    "explain": [
+     "'Wonder' thiếu số nhiều vì liệt kê nhiều kỳ quan cổ đại; cần sửa thành 'wonders'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "4": {
+    "explain": [
+     "Cụm '(as) compared with' dùng để so sánh; 'to compare' sai dạng nên đổi thành 'compared'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "5": {
+    "explain": [
+     "Cấu trúc đúng là 'aid somebody in doing something' (hỗ trợ ai làm gì), nên thay 'about' bằng 'in'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "6": {
+    "explain": [
+     "'Additional' bắt đầu bằng nguyên âm /ə/, nên phải dùng mạo từ 'An' thay vì 'A'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   },
+   "7": {
+    "explain": [
+     "'Who' chỉ dùng cho người; thay thế cho 'resin' (vật/chất) phải dùng 'which'.",
+     "Xem giải thích ở ô thứ nhất."
+    ]
+   }
+  },
+  "E4": {},
+  "E8": {},
+  "E9": {}
+ }
+}

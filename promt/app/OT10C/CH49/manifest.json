@@ -1,0 +1,57 @@
+{
+ "lesson": "[Nghệ An] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Trường Đại học Vinh (THPT Chuyên Đại học Vinh, vòng 2)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Đại học Vinh (Trường Đại học Vinh, Nghệ An) năm học 2025–2026, môn Tiếng Anh chuyên (vòng 2) – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, đồng/trái nghĩa, tìm và sửa lỗi, dạng từ, đọc hiểu, chọn tiêu đề đoạn, trả lời ngắn, True/False/Not Given, điền một từ, điền câu vào đoạn và viết lại câu; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 21–30). Tìm và sửa lỗi sai trong đoạn văn: 3D printing"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 31–40). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 1 (câu 1–10). Đọc hiểu: Cycling after COVID-19"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 11–15). Chọn tiêu đề cho đoạn: Traditional Vietnamese medical theory"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 16–19). Trả lời câu hỏi ngắn: Traditional Vietnamese medical theory"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 2 (câu 20–23). True / False / Not Given: Traditional Vietnamese medical theory"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 3 (câu 24–33). Điền một từ vào đoạn văn: What on Earth would we do without satellites?"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 4 (câu 34–40). Điền câu vào đoạn văn: Field trips"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–10). Viết lại câu"
+  }
+ ]
+}

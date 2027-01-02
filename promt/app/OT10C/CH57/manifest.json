@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Trị] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Trị",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Quảng Trị) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi sai, dạng đúng của từ, điền một từ, đọc điền từ, đọc hiểu, đọc ghép thông tin, điền câu vào đoạn văn và viết lại câu với từ cho sẵn; không có phần nghe (đã bỏ phần nghe và bài luận của đề gốc).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 11–15). Tìm và sửa lỗi sai trong câu"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 16–20). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 1 (câu 1–10). Điền một từ vào đoạn văn: Speed limits for cars"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 2 (câu 11–20). Đọc điền từ: Advertising new products"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 21–25). Đọc hiểu: A global television channel"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 4 (câu 26–35). Đọc ghép thông tin: Students at the University of Luton"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 5 (câu 36–40). Điền câu vào đoạn văn: Go skating in Sweden this winter"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

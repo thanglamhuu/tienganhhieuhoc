@@ -1,0 +1,72 @@
+{
+ "lesson": "[Thái Nguyên] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Thái Nguyên",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT năm học 2025–2026 của Sở GD&ĐT Thái Nguyên, môn Tiếng Anh dành cho thí sinh thi vào chuyên Tiếng Anh, gồm phần trắc nghiệm (70 câu, 90 phút) và phần tự luận (30 câu, 60 phút): đọc hiểu, trọng âm, phát âm, từ vựng – ngữ pháp, giới từ, tìm lỗi sai, cụm động từ, đọc điền từ, dạng đúng của từ, điền một từ, chọn tiêu đề đoạn và viết lại câu; không có phần nghe.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–7. Đọc hiểu: The Nile River and ancient Egypt"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 8–12. Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–27. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 28–32. Phát âm"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–42. Giới từ và tiểu từ"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 43–52. Tìm lỗi sai"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 53–60. Cụm động từ và cụm từ cố định"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 61–70. Đọc điền từ: Surgery on a jumbo jet"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 71–75. Dạng đúng của từ"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 76–85. Điền một từ vào đoạn văn: The job of a music composer"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 86–90. Chọn tiêu đề cho đoạn: Pangolins"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 91–95. Viết lại câu"
+  },
+  {
+   "file": "E13_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 96–100. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

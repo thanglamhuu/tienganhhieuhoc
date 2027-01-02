@@ -1,0 +1,72 @@
+{
+ "lesson": "[Kiên Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Kiên Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Kiên Giang năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 31/5/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, đọc hiểu, đọc điền từ, điền một từ, tìm lỗi sai, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–17. Ngữ âm: phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 18–20. Ngữ âm: trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–35. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–45. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc hiểu: Choosing a career"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–55. Đọc hiểu: Halong Bay"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 56–60. Đọc điền từ: Biodiversity"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 61–65. Đọc điền từ: iPads in education"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–70. Điền một từ vào đoạn văn: Healthy living for teens"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 71–75. Điền một từ vào đoạn văn: The OCOP program"
+  },
+  {
+   "file": "E11_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 76–80. Tìm lỗi sai"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu"
+  },
+  {
+   "file": "E13_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 86–90. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": "Viết – Part 1 (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Could you lend me your car until the weekend?",
+   "keyword": "",
+   "secondSentenceTemplate": "Could I ______",
+   "answer": "Could I borrow your car until the weekend?",
+   "acceptedAnswers": [
+    "Could I borrow your car until the weekend?",
+    "borrow your car until the weekend?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)\nCấu trúc \"lend somebody something\" (cho ai mượn gì) đổi sang \"borrow something from somebody\" (mượn gì từ ai).",
+   "hint": "Dùng động từ đối nghĩa với \"lend\" để hỏi mượn đồ một cách lịch sự.",
+   "translation": "Dịch: Tôi có thể mượn xe của bạn đến cuối tuần không?"
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mary is still redecorating the dining room.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mary hasn't ______",
+   "answer": "Mary hasn't finished redecorating the dining room yet.",
+   "acceptedAnswers": [
+    "Mary hasn't finished redecorating the dining room yet.",
+    "finished redecorating the dining room yet.",
+    "Mary has not finished redecorating the dining room yet.",
+    "Mary hasn't finished redecorating the dining room.",
+    "finished redecorating the dining room.",
+    "Mary has not finished redecorating the dining room.",
+    "Mary hasn't yet finished redecorating the dining room.",
+    "yet finished redecorating the dining room.",
+    "Mary has not yet finished redecorating the dining room."
+   ],
+   "explanation": "Diễn tả \"still + V-ing\" ở hiện tại tương đương với \"hasn't finished + V-ing + yet\" để chỉ hành động chưa hoàn tất.",
+   "hint": "Dùng thì hiện tại hoàn thành phủ định với \"finish + V-ing\" và \"yet\" để diễn tả việc chưa xong.",
+   "translation": "Dịch: Mary vẫn chưa trang trí lại xong phòng ăn."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. I think you should go and see a doctor.",
+   "keyword": "",
+   "secondSentenceTemplate": "If I ______",
+   "answer": "If I were you, I would go and see a doctor.",
+   "acceptedAnswers": [
+    "If I were you, I would go and see a doctor.",
+    "were you, I would go and see a doctor.",
+    "If I was you, I would go and see a doctor.",
+    "was you, I would go and see a doctor.",
+    "If I were you, I'd go and see a doctor.",
+    "were you, I'd go and see a doctor.",
+    "If I was you, I'd go and see a doctor.",
+    "was you, I'd go and see a doctor.",
+    "If I were you, I would go to see a doctor.",
+    "were you, I would go to see a doctor.",
+    "If I was you, I would go to see a doctor.",
+    "was you, I would go to see a doctor.",
+    "If I were you, I'd go to see a doctor.",
+    "were you, I'd go to see a doctor.",
+    "If I was you, I'd go to see a doctor.",
+    "was you, I'd go to see a doctor.",
+    "If I were you, I would see a doctor.",
+    "were you, I would see a doctor.",
+    "If I was you, I would see a doctor.",
+    "was you, I would see a doctor.",
+    "If I were you, I'd see a doctor.",
+    "were you, I'd see a doctor.",
+    "If I was you, I'd see a doctor.",
+    "was you, I'd see a doctor."
+   ],
+   "explanation": "Mẫu câu \"If I were you, I would + V\" dùng để khuyên ai đó nên làm gì trong tình huống giả định.",
+   "hint": "Dùng câu điều kiện loại 2 để đưa ra lời khuyên giả định ở hiện tại.",
+   "translation": "Dịch: Nếu tôi là bạn, tôi sẽ đi khám bác sĩ."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. When I was little I was often scared at night.",
+   "keyword": "",
+   "secondSentenceTemplate": "I used ______",
+   "answer": "I used to be scared at night when I was little.",
+   "acceptedAnswers": [
+    "I used to be scared at night when I was little.",
+    "to be scared at night when I was little.",
+    "I used to feel scared at night when I was little.",
+    "to feel scared at night when I was little.",
+    "I used to be scared at night when I was a child.",
+    "to be scared at night when I was a child.",
+    "I used to feel scared at night when I was a child.",
+    "to feel scared at night when I was a child.",
+    "I used to be scared at night when I was young.",
+    "to be scared at night when I was young.",
+    "I used to feel scared at night when I was young.",
+    "to feel scared at night when I was young."
+   ],
+   "explanation": "Cấu trúc \"used to + be/feel + tính từ\" nói về trạng thái từng xảy ra thường xuyên ở quá khứ nhưng nay không còn.",
+   "hint": "Dùng cấu trúc \"used to + V\" để diễn tả trạng thái lặp lại trong quá khứ.",
+   "translation": "Dịch: Khi còn nhỏ, tôi thường sợ hãi vào ban đêm."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 5. \"Don't touch the fresh paint\", he told me.",
+   "keyword": "",
+   "secondSentenceTemplate": "He warned ______",
+   "answer": "He warned me not to touch the fresh paint.",
+   "acceptedAnswers": [
+    "He warned me not to touch the fresh paint.",
+    "me not to touch the fresh paint.",
+    "He warned me against touching the fresh paint.",
+    "me against touching the fresh paint.",
+    "He warned me about touching the fresh paint.",
+    "me about touching the fresh paint."
+   ],
+   "explanation": "Khi chuyển lời cảnh báo dạng mệnh lệnh phủ định sang gián tiếp, ta dùng \"warn somebody not to do something\" hoặc \"warn somebody against doing something\".",
+   "hint": "Dùng câu tường thuật cảnh báo với \"warn + tân ngữ + not to V\" hoặc \"against V-ing\".",
+   "translation": "Dịch: Anh ấy cảnh báo tôi không được chạm vào lớp sơn mới."
+  }
+ ]
+}

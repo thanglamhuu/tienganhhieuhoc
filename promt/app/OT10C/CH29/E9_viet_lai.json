@@ -1,0 +1,97 @@
+{
+ "title": "Viết – Part 2 (câu 1–5). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa tương tự câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào từ 2 đến 5 từ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. She didn’t answer the phone during dinner. (WHILE)\n→ She didn’t answer the phone ___ dinner.",
+   "keyword": "",
+   "secondSentenceTemplate": "She didn't answer the phone ______",
+   "answer": "She didn't answer the phone while having dinner.",
+   "acceptedAnswers": [
+    "She didn't answer the phone while having dinner.",
+    "while having dinner.",
+    "She did not answer the phone while having dinner.",
+    "She didn't answer the phone while eating dinner.",
+    "while eating dinner.",
+    "She did not answer the phone while eating dinner.",
+    "She didn't answer the phone while she was having dinner.",
+    "while she was having dinner.",
+    "She did not answer the phone while she was having dinner.",
+    "She didn't answer the phone while she was eating dinner.",
+    "while she was eating dinner.",
+    "She did not answer the phone while she was eating dinner."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)\nGiới từ \"during + danh từ\" có thể đổi sang \"while + V-ing\" (khi cùng chủ ngữ) hoặc \"while + S + be + V-ing\".",
+   "hint": "Dùng liên từ \"while\" theo sau là \"V-ing\" hoặc mệnh đề để chỉ hành động song song.",
+   "translation": "Dịch: Cô ấy không nghe điện thoại khi đang ăn tối."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The trip was too expensive for me. (ENOUGH)\n→ I didn’t have ___ on the trip.",
+   "keyword": "",
+   "secondSentenceTemplate": "I didn't have ______",
+   "answer": "I didn't have enough money to go on the trip.",
+   "acceptedAnswers": [
+    "I didn't have enough money to go on the trip.",
+    "enough money to go on the trip.",
+    "I did not have enough money to go on the trip."
+   ],
+   "explanation": "Ý \"too expensive for somebody\" tương đương với việc không đủ tiền để thực hiện hành động đi du lịch.",
+   "hint": "Dùng cấu trúc \"not have enough + danh từ + to V\" để diễn tả không đủ điều kiện.",
+   "translation": "Dịch: Tôi không có đủ tiền để tham gia chuyến đi."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. The children are allowed to watch TV until 9 o’clock. (LET)\n→ The parents ___ until 9 o’clock.",
+   "keyword": "",
+   "secondSentenceTemplate": "The parents ______",
+   "answer": "The parents let the children watch TV until 9 o'clock.",
+   "acceptedAnswers": [
+    "The parents let the children watch TV until 9 o'clock.",
+    "let the children watch TV until 9 o'clock.",
+    "The parents let their children watch TV until 9 o'clock.",
+    "let their children watch TV until 9 o'clock."
+   ],
+   "explanation": "Động từ \"let\" đi với tân ngữ và động từ nguyên mẫu không \"to\" diễn tả sự cho phép tương đương \"be allowed to V\".",
+   "hint": "Dùng dạng chủ động \"let + tân ngữ + V\" thay cho bị động \"be allowed to V\".",
+   "translation": "Dịch: Bố mẹ cho phép bọn trẻ xem TV đến 9 giờ."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Take some summer clothes with you as the weather might improve. (CASE)\n→ Take some summer clothes with you ___ gets better.",
+   "keyword": "",
+   "secondSentenceTemplate": "Take some summer clothes with you ______",
+   "answer": "Take some summer clothes with you in case the weather gets better.",
+   "acceptedAnswers": [
+    "Take some summer clothes with you in case the weather gets better.",
+    "in case the weather gets better."
+   ],
+   "explanation": "Mệnh đề chỉ khả năng sau \"as\" có thể chuyển sang \"in case + mệnh đề\" (phòng khi).",
+   "hint": "Dùng cụm liên từ \"in case + mệnh đề\" để diễn tả hành động phòng ngừa.",
+   "translation": "Dịch: Hãy mang theo quần áo mùa hè phòng khi thời tiết đẹp hơn."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 5. I went for a run this morning in spite of the heavy rain. (HEAVILY)\n→ I went for a run even though ___ this morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "I went for a run even though ______",
+   "answer": "I went for a run even though it was raining heavily this morning.",
+   "acceptedAnswers": [
+    "I went for a run even though it was raining heavily this morning.",
+    "it was raining heavily this morning.",
+    "I went for a run even though it rained heavily this morning.",
+    "it rained heavily this morning."
+   ],
+   "explanation": "Cụm \"in spite of + danh từ\" đổi thành \"even though + mệnh đề\", đồng thời chuyển tính từ \"heavy\" thành trạng từ \"heavily\".",
+   "hint": "Dùng liên từ \"even though\" kèm mệnh đề và trạng từ \"heavily\" bổ nghĩa cho động từ.",
+   "translation": "Dịch: Sáng nay tôi vẫn đi chạy bộ dù trời mưa rất to."
+  }
+ ]
+}

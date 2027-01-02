@@ -1,0 +1,898 @@
+{
+ "lesson": "[Đắk Lắk] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đắk Lắk",
+ "order": 69,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đắk Lắk năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, đọc điền từ, điền một từ, đọc hiểu, True/False/Not Given, nối ý kiến, hoàn thành tóm tắt, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Đắk Lắk 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐẮK LẮK – ĐỀ CHÍNH THỨC (Đề thi gồm 12 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 TRUNG HỌC PHỔ THÔNG NĂM HỌC 2025 – 2026, Môn thi: TIẾNG ANH – CHUYÊN, Thời gian làm bài: 150 phút” → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang (gạch chân lose their cool / triggered / devour ở bài đọc về cá mập).",
+  "Đáp án: không có hướng dẫn chấm của Sở, không có lời giải tham khảo → tự giải từng câu (đáp án tham khảo, đã tự giải lại).",
+  "Bỏ I. LISTENING (câu 1–20) vì không có file nghe. Bỏ Writing Part 3 (bài luận khoảng 250 từ về việc học sinh dựa vào công cụ AI) vì là bài viết tự do.",
+  "Bỏ Use of English Part 3 (câu 56–60, tìm và sửa 5 lỗi trong đoạn WILLPOWER): chỉ xác định chắc được 3 lỗi (aware about → aware of; doing → making; result to → result in), hai lỗi còn lại không xác định chắc được nên bỏ cả phần để không lệch số thứ tự lỗi.",
+  "Bỏ câu 85 (What can be inferred about sharks? – đoạn 4): không phương án nào suy ra chắc chắn được từ đoạn văn.",
+  "Câu 45: đề in “This test is not expected ___ as difficult” → thêm “to be” cho đúng ngữ pháp (lỗi gõ hiển nhiên). Giữ nguyên chữ của đề “little more straightforward”, “scalpel electrodes” (phương án B câu 98, bài gốc là scalp electrodes), “two phrases of creativity”.",
+  "Câu 95–97 (nối người A–C) soạn dạng trắc nghiệm 3 phương án; câu 98–100 (chọn cụm A–F) soạn dạng điền chữ cái. Thêm biến thể cho câu điền từ/dạng từ/viết lại (mostly/mainly/largely…; tends/serves/continues/helps; account/consideration; such/these; participatory/participative; disillusionment/disillusion …).",
+  "Sửa lỗi in E8 câu 1: Lỗi in rõ ràng: 'scalpel' (dao mổ) phải là 'scalp' (da đầu) như bài gốc; đáp án B giữ nguyên.",
+  "Sửa đáp án tham khảo E9 câu 5: Đáp án đúng; chỉ bổ sung biến thể would + a great deal/considerably cho đủ cặp (giữ 'much' vì bám câu gốc).",
+  "Sửa đáp án tham khảo E10 câu 1: Phần cho sẵn in 'the witches' nhưng câu gốc là 'witches'; chấp nhận cả bản không có 'the'."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Đắk Lắk, môn Tiếng Anh – Chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Use of English – Part 1 (câu 21–45). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất.",
+   "items": [
+    [
+     "Câu 21. Tom is so smart! He quickly learned the ___ of the job in his new company.",
+     [
+      "ins and outs",
+      "ups and downs",
+      "pros and cons",
+      "white lie"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. David: “You should never have agreed to help mend her motorbike!”\nMary: “___”",
+     [
+      "Famous last words.",
+      "Well, you live and learn.",
+      "Win or lose.",
+      "You can’t win them all."
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. Sue handed in the test and awaited the results ___.",
+     [
+      "in the same breath",
+      "out of breath",
+      "with bated breath",
+      "under her breath"
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. I get so stressed at a tremendous amount of work. It’s hard to ___ in the evening.",
+     [
+      "untie",
+      "undo",
+      "unwrap",
+      "unwind"
+     ],
+     "D"
+    ],
+    [
+     "Câu 25. Tom: “Do you think I should ask Andy for help?”\nMary: “I’m sure he’ll be only ___ willing to help you with the project.”",
+     [
+      "just",
+      "too",
+      "that",
+      "so"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. The speaker felt confused when she failed to get her message ___ to her audience.",
+     [
+      "around",
+      "in",
+      "across",
+      "out"
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. My old hometown has been a sight for ___ eyes since I was away so long.",
+     [
+      "injured",
+      "hurting",
+      "painful",
+      "sore"
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. To get his proposal accepted highly, the Finance Manager must have ___ heavy pressure from his colleagues.",
+     [
+      "pushed off",
+      "laughed at",
+      "sent for",
+      "fended off"
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. ___, the garden tables have been ruined in this weather.",
+     [
+      "Leaving uncovered",
+      "Having left uncovered",
+      "Left uncovered",
+      "Were left uncovered"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. The play wasn’t very good but it wasn’t very bad either. ___, I’d say.",
+     [
+      "Medium",
+      "Mediocre",
+      "Metric",
+      "Mellow"
+     ],
+     "B"
+    ],
+    [
+     "Câu 31. When the couples entered the room, the children were ___ over the last orange.",
+     [
+      "consulting",
+      "discussing",
+      "squabbling",
+      "participating"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. ___ I’d like to help you out, I’m afraid I just haven’t got any spare money at the moment.",
+     [
+      "Even as",
+      "Such as",
+      "Much as",
+      "Try as"
+     ],
+     "C"
+    ],
+    [
+     "Câu 33. The lecture’s explanation was so ___ that it left his students more confused than before.",
+     [
+      "convoluted",
+      "precise",
+      "lucid",
+      "coherent"
+     ],
+     "A"
+    ],
+    [
+     "Câu 34. Mary ___ the reason for her absence from that international conference in a long letter.",
+     [
+      "put out",
+      "set about",
+      "set out",
+      "put on"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. We knew the concert was sold out, but we still went to the stadium ___ the off chance that someone might want to sell us their tickets.",
+     [
+      "with",
+      "on",
+      "by",
+      "in"
+     ],
+     "B"
+    ],
+    [
+     "Câu 36. Breaking his leg ___ a blow to his chances of becoming a professional footballer.",
+     [
+      "struck",
+      "caused",
+      "dealt",
+      "brought"
+     ],
+     "C"
+    ],
+    [
+     "Câu 37. My elder brother was all set to take the job in Japan, but at the last minute he ___ and decided to stay in Britain.",
+     [
+      "got cold feet",
+      "pulled his finger out",
+      "held his horses",
+      "called it a day"
+     ],
+     "A"
+    ],
+    [
+     "Câu 38. It was ___ a victory that even Smith’s fans couldn’t believe it.",
+     [
+      "such surprising",
+      "so surprising",
+      "too surprising",
+      "surprising enough"
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. The difficulty they are facing is ___ their intentions into concrete action.",
+     [
+      "translating",
+      "communicating",
+      "conveying",
+      "interpreting"
+     ],
+     "A"
+    ],
+    [
+     "Câu 40. My teacher gave me detention after school but luckily there was a fire alarm and she let me off the ___.",
+     [
+      "peg",
+      "nail",
+      "hook",
+      "curve"
+     ],
+     "C"
+    ],
+    [
+     "Câu 41. You have to go through a number of ___ stages before you become an expert.",
+     [
+      "medium",
+      "average",
+      "moderate",
+      "intermediate"
+     ],
+     "D"
+    ],
+    [
+     "Câu 42. I always clean the flat before my mom comes round, but she always finds at least one ___ of dust and says it’s filthy.",
+     [
+      "scrap",
+      "gust",
+      "speck",
+      "blade"
+     ],
+     "C"
+    ],
+    [
+     "Câu 43. It is desirable that everyone ___ a happy family and a satisfactory job.",
+     [
+      "is having",
+      "has",
+      "have",
+      "has had"
+     ],
+     "C"
+    ],
+    [
+     "Câu 44. Can you get the aspirins that ___ in water, because I can’t take the others.",
+     [
+      "dilute",
+      "dissolve",
+      "diminish",
+      "dispense"
+     ],
+     "B"
+    ],
+    [
+     "Câu 45. This test is not expected to be ___ as difficult as the last one.",
+     [
+      "almost",
+      "nearly",
+      "closely",
+      "totally"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Use of English – Part 2 (câu 46–55). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 46. It is an ___ fact that people often regret things they have done. (ESCAPE)",
+     [
+      "inescapable"
+     ]
+    ],
+    [
+     "Câu 47. It was not until the government ___ the papers that we could find out what really had happened. (CLASS)",
+     [
+      "declassified"
+     ]
+    ],
+    [
+     "Câu 48. When confronted with a mass of red tape, many people feel a sense of ___. (POWER)",
+     [
+      "powerlessness"
+     ]
+    ],
+    [
+     "Câu 49. To the couple’s expectation, the birth of their ___ baby lighted up the house with laughter. (LONG)",
+     [
+      "long-awaited/long awaited"
+     ]
+    ],
+    [
+     "Câu 50. The new manager is ___ polite and tries desperately to understand other people's views. (FAIL)",
+     [
+      "unfailingly"
+     ]
+    ],
+    [
+     "Câu 51. At the dawn of the Internet, many believed that it would enable a more ___, pluralist, and really personalized platform, particularly with politics. (PARTICIPATE)",
+     [
+      "participatory/participative"
+     ]
+    ],
+    [
+     "Câu 52. The attack in the city center last night ___ the kind of behaviour amongst young people that many individuals object to. (EXAMPLE)",
+     [
+      "exemplified"
+     ]
+    ],
+    [
+     "Câu 53. Do you really think your plans are going to come to ___? (FRUIT)",
+     [
+      "fruition"
+     ]
+    ],
+    [
+     "Câu 54. There’s a ___ difference between photography and still-life drawing. (QUALITY)",
+     [
+      "qualitative"
+     ]
+    ],
+    [
+     "Câu 55. I used to think I could change the world, but then ___ set in when I reached my early thirties. (ILLUSION)",
+     [
+      "disillusionment/disillusion"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Reading – Part 1 (câu 61–70). Đọc điền từ: Remote learning",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống. (0) làm mẫu: expanded.",
+   "passage": "**REMOTE LEARNING**\n\nSince 2020, remote learning has (0) expanded to protect students as well as staff. Many students, (61) ___ from friends and family, experience heightened anxiety, leading to more frequent conflicts on learning platforms and social media. Some students may (62) ___ engage in harmful behaviors, making it crucial for parents and educators to teach appropriate online conduct.\n\nWhile cyberbullying and harassment are not new, their impact has (63) ___ with virtual learning. Students who previously had little (64) ___ to digital platforms now rely on them for education, further amplifying existing social inequalities - often a root cause of bullying.\n\nAnother growing concern is virtual sexual harassment and cyberstalking, (65) ___ the spread of nonconsensual explicit images. The anonymity of online platforms enables students to engage in misconduct more easily. Many schools (66) ___ proper systems to prevent and address these issues, despite reports from the National Center for Education Statistics showing a nationwide rise in cyberbullying. Alarmingly, girls are three times more likely than boys to experience online harassment.\n\nIt is important for educators and bystander students to take the time to (67) ___ misconceptions, misstatements, and other harmful behaviors online. Cyberbullying and harassment are just as harmful as other forms of bullying and harassment, and in some cases, can have significant effects on the victim. Harassment on virtual platforms is hard to (68) ___ and can reach an overwhelming number of people in a matter of minutes. This is particularly true for students who are compelled to attend classes virtually. Being constantly connected to technology may mean that bullies and harassers can sneak (69) ___ the lives of students and make them feel like there is no safe space to be.\n\nMany victims of cyberbullying and cyber sexual harassment do not (70) ___ incidents to their family or educators. Therefore, when incidents occur, they may suffer in silence. Educators and student colleagues must be extra vigilant in these times to protect vulnerable student populations.",
+   "items": [
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "activated",
+      "isolated",
+      "triggered",
+      "defeated"
+     ],
+     "B"
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "purposefully",
+      "intentionally",
+      "unknowingly",
+      "knowingly"
+     ],
+     "C"
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "decreased",
+      "intensified",
+      "minimized",
+      "denitrified"
+     ],
+     "B"
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "exposure",
+      "dedication",
+      "devotion",
+      "contribution"
+     ],
+     "A"
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "including",
+      "included",
+      "includes",
+      "include"
+     ],
+     "A"
+    ],
+    [
+     "Câu 66. Chỗ trống (66) ___",
+     [
+      "boost",
+      "reach",
+      "drop",
+      "lack"
+     ],
+     "D"
+    ],
+    [
+     "Câu 67. Chỗ trống (67) ___",
+     [
+      "attract",
+      "ignore",
+      "address",
+      "bewitch"
+     ],
+     "C"
+    ],
+    [
+     "Câu 68. Chỗ trống (68) ___",
+     [
+      "improve",
+      "achieve",
+      "escape",
+      "betray"
+     ],
+     "C"
+    ],
+    [
+     "Câu 69. Chỗ trống (69) ___",
+     [
+      "onto",
+      "into",
+      "along",
+      "upon"
+     ],
+     "B"
+    ],
+    [
+     "Câu 70. Chỗ trống (70) ___",
+     [
+      "disclose",
+      "enclose",
+      "beware",
+      "belong"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Reading – Part 2 (câu 71–80). Điền một từ vào đoạn văn: Environmental issues in the developing world",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**ENVIRONMENTAL ISSUES IN THE DEVELOPING WORLD**\n\nThe issues for emerging economies are little more straightforward. The desire to build on undeveloped land is not born out of desperation or necessity, (71) ___ is a result of the relentless march of the progress. Cheap labour and a relatively highly-skilled workforce make these countries highly competitive and there is a flood of inward investment, (72) ___ from multinationals looking to take advantage of the low wages before the cost and standard of living begin to rise. It is factors such as these that are (73) ___ many Asian economies extremely attractive when viewed as investment opportunities at the moment. Similarly, in Africa, the (74) ___ abundance of precious metals and natural resources (75) ___ to attract a lot of exploration companies and a whole sub-industry develops around and is completely dependent on this foreign-direct investment. It is understandable that countries that are the focus of this sort of attention can lose sight (76) ___ the environmental implications of large-scale industrial development, and this can have devastating consequences for the natural world. And it is a vicious cycle because the (77) ___ industrially active a nation becomes, the greater the demand for and harvesting of natural resources. For some, the environment issues, though they can hardly be ignored, are viewed as a peripheral concern. Indeed, having an environmental conscience or taking environmental matters into (78) ___ when it comes to decisions on whether or not to build rubbertree plantations or grow biofuel crops would be quite prohibitive indeed. For those involved in (79) ___ schemes it is a pretty black-and-white issue. And, for vast tracts of land in Latin America, for example, it is clear that the welfare of the rainforests matters (80) ___ to local government when vast sums of money can be made from cultivating the land.",
+   "items": [
+    [
+     "Câu 71. Chỗ trống (71) ___",
+     [
+      "but"
+     ]
+    ],
+    [
+     "Câu 72. Chỗ trống (72) ___",
+     [
+      "mostly/mainly/largely/chiefly/primarily/principally/predominantly/particularly/especially"
+     ]
+    ],
+    [
+     "Câu 73. Chỗ trống (73) ___",
+     [
+      "making"
+     ]
+    ],
+    [
+     "Câu 74. Chỗ trống (74) ___",
+     [
+      "sheer"
+     ]
+    ],
+    [
+     "Câu 75. Chỗ trống (75) ___",
+     [
+      "tends/serves/continues/helps"
+     ]
+    ],
+    [
+     "Câu 76. Chỗ trống (76) ___",
+     [
+      "of"
+     ]
+    ],
+    [
+     "Câu 77. Chỗ trống (77) ___",
+     [
+      "more"
+     ]
+    ],
+    [
+     "Câu 78. Chỗ trống (78) ___",
+     [
+      "account/consideration"
+     ]
+    ],
+    [
+     "Câu 79. Chỗ trống (79) ___",
+     [
+      "such/these"
+     ]
+    ],
+    [
+     "Câu 80. Chỗ trống (80) ___",
+     [
+      "little"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Reading – Part 3 (câu 81–90). Đọc hiểu: How sharks survived so many of Earth's mass extinctions",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi. Đoạn 1 là đoạn “The beach at Muizenberg…”, đoạn 2 (paragraph II) là đoạn có các vị trí [I]–[IV].",
+   "passage": "**HOW SHARKS SURVIVED SO MANY OF EARTH'S MASS EXTINCTIONS**\n\n*Vegetarianism and underwater volcanoes have helped sharks survive for half a billion years. But can they use their skills to cope with climate change?*\n\nThe beach at Muizenberg outside Cape Town is a Mecca for wannabe surf bums. But when the beach siren sounds, surfers and swimmers alike tend to <u>lose their cool</u>. That distinctive rolling wail is a warning that sharks may be nearby. Everyone knows the drill – get out of the water as quickly as you can.\n\n**[I]** The mere suggestion of a shark is enough to conjure fear in many of us. **[II]** But sharks also inspire awe. **[III]** It isn’t just their elegance or physicality; equally impressive is their tenacity. **[IV]** That makes them older than humanity, older than Mount Everest, older than dinosaurs, older even than trees.\n\nIt is possible that sharks just got lucky in the lottery of life. But over the past few years, scientists have discovered that the fish possess some unusual qualities that allow them to be super-adaptable in the face of change, including a fondness for hanging out around underwater volcanoes. The big question now is whether these qualities will help sharks survive the current sixth mass extinction, <u>triggered</u> by human activities. Today, sharks face a new challenge, far deadlier than any they have ever encountered.\n\nSharks, along with rays, skates and chimaeras, make up a group of fish known as chondrichthyes, characterised by a cartilaginous skeleton. Fossil scales found in Siberia indicate that sharks originated in the Silurian period, which began about 440 million years ago. It was a time when the world was warm, sea levels were high and corals reefs were starting to appear. Since then, thousands of shark species have existed, culminating in a golden age about 360 million years ago, when they dominated the oceans, taking many weird and wonderful forms. Today, there are more than 450 shark species, ranging from well-known ones such as great whites and hammerheads to the exotic and bizarre, including goblin sharks, cookie cutter sharks and Japanese wobbegong.\n\nOf course, many shark species are now extinct, but that is to be expected. It is estimated that extinction has been the fate of more than 99 percent of all plants and animals that have ever lived. The puzzle instead is how sharks as a group have survived for so long. Palaeoecologist Sora Kim at the University of California, Merced, who studies ancient and modern sharks, sees one clue in their fates. “When a shark poops, there’s hardly any solids,” she says. “It’s more of a clearish goo.” This indicates that they possess a highly efficient digestive system able to process almost all of what they eat. That can be helpful if food gets scarce, says Kim, which is likely to happen during a mass extinction event. Earth’s third and biggest mass extinction, for example, which happened about 252 million years ago, saw upwards of 96 percent of all marine life disappear.\n\nAs well as letting very few nutrients go to waste, sharks are also surprisingly unfussy eaters. A few years ago, Kim and her colleagues studied the diet of great white sharks by analysing chemical signatures in their backbones. “When I started the project, I thought, well, white sharks <u>devour</u> seals and sea lions,” she says. That was the received wisdom. “I was really surprised that that’s not what I saw.” They don’t turn their nose up at these animals, but they seem just as happy consuming other prey such as squid. “Even though we think of them as being apex predators at the top of the food chain, they definitely aren’t that all of the time,” says Kim. In fact, research published last year reveals one shark species, the bonnethead, is omnivorous, consuming copious amounts of seagrass along with shellfish. Such dietary flexibility would have worked in sharks’ favour when the going got tough.\n\nMore evidence of shark adaptability comes from their teeth. Unlike their cartilaginous skeleton, the teeth are extremely hard, which gives them a good chance of being preserved in the fossil record. In Canada’s Northwest Territories, teeth belonging to sand tiger sharks litter ancient sediments near the Muskox and Eames rivers. They are between 53 and 38 million years old, dating from the Eocene, an epoch when Earth was about 9°C to 14°C warmer than it is today. Ice caps melt in warmer worlds, and their freshwater drains into the oceans. This makes ocean water less salty, which can be a problem for fish species that require specific salt levels to survive. But it doesn’t seem to have bothered the Eocene sand tiger shark: the chemistry of its teeth suggests that it was living in far less salty waters than its counterparts inhabit today.",
+   "items": [
+    [
+     "Câu 81. According to the passage, why does the writer say swimmers <u>lose their cool</u>?",
+     [
+      "They stay calm due to the temporary siren sounds.",
+      "They are concerned about potential surfers frequenting the shore.",
+      "They become exhausted after hearing the warning sounds.",
+      "They are suddenly conscious of the threat in the area."
+     ],
+     "D"
+    ],
+    [
+     "Câu 82. Where in paragraph II does the following sentence best fit?\n*As a group, sharks have been around for at least 420 million years, meaning they have survived four of the “big five” mass extinctions.*",
+     [
+      "[I]",
+      "[II]",
+      "[III]",
+      "[IV]"
+     ],
+     "D"
+    ],
+    [
+     "Câu 83. According to paragraph 3, sharks ___.",
+     [
+      "have been very fortunate in their annual reproduction",
+      "want to reside close to underwater volcanoes",
+      "have attributes enabling them to ensure its stability",
+      "have had certain peculiar characteristics"
+     ],
+     "D"
+    ],
+    [
+     "Câu 84. The word <u>triggered</u> in paragraph 3 is closest in meaning to ___.",
+     [
+      "stimulated",
+      "possessed",
+      "eliminated",
+      "impressed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 86. According to paragraph 5, what is true about sharks?",
+     [
+      "It is a possibility that many of their species could suffer a threat of extinction.",
+      "More than 99 percent of those that have ever lived are thought to have died out.",
+      "A palaeoecologist disagrees that scarcely any solids are present in a shark's excrement.",
+      "They have a very effective digestive system that can break down practically all of their food."
+     ],
+     "D"
+    ],
+    [
+     "Câu 87. The word <u>devour</u> in paragraph 6 is closest in meaning to ___.",
+     [
+      "mistake",
+      "hunt",
+      "raise",
+      "eat"
+     ],
+     "D"
+    ],
+    [
+     "Câu 88. According to paragraph 6, Kim asserts that ___.",
+     [
+      "sharks are equally content to eat other types of animals",
+      "the received wisdom is surprising to her and her colleagues",
+      "sometimes sharks are hunted by other animals at the top of the food chain",
+      "sharks used to be omnivorous due to their nutritional adaptability"
+     ],
+     "A"
+    ],
+    [
+     "Câu 89. According to the passage, what characteristics do sharks’ teeth have?",
+     [
+      "ability to defossilise",
+      "durability",
+      "flexibility",
+      "reusability"
+     ],
+     "B"
+    ],
+    [
+     "Câu 90. According to the passage, the Muskox and Eames rivers are where ___.",
+     [
+      "sharks survived fossilisation and preserved their teeth",
+      "salt content of ocean water can be problematic for shark species",
+      "sand tiger shark teeth are scattered throughout the old sediments",
+      "freshwater drains into the oceans, leading to much less salinity"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – Part 4 (câu 91–94). True / False / Not Given: Does an IQ test prove creativity?",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: TRUE (đúng với thông tin trong bài), FALSE (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "passage": "**DOES AN IQ TEST PROVE CREATIVITY?**\n\nEveryone has creativity, some a lot more than others. The development of humans, and possibly the universe, depends on it. Yet creativity is an elusive creature. What do we mean by it? What is going on in our brains when ideas form? Does it feel the same for artists and scientists? We asked writers and neuroscientists, pop stars and AI gurus to try to deconstruct the creative process-and learn how we can all ignite the spark within.\n\n**A.** In the early 1970s, creativity was still seen as a type of intelligence. But when more subtle tests of IQ and creative skills were developed in the 1970s, particularly by the father of creativity testing, Paul Torrance, it became clear that the link was not so simple. Creative people are intelligent, in terms of IQ tests at least, but only averagely or just above. While it depends on the discipline, in general beyond a certain level IQ does not help boost creativity; it is necessary but not sufficient to make someone creative.\n\n**B.** Because of the difficulty of studying the actual process, most early attempts to study creativity concentrated on personality. According to creativity specialist Mark Runco of California State University, Fullerton, the “creative personality” tends to place a high value on aesthetic qualities and to have broad interests, providing lots of resources to draw on and knowledge to recombine into novel solutions. “Creatives” have an attraction to complexity and an ability to handle conflict. They are also usually highly self-motivated, perhaps even a little obsessive. Less creative people, on the other hand, tend to become irritated if they cannot immediately fit all the pieces together. They are less tolerant of confusion. Creativity comes to those who wait, but only to those who are happy to do so in a bit of a fog.\n\n**C.** But there may be a price to pay for having a creative personality. For centuries, a link has been made between creativity and mental illness. Psychiatrist Jamison of Johns Hopkins University in Baltimore, Maryland, found that established artists are significantly more likely to have mood disorders. But she also suggests that a change of mood state might be the key to triggering a creative event, rather than the negative mood itself. Intelligence can help channel this thought style into great creativity, but when combined with emotional problems, lateral, divergent or open thinking can lead to mental illness instead.\n\n**D.** Jordan Peterson, a psychologist at the University of Toronto, Canada, believes he has identified a mechanism that could help explain this. He says that the brains of creative people seem more open to incoming stimuli than less creative types. Our senses are continuously feeding a mass of information into our brains, which have to block or ignore most of it to save us from being snowed under. Peterson calls this process latent inhibition, and argues that people who have less of it, and who have a reasonably high IQ with a good working memory can juggle more of the data, and so maybe open to more possibilities and ideas. The downside of extremely low latent inhibition may be a confused thought style that predisposes people to mental illness. So for Peterson, mental illness is not a prerequisite for creativity, but it shares some cognitive traits.\n\n**E.** But what of the creative act itself? One of the first studies of the creative brain at work was by Colin Martindale, a psychologist from the University of Maine in Orono. Back in 1978, he used a network of scalp electrodes to record an electroencephalogram, a record of the pattern of brain waves, as people made up stories. Creativity has two stages: inspiration and elaboration, each characterised by very different states of mind. While people were dreaming up their stories, he found their brains were surprisingly quiet. The dominant activity was alpha waves, indicating a very low level of cortical arousal: a relaxed state, as though the conscious mind was quiet while the brain was making connections behind the scenes. It’s the same sort of brain activity as in some stages of sleep, dreaming or rest, which could explain why sleep and relaxation can help people be creative. However, when these quiet minded people were asked to work on their stories, the alpha wave activity dropped off and the brain became busier, revealing increased cortical arousal, more corralling of activity and more organised thinking. Strikingly, it was the people who showed the biggest difference in brain activity between the inspiration and development stages who produced the most creative storylines. Nothing in their background brain activity marked them as creative or uncreative. “It’s as if the less creative person can’t shift gear,” says Guy Claxton, a psychologist at the University of Bristol, UK. “Creativity requires different kinds of thinking. Very creative people move between these states intuitively.” Creativity, it seems, is about mental flexibility: perhaps not a two-step process, but a toggling between two states. In a later study, Martindale found that communication between the sides of the brain is also important.\n\n**F.** Paul Howard-Jones, who works with Claxton at Bristol, believes he has found another aspect of creativity. He asked people to make up a story based on three words and scanned their brains using functional magnetic resonance imaging. In one trial, people were asked not to try too hard and just report the most obvious story suggested by the words. In another, they were asked to be inventive. He also varied the words so it was easier or harder to link them. As people tried harder and came up with more creative tales, there was a lot more activity in a particular prefrontal brain region on the right-hand side. These regions are probably important in monitoring for conflict, helping us to filter out many of combining the words and allowing us to pull out just the desirable connections, Howard-Jones suggests. It shows that there is another side to creativity, he says. The story-making task, particularly when we are stretched, produces many options which we have to assess. So part of creativity is a conscious process of evaluating and analysing ideas. The test also shows that the more we try and are stretched, the more creative our minds can be.\n\n**G.** And creativity need not always be a solitary, tortured affair, according to Teresa Amabile of Harvard Business School. Though there is a slight association between solitary writing or painting and negative moods or emotional disturbances, scientific creativity and workplace creativity seem much more likely to occur when people are positive and buoyant. In a decade-long study of real businesses, to be published soon, Amabile found that positive moods relate positively to creativity in organisations, and that the relationship is a simple linear one. Creative thought also improves people’s moods, her team found, so the process is circular. Time pressures, financial pressures and hard-earned bonus schemes on the other hand, do not boost workplace creativity: internal motivation, not coercion, produces the best work.\n\n**H.** Another often forgotten aspect of creativity is social. Vera John-Steiner of the University of New Mexico says that to be really creative you need strong social networks and trusting relationships, not just active neural networks. One vital characteristic of a highly creative person, she says, is that they have at least one other person in their life who doesn’t think they are completely nuts.",
+   "items": [
+    [
+     "Câu 91. The creative ability in one person with high IQ is better than that of those achieving an average score in an IQ test.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 92. In a competitive society, individuals’ language proficiency is more important than other abilities.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 93. A wider range of resources and knowledge can be integrated by more creative people into bringing about creative approaches.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 94. A creative person does not necessarily suffer more mental illness.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Reading – Part 4 (câu 95–97). Nối người với ý kiến: Does an IQ test prove creativity?",
+   "instruction": "Đọc bài và chọn người (Teresa Amabile, Jamison hay Vera John-Steiner) nêu ý kiến hoặc làm việc được mô tả.",
+   "passage": "**DOES AN IQ TEST PROVE CREATIVITY?**\n\nEveryone has creativity, some a lot more than others. The development of humans, and possibly the universe, depends on it. Yet creativity is an elusive creature. What do we mean by it? What is going on in our brains when ideas form? Does it feel the same for artists and scientists? We asked writers and neuroscientists, pop stars and AI gurus to try to deconstruct the creative process-and learn how we can all ignite the spark within.\n\n**A.** In the early 1970s, creativity was still seen as a type of intelligence. But when more subtle tests of IQ and creative skills were developed in the 1970s, particularly by the father of creativity testing, Paul Torrance, it became clear that the link was not so simple. Creative people are intelligent, in terms of IQ tests at least, but only averagely or just above. While it depends on the discipline, in general beyond a certain level IQ does not help boost creativity; it is necessary but not sufficient to make someone creative.\n\n**B.** Because of the difficulty of studying the actual process, most early attempts to study creativity concentrated on personality. According to creativity specialist Mark Runco of California State University, Fullerton, the “creative personality” tends to place a high value on aesthetic qualities and to have broad interests, providing lots of resources to draw on and knowledge to recombine into novel solutions. “Creatives” have an attraction to complexity and an ability to handle conflict. They are also usually highly self-motivated, perhaps even a little obsessive. Less creative people, on the other hand, tend to become irritated if they cannot immediately fit all the pieces together. They are less tolerant of confusion. Creativity comes to those who wait, but only to those who are happy to do so in a bit of a fog.\n\n**C.** But there may be a price to pay for having a creative personality. For centuries, a link has been made between creativity and mental illness. Psychiatrist Jamison of Johns Hopkins University in Baltimore, Maryland, found that established artists are significantly more likely to have mood disorders. But she also suggests that a change of mood state might be the key to triggering a creative event, rather than the negative mood itself. Intelligence can help channel this thought style into great creativity, but when combined with emotional problems, lateral, divergent or open thinking can lead to mental illness instead.\n\n**D.** Jordan Peterson, a psychologist at the University of Toronto, Canada, believes he has identified a mechanism that could help explain this. He says that the brains of creative people seem more open to incoming stimuli than less creative types. Our senses are continuously feeding a mass of information into our brains, which have to block or ignore most of it to save us from being snowed under. Peterson calls this process latent inhibition, and argues that people who have less of it, and who have a reasonably high IQ with a good working memory can juggle more of the data, and so maybe open to more possibilities and ideas. The downside of extremely low latent inhibition may be a confused thought style that predisposes people to mental illness. So for Peterson, mental illness is not a prerequisite for creativity, but it shares some cognitive traits.\n\n**E.** But what of the creative act itself? One of the first studies of the creative brain at work was by Colin Martindale, a psychologist from the University of Maine in Orono. Back in 1978, he used a network of scalp electrodes to record an electroencephalogram, a record of the pattern of brain waves, as people made up stories. Creativity has two stages: inspiration and elaboration, each characterised by very different states of mind. While people were dreaming up their stories, he found their brains were surprisingly quiet. The dominant activity was alpha waves, indicating a very low level of cortical arousal: a relaxed state, as though the conscious mind was quiet while the brain was making connections behind the scenes. It’s the same sort of brain activity as in some stages of sleep, dreaming or rest, which could explain why sleep and relaxation can help people be creative. However, when these quiet minded people were asked to work on their stories, the alpha wave activity dropped off and the brain became busier, revealing increased cortical arousal, more corralling of activity and more organised thinking. Strikingly, it was the people who showed the biggest difference in brain activity between the inspiration and development stages who produced the most creative storylines. Nothing in their background brain activity marked them as creative or uncreative. “It’s as if the less creative person can’t shift gear,” says Guy Claxton, a psychologist at the University of Bristol, UK. “Creativity requires different kinds of thinking. Very creative people move between these states intuitively.” Creativity, it seems, is about mental flexibility: perhaps not a two-step process, but a toggling between two states. In a later study, Martindale found that communication between the sides of the brain is also important.\n\n**F.** Paul Howard-Jones, who works with Claxton at Bristol, believes he has found another aspect of creativity. He asked people to make up a story based on three words and scanned their brains using functional magnetic resonance imaging. In one trial, people were asked not to try too hard and just report the most obvious story suggested by the words. In another, they were asked to be inventive. He also varied the words so it was easier or harder to link them. As people tried harder and came up with more creative tales, there was a lot more activity in a particular prefrontal brain region on the right-hand side. These regions are probably important in monitoring for conflict, helping us to filter out many of combining the words and allowing us to pull out just the desirable connections, Howard-Jones suggests. It shows that there is another side to creativity, he says. The story-making task, particularly when we are stretched, produces many options which we have to assess. So part of creativity is a conscious process of evaluating and analysing ideas. The test also shows that the more we try and are stretched, the more creative our minds can be.\n\n**G.** And creativity need not always be a solitary, tortured affair, according to Teresa Amabile of Harvard Business School. Though there is a slight association between solitary writing or painting and negative moods or emotional disturbances, scientific creativity and workplace creativity seem much more likely to occur when people are positive and buoyant. In a decade-long study of real businesses, to be published soon, Amabile found that positive moods relate positively to creativity in organisations, and that the relationship is a simple linear one. Creative thought also improves people’s moods, her team found, so the process is circular. Time pressures, financial pressures and hard-earned bonus schemes on the other hand, do not boost workplace creativity: internal motivation, not coercion, produces the best work.\n\n**H.** Another often forgotten aspect of creativity is social. Vera John-Steiner of the University of New Mexico says that to be really creative you need strong social networks and trusting relationships, not just active neural networks. One vital characteristic of a highly creative person, she says, is that they have at least one other person in their life who doesn’t think they are completely nuts.",
+   "items": [
+    [
+     "Câu 95. Instead of producing the negative mood, a shift of mood state might be one important factor of inducing a creative thinking.",
+     [
+      "Teresa Amabile",
+      "Jamison",
+      "Vera John-Steiner"
+     ],
+     "B"
+    ],
+    [
+     "Câu 96. Where the more positive moods individuals achieve, there is higher creativity in organizations.",
+     [
+      "Teresa Amabile",
+      "Jamison",
+      "Vera John-Steiner"
+     ],
+     "A"
+    ],
+    [
+     "Câu 97. Good interpersonal relationship and trust contribute to a person with more creativity.",
+     [
+      "Teresa Amabile",
+      "Jamison",
+      "Vera John-Steiner"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Reading – Part 4 (câu 98–100). Hoàn thành tóm tắt: Does an IQ test prove creativity?",
+   "instruction": "Dựa vào đoạn E của bài “Does an IQ test prove creativity?”, hoàn thành bản tóm tắt bằng cách điền chữ cái A–F của cụm từ thích hợp.",
+   "passage": "**Word list:**\n- **A.** sleep and relaxation\n- **B.** scalp electrodes\n- **C.** desirable connections\n- **D.** creativity and flexibility\n- **E.** inspiration and elaboration\n- **F.** alpha waves\n\nIn 1978, Colin Martindale made records of patterns of brain waves as people made up stories by applying a system consisting of many (98) ___. The two phrases of creativity, such as (99) ___ were found. While people were still planning their stories, their brains showed little active sign and the mental activity presented a very relaxed state as the same sort of brain activity as in sleep, dreaming or rest. However, experiments proved that the signal of (100) ___ went down and the brain became busier, revealing increased cortical arousal when these people were required to produce their stories. Strikingly, it was found the person having the greatest difference in brain activity between two stages produced storylines with the highest level of creativity.",
+   "items": [
+    [
+     "Câu 98. Chỗ trống (98) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 99. Chỗ trống (99) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 100. Chỗ trống (100) ___",
+     [
+      "F"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Writing – Part 1 (câu 101–105). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 101. The window was broken by a cricket ball.",
+     "It",
+     [
+      "It was a cricket ball that broke the window.",
+      "It was a cricket ball which broke the window.",
+      "It was by a cricket ball that the window was broken."
+     ]
+    ],
+    [
+     "Câu 102. The collision didn’t damage her motorbike much.",
+     "Not a great",
+     [
+      "Not a great deal of damage was done to her motorbike in the collision.",
+      "Not a great deal of damage was done to her motorbike by the collision.",
+      "Not a great deal of damage was caused to her motorbike by the collision.",
+      "Not a great deal of damage was caused to her motorbike in the collision."
+     ]
+    ],
+    [
+     "Câu 103. His fondness for the game increased with his proficiency.",
+     "The more",
+     [
+      "The more proficient he became at the game, the fonder of it he became.",
+      "The more proficient he became at the game, the fonder he became of it.",
+      "The more proficient he became at the game, the fonder of it he grew.",
+      "The more proficient he became at the game, the more he liked it.",
+      "The more proficient he got at the game, the fonder of it he became.",
+      "The more proficient he was at the game, the fonder of it he was.",
+      "The more proficient at the game he became, the fonder of it he became."
+     ]
+    ],
+    [
+     "Câu 104. Someone has suggested raising the parking fees in the city.",
+     "It",
+     [
+      "It has been suggested that the parking fees in the city should be raised.",
+      "It has been suggested that the parking fees in the city be raised.",
+      "It has been suggested that parking fees in the city should be raised.",
+      "It has been suggested that parking fees in the city be raised."
+     ]
+    ],
+    [
+     "Câu 105. Annet doesn’t change her way of living, so her health can’t improve much.",
+     "Were Annet",
+     [
+      "Were Annet to change her way of living, her health could improve much.",
+      "Were Annet to change her way of living, her health could improve a lot.",
+      "Were Annet to change her way of living, her health could improve a great deal.",
+      "Were Annet to change her way of living, her health could improve considerably.",
+      "Were Annet to change her way of living, her health would improve much.",
+      "Were Annet to change her way of living, her health would improve a lot.",
+      "Were Annet to change her way of living, her health would improve a great deal.",
+      "Were Annet to change her way of living, her health would improve considerably."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Writing – Part 2 (câu 106–110). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào từ 3 đến 5 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 106. No one nowadays believes in witches, do they? (AGE)\n→ No one ___ believes in the witches, do they?",
+     "No one",
+     [
+      "No one in this day and age believes in the witches, do they?",
+      "No one in this day and age believes in witches, do they?"
+     ]
+    ],
+    [
+     "Câu 107. The secretary leaked the story to the employees. (WIND)\n→ The employees ___ the story from the secretary.",
+     "The employees",
+     [
+      "The employees got wind of the story from the secretary.",
+      "The employees caught wind of the story from the secretary."
+     ]
+    ],
+    [
+     "Câu 108. He hasn’t announced anything, but I guess that the Prime Minister’s going to resign soon. (LINES)\n→ He hasn’t announced anything, but ___, I’d say that the Prime Minister’s going to resign soon.",
+     "He hasn't announced anything, but",
+     [
+      "He hasn't announced anything, but reading between the lines, I'd say that the Prime Minister's going to resign soon.",
+      "He hasn't announced anything, but if you read between the lines, I'd say that the Prime Minister's going to resign soon.",
+      "He hasn't announced anything, but if I read between the lines, I'd say that the Prime Minister's going to resign soon."
+     ]
+    ],
+    [
+     "Câu 109. There’s a good chance that Ed will be picked for the team. (BEING)\n→ Ed’s ___ for the team are good.",
+     "Ed's",
+     [
+      "Ed's chances of being picked for the team are good.",
+      "Ed's chances of being chosen for the team are good.",
+      "Ed's chances of being selected for the team are good."
+     ]
+    ],
+    [
+     "Câu 110. I made a slight mistake at the beginning, so my whole answer to the maths problem was wrong. (SLIPPED)\n→ My answer to the maths problem would have been right ___ at the beginning.",
+     "My answer to the maths problem would have been right",
+     [
+      "My answer to the maths problem would have been right if I hadn't slipped up at the beginning.",
+      "My answer to the maths problem would have been right had I not slipped up at the beginning.",
+      "My answer to the maths problem would have been right if I had not slipped up at the beginning."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E4": {
+   "6": {
+    "hint": "Nhớ cụm cố định “lose sight ___ + N” (không còn để ý tới, quên mất điều gì)."
+   }
+  },
+  "E8": {
+   "1": {
+    "answer": "",
+    "check": "",
+    "hint": "Tìm cụm danh từ chỉ dụng cụ gắn lên đầu người tham gia để ghi lại sóng não.",
+    "explain": [
+     "Martindale ghi sóng não bằng một hệ thống gồm nhiều điện cực gắn lên da đầu → **B** (*scalp electrodes*). Các cụm khác (*alpha waves*, *sleep and relaxation*…) không phải là thành phần của thiết bị ghi."
+    ]
+   }
+  }
+ }
+}

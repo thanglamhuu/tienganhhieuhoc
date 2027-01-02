@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu cuối đoạn 1 và câu đầu đoạn 4 để nắm phạm vi bao quát của toàn bài.",
+  "explain": "Đoạn 1 nêu rõ ChatGPT có cả **advantages** và **disadvantages**, và các đoạn sau phân tích cân bằng cả hai mặt này nên **Pros and Cons of ChatGPT** là tiêu đề phù hợp nhất. Các đáp án A, C, D chỉ nói đến một khía cạnh hoặc một phần nội dung.",
+  "vi": "Tiêu đề nào sau đây phù hợp nhất cho đoạn văn? – B. Ưu điểm và nhược điểm của ChatGPT."
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc câu cuối đoạn 2 xung quanh từ \"efficiency\" để xác định sắc thái nghĩa trái ngược.",
+  "explain": "Trong đoạn 2, **efficiency** (hiệu quả, năng suất) trái nghĩa với **ineffectiveness** (sự kém hiệu quả, không hiệu quả). Các từ còn lại không phải trái nghĩa trực tiếp: **excellence** (sự xuất sắc), **fluency** (sự trôi chảy), **inappropriate** (không phù hợp).",
+  "vi": "Từ \"efficiency\" ở đoạn 2 TRÁI NGHĨA với từ nào? – C. sự kém hiệu quả."
+ },
+ {
+  "n": 3,
+  "answer": "D",
+  "check": "",
+  "hint": "Đọc phần nói về \"bias\" ở giữa đoạn 3 để tìm tác động được nhắc tới.",
+  "explain": "Đoạn 3 có câu: \"This can lead to **discriminatory answers** or perpetuate existing **biases**\", khớp trực tiếp với đáp án D. Đáp án A sai vì bài chỉ nói \"in particular industries\", còn B và C không có căn cứ trong đoạn 3.",
+  "vi": "Theo đoạn 3, ChatGPT có lẽ sẽ thế nào? – D. gây ra sự phân biệt đối xử trong câu trả lời hoặc định kiến."
+ },
+ {
+  "n": 4,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc hai câu liền trước \"It\" ở đoạn 2 để xác định chủ ngữ chính đang được nói đến.",
+  "explain": "Câu trước đó nêu lợi ích của **ChatGPT** và khả năng thích ứng của nó, nên **It** thay thế cho **ChatGPT**. Các đáp án A, C, D không phù hợp về ngữ cảnh và chức năng quy chiếu.",
+  "vi": "Từ \"It\" ở đoạn 2 ám chỉ điều gì? – B. ChatGPT."
+ },
+ {
+  "n": 5,
+  "answer": "B",
+  "check": "Không có đáp án nào đồng nghĩa chính xác với 'underrepresented' (ít được đại diện); chọn phương án gần nhất theo ngữ cảnh.",
+  "hint": "Đọc cụm \"particularly towards underrepresented groups\" ở đoạn 3 và so sánh sắc thái các lựa chọn.",
+  "explain": "Trong ngữ cảnh các nhóm dễ chịu định kiến, **unappreciated** (ít được đánh giá đúng mức) là lựa chọn gần nhất dù chưa thật sự tương đương với **underrepresented** (thiếu đại diện). Các từ **exaggerated** (phóng đại), **unrealized** (chưa thực hiện được), **unimpressed** (không ấn tượng) lệch nghĩa hơn.",
+  "vi": "Từ \"underrepresented\" ở đoạn 3 ĐỒNG NGHĨA nhất với từ nào? – B. ít được đánh giá đúng mức."
+ },
+ {
+  "n": 6,
+  "answer": "B",
+  "check": "",
+  "hint": "Đối chiếu từng phương án với đoạn 2 và đoạn 3 để tìm ý phủ định sai sự thật.",
+  "explain": "Đoạn 2 khẳng định \"ability to continuously **learn and improve** through training\", nên B (**incapable of learning**) là phát biểu sai. Các đáp án A, C, D đều có ý tương ứng trong bài.",
+  "vi": "Điều nào sau đây KHÔNG đúng về ChatGPT theo đoạn văn? – B. Nó không có khả năng học hỏi và cải thiện thông qua việc huấn luyện."
+ },
+ {
+  "n": 7,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc câu kết luận ở đoạn 4 để rút ra kết luận suy diễn hợp lý nhất.",
+  "explain": "Đoạn 4 nêu: \"To ensure the responsible development and deployment of this technology, it is important to prioritize **ethics**\", suy ra đạo đức là giá trị cốt lõi khi phát triển công nghệ. Các đáp án A, B, D phóng đại hoặc không được bài văn suy ra.",
+  "vi": "Điều nào sau đây có thể được suy ra từ đoạn văn? – C. Đạo đức là một trong những giá trị cốt lõi để phát triển công nghệ hiện đại."
+ }
+]

@@ -1,0 +1,821 @@
+{
+ "lesson": "[Quảng Ninh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ninh",
+ "order": 56,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long (Sở GD&ĐT Quảng Ninh) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, điền tiểu từ, dạng từ, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Quảng Ninh 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH QUẢNG NINH – ĐỀ THI CHÍNH THỨC (Đề thi này có 13 trang) – KỲ THI TUYỂN SINH TRUNG HỌC PHỔ THÔNG NĂM HỌC 2025 - 2026, Môn thi: TIẾNG ANH (chuyên) (Dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long), Thời gian làm bài: 150 phút” → gắn nhãn chính thức, đúng đề môn Tiếng Anh CHUYÊN. Đề không in ngày thi, không in mã đề.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang; gạch chân câu 21–25 (Lexico-grammar Part 2) xem trên ảnh trang 4–5. Mỗi phần B, C, D của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Không có hướng dẫn chấm của Sở: đáp án tham khảo, đã tự giải lại từng câu.",
+  "Bỏ A. LISTENING (4 phần, câu 1–25) vì không có file nghe. Bỏ D. Writing Part 3 (đoạn văn 160–180 từ về cách cải thiện kỹ năng tự học) vì là bài viết tự do.",
+  "Bỏ câu 40 phần B Part 4 (“The ___ vigor of man-made things, as suggested by these metaphors, is at the same time ungainly and unnatural.” – HUMAN): không chắc một đáp án (superhuman / humanoid / inhuman đều có thể). Còn 79 câu.",
+  "Sửa lỗi gõ hiển nhiên: C Part 1 “a simple machine translation tools” → “tool”; B Part 1 câu 17 “discussing about technology” → “discussing technology” và bỏ chữ “s” thừa sau dấu ngoặc kép.",
+  "C Part 4: câu 23–27 (chọn tiêu đề i–viii) soạn dạng điền số La Mã; câu 28–30 (YES/NO/NOT GIVEN) là bài riêng, dùng lại bài đọc.",
+  "Thêm biến thể đáp án tương đương ở câu 31–33, 37 (B Part 4), 13–14 (C Part 2) và phần viết lại câu.",
+  "Bỏ B Part 1 câu 2: fulfil/address đều hợp.",
+  "Sửa lỗi in E10 câu 5: Lỗi in rõ ràng: 'inform sb of sth' thiếu 'of'. Đáp án 'tipped off about an impending' giữ nguyên."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "B. Lexico-grammar – Part 1 (câu 1–20). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. I can’t give you the answer on the ___; I’ll have to think about it for a few days.",
+     [
+      "place",
+      "minute",
+      "scene",
+      "spot"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. ___ as taste is really a composite sense made up of both taste and smell.",
+     [
+      "That we refer to",
+      "What we refer to",
+      "To which we refer",
+      "What do we refer to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Jim and Anna are talking about their schoolwork.\n– Jim: “The subject is so hard. There is a lot of information to remember.”\n– Anna: “___. The information is logically ordered and it is not that difficult to learn.”",
+     [
+      "I couldn't agree with you more",
+      "I beg to differ",
+      "I'm with you",
+      "Let's drop it"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. The report would have been accepted ___ in checking its accuracy.",
+     [
+      "if more care",
+      "more care had been taken",
+      "had taken more care",
+      "had more care been taken"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. ___ classical dance for six years, Jane finally felt ready to perform in public.",
+     [
+      "Having learned",
+      "Learned",
+      "To learn",
+      "Being learned"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. My parents ___ when I came home late last night without answering their phone calls.",
+     [
+      "gave me the third degree",
+      "caught me off guard",
+      "held sway over me",
+      "cut me some slack"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. You are going to need her help. If I were you, I’d ___ a bit. I’d try to get her on my side, you know what I mean.",
+     [
+      "soap her down",
+      "oil her over",
+      "butter her up",
+      "grease her out"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. I wrote to them a fortnight ago but ___ I have not had a reply.",
+     [
+      "as yet",
+      "those days",
+      "so long",
+      "just now"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Despite being an underdog, Division B team gave the best team of the tournament run ___ their money.",
+     [
+      "with",
+      "in",
+      "at",
+      "for"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. It was with a ___ heart that she said goodbye to all her colleagues.",
+     [
+      "solemn",
+      "heavy",
+      "dismal",
+      "grim"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. ___ about the job offer, I knew that relocating to Paris would be an adjustment.",
+     [
+      "Delighted though I was",
+      "As I was delighted",
+      "However delighted was I",
+      "Were I delighted"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. I’ll ___ a deal with you – you wash the car and I’ll let you use it tonight.",
+     [
+      "have",
+      "make",
+      "take",
+      "leave"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Mrs. Winslet resigned ___. No one, including me, in our company forced her to do so.",
+     [
+      "for her own sake",
+      "of her own accord",
+      "with a will",
+      "on purpose"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. You ___ then; otherwise, the policeman wouldn’t have stopped you.",
+     [
+      "could have been speeding",
+      "must have been speeding",
+      "might have been speeding",
+      "ought to have been speeding"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. If Harold ___ with his piano playing, I believe that he can eventually reach concert standard.",
+     [
+      "sustains",
+      "perseveres",
+      "maintains",
+      "survives"
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. Kevin and Tony are discussing technology.\n– Kevin: “It's beneficial to have CCTV cameras installed throughout the school.”\n– Tony: “___. They help guarantee the safety for both the staff and the students.”",
+     [
+      "It's nonsense.",
+      "It isn't the case.",
+      "You've got a point.",
+      "I can't believe it."
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. Anything he does is in ___ with the law and that’s why I have suggested him for the post.",
+     [
+      "compliance",
+      "obedience",
+      "commitment",
+      "responsibility"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. She may still have a few fans in the world, but she is definitely past her ___.",
+     [
+      "fame",
+      "abilities",
+      "prime",
+      "fortune"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. What stands out from The Voice Kids is that many young children are ___ with natural talent for music.",
+     [
+      "bestowed",
+      "conferred",
+      "endowed",
+      "vouchsafed"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "B. Lexico-grammar – Part 2 (câu 21–25). Tìm lỗi sai trong câu",
+   "instruction": "Chọn phần gạch chân (A, B, C hoặc D) cần phải sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 21. The maintenance (A) <u>of</u> strong social relationships, (B) <u>volunteering</u>, and other social activities (C) <u>are linked</u> to positive mental health and even (D) <u>increased</u> longevity.",
+     [
+      "of",
+      "volunteering",
+      "are linked",
+      "increased"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. Although the professor (A) <u>attempted</u> to explain the (B) <u>scientific</u> term with great (C) <u>clearance</u>, it was still beyond the (D) <u>intellectual</u> grasp of some students.",
+     [
+      "attempted",
+      "scientific",
+      "clearance",
+      "intellectual"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. The highway patrol advised (A) <u>to take</u> the old route (B) <u>through</u> the city because (C) <u>the</u> interstate highway is (D) <u>under</u> major repairs.",
+     [
+      "to take",
+      "through",
+      "the",
+      "under"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. Anne reacts (A) <u>like</u> a true (B) <u>professional</u> and keeps smiling as if her music is (C) <u>the only</u> thing that matters (D) <u>with</u> her.",
+     [
+      "like",
+      "professional",
+      "the only",
+      "with"
+     ],
+     "D"
+    ],
+    [
+     "Câu 25. The (A) <u>inflammable remarks</u> from the president’s (B) <u>inauguration</u> speech only (C) <u>invited</u> more criticism from (D) <u>the</u> masses.",
+     [
+      "inflammable remarks",
+      "inauguration",
+      "invited",
+      "the"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "B. Lexico-grammar – Part 3 (câu 26–30). Điền tiểu từ (giới từ / trạng từ)",
+   "instruction": "Điền MỘT tiểu từ thích hợp vào mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 26. Unfortunately, our school had to do away ___ the music department because of lack of funds.",
+     [
+      "with"
+     ]
+    ],
+    [
+     "Câu 27. Our stay in the town will certainly be a good chance for Michael to visit his grandfather’s birthplace, so I’m sure he will jump ___ the opportunity.",
+     [
+      "at"
+     ]
+    ],
+    [
+     "Câu 28. He didn’t speak a word of French when he first moved to France. He had to pick up the language ___ scratch.",
+     [
+      "from"
+     ]
+    ],
+    [
+     "Câu 29. The service was slow and the bill was incorrect. I put it ___ to the poor management.",
+     [
+      "down"
+     ]
+    ],
+    [
+     "Câu 30. The employees have been working flat ___ to get the job finished ahead of the deadline.",
+     [
+      "out"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "B. Lexico-grammar – Part 4 (câu 31–39). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 31. Research shows that sending young offenders to prison can be ___. (PRODUCT)",
+     [
+      "counterproductive/counter-productive"
+     ]
+    ],
+    [
+     "Câu 32. There is evidence to indicate that most of the animals face ___ on a daily basis. (TREAT)",
+     [
+      "mistreatment/maltreatment/ill-treatment"
+     ]
+    ],
+    [
+     "Câu 33. This statue ___ the soldiers who sacrificed their lives to protect the country. (MEMORY)",
+     [
+      "commemorates/memorialises/memorializes"
+     ]
+    ],
+    [
+     "Câu 34. The pain that he was suffering after he had a serious accident was truly ___. (DESCRIBE)",
+     [
+      "indescribable"
+     ]
+    ],
+    [
+     "Câu 35. Great applause was given to the referee’s ___ in the final football match between Viet Nam and Thailand. (PART)",
+     [
+      "impartiality"
+     ]
+    ],
+    [
+     "Câu 36. The best way to solve this dispute is to find a neutral, ___ third party and follow his or her suggestions. (INTEREST)",
+     [
+      "disinterested"
+     ]
+    ],
+    [
+     "Câu 37. The woman detected her ___ conditions soon after she felt ill in her body. (CANCER)",
+     [
+      "precancerous/pre-cancerous"
+     ]
+    ],
+    [
+     "Câu 38. Sammy is going to be very ___ when you tell him he hasn’t been accepted by the Police Academy. (ILLUSION)",
+     [
+      "disillusioned"
+     ]
+    ],
+    [
+     "Câu 39. The ___ of the document you gave me is wrong! There’s no page 15. (PAGE)",
+     [
+      "pagination"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "C. Reading – Part 1 (câu 1–7). Đọc điền từ: Translation technology",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**TRANSLATION TECHNOLOGY**\n\nIn recent years, translation technology has (1) ___ rapidly, leading to the development of applications and (2) ___ tools that have transformed the way translations are conducted. So, what impact has this technological (3) ___ had on human translators, and what are the benefits for the wider community?\n\nThe earliest form of translation technology was a simple machine translation tool, which could only translate basic sentences. Over time, more advanced translation tools were developed, such as computer-assisted translation software, which can (4) ___ translations in a database and suggest translations for new text based on previous ones.\n\nAnother significant development has been the (5) ___ of neural machine translation (NMT). NMT uses artificial intelligence (A.I) and deep learning to translate text more accurately than previous methods.\n\nHowever, the impact of translation technology on human translators has been mixed. On the one hand, it has made their work more efficient and (6) ___, allowing them to focus on the creative aspects of translation rather than repetitive tasks. On the other hand, some translators are (7) ___ about technology potentially replacing them altogether, particularly as A.I continues to advance. Despite these concerns, translation technology has many benefits for the wider community.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "evolved",
+      "converted",
+      "benefited",
+      "released"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "innovative",
+      "gifted",
+      "customary",
+      "conventional"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "disaster",
+      "revolution",
+      "rebellion",
+      "establishment"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "store",
+      "supply",
+      "collect",
+      "prolong"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "reign",
+      "rise",
+      "raise",
+      "rendering"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "enlarged",
+      "analysed",
+      "streamlined",
+      "trimmed"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "eager",
+      "agitated",
+      "diligent",
+      "apprehensive"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "C. Reading – Part 2 (câu 8–14). Điền một từ vào đoạn văn: Confidence tricks",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**CONFIDENCE TRICKS**\n\nWhether it is a job interview, a wedding speech or just asking someone out, there are times when we all want to appear confident, despite not feeling that way (8) ___. Some people are more self-assured than others, it is true, but there are also a number of tricks that are (9) ___ remembering. The important thing, after all, is that you appear confident to others, and also that you do not allow a negative attitude to defeat you before the game has even begun.\n\nOur bodies give us (10) ___ most; a case of nerves produces adrenalin, which plays havoc with our systems, causing the shaky voice, the trembling hands and the sweaty forehead. So apart from the mental preparation, there are a number of physical steps you can (11) ___.\n\nThe first is to stand straight, head up and shoulders back (though not too much; or you will look (12) ___ a sergeant major); a drooping posture immediately sends out a message of resignation. One way to quickly achieve (13) ___ is to look up at the ceiling or sky for five seconds or so; this will have the added benefit of (14) ___ your facial expression upwards, banishing the frown and the downturned mouth.",
+   "items": [
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "inside"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "worth"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "away"
+     ]
+    ],
+    [
+     "Câu 11. Chỗ trống (11) ___",
+     [
+      "take"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___",
+     [
+      "like"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___",
+     [
+      "this/that/it"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___",
+     [
+      "lifting/turning"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "C. Reading – Part 3 (câu 15–22). Đọc hiểu: A history of energy use",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "In the course of its history, human inventions have dramatically increased the average amount of energy available for use per person. Primitive peoples in cold regions burned wood and animal dung to heat their caves, cook food, and drive off animals by fire. The first step toward the developing of more efficient fuels was taken when people discovered that they could use vegetable oils and animal fats in lieu of gathered or cut wood. Charcoal gave off a more intensive heat than wood and was more easily obtainable than organic fats. The Greeks first began to use coal for metal smelting in the 4th century, but it did not come into extensive use until the Industrial Revolution.\n\nIn the 1700s, at the beginning of the Industrial Revolution, most energy used in the United States and other nations undergoing industrialization was obtained from perpetual and renewable sources, such as wood, water streams, domesticated animal labor, and wind. These were predominantly locally available supplies. By mid-1800s, 91 percent of all commercial energy consumed in the United States and European countries was obtained from wood. However, at the beginning of the 20th century, coal became a major energy source and replaced wood in industrializing countries. Although in most regions and climate zones wood was more readily accessible than coal, **the latter** represents a more concentrated source of energy. In 1910, natural gas and oil firmly replaced coal as the main source of fuel because they are lighter and, therefore, cheaper to transport. They burned more cleanly than coal and polluted less. Unlike coal, oil could be refined to manufacture liquid fuels for vehicles; a very important consideration in the early 1900s, when the automobile arrived on the scene.\n\nBy 1984, nonrenewable fossil fuels, such as oil, coal, and natural gas, provided over 82 percent of the commercial and industrial energy used in the world. Small amounts of energy were derived from nuclear fission, and the remaining 16 percent came from burning direct perpetual and renewable fuels, such as biomass. Between 1700 and 1986, a large number of countries shifted from the use of energy from local sources to a centralized generation of hydropower and solar energy converted to electricity. The energy derived from nonrenewable fossil fuels has been increasingly produced in one location and transported to another, as is the case with most automobile fuels. In countries with private, rather than public transportation, the age of nonrenewable fuels has created a dependency on a finite resource that will have to be replaced.\n\nAlternative fuel sources are numerous, and shale oil and hydrocarbons are just two examples. The extraction of shale oil from large deposits in Asian and European regions has proven to be labor consuming and costly. The resulting product is sulfur- and nitrogen-rich, and large-scale extractions are presently **prohibitive**. Similarly, the extraction of hydrocarbons from tar sands in Alberta and Utah is complex. Semi-solid hydrocarbons cannot be easily separated from the sandstone and limestone that carry them, and modern technology is not sufficiently versatile for a large-scale removal of the material. However, both sources of fuel may eventually be needed as petroleum prices continue to rise and limitations in fossil fuel availability make alternative deposits more attractive.",
+   "items": [
+    [
+     "Câu 15. What is the main topic of the passage?",
+     [
+      "Applications of various fuels",
+      "Natural resources and fossil fuels",
+      "A history of energy use",
+      "A historical overview of energy rates"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. It can be inferred from the first paragraph that ___.",
+     [
+      "coal mining was essential for primitive peoples",
+      "the Greeks used coal in industrial production",
+      "the development of efficient fuels was a gradual process",
+      "the discovery of efficient fuels was mostly accidental"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. The author of the passage implies that in the 1700s, sources of energy were ___.",
+     [
+      "used for commercial purposes",
+      "used in various combinations",
+      "not derived from mineral deposits",
+      "not always easy to locate"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. The phrase **the latter** in paragraph 2 refers to ___.",
+     [
+      "wood",
+      "coal",
+      "most regions",
+      "climate zones"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. According to the passage, what was the greatest advantage of oil as fuel?",
+     [
+      "It was a concentrated source of energy.",
+      "It was lighter and cheaper than coal.",
+      "It replaced wood and coal and reduced pollution.",
+      "It could be converted to automobile fuel."
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. It can be inferred from the passage that in the early 20th century, energy was obtained primarily from ___.",
+     [
+      "fossil fuels",
+      "nuclear fission",
+      "burning biomass",
+      "hydraulic and solar sources"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Which of the following is NOT a characteristic of alternative fuel sources?",
+     [
+      "cheap",
+      "numerous",
+      "prospective",
+      "labour-consuming"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. The word **prohibitive** in paragraph 4 is closest in meaning to ___.",
+     [
+      "prohibited",
+      "provided",
+      "too expensive",
+      "too expedient"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "C. Reading – Part 4 (câu 23–27). Chọn tiêu đề cho đoạn văn: Food advertising on children",
+   "instruction": "Bài đọc có sáu đoạn A–F. Chọn tiêu đề phù hợp nhất (i–viii) trong danh sách cho mỗi đoạn; ghi số La Mã (vd: v). Đoạn D đã làm mẫu.",
+   "passage": "**FOOD ADVERTISING ON CHILDREN**\n\n**A.** Children’s food promotion is dominated by television advertising, and the great majority of this promotes the so-called ‘Big Four’ of pre-sugared breakfast cereals, soft-drinks, confectionary and savoury snacks. In the last ten years advertising for fast food outlets has rapidly increased. There is some evidence that the dominance of television has recently begun to wane. The importance of strong, global branding reinforces a need for multi-faceted communications combining television with merchandising, ‘tie-ins’ and point of sale activity. The advertised diet contrasts sharply with that recommended by public health advisors, and themes of fun and fantasy or taste, rather than health and nutrition, are used to promote it to children. Meanwhile, the recommended diet gets little promotional support.\n\n**B.** There is plenty of evidence that children notice and enjoy food promotion. However, establishing whether this actually influences them is a complex problem. The review tackled it by looking at studies that had examined possible effects on what children know about food, their food preferences, their actual food behaviour (both buying and eating), and their health outcomes (eg. obesity or cholesterol levels). The majority of studies examined food advertising, but a few examined other forms of food promotion. In terms of nutritional knowledge, food advertising seems to have little influence on children’s general perceptions of what constitutes a healthy diet, but, in certain contexts, it does have an effect on more specific types of nutritional knowledge. For example, seeing soft drink and cereal adverts reduced primary aged children’s ability to determine correctly whether or not certain products contained real fruit.\n\n**C.** The review also found evidence that food promotion influences children’s food preferences and their purchase behaviour. A study of primary school children, for instance, found that exposure to advertising influenced which foods they claimed to like; and another showed that labelling and signage on a vending machine had an effect on what was bought by secondary school pupils. A number of studies have also shown that food advertising can influence what children eat. One, for example, showed that advertising influenced a primary class’s choice of daily snack at playtime.\n\n**D.** The next step, of trying to establish whether or not a link exists between food promotion and diet or obesity, is extremely difficult as it requires research to be done in real world settings. A number of studies have attempted this by using amount of television viewing as a proxy for exposure to television advertising. They have established a clear link between television viewing and diet, obesity, and cholesterol levels. It is impossible to say, however, whether this effect is caused by the advertising, the sedentary nature of television viewing or snacking that might take place whilst viewing. One study resolved this problem by taking a detailed diary of children’s viewing habits. This showed that the more food adverts they saw, the more snacks and calories they consumed.\n\n**E.** Thus the literature does suggest food promotion is influencing children’s diet in a number of ways. This does not amount to proof; as noted above with this kind of research, incontrovertible proof simply isn’t attainable. Nor do all studies point to this conclusion; several have not found an effect. In addition, very few studies have attempted to measure how strong these effects are relative to other factors influencing children’s food choices. Nonetheless, many studies have found clear effects and they have used sophisticated methodologies that make it possible to determine that: i) these effects are not just due to chance; ii) they are independent of other factors that influence diet, such as parents’ eating habits or attitudes; and iii) they occur at a brand and category level.\n\n**F.** Furthermore, two factors suggest that these findings actually downplay the effect that food promotion has on children. First, the literature focuses principally on television advertising; the cumulative effect of this combined with other forms of promotion and marketing is likely to be significantly greater. Second, the studies have looked at direct effects of individual children, and understate indirect influences. For example, promotion for fast food outlets may not only influence the child, but also encourage parents to take them for meals and reinforce the idea that this is a normal and desirable behaviour.\n\n**List of Headings**\n\ni. General points of agreements and disagreements of researchers  \nii. How much children really know about food  \niii. Children often buy what they want  \niv. Advertising effects of the “Big Four”  \nv. Connection of advertising and children’s weight problems  \nvi. Evidence that advertising affects what children buy to eat  \nvii. Advertising’s focus on unhealthy options  \nviii. Underestimating the effects advertising has on children\n\n*Example: Paragraph D – v*",
+   "items": [
+    [
+     "Câu 23. Paragraph A: ___",
+     [
+      "vii"
+     ]
+    ],
+    [
+     "Câu 24. Paragraph B: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 25. Paragraph C: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 26. Paragraph E: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 27. Paragraph F: ___",
+     [
+      "viii"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "C. Reading – Part 4 (câu 28–30). Yes / No / Not Given: Food advertising on children",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: YES (khớp với quan điểm của tác giả), NO (trái với quan điểm của tác giả) hay NOT GIVEN (không thể biết tác giả nghĩ gì).",
+   "passage": "**FOOD ADVERTISING ON CHILDREN**\n\n**A.** Children’s food promotion is dominated by television advertising, and the great majority of this promotes the so-called ‘Big Four’ of pre-sugared breakfast cereals, soft-drinks, confectionary and savoury snacks. In the last ten years advertising for fast food outlets has rapidly increased. There is some evidence that the dominance of television has recently begun to wane. The importance of strong, global branding reinforces a need for multi-faceted communications combining television with merchandising, ‘tie-ins’ and point of sale activity. The advertised diet contrasts sharply with that recommended by public health advisors, and themes of fun and fantasy or taste, rather than health and nutrition, are used to promote it to children. Meanwhile, the recommended diet gets little promotional support.\n\n**B.** There is plenty of evidence that children notice and enjoy food promotion. However, establishing whether this actually influences them is a complex problem. The review tackled it by looking at studies that had examined possible effects on what children know about food, their food preferences, their actual food behaviour (both buying and eating), and their health outcomes (eg. obesity or cholesterol levels). The majority of studies examined food advertising, but a few examined other forms of food promotion. In terms of nutritional knowledge, food advertising seems to have little influence on children’s general perceptions of what constitutes a healthy diet, but, in certain contexts, it does have an effect on more specific types of nutritional knowledge. For example, seeing soft drink and cereal adverts reduced primary aged children’s ability to determine correctly whether or not certain products contained real fruit.\n\n**C.** The review also found evidence that food promotion influences children’s food preferences and their purchase behaviour. A study of primary school children, for instance, found that exposure to advertising influenced which foods they claimed to like; and another showed that labelling and signage on a vending machine had an effect on what was bought by secondary school pupils. A number of studies have also shown that food advertising can influence what children eat. One, for example, showed that advertising influenced a primary class’s choice of daily snack at playtime.\n\n**D.** The next step, of trying to establish whether or not a link exists between food promotion and diet or obesity, is extremely difficult as it requires research to be done in real world settings. A number of studies have attempted this by using amount of television viewing as a proxy for exposure to television advertising. They have established a clear link between television viewing and diet, obesity, and cholesterol levels. It is impossible to say, however, whether this effect is caused by the advertising, the sedentary nature of television viewing or snacking that might take place whilst viewing. One study resolved this problem by taking a detailed diary of children’s viewing habits. This showed that the more food adverts they saw, the more snacks and calories they consumed.\n\n**E.** Thus the literature does suggest food promotion is influencing children’s diet in a number of ways. This does not amount to proof; as noted above with this kind of research, incontrovertible proof simply isn’t attainable. Nor do all studies point to this conclusion; several have not found an effect. In addition, very few studies have attempted to measure how strong these effects are relative to other factors influencing children’s food choices. Nonetheless, many studies have found clear effects and they have used sophisticated methodologies that make it possible to determine that: i) these effects are not just due to chance; ii) they are independent of other factors that influence diet, such as parents’ eating habits or attitudes; and iii) they occur at a brand and category level.\n\n**F.** Furthermore, two factors suggest that these findings actually downplay the effect that food promotion has on children. First, the literature focuses principally on television advertising; the cumulative effect of this combined with other forms of promotion and marketing is likely to be significantly greater. Second, the studies have looked at direct effects of individual children, and understate indirect influences. For example, promotion for fast food outlets may not only influence the child, but also encourage parents to take them for meals and reinforce the idea that this is a normal and desirable behaviour.",
+   "items": [
+    [
+     "Câu 28. There is little difference between healthy diet recommended by advisors and diet prompted in food advertisements.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. It is hard to decide which aspect accompanied with TV viewing has caused weight problems or other detrimental effects on children.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. Wealthy parents tend to buy more “sensible food” for their children.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "D. Writing – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn; phần điền không quá NĂM từ. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. The number of tourists visiting the city rose sharply last year.\n→ There ___ the number of tourists visiting the city last year.",
+     "There",
+     [
+      "There was a sharp rise in the number of tourists visiting the city last year.",
+      "There was a sharp increase in the number of tourists visiting the city last year."
+     ]
+    ],
+    [
+     "Câu 2. Nancy tried to remain impartial in the quarrel between her two colleagues.\n→ Nancy tried not ___ the quarrel between her two colleagues.",
+     "Nancy tried not",
+     [
+      "Nancy tried not to take sides in the quarrel between her two colleagues.",
+      "Nancy tried not to take either side in the quarrel between her two colleagues."
+     ]
+    ],
+    [
+     "Câu 3. My father persuaded me to learn another foreign language.\n→ It ___ my father persuaded me to learn.",
+     "It",
+     [
+      "It was another foreign language that my father persuaded me to learn.",
+      "It was another foreign language which my father persuaded me to learn."
+     ]
+    ],
+    [
+     "Câu 4. Alice is rumoured to be about to become a Sky News presenter.\n→ Rumour has ___ the verge of becoming a Sky News presenter.",
+     "Rumour has",
+     [
+      "Rumour has it that Alice is on the verge of becoming a Sky News presenter.",
+      "Rumour has it Alice is on the verge of becoming a Sky News presenter."
+     ]
+    ],
+    [
+     "Câu 5. Someone informed the police of an impending robbery at the local bank last Monday.\n→ The police were tipped ___ robbery at the local bank last Monday.",
+     "The police were tipped",
+     [
+      "The police were tipped off about an impending robbery at the local bank last Monday."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "D. Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi từ đó), phần điền từ 2 đến 6 từ. Viết cả câu.",
+   "items": [
+    [
+     "Câu 6. The mistake in the accounts was not noticed until the figures were double-checked. (LIGHT)\n→ The mistake in the accounts only ___ the figures were double-checked.",
+     "The mistake in the accounts only",
+     [
+      "The mistake in the accounts only came to light when the figures were double-checked.",
+      "The mistake in the accounts only came to light after the figures were double-checked.",
+      "The mistake in the accounts only came to light once the figures were double-checked."
+     ]
+    ],
+    [
+     "Câu 7. They have very little money to live on now that she is unemployed. (HAND)\n→ They have been living ___ she lost her job.",
+     "They have been living",
+     [
+      "They have been living from hand to mouth since she lost her job.",
+      "They have been living hand to mouth since she lost her job."
+     ]
+    ],
+    [
+     "Câu 8. A great many people will congratulate Brian if he wins the competition. (SHOWERED)\n→ Brian ___ if he wins the competition.",
+     "Brian",
+     [
+      "Brian will be showered with congratulations if he wins the competition."
+     ]
+    ],
+    [
+     "Câu 9. She knew nothing about the party that they were planning. (DARK)\n→ She ___ the party that they were planning.",
+     "She",
+     [
+      "She was in the dark about the party that they were planning.",
+      "She was kept in the dark about the party that they were planning.",
+      "She was completely in the dark about the party that they were planning."
+     ]
+    ],
+    [
+     "Câu 10. His irresponsible attitude is endangering his career as a doctor. (JEOPARDY)\n→ His irresponsible attitude is putting his career ___.",
+     "His irresponsible attitude is putting his career",
+     [
+      "His irresponsible attitude is putting his career as a doctor in jeopardy."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_dropped_pre": {
+  "E1": [
+   2
+  ]
+ },
+ "gem_override": {
+  "E3": {},
+  "E4": {},
+  "E6": {},
+  "E8": {
+   "3": {
+    "hint": "So sánh “purchase behaviour” và “what was bought” với tiêu đề nói về bằng chứng mua sắm thực phẩm."
+   }
+  },
+  "E1": {
+   "9": {
+    "hint": "Nhớ thành ngữ “give someone a run ___ their money” (khiến đối thủ phải chật vật mới thắng)."
+   }
+  }
+ }
+}

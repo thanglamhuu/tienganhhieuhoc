@@ -1,0 +1,67 @@
+{
+ "lesson": "[Nam Định] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nam Định",
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên tỉnh Nam Định năm học 2025–2026, môn Tiếng Anh (đề chuyên) – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, sắp xếp hội thoại, dạng đúng của từ, cụm động từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Grammar and Vocabulary – I (câu 1–19). Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Grammar and Vocabulary – I (câu 20). Sắp xếp đoạn hội thoại"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Grammar and Vocabulary – II (câu 1–5). Dạng đúng của từ: The RNLI"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Grammar and Vocabulary – III (câu 1–5). Cụm động từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Grammar and Vocabulary – IV (câu 1–5). Tìm và sửa lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – I (câu 1–10). Đọc điền từ: Toys for girls"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – II (câu 1–5). Điền một từ vào đoạn văn: The pleasures of reading"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – III (câu 1–10). Đọc hiểu: Herbs and drugs"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – IV Task 1 (câu 1–5). Chọn tiêu đề cho đoạn: The Lost City"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – IV Task 2 (câu 6–10). Yes / No / Not Given: The Lost City"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – I (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – II (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

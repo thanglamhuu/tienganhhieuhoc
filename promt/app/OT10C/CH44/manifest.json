@@ -1,0 +1,57 @@
+{
+ "lesson": "[Khánh Hòa] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Khánh Hòa",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn (Sở GD&ĐT Khánh Hòa) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, điền một từ, đọc điền từ, đọc hiểu tìm đoạn chứa thông tin, True/False/Not Given, nối thông tin, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "I. Use of English – Part 1 (câu 1–20). Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "I. Use of English – Part 2 (câu 21–30). Dạng đúng của từ: Air-conditioners"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "II. Reading – Part 1 (câu 41–50). Điền một từ vào đoạn văn: Who needs punctuation?"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "II. Reading – Part 2 (câu 51–60). Đọc điền từ: On your bike!"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "II. Reading – Part 3 (câu 61–65). Tìm đoạn chứa thông tin: White Mountain, Green Tourism"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "II. Reading – Part 3 (câu 66–70). Chọn hai ý đúng và hoàn thành câu: White Mountain, Green Tourism"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "II. Reading – Part 4 (câu 71–76). True / False / Not Given: The Search for Other Earths"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "II. Reading – Part 4 (câu 77–80). Nối đặc điểm với phương pháp: The Search for Other Earths"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "III. Writing – Part 1 (câu 81–85). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "III. Writing – Part 2 (câu 86–90). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

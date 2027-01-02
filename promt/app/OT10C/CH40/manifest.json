@@ -1,0 +1,57 @@
+{
+ "lesson": "[Hà Tĩnh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Tĩnh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh (Sở GD&ĐT Hà Tĩnh) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm ngữ pháp – từ vựng, dạng từ, thành ngữ, đọc điền từ, điền một từ, chọn tiêu đề đoạn, hoàn thành câu, nối thông tin, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ phần nghe và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section II – Grammar and lexical items – Part 1 (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section II – Grammar and lexical items – Part 2 (câu 21–30). Dạng đúng của từ: Skiing holidays in Colorado"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section II – Grammar and lexical items – Part 3 (câu 31–40). Ghép từ thành thành ngữ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Reading – Part 1 (câu 1–10). Đọc điền từ: Messages from the Stone Age"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Reading – Part 2 (câu 11–20). Điền một từ vào đoạn văn: A bug's sleep"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Reading – Part 3 (câu 21–26). Chọn tiêu đề cho đoạn văn: The story of opium"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Reading – Part 3 (câu 27–30). Hoàn thành câu: The story of opium"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Reading – Part 4 (câu 31–40). Nối thông tin: I love my bike"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Writing – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

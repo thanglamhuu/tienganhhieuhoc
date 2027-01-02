@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bà Rịa – Vũng Tàu] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bà Rịa – Vũng Tàu",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bà Rịa – Vũng Tàu năm học 2025–2026, môn Tiếng Anh chuyên (thi ngày 07/06/2025): ngữ âm, tìm lỗi sai, từ vựng – ngữ pháp, giao tiếp, điền một từ, dạng đúng của từ, đọc điền từ, điền câu vào đoạn văn, đọc hiểu và viết lại câu với từ cho sẵn; đề gốc 120 phút, không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "II. Lexico-grammar (câu 1–10). Ngữ âm, tìm lỗi sai, từ vựng – ngữ pháp, giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "III. Cloze text (câu 1–5). Điền một từ vào đoạn văn: The importance of krill"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "IV. Word form (câu 1–4). Dạng đúng của từ: The higher they climb, the harder they fall"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "V. Reading – Part 1 (câu 1–3). Đọc điền từ: quảng cáo New windscreen coming!"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "V. Reading – Part 1 (câu 4–6). Đọc điền từ: thông báo về các loại hình nghệ thuật mới"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "V. Reading – Part 2 (câu 1–5). Điền cụm từ / câu vào đoạn văn: Sleep"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "V. Reading – Part 3 (câu 1–5). Đọc hiểu: Early medicine"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "V. Reading – Part 3 (câu 6–10). Đọc hiểu: Eating out"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "VI. Writing – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

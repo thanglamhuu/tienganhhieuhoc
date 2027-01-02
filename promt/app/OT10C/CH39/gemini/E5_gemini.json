@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc đoạn 1 để xem nhiệt độ thấp ảnh hưởng thế nào đến khả năng cất cánh của bướm Monarch.",
+  "explain": "Đoạn 1 nêu rõ \"Temperatures below 55°F make it impossible for them to take to the air\", khớp với ý khả năng bay bị tác động bởi không khí mát/lạnh. Do đó **TRUE** đúng; **FALSE** và **NOT GIVEN** không phù hợp vì thông tin có được đề cập trực tiếp.",
+  "vi": "Khả năng bay của bướm Monarch bị ảnh hưởng bởi điều kiện khí quyển mát mẻ. — Đúng (TRUE)"
+ },
+ {
+  "n": 2,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc đoạn 3 để kiểm tra bài có so sánh số lượng cá thể di cư sang California và Mexico hay không.",
+  "explain": "Đoạn 3 chỉ viết \"Up to 100 million Monarch butterflies migrate either to California or to Mexico each year\" và số điểm trú đông, không so sánh bên nào nhiều bướm hơn. Vì vậy **NOT GIVEN** đúng; **TRUE** và **FALSE** đều suy diễn vượt quá văn bản.",
+  "vi": "Nhiều bướm Monarch di cư đến California hơn là đến Mexico. — Không được đề cập (NOT GIVEN)"
+ },
+ {
+  "n": 3,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc đoạn 3 ở chỗ liệt kê các loài cây mà bướm tụ tập vào mùa đông tại California.",
+  "explain": "Đoạn 3 ghi \"They cluster in pine and eucalyptus trees along the California coast\", tức là hai loại cây chứ không phải một loại. Do đó **FALSE** đúng; **TRUE** trái với văn bản và **NOT GIVEN** không đúng vì có dữ kiện đối chiếu.",
+  "vi": "Bướm Monarch trú đông ở California ưa chuộng chỉ một loại cây. — Sai (FALSE)"
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc đoạn 4 để tìm tác dụng của khối bướm tụ tập đối với việc bị gió thổi bay.",
+  "explain": "Đoạn 4 khẳng định \"The weight of the cluster also prevents the butterflies from being blown away\", trùng với việc tự bảo vệ khỏi gió. Vì vậy **TRUE** đúng; **FALSE** và **NOT GIVEN** không phù hợp.",
+  "vi": "Một lý do khiến bướm Monarch tụ tập thành nhóm là để tự bảo vệ khỏi gió. — Đúng (TRUE)"
+ },
+ {
+  "n": 5,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc đoạn 5 để xem có nhắc đến biến đổi khí hậu hay sự thay đổi thời gian lưu trú mùa đông không.",
+  "explain": "Đoạn 5 chỉ nói \"Butterflies stay in their winter homes until about March\", hoàn toàn không đề cập biến đổi khí hậu hay so sánh với trước đây. Do đó **NOT GIVEN** đúng; **TRUE** và **FALSE** thiếu căn cứ.",
+  "vi": "Do biến đổi khí hậu, bướm Monarch hiện ở các điểm trú đông ít thời gian hơn trước đây. — Không được đề cập (NOT GIVEN)"
+ },
+ {
+  "n": 6,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc cuối đoạn 5 để đối chiếu mức tốc độ tối đa được ghi nhận với mốc \"hơn 30 dặm/giờ\".",
+  "explain": "Đoạn 5 ghi \"travelling as fast as 30mph at times\", nghĩa là đạt tới mức 30 dặm/giờ chứ không phải vượt quá mức đó. Vì vậy **FALSE** đúng; **TRUE** sai mốc so sánh và **NOT GIVEN** không đúng.",
+  "vi": "Bướm Monarch có thể bay với tốc độ hơn 30 dặm mỗi giờ. — Sai (FALSE)"
+ },
+ {
+  "n": 7,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc đoạn 7 ở câu giải thích chế độ ăn của ấu trùng bướm sau khi nở.",
+  "explain": "Đoạn 7 nêu \"once the butterfly larvae hatch from their eggs, they feed on this plant alone\" (cây bông tai/milkweed), khớp với nguồn thức ăn duy nhất. Do đó **TRUE** đúng; **FALSE** và **NOT GIVEN** không phù hợp.",
+  "vi": "Ấu trùng bướm Monarch phụ thuộc vào một nguồn thức ăn duy nhất. — Đúng (TRUE)"
+ }
+]

@@ -1,0 +1,110 @@
+{
+ "title": "Section IV – Writing – Part 1 (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My parents let me go abroad alone for the first time last year.",
+   "keyword": "",
+   "secondSentenceTemplate": "I was ______",
+   "answer": "I was allowed to go abroad alone for the first time last year.",
+   "acceptedAnswers": [
+    "I was allowed to go abroad alone for the first time last year.",
+    "allowed to go abroad alone for the first time last year.",
+    "I was allowed to go abroad alone for the first time by my parents last year.",
+    "allowed to go abroad alone for the first time by my parents last year.",
+    "I was permitted to go abroad alone for the first time last year.",
+    "permitted to go abroad alone for the first time last year.",
+    "I was permitted to go abroad alone for the first time by my parents last year.",
+    "permitted to go abroad alone for the first time by my parents last year."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)\nĐộng từ 'let' ít dùng ở dạng bị động nên thường được thay bằng 'be allowed/permitted to + V' để giữ nguyên nghĩa.",
+   "hint": "Chuyển câu chủ động với 'let someone do something' sang dạng bị động tương đương.",
+   "translation": "Dịch: Năm ngoái lần đầu tiên tôi được phép đi nước ngoài một mình."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. It wasn't necessary for them to call for help after all.",
+   "keyword": "",
+   "secondSentenceTemplate": "They didn't ______",
+   "answer": "They didn't have to call for help after all.",
+   "acceptedAnswers": [
+    "They didn't have to call for help after all.",
+    "have to call for help after all.",
+    "They did not have to call for help after all.",
+    "They didn't need to call for help after all.",
+    "need to call for help after all.",
+    "They did not need to call for help after all."
+   ],
+   "explanation": "'Didn't have to + V' và 'didn't need to + V' diễn tả việc gì đó không cần thiết phải làm trong quá khứ.",
+   "hint": "Dùng trợ động từ phủ định chỉ sự không cần thiết trong quá khứ trước động từ nguyên mẫu.",
+   "translation": "Dịch: Rốt cuộc họ đã không cần phải gọi cứu trợ."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Our hotel booking hasn't been confirmed.",
+   "keyword": "",
+   "secondSentenceTemplate": "We haven't received ______",
+   "answer": "We haven't received confirmation of our hotel booking.",
+   "acceptedAnswers": [
+    "We haven't received confirmation of our hotel booking.",
+    "confirmation of our hotel booking.",
+    "We have not received confirmation of our hotel booking.",
+    "We haven't received confirmation of our hotel booking yet.",
+    "confirmation of our hotel booking yet.",
+    "We have not received confirmation of our hotel booking yet.",
+    "We haven't received confirmation about our hotel booking.",
+    "confirmation about our hotel booking.",
+    "We have not received confirmation about our hotel booking.",
+    "We haven't received confirmation about our hotel booking yet.",
+    "confirmation about our hotel booking yet.",
+    "We have not received confirmation about our hotel booking yet.",
+    "We haven't received our hotel booking confirmation.",
+    "our hotel booking confirmation.",
+    "We have not received our hotel booking confirmation.",
+    "We haven't received our hotel booking confirmation yet.",
+    "our hotel booking confirmation yet.",
+    "We have not received our hotel booking confirmation yet."
+   ],
+   "explanation": "Cấu trúc 'receive confirmation of/about something' hoặc 'receive + noun phrase confirmation' tương đương nghĩa với việc được xác nhận.",
+   "hint": "Chuyển động từ bị động 'hasn't been confirmed' thành cụm danh từ làm tân ngữ cho 'received'.",
+   "translation": "Dịch: Chúng tôi vẫn chưa nhận được xác nhận cho việc đặt phòng khách sạn."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 4. There weren't nearly as many people there as I had expected.",
+   "keyword": "",
+   "secondSentenceTemplate": "There were far ______",
+   "answer": "There were far fewer people there than I had expected.",
+   "acceptedAnswers": [
+    "There were far fewer people there than I had expected.",
+    "fewer people there than I had expected."
+   ],
+   "explanation": "'Not nearly as many + N (số nhiều) + as' chuyển sang so sánh hơn dùng 'far fewer + N (số nhiều) + than'.",
+   "hint": "Dùng từ nhấn mạnh 'far' kết hợp so sánh hơn của danh từ đếm được số nhiều.",
+   "translation": "Dịch: Ở đó có ít người hơn nhiều so với tôi đã dự đoán."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 5. I only realized what I had missed when they told me about it later.",
+   "keyword": "",
+   "secondSentenceTemplate": "Only when ______",
+   "answer": "Only when they told me about it later did I realize what I had missed.",
+   "acceptedAnswers": [
+    "Only when they told me about it later did I realize what I had missed.",
+    "they told me about it later did I realize what I had missed.",
+    "Only when they told me about it did I realize what I had missed.",
+    "they told me about it did I realize what I had missed."
+   ],
+   "explanation": "Khi đưa 'Only when + mệnh đề' lên đầu câu, mệnh đề chính phải đảo ngữ (did + S + V nguyên mẫu).",
+   "hint": "Đảo ngữ trợ động từ sau cụm trạng ngữ bắt đầu bằng 'Only when'.",
+   "translation": "Dịch: Chỉ đến khi họ kể lại sau đó tôi mới nhận ra mình đã bỏ lỡ những gì."
+  }
+ ]
+}

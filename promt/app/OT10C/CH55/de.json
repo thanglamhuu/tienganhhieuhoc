@@ -1,0 +1,331 @@
+{
+ "lesson": "[Quảng Ngãi] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ngãi",
+ "order": 55,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Quảng Ngãi năm học 2025–2026, môn Tiếng Anh hệ chuyên (ngày thi 06/6/2025): đọc điền từ trắc nghiệm, điền một từ vào đoạn văn và đọc hiểu; không có phần nghe (đã bỏ phần viết tóm tắt và đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Quảng Ngãi 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO QUẢNG NGÃI – ĐỀ CHÍNH THỨC (Đề thi có 08 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC: 2025 – 2026, Ngày thi: 06/6/2025, Môn thi: TIẾNG ANH (Hệ chuyên)” → gắn nhãn chính thức, là đề môn Tiếng Anh hệ chuyên. Đề không in thời gian làm bài, không in mã đề.",
+  "PDF có lớp chữ (bản đánh máy, đủ 8/8 trang, số câu liền 1–50): chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang. Tổng điểm in trên các phần chỉ là 7,5 (Listening 2.0 + Reading 3.0 + Writing 2.5) – có thể bản đề lưu hành thiếu một phần không đánh số câu, hoặc thang điểm khác; ghi lại để người tổng hợp kiểm tra.",
+  "Không có đáp án / hướng dẫn chấm nào: tự giải toàn bộ (đáp án tham khảo, đã tự giải).",
+  "Bỏ PART A. LISTENING (câu 1–20) vì không có file nghe. Bỏ PART C. WRITING (Section I tóm tắt đoạn văn về green cities 100–120 từ; Section II đoạn văn 180–200 từ về hoạt động tình nguyện) vì là bài viết tự do. Còn 30 câu (21–50).",
+  "Câu 44: trong đoạn 2 có hai chữ “which” (… the contaminants, which are left behind; … rain, which drains into streams); các phương án chỉ khớp với “rain, which …” → đáp án A (rain water).",
+  "Câu 32, 37, 38: thêm biến thể (on/upon; example/instance; who/that).",
+  "Bỏ câu 50: nguồn bài đọc không chắc một đáp án.",
+  "Sửa lỗi in E3 câu 4: Đoạn 2 có hai chữ 'which' (the contaminants, which / rain, which); chỉ rõ chữ 'which' đang hỏi, phương án A (rain water) đúng, không đổi đáp án."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Ngãi, môn Tiếng Anh (hệ chuyên) (đề chính thức, ngày thi 06/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Ngãi, môn Tiếng Anh (hệ chuyên) (đề chính thức, ngày thi 06/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Quảng Ngãi, môn Tiếng Anh (hệ chuyên) (đề chính thức, ngày thi 06/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Part B – Reading – Section I (câu 21–30). Đọc điền từ: Computer hacking",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Computer hacking is one of the biggest concerns in today’s digital world. It refers to the act of accessing computer systems without (21) ___. Hackers are individuals who use their skills to break into networks, often causing harm or stealing private information.\n\nThere are two major types of hackers. Passive hackers try to enter secure systems (22) ___ causing any direct damage. They often view it as a challenge or personal achievement. On the other hand, active hackers (23) ___ systems with the goal of altering or destroying data.\n\nOne common method hackers use is exploiting software (24) ___. These are weak spots in programs that can be used to access files, spread viruses, or take (25) ___ of a system. That’s why software companies regularly release updates to fix those issues.\n\nTo protect yourself, you should use strong passwords and avoid opening emails from (26) ___ sources. Another safety measure is two-factor authentication, which adds an extra layer of (27) ___ when logging into your accounts.\n\nUnfortunately, not everyone is conscious of these dangers. Schools and workplaces need to help raise (28) ___ by teaching people how to spot risks and stay safe online.\n\n(29) ___, many hacking attempts can be prevented with good habits and up-to-date security tools. In short, everyone should take action to (30) ___ their personal information from falling into the wrong hands.",
+   "items": [
+    [
+     "Câu 21. Chỗ trống (21) ___",
+     [
+      "permit",
+      "permission",
+      "permitted",
+      "permissive"
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. Chỗ trống (22) ___",
+     [
+      "with",
+      "for",
+      "without",
+      "by"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___",
+     [
+      "look",
+      "fight",
+      "defend",
+      "attack"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___",
+     [
+      "vulnerabilities",
+      "buttons",
+      "versions",
+      "fallacies"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___",
+     [
+      "care",
+      "advantage",
+      "control",
+      "charge"
+     ],
+     "C"
+    ],
+    [
+     "Câu 26. Chỗ trống (26) ___",
+     [
+      "knowing",
+      "famous",
+      "familiar",
+      "unknown"
+     ],
+     "D"
+    ],
+    [
+     "Câu 27. Chỗ trống (27) ___",
+     [
+      "protection",
+      "reservation",
+      "preservation",
+      "observation"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. Chỗ trống (28) ___",
+     [
+      "behavior",
+      "awareness",
+      "knowledge",
+      "information"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. Chỗ trống (29) ___",
+     [
+      "However",
+      "For example",
+      "Virtually",
+      "Substantially"
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. Chỗ trống (30) ___",
+     [
+      "provide",
+      "avoid",
+      "leak",
+      "protect"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Part B – Reading – Section II (câu 31–40). Điền một từ vào đoạn văn: Parent-teen relationships",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Parent-teen relationships are among the (31) ___ important in a youth's life. Whether a parent is providing love, criticism, or old-fashioned rulemaking, the structure and stability of healthy parental relationships with teenagers can make a huge impact (32) ___ their stressful adolescent lives. A healthy parent-teen relationship may mean the difference between swift justice (33) ___ months of harassment. Mothers, fathers, and family communication in general are all important in unique ways. The mother-teen relationship is one of the most important relationships a child can have. Research (34) ___ shown that a mother has great influence over their child's decisions about sex, drugs, alcohol, body image, … . Fathers also have a special place in the lives of healthy teenagers. Fathers are the backbone of American (35) ___ life, and it's often on them that the foundations for their children's future lives are laid. Involved fathers (36) ___ present in a child's life to give everything from advice to independence. For (37) ___, teenagers with fathers (38) ___ are active in their lives are more independent (39) ___ adults, have higher self-esteem, are less likely to be depressed or commit suicide, and are often happier. For daughters, a \"daddy's little girl\" term is a large part of what makes up the happy teenage girls. Dads build self-confidence in young women and give (40) ___ a special feeling of achievement that can only come when given by an authoritative male figure.",
+   "items": [
+    [
+     "Câu 31. Chỗ trống (31) ___",
+     [
+      "most"
+     ]
+    ],
+    [
+     "Câu 32. Chỗ trống (32) ___",
+     [
+      "on/upon"
+     ]
+    ],
+    [
+     "Câu 33. Chỗ trống (33) ___",
+     [
+      "and"
+     ]
+    ],
+    [
+     "Câu 34. Chỗ trống (34) ___",
+     [
+      "has"
+     ]
+    ],
+    [
+     "Câu 35. Chỗ trống (35) ___",
+     [
+      "family"
+     ]
+    ],
+    [
+     "Câu 36. Chỗ trống (36) ___",
+     [
+      "are"
+     ]
+    ],
+    [
+     "Câu 37. Chỗ trống (37) ___",
+     [
+      "example/instance"
+     ]
+    ],
+    [
+     "Câu 38. Chỗ trống (38) ___",
+     [
+      "who/that"
+     ]
+    ],
+    [
+     "Câu 39. Chỗ trống (39) ___",
+     [
+      "as"
+     ]
+    ],
+    [
+     "Câu 40. Chỗ trống (40) ___",
+     [
+      "them"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Part B – Reading – Section III (câu 41–50). Đọc hiểu: Ocean pollution",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "No one can calculate the quantity of solid waste that has been dumped in the world’s oceans, but the total certainly exceeds many millions of tons. For example, from 1880 to 1895, 75 percent of the solid waste from New York City was dumped untreated into the Atlantic Ocean. Although it is now prohibited by law, the dumping of solid waste, including wastewater sludge, industrial waste, and high-level radioactive waste was common in the United States until 1970. Cruise ships and huge floating fishing factories still regularly dispose of their solid waste products directly into the ocean.\n\nThe earth naturally recycles water and refreshes the land in what is called the hydrological cycle. The hydrological cycle not only renews the supply of water, but cleans it as well. The process begins as heat from the sun causes sea water, 97 percent of the earth’s total water reserve, to evaporate and form clouds. Because water evaporates at lower temperatures than most pollutants, the water vapor that rises from the seas is relatively pure and free of the contaminants, which are left behind. Next, water returns to us as rain, which drains into streams and rivers and rushes toward the sea.\n\nChemicals, petroleum products, and other dangerous substances such as radioactive materials remain in the ocean, polluting it permanently. The polluted ocean water kills fish or makes them dangerous to eat, posing health problems for those who consume them. It kills the tiny sea creatures that are the source of food for larger fish, sharks, and whales. It also spoils a source of great beauty and pleasure when some solid waste is thrown onto beaches during storms. Discharged petroleum products are frequently found on beaches and they not only ruin the beach, the petroleum residues kill hundreds of shore birds. Nonpoint pollutants are dumped into lakes, rivers, and streams that may be far away from any oceans. However, these pollutants flow, eventually, into the oceans. They can come from a variety of sources, from road salt to agricultural pesticides. One source of nonpoint pollution is runoff from farming, including fertilizers, manure, and pesticides. Another source is industrial runoff, including heavy metals, phosphorous, and many other chemicals. Urban runoff (oils, salts, various chemicals) and atmospheric fallout of airborne pollution are other sources of nonpoint pollutants that reach the oceans. This includes water and waste from sinks, toilets, washing machines and bathtubs. The problem with this type of waste is that it provides massive amounts of nutrients for water plants such as algae so that they grow rapidly. This sudden growth causes concentration or algae blooms, which use up the oxygen in the water. As the oxygen level of the water declines, many organisms suffer and die, and the ocean ecosystem is radically altered. This can be prevented by the installation of waste treatment plants that prevent waste from entering the sea, but such facilities do not exist in many poorer countries.",
+   "items": [
+    [
+     "Câu 41. What can be inferred about the waste dumped into the world’s oceans?",
+     [
+      "It’s mainly household waste.",
+      "Much of it was not treated.",
+      "It is billions of tons.",
+      "It is primary industrial waste."
+     ],
+     "B"
+    ],
+    [
+     "Câu 42. It can be inferred from the passage, which of the following was NOT disposed into the ocean?",
+     [
+      "waste from dead plants",
+      "waste from fishing factories",
+      "industrial waste",
+      "radioactive waste"
+     ],
+     "A"
+    ],
+    [
+     "Câu 43. Which of the following has similar meaning to the word “contaminants” in the second paragraph?",
+     [
+      "sea water",
+      "rushes",
+      "pollutants",
+      "vapor"
+     ],
+     "C"
+    ],
+    [
+     "Câu 44. What does the word “which” in the sentence “Next, water returns to us as rain, which drains into streams and rivers …” (paragraph 2) refer to?",
+     [
+      "rain water",
+      "the earth",
+      "sea water",
+      "water vaporizer"
+     ],
+     "A"
+    ],
+    [
+     "Câu 45. The word “spoils” in the third paragraph is OPPOSITE in meaning to ___.",
+     [
+      "ruins",
+      "damages",
+      "destroys",
+      "maintains"
+     ],
+     "D"
+    ],
+    [
+     "Câu 46. What are chemicals, petroleum products and radioactive materials mentioned in the passage?",
+     [
+      "as untreated waste",
+      "as industrial substances",
+      "as raw sewage",
+      "as dangerous pollutants"
+     ],
+     "D"
+    ],
+    [
+     "Câu 47. According to the passage, all of the following statements are true EXCEPT ___.",
+     [
+      "Polluted ocean water kills fish.",
+      "Nonpoint pollutants eventually flow into the oceans.",
+      "Runoff from farming is one source of nonpoint pollution.",
+      "Hundreds of shore birds are killed by polluted ocean water."
+     ],
+     "D"
+    ],
+    [
+     "Câu 48. Which of the following is NOT an example of farming runoff?",
+     [
+      "manure",
+      "pesticide",
+      "road salt",
+      "fertilizer"
+     ],
+     "C"
+    ],
+    [
+     "Câu 49. Which of the following can be inferred from the passage?",
+     [
+      "It is expensive to build waste treatment plants.",
+      "Developing countries do not need waste treatment plants yet.",
+      "The environment of developing countries is more polluted than that of poor countries.",
+      "The environment of industrial countries is more polluted than that of agricultural countries."
+     ],
+     "A"
+    ]
+   ]
+  }
+ ],
+ "gem_dropped_pre": {
+  "E3": [
+   10
+  ]
+ },
+ "gem_override": {
+  "E2": {},
+  "E1": {
+   "9": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đoạn trước nói nhiều người chưa ý thức được nguy hiểm; câu này lại nói phần lớn vụ tấn công có thể ngăn được. Hai ý này quan hệ với nhau thế nào?",
+    "explain": "Đoạn trước nói về mặt tiêu cực (*not everyone is conscious of these dangers*), câu này chuyển sang ý tích cực (*many hacking attempts can be prevented*) nên cần từ nối chỉ sự tương phản: **However** (tuy nhiên). *For example* không đúng vì câu này không phải ví dụ cho ý trước. *Virtually* (hầu như) phải đứng trước từ chỉ số lượng tuyệt đối như *virtually all*, không đứng một mình có dấu phẩy trước *many*. *Substantially* (đáng kể) không dùng làm từ nối đầu câu."
+   }
+  },
+  "E3": {
+   "4": {
+    "answer": "A",
+    "check": "",
+    "hint": "Tìm danh từ đứng ngay trước dấu phẩy và chữ “which” trong câu được trích.",
+    "explain": "Trong câu *Next, water returns to us as rain, which drains into streams and rivers and rushes toward the sea*, “which” là đại từ quan hệ thay cho danh từ đứng ngay trước nó là *rain* → **rain water** (nước mưa). Chính nước mưa chảy vào suối, sông rồi ra biển. *the earth* và *sea water* không đứng trước “which”; *water vaporizer* không có trong bài."
+   }
+  }
+ }
+}

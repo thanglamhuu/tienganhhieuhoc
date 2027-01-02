@@ -1,0 +1,57 @@
+{
+ "lesson": "[TP. Hồ Chí Minh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT TP. Hồ Chí Minh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên TP. Hồ Chí Minh năm học 2025–2026, môn chuyên Tiếng Anh – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 07/6/2025): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, đọc điền từ trắc nghiệm, đọc hiểu, điền câu vào đoạn văn, điền một từ, tìm và sửa lỗi, dạng đúng của từ và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of English – Part A (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of English – Part B (câu 1–10). Đọc điền từ: Passage 1 – Octopuses"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of English – Part B (câu 1–10). Đọc điền từ: Passage 2 – Rear Window"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part A (câu 1–10). Đọc hiểu: Our relationship with food"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part B (câu 1–5). Điền câu vào đoạn văn: Hydroelectricity"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part C (câu 1–10). Điền một từ: Passage 1 – The blind box trend"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part C (câu 1–10). Điền một từ: Passage 2 – Extraordinary memory"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Error Correction (câu 1–5). Tìm và sửa lỗi sai trong đoạn văn: Publishing on demand"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Word Forms (câu 1–10). Dạng đúng của từ"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing (câu 1–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

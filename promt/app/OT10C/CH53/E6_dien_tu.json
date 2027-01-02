@@ -1,0 +1,121 @@
+{
+ "title": "Section Three – Lexico-grammar – Part 5 (câu 51–55). Tìm và sửa lỗi sai trong câu",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có MỘT lỗi sai. Ô thứ nhất: ghi từ sai; ô thứ hai: ghi từ sửa lại.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e6_1",
+   "sentence": "Câu 51. It is important that cancer is diagnosed and treated as early as possible in order to assure a successful cure.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025) Mệnh đề giả định sau 'It is important that' dùng dạng nguyên mẫu không 'to'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Sửa 'is' thành 'be' để giữ cấu trúc bị động giả định (be diagnosed and treated)."
+    }
+   ],
+   "hint": "Kiểm tra dạng động từ trong mệnh đề “that” đứng sau một tính từ chỉ sự quan trọng, cần thiết.",
+   "translation": "Dịch: Điều quan trọng là ung thư phải được chẩn đoán và điều trị sớm nhất có thể để đảm bảo chữa khỏi."
+  },
+  {
+   "id": "e6_2",
+   "sentence": "Câu 52. She was the first woman to graduate at the University of Rome Medical School.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Động từ 'graduate' khi nói tốt nghiệp trường nào dùng giới từ 'from', không dùng 'at'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Thay 'at' bằng 'from' cho đúng kết hợp từ."
+    }
+   ],
+   "hint": "Kiểm tra giới từ đi kèm động từ 'graduate' khi chỉ trường đại học.",
+   "translation": "Dịch: Cô ấy là người phụ nữ đầu tiên tốt nghiệp Trường Y Đại học Rome."
+  },
+  {
+   "id": "e6_3",
+   "sentence": "Câu 53. Dr. Smith had developed a high effective teaching method which could be used with great success.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "high"
+     ],
+     "explanation": "Bổ nghĩa cho tính từ 'effective' phải dùng trạng từ 'highly', không dùng tính từ 'high'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "highly"
+     ],
+     "explanation": "Sửa 'high' thành 'highly'."
+    }
+   ],
+   "hint": "Kiểm tra từ loại đứng trước tính từ 'effective' để mang nghĩa 'rất/cực kỳ'.",
+   "translation": "Dịch: Tiến sĩ Smith đã phát triển một phương pháp giảng dạy hiệu quả cao có thể áp dụng rất thành công."
+  },
+  {
+   "id": "e6_4",
+   "sentence": "Câu 54. Musical comedies, as an American form of entertainment, often take its subjects from America’s present or past.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "its"
+     ],
+     "explanation": "Chủ ngữ chính là danh từ số nhiều 'Musical comedies' nên tính từ sở hữu phải là 'their'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "their"
+     ],
+     "explanation": "Sửa 'its' thành 'their' để hòa hợp số."
+    }
+   ],
+   "hint": "Đối chiếu tính từ sở hữu với danh từ chính đứng đầu câu làm chủ ngữ.",
+   "translation": "Dịch: Nhạc kịch hài, với tư cách là một loại hình giải trí của Mỹ, thường lấy đề tài từ hiện tại hoặc quá khứ của nước Mỹ."
+  },
+  {
+   "id": "e6_5",
+   "sentence": "Câu 55. The wooden fence surrounded the garden is beginning to deteriorate from rain.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "surrounded"
+     ],
+     "explanation": "Hàng rào gỗ tự bao quanh khu vườn nên mệnh đề rút gọn phải dùng phân từ hiện tại 'surrounding' (hoặc mệnh đề quan hệ chủ động)."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "surrounding",
+      "that surrounds",
+      "which surrounds"
+     ],
+     "explanation": "Sửa 'surrounded' thành 'surrounding' (cũng chấp nhận 'that surrounds'/'which surrounds')."
+    }
+   ],
+   "hint": "Xác định quan hệ chủ động hay bị động giữa 'the wooden fence' và hành động bao quanh khu vườn.",
+   "translation": "Dịch: Hàng rào gỗ bao quanh khu vườn đang bắt đầu xuống cấp do nước mưa."
+  }
+ ]
+}

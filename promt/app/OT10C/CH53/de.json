@@ -1,0 +1,842 @@
+{
+ "lesson": "[Quảng Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Bình",
+ "order": 53,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Quảng Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (khóa ngày 03/6/2025): phát âm – trọng âm, trắc nghiệm từ vựng – ngữ pháp, chia động từ, dạng từ, cụm động từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, viết lại câu, viết lại với từ cho sẵn và dựng câu từ gợi ý; đề gốc 150 phút (không có phần nghe).",
+ "source": "Đề chính thức Sở GD&ĐT Quảng Bình 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GDĐT QUẢNG BÌNH – ĐỀ CHÍNH THỨC (Đề thi có 05 trang) – KỲ THI TUYỂN SINH TRUNG HỌC PHỔ THÔNG NĂM HỌC 2025-2026, Khóa ngày 03/6/2025, Môn: TIẾNG ANH (CHUYÊN), Thời gian làm bài: 150 phút” → gắn nhãn chính thức, đúng đề môn Tiếng Anh CHUYÊN. Đề không in mã đề.",
+  "Bản đề là ảnh scan (không có lớp chữ): chép đề từ ảnh trang, đối chiếu bản lời giải tham khảo có chép lại đề.",
+  "Không có hướng dẫn chấm của Sở: đáp án tham khảo, đã tự giải lại từng câu.",
+  "Bỏ SECTION ONE: LISTENING (câu 1–20) vì không có file nghe. Đề không có bài luận. Còn 80 câu (21–100).",
+  "Câu 22: bản scan không thấy nét gạch chân ở “within”; theo dãy (feather, fathom, anthem) hiểu là phần “th” → gạch chân “th”.",
+  "Câu 26: đề in “in a good time” (cụm chuẩn là “in good time”), vẫn là phương án đúng duy nhất; giữ nguyên chữ của đề.",
+  "Câu 35–40, 66–75, 81–100: thêm biến thể đáp án tương đương (vd 66 under/at; 68 aside/by/away; 73 point/sense; 36 must have been speeding/must have sped).",
+  "Sửa đáp án tham khảo E12 câu 5: Đáp án tham khảo đúng nhưng đưa dạng có mạo từ 'a cold' lên đầu và thêm biến thể 'colds or the flu', 'a cold or flu easily'; 'often easily' là bắt buộc do từ gợi ý often/easy nên giữ; không nhận bản bỏ 'easily' của Gemini."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)",
+   "2": "⚠️ Bản scan của đề không thấy nét gạch chân ở phương án D (within); theo các phương án còn lại, phần gạch chân là “th”."
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Bình, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Section Two – Phonetics (câu 21–24). Phát âm và trọng âm",
+   "instruction": "Câu 21–22: chọn từ có phần gạch chân phát âm khác các từ còn lại; câu 23–24: chọn từ có trọng âm chính khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 21. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "br<u>oa</u>den",
+      "c<u>oa</u>t",
+      "r<u>oa</u>d",
+      "downl<u>oa</u>d"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "fea<u>th</u>er",
+      "fa<u>th</u>om",
+      "an<u>th</u>em",
+      "wi<u>th</u>in"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Chọn từ có trọng âm chính khác.",
+     [
+      "agriculture",
+      "architecture",
+      "literature",
+      "manufacture"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. Chọn từ có trọng âm chính khác.",
+     [
+      "committee",
+      "referee",
+      "nominee",
+      "engineer"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Section Three – Lexico-grammar – Part 1 (câu 25–34). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 25. – Mr. Smith: “Why do you repeat these silly mistakes in your writing, Cathy?”\n– Cathy: “___”",
+     [
+      "Oh, I have no choice.",
+      "I’m terribly sorry.",
+      "Never mind.",
+      "Mistakes make perfect, you know?"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. I know it’s early but I thought we ought to leave ___.",
+     [
+      "in a good time",
+      "at the time",
+      "timely",
+      "at time"
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. She believes that all countries should ___ the death penalty as it is inhumane.",
+     [
+      "put up with",
+      "catch up on",
+      "get down to",
+      "do away with"
+     ],
+     "D"
+    ],
+    [
+     "Câu 28. Even though they don’t agree with what is happening, they are too ___ to protest.",
+     [
+      "outgoing",
+      "subdued",
+      "quiet",
+      "apathetic"
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. He bought three shirts: one for him and ___ for his children.",
+     [
+      "the other",
+      "others",
+      "the others",
+      "another"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. Though badly damaged by fire, the palace was eventually ___ to its original splendor.",
+     [
+      "reused",
+      "renewed",
+      "restored",
+      "renovated"
+     ],
+     "C"
+    ],
+    [
+     "Câu 31. ___ is that a chicken stands up to lay its eggs.",
+     [
+      "That many people don't realize",
+      "It is that many people don't realize",
+      "What many people don't realize",
+      "Because many people don't realize"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. I love this painting of an old man. He has such a ___ smile.",
+     [
+      "childhood",
+      "childish",
+      "childless",
+      "childlike"
+     ],
+     "D"
+    ],
+    [
+     "Câu 33. I’d give anything to have a look at the ___ wizard world.",
+     [
+      "intriguing British modern",
+      "intriguing modern British",
+      "modern British intriguing",
+      "modern intriguing British"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. Was it really necessary that I ___ there watching you the entire time you were rehearsing for the play? It was really boring watching you repeat the scenes over and over again.",
+     [
+      "sits",
+      "was sitting",
+      "be sitting",
+      "sat"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Section Three – Lexico-grammar – Part 2 (câu 35–40). Chia dạng đúng của động từ",
+   "instruction": "Viết dạng hoặc thì đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 35. If you don't mind, I'd rather you ___ (practise) your violin somewhere else.",
+     [
+      "practised/practiced"
+     ]
+    ],
+    [
+     "Câu 36. You ___ (speed); otherwise, the policeman wouldn’t have stopped you.",
+     [
+      "must have been speeding/must have sped/must have speeded"
+     ]
+    ],
+    [
+     "Câu 37. It’s imperative that the wildlife program ___ (broadcast) tomorrow.",
+     [
+      "be broadcast/should be broadcast/be broadcasted"
+     ]
+    ],
+    [
+     "Câu 38. The window seat is usually the first one ___ (take).",
+     [
+      "to be taken"
+     ]
+    ],
+    [
+     "Câu 39. I was enjoying my book, but I stopped ___ (read) to watch a program on TV.",
+     [
+      "reading"
+     ]
+    ],
+    [
+     "Câu 40. I've got a terrible headache. If only I ___ (not drink) that wine.",
+     [
+      "hadn't drunk/had not drunk"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Section Three – Lexico-grammar – Part 3 (câu 41–45). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 41. We were all jumping ___ (PATIENT) around the corridor, desperately waiting to hear if it was a boy or a girl.",
+     [
+      "impatiently"
+     ]
+    ],
+    [
+     "Câu 42. After the flood, the highway is so bad that it needs ___ (SURFACE).",
+     [
+      "resurfacing"
+     ]
+    ],
+    [
+     "Câu 43. I’m not convinced that there’s a ___ (CAUSE) link between pollution and global warming.",
+     [
+      "causal"
+     ]
+    ],
+    [
+     "Câu 44. What’s your ___ (ASSESS) of the situation?",
+     [
+      "assessment"
+     ]
+    ],
+    [
+     "Câu 45. Deforestation and excessive farming have ___ (POOR) the soil.",
+     [
+      "impoverished"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Section Three – Lexico-grammar – Part 4 (câu 46–50). Điền cụm động từ",
+   "instruction": "Điền vào mỗi câu dạng đúng của một cụm động từ trong khung; mỗi cụm dùng một lần, có MỘT cụm thừa.",
+   "passage": "**Cụm động từ:** grow out of · step back · go over · come off · strike up · black out",
+   "items": [
+    [
+     "Câu 46. We need to ___ all the grammatical points before the exam.",
+     [
+      "go over"
+     ]
+    ],
+    [
+     "Câu 47. We won't mind ___ from ourselves and identify our strengths and weaknesses.",
+     [
+      "stepping back"
+     ]
+    ],
+    [
+     "Câu 48. I bought Suzy some new shoes a few months ago but she’s already ___ them.",
+     [
+      "grown out of"
+     ]
+    ],
+    [
+     "Câu 49. He started to feel dizzy and then completely ___.",
+     [
+      "blacked out"
+     ]
+    ],
+    [
+     "Câu 50. He desperately wanted to get her attention, but he didn’t know how to ___ a conversation.",
+     [
+      "strike up"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Section Three – Lexico-grammar – Part 5 (câu 51–55). Tìm và sửa lỗi sai trong câu",
+   "instruction": "Mỗi câu có MỘT lỗi sai. Ô thứ nhất: ghi từ sai; ô thứ hai: ghi từ sửa lại.",
+   "items": [
+    [
+     "Câu 51. It is important that cancer is diagnosed and treated as early as possible in order to assure a successful cure.\nTừ sai: ___ → sửa: ___",
+     [
+      "is",
+      "be"
+     ]
+    ],
+    [
+     "Câu 52. She was the first woman to graduate at the University of Rome Medical School.\nTừ sai: ___ → sửa: ___",
+     [
+      "at",
+      "from"
+     ]
+    ],
+    [
+     "Câu 53. Dr. Smith had developed a high effective teaching method which could be used with great success.\nTừ sai: ___ → sửa: ___",
+     [
+      "high",
+      "highly"
+     ]
+    ],
+    [
+     "Câu 54. Musical comedies, as an American form of entertainment, often take its subjects from America’s present or past.\nTừ sai: ___ → sửa: ___",
+     [
+      "its",
+      "their"
+     ]
+    ],
+    [
+     "Câu 55. The wooden fence surrounded the garden is beginning to deteriorate from rain.\nTừ sai: ___ → sửa: ___",
+     [
+      "surrounded",
+      "surrounding/that surrounds/which surrounds"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Section Four – Reading – Part 1 (câu 56–65). Đọc điền từ: The ability to weep",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "The ability to weep is a uniquely human form of emotional response. Some scientists have suggested that human tears are evidence of an aquatic past – but this does not seem very likely. We cry from the moment we enter this (56) ___ for a number of reasons. Helpless babies cry to (57) ___ their parents that they are ill, hungry or uncomfortable. As they (58) ___, they will also cry just to attract parental attention and will often stop when they get it.\n\nThe idea that having a good cry can do you (59) ___ is a very old one and now it has scientific validity since recent research into tears has shown that they contain a natural painkiller called enkaphalin. By (60) ___ sorrow and pain, this chemical helps you to feel better. Weeping can increase the quantities of enkaphalin you (61) ___.\n\nUnfortunately, in our society we impose restrictions (62) ___ this naturally healing activity. Because some people still regard it as a (63) ___ of weakness in men, boys in particular are admonished when they cry. This kind of repression can only increase stress, both emotionally and physically.\n\nTears of emotion also help the body rid itself of toxic chemical waste, for (64) ___ is more protein in them than in tears resulting from cold winds or other irritants. Crying comforts, calms people and can be very enjoyable – consider the popularity of the highly emotional films which are commonly (65) ___ “weepies”. It seems that people enjoy crying together almost as much as laughing together.",
+   "items": [
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "world",
+      "earth",
+      "house",
+      "space"
+     ],
+     "A"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "debate",
+      "communicate",
+      "persuade",
+      "demonstrate"
+     ],
+     "B"
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "evolve",
+      "develop",
+      "alter",
+      "change"
+     ],
+     "B"
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "good",
+      "fine",
+      "better",
+      "well"
+     ],
+     "A"
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "struggling",
+      "fighting",
+      "opposing",
+      "striking"
+     ],
+     "B"
+    ],
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "construct",
+      "achieve",
+      "provide",
+      "produce"
+     ],
+     "D"
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "off",
+      "as",
+      "about",
+      "upon"
+     ],
+     "D"
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "hint",
+      "feature",
+      "sign",
+      "symbol"
+     ],
+     "C"
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "it",
+      "that",
+      "this",
+      "there"
+     ],
+     "D"
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "subtitled",
+      "called",
+      "reminded",
+      "entitled"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Section Four – Reading – Part 2 (câu 66–75). Điền một từ vào đoạn văn: Students and money",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "It’s a standing joke that most university students invariably have nearly empty bank accounts! If you are (66) ___ the age of 17 or 18, you probably don’t have a keen sense of money management.\n\nPlus, university years are full of enticing activities that require money: get (67) ___ in this book society, go on that trip or the other concert and whatnot. So, not surprisingly, it’s only the first week of the month and you are broke. Again. Well, it doesn’t have to be this way. There are a zillion ways to put money (68) ___ while on campus. The (69) ___ readily available solution is to get a part-time job. More and more students now occupy positions on every campus and in most cases the money is not bad; not to mention you don’t have to commute. Another alternative is to buy used books (70) ___ of brand new ones and sell your old books as well. Most student unions organize regular bazaars, (71) ___ you can sell things you don’t need; CDs, video games, even used clothes. Remember: one man’s trash is another man’s treasure! The bottom line is either earn more or spend less. This means that you have to (72) ___ down on unnecessary costs.\n\nUnless you change your big-spender habits, there is no (73) ___ in striving to make an extra income. So, (74) ___ track of your expenses, everything from supermarket shopping to transport and entertainment. Ask yourself questions like: Do I really need that expensive *All about Hairstyles* magazine subscription? If the answer is no, you are on the (75) ___ track.",
+   "items": [
+    [
+     "Câu 66. Chỗ trống (66) ___",
+     [
+      "under/at"
+     ]
+    ],
+    [
+     "Câu 67. Chỗ trống (67) ___",
+     [
+      "involved"
+     ]
+    ],
+    [
+     "Câu 68. Chỗ trống (68) ___",
+     [
+      "aside/by/away"
+     ]
+    ],
+    [
+     "Câu 69. Chỗ trống (69) ___",
+     [
+      "most"
+     ]
+    ],
+    [
+     "Câu 70. Chỗ trống (70) ___",
+     [
+      "instead"
+     ]
+    ],
+    [
+     "Câu 71. Chỗ trống (71) ___",
+     [
+      "where"
+     ]
+    ],
+    [
+     "Câu 72. Chỗ trống (72) ___",
+     [
+      "cut"
+     ]
+    ],
+    [
+     "Câu 73. Chỗ trống (73) ___",
+     [
+      "point/sense"
+     ]
+    ],
+    [
+     "Câu 74. Chỗ trống (74) ___",
+     [
+      "keep"
+     ]
+    ],
+    [
+     "Câu 75. Chỗ trống (75) ___",
+     [
+      "right"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Section Four – Reading – Part 3 (câu 76–80). Đọc hiểu: Cognitivism",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Cognitivism, also known as cognitive psychology, is a theoretical perspective within psychology that views the mind as an information-processing system. This perspective **emphasizes** the mental processes that occur between stimulus and response, and seeks to understand how these processes are influenced by a person's prior knowledge, motivation, and experiences. The cognitivist perspective emerged as a response to behaviorist theories, which emphasized observable behaviors and rejected the study of internal mental states and processes. Cognitivists, on the other hand, posit that cognitive processes such as perception, attention, memory, problem-solving, and reasoning play a central role in shaping behavior. To study these processes, cognitive psychologists use a range of research methodologies, including laboratory experiments, computer simulations, and brain imaging techniques, to gain insights into the workings of the human mind. This interdisciplinary approach has led to the development of several influential theories, such as the information-processing theory, which posits that the mind operates like a computer, processing information in a series of stages; and the modularity of mind theory, which suggests that different mental processes are specialized for different functions. Overall, the cognitivist perspective has made a significant contribution to our understanding of the mind and has provided a framework for understanding human behavior that integrates psychological, neurological, and computational perspectives.",
+   "items": [
+    [
+     "Câu 76. Which of the following can be the best title for the passage?",
+     [
+      "The Evolution of Cognitive Psychology: Understanding the Mind as an Information-Processing System",
+      "Cognitivism: Exploring Mental Processes and Their Role in Behavior",
+      "From Behaviorism to Cognitivism: Advancing the Study of Internal Mental States",
+      "The Impact of Cognitive Theories on Modern Psychology"
+     ],
+     "B"
+    ],
+    [
+     "Câu 77. The word **emphasizes** in line 2 is opposite in meaning to ___.",
+     [
+      "highlights",
+      "analyzes",
+      "supports",
+      "neglects"
+     ],
+     "D"
+    ],
+    [
+     "Câu 78. What can be inferred from the development of cognitivism based on the passage?",
+     [
+      "It developed independently of behaviorism.",
+      "It focuses exclusively on laboratory experiments.",
+      "It built upon the rejection of internal mental states by behaviorism.",
+      "It disregards computational perspectives in psychology."
+     ],
+     "C"
+    ],
+    [
+     "Câu 79. Why do cognitive psychologists use methods such as brain imaging techniques, according to the passage?",
+     [
+      "To reject previous psychological theories",
+      "To explore emotional influences on behavior",
+      "To gain insights into the workings of the human mind",
+      "To observe external stimuli and responses"
+     ],
+     "C"
+    ],
+    [
+     "Câu 80. Which of the following is NOT TRUE according to the passage?",
+     [
+      "Cognitive psychologists use only observational methods.",
+      "Cognitivism focuses on internal mental processes.",
+      "Cognitivism emerged from behaviorist theories.",
+      "Cognitive theories include information-processing theory."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Section Five – Writing – Part 1 (câu 81–90). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 81. He hasn’t been back to his hometown for over twenty years now.",
+     "It is",
+     [
+      "It is over twenty years since he last came back to his hometown.",
+      "It is over twenty years since he last went back to his hometown.",
+      "It is over twenty years since he was last back in his hometown.",
+      "It is over twenty years since he came back to his hometown.",
+      "It is over twenty years since he went back to his hometown.",
+      "It is over twenty years since he was back in his hometown."
+     ]
+    ],
+    [
+     "Câu 82. They have reported that the number of people using acupuncture is increasing.",
+     "The number of",
+     [
+      "The number of people using acupuncture has been reported to be increasing.",
+      "The number of people using acupuncture is reported to be increasing."
+     ]
+    ],
+    [
+     "Câu 83. I’ve forgotten that commentator’s name but he is very well-known.",
+     "That commentator,",
+     [
+      "That commentator, whose name I've forgotten, is very well-known.",
+      "That commentator, whose name I have forgotten, is very well-known.",
+      "That commentator, whose name I've forgotten, is very well known.",
+      "That commentator, whose name I have forgotten, is very well known."
+     ]
+    ],
+    [
+     "Câu 84. “Why can’t you do your work more carefully?” Helen’s boss said to her.",
+     "Helen's boss criticized",
+     [
+      "Helen's boss criticized her for not doing her work more carefully.",
+      "Helen's boss criticized her for not being able to do her work more carefully."
+     ]
+    ],
+    [
+     "Câu 85. We couldn’t have managed without my father’s money.",
+     "If it hadn't",
+     [
+      "If it hadn't been for my father's money, we couldn't have managed.",
+      "If it hadn't been for my father's money, we could not have managed."
+     ]
+    ],
+    [
+     "Câu 86. The house seemed to have been unoccupied for several months.",
+     "It looked as",
+     [
+      "It looked as if the house had been unoccupied for several months.",
+      "It looked as though the house had been unoccupied for several months."
+     ]
+    ],
+    [
+     "Câu 87. Most of my English colleagues prefer to drink tea rather than coffee.",
+     "Most of my English colleagues have a",
+     [
+      "Most of my English colleagues have a preference for tea over coffee.",
+      "Most of my English colleagues have a preference for tea rather than coffee.",
+      "Most of my English colleagues have a preference for drinking tea rather than coffee.",
+      "Most of my English colleagues have a preference for tea to coffee.",
+      "Most of my English colleagues have a preference for drinking tea over coffee."
+     ]
+    ],
+    [
+     "Câu 88. A small church lies at the foot of the hill.",
+     "At the foot",
+     [
+      "At the foot of the hill lies a small church.",
+      "At the foot of the hill there lies a small church."
+     ]
+    ],
+    [
+     "Câu 89. We were very impressed by the new cinema but found it rather expensive.",
+     "Impressed as",
+     [
+      "Impressed as we were by the new cinema, we found it rather expensive.",
+      "Impressed as we were with the new cinema, we found it rather expensive."
+     ]
+    ],
+    [
+     "Câu 90. I couldn’t go to work because of the transport strike.",
+     "I was prevented",
+     [
+      "I was prevented from going to work by the transport strike.",
+      "I was prevented from going to work because of the transport strike."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Section Five – Writing – Part 2 (câu 91–95). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi từ đó), phần thêm vào không quá NĂM từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 91. A common belief is that British people cannot speak foreign languages very well. (WEAK)\n→ British people are believed ___ foreign languages.",
+     "British people are believed",
+     [
+      "British people are believed to be weak at foreign languages.",
+      "British people are believed to be weak at speaking foreign languages.",
+      "British people are believed to be weak in foreign languages."
+     ]
+    ],
+    [
+     "Câu 92. My boss doesn't mind what time I start or finish work. (DIFFERENCE)\n→ It ___ to my boss what time I start or finish work.",
+     "It",
+     [
+      "It makes no difference to my boss what time I start or finish work.",
+      "It doesn't make any difference to my boss what time I start or finish work.",
+      "It does not make any difference to my boss what time I start or finish work."
+     ]
+    ],
+    [
+     "Câu 93. John's colleagues ignored him after he reported one of them for leaving work early. (SHOULDER)\n→ John was ___ by his colleagues for reporting one of them for leaving work early.",
+     "John was",
+     [
+      "John was given the cold shoulder by his colleagues for reporting one of them for leaving work early."
+     ]
+    ],
+    [
+     "Câu 94. When I saw the exam questions, I couldn't remember anything. (BLANK)\n→ My mind ___ when I saw the exam questions.",
+     "My mind",
+     [
+      "My mind went blank when I saw the exam questions.",
+      "My mind went completely blank when I saw the exam questions."
+     ]
+    ],
+    [
+     "Câu 95. I wish people wouldn't talk during the performance – it makes me really uptight. (NERVES)\n→ It really ___ when people talk during a performance.",
+     "It really",
+     [
+      "It really gets on my nerves when people talk during a performance."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Section Five – Writing – Part 3 (câu 96–100). Viết câu hoàn chỉnh từ từ gợi ý",
+   "instruction": "Dùng các từ / cụm từ gợi ý để viết câu hoàn chỉnh (chia động từ, thêm từ cần thiết).",
+   "items": [
+    [
+     "Câu 96. Those rail workers/ no intention/ call off/ strike/ last month.",
+     "Those rail workers",
+     [
+      "Those rail workers had no intention of calling off the strike last month."
+     ]
+    ],
+    [
+     "Câu 97. In addition/ balance/ your diet/ you/ do/ fitness exercises.",
+     "In addition",
+     [
+      "In addition to balancing your diet, you need to do fitness exercises.",
+      "In addition to balancing your diet, you should do fitness exercises.",
+      "In addition to balancing your diet, you have to do fitness exercises.",
+      "In addition to balancing your diet, you must do fitness exercises.",
+      "In addition to balancing your diet, you do fitness exercises."
+     ]
+    ],
+    [
+     "Câu 98. Rather/ disturb/ her discussion/ with/ teacher, I/ leave/ room/ without/ say/ anything.",
+     "Rather",
+     [
+      "Rather than disturb her discussion with the teacher, I left the room without saying anything.",
+      "Rather than disturbing her discussion with the teacher, I left the room without saying anything.",
+      "Rather than disturb her discussion with her teacher, I left the room without saying anything.",
+      "Rather than disturbing her discussion with her teacher, I left the room without saying anything."
+     ]
+    ],
+    [
+     "Câu 99. Much /I /like/ her voice/, I / not like/ choice /songs/ music event/ last Tuesday.",
+     "Much",
+     [
+      "Much as I liked her voice, I didn't like her choice of songs at the music event last Tuesday.",
+      "Much as I liked her voice, I did not like her choice of songs at the music event last Tuesday.",
+      "Much as I like her voice, I didn't like her choice of songs at the music event last Tuesday.",
+      "Much as I like her voice, I did not like her choice of songs at the music event last Tuesday."
+     ]
+    ],
+    [
+     "Câu 100. Children/ often/ easy/ come/ cold flu/ changeable weather.",
+     "Children",
+     [
+      "Children often easily come down with a cold or flu in changeable weather.",
+      "Children often easily come down with a cold or the flu in changeable weather.",
+      "Children often easily come down with colds or flu in changeable weather.",
+      "Children often easily come down with colds or the flu in changeable weather.",
+      "Children often easily come down with cold or flu in changeable weather.",
+      "Children often come down with a cold or flu easily in changeable weather.",
+      "Children often come down with a cold or the flu easily in changeable weather.",
+      "Children often come down with colds or flu easily in changeable weather.",
+      "Children often come down with cold or flu easily in changeable weather.",
+      "Children often come down easily with a cold or flu in changeable weather.",
+      "Children often come down easily with cold or flu in changeable weather."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E3": {},
+  "E4": {},
+  "E5": {},
+  "E6": {
+   "1": {
+    "hint": "Kiểm tra dạng động từ trong mệnh đề “that” đứng sau một tính từ chỉ sự quan trọng, cần thiết."
+   }
+  },
+  "E8": {},
+  "E12": {
+   "5": {
+    "answer": "",
+    "check": "",
+    "hint": "Dùng cụm động từ với *come* chỉ việc mắc một bệnh nhẹ; đổi *easy* thành trạng từ, thêm mạo từ cho *cold* và giới từ trước *changeable weather*.",
+    "explain": "Đáp án: **Children often easily come down with a cold or (the) flu in changeable weather.** – *come down with* (mắc, nhiễm bệnh nhẹ); *easy* đổi thành trạng từ **easily** bổ nghĩa cho động từ (có thể đặt sau *come down with …*); *cold* là danh từ đếm được nên cần **a cold** (hoặc số nhiều *colds*); thêm giới từ **in** trước *changeable weather* (khi thời tiết thất thường)."
+   }
+  }
+ }
+}

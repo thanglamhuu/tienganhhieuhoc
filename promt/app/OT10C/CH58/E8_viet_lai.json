@@ -1,0 +1,39 @@
+{
+ "title": "Câu 42–43. Viết lại câu với phần đầu cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 42. If I had more time, I would travel to many beautiful places in the world.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were ______",
+   "answer": "Were I to have more time, I would travel to many beautiful places in the world.",
+   "acceptedAnswers": [
+    "Were I to have more time, I would travel to many beautiful places in the world.",
+    "I to have more time, I would travel to many beautiful places in the world."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sóc Trăng, môn Tiếng Anh chuyên (đề chính thức)\nKhi đảo ngữ câu điều kiện loại 2 có động từ thường ở mệnh đề if, ta dùng cấu trúc 'Were + S + to V'. Mệnh đề chính giữ nguyên 'would + V'.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 2 với Were + S + to V (hoặc danh từ/tính từ).",
+   "translation": "Dịch: Nếu tôi có nhiều thời gian hơn, tôi sẽ đi du lịch đến nhiều nơi đẹp trên thế giới."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 43. They believe that students finished all their tasks well.",
+   "keyword": "",
+   "secondSentenceTemplate": "All students' tasks ______",
+   "answer": "All students' tasks are believed to have been finished well.",
+   "acceptedAnswers": [
+    "All students' tasks are believed to have been finished well.",
+    "are believed to have been finished well.",
+    "All students' tasks are believed to have been well finished.",
+    "are believed to have been well finished."
+   ],
+   "explanation": "Cấu trúc bị động 'S + be + believed + to have + V3/ed' diễn tả một việc được cho là đã xảy ra trước đó. Khi đưa tân ngữ 'all students' tasks' lên làm chủ ngữ, động từ chia ở dạng bị động hoàn thành.",
+   "hint": "Dùng bị động tường thuật với 'to have been + V3/ed' vì hành động hoàn thành xảy ra trước thời điểm được tin.",
+   "translation": "Dịch: Tất cả nhiệm vụ của học sinh được cho là đã được hoàn thành tốt."
+  }
+ ]
+}

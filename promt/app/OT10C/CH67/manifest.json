@@ -1,0 +1,52 @@
+{
+ "lesson": "[Vĩnh Phúc] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Vĩnh Phúc",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Vĩnh Phúc năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên tiếng Anh, Pháp và Nhật: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False/Not Given và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Lexico-grammar – Section 1 (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Section 2 (câu 21–30). Dạng đúng của từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Section 3 (câu 31–40). Tìm và sửa lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Section 1 (câu 1–10). Đọc điền từ: Attitudes to language"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Section 2 (câu 11–20). Điền một từ vào đoạn văn: Bottled water"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Section 3 (câu 21–30). Đọc hiểu: Anthropological fieldwork"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Section 4 (câu 31–35). Chọn tiêu đề cho đoạn: How should reading be taught?"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Section 4 (câu 36–40). True / False / Not Given: How should reading be taught?"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Section 1 (câu 1–10). Viết lại câu"
+  }
+ ]
+}

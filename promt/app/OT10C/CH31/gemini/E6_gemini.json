@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chú ý cấu trúc cố định đi với giới từ 'for' mang nghĩa nhầm lẫn cái này với cái kia.",
+  "explain": [
+   "Cụm 'mistake A for B' có nghĩa là nhầm A thành B, rất hợp với ngữ cảnh robot giống người thật."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Android là những robot rất giống con người, và một số giống đến mức nếu không chú ý bạn có thể nhầm chúng thành người!"
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Đầu câu cần trạng từ nối mang nghĩa thay vào đó để đối lập với việc thiếu trí tuệ tự chủ.",
+  "explain": [
+   "Sau câu phủ định về khả năng tự hành xử, 'Rather' hoặc 'Instead' nêu phương án thay thế là điều khiển từ xa hoặc lập trình sẵn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Thay vào đó, nó được điều khiển từ xa hoặc lập trình sẵn để thể hiện các hành vi đơn giản."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Cần danh từ làm định ngữ chỉ chất liệu làm khuôn đúc mặt trước khi đổ silicon.",
+  "explain": [
+   "Trong chế tác khuôn đúc, 'plastic' hoặc 'plaster' đều hợp ngữ cảnh làm khuôn mẫu cho mặt nạ."
+  ],
+  "alt": [
+   [
+    "clay",
+    "wax"
+   ]
+  ],
+  "vi": "Sau đó họ tạo ra một khuôn thạch cao/nhựa mô phỏng gương mặt người phụ nữ, dùng để đúc khuôn mặt silicon cho robot với các nét giống hệt."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Cần tính từ trái nghĩa với 'hard' và song song với 'flexible' để tả lớp da silicon.",
+  "explain": [
+   "Câu trước nhắc 'hard materials', nên tính từ 'soft' tạo sự tương phản rõ ràng và tự nhiên với 'flexible'."
+  ],
+  "alt": [
+   [
+    "smooth",
+    "supple"
+   ]
+  ],
+  "vi": "Nhiều robot được làm từ vật liệu cứng, nhưng da trên mặt và cơ thể của Geminoid F lại mềm và linh hoạt."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Sau 'the way she' cần động từ chia ngôi thứ ba số ít, dựa vào các hành động ở câu sau.",
+  "explain": [
+   "Câu tiếp theo liệt kê 'blinks, twitches, and smiles', cho thấy trọng tâm là cách cô ấy cử động."
+  ],
+  "alt": [
+   [
+    "behaves",
+    "reacts"
+   ]
+  ],
+  "vi": "Một đặc điểm khác giúp Geminoid F trông thật hơn là cách nó cử động."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Sau danh từ chỉ người cần phân từ hiện tại rút gọn mệnh đề quan hệ chủ động.",
+  "explain": [
+   "Cụm phân từ 'controlling' hoặc 'operating' bổ nghĩa cho 'the person' đang trực tiếp điều khiển robot."
+  ],
+  "alt": [
+   [
+    "guiding",
+    "maneuvering"
+   ]
+  ],
+  "vi": "Người điều khiển Geminoid F ngồi trước webcam ghi lại biểu cảm khuôn mặt, hướng nhìn và giọng nói của họ."
+ },
+ {
+  "n": 7,
+  "check": "Có hơn một đáp án hợp lý; lưu ý giới từ chuẩn thường là 'into' hơn 'to'.",
+  "hint": "Sau tính từ 'robot' cần danh từ số nhiều chỉ các tín hiệu điều khiển gửi qua mạng.",
+  "explain": [
+   "Thông tin từ webcam được chuyển thành các lệnh/chỉ dẫn ('commands', 'instructions') để gửi tới robot."
+  ],
+  "alt": [
+   [
+    "signals",
+    "orders"
+   ]
+  ],
+  "vi": "Thông tin này sau đó được chuyển thành các lệnh robot gửi tới robot qua Internet."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "Đứng giữa 'is' và tính từ 'limited' cần trạng từ chỉ sự tiếp diễn của tình trạng.",
+  "explain": [
+   "Trạng từ 'still' diễn tả mức độ hạn chế về khả năng tự chủ vẫn còn tồn tại."
+  ],
+  "alt": [
+   [
+    "remains",
+    "fairly"
+   ]
+  ],
+  "vi": "Geminoid F vẫn bị hạn chế trong khả năng tự hành xử, vì con người thường phải điều khiển nó từ xa."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Sau 'some' và trước danh từ số nhiều 'robots' cần từ hạn định chỉ những robot khác.",
+  "explain": [
+   "Cấu trúc 'some other + danh từ số nhiều' dùng để so sánh Geminoid F với các loại robot khác."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Vì mục tiêu là tạo ra một robot dễ vận chuyển, Geminoid F không có đầy đủ khả năng chuyển động như một số robot khác."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Sau 'to' cần động từ nguyên mẫu chỉ hoạt động cấp năng lượng hoặc vận hành mô-tơ.",
+  "explain": [
+   "Máy bơm khí cung cấp năng lượng hoặc làm quay mô-tơ, nên 'power', 'drive' hoặc 'run' đều phù hợp."
+  ],
+  "alt": [
+   [
+    "operate"
+   ]
+  ],
+  "vi": "Geminoid F cũng cần thiết bị ngoài đặc biệt, như máy bơm khí để cấp năng lượng cho mô-tơ và máy tính gửi lệnh."
+ }
+]

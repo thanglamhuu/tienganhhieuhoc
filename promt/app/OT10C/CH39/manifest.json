@@ -1,0 +1,57 @@
+{
+ "lesson": "[Hà Nội] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Nội",
+ "description": "Đề tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Hà Nội) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – thành ngữ, dạng từ trong khung, tìm và sửa lỗi, điền một từ, True/False/Not Given, điền đoạn văn bị lược, đọc hiểu, viết lại câu với từ cho sẵn, viết lại câu và chuyển văn phong; trên web không có phần nghe (đã bỏ phần nghe và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "II. Language in use – Part 1 (câu 21–30). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "II. Language in use – Part 2 (câu 31–40). Dạng đúng của từ trong khung: The need to read"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "II. Language in use – Part 3 (câu 41–45). Tìm và sửa lỗi sai trong đoạn văn"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "III. Reading – Part 1 (câu 46–51). Điền một từ vào đoạn văn"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "III. Reading – Part 2 (câu 52–58). True / False / Not Given: The migration of the Monarch butterflies"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "III. Reading – Part 3 (câu 59–64). Điền đoạn văn bị lược: More to history than books"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "III. Reading – Part 4 (câu 65–70). Đọc hiểu: The future of exams"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "IV. Writing – Part 1 (câu 71–75). Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "IV. Writing – Part 2 (câu 76–79). Viết lại câu"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "IV. Writing – Part 3 (câu 80–85). Chuyển văn phong: Notes → College magazine review"
+  }
+ ]
+}

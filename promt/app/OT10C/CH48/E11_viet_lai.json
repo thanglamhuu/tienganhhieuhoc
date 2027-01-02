@@ -1,0 +1,96 @@
+{
+ "title": "Writing – I (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Ví dụ: Martin may not be very well, but he still manages to enjoy life. → Martin’s poor health doesn’t prevent him from enjoying life.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 1. The students have many complicated lessons. They have to study hard to achieve their goals.",
+   "keyword": "",
+   "secondSentenceTemplate": "The more ______",
+   "answer": "The more complicated lessons the students have, the harder they have to study to achieve their goals.",
+   "acceptedAnswers": [
+    "The more complicated lessons the students have, the harder they have to study to achieve their goals.",
+    "complicated lessons the students have, the harder they have to study to achieve their goals."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)\nCấu trúc 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' diễn tả hai đại lượng tăng hoặc giảm cùng nhau. Chuyển 'many complicated lessons' thành 'more complicated lessons' và 'hard' thành 'harder'.",
+   "hint": "Dùng cấu trúc so sánh kép đồng tiến để nối hai mệnh đề chỉ nguyên nhân và kết quả.",
+   "translation": "Dịch: Học sinh càng có nhiều bài học phức tạp thì càng phải học chăm chỉ hơn để đạt được mục tiêu."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “You should have waited for us” the team leader said to John.",
+   "keyword": "",
+   "secondSentenceTemplate": "The team leader criticised ______",
+   "answer": "The team leader criticised John for not waiting for them.",
+   "acceptedAnswers": [
+    "The team leader criticised John for not waiting for them.",
+    "John for not waiting for them.",
+    "The team leader criticised John for not having waited for them.",
+    "John for not having waited for them."
+   ],
+   "explanation": "Cấu trúc 'criticise somebody for (not) doing/having done something' dùng để tường thuật lời phê bình về một hành động đã xảy ra. 'Should have waited' đổi thành 'not waiting' hoặc 'not having waited', và 'us' đổi thành 'them'.",
+   "hint": "Dùng động từ chỉ trích đi kèm giới từ và danh động từ phủ định để diễn tả lời trách móc.",
+   "translation": "Dịch: Trưởng nhóm đã phê bình John vì đã không đợi họ."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 3. The staff hated the manager’s new policy so intensely that they went on strike.",
+   "keyword": "",
+   "secondSentenceTemplate": "So intense ______",
+   "answer": "So intense was the hatred for the manager's new policy that the staff went on strike.",
+   "acceptedAnswers": [
+    "So intense was the hatred for the manager's new policy that the staff went on strike.",
+    "was the hatred for the manager's new policy that the staff went on strike.",
+    "So intense was the hatred of the manager's new policy that the staff went on strike.",
+    "was the hatred of the manager's new policy that the staff went on strike.",
+    "So intense was the staff's hatred for the manager's new policy that they went on strike.",
+    "was the staff's hatred for the manager's new policy that they went on strike.",
+    "So intense was the staff's hatred of the manager's new policy that they went on strike.",
+    "was the staff's hatred of the manager's new policy that they went on strike."
+   ],
+   "explanation": "Cấu trúc đảo ngữ 'So + adj + be + S + that + clause' nhấn mạnh mức độ cao của tính chất. Danh từ hóa 'hated the manager's new policy' thành 'the hatred for/of...' hoặc 'the staff's hatred...'.",
+   "hint": "Đảo ngữ động từ 'to be' lên trước chủ ngữ sau cụm tính từ mở đầu bằng 'So'.",
+   "translation": "Dịch: Sự căm phẫn đối với chính sách mới của quản lý mạnh mẽ đến mức toàn bộ nhân viên đã đình công."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 4. We were very much surprised to learn that Tim had become a doctor.",
+   "keyword": "",
+   "secondSentenceTemplate": "Much ______",
+   "answer": "Much to our surprise, Tim had become a doctor.",
+   "acceptedAnswers": [
+    "Much to our surprise, Tim had become a doctor.",
+    "to our surprise, Tim had become a doctor.",
+    "Much to our surprise, we learned that Tim had become a doctor.",
+    "to our surprise, we learned that Tim had become a doctor."
+   ],
+   "explanation": "Thành ngữ 'Much to somebody's surprise' đứng đầu câu mang nghĩa 'rất ngạc nhiên là'. Theo sau là mệnh đề nêu sự việc gây bất ngờ.",
+   "hint": "Dùng thành ngữ trạng từ mở đầu câu để diễn tả sự ngạc nhiên của người nói.",
+   "translation": "Dịch: Chúng tôi rất ngạc nhiên khi biết Tim đã trở thành bác sĩ."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Her mother didn't prepare anything special because she didn't know her son’s friends were coming.",
+   "keyword": "",
+   "secondSentenceTemplate": "Her mother'd ______",
+   "answer": "Her mother'd have prepared something special if she had known her son's friends were coming.",
+   "acceptedAnswers": [
+    "Her mother'd have prepared something special if she had known her son's friends were coming.",
+    "have prepared something special if she had known her son's friends were coming.",
+    "Her mother'd have prepared something special if she'd known her son's friends were coming.",
+    "have prepared something special if she'd known her son's friends were coming.",
+    "Her mother'd have prepared something special if she had known that her son's friends were coming.",
+    "have prepared something special if she had known that her son's friends were coming."
+   ],
+   "explanation": "Câu điều kiện loại 3 có dạng 'S + would have + V3/ed, if + S + had + V3/ed' dùng cho tình huống không có thật ở quá khứ. Khi chuyển sang câu khẳng định giả định, 'anything' đổi thành 'something'.",
+   "hint": "Dùng câu điều kiện loại 3 để giả định điều trái với quá khứ.",
+   "translation": "Dịch: Mẹ cô ấy đã chuẩn bị thứ gì đó đặc biệt nếu bà biết bạn của con trai sắp tới."
+  }
+ ]
+}

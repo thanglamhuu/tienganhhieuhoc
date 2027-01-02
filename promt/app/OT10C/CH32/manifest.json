@@ -1,0 +1,62 @@
+{
+ "lesson": "[Bình Phước] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bình Phước",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bình Phước năm học 2025–2026, môn Tiếng Anh chuyên (thi ngày 04/6/2025): ngữ âm, từ vựng – ngữ pháp, đồng nghĩa – trái nghĩa, giao tiếp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, điền câu vào đoạn văn và viết lại câu; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–19. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 20–32. Từ vựng – ngữ pháp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–36. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 37–40. Chức năng giao tiếp"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–45. Dạng đúng của từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 46–50. Tìm và sửa lỗi sai trong đoạn văn: AI and university degrees"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–58. Đọc điền từ: The growth of New York"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 59–66. Điền một từ vào đoạn văn: Fashion and globalisation"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 67–74. Đọc hiểu: Leakey’s achievement"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 75–80. Điền câu vào đoạn văn: Is this the end of the 9-to-5?"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu"
+  }
+ ]
+}

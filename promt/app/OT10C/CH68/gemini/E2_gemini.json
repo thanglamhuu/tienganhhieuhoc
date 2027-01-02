@@ -1,0 +1,152 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Xét xem cụm phân từ đang mang nghĩa chủ động hay bị động để rút gọn mệnh đề quan hệ cho danh từ phía trước.",
+  "explain": [
+   "Động từ chính của câu là 'found', nên 'involved' đứng ngay sau danh từ bị chia sai dạng rút gọn.",
+   "Dùng hiện tại phân từ 'involving' để diễn tả nghĩa chủ động: nghiên cứu phân tích gộp bao gồm hơn 240.000 người."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Một nghiên cứu phân tích gộp mới bao gồm hơn 240.000 người cho thấy mức tiêu thụ calo từ thực phẩm siêu chế biến tăng 10% tương quan với nguy cơ tử vong sớm tăng gần 3% ở độ tuổi từ 30 đến 69."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chú ý cặp liên từ tương ứng đi với 'and' ở cuối cụm chỉ khoảng tuổi.",
+  "explain": [
+   "Giới từ 'from' không đi cặp chuẩn với 'and' trong cấu trúc chỉ khoảng.",
+   "Đổi sang 'between' để tạo thành cấu trúc chuẩn 'between ... and ...'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Một nghiên cứu phân tích gộp mới bao gồm hơn 240.000 người cho thấy mức tiêu thụ calo từ thực phẩm siêu chế biến tăng 10% tương quan với nguy cơ tử vong sớm tăng gần 3% ở độ tuổi từ 30 đến 69."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Kiểm tra dạng bị động 'be + V-ed' với động từ chỉ thành phần cấu tạo.",
+  "explain": [
+   "'Consist of' không dùng ở dạng bị động 'are consisted of'.",
+   "Thay bằng 'composed' để tạo cụm bị động đúng ngữ pháp 'be composed of'."
+  ],
+  "alt": [
+   [],
+   [
+    "made"
+   ]
+  ],
+  "vi": "Thực phẩm siêu chế biến, theo định nghĩa của hệ thống phân loại NOVA do Giáo sư Carlos Monteiro tạo ra, không chứa thực phẩm nguyên chất và thường được cấu thành từ các nguyên liệu biến đổi hóa học cùng phụ gia tổng hợp."
+ },
+ {
+  "n": 4,
+  "check": "Đoạn văn mẫu không hiển thị từ 'and' ở câu này; kiểm tra lại đề gốc.",
+  "hint": "Xác định mối quan hệ ý nghĩa giữa hai vế để chọn liên từ nối phù hợp.",
+  "explain": [
+   "Liên từ 'and' chỉ nêu sự bổ sung đơn thuần.",
+   "Nếu câu gốc có ý tương phản, 'but' phù hợp hơn về mặt liên kết."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Một nghiên cứu bổ sung thêm bằng chứng hiện có liên kết việc tiêu thụ nhiều thực phẩm siêu chế biến hơn với nguy cơ tử vong do tim mạch, béo phì, tiểu đường tuýp 2, rối loạn sức khỏe tâm thần, rối loạn giấc ngủ, suy giảm nhận thức và một số loại ung thư."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Cân nhắc ngữ cảnh xác định hay không xác định của mô hình lý thuyết đang được nhắc tới trong đoạn.",
+  "explain": [
+   "Mạo từ 'A' chưa làm rõ tính xác định theo đáp án chuẩn của đề.",
+   "Dùng 'The' khi quy chiếu đến mô hình cụ thể được dẫn chiếu trong ngữ cảnh bài."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Mô hình lý thuyết dự đoán rằng việc loại bỏ hoàn toàn thực phẩm siêu chế biến có thể đã ngăn chặn hơn 124.000 ca tử vong tại Mỹ chỉ riêng trong năm 2017."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Nhận diện sự đối lập giữa việc thừa nhận hạn chế nhân quả và mức độ nhất quán của kết quả.",
+  "explain": [
+   "'When' chủ yếu nêu thời điểm, chưa làm nổi bật sắc thái nhượng bộ đối lập.",
+   "Dùng 'While' để diễn tả hai ý tương phản cùng tồn tại."
+  ],
+  "alt": [
+   [],
+   [
+    "Although",
+    "Though"
+   ]
+  ],
+  "vi": "Dù các nhà nghiên cứu nhấn mạnh rằng quan hệ nhân quả chưa thể khẳng định chắc chắn, tính nhất quán của các phát hiện ở nhiều nhóm dân số vẫn làm dấy lên lo ngại."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Tìm danh từ chính làm chủ ngữ của mệnh đề chính rồi kiểm tra sự hòa hợp chủ - vị ở thì hiện tại đơn.",
+  "explain": [
+   "Chủ ngữ chính là 'the consistency' (số ít), không phải 'populations' (số nhiều).",
+   "Chia động từ số ít 'heightens' để khớp với chủ ngữ chính."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Dù các nhà nghiên cứu nhấn mạnh rằng quan hệ nhân quả chưa thể khẳng định chắc chắn, tính nhất quán của các phát hiện ở nhiều nhóm dân số vẫn làm dấy lên lo ngại."
+ },
+ {
+  "n": 8,
+  "check": "",
+  "hint": "So sánh lập luận dự đoán ở câu trước với ý phản biện của giới phê bình ở câu này.",
+  "explain": [
+   "'Moreover' dùng để bổ sung ý cùng chiều, không phù hợp với ý phản bác.",
+   "Dùng 'However' để đánh dấu sự chuyển ý tương phản."
+  ],
+  "alt": [
+   [],
+   [
+    "Nevertheless",
+    "Nonetheless"
+   ]
+  ],
+  "vi": "Tuy nhiên, giới phê bình cho rằng những ước tính như vậy có thể bị thổi phồng, vì chế độ ăn không có thực phẩm siêu chế biến là khó khả thi trong hệ thống thực phẩm toàn cầu hóa ngày nay."
+ },
+ {
+  "n": 9,
+  "check": "",
+  "hint": "Xem xét cách kết hợp từ tự nhiên đi với giới từ 'in' khi mô tả chế độ ăn dồi dào thực phẩm ít chế biến.",
+  "explain": [
+   "'Enriched in' ít tự nhiên hơn trong văn phong chuẩn khi nói về chế độ ăn.",
+   "Dùng 'rich' trong cụm 'rich in' để diễn đạt tự nhiên và sát nghĩa hơn."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Dù vậy, sự đồng thuận áp đảo của các chuyên gia độc lập là chế độ ăn giàu thực phẩm chế biến tối thiểu vẫn đáng ưu tiên hơn."
+ },
+ {
+  "n": 10,
+  "check": "",
+  "hint": "Phân biệt danh từ chỉ lượng thức ăn/đồ uống nạp vào cơ thể với danh từ chỉ sự hấp thụ hay tiếp nhận.",
+  "explain": [
+   "'Uptake' thường dùng cho sự hấp thụ sinh học hoặc mức độ đón nhận dịch vụ/công nghệ.",
+   "Dùng 'intake' cho lượng thực phẩm siêu chế biến nạp vào hằng ngày."
+  ],
+  "alt": [
+   [],
+   [
+    "consumption"
+   ]
+  ],
+  "vi": "Giảm lượng thực phẩm siêu chế biến nạp vào, dù chỉ ở mức khiêm tốn, dường như là bước đi thiết thực và có tác động tốt cho tình trạng sức khỏe lâu dài."
+ }
+]

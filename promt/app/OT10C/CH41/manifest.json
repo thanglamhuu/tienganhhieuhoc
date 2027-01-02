@@ -1,0 +1,52 @@
+{
+ "lesson": "[Hưng Yên] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hưng Yên",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Hưng Yên năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, đọc điền từ, đọc hiểu, điền một từ, chọn tiêu đề đoạn, tìm lỗi sai, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section II – Part 1 (câu 1–15). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section II – Part 2 (câu 1–10). Dạng đúng của từ"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 1 (câu 1–10). Đọc điền từ: Exam pressure"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 2 (câu 1–10). Đọc hiểu: The future of work"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 3 (câu 1–10). Điền một từ vào đoạn văn: Human-driven causes of climate change"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 4 (câu 1–5). Chọn tiêu đề cho đoạn văn: A sailing race"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section IV – Part 1 (câu 1–5). Tìm lỗi sai"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Part 2 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Part 3 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

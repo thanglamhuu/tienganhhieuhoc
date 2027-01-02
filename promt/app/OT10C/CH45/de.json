@@ -1,0 +1,818 @@
+{
+ "lesson": "[Kiên Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Kiên Giang",
+ "order": 45,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Kiên Giang năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 31/5/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, đọc hiểu, đọc điền từ, điền một từ, tìm lỗi sai, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Kiên Giang 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO KIÊN GIANG – ĐỀ CHÍNH THỨC (Đề thi có 12 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT CHUYÊN NĂM HỌC 2025 – 2026, MÔN THI: TIẾNG ANH (CHUYÊN), Thời gian làm bài: 150 phút, Ngày thi: 31/5/2025”, chân trang “Tiếng Anh 10 chuyên” → gắn nhãn chính thức, đúng là đề Tiếng Anh CHUYÊN.",
+  "Tệp đề là bản scan không có lớp chữ: render từng trang (150 dpi) rồi chép tay, đối chiếu bản chép lại trong lời giải tham khảo; gạch chân câu 16–17 và 76–80 xem trên ảnh trang 2, 10, 11. Đề đánh số liên tục 1–90.",
+  "Không có hướng dẫn chấm của Sở → đáp án tham khảo, đã tự giải lại từng câu (khớp đáp án tham khảo ở mọi câu giữ lại). Câu điền từ 66–75 và viết lại câu 81–90: thêm các biến thể đúng (vd 66 including/with/containing/of; 68 Physical/Regular/Such/This/Daily; 69 also/equally/very/extremely…; 73 domestic/local/national; 74 These/Such/Those; 75 Despite/Notwithstanding; 86 little/no/hardly any resemblance; 90 have/get the car looked at).",
+  "Bỏ câu 49 (“why might teenagers feel uncertain about their career choices?”): đáp án tham khảo ghi A (struggle to identify their unique skills and interests) nhưng bài không nói trực tiếp điều này; B (chỉ biết các nghề thời cha mẹ) cũng có cơ sở từ câu “Many don’t know about new jobs” → không chắc một đáp án.",
+  "Bỏ I. LISTENING (câu 1–15) vì không có file nghe. Bỏ IV. Writing Part 3 (viết đoạn văn 120–150 từ về cách giữ an toàn khi đi tàu thuyền) vì là bài viết tự do. Còn 74 câu (16–48, 50–90).",
+  "Bài iPads: đề in “…quizzes, games, and simulations (62) ___, a virtual lab app…” (thiếu dấu chấm) → thêm dấu chấm trước (62).",
+  "Bỏ câu: Hai đáp án đều đúng: 'I wish my mother gave me presents more often' (ước trái hiện tại) và 'would give' (ước người khác thay đổi hành vi) đều chuẩn; đề tham khảo ghi D, Gemini chọn C."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  },
+  "E13": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 16–17. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 16. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "metr<u>o</u>",
+      "bi<u>o</u>diversity",
+      "p<u>o</u>ttery",
+      "l<u>o</u>cation"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "enou<u>gh</u>",
+      "lau<u>gh</u>",
+      "cou<u>gh</u>",
+      "plou<u>gh</u>"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 18–20. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có trọng âm chính khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 18. Chọn từ có trọng âm chính khác.",
+     [
+      "arrangement",
+      "document",
+      "internet",
+      "architect"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. Chọn từ có trọng âm chính khác.",
+     [
+      "garbage",
+      "artist",
+      "bamboo",
+      "housework"
+     ],
+     "C"
+    ],
+    [
+     "Câu 20. Chọn từ có trọng âm chính khác.",
+     [
+      "experience",
+      "apology",
+      "geography",
+      "preparation"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 21–35. Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 21. I paid my first visit to them on ___ clear cold February night.",
+     [
+      "a",
+      "an",
+      "the",
+      "Ø"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Before the teacher arrived, they ___ their homework.",
+     [
+      "finished",
+      "have finished",
+      "had finished",
+      "finish"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. This problem is ___ difficult that I cannot solve it.",
+     [
+      "so",
+      "such",
+      "too",
+      "enough"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. At this time yesterday, I ___ for my son’s birthday party.",
+     [
+      "prepared",
+      "was preparing",
+      "was prepared",
+      "were preparing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. I don’t think Fred gets ___ Daniel. They always argue.",
+     [
+      "up to",
+      "on with",
+      "over with",
+      "through to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. Not only ___ the exam but she also got a scholarship.",
+     [
+      "will she pass",
+      "did she pass",
+      "she passed",
+      "has she passed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. Whenever his parents are away, his oldest brother ___.",
+     [
+      "knocks it off",
+      "calls the shots",
+      "draws the line",
+      "is in the same boat"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. She would understand the problem if you ___ it to her more slowly.",
+     [
+      "explains",
+      "can explain",
+      "would explain",
+      "explained"
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. All smartphones ___ storage hardware is big can store downloaded audio books.",
+     [
+      "which",
+      "who",
+      "whose",
+      "that"
+     ],
+     "C"
+    ],
+    [
+     "Câu 31. I was very angry. My friend John refused ___ me a lift as he had promised.",
+     [
+      "give",
+      "to give",
+      "giving",
+      "gave"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. I remember ___ you somewhere last month.",
+     [
+      "met",
+      "to meet",
+      "meet",
+      "meeting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 33. The firemen had to break ___ the room to rescue the children.",
+     [
+      "off",
+      "up",
+      "into",
+      "out"
+     ],
+     "C"
+    ],
+    [
+     "Câu 34. At first, no one believed that she was a pilot, but her documents ___ colour to her statements.",
+     [
+      "provided",
+      "got",
+      "borrowed",
+      "lent"
+     ],
+     "D"
+    ],
+    [
+     "Câu 35. Phong had a terrible headache. ___, he went to school on time.",
+     [
+      "However",
+      "But",
+      "Therefore",
+      "Although"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Câu 36–45. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 36. I was still amazed at the ___ of products made by the basket makers there. (VARY)",
+     [
+      "variety"
+     ]
+    ],
+    [
+     "Câu 37. Schools should encourage the full ___ of a student’s abilities. (DEVELOP)",
+     [
+      "development"
+     ]
+    ],
+    [
+     "Câu 38. Studying in Singapore will give you a(n) ___ to practice English. (OPPORTUNE)",
+     [
+      "opportunity"
+     ]
+    ],
+    [
+     "Câu 39. ___, our flight was cancelled and we had to spend one night at the airport. (LUCKY)",
+     [
+      "Unluckily"
+     ]
+    ],
+    [
+     "Câu 40. A/An ___ must be able to keep calm while performing a medical operation. (SURGERY)",
+     [
+      "surgeon"
+     ]
+    ],
+    [
+     "Câu 41. I found it difficult to ___ the name of the port. (PRONUNCIATION)",
+     [
+      "pronounce"
+     ]
+    ],
+    [
+     "Câu 42. We risk upsetting the ___ balance of the area. (ECOLOGY)",
+     [
+      "ecological"
+     ]
+    ],
+    [
+     "Câu 43. English has long been ___ popular in business and trading. (NATION)",
+     [
+      "internationally"
+     ]
+    ],
+    [
+     "Câu 44. This volume is very ___ and useful for your research. (INFORM)",
+     [
+      "informative"
+     ]
+    ],
+    [
+     "Câu 45. The Internet has ___ developed and become part of our everyday life. (INCREASE)",
+     [
+      "increasingly"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 46–50. Đọc hiểu: Choosing a career",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Choosing a career is one of the most important decisions for teenagers. It helps them learn about themselves and their future. Many things affect their choice, like what they enjoy, their skills, and advice from family or friends. Teenagers need to think about these factors and make a choice that feels right for them.\n\nTeenagers should choose careers that match their interests and talents. If they enjoy art, they can explore jobs like graphic design. If they are good at science, they might want to be researchers or engineers. Knowing their strengths helps them find a job they will enjoy and find success in.\n\nSometimes, family and society influence career choices. Parents may want their children to follow certain paths, like medicine or law. Teenagers should listen to advice but also follow their own dreams. Schools can help by offering courses or programs in different fields.\n\nTeenagers face challenges when choosing careers. They might feel pressure from parents or worry about making the wrong choice. Many don’t know about new jobs, like working in technology or the environment. It’s important to learn about different options and understand that career paths can change over time.\n\nParents, teachers, and mentors can help teenagers by giving advice and resources. Teenagers should try activities like internships or volunteering to find out what they enjoy. Learning about exciting fields like robotics or renewable energy can also guide them. Choosing a career is a step toward their future, and they should see it as an opportunity to grow and learn.",
+   "items": [
+    [
+     "Câu 46. Which of the following best summarizes the passage?",
+     [
+      "Career choices based on societal and family pressures.",
+      "Careers chosen by interests, talents, and external advice.",
+      "Parents ensuring children pick high-paying jobs.",
+      "Schools enforcing specific career paths."
+     ],
+     "B"
+    ],
+    [
+     "Câu 47. Which of the following is NOT mentioned in the passage regarding teenagers and career choices?",
+     [
+      "Teenagers often face pressure from parents when making career decisions.",
+      "Schools can introduce teenagers to diverse career fields through specialized programs.",
+      "Teenagers may worry about choosing the wrong career path.",
+      "Teenagers should always prioritize advice from societal expectations."
+     ],
+     "D"
+    ],
+    [
+     "Câu 48. How does the passage describe the role of schools in helping teenagers with career choices?",
+     [
+      "Schools should enforce specific career paths for success.",
+      "Schools can provide courses to explore diverse fields.",
+      "Schools should focus solely on academics.",
+      "Schools should prepare students for traditional careers."
+     ],
+     "B"
+    ],
+    [
+     "Câu 50. What are some activities suggested in the passage to help teenagers explore career options?",
+     [
+      "Participating in internships and volunteering in different fields.",
+      "Taking mandatory courses in robotics and renewable energy.",
+      "Avoiding any advice from parents and teachers.",
+      "Focusing only on academic achievements."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 51–55. Đọc hiểu: Halong Bay",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Halong Bay, located in northeast Vietnam, is celebrated for its emerald waters, towering limestone cliffs, and nearly 2,000 islands, making it one of the world’s most stunning destinations. Its name, “Halong”, meaning “Descending Dragon”, comes from a legend where dragons descended to create the islands as a natural defense against invaders. The bay’s unique geography and captivating landscape have earned it a spot as a UNESCO World Heritage Site.\n\nBeyond its beauty, Halong Bay hosts a rich ecosystem with limestone caves, coral reefs, and mangrove forests that support diverse wildlife. The area is home to rare plants and animals, both underwater and on land, making it an important region for ecological preservation. The delicate balance of nature here has drawn attention for conservation efforts to protect its biodiversity.\n\nHalong Bay’s ecosystem is diverse, featuring limestone caves, coral reefs, mangrove forests, and rare wildlife both underwater and on land. Conservation efforts target the preservation of this rich biodiversity, combating challenges such as pollution and the impacts of tourism.\n\nThe bay is also steeped in history and folklore. Legends tell of dragons shaping the islands, while archaeological evidence suggests human activity dating back thousands of years. It has been a hub for trade routes and naval conflicts, linking it to Vietnam’s cultural and historical identity. These stories add depth to the experience of visiting Halong Bay, connecting tourists with its unique heritage.\n\nHalong Bay has become a major tourist destination, offering activities like boat cruises, cave exploration, and hiking on islands such as Cat Ba. Key attractions include Hang Sung Sot (Surprise Cave), Tuan Chau Island with its resorts and beaches, and Dau Go Cave with its fascinating formations. These spots highlight the bay’s incredible natural features and cultural significance.\n\nHowever, Halong Bay faces environmental challenges, including pollution from boats, over-tourism, and climate change. Efforts are underway to promote sustainable tourism by reducing waste, controlling visitor numbers, and encouraging eco-friendly practices. Preserving Halong Bay is vital to maintaining its beauty and ecological value for future generations, ensuring it remains a symbol of natural and cultural wonder.",
+   "items": [
+    [
+     "Câu 51. Which of the following best summarizes the passage?",
+     [
+      "International heritage site with biodiversity and cultural legacy.",
+      "Historic trading post linked to naval battles.",
+      "Popular for resorts and beaches.",
+      "Named after folklore about dragons forming defenses."
+     ],
+     "A"
+    ],
+    [
+     "Câu 52. Which of the following statements best reflects the ecological and conservation highlights of Halong Bay?",
+     [
+      "Halong Bay has limited biodiversity.",
+      "Conservation efforts protect rare species.",
+      "Tourism and pollution are no threat due to measures.",
+      "Ecological value lies in coral reefs and mangroves."
+     ],
+     "B"
+    ],
+    [
+     "Câu 53. Which aspect of Halong Bay highlights its connection to Vietnam’s cultural identity?",
+     [
+      "Its historic involvement in maritime trade and military conflicts.",
+      "Its scenic limestone cliffs and turquoise waters that define its landscape.",
+      "Its archaeological findings that document ancient marine ecosystems.",
+      "Its flourishing tourism industry that attracts millions of visitors annually."
+     ],
+     "A"
+    ],
+    [
+     "Câu 54. How does Halong Bay’s tourism industry contribute to its global appeal?",
+     [
+      "It attracts millions of visitors each year, showcasing the bay’s natural beauty and cultural richness.",
+      "It provides a platform for international studies on marine conservation efforts.",
+      "It limits access to certain areas to protect the bay’s ecosystems and heritage.",
+      "It primarily focuses on luxury resort development to accommodate high-end travelers."
+     ],
+     "A"
+    ],
+    [
+     "Câu 55. Which of the following statements is NOT TRUE according to the passage?",
+     [
+      "Halong Bay contains close to 2,000 islands scattered across its waters.",
+      "Archaeological studies reveal human settlements in the area dating back thousands of years.",
+      "Environmental challenges like excessive tourism and pollution are non-existent in Halong Bay.",
+      "The term “Halong” translates to “Descending Dragon” in Vietnamese."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 56–60. Đọc điền từ: Biodiversity",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Biodiversity refers to the variety of life on Earth, including different plants, animals, and ecosystems. It is important for the environment because it keeps nature balanced and healthy. Forests, oceans, and lakes are examples of places with lots of biodiversity. These areas are (56) ___ to many species that help the planet stay strong and productive.\n\nBiodiversity plays a big role in keeping ecosystems stable. It helps provide clean water, fresh air, and healthy soil. Bees and other insects, for example, pollinate plants so we can grow food. Wetlands clean water and serve (57) ___ habitats for many animals. When we lose biodiversity, these natural services become weaker, which can harm the planet and people.\n\nHumans benefit from biodiversity in many ways. It supports farming, fishing, and tourism, which bring money and jobs. Medicines are often (58) ___ from natural plants and animals found in biodiverse areas. Enjoying nature, like hiking in forests or diving in coral reefs, also makes people feel happier and more connected to the world.\n\n(59) ___, biodiversity faces threats such as deforestation, pollution, and climate change. Building cities and cutting down forests destroy habitats. Chemicals in water and soil hurt plants and animals. Rising temperatures also affect ecosystems, making it hard (60) ___ some species to survive. Protecting biodiversity is essential for the future of both nature and humans.",
+   "items": [
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "place",
+      "building",
+      "office",
+      "home"
+     ],
+     "D"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "as",
+      "like",
+      "same",
+      "similar"
+     ],
+     "A"
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "made",
+      "making",
+      "being made",
+      "make"
+     ],
+     "A"
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "Unfortunately",
+      "Fortunately",
+      "Luckily",
+      "Happily"
+     ],
+     "A"
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "for",
+      "to",
+      "in",
+      "of"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 61–65. Đọc điền từ: iPads in education",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "iPads have shaken up the education system by providing students and educators with accessible and portable tools. Instead of lugging around heavy books, learners can tap into educational apps, e-books, and resources with ease. This ease of use helps learners keep up with their studies anytime and anywhere, promoting (61) ___ and adaptability.\n\nThe interactive features of iPads make education more engaging. Apps tailored for subjects like languages and science often come up with dynamic experiences through quizzes, games, and simulations. (62) ___, a virtual lab app can help science students carry out experiments that would otherwise be difficult to perform in a traditional classroom setting.\n\niPads also help (63) ___ students and teachers for better collaboration. Shared documents, cloud storage, and digital platforms allow group projects and assignments to be completed seamlessly. Educators can follow up on digital submissions quickly, improving communication and the learning process.\n\nWhile iPads offer numerous benefits, issues like cost and excessive screen time must be dealt with. They are expensive for schools or families with limited budgets, and prolonged use can wear down students’ (64) ___, such as eye strain. Responsible usage and careful monitoring by parents and educators can help sort out these challenges and maximize the (65) ___ impact of iPads in education.",
+   "items": [
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "dependence",
+      "independent",
+      "dependent",
+      "independence"
+     ],
+     "D"
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "For example",
+      "Such as",
+      "Therefore",
+      "However"
+     ],
+     "A"
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "turn out",
+      "bring together",
+      "bring up",
+      "carry on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "muscles",
+      "strength",
+      "health",
+      "energy"
+     ],
+     "C"
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "unmanageable",
+      "uncontrollable",
+      "unpredictable",
+      "positive"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Câu 66–70. Điền một từ vào đoạn văn: Healthy living for teens",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Living a healthy life is very important for teenagers as it helps them grow strong, feel good, and enjoy daily activities. Teens should eat a balanced diet (66) ___ fruits, vegetables, proteins, whole grains, and water, while limiting sugary, salty, and unhealthy fats found in snacks like chips and fast food. Good nutrition (67) ___ vital energy and supports the body’s functions.\n\nExercise is another key part of healthy living. Teens should aim for at least 60 minutes of physical activity each day, such as playing sports, walking, jogging, dancing, or swimming. (68) ___ activity strengthens muscles and bones, keeps the heart healthy, and improves mood and sleep quality. Staying active contributes significantly to overall well-being.\n\nSleep is (69) ___ important, with teenagers needing about 8 to 10 hours of rest each night. Sleep allows the mind to recharge, enhancing focus and energy for the next day. Creating a regular sleep schedule, avoiding screens before bedtime, and maintaining a calm sleep environment can greatly improve sleep quality. Adequate rest is crucial for mental and physical health.\n\nLife can be stressful for teens, but it’s essential to manage stress effectively. Practices such as deep breathing, meditation, talking to someone you trust, or engaging (70) ___ enjoyable activities like drawing or listening to music can help. Healthy habits like avoiding smoking, alcohol, or drugs, coupled with supportive relationships, create a positive environment for teens to thrive emotionally and physically.",
+   "items": [
+    [
+     "Câu 66. Chỗ trống (66) ___",
+     [
+      "including/with/containing/of"
+     ]
+    ],
+    [
+     "Câu 67. Chỗ trống (67) ___",
+     [
+      "provides/gives/supplies"
+     ]
+    ],
+    [
+     "Câu 68. Chỗ trống (68) ___",
+     [
+      "Physical/Regular/Such/This/Daily"
+     ]
+    ],
+    [
+     "Câu 69. Chỗ trống (69) ___",
+     [
+      "also/equally/very/extremely/really/especially/particularly"
+     ]
+    ],
+    [
+     "Câu 70. Chỗ trống (70) ___",
+     [
+      "in"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "fill",
+   "title": "Câu 71–75. Điền một từ vào đoạn văn: The OCOP program",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Vietnam promotes rural development and cultural preservation through the “One Commune, One Product” (OCOP) program, established in 2018. Inspired by similar initiatives in Japan and Thailand, OCOP encourages (71) ___ creation and marketing of unique products based on local resources and traditions. By supporting small businesses and helping communes highlight their specialties, the program fosters economic growth and boosts community pride.\n\nOCOP focuses on six categories of (72) ___: food items like rice, tea, and dried fruits; beverages such as herbal teas and local spirits; handicrafts including textiles and pottery; functional products like herbal medicines and organic skincare; tourism-related services and souvenirs; and other unique offerings. Certified products meet high standards for quality, packaging, and branding, making them competitive in (73) ___ and international markets.\n\nThe program has seen notable success, with several communes gaining recognition for their OCOP-certified products. For instance, Quang Ninh Province is known for its pearl jewelry and herbal teas, Bac Kan Province for bamboo shoots and medicinal herbs, and Son La Province for dried fruits and specialty coffee. (74) ___ achievements have improved incomes for local producers and showcased the quality of Vietnamese products globally.\n\n(75) ___ its success, OCOP faces challenges like limited access to technology, funding, and training, as well as balancing modernization with preserving traditional practices. To address these issues, the government plans to expand the program, enhance training for producers, and leverage digital platforms to reach global markets. OCOP continues to empower communities and contribute to sustainable development, solidifying its role in Vietnam’s rural transformation.",
+   "items": [
+    [
+     "Câu 71. Chỗ trống (71) ___",
+     [
+      "the"
+     ]
+    ],
+    [
+     "Câu 72. Chỗ trống (72) ___",
+     [
+      "products/goods"
+     ]
+    ],
+    [
+     "Câu 73. Chỗ trống (73) ___",
+     [
+      "domestic/local/national"
+     ]
+    ],
+    [
+     "Câu 74. Chỗ trống (74) ___",
+     [
+      "These/Such/Those"
+     ]
+    ],
+    [
+     "Câu 75. Chỗ trống (75) ___",
+     [
+      "Despite/Notwithstanding"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "mcq",
+   "title": "Câu 76–80. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân (A, B, C hoặc D) cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 76. Dinosaurs <u>became extinct</u> millions <u>of</u> years ago <u>because of</u> the earth’s climate changed <u>drastically</u>.",
+     [
+      "became extinct",
+      "of",
+      "because of",
+      "drastically"
+     ],
+     "C"
+    ],
+    [
+     "Câu 77. Every <u>member</u> of the class <u>were invited</u> to the <u>party</u> by the former <u>teacher</u>.",
+     [
+      "member",
+      "were invited",
+      "party",
+      "teacher"
+     ],
+     "B"
+    ],
+    [
+     "Câu 78. The woman <u>told</u> the kids <u>close</u> their eyes <u>tightly</u> and cover them <u>with</u> their hands.",
+     [
+      "told",
+      "close",
+      "tightly",
+      "with"
+     ],
+     "B"
+    ],
+    [
+     "Câu 79. <u>If</u> you <u>write</u> the essay <u>careful</u>, you <u>will</u> get good marks.",
+     [
+      "If",
+      "write",
+      "careful",
+      "will"
+     ],
+     "C"
+    ],
+    [
+     "Câu 80. <u>Ordinary</u> Americans <u>are</u> friendly and <u>not</u> afraid to show <u>its</u> feelings openly.",
+     [
+      "Ordinary",
+      "are",
+      "not",
+      "its"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Câu 81–85. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 81. Robert Pattinson is a British actor. He plays Edward Cullen in the Twilight saga.",
+     "Robert Pattinson",
+     [
+      "Robert Pattinson is a British actor who plays Edward Cullen in the Twilight saga.",
+      "Robert Pattinson is a British actor that plays Edward Cullen in the Twilight saga.",
+      "Robert Pattinson, who plays Edward Cullen in the Twilight saga, is a British actor."
+     ]
+    ],
+    [
+     "Câu 82. “If Brian doesn’t train harder, I won’t select him for the team”, said the manager.",
+     "The manager threatened",
+     [
+      "The manager threatened not to select Brian for the team if he didn't train harder.",
+      "The manager threatened not to select Brian for the team if he did not train harder.",
+      "The manager threatened not to select Brian for the team unless he trained harder."
+     ]
+    ],
+    [
+     "Câu 83. She hasn’t gone to this restaurant for about 6 months.",
+     "It has",
+     [
+      "It has been about 6 months since she last went to this restaurant.",
+      "It has been about six months since she last went to this restaurant.",
+      "It has been about 6 months since she went to this restaurant.",
+      "It has been about six months since she went to this restaurant.",
+      "It has been 6 months since she last went to this restaurant.",
+      "It has been about 6 months since she last came to this restaurant."
+     ]
+    ],
+    [
+     "Câu 84. No one knows anything about his background, do they?",
+     "Nothing",
+     [
+      "Nothing is known about his background, is it?"
+     ]
+    ],
+    [
+     "Câu 85. Children usually find the animal shows interesting.",
+     "The children usually feel",
+     [
+      "The children usually feel interested in the animal shows.",
+      "The children usually feel interested in animal shows."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "kind": "rewrite",
+   "title": "Câu 86–90. Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 86. The final version of the plan was quite different from the initial draft. (RESEMBLANCE)\n→ There was ___ between the final version and the initial draft.",
+     "There was",
+     [
+      "There was little resemblance between the final version and the initial draft.",
+      "There was no resemblance between the final version and the initial draft.",
+      "There was not much resemblance between the final version and the initial draft.",
+      "There was hardly any resemblance between the final version and the initial draft.",
+      "There was very little resemblance between the final version and the initial draft."
+     ]
+    ],
+    [
+     "Câu 87. You can walk to the station easily from the hotel. (DISTANCE)\n→ The station ___ the hotel.",
+     "The station",
+     [
+      "The station is within easy walking distance of the hotel.",
+      "The station is within walking distance of the hotel.",
+      "The station is within easy walking distance from the hotel.",
+      "The station is an easy walking distance from the hotel."
+     ]
+    ],
+    [
+     "Câu 88. They arrived at the station with only a minute to spare. (NICK)\n→ They arrived at the station ___ time.",
+     "They arrived at the station",
+     [
+      "They arrived at the station just in the nick of time.",
+      "They arrived at the station in the nick of time."
+     ]
+    ],
+    [
+     "Câu 89. Tim and Barbara are not talking to each other at the moment. (TERMS)\n→ Tim and Barbara are not ___ at the moment.",
+     "Tim and Barbara are not",
+     [
+      "Tim and Barbara are not on speaking terms at the moment."
+     ]
+    ],
+    [
+     "Câu 90. We decided to pay a mechanic to look at the car. (LOOKED)\n→ We decided to ___ a mechanic.",
+     "We decided to",
+     [
+      "We decided to have the car looked at by a mechanic.",
+      "We decided to get the car looked at by a mechanic."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E4": {},
+  "E9": {},
+  "E10": {}
+ },
+ "gem_dropped": {
+  "E3": [
+   8
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "lesson": "[Kon Tum] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Kon Tum",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Kon Tum năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi, dạng đúng của từ, điền một từ, đọc hiểu, đọc chọn đoạn, điền câu vào đoạn văn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of Language – Part 1 (câu 2–4). Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of Language – Part 1 (câu 5–15). Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Use of Language – Part 3 (câu 26–30). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 1 (câu 1–5). Điền một từ vào đoạn văn: Biodiesel from algae oil"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 2 (câu 6–10). Đọc hiểu: Invisible culture"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 3 (câu 11–20). Đọc bài và chọn đoạn A–D: Food"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 4 (câu 21–25). Điền câu vào đoạn văn: Somebody is watching you"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part 1 (câu 6–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

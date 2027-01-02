@@ -1,0 +1,162 @@
+{
+ "title": "Viết – Part 1 (câu 1–10). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu thứ hai sao cho nghĩa gần nhất với câu gốc, bắt đầu bằng phần cho sẵn; câu 6–10 phải dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Vietnam prefers preserving its ancient cultural heritage to embracing every Western trend.\n→ Vietnam would rather ___ every Western trend.",
+   "keyword": "",
+   "secondSentenceTemplate": "Vietnam would rather ______",
+   "answer": "Vietnam would rather preserve its ancient cultural heritage than embrace every Western trend.",
+   "acceptedAnswers": [
+    "Vietnam would rather preserve its ancient cultural heritage than embrace every Western trend.",
+    "preserve its ancient cultural heritage than embrace every Western trend."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Đại học Vinh năm học 2025–2026 (vòng 2) – Trường Đại học Vinh, môn Tiếng Anh chuyên (đề chính thức)\nCấu trúc 'would rather + V (nguyên mẫu) + than + V (nguyên mẫu)' diễn tả việc thích làm gì hơn làm gì. Khi chuyển từ 'prefer V-ing to V-ing', ta giữ nguyên nghĩa tương đương.",
+   "hint": "Dùng cấu trúc so sánh ưu tiên với động từ nguyên mẫu không 'to' ở cả hai vế.",
+   "translation": "Dịch: Việt Nam thà giữ gìn di sản văn hóa cổ xưa của mình còn hơn chạy theo mọi xu hướng phương Tây."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. If an individual runs a business without a license, that person is breaking the law.\n→ Should ___, that person is breaking the law.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should ______",
+   "answer": "Should an individual run a business without license, that person is breaking the law.",
+   "acceptedAnswers": [
+    "Should an individual run a business without license, that person is breaking the law.",
+    "an individual run a business without license, that person is breaking the law.",
+    "Should an individual run a business without a license, that person is breaking the law.",
+    "an individual run a business without a license, that person is breaking the law."
+   ],
+   "explanation": "Đảo ngữ câu điều kiện loại 1 dùng 'Should + S + V (nguyên mẫu)' thay cho 'If + S + V (hiện tại đơn)'. Mệnh đề chính giữ nguyên thì hiện tại đơn để diễn tả quy luật chung.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 1 với trợ động từ đứng đầu mệnh đề điều kiện.",
+   "translation": "Dịch: Nếu một cá nhân điều hành doanh nghiệp mà không có giấy phép thì người đó đang vi phạm pháp luật."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. The zookeeper suspected that the lion had escaped from the cage.\n→ The lion was ___ from the cage by the zookeeper.",
+   "keyword": "",
+   "secondSentenceTemplate": "The lion was ______",
+   "answer": "The lion was suspected to have escaped from the cage by the zookeeper.",
+   "acceptedAnswers": [
+    "The lion was suspected to have escaped from the cage by the zookeeper.",
+    "suspected to have escaped from the cage by the zookeeper."
+   ],
+   "explanation": "Khi chuyển 'S1 + suspect (that) + S2 + had Vpp' sang bị động lấy S2 làm chủ ngữ, ta dùng 'S2 + be suspected + to have Vpp'. Dạng 'to have escaped' nhấn mạnh việc trốn thoát xảy ra trước thời điểm nghi ngờ.",
+   "hint": "Dùng bị động tường thuật với động từ nguyên mẫu hoàn thành để chỉ hành động xảy ra trước.",
+   "translation": "Dịch: Con sư tử bị người chăm sóc vườn thú nghi ngờ là đã trốn thoát khỏi chuồng."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. “Return the cricket bats to me tomorrow!” Martin said to Alex.\n→ Martin commanded Alex ___ day.",
+   "keyword": "",
+   "secondSentenceTemplate": "Martin commanded Alex ______",
+   "answer": "Martin commanded Alex to return the cricket bats to him the following day.",
+   "acceptedAnswers": [
+    "Martin commanded Alex to return the cricket bats to him the following day.",
+    "to return the cricket bats to him the following day.",
+    "Martin commanded Alex to return the cricket bats to him the next day.",
+    "to return the cricket bats to him the next day."
+   ],
+   "explanation": "Câu mệnh lệnh chuyển sang gián tiếp dùng 'command + tân ngữ + to V'. Trạng từ 'tomorrow' được đổi thành 'the following day' hoặc 'the next day'.",
+   "hint": "Dùng động từ tường thuật mệnh lệnh kèm 'to V' và lùi trạng từ chỉ thời gian.",
+   "translation": "Dịch: Martin ra lệnh cho Alex trả lại gậy cricket cho anh ấy vào ngày hôm sau."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Despite the villa’s high cost, the couple still hired that for their honeymoon.\n→ Expensive as ___, the couple still hired that for their honeymoon.",
+   "keyword": "",
+   "secondSentenceTemplate": "Expensive as ______",
+   "answer": "Expensive as the villa was, the couple still hired that for their honeymoon.",
+   "acceptedAnswers": [
+    "Expensive as the villa was, the couple still hired that for their honeymoon.",
+    "the villa was, the couple still hired that for their honeymoon.",
+    "Expensive as it was, the couple still hired that for their honeymoon.",
+    "it was, the couple still hired that for their honeymoon."
+   ],
+   "explanation": "Cấu trúc 'Adj/Adv + as/though + S + be' diễn tả sự tương phản (tuy... nhưng...). Vế sau giữ nguyên chủ ngữ và động từ để bảo toàn ý nghĩa.",
+   "hint": "Dùng cấu trúc đảo tính từ lên đầu để diễn tả sự nhượng bộ tương đương 'although'.",
+   "translation": "Dịch: Dù biệt thự đắt đỏ, cặp đôi vẫn thuê nó cho tuần trăng mật."
+  },
+  {
+   "id": "e10_6",
+   "number": 6,
+   "firstSentence": "Câu 6. If there is a power outage, the emergency lights will automatically activate. (EVENT)\n→ In ___, the emergency lights will automatically activate.",
+   "keyword": "",
+   "secondSentenceTemplate": "In ______",
+   "answer": "In the event of a power outage, the emergency lights will automatically activate.",
+   "acceptedAnswers": [
+    "In the event of a power outage, the emergency lights will automatically activate.",
+    "the event of a power outage, the emergency lights will automatically activate.",
+    "In the event that there is a power outage, the emergency lights will automatically activate.",
+    "the event that there is a power outage, the emergency lights will automatically activate.",
+    "In the event of power outage, the emergency lights will automatically activate.",
+    "the event of power outage, the emergency lights will automatically activate."
+   ],
+   "explanation": "Cụm 'In the event of + N/NP' có nghĩa là 'trong trường hợp xảy ra...'. Ngoài ra có thể dùng 'In the event that + mệnh đề' với nghĩa tương đương.",
+   "hint": "Dùng cụm giới từ chỉ tình huống giả định đi kèm danh từ hoặc mệnh đề.",
+   "translation": "Dịch: Trong trường hợp mất điện, đèn khẩn cấp sẽ tự động bật sáng."
+  },
+  {
+   "id": "e10_7",
+   "number": 7,
+   "firstSentence": "Câu 7. Rachel is such a skillful artist that her drawings look like photographs. (SKILL)\n→ Rachel has so ___ that her drawings look like photographs.",
+   "keyword": "",
+   "secondSentenceTemplate": "Rachel has so ______",
+   "answer": "Rachel has so much skill as an artist that her drawings look like photographs.",
+   "acceptedAnswers": [
+    "Rachel has so much skill as an artist that her drawings look like photographs.",
+    "much skill as an artist that her drawings look like photographs.",
+    "Rachel has so much artistic skill that her drawings look like photographs.",
+    "much artistic skill that her drawings look like photographs.",
+    "Rachel has so much skill in art that her drawings look like photographs.",
+    "much skill in art that her drawings look like photographs.",
+    "Rachel has so much skill at art that her drawings look like photographs.",
+    "much skill at art that her drawings look like photographs.",
+    "Rachel has so much skill in drawing that her drawings look like photographs.",
+    "much skill in drawing that her drawings look like photographs."
+   ],
+   "explanation": "Khi chuyển sang danh từ 'skill' (thường dùng không đếm được ở nghĩa kỹ năng chung), ta dùng 'have so much + N + that + mệnh đề'. Các giới từ đi kèm như 'as', 'in', 'at' tùy thuộc vào ngữ cảnh cụ thể.",
+   "hint": "Chuyển 'such a/an + adj + N + that' sang cấu trúc với danh từ không đếm được và 'so much'.",
+   "translation": "Dịch: Rachel có kỹ năng nghệ thuật điêu luyện đến mức tranh của cô ấy trông như ảnh chụp."
+  },
+  {
+   "id": "e10_8",
+   "number": 8,
+   "firstSentence": "Câu 8. They are sure the newly introduced system will bring about changes. (BOUND)\n→ There are ___ when the new system is introduced.",
+   "keyword": "",
+   "secondSentenceTemplate": "There are ______",
+   "answer": "There are bound to be changes when the new system is introduced.",
+   "acceptedAnswers": [
+    "There are bound to be changes when the new system is introduced.",
+    "bound to be changes when the new system is introduced."
+   ],
+   "explanation": "Cụm 'be bound to do something' nghĩa là chắc chắn sẽ xảy ra. Khi chuyển sang 'There are...', ta dùng 'There are bound to be + N' để giữ đúng ngữ pháp số nhiều.",
+   "hint": "Dùng cấu trúc 'there + be + bound to + V' để diễn tả sự chắc chắn xảy ra.",
+   "translation": "Dịch: Chắc chắn sẽ có những thay đổi khi hệ thống mới được đưa vào sử dụng."
+  },
+  {
+   "id": "e10_9",
+   "number": 9,
+   "firstSentence": "Câu 10. Try to stay level with other runners at the start of the race. (FALL)\n→ Try not ___ other runners at the start of the race.",
+   "keyword": "",
+   "secondSentenceTemplate": "Try not ______",
+   "answer": "Try not to fall behind other runners at the start of the race.",
+   "acceptedAnswers": [
+    "Try not to fall behind other runners at the start of the race.",
+    "to fall behind other runners at the start of the race.",
+    "Try not to fall behind the other runners at the start of the race.",
+    "to fall behind the other runners at the start of the race."
+   ],
+   "explanation": "Cụm 'fall behind (somebody/something)' có nghĩa là tụt lại phía sau, không theo kịp. Dạng phủ định 'try not to fall behind' diễn đạt ý ngược lại với 'stay level with'.",
+   "hint": "Dùng cụm động từ phủ định chỉ việc bị tụt lại phía sau so với người khác.",
+   "translation": "Dịch: Hãy cố gắng không bị tụt lại phía sau các vận động viên khác ở đầu cuộc đua."
+  }
+ ]
+}

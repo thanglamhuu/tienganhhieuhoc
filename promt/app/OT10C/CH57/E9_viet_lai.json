@@ -1,0 +1,94 @@
+{
+ "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa tương đương, dùng từ in hoa cho sẵn (không đổi dạng từ đó), phần thêm vào KHÔNG QUÁ BỐN TỪ kể cả từ cho sẵn. Viết cả câu. Ví dụ: I really hate it when people speak to me like that. (BEING) → I really object to being spoken to like that.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. It would have been better if he had called the police earlier. (SHOULD)\n→ He ___ the police earlier.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He should have called the police earlier.",
+   "acceptedAnswers": [
+    "He should have called the police earlier.",
+    "should have called the police earlier."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Trị, môn Tiếng Anh chuyên (đề chính thức)\nCấu trúc 'should have + V3/ed' dùng để phê bình hoặc tiếc nuối về một hành động đáng lẽ nên xảy ra trong quá khứ. Nghĩa tương đương với 'It would have been better if + S + had + V3/ed'.",
+   "hint": "Dùng cấu trúc diễn tả điều lẽ ra nên làm trong quá khứ nhưng đã không làm.",
+   "translation": "Dịch: Lẽ ra anh ấy nên gọi cảnh sát sớm hơn."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The only reason she got promoted is that she's competent. (FOR)\n→ Were it ___, she wouldn't have been promoted.",
+   "keyword": "",
+   "secondSentenceTemplate": "Were it ______",
+   "answer": "Were it not for her competence, she wouldn't have been promoted.",
+   "acceptedAnswers": [
+    "Were it not for her competence, she wouldn't have been promoted.",
+    "not for her competence, she wouldn't have been promoted.",
+    "Were it not for her competence, she would not have been promoted.",
+    "not for her competence, she would not have been promoted.",
+    "Were it not for the fact that she is competent, she wouldn't have been promoted.",
+    "not for the fact that she is competent, she wouldn't have been promoted.",
+    "Were it not for the fact that she is competent, she would not have been promoted.",
+    "not for the fact that she is competent, she would not have been promoted.",
+    "Were it not for her being competent, she wouldn't have been promoted.",
+    "not for her being competent, she wouldn't have been promoted.",
+    "Were it not for her being competent, she would not have been promoted.",
+    "not for her being competent, she would not have been promoted."
+   ],
+   "explanation": "*The only reason ... is that ...* nghĩa là nếu không có điều đó thì việc kia đã không xảy ra. Dùng đảo ngữ **Were it not for + N** (= *If it were not for*): **Were it not for her competence, she wouldn't have been promoted.** Đây là câu điều kiện hỗn hợp: năng lực là điều vẫn đúng ở hiện tại (vế *Were it not for*), còn việc thăng chức đã xảy ra trong quá khứ (vế *wouldn't have been promoted*). Cũng chấp nhận *the fact that she is competent* hoặc *her being competent*.",
+   "hint": "Đảo ngữ của *If it were not for + danh từ*; đổi tính từ *competent* thành danh từ.",
+   "translation": "Dịch: Nếu không có năng lực của cô ấy, cô ấy đã không được thăng chức."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. It's nobody's fault that the meeting was cancelled. (BLAME)\n→ Nobody is ___ cancellation of the meeting.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nobody is ______",
+   "answer": "Nobody is to blame for the cancellation of the meeting.",
+   "acceptedAnswers": [
+    "Nobody is to blame for the cancellation of the meeting.",
+    "to blame for the cancellation of the meeting."
+   ],
+   "explanation": "Cấu trúc 'be to blame for + N/V-ing' nghĩa là phải chịu trách nhiệm hoặc đáng bị khiển trách vì điều gì. Phù hợp để chuyển đổi 'It's nobody's fault that...'.",
+   "hint": "Dùng thành ngữ bị động mang nghĩa 'chịu trách nhiệm về điều gì xấu'.",
+   "translation": "Dịch: Không ai phải chịu trách nhiệm về việc cuộc họp bị hủy."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 4. They're telling me that I must make a decision soon. (PRESSURE)\n→ They're ___ to make a decision soon.",
+   "keyword": "",
+   "secondSentenceTemplate": "They're ______",
+   "answer": "They're putting pressure on me to make a decision soon.",
+   "acceptedAnswers": [
+    "They're putting pressure on me to make a decision soon.",
+    "putting pressure on me to make a decision soon.",
+    "They're putting me under pressure to make a decision soon.",
+    "putting me under pressure to make a decision soon."
+   ],
+   "explanation": "Cấu trúc 'put pressure on sb to do sth' hoặc 'put sb under pressure to do sth' diễn tả việc ép buộc, tạo áp lực cho ai phải làm gì. Giữ nguyên thì hiện tại tiếp diễn 'They're'.",
+   "hint": "Dùng cụm động từ gây sức ép lên ai đó để làm gì.",
+   "translation": "Dịch: Họ đang gây sức ép buộc tôi phải sớm đưa ra quyết định."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Your lies don't fool me. (THROUGH)\n→ I can ___ lies.",
+   "keyword": "",
+   "secondSentenceTemplate": "I can ______",
+   "answer": "I can see through your lies.",
+   "acceptedAnswers": [
+    "I can see through your lies.",
+    "see through your lies."
+   ],
+   "explanation": "Phrasal verb 'see through sth' nghĩa là nhận ra bản chất thật, không bị đánh lừa bởi lời nói dối hay thủ đoạn. Đưa tân ngữ 'your lies' vào sau cụm động từ.",
+   "hint": "Dùng cụm động từ mang nghĩa 'nhìn thấu, không bị lừa bởi' ai/điều gì.",
+   "translation": "Dịch: Tôi có thể nhìn thấu những lời dối trá của bạn."
+  }
+ ]
+}

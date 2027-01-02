@@ -1,0 +1,905 @@
+{
+ "lesson": "[Bắc Ninh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bắc Ninh",
+ "order": 35,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bắc Ninh năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc: ngữ âm, từ vựng – ngữ pháp, chia động từ, dạng từ, tìm và sửa lỗi, điền một từ, đọc điền từ, chọn tiêu đề và hoàn thành tóm tắt, đọc hiểu, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Bắc Ninh 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO BẮC NINH – ĐỀ CHÍNH THỨC (Đề thi có 08 trang) – ĐỀ THI TUYỂN SINH VÀO LỚP 10 THPT CHUYÊN NĂM HỌC 2025 - 2026, Môn thi: Tiếng Anh (Dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc), Thời gian làm bài: 150 phút” → gắn nhãn chính thức; là đề môn Tiếng Anh CHUYÊN (đề chuyên dùng chung cho các lớp chuyên ngoại ngữ). Đề không in mã đề, không in ngày thi.",
+  "Bản đề là ảnh chụp (PDF 8 trang, không có lớp chữ): render ảnh 150 dpi và chép tay; đối chiếu bản chép lại trong lời giải tham khảo. Bản chụp có vết bút của thí sinh (gạch xóa chữ, ghi “iii” ở ô Paragraph B) → bỏ qua, giữ chữ in. Lề phải trang 5 (đoạn F, G bài Non-motorized Vehicles) bị cắt vài chữ cuối dòng → khôi phục theo mạch câu (and, are, carrying, countries, they, barrier to, there are). Gạch chân phần ngữ âm (i, th) xem trên ảnh phóng to trang 2.",
+  "Không có hướng dẫn chấm của Sở; đáp án tham khảo, đã tự giải lại từng câu. Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ Part A Listening (I: điền bảng Children’s Engineering Workshops 10 câu; II: trắc nghiệm 5 câu; III: True/False 5 câu) vì không có file nghe. Bỏ Part E.III Essay writing (khoảng 250 từ về ý kiến ChatGPT và AI khiến con người ít suy nghĩ hơn) vì là bài viết tự do.",
+  "Part C.IV (tìm và sửa lỗi, đề không gạch chân): viết dạng điền 2 ô (từ sai → từ sửa). Câu 1 nhận them/most of them → which/most of which.",
+  "Part C.I câu 6: lời thoại của Tom nằm ở đầu trang sau, đã gộp vào câu. Giữ nguyên chữ của đề: Part C.I câu 1 phương án “I can agree with you more”, câu 17 “identity badge at all time”; Part E.I câu 4 đề in “all those embarrassing thing” (đáp án viết “things”).",
+  "Đáp án có biến thể: C.II 3 be taken/should be taken, 5 told/had told, 8 will have been working/will have worked, 10 to have been awarded/to be awarded; D.I 3 where/when/in which, 5 respond/react; D.III 7 transport planning/planning; E.I, E.II thêm các cách viết tương đương."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Bắc Ninh, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh chuyên Tiếng Anh, Tiếng Trung Quốc, Tiếng Hàn Quốc)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Part B – Phonetics (câu 1–2 và 1–3). Phát âm và trọng âm",
+   "instruction": "Part B.I (câu 1–2): chọn từ có phần gạch chân phát âm khác; Part B.II (câu 1–3): chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. (Phát âm) Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "<u>i</u>tinerary",
+      "<u>i</u>diomatic",
+      "<u>i</u>lluminated",
+      "<u>i</u>ntellectual"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. (Phát âm) Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "<u>th</u>ermal",
+      "<u>th</u>enceforth",
+      "<u>th</u>esis",
+      "<u>th</u>eory"
+     ],
+     "B"
+    ],
+    [
+     "Câu 1. (Trọng âm) Chọn từ có trọng âm chính khác.",
+     [
+      "preface",
+      "promise",
+      "presume",
+      "argue"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. (Trọng âm) Chọn từ có trọng âm chính khác.",
+     [
+      "confidence",
+      "battery",
+      "passenger",
+      "linguistics"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. (Trọng âm) Chọn từ có trọng âm chính khác.",
+     [
+      "negligible",
+      "magnificent",
+      "repetitive",
+      "meticulous"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Part C.I (câu 1–20). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Martin and Robert are talking about technology.\n- Martin: “Applications of technology are very useful for education.”\n- Robert: “___. They make learning much more effective.”",
+     [
+      "I beg to differ",
+      "I can agree with you more",
+      "It’s hard to say",
+      "You can say that again"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. The insurance policy does not cover damage caused by normal ___.",
+     [
+      "wear and tear",
+      "part and parcel",
+      "odds and ends",
+      "ins and outs"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. In the northern and central parts of Idaho ___.",
+     [
+      "finding majestic mountains and churning rivers",
+      "found majestic mountains and churning rivers",
+      "are majestic mountains and churning rivers found",
+      "are found majestic mountains and churning rivers"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. My friend has just bought ___ from a shop on Tran Phu street.",
+     [
+      "a digital useful alarm clock",
+      "an alarm useful digital clock",
+      "a useful alarm digital clock",
+      "a useful digital alarm clock"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. ___ with about fifteen times its weight in air does gasoline allow the carburetor to run smoothly.",
+     [
+      "Only when mixed",
+      "By mixing it",
+      "If it is mixed",
+      "Only when mixing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Jane and Tom are talking about the school play.\n- Jane: “I heard you have a part in the school play tonight.”\n- Tom: “___.”",
+     [
+      "Yes, and I'm on pins and needles",
+      "Yes, and I'm in deep water",
+      "Yes, and I'm black and blue",
+      "Yes, and I'm at my wits' end"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The first amusement park in our city was a ___ success for its owners. Everybody would go there to have a good time.",
+     [
+      "cracking",
+      "ringing",
+      "sparking",
+      "roaring"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. The hotel was terrible, but the wonderful beach ___ our disappointment.",
+     [
+      "faced up to",
+      "came down with",
+      "got through to",
+      "made up for"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. ___ of the two blog entries the actress has posted holds any appeal to teenagers, her targeted followers.",
+     [
+      "All",
+      "Neither",
+      "None",
+      "Both"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. It sounds like you let people take advantage of you. ___, you need to learn to be more assertive.",
+     [
+      "Otherwise",
+      "If only",
+      "What if",
+      "If so"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. The availability of essential drugs is likely to be influenced more by customer demand and availability of funds to ___ stocks.",
+     [
+      "fulfill",
+      "replace",
+      "make full",
+      "replenish"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. Doctors are hopeful that the new drugs will be effective, but the treatment is still at an ___ stage.",
+     [
+      "educational",
+      "inclusive",
+      "inventive",
+      "experimental"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. Working back-to-back shifts at the hospital ___ her energy, leaving her no time for rest.",
+     [
+      "trickled",
+      "drained",
+      "exuded",
+      "sucked"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Harvard University found that women who walked regularly at a ___ pace had an almost 40 per cent lower risk of stroke.",
+     [
+      "brisk",
+      "hard",
+      "crisp",
+      "brief"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. Friends of the Earth are ___ a campaign to monitor the illegal logging of trees.",
+     [
+      "aiming",
+      "calling",
+      "posing",
+      "mounting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. It is ___ impossible for the neighbours to tell those twins apart.",
+     [
+      "extremely",
+      "naturally",
+      "virtually",
+      "basically"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. In the ___ of security, personnel must wear identity badge at all time.",
+     [
+      "requirement",
+      "essence",
+      "demands",
+      "interests"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. The characters and situations ___ are complex and ambiguous, providing much food for thought and no easy answers.",
+     [
+      "symbolised",
+      "illustrated",
+      "depicted",
+      "represented"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Necessary ___ must now be taken to avoid the infection of the disease.",
+     [
+      "precautions",
+      "actions",
+      "warnings",
+      "protections"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. ___ Mike’s determination, the whole team refused to join the science project competition.",
+     [
+      "Were it not",
+      "Regardless of",
+      "Not regarding",
+      "Should it not be"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Part C.II (câu 1–10). Chia dạng đúng của động từ",
+   "instruction": "Viết dạng / thì đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. Though ___ (write) for children, “Alice in the Wonderland” appeals to many adult readers, too.",
+     [
+      "written"
+     ]
+    ],
+    [
+     "Câu 2. His roommate ___ (always enter) the room without knocking first, which annoys him a lot.",
+     [
+      "is always entering"
+     ]
+    ],
+    [
+     "Câu 3. The woman insisted that the lost child ___ (take) to the store's information desk so his parents could be paged.",
+     [
+      "be taken/should be taken"
+     ]
+    ],
+    [
+     "Câu 4. I can't help ___ (choose) as a school representative; it was the head teacher's decision, so you needn't be jealous.",
+     [
+      "being chosen"
+     ]
+    ],
+    [
+     "Câu 5. ‘Didn’t you know that Olivia works as a curator?’ ‘To be perfectly honest, she ___ (tell) me, but I probably forgot.’",
+     [
+      "told/had told"
+     ]
+    ],
+    [
+     "Câu 6. If we hadn’t rehearsed day and night for the past six weeks, we ___ (not/celebrate) our success right now!",
+     [
+      "wouldn't be celebrating/would not be celebrating"
+     ]
+    ],
+    [
+     "Câu 7. ___ (Not/save) up enough money, Jane decided to turn down her friends’ suggestion to go on holiday.",
+     [
+      "Not having saved"
+     ]
+    ],
+    [
+     "Câu 8. At the end of next month, Sarah ___ (work) in government for exactly 40 years.",
+     [
+      "will have been working/will have worked"
+     ]
+    ],
+    [
+     "Câu 9. The topic ___ (discuss) at yesterday’s meeting was of great importance.",
+     [
+      "discussed"
+     ]
+    ],
+    [
+     "Câu 10. Olivia is still the only student ___ (award) the first prize four times for the best design.",
+     [
+      "to have been awarded/to be awarded"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Part C.III (câu 1–10). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. We should make young people realize that drug-taking is ___ (DESTROY).",
+     [
+      "destructive"
+     ]
+    ],
+    [
+     "Câu 2. Lots of smart people are interested in the problems of unhealthy and ___ (PRODUCE) workplaces and what to do about them.",
+     [
+      "unproductive"
+     ]
+    ],
+    [
+     "Câu 3. Vienna ___ (MEMORY) the 200th anniversary of Schubert's birth with a series of exhibitions and concerts.",
+     [
+      "commemorated"
+     ]
+    ],
+    [
+     "Câu 4. The stories ___ (VARY) focus on domestic problems they may have experienced themselves.",
+     [
+      "invariably"
+     ]
+    ],
+    [
+     "Câu 5. The principal said some ___ (COURAGE) words to the pupils before the exam.",
+     [
+      "encouraging"
+     ]
+    ],
+    [
+     "Câu 6. The Manufacturing Technology Show in Chicago attracted nearly 90,000 ___ (ATTEND) and 1,200 exhibitors.",
+     [
+      "attendees"
+     ]
+    ],
+    [
+     "Câu 7. The purpose of the United Nations is the ___ (MAINTAIN) of international peace and security.",
+     [
+      "maintenance"
+     ]
+    ],
+    [
+     "Câu 8. Melanin producing cells in our bodies are ___ (ACTIVE) by ultraviolet light from the sun and can have a protective effect.",
+     [
+      "activated"
+     ]
+    ],
+    [
+     "Câu 9. The heavy rain made the cave ___ (ACCESS). The water level was so high that it would be dangerous to enter the cave.",
+     [
+      "inaccessible"
+     ]
+    ],
+    [
+     "Câu 10. I'm full of ___ (ADMIRE) for Terry – she's really achieved a lot in her life.",
+     [
+      "admiration"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Part C.IV (câu 1–5). Tìm và sửa lỗi sai",
+   "instruction": "Mỗi câu có MỘT lỗi sai. Ô thứ nhất: từ / cụm từ sai, ô thứ hai: từ / cụm từ sửa.",
+   "items": [
+    [
+     "Câu 1. He paid me $5 for cleaning twenty windows, most of them hadn’t been cleaned for at least a year.\nLỗi: ___ → ___",
+     [
+      "them/most of them",
+      "which/most of which"
+     ]
+    ],
+    [
+     "Câu 2. Melons which most probably originated in Persia introduced to the North American continent during the sixteenth century.\nLỗi: ___ → ___",
+     [
+      "introduced",
+      "were introduced"
+     ]
+    ],
+    [
+     "Câu 3. Many people object to use physical punishment in dealing with discipline problems at school.\nLỗi: ___ → ___",
+     [
+      "use",
+      "using"
+     ]
+    ],
+    [
+     "Câu 4. Never in the history of humanity has there been more people living on this relatively small planet.\nLỗi: ___ → ___",
+     [
+      "has",
+      "have"
+     ]
+    ],
+    [
+     "Câu 5. I’ve always wanted to do martial arts – maybe I saw too many Jackie Chan movies at an impressive age.\nLỗi: ___ → ___",
+     [
+      "impressive",
+      "impressionable"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Part D.I (câu 1–5). Điền một từ vào đoạn văn: Ecotourism",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Ecotourism is a booming business that many tour operators cite as (1) ___ helpful to nature. Every year, millions of people descend on protected and pristine natural areas to observe rare species. However, a new report casts (2) ___ on the value of this form of tourism. In fact, it suggests that ecotourism is more damaging than helpful to nature. Details are in a report published in the journal ‘Trends in Ecology and Evolution’. Researchers believe tourists are disrupting animals in their natural habitat. They pointed to a recent event (3) ___ sea turtles in Costa Rica had problems laying their eggs because of tourists who flocked to watch the turtles’ nesting habits.\n\nThe report says that ecotourism is making animals bolder and that this could endanger the animals. A regular human presence might make animals tamer and less cautious about (4) ___ animals around them, and this could put them at risk of being attacked by their natural threats. “Then they will suffer higher mortality when they encounter real predators,” the report says. The report said it was essential, “to develop a more comprehensive understanding of how different species in different situations (5) ___ to human visitation and under what precise conditions human exposure might put them at risk.”",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "being"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "doubt"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "where/when/in which"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "other"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "respond/react"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Part D.II (câu 1–5). Đọc điền từ: The artist",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "The artist was renowned for her ability to capture the essence of nature in her paintings, often depicting landscapes that seemed to come alive on canvas. Her mastery of light and shadow, (1) ___ with a keen eye for detail, made her work stand out in the crowded field of contemporary art. However, her latest exhibition did not receive the same level of (2) ___ that her previous works had garnered. Critics pointed out that her use of color was too subdued, making the scenes appear less vibrant and dynamic than they could have been. (3) ___, some argued that she had taken too many creative liberties, altering the natural forms to such an extent that they became unrecognizable, losing their original charm. As a result, what was once considered her strength has now become a (4) ___ of contention. However, her fans remain devoted, believing that her work still (5) ___ a chord when it comes to capturing the emotional depth of the natural world.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "coupled",
+      "coupling",
+      "having coupled",
+      "couples"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "exclaim",
+      "acclaim",
+      "declaim",
+      "proclaim"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "Generally",
+      "However",
+      "Additionally",
+      "Therefore"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "view",
+      "term",
+      "credit",
+      "point"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "makes",
+      "strikes",
+      "does",
+      "hits"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Part D.III (câu 1–6). Chọn tiêu đề cho đoạn: Non-motorized Vehicles in Asia",
+   "instruction": "Chọn tiêu đề phù hợp (i–x) cho các đoạn A–F; có nhiều tiêu đề hơn số đoạn, một tiêu đề có thể dùng nhiều lần. Điền số La Mã. Mẫu: Paragraph G → vii.",
+   "wordBank": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v",
+    "vi",
+    "vii",
+    "viii",
+    "ix",
+    "x"
+   ],
+   "passage": "**Non-motorized Vehicles in Asia**\n\n**A.** Non-motorized vehicles (NMVs), which include bicycles, cycle-rickshaws, and carts, continue to play a vital role in urban transport in much of Asia. NMVs account for 25 to 80 percent of vehicle trips in many Asian cities, more than anywhere else in the world. The ownership of all vehicles, including NMVs, is growing rapidly throughout Asia as incomes increase.\n\n**B.** However, the future of NMVs in many Asian cities is threatened by growing motorization, loss of street space for safe NMV use, and changes in urban form prompted by motorization. Transport planning and investment in most of Asia has focused principally on the motorized transport sector and has often ignored the needs of non-motorized transport. Without changes in policy, NMV use may decline precipitously in the coming decade, with major negative effects on air pollution, traffic congestion, global warming, energy use, urban sprawl, and the employment and mobility of low-income people.\n\n**C.** As cities in Japan, the Netherlands, Germany, and several other European nations demonstrate, the modernization of urban transport does not require total motorization, but rather the appropriate integration of walking, NMV modes, and motorized transport. As in European and Japanese cities, where a majority of trips are made by walking and cycling, NMVs have an important role to play in urban transport systems throughout Asia in coming decades.\n\n**D.** Transport investment and policy are the primary factors that influence NMV use and can have an effect on the pace and level of motorization. For example, Japan has witnessed major growth of bicycle use despite increased motorization, through policies providing extensive bicycle paths, bicycle parking at rail stations, and high fees for motor vehicle use. Denmark and the Netherlands have reversed the decline in bicycle use through similar policies.\n\n**E.** China has for several decades offered commuter subsidies for those cycling to work, cultivated a domestic bicycle manufacturing industry, and allocated extensive urban street space to NMV traffic. This strategy reduced the growth of public transport subsidies while meeting most mobility needs. Bicycles have largely replaced buses as the principal means of urban vehicular transport in Tianjin. Buses are generally slower for the same trips made by bicycle. Today, 50 to 80 percent of urban vehicle trips in China are by bicycle and average journey times in China's cities appear to be comparable to those of many other more motorized Asian cities, with much more favorable consequences on the environment, petroleum dependency, transport system costs, and traffic safety.\n\n**F.** Bicycles should be encouraged as the most efficient transport mode for short trips in cities of all types and income levels, particularly for trips too long for walking and too short for express public transport services or where travel demand or economics do not permit high frequency public transport services. Bicycles are most important for personal transport, but also accommodate light goods hauling, being capable of carrying loads of 100 to 180 kg.\n\n**G.** Cycle-rickshaws are not as efficient as bicycles for personal transport, but should be encouraged as a complementary mode to motorized goods transport and as a passenger transit mode, particularly in countries where low wages and surplus labor are sustainable features of the economy. Where they are in use, they should be accepted as a useful part of the transportation system rather than as a nuisance or a barrier to transport system modernization. Even in high-income, motorised-vehicle dependent cities, there are opportunities for appropriate use of cycle rickshaws for short-distance movement of persons and goods as the basis for small businesses providing goods and services at dispersed locations. They find greatest utility in cities where slow modes of transport are allocated road space separate from motorized traffic, in neighborhoods where the majority of people go from one place to another on foot or in central areas with slow traffic speed, in large factories and shopping districts, and areas where private automobiles are restricted.\n\n**List of headings**\n\n- **i.** Benefits of bicycle use: one country’s experience\n- **ii.** Situations that best fit bicycle use\n- **iii.** Factors working against NMV use\n- **iv.** Disadvantages of cycle use\n- **v.** Continuing importance of NMVs in Asia\n- **vi.** Subsidizing public transport use in China\n- **vii.** Appropriate use of cycle rickshaws\n- **viii.** Use of NMVs to reduce motorization in Europe\n- **ix.** Role of policies in promoting bicycle use\n- **x.** Integrated approach to urban transport",
+   "items": [
+    [
+     "Câu 1. Paragraph A: ___",
+     [
+      "v"
+     ]
+    ],
+    [
+     "Câu 2. Paragraph B: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 3. Paragraph C: ___",
+     [
+      "x"
+     ]
+    ],
+    [
+     "Câu 4. Paragraph D: ___",
+     [
+      "ix"
+     ]
+    ],
+    [
+     "Câu 5. Paragraph E: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 6. Paragraph F: ___",
+     [
+      "ii"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Part D.III (câu 7–8). Hoàn thành tóm tắt: Non-motorized Vehicles in Asia",
+   "instruction": "Hoàn thành bản tóm tắt bằng từ lấy trong bài, mỗi chỗ trống KHÔNG QUÁ HAI TỪ.",
+   "passage": "**Non-motorized Vehicles in Asia**\n\n**A.** Non-motorized vehicles (NMVs), which include bicycles, cycle-rickshaws, and carts, continue to play a vital role in urban transport in much of Asia. NMVs account for 25 to 80 percent of vehicle trips in many Asian cities, more than anywhere else in the world. The ownership of all vehicles, including NMVs, is growing rapidly throughout Asia as incomes increase.\n\n**B.** However, the future of NMVs in many Asian cities is threatened by growing motorization, loss of street space for safe NMV use, and changes in urban form prompted by motorization. Transport planning and investment in most of Asia has focused principally on the motorized transport sector and has often ignored the needs of non-motorized transport. Without changes in policy, NMV use may decline precipitously in the coming decade, with major negative effects on air pollution, traffic congestion, global warming, energy use, urban sprawl, and the employment and mobility of low-income people.\n\n**C.** As cities in Japan, the Netherlands, Germany, and several other European nations demonstrate, the modernization of urban transport does not require total motorization, but rather the appropriate integration of walking, NMV modes, and motorized transport. As in European and Japanese cities, where a majority of trips are made by walking and cycling, NMVs have an important role to play in urban transport systems throughout Asia in coming decades.\n\n**D.** Transport investment and policy are the primary factors that influence NMV use and can have an effect on the pace and level of motorization. For example, Japan has witnessed major growth of bicycle use despite increased motorization, through policies providing extensive bicycle paths, bicycle parking at rail stations, and high fees for motor vehicle use. Denmark and the Netherlands have reversed the decline in bicycle use through similar policies.\n\n**E.** China has for several decades offered commuter subsidies for those cycling to work, cultivated a domestic bicycle manufacturing industry, and allocated extensive urban street space to NMV traffic. This strategy reduced the growth of public transport subsidies while meeting most mobility needs. Bicycles have largely replaced buses as the principal means of urban vehicular transport in Tianjin. Buses are generally slower for the same trips made by bicycle. Today, 50 to 80 percent of urban vehicle trips in China are by bicycle and average journey times in China's cities appear to be comparable to those of many other more motorized Asian cities, with much more favorable consequences on the environment, petroleum dependency, transport system costs, and traffic safety.\n\n**F.** Bicycles should be encouraged as the most efficient transport mode for short trips in cities of all types and income levels, particularly for trips too long for walking and too short for express public transport services or where travel demand or economics do not permit high frequency public transport services. Bicycles are most important for personal transport, but also accommodate light goods hauling, being capable of carrying loads of 100 to 180 kg.\n\n**G.** Cycle-rickshaws are not as efficient as bicycles for personal transport, but should be encouraged as a complementary mode to motorized goods transport and as a passenger transit mode, particularly in countries where low wages and surplus labor are sustainable features of the economy. Where they are in use, they should be accepted as a useful part of the transportation system rather than as a nuisance or a barrier to transport system modernization. Even in high-income, motorised-vehicle dependent cities, there are opportunities for appropriate use of cycle rickshaws for short-distance movement of persons and goods as the basis for small businesses providing goods and services at dispersed locations. They find greatest utility in cities where slow modes of transport are allocated road space separate from motorized traffic, in neighborhoods where the majority of people go from one place to another on foot or in central areas with slow traffic speed, in large factories and shopping districts, and areas where private automobiles are restricted.",
+   "items": [
+    [
+     "Câu 7. The employment of NMVs is overlooked in many Asian countries where (7) ___ and money allocation mostly center on the motorized.",
+     [
+      "transport planning/planning"
+     ]
+    ],
+    [
+     "Câu 8. Japan, Denmark and the Netherlands serve as striking illustrations for the fact that (8) ___ concerning the provision of paths, parking and fee charging of motorized transport can bring about the increase in the use of bikes.",
+     [
+      "policies"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Part D.IV (câu 1–7). Đọc hiểu: Streaming services",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "In the past decade, the entertainment industry has undergone a significant transformation with the rise of streaming services. These platforms, such as Netflix, Hulu, and Disney+, have revolutionized the way people consume media, offering on-demand access to a vast library of movies, TV shows, and original content. The convenience and variety provided by streaming services have made them increasingly popular, leading to a decline in traditional cable and satellite TV subscriptions.\n\nOne of the key factors behind the success of streaming services is their ability to cater to individual preferences. Unlike traditional TV, which requires viewers to adhere to a fixed schedule, streaming platforms allow users to watch content whenever they want. **<u>This flexibility</u>** has been a major draw for consumers, particularly younger audiences who value convenience and instant gratification.\n\nMoreover, streaming services have invested heavily in **<u>original</u>** content, producing high-quality movies and series that are exclusive to their platforms. This strategy not only attracts subscribers but also differentiates them from competitors. For example, Netflix’s “Stranger Things” and Disney+’s “The Mandalorian” have garnered significant viewership and critical acclaim, showcasing the impact of exclusive content on a platform’s success.\n\nIn addition to convenience and original content, the affordability of streaming services has contributed to their widespread adoption. Many streaming platforms offer subscription plans that are cheaper than traditional cable packages, making them an attractive option for cost-conscious consumers. Furthermore, the absence of commercials enhances the viewing experience, as audiences can enjoy uninterrupted content.\n\nDespite their advantages, streaming services face several challenges. One major issue is the saturation of the market, with numerous platforms competing for subscribers. This intense competition has led to a fragmentation of content, where popular shows and movies are spread across multiple services. As a result, consumers may need to subscribe to multiple platforms to access all their desired content, which can be costly and inconvenient.\n\nAnother challenge is the issue of content piracy. With the rise of streaming, illegal downloading and streaming of copyrighted material have become more prevalent. This not only affects the revenue of streaming services but also **<u>undermines</u>** the value of original content.\n\nIn conclusion, streaming services have significantly changed the entertainment landscape by offering convenience, variety, and affordability. While they have become an integral part of modern media consumption, they must navigate challenges such as market saturation and content piracy to maintain their growth and success.",
+   "items": [
+    [
+     "Câu 1. What is the main focus of the passage?",
+     [
+      "The decline of traditional TV subscriptions",
+      "The challenges faced by streaming services",
+      "The evolution and impact of streaming services",
+      "The rise of original content on streaming platforms"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. What does <u>This flexibility</u> in paragraph 2 refer to?",
+     [
+      "The ability to cater to individual preferences",
+      "The adherence to a fixed schedule",
+      "The instant gratification of streaming platforms",
+      "The affordability of streaming services"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. What does <u>original</u> in paragraph 3 most likely mean?",
+     [
+      "traditionally valuable",
+      "completely new and interesting",
+      "relatively conservative",
+      "various and easily accessible"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The word <u>undermines</u> in paragraph 6 is OPPOSITE in meaning to ___.",
+     [
+      "alleviates",
+      "prolongs",
+      "mitigates",
+      "enhances"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. What can be inferred about the impact of original content on streaming services?",
+     [
+      "It has a minimal impact on a platform’s success.",
+      "It only attracts older audiences to the platforms.",
+      "It is more costly than traditional content.",
+      "It helps differentiate platforms from competitors."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. How do streaming services cater to individual preferences?",
+     [
+      "By offering fixed schedules to audiences",
+      "By providing on-demand access to content",
+      "By having fewer options than traditional TV",
+      "By including more commercial break"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Which of the following is NOT mentioned as an advantage of streaming services?",
+     [
+      "Convenience and flexibility",
+      "Original content",
+      "Affordability",
+      "Live sports broadcasting"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Part E.I (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. The fund-raisers haven’t officially decided where to send the proceeds of the concert.\n→ No official ___.",
+     "No official",
+     [
+      "No official decision has been made about where to send the proceeds of the concert.",
+      "No official decision has been made on where to send the proceeds of the concert.",
+      "No official decision has been made as to where to send the proceeds of the concert.",
+      "No official decision has yet been made about where to send the proceeds of the concert.",
+      "No official decision has been made yet about where to send the proceeds of the concert.",
+      "No official decision has been made by the fund-raisers about where to send the proceeds of the concert.",
+      "No official decision has been taken about where to send the proceeds of the concert."
+     ]
+    ],
+    [
+     "Câu 2. This picture reminds me of the time I went to Ho Chi Minh City to watch the military parade.\n→ This picture takes me ___.",
+     "This picture takes me",
+     [
+      "This picture takes me back to the time I went to Ho Chi Minh City to watch the military parade."
+     ]
+    ],
+    [
+     "Câu 3. The minister proposed regular meetings for the committee.\n→ The minister suggested ___.",
+     "The minister suggested",
+     [
+      "The minister suggested holding regular meetings for the committee.",
+      "The minister suggested having regular meetings for the committee.",
+      "The minister suggested that the committee hold regular meetings.",
+      "The minister suggested that the committee should hold regular meetings.",
+      "The minister suggested that regular meetings be held for the committee.",
+      "The minister suggested that regular meetings should be held for the committee."
+     ]
+    ],
+    [
+     "Câu 4. I would prefer him not to have said all those embarrassing thing about me.\n→ I’d sooner ___.",
+     "I'd sooner",
+     [
+      "I'd sooner he hadn't said all those embarrassing things about me.",
+      "I'd sooner he had not said all those embarrassing things about me."
+     ]
+    ],
+    [
+     "Câu 5. I almost gave up jogging because of my health problem.\n→ I came very ___.",
+     "I came very",
+     [
+      "I came very close to giving up jogging because of my health problem.",
+      "I came very near to giving up jogging because of my health problem."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Part E.II (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng từ in đậm trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. I don’t think it’s likely that you’ll win the competition. (CHANCE)\n→ I think there is ___.",
+     "I think there is",
+     [
+      "I think there is little chance that you'll win the competition.",
+      "I think there is little chance that you will win the competition.",
+      "I think there is little chance of you winning the competition.",
+      "I think there is little chance of your winning the competition.",
+      "I think there is little chance you'll win the competition.",
+      "I think there is not much chance that you'll win the competition.",
+      "I think there is not much chance of you winning the competition."
+     ]
+    ],
+    [
+     "Câu 2. He was not given details of the company’s new plans. (DARK)\n→ He was ___.",
+     "He was",
+     [
+      "He was kept in the dark about the company's new plans.",
+      "He was left in the dark about the company's new plans."
+     ]
+    ],
+    [
+     "Câu 3. His excuse for such bad behavior has little effect on her. (CUTS)\n→ His excuse ___.",
+     "His excuse",
+     [
+      "His excuse for such bad behavior cuts no ice with her.",
+      "His excuse for such bad behaviour cuts no ice with her.",
+      "His excuse for such bad behavior doesn't cut any ice with her.",
+      "His excuse for such bad behaviour doesn't cut any ice with her.",
+      "His excuse for such bad behavior cuts little ice with her.",
+      "His excuse for such bad behaviour cuts little ice with her."
+     ]
+    ],
+    [
+     "Câu 4. The adverts look exactly the same as the articles in this magazine. (DIFFERENCE)\n→ It’s impossible ___.",
+     "It's impossible",
+     [
+      "It's impossible to tell the difference between the adverts and the articles in this magazine."
+     ]
+    ],
+    [
+     "Câu 5. They remain close friends despite having had many arguments. (FALL)\n→ Frequently as ___.",
+     "Frequently as",
+     [
+      "Frequently as they fall out, they remain close friends.",
+      "Frequently as they have fallen out, they remain close friends.",
+      "Frequently as they fall out with each other, they remain close friends.",
+      "Frequently as they have fallen out with each other, they remain close friends.",
+      "Frequently as they fell out, they remain close friends."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E3": {},
+  "E4": {},
+  "E5": {},
+  "E6": {
+   "1": {
+    "explain": [
+     "Sau 'as' trong cụm 'cite ... as being helpful', dùng 'being' để tạo cụm tính từ chỉ trạng thái. Phù hợp văn phong báo cáo về lợi ích được nêu của du lịch sinh thái."
+    ]
+   },
+   "2": {
+    "explain": [
+     "Cụm cố định 'cast doubt on' có nghĩa là gieo rắc nghi ngờ hoặc làm dấy lên hoài nghi về điều gì. Đáp án 'doubt' khớp cả ngữ pháp lẫn ngữ cảnh phản biện ở câu sau."
+    ]
+   },
+   "3": {
+    "explain": [
+     "Mệnh đề sau danh từ chỉ sự việc đã đầy đủ thành phần nên cần trạng từ/cụm giới từ quan hệ. Các dạng 'where', 'when', 'in which' đều chấp nhận được tùy sắc thái ngữ cảnh."
+    ]
+   },
+   "4": {
+    "explain": [
+     "Trước danh từ đếm được số nhiều 'animals', dùng 'other' để chỉ những loài/cá thể khác. Khớp với ý cảnh giác trước các mối đe dọa tự nhiên ở câu kế tiếp."
+    ]
+   },
+   "5": {
+    "explain": [
+     "Cụm 'respond to' hoặc 'react to' đều diễn tả sự phản ứng trước một tác động hay tình huống. Phù hợp với mệnh đề 'how different species ... to human visitation'."
+    ]
+   }
+  },
+  "E8": {},
+  "E9": {}
+ }
+}

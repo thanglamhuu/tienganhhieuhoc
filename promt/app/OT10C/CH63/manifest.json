@@ -1,0 +1,57 @@
+{
+ "lesson": "[Thái Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Thái Bình",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Thái Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False và viết lại câu; không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–35. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Dạng đúng của từ: Pablo Picasso"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–45. Tìm và sửa lỗi sai trong đoạn văn: A professional sports person"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc điền từ: The media"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 51–55. Điền một từ vào đoạn văn: The Power of Saying Sorry"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 56–65. Đọc hiểu: Asthma"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–70. Chọn tiêu đề cho đoạn: Why computer games are good for your child?"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 71–75. True / False: Modern and post-modern sculpture"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 76–78. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 79–80. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

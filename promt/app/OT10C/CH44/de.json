@@ -1,0 +1,790 @@
+{
+ "lesson": "[Khánh Hòa] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Khánh Hòa",
+ "order": 44,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn (Sở GD&ĐT Khánh Hòa) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, điền một từ, đọc điền từ, đọc hiểu tìm đoạn chứa thông tin, True/False/Not Given, nối thông tin, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Khánh Hòa 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO KHÁNH HÒA – ĐỀ THI CHÍNH THỨC (Đề thi có 09 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 TRƯỜNG THPT CHUYÊN LÊ QUÝ ĐÔN, Năm học 2025-2026, Môn thi: TIẾNG ANH, Ngày thi: 04/6/2025, Thời gian: 150 phút” → gắn nhãn chính thức. Đề 150 phút, có bài luận ít nhất 250 từ, cấu trúc đề chuyên (Use of English, Reading 4 phần, Writing) → là đề môn Tiếng Anh CHUYÊN (đề không in chữ “chuyên” ở tên môn). Đề gốc không có phần nghe.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang.",
+  "Đáp án: không có hướng dẫn chấm của Sở và không có lời giải tham khảo → tự giải toàn bộ (đáp án tự giải).",
+  "Bỏ câu 10 (“She got the job ___ of considerable competition”): cả A “in the face of” và B “in the teeth of” đều đúng. Bỏ câu 30 (MATERIAL → “each person's ___ needs”): không chắc một dạng từ. Bỏ toàn bộ Part 3 Use of English (câu 31–40, tìm 10 lỗi trong bài Deep fakes): chỉ xác định chắc được khoảng 9 lỗi, không rõ lỗi thứ 10 nên không đánh được thứ tự lỗi.",
+  "Thêm biến thể: 42 where/when, 44 reported/indirect, 45 the/all, 46 but/yet, 49 intonation/tone, 50 showing/indicating/suggesting/signalling/meaning; 26 stabilize/stabilise; 69 (local) ice rink; 70 (melting) glaciers; 81 as/though, seems/may seem; 84 có/không “by his father”; 85 Without more regular practice / Without practising more regularly; 88 cut their picnic short / cut short their picnic.",
+  "Câu 66–67 (chọn hai ý A–E) soạn thành một câu hai ô, viết theo thứ tự chữ cái (D, E). Câu 61–65 có 8 đoạn A–H nên soạn dạng điền chữ cái (fill + wordBank).",
+  "Sửa lỗi gõ: câu 85 “If your practise” → “If you practise”; “public- sector” → “public-sector”; dấu gạch nối dùng như gạch ngang đổi thành “ – ”.",
+  "Bỏ III. Writing Part 3 (bài luận ít nhất 250 từ về ảnh hưởng của du lịch tới cộng đồng địa phương) vì là bài viết tự do. Còn 78 câu gốc (77 mục trên web vì câu 66–67 gộp một mục).",
+  "Bỏ câu 60: phương án chưa chắc.",
+  "Bỏ câu 73: FALSE/NOT GIVEN đều có lý."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn năm học 2025–2026 – Sở GD&ĐT Khánh Hòa, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "I. Use of English – Part 1 (câu 1–20). Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Lucy has been under considerable ___ lately because she has a lot of personal problems.",
+     [
+      "haste",
+      "schedule",
+      "aid",
+      "strain"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. I said hello to Jill, but she ___ me completely.",
+     [
+      "neglected",
+      "omitted",
+      "ignored",
+      "cheated"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. She joined the local tennis club, ___ members were teenagers.",
+     [
+      "most of",
+      "most of its",
+      "most of whose",
+      "most of whom"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Tim was forced to leave his job, but he got a generous golden ___.",
+     [
+      "airlock",
+      "guesswork",
+      "scoreboard",
+      "handshake"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. There are ___ environmental problems that the governments and individuals should join hands to tackle.",
+     [
+      "such a lot of",
+      "too many",
+      "so few",
+      "such plenty"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Many a ___ it difficult to avoid the interference of mass media in their private life.",
+     [
+      "pop star find",
+      "pop star finds",
+      "pop stars find",
+      "pop stars finds"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. It's very ___ of you to offer me your seat, but really I'm quite happy to stand.",
+     [
+      "sympathetic",
+      "considerate",
+      "expressive",
+      "appreciative"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. The clients demanded that the post office ___ earlier.",
+     [
+      "opening",
+      "opened",
+      "open",
+      "to open"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Schoolchildren are gifted at ___ nicknames for their teachers.",
+     [
+      "developing",
+      "defining",
+      "hinting",
+      "coining"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. Jim says he's changed, but a leopard can't change its ___, you know.",
+     [
+      "colours",
+      "spots",
+      "habits",
+      "preys"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. I haven't been playing pickleball for ___ years.",
+     [
+      "snail's",
+      "tortoise's",
+      "donkey's",
+      "monkey's"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. There isn't enough room for us, ___ any guests.",
+     [
+      "let alone",
+      "but for",
+      "rather than",
+      "except for"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. He couldn't have been in his right ___ saying that he can fly.",
+     [
+      "mind",
+      "brain",
+      "sense",
+      "thought"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. After years of working together, the partners found themselves ___ linked.",
+     [
+      "permanently",
+      "indelibly",
+      "perpetually",
+      "inextricably"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. ___ we understand his reasons, we cannot condone his behaviour.",
+     [
+      "Only if",
+      "Even if",
+      "As if",
+      "What if"
+     ],
+     "B"
+    ],
+    [
+     "Câu 17. ___ it not for your help, I would never be able to manage.",
+     [
+      "Should",
+      "Had",
+      "Were",
+      "Would"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. He works hard, but ___ of his health.",
+     [
+      "at a cost",
+      "at the expense",
+      "at a loss",
+      "at the limit"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. Children are always trying to find out ___ they can go with a new teacher.",
+     [
+      "how far",
+      "what length",
+      "what distance",
+      "how long"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. ___ what he says, observe what he does.",
+     [
+      "Although",
+      "Contrary",
+      "In contrast",
+      "Never mind"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "I. Use of English – Part 2 (câu 21–30). Dạng đúng của từ: Air-conditioners",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống. (0) làm mẫu: DEVELOPMENT → developed.",
+   "passage": "**AIR-CONDITIONERS**\n\nThe American inventor W.H. Carrier (0) developed (DEVELOPMENT) the first air-conditioning unit in 1902. Since then the (21) ___ (POPULAR) of air-conditioners has increased rapidly. Given people's (22) ___ (ABLE) to function in the heat, air-conditioners provide them with a feeling of comfort. That is why the (23) ___ (LIKELY) of even more people installing air-conditioners for personal use in the (24) ___ (PRIVATE) of their own home will increase (25) ___ (CONSIDER).\n\nBut what do they do? The aim is to (26) ___ (STABLE) the temperature in a room. This is accomplished by the (27) ___ (PRESENT) of a fan, which also removes dusts and odours from the air and controls the humidity. The (28) ___ (EFFICIENT) of an air-conditioner depends on the power of its fan. Nowadays there is a great (29) ___ (VARY) of air-conditioners on the market which are bound to cover each person's (30) ___ (MATERIAL) needs.",
+   "items": [
+    [
+     "Câu 21. Chỗ trống (21) ___ (POPULAR)",
+     [
+      "popularity"
+     ]
+    ],
+    [
+     "Câu 22. Chỗ trống (22) ___ (ABLE)",
+     [
+      "inability"
+     ]
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___ (LIKELY)",
+     [
+      "likelihood"
+     ]
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___ (PRIVATE)",
+     [
+      "privacy"
+     ]
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___ (CONSIDER)",
+     [
+      "considerably"
+     ]
+    ],
+    [
+     "Câu 26. Chỗ trống (26) ___ (STABLE)",
+     [
+      "stabilize/stabilise"
+     ]
+    ],
+    [
+     "Câu 27. Chỗ trống (27) ___ (PRESENT)",
+     [
+      "presence"
+     ]
+    ],
+    [
+     "Câu 28. Chỗ trống (28) ___ (EFFICIENT)",
+     [
+      "efficiency"
+     ]
+    ],
+    [
+     "Câu 29. Chỗ trống (29) ___ (VARY)",
+     [
+      "variety"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "II. Reading – Part 1 (câu 41–50). Điền một từ vào đoạn văn: Who needs punctuation?",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Who needs punctuation? Everyone does. If you remove all the punctuation marks from any passage of writing, you will be left with a long string of (41) ___ that is very hard to understand or read aloud. Without full stops and capital letters, you would not know (42) ___ one sentence ended and the next one began. Without commas and quotation marks you might not be able to (43) ___ the difference between direct speech and (44) ___ speech. Here is an example: ‘Tom said, “I have no friends.”’ This means that Tom thinks he does not have any friends. Take away (45) ___ punctuation and you are left with ‘Tom said I have no friends’, which has a different meaning altogether.\n\nYou may think you do not use punctuation when you speak, (46) ___ you do. Read this sentence aloud: ‘She ate a worm.’ If you replace the full stop with an (47) ___ mark and say it again, in a disgusted tone of voice, you will probably put more stress (48) ___ the words “ate” and “worm”. If you replace the full stop with a question mark instead, your (49) ___ will change. Your voice will go up on the word “worm” (50) ___ that you cannot believe anyone would do such a thing.",
+   "items": [
+    [
+     "Câu 41. Chỗ trống (41) ___",
+     [
+      "words"
+     ]
+    ],
+    [
+     "Câu 42. Chỗ trống (42) ___",
+     [
+      "where/when"
+     ]
+    ],
+    [
+     "Câu 43. Chỗ trống (43) ___",
+     [
+      "tell"
+     ]
+    ],
+    [
+     "Câu 44. Chỗ trống (44) ___",
+     [
+      "reported/indirect"
+     ]
+    ],
+    [
+     "Câu 45. Chỗ trống (45) ___",
+     [
+      "the/all"
+     ]
+    ],
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "but/yet"
+     ]
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "exclamation"
+     ]
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "on"
+     ]
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "intonation/tone"
+     ]
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "showing/indicating/suggesting/signalling/signaling/meaning"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "II. Reading – Part 2 (câu 51–60). Đọc điền từ: On your bike!",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**On your bike!**\n\nIf you are getting fed up wasting time looking for parking space, my (51) ___ to you is to consider the bicycle as an alternative (52) ___ of transport. Cycling is probably the cheapest and healthiest way of getting (53) ___ in our congested city centers. Although it is convenient and environmentally desirable, it can be an unattractive (54) ___ on a cold wintry morning. It is much easier to (55) ___ onto a nice warm bus or jump into your car, though the sight of cyclists as they weave their way in and out of the traffic may fill you with (56) ___ as you sit waiting in yet another traffic jam. In spite of the fact that worsening pollution is getting many people (57) ___, causing more and more health problems, and while it is fashionable to express one's (58) ___ of the environmentally safe bicycle, it is hard to (59) ___ the danger cyclists face in sharing the road with cars. Although cycling is not as (60) ___ as it looks at first sight, there are more and more accidents involving cyclists.",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "advice",
+      "warning",
+      "plan",
+      "solution"
+     ],
+     "A"
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "method",
+      "way",
+      "means",
+      "instrument"
+     ],
+     "C"
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "on",
+      "through",
+      "over",
+      "about"
+     ],
+     "D"
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "choice",
+      "advice",
+      "propose",
+      "transport"
+     ],
+     "A"
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "enter",
+      "be",
+      "travel",
+      "get"
+     ],
+     "D"
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "approval",
+      "envy",
+      "joy",
+      "criticism"
+     ],
+     "B"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "round",
+      "down",
+      "over",
+      "together"
+     ],
+     "B"
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "favour",
+      "agreement",
+      "belief",
+      "approval"
+     ],
+     "D"
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "refuse",
+      "criticize",
+      "deny",
+      "think"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "II. Reading – Part 3 (câu 61–65). Tìm đoạn chứa thông tin: White Mountain, Green Tourism",
+   "instruction": "Bài đọc có tám đoạn A–H. Đoạn nào chứa thông tin sau? Điền chữ cái A–H; một chữ cái có thể dùng nhiều lần.",
+   "passage": "**White Mountain, Green Tourism**\n\n*The French Alpine town of Chamonix has been a magnet for tourists since the 18th century. But today, tourism and climate change are putting pressure on the surrounding environment. Marc Grainger reports.*\n\n**A** The town of Chamonix-Mont-Blanc sits in a valley at 1,035 metres above sea level in the Haute-Savoie department in south-eastern France. To the northwest are the red peaks of the Aiguilles Rouges massif; to the south-east are the permanently white peaks of Mont Blanc, which at 4,810 metres is the highest mountain in the Alps. It's a typical Alpine environment, but one that is under increasing strain from the hustle and bustle of human activity.\n\n**B** Tourism is Chamonix's lifeblood. Visitors have been encouraged to visit the valley ever since it was discovered by explorers in 1741. Over 40 years later, in 1786, Mont Blanc's summit was finally reached by a French doctor and his guide, and this gave birth to the sport of alpinism, with Chamonix at its centre. In 1924, it hosted the first Winter Olympics, and the cable cars and lifts that were built in the years that followed gave everyone access to the ski slopes.\n\n**C** Today, Chamonix is a modern town, connected to the outside world via the Mont Blanc Road Tunnel and a busy highway network. It receives up to 60,000 visitors at a time during the ski season, and climbers, hikers and extreme-sports enthusiasts swarm there in the summer in even greater numbers, swelling the town's population to 100,000. It is the third most visited natural site in the world, according to Chamonix's Tourism Office and, last year, it had 5.2 million visitor bed nights – all this in a town with fewer than 10,000 permanent inhabitants.\n\n**D** This influx of tourists has put the local environment under severe pressure, and the authorities in the valley have decided to take action. Educating visitors is vital. Tourists are warned not to drop rubbish, and there are now recycling points dotted all around the valley, from the town centre to halfway up the mountains. An internet blog reports environmental news in the town, and the ‘green’ message is delivered with all the tourist office's activities.\n\n**E** Low-carbon initiatives are also important for the region. France is committed to reducing its carbon emissions by a factor of four by 2050. Central to achieving this aim is a strategy that encourages communities to identify their carbon emissions on a local level and make plans to reduce them. Studies have identified that accommodation accounts for half of all carbon emissions in the Chamonix valley. Hotels are known to be inefficient operations, but those around Chamonix are now cleaning up their act. Some are using low-energy lighting, restricting water use and making recycling bins available for guests; others have invested in huge projects such as furnishing and decorating using locally sourced materials, using geothermal energy for heating and installing solar panels.\n\n**F** Chamonix's council is encouraging the use of renewable energy in private properties too, by making funds available for green renovations and new constructions. At the same time, public-sector buildings have also undergone improvements to make them more energy efficient and less wasteful. For example, the local ice rink has reduced its annual water consumption from 140,000 cubic metres to 10,000 cubic metres in the space of three years.\n\n**G** Improving public transport is another feature of the new policy, as 80 percent of carbon emissions from transport used to come from private vehicles. While the Mont Blanc Express is an ideal way to travel within the valley – and see some incredible scenery along the route – it is much more difficult to arrive in Chamonix from outside by rail. There is no direct line from the closest airport in Geneva, so tourists arriving by air normally transfer by car or bus. However, at a cost of 3.3 million euros a year, Chamonix has introduced a free shuttle service in order to get people out of their cars and into buses fitted with particle filters.\n\n**H** If the valley's visitors and residents want to know why they need to reduce their environmental impact, they just have to look up; the effects of climate change are there for everyone to see in the melting glaciers that cling to the mountains. The fragility of the Alpine environment has long been a concern among local people. Today, 70 percent of the 805 square kilometres that comprise Chamonix-Mont-Blanc is protected in some way. But now, the impact of tourism has led the authorities to recognise that more must be done if the valley is to remain prosperous: that they must not only protect the natural environment better, but also manage the numbers of visitors better, so that its residents can happily remain there.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    [
+     "Câu 61. a list of the type of people who enjoy going to Chamonix: ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 62. reference to a system that is changing the way visitors reach Chamonix: ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 63. the geographical location of Chamonix: ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 64. mention of the need to control the large tourist population in Chamonix: ___",
+     [
+      "H"
+     ]
+    ],
+    [
+     "Câu 65. reference to a national environmental target: ___",
+     [
+      "E"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "II. Reading – Part 3 (câu 66–70). Chọn hai ý đúng và hoàn thành câu: White Mountain, Green Tourism",
+   "instruction": "Câu 66–67: chọn HAI cách (A–E) mà bài đọc có nhắc tới, viết theo thứ tự chữ cái. Câu 68–70: hoàn thành câu, KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+   "passage": "**White Mountain, Green Tourism**\n\n*The French Alpine town of Chamonix has been a magnet for tourists since the 18th century. But today, tourism and climate change are putting pressure on the surrounding environment. Marc Grainger reports.*\n\n**A** The town of Chamonix-Mont-Blanc sits in a valley at 1,035 metres above sea level in the Haute-Savoie department in south-eastern France. To the northwest are the red peaks of the Aiguilles Rouges massif; to the south-east are the permanently white peaks of Mont Blanc, which at 4,810 metres is the highest mountain in the Alps. It's a typical Alpine environment, but one that is under increasing strain from the hustle and bustle of human activity.\n\n**B** Tourism is Chamonix's lifeblood. Visitors have been encouraged to visit the valley ever since it was discovered by explorers in 1741. Over 40 years later, in 1786, Mont Blanc's summit was finally reached by a French doctor and his guide, and this gave birth to the sport of alpinism, with Chamonix at its centre. In 1924, it hosted the first Winter Olympics, and the cable cars and lifts that were built in the years that followed gave everyone access to the ski slopes.\n\n**C** Today, Chamonix is a modern town, connected to the outside world via the Mont Blanc Road Tunnel and a busy highway network. It receives up to 60,000 visitors at a time during the ski season, and climbers, hikers and extreme-sports enthusiasts swarm there in the summer in even greater numbers, swelling the town's population to 100,000. It is the third most visited natural site in the world, according to Chamonix's Tourism Office and, last year, it had 5.2 million visitor bed nights – all this in a town with fewer than 10,000 permanent inhabitants.\n\n**D** This influx of tourists has put the local environment under severe pressure, and the authorities in the valley have decided to take action. Educating visitors is vital. Tourists are warned not to drop rubbish, and there are now recycling points dotted all around the valley, from the town centre to halfway up the mountains. An internet blog reports environmental news in the town, and the ‘green’ message is delivered with all the tourist office's activities.\n\n**E** Low-carbon initiatives are also important for the region. France is committed to reducing its carbon emissions by a factor of four by 2050. Central to achieving this aim is a strategy that encourages communities to identify their carbon emissions on a local level and make plans to reduce them. Studies have identified that accommodation accounts for half of all carbon emissions in the Chamonix valley. Hotels are known to be inefficient operations, but those around Chamonix are now cleaning up their act. Some are using low-energy lighting, restricting water use and making recycling bins available for guests; others have invested in huge projects such as furnishing and decorating using locally sourced materials, using geothermal energy for heating and installing solar panels.\n\n**F** Chamonix's council is encouraging the use of renewable energy in private properties too, by making funds available for green renovations and new constructions. At the same time, public-sector buildings have also undergone improvements to make them more energy efficient and less wasteful. For example, the local ice rink has reduced its annual water consumption from 140,000 cubic metres to 10,000 cubic metres in the space of three years.\n\n**G** Improving public transport is another feature of the new policy, as 80 percent of carbon emissions from transport used to come from private vehicles. While the Mont Blanc Express is an ideal way to travel within the valley – and see some incredible scenery along the route – it is much more difficult to arrive in Chamonix from outside by rail. There is no direct line from the closest airport in Geneva, so tourists arriving by air normally transfer by car or bus. However, at a cost of 3.3 million euros a year, Chamonix has introduced a free shuttle service in order to get people out of their cars and into buses fitted with particle filters.\n\n**H** If the valley's visitors and residents want to know why they need to reduce their environmental impact, they just have to look up; the effects of climate change are there for everyone to see in the melting glaciers that cling to the mountains. The fragility of the Alpine environment has long been a concern among local people. Today, 70 percent of the 805 square kilometres that comprise Chamonix-Mont-Blanc is protected in some way. But now, the impact of tourism has led the authorities to recognise that more must be done if the valley is to remain prosperous: that they must not only protect the natural environment better, but also manage the numbers of visitors better, so that its residents can happily remain there.",
+   "items": [
+    [
+     "Câu 66–67. Which TWO ways (A–E) that hotels are reducing their carbon emissions are mentioned?\nA. using natural cleaning materials\nB. recycling water\nC. limiting guest numbers\nD. providing places for rubbish\nE. harnessing energy from the sun\n→ ___ và ___ (viết theo thứ tự chữ cái)",
+     [
+      "D",
+      "E"
+     ]
+    ],
+    [
+     "Câu 68. The first people to discover the Chamonix valley were ___.",
+     [
+      "explorers"
+     ]
+    ],
+    [
+     "Câu 69. Public areas, such as the ___ in Chamonix, are using fewer resources.",
+     [
+      "ice rink/local ice rink"
+     ]
+    ],
+    [
+     "Câu 70. The ___ on the mountains around Chamonix provide visual evidence of global warming.",
+     [
+      "melting glaciers/glaciers"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "II. Reading – Part 4 (câu 71–76). True / False / Not Given: The Search for Other Earths",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: TRUE (khớp với thông tin trong bài), FALSE (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "passage": "**The Search for Other Earths**\n\nWithin the last hundred years we have reached the limits of the Solar System, identifying, plotting and mapping the planets which revolve around our sun.\n\nToday the search is on for planets beyond our small pocket of the galaxy, and astronomers are coming up with new ways to locate and describe these exoplanets. The results have come in thick and fast, astounding scientists and capturing the imagination of the public and researchers alike.\n\nBy the 2nd century BC, Babylonian astronomers had already identified the inner planets, Mercury, Venus, and Mars, as well as the outer planets, Jupiter and Saturn, although at that time it was still believed that these celestial bodies, as well as the Sun, revolved around the Earth. These discoveries were achieved through direct observation of the night sky. In 1781, Herschel observed what he initially believed to be a comet, but it was later identified as the seventh planet, Uranus. The discovery of Neptune, in 1846, marked the first time that a planet was found through mathematical prediction, rather than direct observation.\n\nExoplanets, planets which are beyond the Solar System and in orbit around another star, are notoriously hard to observe. The main problem is that the amount of light reflected by the planet is tiny in comparison with that of the star it orbits. Imagine trying to see the glow of a firefly sitting next to a car headlight and you have some idea of the magnitude of the challenge faced by astronomers. Even our best telescopes, which are able to see far-away objects in detail, have difficulty separating the observable light from planets from that of their parent star, which may be one million times brighter. Although a few large planets outside the Solar System have been found by direct imaging, the vast majority have been discovered indirectly.\n\nOne of the main methods used is known as the transit method. In this method, which is used by the Kepler orbital telescope, the candidate stars are observed over an extended period. The telescope remains static and monitors the amount of light from a large number of stars at the same time. If a planet in orbit around a candidate star passes directly in front of it, the light level will drop by a fractional amount. This drop in light level can be detected by the telescope, and further analysis can be done to determine the size and orbital period of the planet.\n\nAnother method is known as the Doppler wobble method. This refers to a technique which relies on observing the movement of the star as the planet orbits around it, pulling the star from side to side. This allows astronomers to observe the planet indirectly and obtain information about its size, mass, and orbit.\n\nA third method is known as gravitational lensing. This technique makes use of the gravity of a star to magnify the observable light of a second star directly behind it. Small changes in the magnification of the rearmost star allow much smaller planets to be detected than with the transit method. It can also detect planets which orbit further away from their parent star.\n\nAlthough it has been suggested that planets may exist in orbit around other stars for centuries, these new methods of proving their existence have yielded some surprising results. Based on observations of our own solar system, it was predicted that exoplanets would follow a similar pattern in terms of their size, composition and distribution. Since the discovery of the first exoplanet in 1992, however, thousands of exoplanets have been discovered in just a few decades, radically changing our understanding of planetary systems and the galaxy itself.\n\nOne of the most surprising discoveries was that of the so-called “hot Jupiters.” These are large gas giants which orbit very closely to their parent star. Using our own system as a model, we would expect that such large bodies would only form far away from the star, but early discoveries by the Kepler telescope changed our understanding of this.\n\nAstronomers have also been shocked by the wide range of planetary types. Again, based on our own solar system, it was assumed that most planetary systems would be made up of small rocky inner planets and large outer gas giants, but observations have revealed a cornucopia of exoplanets. Rocky planets the size of Neptune, for example, have been identified and dubbed “super-Earths” by both scientists and the media.\n\nOf course, the discovery of exoplanets naturally draws us to speculate on the existence of life beyond our solar system. Focusing on this, scientists look at planets which orbit within what is known as the habitable zone. This region varies with the type of star, and is often called the “Goldilocks Zone” because it is not too hot, not too cold, but just right to support life. Researchers have been able to detect atmosphere on some of the exoplanets, and the presence of gases, such as oxygen, hydrogen and methane, as well as water has been proven through spectrographic analysis. Other planetary features, such as volcanoes, tectonic plate movements and magnetic fields, have also been conjectured to exist on a number of exoplanets.\n\nOf course, given the distance to these exoplanets, travelling to them may well prove to be beyond the ability of humans for the next hundreds of years. Yet, by exploring through these techniques, we have expanded our understanding of planetary formation and of the observable universe. So, next time you gaze up at the night sky in wonder at the billions of stars, remember that there are planets orbiting those stars too, and just perhaps an undiscovered form of intelligent life is staring down back at you.",
+   "items": [
+    [
+     "Câu 71. The Babylonians discovered five planets in the Solar System after the second century B.C.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 72. Neptune was the first planet that was not discovered through direct observation.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 74. It is impossible to see exoplanets with our best telescopes.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 75. Thousands of exoplanets have been discovered since the first was found in 1992.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 76. Most of the exoplanets found so far have been identified using indirect methods.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "II. Reading – Part 4 (câu 77–80). Nối đặc điểm với phương pháp: The Search for Other Earths",
+   "instruction": "Chọn phương pháp (A–D) phù hợp với mỗi đặc điểm.",
+   "passage": "**The Search for Other Earths**\n\nWithin the last hundred years we have reached the limits of the Solar System, identifying, plotting and mapping the planets which revolve around our sun.\n\nToday the search is on for planets beyond our small pocket of the galaxy, and astronomers are coming up with new ways to locate and describe these exoplanets. The results have come in thick and fast, astounding scientists and capturing the imagination of the public and researchers alike.\n\nBy the 2nd century BC, Babylonian astronomers had already identified the inner planets, Mercury, Venus, and Mars, as well as the outer planets, Jupiter and Saturn, although at that time it was still believed that these celestial bodies, as well as the Sun, revolved around the Earth. These discoveries were achieved through direct observation of the night sky. In 1781, Herschel observed what he initially believed to be a comet, but it was later identified as the seventh planet, Uranus. The discovery of Neptune, in 1846, marked the first time that a planet was found through mathematical prediction, rather than direct observation.\n\nExoplanets, planets which are beyond the Solar System and in orbit around another star, are notoriously hard to observe. The main problem is that the amount of light reflected by the planet is tiny in comparison with that of the star it orbits. Imagine trying to see the glow of a firefly sitting next to a car headlight and you have some idea of the magnitude of the challenge faced by astronomers. Even our best telescopes, which are able to see far-away objects in detail, have difficulty separating the observable light from planets from that of their parent star, which may be one million times brighter. Although a few large planets outside the Solar System have been found by direct imaging, the vast majority have been discovered indirectly.\n\nOne of the main methods used is known as the transit method. In this method, which is used by the Kepler orbital telescope, the candidate stars are observed over an extended period. The telescope remains static and monitors the amount of light from a large number of stars at the same time. If a planet in orbit around a candidate star passes directly in front of it, the light level will drop by a fractional amount. This drop in light level can be detected by the telescope, and further analysis can be done to determine the size and orbital period of the planet.\n\nAnother method is known as the Doppler wobble method. This refers to a technique which relies on observing the movement of the star as the planet orbits around it, pulling the star from side to side. This allows astronomers to observe the planet indirectly and obtain information about its size, mass, and orbit.\n\nA third method is known as gravitational lensing. This technique makes use of the gravity of a star to magnify the observable light of a second star directly behind it. Small changes in the magnification of the rearmost star allow much smaller planets to be detected than with the transit method. It can also detect planets which orbit further away from their parent star.\n\nAlthough it has been suggested that planets may exist in orbit around other stars for centuries, these new methods of proving their existence have yielded some surprising results. Based on observations of our own solar system, it was predicted that exoplanets would follow a similar pattern in terms of their size, composition and distribution. Since the discovery of the first exoplanet in 1992, however, thousands of exoplanets have been discovered in just a few decades, radically changing our understanding of planetary systems and the galaxy itself.\n\nOne of the most surprising discoveries was that of the so-called “hot Jupiters.” These are large gas giants which orbit very closely to their parent star. Using our own system as a model, we would expect that such large bodies would only form far away from the star, but early discoveries by the Kepler telescope changed our understanding of this.\n\nAstronomers have also been shocked by the wide range of planetary types. Again, based on our own solar system, it was assumed that most planetary systems would be made up of small rocky inner planets and large outer gas giants, but observations have revealed a cornucopia of exoplanets. Rocky planets the size of Neptune, for example, have been identified and dubbed “super-Earths” by both scientists and the media.\n\nOf course, the discovery of exoplanets naturally draws us to speculate on the existence of life beyond our solar system. Focusing on this, scientists look at planets which orbit within what is known as the habitable zone. This region varies with the type of star, and is often called the “Goldilocks Zone” because it is not too hot, not too cold, but just right to support life. Researchers have been able to detect atmosphere on some of the exoplanets, and the presence of gases, such as oxygen, hydrogen and methane, as well as water has been proven through spectrographic analysis. Other planetary features, such as volcanoes, tectonic plate movements and magnetic fields, have also been conjectured to exist on a number of exoplanets.\n\nOf course, given the distance to these exoplanets, travelling to them may well prove to be beyond the ability of humans for the next hundreds of years. Yet, by exploring through these techniques, we have expanded our understanding of planetary formation and of the observable universe. So, next time you gaze up at the night sky in wonder at the billions of stars, remember that there are planets orbiting those stars too, and just perhaps an undiscovered form of intelligent life is staring down back at you.",
+   "items": [
+    [
+     "Câu 77. uses a star to detect the presence of an exoplanet orbiting another star",
+     [
+      "Transit method",
+      "Doppler wobble method",
+      "Gravitational lensing",
+      "Direct imaging"
+     ],
+     "C"
+    ],
+    [
+     "Câu 78. uses the movement of a star to detect an orbiting planet",
+     [
+      "Transit method",
+      "Doppler wobble method",
+      "Gravitational lensing",
+      "Direct imaging"
+     ],
+     "B"
+    ],
+    [
+     "Câu 79. uses changes in the amount of detectable light from a star to identify an orbiting planet",
+     [
+      "Transit method",
+      "Doppler wobble method",
+      "Gravitational lensing",
+      "Direct imaging"
+     ],
+     "A"
+    ],
+    [
+     "Câu 80. is hard to achieve due to the amount of light emitted by the parent star",
+     [
+      "Transit method",
+      "Doppler wobble method",
+      "Gravitational lensing",
+      "Direct imaging"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "III. Writing – Part 1 (câu 81–85). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa tương tự câu gốc, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 81. It seems unbelievable, but he's learned that long poem by heart.",
+     "Unbelievable",
+     [
+      "Unbelievable as it seems, he's learned that long poem by heart.",
+      "Unbelievable as it may seem, he's learned that long poem by heart.",
+      "Unbelievable though it seems, he's learned that long poem by heart.",
+      "Unbelievable though it may seem, he's learned that long poem by heart."
+     ]
+    ],
+    [
+     "Câu 82. You are allowed to play in my garden if you promise not to do anything wrong.",
+     "So long",
+     [
+      "So long as you promise not to do anything wrong, you are allowed to play in my garden.",
+      "So long as you promise not to do anything wrong, you can play in my garden.",
+      "So long as you promise not to do anything wrong, you may play in my garden."
+     ]
+    ],
+    [
+     "Câu 83. Andy is terribly bored with his new occupation.",
+     "Andy finds",
+     [
+      "Andy finds his new occupation terribly boring.",
+      "Andy finds his new occupation extremely boring."
+     ]
+    ],
+    [
+     "Câu 84. His father made him study Latin at the age of three.",
+     "At the age of three, he",
+     [
+      "At the age of three, he was made to study Latin by his father.",
+      "At the age of three, he was made by his father to study Latin.",
+      "At the age of three, he was made to study Latin."
+     ]
+    ],
+    [
+     "Câu 85. If you practise more regularly, you will become more skilful.",
+     "Without",
+     [
+      "Without more regular practice, you won't become more skilful.",
+      "Without more regular practice, you will not become more skilful.",
+      "Without practising more regularly, you won't become more skilful.",
+      "Without practising more regularly, you will not become more skilful."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "III. Writing – Part 2 (câu 86–90). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa tương tự, dùng từ in hoa trong ngoặc (không đổi từ đó), phần thêm vào từ 3 đến 5 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 86. My son broke the teapot by accident. (MEAN)\n→ My son ___ the teapot.",
+     "My son",
+     [
+      "My son didn't mean to break the teapot.",
+      "My son did not mean to break the teapot."
+     ]
+    ],
+    [
+     "Câu 87. It was a mistake not to accept her offer. (DOWN)\n→ I shouldn't ___ her offer.",
+     "I shouldn't",
+     [
+      "I shouldn't have turned down her offer."
+     ]
+    ],
+    [
+     "Câu 88. The heavy downpour brought their picnic to an abrupt end. (SHORT)\n→ They had to ___ because of the heavy downpour.",
+     "They had to",
+     [
+      "They had to cut their picnic short because of the heavy downpour.",
+      "They had to cut short their picnic because of the heavy downpour."
+     ]
+    ],
+    [
+     "Câu 89. The factory has been able to reduce its CO2 emissions by 50% in the last year. (SUCCEEDED)\n→ The factory ___ back its CO2 emissions by 50% in the last year.",
+     "The factory",
+     [
+      "The factory has succeeded in cutting back its CO2 emissions by 50% in the last year.",
+      "The factory has succeeded in scaling back its CO2 emissions by 50% in the last year."
+     ]
+    ],
+    [
+     "Câu 90. She is proud of being able to write persuasive essays. (ABILITY)\n→ She prides ___ to write persuasive essays.",
+     "She prides",
+     [
+      "She prides herself on her ability to write persuasive essays."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_dropped_pre": {
+  "E4": [
+   10
+  ],
+  "E7": [
+   3
+  ]
+ },
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E5": {},
+  "E6": {},
+  "E1": {
+   "19": {
+    "answer": "D",
+    "check": "",
+    "hint": "Cần một cụm đứng trước mệnh đề danh từ *what he says* với nghĩa 'đừng bận tâm, bỏ qua'.",
+    "explain": "Đáp án **D. Never mind**. *Never mind + danh từ/mệnh đề danh từ* = đừng để ý đến, bỏ qua: *Never mind what he says, observe what he does* (Đừng bận tâm anh ta nói gì, hãy xem anh ta làm gì). **Although** là liên từ, phải đi với mệnh đề đầy đủ. **Contrary** và **In contrast** đều cần *to* (*contrary to*, *in contrast to*) mới đứng trước danh từ được, nên không điền được vào chỗ trống."
+   }
+  }
+ }
+}

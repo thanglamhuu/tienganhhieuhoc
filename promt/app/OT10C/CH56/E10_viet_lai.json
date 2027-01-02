@@ -1,0 +1,90 @@
+{
+ "title": "D. Writing – Part 1 (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn; phần điền không quá NĂM từ. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. The number of tourists visiting the city rose sharply last year.\n→ There ___ the number of tourists visiting the city last year.",
+   "keyword": "",
+   "secondSentenceTemplate": "There ______",
+   "answer": "There was a sharp rise in the number of tourists visiting the city last year.",
+   "acceptedAnswers": [
+    "There was a sharp rise in the number of tourists visiting the city last year.",
+    "was a sharp rise in the number of tourists visiting the city last year.",
+    "There was a sharp increase in the number of tourists visiting the city last year.",
+    "was a sharp increase in the number of tourists visiting the city last year."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)\nChuyển động từ 'rose sharply' thành danh từ 'a sharp rise/increase' đi với 'There was' và giới từ 'in'.",
+   "hint": "Dùng cấu trúc 'There + be + cụm danh từ chỉ sự thay đổi + in + đối tượng' ở thì quá khứ đơn.",
+   "translation": "Dịch: Năm ngoái đã có sự gia tăng mạnh về số lượng du khách đến thăm thành phố."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Nancy tried to remain impartial in the quarrel between her two colleagues.\n→ Nancy tried not ___ the quarrel between her two colleagues.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nancy tried not ______",
+   "answer": "Nancy tried not to take sides in the quarrel between her two colleagues.",
+   "acceptedAnswers": [
+    "Nancy tried not to take sides in the quarrel between her two colleagues.",
+    "to take sides in the quarrel between her two colleagues.",
+    "Nancy tried not to take either side in the quarrel between her two colleagues.",
+    "to take either side in the quarrel between her two colleagues."
+   ],
+   "explanation": "Cụm 'remain impartial' tương đương với thành ngữ 'take sides' (chọn phe/đứng về một phía) trong 'in a quarrel'.",
+   "hint": "Dùng thành ngữ chỉ việc đứng về phía ai trong tranh cãi sau 'try not to'.",
+   "translation": "Dịch: Nancy đã cố gắng không đứng về phía nào trong cuộc cãi vã giữa hai đồng nghiệp."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. My father persuaded me to learn another foreign language.\n→ It ___ my father persuaded me to learn.",
+   "keyword": "",
+   "secondSentenceTemplate": "It ______",
+   "answer": "It was another foreign language that my father persuaded me to learn.",
+   "acceptedAnswers": [
+    "It was another foreign language that my father persuaded me to learn.",
+    "was another foreign language that my father persuaded me to learn.",
+    "It was another foreign language which my father persuaded me to learn.",
+    "was another foreign language which my father persuaded me to learn."
+   ],
+   "explanation": "Câu chẻ 'It + be + thành phần nhấn mạnh + that/which + mệnh đề' dùng để làm nổi bật 'another foreign language'.",
+   "hint": "Dùng câu chẻ (cleft sentence) nhấn mạnh tân ngữ chỉ vật với 'It was ... that/which'.",
+   "translation": "Dịch: Chính một ngoại ngữ khác là thứ mà bố tôi đã thuyết phục tôi học."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Alice is rumoured to be about to become a Sky News presenter.\n→ Rumour has ___ the verge of becoming a Sky News presenter.",
+   "keyword": "",
+   "secondSentenceTemplate": "Rumour has ______",
+   "answer": "Rumour has it that Alice is on the verge of becoming a Sky News presenter.",
+   "acceptedAnswers": [
+    "Rumour has it that Alice is on the verge of becoming a Sky News presenter.",
+    "it that Alice is on the verge of becoming a Sky News presenter.",
+    "Rumour has it Alice is on the verge of becoming a Sky News presenter.",
+    "it Alice is on the verge of becoming a Sky News presenter."
+   ],
+   "explanation": "'Rumour has it that' diễn đạt tin đồn, còn 'on the verge of doing something' tương đương 'to be about to do something'.",
+   "hint": "Dùng thành ngữ 'Rumour has it (that) ...' kết hợp cụm 'on the verge of + V-ing'.",
+   "translation": "Dịch: Có tin đồn rằng Alice đang trên bờ vực trở thành người dẫn chương trình của Sky News."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Someone informed the police of an impending robbery at the local bank last Monday.\n→ The police were tipped ___ robbery at the local bank last Monday.",
+   "keyword": "",
+   "secondSentenceTemplate": "The police were tipped ______",
+   "answer": "The police were tipped off about an impending robbery at the local bank last Monday.",
+   "acceptedAnswers": [
+    "The police were tipped off about an impending robbery at the local bank last Monday.",
+    "off about an impending robbery at the local bank last Monday."
+   ],
+   "explanation": "'Tip off' có nghĩa là báo tin mật/mách nước; khi chuyển sang bị động giữ 'about' trước sự việc được báo.",
+   "hint": "Dùng bị động của cụm động từ 'tip someone off about something' ở thì quá khứ đơn.",
+   "translation": "Dịch: Cảnh sát đã được mật báo về một vụ cướp sắp xảy ra ở ngân hàng địa phương vào thứ Hai tuần trước."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "lesson": "[Sơn La] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Sơn La",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT (Sở GD&ĐT Sơn La) năm học 2025–2026, môn Tiếng Anh chuyên (Bài thi Chuyên) – dành cho thí sinh thi vào lớp chuyên Anh, thi ngày 02/06/2025: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, điền giới từ / mạo từ, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, hoàn thành tóm tắt và viết lại câu; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe, bài viết email và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 26–40). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 41–45). Dạng đúng của từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 46–50). Điền giới từ hoặc mạo từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 1 (câu 51–55). Đọc điền từ: Polar bears in danger"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 56–60). Điền một từ vào đoạn văn: Dealing with waste plastic"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 61–67). Đọc hiểu: ChatGPT"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 4, Task 1 (câu 68–72). Chọn tiêu đề cho đoạn: The water crisis"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 4, Task 2 (câu 73–75). Hoàn thành tóm tắt: The water crisis"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 76–80). Viết lại câu"
+  }
+ ]
+}

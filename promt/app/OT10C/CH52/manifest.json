@@ -1,0 +1,52 @@
+{
+ "lesson": "[Phú Thọ] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Phú Thọ",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hùng Vương (Sở GD&ĐT Phú Thọ) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Tiếng Anh, Tiếng Pháp: ngữ âm, trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe, câu sắp xếp 76–80 và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–15. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–35. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Dạng đúng của từ: Sunnyside Community Solar"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–45. Tìm và sửa lỗi sai trong đoạn văn: Organic foods"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–55. Đọc điền từ: Soap opera"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 56–65. Điền một từ vào đoạn văn: Being a responsible tourist"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 66–75. Đọc hiểu: A modern health problem"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 86–90. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

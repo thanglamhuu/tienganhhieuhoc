@@ -1,0 +1,62 @@
+{
+ "lesson": "[Bắc Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bắc Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT Chuyên Bắc Giang năm học 2025–2026, môn Tiếng Anh chuyên (thi ngày 05/6/2025) – bản dành cho thí sinh thi lớp chuyên Anh: từ vựng – ngữ pháp, điền một từ, tìm và sửa lỗi, dạng đúng của từ, đọc điền từ, đọc hiểu, True/False, ghép thông tin, chọn tiêu đề cho đoạn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–10). Từ vựng, ngữ pháp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần III (câu 1–6). Điền một từ vào đoạn văn: Humour across cultures"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV (câu 1–7). Tìm và sửa lỗi sai trong đoạn văn: The bristlecone pine"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần V (câu 1–7). Dạng đúng của từ: Global warming"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI (câu 1–7). Đọc điền từ: Low-energy bulbs"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VII (câu 1–8). Đọc hiểu: The principle of use and disuse"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VIII (câu 1–5). True / False: Secret Millionaire"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần VIII (câu 6–10). Ghép thông tin với nhân vật: Secret Millionaire"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IX (câu 1–5). Chọn tiêu đề cho đoạn: Into the future"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần X (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần XI (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

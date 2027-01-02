@@ -1,0 +1,62 @@
+{
+ "lesson": "[Bình Dương] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bình Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bình Dương năm học 2025–2026, môn Tiếng Anh chuyên: đọc điền từ, điền cụm từ vào đoạn văn, đọc hiểu, hoàn thành tóm tắt, chọn tiêu đề đoạn, điền một từ, giao tiếp, ngữ pháp – từ vựng, tìm và sửa lỗi, dạng đúng của từ và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–35. Đọc điền từ: Road rage"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–45. Điền cụm từ / câu vào đoạn văn: Gardening"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 47–55. Đọc hiểu: Green and sustainable building design"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 56–60. Hoàn thành tóm tắt: Mass media and entertainment"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 61–65. Chọn tiêu đề cho đoạn: Mass media and entertainment"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–75. Điền một từ vào đoạn văn: The Geminoid F"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 76–80. Giao tiếp: hoàn thành đoạn hội thoại"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 81–115. Ngữ pháp và từ vựng"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 116–120. Tìm và sửa lỗi sai trong đoạn văn: Fire safety at home"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 121–130. Dạng đúng của từ: Scholarships"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 131–140. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

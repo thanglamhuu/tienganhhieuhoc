@@ -1,0 +1,52 @@
+{
+ "lesson": "[An Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT An Giang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh An Giang năm học 2025–2026, môn Tiếng Anh chuyên (khóa ngày 03/6/2025): trắc nghiệm từ vựng, tìm lỗi sai, dạng đúng của từ, điền một từ, điền câu vào đoạn văn, đọc hiểu, đọc điền từ, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–5). Tìm lỗi sai"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–5). Dạng đúng của từ: Starting a new job"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 1 (câu 1–5). Điền một từ vào đoạn văn: Austin Hay"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 1–5). Điền câu vào đoạn văn: Harry’s blog"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 1–5). Đọc hiểu: Man and machine"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 4 (câu 1–5). Đọc điền từ: TV ads"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 2 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

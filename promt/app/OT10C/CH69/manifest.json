@@ -1,0 +1,57 @@
+{
+ "lesson": "[Đắk Lắk] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đắk Lắk",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đắk Lắk năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, đọc điền từ, điền một từ, đọc hiểu, True/False/Not Given, nối ý kiến, hoàn thành tóm tắt, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of English – Part 1 (câu 21–45). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Use of English – Part 2 (câu 46–55). Dạng đúng của từ"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 1 (câu 61–70). Đọc điền từ: Remote learning"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 2 (câu 71–80). Điền một từ vào đoạn văn: Environmental issues in the developing world"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 3 (câu 81–90). Đọc hiểu: How sharks survived so many of Earth's mass extinctions"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 4 (câu 91–94). True / False / Not Given: Does an IQ test prove creativity?"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Part 4 (câu 95–97). Nối người với ý kiến: Does an IQ test prove creativity?"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Part 4 (câu 98–100). Hoàn thành tóm tắt: Does an IQ test prove creativity?"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part 1 (câu 101–105). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part 2 (câu 106–110). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

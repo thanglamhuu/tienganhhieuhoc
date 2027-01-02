@@ -1,0 +1,103 @@
+{
+ "title": "Câu 86–90. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+ "questions": [
+  {
+   "id": "e13_1",
+   "number": 1,
+   "firstSentence": "Câu 86. The final version of the plan was quite different from the initial draft. (RESEMBLANCE)\n→ There was ___ between the final version and the initial draft.",
+   "keyword": "",
+   "secondSentenceTemplate": "There was ______",
+   "answer": "There was little resemblance between the final version and the initial draft.",
+   "acceptedAnswers": [
+    "There was little resemblance between the final version and the initial draft.",
+    "little resemblance between the final version and the initial draft.",
+    "There was no resemblance between the final version and the initial draft.",
+    "no resemblance between the final version and the initial draft.",
+    "There was not much resemblance between the final version and the initial draft.",
+    "not much resemblance between the final version and the initial draft.",
+    "There wasn't much resemblance between the final version and the initial draft.",
+    "n't much resemblance between the final version and the initial draft.",
+    "There was hardly any resemblance between the final version and the initial draft.",
+    "hardly any resemblance between the final version and the initial draft.",
+    "There was very little resemblance between the final version and the initial draft.",
+    "very little resemblance between the final version and the initial draft."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)\nDanh từ 'resemblance' đi với giới từ 'between' (hoặc 'to') để diễn tả sự giống nhau. Để giữ nghĩa 'khá khác biệt', ta dùng các từ mang sắc thái ít hoặc không giống như 'little', 'no', 'hardly any'.",
+   "hint": "Dùng cụm danh từ 'there + be + lượng từ/phó từ phủ định + resemblance + between... and...'.",
+   "translation": "Dịch: Giữa bản cuối cùng và bản nháp ban đầu gần như không có điểm tương đồng nào."
+  },
+  {
+   "id": "e13_2",
+   "number": 2,
+   "firstSentence": "Câu 87. You can walk to the station easily from the hotel. (DISTANCE)\n→ The station ___ the hotel.",
+   "keyword": "",
+   "secondSentenceTemplate": "The station ______",
+   "answer": "The station is within easy walking distance of the hotel.",
+   "acceptedAnswers": [
+    "The station is within easy walking distance of the hotel.",
+    "is within easy walking distance of the hotel.",
+    "The station is within walking distance of the hotel.",
+    "is within walking distance of the hotel.",
+    "The station is within easy walking distance from the hotel.",
+    "is within easy walking distance from the hotel.",
+    "The station is an easy walking distance from the hotel.",
+    "is an easy walking distance from the hotel."
+   ],
+   "explanation": "Cụm cố định '(within) easy walking distance of + địa điểm' nghĩa là nằm trong phạm vi có thể đi bộ tới dễ dàng. Đáp án chuẩn dùng 'of', còn 'from' ít chuẩn hơn trong văn viết học thuật.",
+   "hint": "Sử dụng thành ngữ chỉ khoảng cách đi bộ thuận tiện với giới từ 'within' và 'of'.",
+   "translation": "Dịch: Nhà ga nằm trong phạm vi đi bộ dễ dàng từ khách sạn."
+  },
+  {
+   "id": "e13_3",
+   "number": 3,
+   "firstSentence": "Câu 88. They arrived at the station with only a minute to spare. (NICK)\n→ They arrived at the station ___ time.",
+   "keyword": "",
+   "secondSentenceTemplate": "They arrived at the station ______",
+   "answer": "They arrived at the station just in the nick of time.",
+   "acceptedAnswers": [
+    "They arrived at the station just in the nick of time.",
+    "just in the nick of time.",
+    "They arrived at the station in the nick of time.",
+    "in the nick of time."
+   ],
+   "explanation": "Thành ngữ '(just) in the nick of time' có nghĩa là vừa kịp lúc, suýt trễ. Trong câu viết lại, phần cho sẵn đã có 'time' ở cuối nên chỉ cần điền cụm trạng ngữ đứng trước nó.",
+   "hint": "Dùng thành ngữ 'in the nick of time' (có thể thêm trạng từ nhấn mạnh) để diễn tả sự kịp lúc sát nút.",
+   "translation": "Dịch: Họ đã đến nhà ga vừa kịp lúc."
+  },
+  {
+   "id": "e13_4",
+   "number": 4,
+   "firstSentence": "Câu 89. Tim and Barbara are not talking to each other at the moment. (TERMS)\n→ Tim and Barbara are not ___ at the moment.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tim and Barbara are not ______",
+   "answer": "Tim and Barbara are not on speaking terms at the moment.",
+   "acceptedAnswers": [
+    "Tim and Barbara are not on speaking terms at the moment.",
+    "on speaking terms at the moment.",
+    "Tim and Barbara aren't on speaking terms at the moment."
+   ],
+   "explanation": "Cụm 'be on speaking terms (with someone)' nghĩa là vẫn còn nói chuyện, giao tiếp bình thường với ai. Khi thêm 'not', câu mang nghĩa đang giận nhau hoặc không trò chuyện.",
+   "hint": "Sử dụng thành ngữ 'on speaking terms' để diễn tả mối quan hệ còn chào hỏi, trò chuyện với nhau.",
+   "translation": "Dịch: Hiện tại Tim và Barbara không còn nói chuyện với nhau."
+  },
+  {
+   "id": "e13_5",
+   "number": 5,
+   "firstSentence": "Câu 90. We decided to pay a mechanic to look at the car. (LOOKED)\n→ We decided to ___ a mechanic.",
+   "keyword": "",
+   "secondSentenceTemplate": "We decided to ______",
+   "answer": "We decided to have the car looked at by a mechanic.",
+   "acceptedAnswers": [
+    "We decided to have the car looked at by a mechanic.",
+    "have the car looked at by a mechanic.",
+    "We decided to get the car looked at by a mechanic.",
+    "get the car looked at by a mechanic."
+   ],
+   "explanation": "Cấu trúc 'have/get something done' diễn tả việc thuê hoặc nhờ ai làm gì cho mình. Với cụm 'look at', ta giữ nguyên giới từ 'at' sau phân từ 'looked' rồi nêu tác nhân bằng 'by'.",
+   "hint": "Dùng thể sai khiến bị động 'have/get + tân ngữ + V-ed/P2' kết hợp cụm động từ 'look at'.",
+   "translation": "Dịch: Chúng tôi quyết định nhờ thợ máy kiểm tra chiếc xe."
+  }
+ ]
+}

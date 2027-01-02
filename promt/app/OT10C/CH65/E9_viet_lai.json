@@ -1,0 +1,147 @@
+{
+ "title": "Câu 61–68. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 61. This train should have left 30 minutes ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "This train was ______",
+   "answer": "This train was supposed to leave 30 minutes ago.",
+   "acceptedAnswers": [
+    "This train was supposed to leave 30 minutes ago.",
+    "supposed to leave 30 minutes ago.",
+    "This train was meant to leave 30 minutes ago.",
+    "meant to leave 30 minutes ago."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Tiền Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 06/6/2025)\nCấu trúc 'be supposed/meant to + V' diễn tả điều lẽ ra phải xảy ra theo kế hoạch hoặc kỳ vọng nhưng thực tế đã không diễn ra.",
+   "hint": "Dùng cấu trúc bị động mang nghĩa kỳ vọng/lịch trình ở quá khứ với động từ nguyên mẫu.",
+   "translation": "Dịch: Chuyến tàu này lẽ ra phải rời ga cách đây 30 phút."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 62. It is your duty to tell him what to do.",
+   "keyword": "",
+   "secondSentenceTemplate": "You are ______",
+   "answer": "You are supposed to tell him what to do.",
+   "acceptedAnswers": [
+    "You are supposed to tell him what to do.",
+    "supposed to tell him what to do."
+   ],
+   "explanation": "'Be supposed to + V' thường dùng để chỉ bổn phận, kỳ vọng hoặc việc ai đó có trách nhiệm phải làm.",
+   "hint": "Chuyển chủ ngữ giả sang 'You are' và dùng cụm tính từ/phân từ mang nghĩa trách nhiệm hoặc nghĩa vụ.",
+   "translation": "Dịch: Bạn có trách nhiệm phải nói cho anh ấy biết phải làm gì."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 63. He helped us, so we were able to survive.",
+   "keyword": "",
+   "secondSentenceTemplate": "But for ______",
+   "answer": "But for his help, we wouldn't have been able to survive.",
+   "acceptedAnswers": [
+    "But for his help, we wouldn't have been able to survive.",
+    "his help, we wouldn't have been able to survive.",
+    "But for his help, we would not have been able to survive.",
+    "his help, we would not have been able to survive.",
+    "But for his help, we couldn't have survived.",
+    "his help, we couldn't have survived.",
+    "But for his help, we could not have survived.",
+    "his help, we could not have survived.",
+    "But for his help, we would have died.",
+    "his help, we would have died.",
+    "But for his help, we could have died.",
+    "his help, we could have died."
+   ],
+   "explanation": "'But for + N' có nghĩa là 'nếu không có...'; do sự việc ở quá khứ nên dùng mệnh đề chính dạng 'would/could + have + V3/ed' (hoặc 'wouldn't have been able to').",
+   "hint": "Dùng cụm 'But for + danh từ' kết hợp câu điều kiện hỗn hợp (loại 3 ở vế điều kiện, loại 2 ở vế kết quả).",
+   "translation": "Dịch: Nếu không có sự giúp đỡ của anh ấy, chúng tôi đã không thể sống sót."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 64. We are proud of what our country has achieved in recent years.",
+   "keyword": "",
+   "secondSentenceTemplate": "We take ______",
+   "answer": "We take pride in what our country has achieved in recent years.",
+   "acceptedAnswers": [
+    "We take pride in what our country has achieved in recent years.",
+    "pride in what our country has achieved in recent years."
+   ],
+   "explanation": "Cụm 'take pride in + N/V-ing' tương đương nghĩa với 'be proud of', mang sắc thái trang trọng hơn.",
+   "hint": "Thay cụm 'be proud of' bằng thành ngữ tương đương bắt đầu với 'take'.",
+   "translation": "Dịch: Chúng tôi tự hào về những gì đất nước mình đã đạt được trong những năm gần đây."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 65. They must prioritize their study.",
+   "keyword": "",
+   "secondSentenceTemplate": "Priority must ______",
+   "answer": "Priority must be given to their study.",
+   "acceptedAnswers": [
+    "Priority must be given to their study.",
+    "be given to their study.",
+    "Priority must be their study.",
+    "be their study."
+   ],
+   "explanation": "Cấu trúc chủ động 'give priority to something' khi chuyển sang bị động bắt đầu bằng 'Priority' sẽ thành 'Priority must be given to...'.",
+   "hint": "Chuyển sang câu bị động với động từ khuyết thiếu 'must' và cụm cố định 'give priority to'.",
+   "translation": "Dịch: Việc học của họ phải được ưu tiên."
+  },
+  {
+   "id": "e9_6",
+   "number": 6,
+   "firstSentence": "Câu 66. They report that the forest fire killed countless wild animals.",
+   "keyword": "",
+   "secondSentenceTemplate": "Countless wild animals ______",
+   "answer": "Countless wild animals are reported to have been killed by the forest fire.",
+   "acceptedAnswers": [
+    "Countless wild animals are reported to have been killed by the forest fire.",
+    "are reported to have been killed by the forest fire."
+   ],
+   "explanation": "Khi hành động bị giết xảy ra trước thời điểm được báo cáo (hiện tại), dùng 'are reported to have been + V3/ed'.",
+   "hint": "Dùng câu bị động tường thuật dạng ngôi thứ hai (chủ ngữ là tân ngữ của mệnh đề sau 'that') với động từ nguyên mẫu hoàn thành bị động.",
+   "translation": "Dịch: Vô số động vật hoang dã được đưa tin là đã bị giết hại trong vụ cháy rừng."
+  },
+  {
+   "id": "e9_7",
+   "number": 7,
+   "firstSentence": "Câu 67. This morning I didn’t have breakfast, so I’m hungry now.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I had had breakfast this morning, I wouldn't be hungry now.",
+   "acceptedAnswers": [
+    "If I had had breakfast this morning, I wouldn't be hungry now.",
+    "I had had breakfast this morning, I wouldn't be hungry now.",
+    "If I had had breakfast this morning, I would not be hungry now.",
+    "I had had breakfast this morning, I would not be hungry now.",
+    "If this morning I had had breakfast, I wouldn't be hungry now.",
+    "this morning I had had breakfast, I wouldn't be hungry now.",
+    "If this morning I had had breakfast, I would not be hungry now.",
+    "this morning I had had breakfast, I would not be hungry now."
+   ],
+   "explanation": "Vế 'If' dùng 'had had' để giả định việc không ăn sáng ở quá khứ, còn vế chính dùng 'wouldn't be' để nói về trạng thái đói ở hiện tại.",
+   "hint": "Dùng câu điều kiện hỗn hợp: điều kiện trái quá khứ (quá khứ hoàn thành) và kết quả trái hiện tại (would/could + V).",
+   "translation": "Dịch: Nếu sáng nay tôi đã ăn sáng thì bây giờ tôi đã không đói."
+  },
+  {
+   "id": "e9_8",
+   "number": 8,
+   "firstSentence": "Câu 68. Although the questions are very difficult, my closest friend can answer them.",
+   "keyword": "",
+   "secondSentenceTemplate": "No matter ______",
+   "answer": "No matter how difficult the questions are, my closest friend can answer them.",
+   "acceptedAnswers": [
+    "No matter how difficult the questions are, my closest friend can answer them.",
+    "how difficult the questions are, my closest friend can answer them."
+   ],
+   "explanation": "'No matter how + adj/adv + S + V' tương đương với 'Although/Though + S + be + adj', dùng để nhấn mạnh mức độ của tính từ.",
+   "hint": "Dùng mệnh đề nhượng bộ với 'No matter how + tính từ + S + V'.",
+   "translation": "Dịch: Dù các câu hỏi có khó đến đâu, người bạn thân nhất của tôi vẫn có thể trả lời được."
+  }
+ ]
+}

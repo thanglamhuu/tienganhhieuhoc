@@ -1,0 +1,195 @@
+{
+ "title": "Section One – Part Four I (câu 1–10). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa tương tự câu gốc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. We must do something about the problem even if it costs a lot.",
+   "keyword": "",
+   "secondSentenceTemplate": "However ______",
+   "answer": "However costly it may be, we must do something about the problem.",
+   "acceptedAnswers": [
+    "However costly it may be, we must do something about the problem.",
+    "costly it may be, we must do something about the problem.",
+    "However costly it is, we must do something about the problem.",
+    "costly it is, we must do something about the problem.",
+    "However much it costs, we must do something about the problem.",
+    "much it costs, we must do something about the problem.",
+    "However much it may cost, we must do something about the problem.",
+    "much it may cost, we must do something about the problem."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hải Phòng, môn Tiếng Anh (chuyên) (đề chính thức)\nCấu trúc 'However + adj/adv + S + (may) + V' thay cho 'even if it costs a lot' nhằm nhấn mạnh mức độ nhượng bộ. Vế sau giữ nguyên nghĩa vụ phải hành động.",
+   "hint": "Dùng mệnh đề nhượng bộ với However + tính từ/trạng từ + S + (may) + V để diễn tả ý dù chi phí cao đến đâu.",
+   "translation": "Dịch: Dù vấn đề đó có tốn kém đến đâu, chúng ta vẫn phải làm gì đó để giải quyết."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. People's social background is revealed by what they eat, not their table manners.",
+   "keyword": "",
+   "secondSentenceTemplate": "What gives ______",
+   "answer": "What gives people's social background away is what they eat, not their table manners.",
+   "acceptedAnswers": [
+    "What gives people's social background away is what they eat, not their table manners.",
+    "people's social background away is what they eat, not their table manners.",
+    "What gives away people's social background is what they eat, not their table manners.",
+    "away people's social background is what they eat, not their table manners."
+   ],
+   "explanation": "Câu chẻ với 'What' làm nổi bật chủ ngữ, kết hợp cụm 'give away' mang nghĩa tiết lộ/bộc lộ xuất thân xã hội. Phần đối lập 'not their table manners' được giữ nguyên để cân bằng ngữ nghĩa.",
+   "hint": "Dùng mệnh đề danh từ mở đầu bằng 'What' kết hợp cụm động từ 'give something away' (làm lộ ra) và cấu trúc tương phản 'not..., not...'.",
+   "translation": "Dịch: Điều làm lộ xuất thân xã hội của con người chính là những gì họ ăn, chứ không phải phép tắc trên bàn ăn."
+  },
+  {
+   "id": "e5_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Those plays are so popular that the theatre is full every night.",
+   "keyword": "",
+   "secondSentenceTemplate": "Such is the ______",
+   "answer": "Such is the popularity of those plays that the theatre is full every night.",
+   "acceptedAnswers": [
+    "Such is the popularity of those plays that the theatre is full every night.",
+    "popularity of those plays that the theatre is full every night."
+   ],
+   "explanation": "Cấu trúc 'Such + be + noun phrase + that-clause' đảo động từ 'is' lên trước chủ ngữ 'the popularity of those plays' để nhấn mạnh. Nghĩa tương đương 'so popular that...'.",
+   "hint": "Dùng đảo ngữ với 'Such + be + danh từ + that...' để diễn tả mức độ phổ biến gây ra kết quả.",
+   "translation": "Dịch: Độ nổi tiếng của những vở kịch đó lớn đến mức đêm nào rạp hát cũng chật kín khán giả."
+  },
+  {
+   "id": "e5_4",
+   "number": 4,
+   "firstSentence": "Câu 4. When it comes to population, Beijing is much denser than Auckland.",
+   "keyword": "",
+   "secondSentenceTemplate": "Auckland's population density is ______",
+   "answer": "Auckland's population density is much lower than Beijing's.",
+   "acceptedAnswers": [
+    "Auckland's population density is much lower than Beijing's.",
+    "much lower than Beijing's.",
+    "Auckland's population density is much lower than that of Beijing.",
+    "much lower than that of Beijing."
+   ],
+   "explanation": "Chuyển từ so sánh hơn 'denser than' sang 'lower than' để giữ đúng tương quan mật độ dân số. Dùng 'Beijing's' hoặc 'that of Beijing' để tránh lặp cụm 'population density'.",
+   "hint": "Đổi vế so sánh sang chủ ngữ Auckland và dùng 'much lower than' kèm đại từ thay thế danh từ ở vế sau.",
+   "translation": "Dịch: Mật độ dân số của Auckland thấp hơn nhiều so với của Bắc Kinh."
+  },
+  {
+   "id": "e5_5",
+   "number": 5,
+   "firstSentence": "Câu 5. We would prefer them not to have stayed up too late.",
+   "keyword": "",
+   "secondSentenceTemplate": "We would sooner ______",
+   "answer": "We would sooner they hadn't stayed up too late.",
+   "acceptedAnswers": [
+    "We would sooner they hadn't stayed up too late.",
+    "they hadn't stayed up too late.",
+    "We would sooner they had not stayed up too late.",
+    "they had not stayed up too late."
+   ],
+   "explanation": "'Would sooner' tương đương 'would rather' khi nói về sở thích/mong muốn. Với hành động đã xảy ra trong quá khứ ('not to have stayed up'), ta lùi thì về quá khứ hoàn thành phủ định 'hadn't + V3/ed'.",
+   "hint": "Dùng 'would sooner + S + had (not) + V3/ed' để diễn tả mong ước trái với thực tế trong quá khứ.",
+   "translation": "Dịch: Lẽ ra họ đã không thức quá khuya như vậy thì chúng ta đã thấy ổn hơn."
+  },
+  {
+   "id": "e5_6",
+   "number": 6,
+   "firstSentence": "Câu 6. That rumour about the new construction contracts in the local area is absolutely false.",
+   "keyword": "",
+   "secondSentenceTemplate": "There is ______",
+   "answer": "There is absolutely no truth in that rumour about the new construction contracts in the local area.",
+   "acceptedAnswers": [
+    "There is absolutely no truth in that rumour about the new construction contracts in the local area.",
+    "absolutely no truth in that rumour about the new construction contracts in the local area.",
+    "There is not a grain of truth in that rumour about the new construction contracts in the local area.",
+    "not a grain of truth in that rumour about the new construction contracts in the local area.",
+    "There isn't a grain of truth in that rumour about the new construction contracts in the local area.",
+    "n't a grain of truth in that rumour about the new construction contracts in the local area.",
+    "There is not any truth in that rumour about the new construction contracts in the local area.",
+    "not any truth in that rumour about the new construction contracts in the local area.",
+    "There isn't any truth in that rumour about the new construction contracts in the local area.",
+    "n't any truth in that rumour about the new construction contracts in the local area."
+   ],
+   "explanation": "Thành ngữ 'no truth in' hoặc 'not a grain of truth in' diễn đạt ý hoàn toàn không có thật. Các thông tin bổ sung về hợp đồng xây dựng địa phương được giữ nguyên.",
+   "hint": "Dùng cấu trúc 'There is (no/not a grain of) truth in...' để diễn tả tin đồn hoàn toàn sai sự thật.",
+   "translation": "Dịch: Hoàn toàn không có sự thật nào trong lời đồn về các hợp đồng xây dựng mới ở khu vực địa phương."
+  },
+  {
+   "id": "e5_7",
+   "number": 7,
+   "firstSentence": "Câu 7. A waiter spilled some soup over Hazel's new dress last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "Hazel had ______",
+   "answer": "Hazel had some soup spilled over her new dress by a waiter last night.",
+   "acceptedAnswers": [
+    "Hazel had some soup spilled over her new dress by a waiter last night.",
+    "some soup spilled over her new dress by a waiter last night.",
+    "Hazel had some soup spilt over her new dress by a waiter last night.",
+    "some soup spilt over her new dress by a waiter last night.",
+    "Hazel had a waiter spill some soup over her new dress last night.",
+    "a waiter spill some soup over her new dress last night."
+   ],
+   "explanation": "Cấu trúc 'have + tân ngữ + quá khứ phân từ' diễn tả sự việc xảy ra ngoài ý muốn với ai đó, tương đương nghĩa bị động của câu gốc. Có thể thêm 'by a waiter' để giữ tác nhân.",
+   "hint": "Dùng thể truyền khiến bị động 'have + object + V3/ed' (hoặc chủ động 'have + person + V0').",
+   "translation": "Dịch: Tối qua Hazel bị một nhân viên phục vụ làm đổ súp lên chiếc váy mới."
+  },
+  {
+   "id": "e5_8",
+   "number": 8,
+   "firstSentence": "Câu 8. It's quite likely that Jeremy was lying about what Eliot said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jeremy may ______",
+   "answer": "Jeremy may well have been lying about what Eliot said.",
+   "acceptedAnswers": [
+    "Jeremy may well have been lying about what Eliot said.",
+    "well have been lying about what Eliot said.",
+    "Jeremy may have been lying about what Eliot said.",
+    "have been lying about what Eliot said."
+   ],
+   "explanation": "'May well' nhấn mạnh khả năng xảy ra khá cao ('quite likely'). Dạng tiếp diễn hoàn thành 'have been lying' phản ánh đúng sắc thái 'was lying' trong câu gốc.",
+   "hint": "Dùng động từ khuyết thiếu 'may (well) + have + been + V-ing' để suy đoán về hành động đang diễn ra trong quá khứ.",
+   "translation": "Dịch: Có lẽ Jeremy đã nói dối về những gì Eliot nói."
+  },
+  {
+   "id": "e5_9",
+   "number": 9,
+   "firstSentence": "Câu 9. Complete secrecy was crucial to the success of the mission.",
+   "keyword": "",
+   "secondSentenceTemplate": "Without ______",
+   "answer": "Without complete secrecy, the mission wouldn't have succeeded.",
+   "acceptedAnswers": [
+    "Without complete secrecy, the mission wouldn't have succeeded.",
+    "complete secrecy, the mission wouldn't have succeeded.",
+    "Without complete secrecy, the mission would not have succeeded.",
+    "complete secrecy, the mission would not have succeeded.",
+    "Without complete secrecy, the mission wouldn't have been successful.",
+    "complete secrecy, the mission wouldn't have been successful.",
+    "Without complete secrecy, the mission would not have been successful.",
+    "complete secrecy, the mission would not have been successful.",
+    "Without complete secrecy, the mission wouldn't have been a success.",
+    "complete secrecy, the mission wouldn't have been a success.",
+    "Without complete secrecy, the mission would not have been a success.",
+    "complete secrecy, the mission would not have been a success."
+   ],
+   "explanation": "'Without complete secrecy' đóng vai trò mệnh đề 'if' trái quá khứ, nên mệnh đề chính dùng 'would(n't) have + V3/ed'. Các cách diễn đạt 'succeeded / been successful / been a success' đều đúng nghĩa.",
+   "hint": "Dùng 'Without + danh từ' kết hợp câu điều kiện loại 3 để giả định điều kiện trái với quá khứ.",
+   "translation": "Dịch: Nếu không có sự bảo mật tuyệt đối, nhiệm vụ đã không thể thành công."
+  },
+  {
+   "id": "e5_10",
+   "number": 10,
+   "firstSentence": "Câu 10. “Nothing will persuade us to invest in your project,” they told the young man.",
+   "keyword": "",
+   "secondSentenceTemplate": "They flatly ______",
+   "answer": "They flatly refused to invest in the young man's project.",
+   "acceptedAnswers": [
+    "They flatly refused to invest in the young man's project.",
+    "refused to invest in the young man's project.",
+    "They flatly refused to invest in the project of the young man.",
+    "refused to invest in the project of the young man."
+   ],
+   "explanation": "Trạng từ 'flatly' kết hợp với 'refuse to do something' chuyển hóa lời từ chối trực tiếp thành câu tường thuật súc tích. Sở hữu cách 'the young man's project' thay cho mệnh đề gốc.",
+   "hint": "Dùng 'flatly refuse to + V' để diễn tả sự từ chối thẳng thừng, dứt khoát.",
+   "translation": "Dịch: Họ thẳng thừng từ chối đầu tư vào dự án của chàng trai trẻ."
+  }
+ ]
+}

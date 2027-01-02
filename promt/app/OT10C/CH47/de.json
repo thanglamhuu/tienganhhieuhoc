@@ -1,0 +1,882 @@
+{
+ "lesson": "[Lai Châu] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Lai Châu",
+ "order": 47,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 năm học 2025–2026 của Sở GD&ĐT Lai Châu, môn Tiếng Anh chuyên (môn chuyên, dành cho thí sinh thi vào lớp chuyên Anh; thi ngày 27/5/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm lỗi sai, đọc điền cụm từ, đọc điền từ, đọc hiểu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Lai Châu 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “UBND TỈNH LAI CHÂU – SỞ GIÁO DỤC VÀ ĐÀO TẠO – ĐỀ THI CHÍNH THỨC (Đề thi có 06 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 NĂM HỌC 2025 - 2026, Môn thi: Tiếng Anh (môn chuyên), Thời gian: 150 phút, Ngày thi: 27/5/2025” → gắn nhãn chính thức, đúng là đề Tiếng Anh CHUYÊN (môn chuyên). Đề gốc không có phần nghe.",
+  "Tệp đề và tệp đáp án là bản scan không có lớp chữ: render từng trang (150–250 dpi) rồi chép tay; gạch chân câu 1–5 và 39–42 xem trên ảnh trang 1–2. Đề đánh số liên tục 1–80.",
+  "Đáp án theo “Đáp án – thang điểm” chính thức của Sở GD&ĐT Lai Châu (3 trang). Đã đối chiếu tự giải, không thấy câu đáp án nghi ngờ. Câu 73–80: đưa đáp án HDC (gồm các biến thể HDC cho: câu 75 they arrested him / he was arrested; câu 77 not having done / not doing) và vài biến thể tương đương hiển nhiên (73 thêm “them”, 74 “Due to the fact that…”, 76 “wish that”).",
+  "Bỏ dòng nguồn “(Adapted from …)” dưới các bài đọc. Giữ nguyên chữ của đề ở câu 17 (“students exchange program”), câu 23 (“hinderance”), câu 33 và câu 78 (“living condition”).",
+  "Bỏ X. Write a paragraph (khoảng 200 từ về ưu và nhược điểm của xu hướng du lịch đến các kỳ quan thiên nhiên, di tích lịch sử) vì là bài viết tự do. Còn 80 câu (1–80)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Lai Châu, môn Tiếng Anh (môn chuyên) (đề chính thức, thi ngày 27/5/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–5. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "brush<u>ed</u>",
+      "turn<u>ed</u>",
+      "disappear<u>ed</u>",
+      "believ<u>ed</u>"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "arriv<u>es</u>",
+      "bottl<u>es</u>",
+      "church<u>es</u>",
+      "countri<u>es</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "f<u>a</u>shion",
+      "occ<u>a</u>sion",
+      "n<u>a</u>tional",
+      "l<u>a</u>nguage"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "pa<u>th</u>way",
+      "<u>th</u>eater",
+      "wi<u>th</u>out",
+      "<u>th</u>icken"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "pr<u>e</u>tty",
+      "b<u>e</u>cause",
+      "b<u>e</u>tween",
+      "pres<u>e</u>ntation"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 6–10. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có trọng âm chính khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 6. Chọn từ có trọng âm chính khác.",
+     [
+      "destroy",
+      "appear",
+      "happen",
+      "provide"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Chọn từ có trọng âm chính khác.",
+     [
+      "rhino",
+      "effect",
+      "shadow",
+      "lifelong"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. Chọn từ có trọng âm chính khác.",
+     [
+      "musician",
+      "develop",
+      "romantic",
+      "functional"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Chọn từ có trọng âm chính khác.",
+     [
+      "quality",
+      "important",
+      "attention",
+      "terrific"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Chọn từ có trọng âm chính khác.",
+     [
+      "expertise",
+      "recipe",
+      "cinema",
+      "similar"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 11–28. Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 11. My sister ___ for this international organization since she moved to this city.",
+     [
+      "has worked",
+      "is working",
+      "worked",
+      "had worked"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. They have saved much money, so they ___ a new house in the center of Ha Noi city.",
+     [
+      "will buy",
+      "will have bought",
+      "had bought",
+      "are going to buy"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. ___ more carefully, he would not have had the accident yesterday.",
+     [
+      "If Peter drove",
+      "Had Peter driven",
+      "Only if Peter could drive",
+      "Unless Peter had driven"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. The teacher asked Nam and Ba ___ while their friends were playing football.",
+     [
+      "what they did",
+      "what they were doing",
+      "what they had done",
+      "what were they doing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. The boss ___ because he was always behind the deadlines.",
+     [
+      "threatened to dismiss him",
+      "advised him to dismiss",
+      "accused him of dismissing",
+      "congratulated him on dismissing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. The doctor ___ I have had a check-up with couldn't find anything wrong with my lungs.",
+     [
+      "whom",
+      "when",
+      "which",
+      "whose"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. Those ___ to join the students exchange program should have good knowledge of English.",
+     [
+      "are intending",
+      "intended",
+      "to intend",
+      "intending"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. Clearing forests for timber has resulted ___ the loss of biodiversity.",
+     [
+      "with",
+      "from",
+      "in",
+      "for"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. His letter is full of mistakes. He ___ the mistakes carefully before sending it.",
+     [
+      "must have checked",
+      "should have checked",
+      "could have checked",
+      "can have checked"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. John had kept his marriage a secret for years, but eventually the truth ___.",
+     [
+      "came out",
+      "came through",
+      "went out",
+      "turned out"
+     ],
+     "A"
+    ],
+    [
+     "Câu 21. Unfortunately, I've ___ a cold, so I won't be able to attend the party tonight.",
+     [
+      "come up with",
+      "cut down on",
+      "come down with",
+      "run out of"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. The actor was so nervous that he could only remember small ___ of dialogue.",
+     [
+      "shreds",
+      "pieces",
+      "patches",
+      "snatches"
+     ],
+     "D"
+    ],
+    [
+     "Câu 23. Employees who have a ___ are encouraged to discuss with the management.",
+     [
+      "hinderance",
+      "disturbance",
+      "disadvantage",
+      "grievance"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. If we want a good flat in New York, we have to pay through the ___ for it.",
+     [
+      "head",
+      "hand",
+      "nose",
+      "teeth"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. Some people like nothing better than to paint the town ___ at every opportunity, but I prefer to stay at home and watch cartoons.",
+     [
+      "blue",
+      "black",
+      "pink",
+      "red"
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. I will never forget ___ to the Royal Garden Party, where superb cuisines were served amid luxurious surroundings.",
+     [
+      "inviting",
+      "to invite",
+      "to be invited",
+      "being invited"
+     ],
+     "D"
+    ],
+    [
+     "Câu 27. It is true that everyone wants to make friends with John. He is ___ honest person.",
+     [
+      "a",
+      "an",
+      "the",
+      "this"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. Energy produced from fossil fuels can make our environment polluted, ___ the government encourages people to use energy generated from natural resources.",
+     [
+      "because",
+      "but",
+      "however",
+      "so"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Câu 29–38. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 29. In nursing, women tend to ___ men by four to one. (NUMBER)",
+     [
+      "outnumber"
+     ]
+    ],
+    [
+     "Câu 30. The ___ use of any fuel will save your money. (ECONOMY)",
+     [
+      "economical"
+     ]
+    ],
+    [
+     "Câu 31. He was kept in the hospital overnight as a ___ measure. (PRECAUTION)",
+     [
+      "precautionary"
+     ]
+    ],
+    [
+     "Câu 32. We were amazed at the ___ hospitality of the staff working in this hotel. (COMPARE)",
+     [
+      "incomparable"
+     ]
+    ],
+    [
+     "Câu 33. He is the bad manager in the factory, and everyone is in attempt to ___ him. (FAME)",
+     [
+      "defame"
+     ]
+    ],
+    [
+     "Câu 34. You can always rely on Barbara, who is very ___. (DEPEND)",
+     [
+      "dependable"
+     ]
+    ],
+    [
+     "Câu 35. We watch the news every day because it’s very ___. (INFORM)",
+     [
+      "informative"
+     ]
+    ],
+    [
+     "Câu 36. Many foreigners find that a holiday in Viet Nam can be ___ cheap. (SURPRISE)",
+     [
+      "surprisingly"
+     ]
+    ],
+    [
+     "Câu 37. I am thankful to my teacher whose ___ helps me to study better. (COURAGE)",
+     [
+      "encouragement"
+     ]
+    ],
+    [
+     "Câu 38. Many chemicals have a ___ effect on the environment. (DISASTER)",
+     [
+      "disastrous"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 39–42. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân (A, B, C hoặc D) cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 39. <u>The</u> company is planning to <u>carry on</u> a survey to gather feedback from customers <u>about</u> their satisfaction <u>with</u> the product.",
+     [
+      "The",
+      "carry on",
+      "about",
+      "with"
+     ],
+     "B"
+    ],
+    [
+     "Câu 40. All the candidates <u>for</u> the scholarship will be <u>equally</u> treated regardless <u>to</u> their sex, <u>or</u> age.",
+     [
+      "for",
+      "equally",
+      "to",
+      "or"
+     ],
+     "C"
+    ],
+    [
+     "Câu 41. The <u>interrogation</u>, <u>conducted</u> by the police <u>officers</u>, <u>have</u> lasted for several hours.",
+     [
+      "interrogation",
+      "conducted",
+      "officers",
+      "have"
+     ],
+     "D"
+    ],
+    [
+     "Câu 42. The teacher <u>changed</u> the <u>wording</u> of the text <u>to make</u> it more <u>comprehensive</u>.",
+     [
+      "changed",
+      "wording",
+      "to make",
+      "comprehensive"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 43–52. Đọc điền cụm từ / mệnh đề: A healthy lifestyle",
+   "instruction": "Đọc đoạn văn và chọn phương án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Living a healthy lifestyle is essential not only for maintaining physical well-being (43) ___. People who eat balanced meals, exercise regularly, and sleep adequately (44) ___. While genetics can influence our health, the choices we make each day play a far more significant role.\n\nA person who maintains a healthy routine is often more energetic, productive, and emotionally stable. For instance, consuming nutritious foods provides the body with the fuel it needs to function efficiently, (45) ___ as well as reduce stress levels. Moreover, those (46) ___ are less likely to suffer from chronic diseases.\n\nIn order to lead a healthier life, it’s important to build good habits, which include getting enough rest, drinking plenty of water, and finding time to relax. People adopt healthy habits (47) ___ and enjoy a better quality of life. Although it may seem difficult at first, (48) ___.\n\nThere are many reasons why individuals choose to change their lifestyle. Some do it (49) ___ that forces them to take actions, while others want to feel more confident (50) ___. Whatever the reason, (51) ___ when necessary and avoid falling back into old habits.\n\nUltimately, living healthily requires determination, commitment, and self-discipline. It involves caring for both your physical and mental well-being, (52) ___, and surrounding yourself with supportive individuals. When we treat our bodies with respect and make thoughtful choices, we give ourselves the best chance to thrive.",
+   "items": [
+    [
+     "Câu 43. Chỗ trống (43) ___",
+     [
+      "but develops mental state at all",
+      "but also raises emotional control",
+      "but it doesn’t help mental development",
+      "but also for improving mental health"
+     ],
+     "D"
+    ],
+    [
+     "Câu 44. Chỗ trống (44) ___",
+     [
+      "will not have chances to get healthier over time",
+      "are more likely to enjoy a longer, more fulfilling life",
+      "likely gain energy and increase body shapes",
+      "tend to detest longer and more rewarding years"
+     ],
+     "B"
+    ],
+    [
+     "Câu 45. Chỗ trống (45) ___",
+     [
+      "and although lifting emotions and energy",
+      "then boosting morale and physical health",
+      "while engaging in physical activity can boost mood",
+      "when increase happiness as well as health"
+     ],
+     "C"
+    ],
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "which are cutting off processed foods and avoiding low-sugar diets",
+      "that avoid unhealthy eating habits and consume sweetened drinks",
+      "who increase sugary items in their meals and eat processed meats",
+      "who cut down on processed food and stay away from sugary drinks"
+     ],
+     "D"
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "in order that they improve their daily lifestyle and social interaction,",
+      "so that they will increase the risk of illness and increase longevity,",
+      "so that they can prevent illness, increase longevity,",
+      "in order that they may not stay active, healthy, and maintain balance,"
+     ],
+     "C"
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "taking small effort consistently can truly result in a big difference",
+      "a little decision made today will eventually make a great result",
+      "starting sooner than later is often considered a huge step",
+      "making small changes over time can have a big impact"
+     ],
+     "D"
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "because of a medical condition",
+      "despite chronic symptoms",
+      "since a sudden injury came",
+      "thanks to a medical advice"
+     ],
+     "A"
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "or become a negative influence on their children",
+      "or encourage unhealthy habits in their children",
+      "or fail to be a role model for their children",
+      "or set a good example for their children"
+     ],
+     "D"
+    ],
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "it is helpful to imagine healthy ideas and break usual habits",
+      "it is necessary to prepare a plan and wait without guidance",
+      "it is recommended to accept changes slowly and avoid expert support",
+      "it is crucial to stick to a plan, seek professional advice"
+     ],
+     "D"
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "staying away from harmful influences",
+      "stay away from harmful influences",
+      "to stay away from harmful influences",
+      "stays away from harmful influences"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 53–62. Đọc điền từ: Neighbours",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Recent research has (53) ___ that a third of people in Britain have not met their next-door neighbors, and those who know each other (54) ___ speak. “Neighbors gossiping over garden fences and in the street was a common (55) ___ in the 1950s”, says Dr Carl, an expert on local communities. Now, (56) ___, longer hours spent working at the office, together with the Internet and satellite television, are eroding neighborhood (57) ___. “Poor neighborhoods once had strong kinship, but now prosperity buys privacy”, said Dr. Carl.\n\nProfessor John Luke, a social scientist at Cambridge University, has analyzed a large number of surveys. He found that in America and Britain the amount of time spent on social activity is decreasing. A third of people said they never spoke to their neighbors at all. Andrew Mayer, a strategy consultant, rents a large apartment in West London, with two flat mates, (58) ___ work in e-commerce. “We have a family of teachers upstairs and lawyers below, but our only contact comes (59) ___ letters relating to the communal facilities or complaints that we’ve not put out our bin bags properly”, said Mayer.\n\nThe (60) ___ of communities can have serious effects. Concerned at the rise in burglaries and acts of vandalism, the police have launched crime prevention (61) ___ such as Neighborhood Watch, (62) ___ on people who live in the same area to keep an eye on each other’s houses and report anything unusual.",
+   "items": [
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "revealed",
+      "conducted",
+      "displayed",
+      "exhibited"
+     ],
+     "A"
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "virtually",
+      "roughly",
+      "nearly",
+      "barely"
+     ],
+     "D"
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "outlook",
+      "view",
+      "sight",
+      "vision"
+     ],
+     "C"
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "therefore",
+      "however",
+      "in addition",
+      "moreover"
+     ],
+     "B"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "strings",
+      "joints",
+      "ties",
+      "laces"
+     ],
+     "C"
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "that",
+      "whose",
+      "which",
+      "who"
+     ],
+     "D"
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "from",
+      "via",
+      "in",
+      "on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "breakout",
+      "breakthrough",
+      "breakaway",
+      "breakdown"
+     ],
+     "D"
+    ],
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "assaults",
+      "ideas",
+      "schemes",
+      "raids"
+     ],
+     "C"
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "asking",
+      "calling",
+      "inviting",
+      "trying"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 63–72. Đọc hiểu: Volunteering and mental health",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "New research suggests that volunteers aren’t just helping the communities they serve. People who volunteer actually experience a **boost** in their mental health - good news at a time when more than a third of Americans are experiencing symptoms of anxiety or depression.\n\nIn a study published this year in the Journal of Happiness Studies, researchers examined data from nearly 70,000 research participants in the United Kingdom, who received surveys about their volunteering habits and their mental health, including their concerns in everyday life, every two years from 1996 to 2014.\n\nCompared to people who didn’t volunteer, people who had volunteered in the past year were more **satisfied** with their lives and rated their overall health as better. Additionally, the researchers found that people who volunteered more frequently experienced greater benefits: Those who volunteered at least once a month reported better mental health than participants who volunteered infrequently or not at all.\n\nBut does volunteering make people happy, or are happy people simply more likely to volunteer? The researchers found the same results even when **they** considered participants’ initial levels of well-being before they started volunteering. In other words, people who started to volunteer became happier over time.\n\nAlthough it’s true that people who are happier do tend to spend more time volunteering, the current study suggests that you don’t need to already feel happy in order to benefit from it. In fact, some research suggests that people who start out with lower levels of well-being may even get a bigger boost from volunteering.\n\nWhy does volunteering support our mental health? According to Ricky Lawton, associate director at Simetrica Research Consultancy and lead author of the paper, a combination of factors is likely at play. First, volunteering appears to be intrinsically rewarding - when we help others, we tend to experience what researchers call a “warm glow.” Second, volunteering is likely to help boost our sense of social connection. In particular, for older adults, volunteering can be a way to stay connected with others after retirement.\n\nFinally, volunteering can be a way to build professional skills and try out leadership opportunities, which is especially relevant to young adults. In the current study, the researchers found that participants ages 16-24 and 55-74 were especially likely to benefit from volunteering, perhaps because of the opportunity to build social connections and new skills.",
+   "items": [
+    [
+     "Câu 63. Which of the following can be the best title for the passage?",
+     [
+      "How Volunteering Helps Volunteers Themselves",
+      "What is Volunteer Work?",
+      "Volunteers in the USA",
+      "Volunteers: Their Impact on Communities"
+     ],
+     "A"
+    ],
+    [
+     "Câu 64. The word “boost” in paragraph 1 is CLOSEST in meaning to ___.",
+     [
+      "loss",
+      "pain",
+      "explanation",
+      "improvement"
+     ],
+     "D"
+    ],
+    [
+     "Câu 65. What did the researchers find about the relationship between happiness and volunteering?",
+     [
+      "Only happy people tend to volunteer.",
+      "Volunteering has no impact on happiness.",
+      "Volunteering makes people unhappy.",
+      "Volunteering can increase happiness over time."
+     ],
+     "D"
+    ],
+    [
+     "Câu 66. The word “they” in paragraph 4 refers to ___.",
+     [
+      "people who did not volunteer",
+      "people who volunteered",
+      "researchers",
+      "happy people"
+     ],
+     "C"
+    ],
+    [
+     "Câu 67. What is one reason why volunteering might support mental health, according to Ricky Lawton?",
+     [
+      "Volunteers receive financial rewards.",
+      "Volunteering helps people become famous.",
+      "Volunteers experience a sense of responsibility.",
+      "Volunteering helps volunteers come into contact with others."
+     ],
+     "D"
+    ],
+    [
+     "Câu 68. What did the study find about people’s initial well-being levels and volunteering?",
+     [
+      "People with high well-being levels volunteer more.",
+      "People with low well-being levels avoid volunteering.",
+      "Volunteering only benefits those with high well-being.",
+      "Volunteering can benefit people regardless of initial well-being."
+     ],
+     "D"
+    ],
+    [
+     "Câu 69. Why might volunteering be relevant to young adults?",
+     [
+      "to earn money",
+      "to avoid social connections",
+      "to spend more time at home",
+      "to learn new skills"
+     ],
+     "D"
+    ],
+    [
+     "Câu 70. The word “satisfied” in paragraph 3 is OPPOSITE in meaning to ___.",
+     [
+      "content",
+      "pleased",
+      "discontented",
+      "fulfilled"
+     ],
+     "C"
+    ],
+    [
+     "Câu 71. According to the passage, which of the following statements is NOT true?",
+     [
+      "Volunteering may improve the mental health of those who participate.",
+      "The study involved a large number of participants in the United Kingdom.",
+      "Participants in the study were surveyed annually about their volunteering habits.",
+      "Volunteering can help older adults maintain social connections after retirement."
+     ],
+     "C"
+    ],
+    [
+     "Câu 72. Which of the following can be inferred from the passage?",
+     [
+      "People in the United Kingdom are more likely to volunteer than people in the United States.",
+      "Feeling happy is a prerequisite for experiencing the benefits of volunteering.",
+      "Volunteering can boost mental health by making people feel good and more connected.",
+      "Younger adults tend to experience fewer benefits from volunteering compared to older adults."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 73–80. Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi dạng của từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 73. The complicated instructions confused the students. (IMPOSSIBLE)\n→ The complicated instructions ___ to understand.",
+     "The complicated instructions",
+     [
+      "The complicated instructions made it impossible for the students to understand.",
+      "The complicated instructions made it impossible for the students to understand them."
+     ]
+    ],
+    [
+     "Câu 74. The company faced significant losses because the market downturn was unexpected. (DUE)\n→ Due ___ significant losses.",
+     "Due",
+     [
+      "Due to the unexpected market downturn, the company faced significant losses.",
+      "Due to the fact that the market downturn was unexpected, the company faced significant losses."
+     ]
+    ],
+    [
+     "Câu 75. A short time after he was released from prison, they arrested him again. (WHEN)\n→ Hardly ___ him again.",
+     "Hardly",
+     [
+      "Hardly had he been released from prison when they arrested him again.",
+      "Hardly had he been released from prison when he was arrested again."
+     ]
+    ],
+    [
+     "Câu 76. Do you ever regret not going to university? (WISH)\n→ Do you ___ to university?",
+     "Do you",
+     [
+      "Do you ever wish you had gone to university?",
+      "Do you ever wish that you had gone to university?"
+     ]
+    ],
+    [
+     "Câu 77. “I’m sorry. I didn’t do the homework,” Linh said to her teacher. (APOLOGIZED)\n→ Linh ___ the homework.",
+     "Linh",
+     [
+      "Linh apologized to her teacher for not having done the homework.",
+      "Linh apologized to her teacher for not doing the homework."
+     ]
+    ],
+    [
+     "Câu 78. The growth in the economy makes people's living condition better. (MORE)\n→ The ___ living condition is.",
+     "The",
+     [
+      "The more the economy grows, the better people's living condition is."
+     ]
+    ],
+    [
+     "Câu 79. The company will not tolerate any unethical behavior from its employees. (CIRCUMSTANCES)\n→ Under ___ from its employees.",
+     "Under",
+     [
+      "Under no circumstances will the company tolerate any unethical behavior from its employees."
+     ]
+    ],
+    [
+     "Câu 80. They think that he was born into a poor family in the countryside. (HAVE)\n→ He ___ in the countryside.",
+     "He",
+     [
+      "He is thought to have been born into a poor family in the countryside."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E4": {},
+  "E3": {
+   "18": {
+    "answer": "D",
+    "check": "",
+    "hint": "Xét quan hệ giữa hai vế: vế đầu nêu vấn đề, vế sau nêu hành động của chính phủ – đó là nguyên nhân–kết quả hay tương phản?",
+    "explain": "Vế đầu nêu **nguyên nhân** (năng lượng hóa thạch gây ô nhiễm), vế sau là **kết quả** (chính phủ khuyến khích dùng năng lượng từ tài nguyên thiên nhiên) → dùng **so**. *because* đảo ngược quan hệ nhân–quả; *but* chỉ tương phản, không hợp nghĩa; *however* là trạng từ, không nối hai mệnh đề chỉ bằng dấu phẩy.",
+    "vi": "Năng lượng tạo ra từ nhiên liệu hóa thạch có thể làm ô nhiễm môi trường, vì vậy chính phủ khuyến khích người dân dùng năng lượng từ tài nguyên thiên nhiên."
+   }
+  },
+  "E7": {
+   "7": {
+    "answer": "B",
+    "check": "",
+    "hint": "Chỗ trống cần giới từ chỉ phương tiện/con đường mà sự liên lạc diễn ra.",
+    "explain": "*our only contact comes* **via** *letters* = sự liên lạc duy nhất của chúng tôi là **thông qua** những lá thư. **via** chỉ phương tiện, kênh truyền đạt. *from* chỉ nguồn gốc, không hợp với danh từ *contact* (sự liên lạc giữa hai bên); *in*, *on* không tạo nghĩa phù hợp.",
+    "vi": "Nhưng sự liên lạc duy nhất của chúng tôi là qua những lá thư về các tiện ích chung hoặc lời phàn nàn rằng chúng tôi để túi rác không đúng cách."
+   }
+  }
+ }
+}

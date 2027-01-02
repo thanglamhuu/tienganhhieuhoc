@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Nam] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Nam",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Quảng Nam năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (khóa thi ngày 03–05/6/2025): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, đồng nghĩa – trái nghĩa, dạng từ, tìm và sửa lỗi, đọc điền từ, đọc hiểu, điền một từ, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part 1 (câu 22–32). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Part 2 (câu 33–36). Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Two – Part 3 (câu 37–44). Dạng đúng của từ: Take care in the sun"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Two – Part 4 (câu 45–50). Tìm và sửa lỗi sai trong đoạn văn: A difference of opinion"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Three – Part 1 (câu 51–60). Đọc điền từ: Burglars beware! Don't touch the food"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Three – Part 2 (câu 61–67). Đọc hiểu: Global warming"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Three – Part 3 (câu 68–75). Điền một từ vào đoạn văn: A start in sailing"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Section Four – Part 1 (câu 76–80). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section Four – Part 2 (câu 81–85). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

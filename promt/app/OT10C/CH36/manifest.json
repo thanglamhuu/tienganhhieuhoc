@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bến Tre] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bến Tre",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT Chuyên Bến Tre năm học 2025–2026, môn Tiếng Anh (chuyên): ngữ âm, từ vựng – ngữ pháp, giao tiếp, đồng nghĩa – trái nghĩa, dạng đúng của từ, điền một từ, chọn cụm từ điền vào đoạn văn, đọc hiểu và viết lại câu với từ cho sẵn; đề gốc 120 phút, trên web không có phần nghe (đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section II – Phonetics (câu 1–5). Phát âm và trọng âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 1 (câu 1–10). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 2 (câu 11–15). Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 3 (câu 16–25). Dạng đúng của từ: The book"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section IV – Part 1 (câu 1–10). Điền một từ vào đoạn văn: Global warming and rising seas"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section IV – Part 2 (câu 1–5). Chọn cụm từ điền vào đoạn văn: Libraries"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section IV – Part 3 (câu 1–5). Đọc hiểu: Singapore’s cultural life"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section IV – Part 3 (câu 6–10). Đọc hiểu: American food"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section V – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

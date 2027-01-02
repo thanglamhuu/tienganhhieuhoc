@@ -1,0 +1,102 @@
+{
+ "title": "Viết – Part 1 (câu 76–80). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 76. “I didn't break the vase, Mum.”, Peter said.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter denied ______",
+   "answer": "Peter denied breaking the vase.",
+   "acceptedAnswers": [
+    "Peter denied breaking the vase.",
+    "breaking the vase.",
+    "Peter denied having broken the vase.",
+    "having broken the vase.",
+    "Peter denied that he had broken the vase.",
+    "that he had broken the vase.",
+    "Peter denied that he broke the vase.",
+    "that he broke the vase."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Sơn La, môn Tiếng Anh (Bài thi Chuyên) (đề chính thức, thi ngày 02/06/2025)\nCấu trúc 'deny + V-ing / having + V3/ed' (hoặc 'deny (that) + mệnh đề') diễn đạt việc phủ nhận đã làm gì trong quá khứ.",
+   "hint": "Dùng động từ deny theo sau bởi danh động từ (hoặc mệnh đề that) ở thì lùi phù hợp.",
+   "translation": "Dịch: Peter phủ nhận đã làm vỡ chiếc bình."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 77. You've already been late three times this week.",
+   "keyword": "",
+   "secondSentenceTemplate": "This is not ______",
+   "answer": "This is not the first time you have been late this week.",
+   "acceptedAnswers": [
+    "This is not the first time you have been late this week.",
+    "the first time you have been late this week.",
+    "This isn't the first time you have been late this week.",
+    "This is not the first time you've been late this week.",
+    "the first time you've been late this week.",
+    "This isn't the first time you've been late this week."
+   ],
+   "explanation": "Mẫu câu 'This is not the first time + mệnh đề hiện tại hoàn thành' dùng để nhấn mạnh điều gì đó đã xảy ra lặp lại trước đây.",
+   "hint": "Dùng cấu trúc 'This is (not) the first time + S + have/has + V3/ed' với hiện tại hoàn thành.",
+   "translation": "Dịch: Đây không phải lần đầu tiên tuần này bạn đi trễ."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 78. You didn't think carefully enough before you decided.",
+   "keyword": "",
+   "secondSentenceTemplate": "You should ______",
+   "answer": "You should have thought more carefully before you decided.",
+   "acceptedAnswers": [
+    "You should have thought more carefully before you decided.",
+    "have thought more carefully before you decided.",
+    "You should have thought more carefully before deciding.",
+    "have thought more carefully before deciding.",
+    "You should have thought carefully enough before you decided.",
+    "have thought carefully enough before you decided.",
+    "You should have thought carefully enough before deciding.",
+    "have thought carefully enough before deciding."
+   ],
+   "explanation": "Cấu trúc 'should have + V3/ed' diễn tả điều lẽ ra nên làm trong quá khứ nhưng đã không làm; thêm 'more carefully' để tương đương với 'not carefully enough'.",
+   "hint": "Dùng 'should have + V3/ed' kết hợp trạng từ so sánh hơn 'more carefully' để phê bình hành động quá khứ.",
+   "translation": "Dịch: Lẽ ra bạn nên suy nghĩ kỹ hơn trước khi quyết định."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 79. A skillful mechanic repaired our car yesterday.",
+   "keyword": "",
+   "secondSentenceTemplate": "We got our car ______",
+   "answer": "We got our car repaired by a skillful mechanic yesterday.",
+   "acceptedAnswers": [
+    "We got our car repaired by a skillful mechanic yesterday.",
+    "repaired by a skillful mechanic yesterday.",
+    "We got our car repaired by a skilful mechanic yesterday.",
+    "repaired by a skilful mechanic yesterday."
+   ],
+   "explanation": "Cấu trúc 'get something done (by someone)' nhấn mạnh chủ ngữ nhờ hoặc có người khác thực hiện hành động cho mình, giữ nguyên thì quá khứ đơn.",
+   "hint": "Dùng thể truyền khiến bị động 'get + tân ngữ + V3/ed' kèm cụm 'by + tác nhân'.",
+   "translation": "Dịch: Hôm qua chúng tôi đã nhờ một thợ cơ khí lành nghề sửa xe."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 80. If I hadn't made that mistake, I would have won the prize.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had it ______",
+   "answer": "Had it not been for that mistake, I would have won the prize.",
+   "acceptedAnswers": [
+    "Had it not been for that mistake, I would have won the prize.",
+    "not been for that mistake, I would have won the prize.",
+    "Had it not been for my mistake, I would have won the prize.",
+    "not been for my mistake, I would have won the prize."
+   ],
+   "explanation": "Cấu trúc 'Had it not been for + N, S + would have + V3/ed' là dạng đảo ngữ trang trọng của 'If it hadn't been for + N', mang nghĩa 'nếu không nhờ/vì...'.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 3 với cụm 'Had it not been for + danh từ'.",
+   "translation": "Dịch: Nếu không vì sai lầm đó, tôi đã giành được giải thưởng."
+  }
+ ]
+}

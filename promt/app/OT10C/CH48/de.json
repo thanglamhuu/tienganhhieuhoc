@@ -1,0 +1,857 @@
+{
+ "lesson": "[Nam Định] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nam Định",
+ "order": 48,
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên tỉnh Nam Định năm học 2025–2026, môn Tiếng Anh (đề chuyên) – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, sắp xếp hội thoại, dạng đúng của từ, cụm động từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (trên web không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Nam Định 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO NAM ĐỊNH – ĐỀ CHÍNH THỨC – ĐỀ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025-2026, Môn: Tiếng Anh (Đề chuyên), Thời gian làm bài: 150 phút, Đề thi gồm 10 trang” → gắn nhãn chính thức, đúng là đề Tiếng Anh CHUYÊN. Đề không in ngày thi, không in mã đề.",
+  "Tệp đề và hướng dẫn chấm là bản scan không có lớp chữ: render từng trang (150 dpi) rồi chép tay, đối chiếu bản chép lại trong lời giải tham khảo. Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Đáp án theo HƯỚNG DẪN CHẤM (2 trang, kèm đề; tệp không in tiêu đề Sở nhưng nội dung khớp đề, thang điểm 10 – coi là HDC của Sở). Reading III câu 4: Sở ghi C, giữ nguyên, thêm ⚠️ (B mới khớp đoạn văn; lời giải tham khảo cũng chọn B).",
+  "Writing: đưa đáp án HDC và các biến thể HDC (for not waiting / for not having waited; hatred for / of; (quite) a name for) cùng vài biến thể tương đương hiển nhiên (staff's hatred…, if she'd known, breathe new life, will breathe, handed on to). HDC câu 4 in “dotcor” → chép đúng “doctor”; đề in “The team leader”, HDC in “teamleader” → theo đề.",
+  "Reading IV Task 1 (chọn tiêu đề I–VIII) soạn dạng điền số La Mã (8 tiêu đề, không làm trắc nghiệm được); danh sách tiêu đề đặt cuối bài đọc. Task 2 (Yes/No/Not Given) làm bài riêng, không kèm lại đoạn văn (một exercise một passage).",
+  "Giữ nguyên chữ của đề dù có chỗ lạ: bài RNLI “an independent organisation of government control”, “mari-time”, “acknowledged people as being”; bài toys câu cuối “…study science and engineering (10) ___ at university this year are women” (đề in thiếu một đoạn so với bài gốc, không ảnh hưởng chọn đáp án); bài Herbs and drugs “The main difference between herbs and drugs are specific chemicals…”, “Even though drugs … are heavily processed …”; bài The Lost City “Ollantaytamboo”, “and passes through”. Sửa lỗi gõ hiển nhiên: “Urumba” → “Urubamba”, “Andres” → “Andes”, “patent’s” → “patient’s” (câu 2 Reading III), “under-and overdose” → “under- and overdose”. Bỏ các dòng “(Adapted from …)”.",
+  "Bỏ PART A. LISTENING (4 phần, 25 câu) vì không có file nghe. Bỏ Writing III (bài luận khoảng 250 từ: thất bại hay thành công là người thầy tốt hơn) vì là bài viết tự do.",
+  "Sửa lỗi in E10 câu 5: Lỗi in 'not until in April, 1913' → bỏ 'in' và dấu phẩy; đáp án YES không đổi."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)",
+   "4": "⚠️ Đáp án của Sở ghi C; theo đoạn 2, điểm khác nhau chính là thuốc tây gồm các hóa chất tinh khiết, một số hoàn toàn tổng hợp, nên B (thuốc ít nhất một phần là tổng hợp, thảo dược là tự nhiên) khớp bài hơn; C không phải ý bài nêu là khác biệt chính."
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Nam Định, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Grammar and Vocabulary – I (câu 1–19). Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Many people chose to stay in hostels during their vacation, ___ a few adventurous travelers who preferred camping.",
+     [
+      "prior to",
+      "on behalf of",
+      "except for",
+      "with regard to"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. ___ is a strong, dangerous wind that forms itself into an upside-down spinning cone and is able to destroy buildings as it moves across the ground.",
+     [
+      "Typhoon",
+      "Hurricane",
+      "Storm",
+      "Tornado"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. It’s not easy to make Lisa furious. The girl is very gentle by ___.",
+     [
+      "herself",
+      "nature",
+      "personality",
+      "reaction"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Artificial Intelligence encourages ___ to support individuals in every field of life.",
+     [
+      "being multitasked",
+      "multitasking",
+      "to multitask",
+      "to be multitasked"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Some teens today often deal with a ___, which leaves little time for rest.",
+     [
+      "school busy schedule",
+      "schedule busy school",
+      "busy schedule school",
+      "busy school schedule"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. A recent survey has shown that two-fifths of the soldiers ___ in the battle last year.",
+     [
+      "were lost",
+      "have lost",
+      "loses",
+      "was lost"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The population of our city today is ___ before 1975.",
+     [
+      "as 60% much as",
+      "60% as much as",
+      "60% as much as that",
+      "more 60% than that"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. The monk insisted that the tourists ___ the temple until they had removed their shoes.",
+     [
+      "not enter",
+      "enter",
+      "entered",
+      "didn't enter"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. These local ___ can make very beautiful traditional conical hats.",
+     [
+      "policemen",
+      "electricians",
+      "firefighters",
+      "artisans"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. You know the traffic is really bad today. That ___ be the reason why Anna is so late.",
+     [
+      "will",
+      "must",
+      "would",
+      "shall"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. \"Had you forgotten about our wedding anniversary?\" - \"Of course not! I’ve ___ a table at Septime restaurant for this evening.\"",
+     [
+      "saved",
+      "maintained",
+      "reserved",
+      "stored"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. The American Academy of Dermatology recommends ___ SPF of 30 or higher, and Dr. Engelman cautions that the product needs to be applied generously and in all areas exposed to the sun.",
+     [
+      "the",
+      "an",
+      "a",
+      "Ø"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. She ___ a 20-minute workout every morning to keep fit and stay healthy.",
+     [
+      "makes",
+      "keeps",
+      "does",
+      "takes"
+     ],
+     "C"
+    ],
+    [
+     "Câu 14. It was an awkward situation, and so there was a great silence from ___ ends of the telephone line, since neither person could find anything to say.",
+     [
+      "both",
+      "all",
+      "every",
+      "each"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. ___ advised on what and how to prepare for the interview, he might have got the job.",
+     [
+      "Had he been",
+      "If he had",
+      "Unless he had been",
+      "Were he to be"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. Changes in attitudes, family values, generational status can occur in both the majority and minority cultures as the two interact; however, ___ one culture dominates.",
+     [
+      "rarely",
+      "occasionally",
+      "specially",
+      "typically"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. It was Mrs. Norton, the accountant in our company ___ recommendation I booked our holiday at this hotel.",
+     [
+      "with whom",
+      "on whose",
+      "for whom",
+      "from which"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. There could be an argument that the most significant virtue of a popular democracy is not the right to take part in the selection of leaders, ___ our importance in the scheme of things.",
+     [
+      "but rather its affirmation in terms of",
+      "but instead of that, it's affirming",
+      "but rather is the affirmation of",
+      "but rather that it affirms"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. If you think you are right, then ___. Don't let him bully you into changing your mind.",
+     [
+      "stand your ground",
+      "hit it off",
+      "kick the bucket",
+      "give the green light"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Grammar and Vocabulary – I (câu 20). Sắp xếp đoạn hội thoại",
+   "instruction": "Chọn cách sắp xếp hợp lý nhất các lời thoại để tạo thành đoạn hội thoại có nghĩa.",
+   "items": [
+    [
+     "Câu 20. a. Harrison: \"Yeah, I really needed to unwind after such a stressful week at work.\"\nb. Alice: \"Did you do anything fun this weekend?\"\nc. Alice: \"I'm happy to hear that! What did you do?\"\nd. Alice: \"That sounds like a perfect way to let your hair down!\"\ne. Harrison: \"I went hiking in the mountains. The fresh air was amazing.\"\nf. Harrison: \"It really was! I even found a quiet and peaceful spot by a waterfall. I felt so rejuvenated.\"",
+     [
+      "c – b – a – e – d – f",
+      "c – e – d – b – a – f",
+      "b – d – a – e – c – f",
+      "b – a – c – e – d – f"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Grammar and Vocabulary – II (câu 1–5). Dạng đúng của từ: The RNLI",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống. (0) làm mẫu: DEPEND → independent.",
+   "passage": "**The RNLI**\n\nThe RNLI (Royal National Lifeboat Institution) is an (0) *independent* (DEPEND) organisation of government control, dedicated to saving lives at sea. The RNLI has an active fleet of several hundred lifeboats around the length and (1) ___ (BROAD) of Britain’s coastline.\n\nSince it was founded in 1824, the RNLI has had an extremely significant impact on mari-time safety, saving over 130,000 lives.\n\nBecause the RNLI is not funded by the government, it relies on the (2) ___ (GOOD) of the public to cover its costs, its income coming from membership fees and charitable donations. Some people have raised objections to this, saying that such an (3) ___ (VALUE) service should be government-funded.\n\nThe lifeboat crews are almost all volunteers. They are generally acknowledged people as being (4) ___ (EXAMPLE) in their (5) ___ (SELF), frequently putting their lives at risk to save others.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (BROAD)",
+     [
+      "breadth"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (GOOD)",
+     [
+      "goodwill"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (VALUE)",
+     [
+      "invaluable"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (EXAMPLE)",
+     [
+      "exemplary"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (SELF)",
+     [
+      "selflessness"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Grammar and Vocabulary – III (câu 1–5). Cụm động từ",
+   "instruction": "Điền dạng đúng của MỘT cụm động từ cho sẵn vào mỗi câu; mỗi cụm dùng một lần, có HAI cụm thừa: get by, turn down, go over, take off, dip into, get off, take in.",
+   "items": [
+    [
+     "Câu 1. I saw Martin ___ the bus and go straight home.",
+     [
+      "get off"
+     ]
+    ],
+    [
+     "Câu 2. I think you have to explain it all again. It’s far too complicated to ___ all at once.",
+     [
+      "take in"
+     ]
+    ],
+    [
+     "Câu 3. It’s not the sort of book you’d want to read from cover to cover, but it’s quite interesting to ___ some pages now and then.",
+     [
+      "dip into"
+     ]
+    ],
+    [
+     "Câu 4. When your daughter goes abroad to study at the age of fifteen, she can hardly ___ on £100 a week.",
+     [
+      "get by"
+     ]
+    ],
+    [
+     "Câu 5. Did the committee ___ her application for admission?",
+     [
+      "turn down"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Grammar and Vocabulary – IV (câu 1–5). Tìm và sửa lỗi sai",
+   "instruction": "Mỗi câu có MỘT lỗi sai. Ô thứ nhất: từ sai, ô thứ hai: từ sửa. Ví dụ: People live in big cities often have trouble making friends → live → living.",
+   "items": [
+    [
+     "Câu 1. I wish he would listen to his mother, stop playing computer games, and paying more attention to his studies.\nLỗi: ___ → ___",
+     [
+      "paying",
+      "pay"
+     ]
+    ],
+    [
+     "Câu 2. If you have some sufficient knowledge of English, you can make yourself understand almost everywhere.\nLỗi: ___ → ___",
+     [
+      "understand",
+      "understood"
+     ]
+    ],
+    [
+     "Câu 3. Many living organisms depend largely on the environment for the satisfaction of its needs.\nLỗi: ___ → ___",
+     [
+      "its",
+      "their"
+     ]
+    ],
+    [
+     "Câu 4. You should be more respectable of other people’s points of view. Don’t embarrass someone if they are wrong.\nLỗi: ___ → ___",
+     [
+      "respectable",
+      "respectful"
+     ]
+    ],
+    [
+     "Câu 5. The seal, like the sea lion and the walrus, is a descendant of ancestors that once live on the land.\nLỗi: ___ → ___",
+     [
+      "live",
+      "lived"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – I (câu 1–10). Đọc điền từ: Toys for girls",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "If you want your daughter to succeed, buy her a toy construction set. That is the opinion from Britain’s foremost female engineers and scientists. Marie-Noelle Barton, who heads an Engineering Council campaign to encourage girls into science and engineering, maintains that some of Britain’s most successful women have had their careers (1) ___ by the toys they played with as children. Even girls who end (2) ___ nowhere near a microchip or microscope could benefit from a better (3) ___ of science and technology.\n\nIt’s a (4) ___ of giving them experience and confidence with technology so that when they are presented with a situation requiring (5) ___ technical knowledge, they feel they can handle it and don’t just (6) ___ defeat immediately, says Mrs Barton. “I believe that lots of girls feel unsure of themselves when it comes to technology. (7) ___, they might be losing out on jobs because they are reluctant even to apply for them.\n\nResearch recently carried out suggests that scientific and constructional toys should be (8) ___ to girls from an early age, otherwise the result is “socialization” into stereotypically female (9) ___, which may explain why relatively few girls study science and engineering (10) ___ at university this year are women, although this figure does represent an improvement on the 7% recorded some years ago.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "styled",
+      "shaped",
+      "built",
+      "modelled"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "in",
+      "by",
+      "on",
+      "up"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "hold",
+      "grasp",
+      "insight",
+      "realization"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "matter",
+      "situation",
+      "state",
+      "cause"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "little",
+      "few",
+      "some",
+      "any"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "allow",
+      "admit",
+      "receive",
+      "permit"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "However",
+      "Moreover",
+      "Otherwise",
+      "Therefore"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "accessible",
+      "feasible",
+      "reachable",
+      "obtainable"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "characters",
+      "parts",
+      "roles",
+      "states"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "options",
+      "alternatives",
+      "selections",
+      "preferences"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Reading – II (câu 1–5). Điền một từ vào đoạn văn: The pleasures of reading",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "“Read a book? There must be something better to do”. This phrase is heard more and more frequently as not only the desire but also the incentive to read declines. Young people nowadays are provided with too many alternatives (1) ___ reading for them to find a justification for actually sitting down and opening a book. Even in schools, where books have been the standard (2) ___ of storing and transmitting all types of knowledge for centuries, they are being replaced by the tools of the video and computer revolution. Why bother to turn a page when tapping a button or touching a screen, the same information can be flashed before your eyes within seconds? Even the act of reading (3) ___ is being revolutionized by the advent of portable Walkman-like devices which can store and display the texts of innumerable books without the reader having to turn a page. One wonders (4) ___ future generations will ever know the actual, physical pleasures of reading: the weight of the book itself, the rough or smooth texture of the paper, the soothing rustle of the pages, and the indescribable scent of old paper and ink which is much (5) ___ a perfume to the dedicated reader.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "means"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "itself"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "whether"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "like"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Reading – III (câu 1–10). Đọc hiểu: Herbs and drugs",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "**HERBS AND DRUGS**\n\nHerbs are different kinds of plants and plant parts that can be used for medicinal purposes. This can include the leaves, stems or roots, or seeds of the plant. Herbs have been important in traditional medicine for centuries, in both the East and the West. In Western medicine, they have largely been replaced by drugs. Herbal treatments are, however, still an **integral** part of Eastern medicine.\n\nThe main difference between herbs and drugs are specific chemicals in a pure form. Many modern drugs are derived from chemicals found in plants. One example is aspirin, which is made from a chemical extracted from the bark of the willow tree. Other drugs are entirely synthetic. Even though drugs that are derived from natural resources are heavily processed in order to purify and concentrate them. This allows drugs to be administered in very precise amounts. A little too much or not enough of certain drugs can have negative effects on the patients. Many drugs also produce negative effects even when taken in recommended dosage. The possibility of unexpected side-effects from drugs has led many people back to traditional medicine.\n\nThere are, however, disadvantages to herbal treatments, some of them serious. While the active chemicals in the herb may be known, it may not be clear what they really do, or if they're really effective at all. Because the active chemicals are not used alone, it is very difficult to determine the **proper** amount of treatment. Therefore, the risk of under- and overdose is higher than with drugs. A more serious problem is that certain herbal treatments may have no real medicinal effect, thus giving the patient a false sense of security. **This** is particularly harmful when the patient refuses treatment with modern drugs that could be effective.\n\nThere are even certain herbs that can cause side-effects, just like a drug. **[I]** One of these is ma-huang, which is taken to increase energy. **[II]** It has been known to cause damage to the heart and nervous system. Garlic and ginger are common elements in food that are also taken as herbal treatments, but they can be dangerous for people with diabetes. **[III]** In general, herbs are most dangerous when they are taken along with common drugs. This may happen in two ways: a patient decides to supplement his or her regular treatment with herbs, or a dishonest manufacturer adds modern drugs to a herbal treatment. **[IV]** In both cases, the results can be very serious.",
+   "items": [
+    [
+     "Câu 1. The word “integral” in the first paragraph is CLOSEST in meaning to ___.",
+     [
+      "harmful",
+      "famous",
+      "important",
+      "controversial"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. The word “this” in paragraph 3 refers to ___.",
+     [
+      "patients taking ineffective herbs instead of drugs.",
+      "patients having a false sense of security.",
+      "the risk of under- and overdose of a herbal treatment.",
+      "the patient’s belief that modern drugs are bad for you."
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Which of the following is OPPOSITE in meaning to “proper” in paragraph 3?",
+     [
+      "suitable",
+      "inappropriate",
+      "preferable",
+      "exact"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. What is the main difference between herbs and drugs according to the passage?",
+     [
+      "Drugs can cause side-effects, whereas herbs do not.",
+      "Drugs are at least partially synthetic, whereas herbs are natural.",
+      "Herbs are dangerous when taken in large amounts; drugs are safer.",
+      "Herbs can produce a false sense of security, whereas drugs do not."
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. According to the passage, when are herbs most dangerous?",
+     [
+      "When not taken under a doctor’s supervision.",
+      "When the patient refuses modern medicine.",
+      "When the dosage is not administered precisely.",
+      "When taken in combination with drugs."
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Which of the following best states the topic of the passage?",
+     [
+      "Patients are not educated enough to use herbal treatments.",
+      "Modern drugs are still a better choice than herbal treatments.",
+      "Modern medicine should use herbal treatments more in the future.",
+      "Herbal treatment can be helpful, but should be used with care."
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. In which paragraph does the writer mention the patients who should not take ginger or garlic as herbal treatments?",
+     [
+      "Paragraph 1",
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 2"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Which of the following is NOT mentioned in the passage?",
+     [
+      "Some herbal treatments are not effective in fighting diseases.",
+      "Modern doctors often do not approve of using herbs.",
+      "Herbal treatments can also produce side-effects.",
+      "Some manufacturers add drugs to herbs."
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. It can be inferred from the passage that ___.",
+     [
+      "The drug industry is better regulated than the herb industry.",
+      "People who use drugs instead of herbs recover more quickly.",
+      "The popularity of herbal treatment will decrease in the future.",
+      "The side-effects of drugs are more serious than those of herbs."
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Where in paragraph 4 does the following sentence best fit?\n*Certain herbs have also been known to be harmful for people suffering from asthma.*",
+     [
+      "[I]",
+      "[II]",
+      "[III]",
+      "[IV]"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Reading – IV Task 1 (câu 1–5). Chọn tiêu đề cho đoạn: The Lost City",
+   "instruction": "Chọn tiêu đề (I–VIII) phù hợp cho mỗi đoạn B–F; (0) Paragraph A – IV làm mẫu. Điền số La Mã.",
+   "passage": "**The Lost City**\n\n*An explorer’s encounter with the ruined city of Machu Picchu, the most famous icon of the Inca civilization*\n\n**A.** When the US explorer and academic Hiram Bingham arrived in South America in 1911, he was ready for what was to be the greatest achievement of his life: the exploration of the remote hinterland to the west of Cusco, the old capital of the Inca empire in the Andes mountains of Peru. His goal was to locate the remains of a city called the Vitcos, the last capital of the Inca civilization. Cusco lies on a high plateau at an elevation of more than 3,000 meters, and Bingham’s plan was to descend from this plateau along the valley of the Urubamba river and passes through an area of dramatic canyons and mountain ranges.\n\n**B.** When Bingham and his team set off down the Urubamba in late July, they had an advantage over travellers who had preceded them: a track had recently been blasted down the valley canyon to enable rubber to be brought up by mules from the jungle. Almost all previous travellers had left the river at Ollantaytamboo and taken a high pass across the mountains to rejoin the river lower down; thereby cutting a substantial corner, but also therefore never passing through the area around Machu Picchu.\n\n**C.** On 24 July they were a few days into the descent of the valleys. The day began slowly, with Bingham trying to arrange sufficient mules for the next stage of the trek. His companion showed no interest in accompanying him up the nearby hill to see some ruins that a local farmer, Melchor Arteaga, had told them about the night before. In his book Lost city of the Inca, he relates that he made the ascent without having the least expectation that he would find anything at the top.\n\n**D.** Bingham writes about the approach in vivid style in his book. First, as he climbs up the hill, he describes the ever-present possibility of deadly snakes, “capable of making considerable springs when in pursuit of their prey”, not that he sees any. Then, there’s a sense of mounting discovery as he comes across great sweeps of terraces, then a mausoleum, followed by monumental staircases, and, finally, the grand ceremonial buildings of Machu Picchu.\n\n**E.** We should remember, however, that Lost City of the Incas is a work of hindsight, not written until 1948, many years after his journey. His journal entries of the time reveal a much more gradual appreciation of his achievement. He spent the afternoon at the ruins noting down the dimensions of some of the buildings, then descended and rejoined his companions, to whom he seems to have said little about his discovery. At this stage, Bingham didn’t realise the extent of the importance of the site nor did he realise what use he could make of the discovery.\n\n**F.** However, soon after returning, it occurred to him that he could become famous from this discovery. When he came to write the National Geographic magazine article that broke the story to the world in April in 1913, he knew he had to produce a big idea. He asked himself if it could have been a birthplace of the very first Inca, Manco the Great, or it could also have been what the chroniclers described as “the last city of Incas”.\n\n---\n\n**List of headings:** I. Different accounts of the same journey · II. Bingham gains support · III. A common belief · IV. The aim of the trip · V. A dramatic description · VI. A new route · VII. Bingham publishes his theory · VIII. Bingham’s lack of enthusiasm\n\n(0) Paragraph A – **IV** (ví dụ)",
+   "items": [
+    [
+     "Câu 1. Paragraph B: ___",
+     [
+      "VI"
+     ]
+    ],
+    [
+     "Câu 2. Paragraph C: ___",
+     [
+      "VIII"
+     ]
+    ],
+    [
+     "Câu 3. Paragraph D: ___",
+     [
+      "V"
+     ]
+    ],
+    [
+     "Câu 4. Paragraph E: ___",
+     [
+      "I"
+     ]
+    ],
+    [
+     "Câu 5. Paragraph F: ___",
+     [
+      "VII"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Reading – IV Task 2 (câu 6–10). Yes / No / Not Given: The Lost City",
+   "instruction": "Dựa vào bài The Lost City ở bài trước, cho biết mỗi nhận định: YES (khớp với thông tin trong bài), NO (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "items": [
+    [
+     "Câu 6. Bingham went to South America in search of an Inca city.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Bingham chose a particular route down to the Urubamba valley because it was the most common route used by travellers.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. Bingham understood the significance of Machu Picchu as soon as he saw it.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Bingham returned to Machu Picchu in order to find evidence to support his theory.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. It was not until April 1913 that Bingham’s story in the National Geographic magazine article was publicized to the world.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Writing – I (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Ví dụ: Martin may not be very well, but he still manages to enjoy life. → Martin’s poor health doesn’t prevent him from enjoying life.",
+   "items": [
+    [
+     "Câu 1. The students have many complicated lessons. They have to study hard to achieve their goals.",
+     "The more",
+     [
+      "The more complicated lessons the students have, the harder they have to study to achieve their goals."
+     ]
+    ],
+    [
+     "Câu 2. “You should have waited for us” the team leader said to John.",
+     "The team leader criticised",
+     [
+      "The team leader criticised John for not waiting for them.",
+      "The team leader criticised John for not having waited for them."
+     ]
+    ],
+    [
+     "Câu 3. The staff hated the manager’s new policy so intensely that they went on strike.",
+     "So intense",
+     [
+      "So intense was the hatred for the manager's new policy that the staff went on strike.",
+      "So intense was the hatred of the manager's new policy that the staff went on strike.",
+      "So intense was the staff's hatred for the manager's new policy that they went on strike.",
+      "So intense was the staff's hatred of the manager's new policy that they went on strike."
+     ]
+    ],
+    [
+     "Câu 4. We were very much surprised to learn that Tim had become a doctor.",
+     "Much",
+     [
+      "Much to our surprise, Tim had become a doctor.",
+      "Much to our surprise, we learned that Tim had become a doctor."
+     ]
+    ],
+    [
+     "Câu 5. Her mother didn't prepare anything special because she didn't know her son’s friends were coming.",
+     "Her mother'd",
+     [
+      "Her mother'd have prepared something special if she had known her son's friends were coming.",
+      "Her mother'd have prepared something special if she'd known her son's friends were coming.",
+      "Her mother'd have prepared something special if she had known that her son's friends were coming."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Writing – II (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào KHÔNG QUÁ NĂM TỪ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Mr Conrad’s son is becoming quite well known as an artist. (NAME)\n→ Mr Conrad’s son is making ___ himself as an artist.",
+     "Mr Conrad's son is making",
+     [
+      "Mr Conrad's son is making quite a name for himself as an artist.",
+      "Mr Conrad's son is making a name for himself as an artist."
+     ]
+    ],
+    [
+     "Câu 2. Gold prices have risen sharply this year. (INCREASE)\n→ There ___ in the gold prices this year.",
+     "There",
+     [
+      "There has been a sharp increase in the gold prices this year."
+     ]
+    ],
+    [
+     "Câu 3. Critics are hoping the new director can bring some positive changes into the French film industry. (BREATHE)\n→ Critics are hoping the new ___ the French film industry.",
+     "Critics are hoping the new",
+     [
+      "Critics are hoping the new director can breathe life into the French film industry.",
+      "Critics are hoping the new director can breathe new life into the French film industry.",
+      "Critics are hoping the new director will breathe new life into the French film industry.",
+      "Critics are hoping the new director will breathe life into the French film industry."
+     ]
+    ],
+    [
+     "Câu 4. His shop has now stopped trading after making heavy losses. (BUSINESS)\n→ His shop has ___ after making heavy losses.",
+     "His shop has",
+     [
+      "His shop has gone out of business after making heavy losses."
+     ]
+    ],
+    [
+     "Câu 5. Each new generation is given the family jewels. (HANDED)\n→ The family jewels are ___ each new generation.",
+     "The family jewels are",
+     [
+      "The family jewels are handed down to each new generation.",
+      "The family jewels are handed on to each new generation."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E3": {},
+  "E4": {},
+  "E5": {},
+  "E7": {},
+  "E9": {},
+  "E1": {
+   "18": {
+    "answer": "C",
+    "check": "",
+    "hint": "Vế trước có dạng 'the virtue is not + danh từ'; vế sau sau 'but rather' cần song song với cấu trúc 'is + danh từ'.",
+    "explain": "Câu có khung *the most significant virtue ... is not the right to ..., but rather* **is the affirmation of** *our importance* – hai vế song song: *is not X, but rather is Y* (Y là cụm danh từ *the affirmation of our importance*). A sai vì *in terms of our importance* không hợp nghĩa; B thừa *instead of that, it's* gây gãy câu; D *that it affirms* là mệnh đề, không song song với cụm danh từ *the right to ...*.",
+    "vi": "Có thể lập luận rằng giá trị quan trọng nhất của một nền dân chủ đại chúng không phải là quyền tham gia lựa chọn lãnh đạo, mà đúng hơn là sự khẳng định tầm quan trọng của chúng ta trong trật tự mọi thứ."
+   }
+  }
+ }
+}

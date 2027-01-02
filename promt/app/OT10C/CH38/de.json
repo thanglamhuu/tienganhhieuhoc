@@ -1,0 +1,940 @@
+{
+ "lesson": "[Hà Nam] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Nam",
+ "order": 38,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Hà Nam) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, chia động từ, cụm động từ, điền một từ, đọc điền từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ phần nghe và đoạn văn tự luận).",
+ "source": "Đề chính thức Sở GD&ĐT Hà Nam 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “UBND TỈNH HÀ NAM – SỞ GIÁO DỤC VÀ ĐÀO TẠO – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 TRUNG HỌC PHỔ THÔNG NĂM HỌC 2025 - 2026, Môn: Tiếng Anh chuyên, Thời gian làm bài: 150 phút” → gắn nhãn chính thức. Đề ghi 10 trang, tệp scan có 9 trang: trang 10 chỉ là dòng kẻ viết đoạn văn, nội dung câu hỏi đầy đủ. Không in mã đề, ngày thi.",
+  "Tệp đề là bản scan không có lớp chữ: chép đề từ ảnh trang (150 dpi; phần phát âm xem ở 300 dpi để lấy đúng phần gạch chân).",
+  "Đáp án: chỉ có lời giải gợi ý của một trung tâm (không phải của Sở) → coi là đáp án tham khảo, đã tự giải lại từng câu. Đã sửa theo đáp án đúng: Reading Part II câu 5 (state, không phải manner: “In this state” = đang tức giận), câu 6 (Going: go over the top), câu 8 (stand: stand more chance); Reading Part IV đoạn 3 = F, đoạn 4 = B; Part IV (chia động từ) câu 1 = will be announced; Lexico Part III lỗi 8 là “satisfied” → not satisfied/unsatisfied/dissatisfied (theo mạch văn); Writing Part II câu 3 thêm “are said to”, câu 5 thêm “has given / seems to have given”.",
+  "Bỏ Section B Part I câu 5 (graduate / education / individual / credulous): cả bốn phần gạch chân “d” đều đọc /dʒ/, không có đáp án duy nhất.",
+  "Các phần đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ SECTION A. LISTENING (câu 1–20) vì không có file nghe. Bỏ Section E Part III (đoạn văn 180–200 từ về việc người trẻ nên đi du lịch để có thêm trải nghiệm) vì là bài viết tự do.",
+  "Sửa lỗi gõ hiển nhiên trong bài đọc chọn tiêu đề: “racing 50,000 across kilometers of ocean” → “50,000 kilometers across ocean”; “what he has anticipated” → “had anticipated”; “before I start” → “before I started”; “tend to motivated” → “tend to be motivated”; “Row on a boat” → “Rows on a boat”. Đoạn (Lexico Part III) giữ nguyên lỗi vì là bài tìm lỗi.",
+  "Reading Part IV: đáp án ghi dạng điền chữ cái A–H (ngân hàng từ) vì có 8 tiêu đề. Bổ sung biến thể cho câu điền từ / dạng từ / chia động từ / viết lại câu (misspelled/misspelt; deformity/deformation; widely/generally/universally; Thanks/Owing/Due; while/although/though/whilst; …).",
+  "Bỏ Reading Part II câu 6: Going/Being over the top đều có thể chấp nhận."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E13": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Hà Nam, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Section B – Phonetics – Part I (câu 1–4). Phát âm",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "suppos<u>ed</u>ly",
+      "mark<u>ed</u>ly",
+      "alleg<u>ed</u>ly",
+      "determin<u>ed</u>ly"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2.",
+     [
+      "n<u>ou</u>rish",
+      "fl<u>ou</u>rish",
+      "c<u>ou</u>rageous",
+      "s<u>ou</u>thern"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3.",
+     [
+      "rec<u>o</u>gnize",
+      "<u>o</u>pinion",
+      "ad<u>o</u>lescence",
+      "c<u>o</u>nflict"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4.",
+     [
+      "<u>ch</u>ampagne",
+      "<u>ch</u>ampion",
+      "para<u>ch</u>ute",
+      "mousta<u>che</u>"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Section B – Phonetics – Part II (câu 1–5). Trọng âm",
+   "instruction": "Chọn từ có trọng âm chính khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "cashier",
+      "brochure",
+      "hygiene",
+      "concrete"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2.",
+     [
+      "vacant",
+      "unique",
+      "wholesale",
+      "stagnant"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3.",
+     [
+      "inhabit",
+      "argument",
+      "counterpart",
+      "average"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4.",
+     [
+      "enthusiast",
+      "preferential",
+      "participant",
+      "infinitive"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5.",
+     [
+      "spectacular",
+      "admirable",
+      "characterize",
+      "accuracy"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Section C – Lexico and grammar – Part I (câu 1–10). Chọn đáp án đúng",
+   "instruction": "Chọn từ, cụm từ hoặc thành ngữ phù hợp nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. ___ any further information, please contact us at our office in Green Street.",
+     [
+      "Were you to require",
+      "Should you require",
+      "Required",
+      "Had you required"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The teacher suspected the student ___ cheating in examination.",
+     [
+      "on",
+      "about",
+      "in",
+      "of"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Although many people do not consider it harmful, alcohol is the ___ in the United States.",
+     [
+      "drug commonly abused most",
+      "most commonly abused drug",
+      "most abused commonly drug",
+      "commonly most abused drug"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The roof was damaged and water ___ from the ceiling in wet weather.",
+     [
+      "spilled",
+      "dropped",
+      "drained",
+      "dripped"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. He was so mean that he couldn't bear to ___ the smallest sum of money for the charity appeal.",
+     [
+      "pay off",
+      "part with",
+      "give in",
+      "let out"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. He was ___ devastated by the news.",
+     [
+      "utterly",
+      "extremely",
+      "deeply",
+      "immensely"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Rosa was so ___ of coming first in the contest that she did not even train for it.",
+     [
+      "objective",
+      "confident",
+      "satisfied",
+      "optimistic"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. A(n) ___ decision has been made and there is nothing we can do about it now.",
+     [
+      "lock and key",
+      "high and mighty",
+      "on and off",
+      "cut and dried"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. We don't want him to suspect we're giving him a surprise party. Make sure you don't ___.",
+     [
+      "break the ice",
+      "kick the bucket",
+      "spill the beans",
+      "sweep the board"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. The election results reflected people's growing ___ with the government.",
+     [
+      "hostility",
+      "negativity",
+      "distrust",
+      "disenchantment"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Section C – Lexico and grammar – Part II (câu 1–10). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. As the storm clouds gathered, we ___ packed our bags and left the campsite. (HURRY)",
+     [
+      "hurriedly"
+     ]
+    ],
+    [
+     "Câu 2. The workers who were ___ during the recession badly need help from the government. (SIZE)",
+     [
+      "downsized"
+     ]
+    ],
+    [
+     "Câu 3. A renewable resource is one that may be replaced overtime by natural process or is ___. (EXHAUST)",
+     [
+      "inexhaustible"
+     ]
+    ],
+    [
+     "Câu 4. The mining industry, one of the most important ___ of our economy, brings enormous profits to the country. (COMPOSE)",
+     [
+      "components"
+     ]
+    ],
+    [
+     "Câu 5. I don't care if you had had too much to drink. Your behavior last night was ___. (DEFEND)",
+     [
+      "indefensible"
+     ]
+    ],
+    [
+     "Câu 6. We eventually began the ___ task of sorting through his papers. (LABOR)",
+     [
+      "laborious"
+     ]
+    ],
+    [
+     "Câu 7. The meeting has been ___ arranged for 3 p.m. next Friday. (PROVIDE)",
+     [
+      "provisionally"
+     ]
+    ],
+    [
+     "Câu 8. They have ___ my name on this form: the first letter is L not R. (SPELL)",
+     [
+      "misspelled/misspelt"
+     ]
+    ],
+    [
+     "Câu 9. Alfred's irrational reactions may result from the inadequate ___ that he was given by his foster parents. (BRING)",
+     [
+      "upbringing"
+     ]
+    ],
+    [
+     "Câu 10. The slight ___ in his left hand was corrected by surgery. (FORM)",
+     [
+      "deformity/deformation"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Section C – Lexico and grammar – Part III (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn",
+   "instruction": "Đoạn văn có MƯỜI lỗi sai (chưa kể lỗi mẫu: believe → believed). Tìm từ sai và sửa lại; câu 1–10 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "It was once *believe* that being overweight was healthy, but nowadays few people subscribe with this viewpoint. While many people are fighting the battle to reduce weight, scientists are conducting studies concerned the appetite and how it is controlled by both emotional and biochemical factor. Some of the conclusions of these studies may give insights into how dealing with weight problems. For example, when several hundred people were asked about their eating habits in times of stress, 44 percent said they reacted to stressed situations by eating. Further investigations with both humans and animals indicated that it is not food that relieves tension but rather the act of chewing.\n\nA test in which subjects were blindfold showed that obese people have a keener sense of taste and crave for more flavorful food than non-obese people. When deprived of the variety and intensity of tastes, obese people are satisfied and consequently eat more to fulfill this need. Blood samples taken from people after they were shown a picture of food revealed that overweight people reacted with an increase in blood insulin, a chemical associated with appetite. This did not happen to averagely-weight people.\n\nIn another experiment, results showed that certain people have a specific, biologically induced hunger for carbohydrates. Eating carbohydrates raises the level of serotonin, a neurotransmission in the brain. Enough serotonin produces a sense of satiation, and hunger for carbohydrates subsides.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "with",
+      "to"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "concerned",
+      "concerning/which concern/that concern"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "factor",
+      "factors"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "dealing",
+      "to deal"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "stressed",
+      "stressful"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "blindfold",
+      "blindfolded"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "crave for",
+      "crave"
+     ]
+    ],
+    [
+     "Câu 8. Lỗi thứ 8: ___ → ___",
+     [
+      "satisfied",
+      "not satisfied/unsatisfied/dissatisfied"
+     ]
+    ],
+    [
+     "Câu 9. Lỗi thứ 9: ___ → ___",
+     [
+      "averagely",
+      "average"
+     ]
+    ],
+    [
+     "Câu 10. Lỗi thứ 10: ___ → ___",
+     [
+      "neurotransmission",
+      "neurotransmitter"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Section C – Lexico and grammar – Part IV (câu 1–5). Chia động từ",
+   "instruction": "Viết dạng đúng hoặc thì đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. It is expected that tax increases (announce) ___ in tomorrow's budget.",
+     [
+      "will be announced/are going to be announced/are to be announced"
+     ]
+    ],
+    [
+     "Câu 2. Under the tree (some students/ stand) ___ now.",
+     [
+      "are standing some students/some students are standing"
+     ]
+    ],
+    [
+     "Câu 3. We (cook) ___ all day for the party that evening and by 8 o'clock we still weren't ready.",
+     [
+      "had been cooking"
+     ]
+    ],
+    [
+     "Câu 4. (Buy) ___ a very nice bunch of flowers, he went straight to her house.",
+     [
+      "Having bought"
+     ]
+    ],
+    [
+     "Câu 5. But for his help, her project (not complete) ___ so successfully.",
+     [
+      "would not have been completed/wouldn't have been completed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Section C – Lexico and grammar – Part V (câu 1–10). Cụm động từ",
+   "instruction": "Điền vào mỗi câu một cụm động từ trong khung, đổi dạng nếu cần.",
+   "wordBank": [
+    "crack down on",
+    "bring in",
+    "die down",
+    "fall back on",
+    "wear out",
+    "see off",
+    "go over",
+    "catch on",
+    "track down",
+    "see through"
+   ],
+   "items": [
+    [
+     "Câu 1. The government is planning ___ a law banning hunting.",
+     [
+      "to bring in"
+     ]
+    ],
+    [
+     "Câu 2. Remember ___ your test paper to check for grammar and spelling mistakes.",
+     [
+      "to go over"
+     ]
+    ],
+    [
+     "Câu 3. You should always have an alternative plan to ___.",
+     [
+      "fall back on"
+     ]
+    ],
+    [
+     "Câu 4. The local authorities need to ___ illegal parking, in my opinion.",
+     [
+      "crack down on"
+     ]
+    ],
+    [
+     "Câu 5. He said he would make me a rich man, but I ___ him immediately.",
+     [
+      "saw through"
+     ]
+    ],
+    [
+     "Câu 6. I've been wearing these shoes for years and they're beginning to ___.",
+     [
+      "wear out"
+     ]
+    ],
+    [
+     "Câu 7. Traditional chefs in China are hoping their local specialties will ___ worldwide.",
+     [
+      "catch on"
+     ]
+    ],
+    [
+     "Câu 8. Unless these strong winds ___, I'm afraid we'll have to postpone our barbecue.",
+     [
+      "die down"
+     ]
+    ],
+    [
+     "Câu 9. The security forces hope to ___ the source of the information causing a political crisis.",
+     [
+      "track down"
+     ]
+    ],
+    [
+     "Câu 10. Helen is going to the airport to ___ some friends.",
+     [
+      "see off"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Section D – Reading – Part I (câu 1–10). Điền một từ vào đoạn văn: Computer skills in the office",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**Computer skills in the office**\n\nTo be successful in the business market, it is vital for a company to (1) ___ up with all the latest technological development. Nowadays it is (2) ___ accepted that running a company without computers, in particular, is virtually impossible. This is (3) ___ businesses are so keen to hire the best people available for their technology departments.\n\nApart from the needs of the technology department, it is important that almost all employees have some (4) ___ of familiarity with personal or desktop computers. (5) ___ if this involves no more than the completion of a basic computer course. However, (6) ___ all new things, most people will only become comfortable with using computers after practical experience.\n\n(7) ___ to computers, today's businesses are run and managed with far less difficulty than companies could hope to achieve in the past. For example, computers enable the organisation of huge amounts of information and greatly speed (8) ___ the preparation of documents and reports.\n\nIn short, (9) ___ the average businessperson has no need to be a technology expert, they are unlikely to get very far without at (10) ___ a basic knowledge of computers.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "keep"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "widely/generally/universally"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "why"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "degree/level"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "Even"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "like"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "Thanks/Owing/Due"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "up"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "while/although/though/whilst"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "least"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Section D – Reading – Part II (câu 1–10). Đọc điền từ: How to complain in shops",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**How to complain in shops**\n\nPeople love to complain. Moaning to friends can be a (1) ___ of relief from the stresses and strains of work, study or relationships. But when it comes to protesting to a retailer about (2) ___ goods and services, many of us find we don't have the nerve and choose to (3) ___ in silence.\n\nBy the time we do (4) ___ summon up the courage to make our point, we have generally already allowed the problem to get to us, and we are angry. In this (5) ___, we can all too easily become aggressive, gearing up for battle and turning what should be a rational discussion into a conflict.\n\nTo complain effectively, you need to be specific about your problem and communicate it clearly using words which are objective and fair. (6) ___ over the top with emotional language and unreasonable claims will get you nowhere. Good negotiators tend to be calm and logical. They start by explaining the situation and stating their requirements clearly, without threat. Most complaints prompt a defensive (7) ___ from the other person, but by being reasonable yourself, you (8) ___ more chance of achieving the positive outcome you want.\n\nIf you feel angry or upset about what has happened, by all means tell the company, but do so calmly, (9) ___ that you understand the situation from all points of view, but explaining what you will do if your complaint is ignored. Be sure to remember, however, that it is unwise to (10) ___ threats unless you are in a position to carry them out.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "source",
+      "well",
+      "cause",
+      "way"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "faulty",
+      "inexpert",
+      "improper",
+      "scruffy"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "stick",
+      "suppress",
+      "stay",
+      "suffer"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "essentially",
+      "especially",
+      "exceptionally",
+      "eventually"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "manner",
+      "form",
+      "state",
+      "mode"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "response",
+      "respect",
+      "revenge",
+      "regard"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "spend",
+      "attract",
+      "stand",
+      "establish"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "revealing",
+      "exhibiting",
+      "displaying",
+      "demonstrating"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "make",
+      "bear",
+      "do",
+      "carry"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Section D – Reading – Part III (câu 1–5). Đọc hiểu: Extinction",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D đúng nhất cho mỗi câu hỏi.",
+   "passage": "Earth is richly supplied with different types of living organisms which co-exist in their environments, forming complex, interrelated communities. Living organisms depend on one another for nutrients, shelter, and other benefits. The extinction of one species can set off a chain reaction that affects many other species, particularly if the loss occurs near the bottom of the food chain. For example, the extinction of a particular insect or plant might seem **<u>inconsequential</u>**. However, there may be fish or small animals that depend on that resource for foodstuffs. The loss can threaten the survival of these creatures and larger predators that prey upon them. Extinction can have a ripple effect that spreads throughout nature.\n\nIn addition to its biological consequences, extinction poses a moral dilemma for humans, the only species capable of saving the others. The presence of humans on the planet has affected all other life forms, particularly plants and animals. Human lifestyles have proven to be incompatible with the survival of some other species. Purposeful efforts have been made to eliminate animals that prey on people, livestock, crops, or pose any threat to human livelihoods. Some wild animals have been decimated by human desire for meat, hides, fur, or other body parts with commercial value. Likewise, demand for land, water, and other natural resources has left many wild plants and animals with little to no suitable habitat. Humans have also affected nature by introducing non-native species to local areas and producing pollutants having a negative impact on the environment. The combination of these human-related effects and natural obstacles such as disease or low birthrates has proven to be too much for some species to overcome. They have no chance of survival without human help.\n\nAs a result, societies have difficult choices to make about the amount of effort and money they are willing to spend to save imperiled species. Will people accept limits on their property rights, recreational activities, and means of livelihood to save a plant or an animal? Should saving such popular species as whales and dolphins take priority over saving obscure, annoying, or fearful species? Is it the responsibility of humans to save every kind of life form from disappearing, or is extinction an inevitable part of nature, in which the strong survive and the weak perish? These are some difficult questions that people face as they ponder the fate of other species living on this planet.",
+   "items": [
+    [
+     "Câu 1. The word <u>inconsequential</u> in paragraph 1 is closest in meaning to ___.",
+     [
+      "unimportant",
+      "unavoidable",
+      "unexpected",
+      "unrecognizable"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Which of the following can result from the loss of one species in a food chain?",
+     [
+      "There might be a lack of food resources for some other species.",
+      "Animals will shift to another food chain in the community.",
+      "Larger predators will look for other types of prey.",
+      "The connections among the creatures in the food chain become closer."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. In paragraph 2, non-native species are mentioned as ___.",
+     [
+      "an achievement of human beings",
+      "a harmful factor to the environment",
+      "a kind of useful plants",
+      "a kind of harmless animals"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. According to the passage, which of the following statements is NOT true?",
+     [
+      "Some animals and plants cannot survive without human help.",
+      "No other species can threaten the survival of humans on Earth.",
+      "The existence of humans is at the expense of some other species.",
+      "Humans have difficult choices to make about saving endangered species."
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Which of the following can be inferred from the passage?",
+     [
+      "Animal and plant species which pose threats to humans will die out soon.",
+      "Humans will make changes in their lifestyles to save other species.",
+      "The dilemma humans face between maintaining their lives and saving other species remains.",
+      "Saving popular animal and plant species should be given a high priority."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "fill",
+   "title": "Section D – Reading – Part IV (câu 1–5). Chọn tiêu đề cho đoạn văn: Round-the-world yachting race",
+   "instruction": "Chọn tiêu đề phù hợp nhất (A–H) cho mỗi đoạn 1–5 của bài báo về cuộc đua thuyền buồm. Có hai tiêu đề thừa; đoạn 0 làm mẫu (D). Điền chữ cái.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "passage": "**List of headings**\n\n- **A.** The consequences of poor performance\n- **B.** An unexpectedly demanding way of life\n- **C.** A solution that seems to work\n- **D.** The terrible consequences of making a mistake\n- **E.** Benefiting from the power of nature\n- **F.** Cooperating to overcome the power of nature\n- **G.** It's not what people think\n- **H.** No way out if you don't like it\n\n**Paragraph 0 – D (example).** Imagine for a moment, spending the night on board of a large yacht, being roughly woken in the pitch dark and ordered on deck. Every so often you will be totally drenched, very suddenly, in salt water. You will be sharing the same cramped space with 14 other people for a whole year. Your stomach, when not affected by seasickness, will be hit by the competitive tension and nervousness that afflicts all sportspeople. You will be obliged to concentrate without cease. The slightest loss of focus could cost someone their life.\n\n**Paragraph 1.** For the eight crews taking part in the Round-the-world yachting race, this has been daily life since they left Britain eleven months ago. Now, after racing 50,000 kilometers across ocean, they are soon due home. While most of us have worked, slept, taken a holiday, these crews have sailed and sailed, day after day, night after night, in weather conditions that would test any human. This is the reality of ocean yacht racing, which bears little resemblance to the popular image of sailing - the quick sprint around a lake before returning ashore for a meal and a warm bath.\n\n**Paragraph 2.** Racing 20-metre yachts around the world is a story of unrelenting hard work, pushing yourself to the limits of endurance. But it is also a story of the vastness and beauty of the sea, of seeing the sun rise and set on hundreds of desolate horizons, and of the supreme satisfaction of arriving somewhere knowing that wind alone has taken you there.\n\n**Paragraph 3.** Unlike the captains, who are professional sailors, the crews all consist of amateur volunteers who have actually paid for the privilege of taking a year off from their work and enduring these difficult conditions. On board London Light the ages range from 21 to 65. For the youngest member, Susan Porter, the trip is about the excitement of both the racing and the elements. \"Being able to pitch yourselves as a team against a storm gives you a huge sense of achievement\", she says.\n\n**Paragraph 4.** Jerry Wallace, a marketing director, found sailing a refreshing change from the selfish individualism of business. Although he was prepared for the discomfort, the mental stress of long distance racing was not what he had anticipated. \"A grand Prix driver has a few hours of focus, a footballer 90 minutes, but we have been racing for 11 months. This is something I didn't really appreciate before I started.\"\n\n**Paragraph 5.** Inevitably, there are tensions. The kinds of people who choose to take part in races like this tend to be motivated and strong-willed. On a trivial level, there are the usual arguments about things like cleaning, tidying, personal hygiene, even the way people snore. Rows on a boat must be addressed immediately. Left to develop, they get much worse. On London Light they have done this by having a meeting where problems can be discussed and resolved by majority vote. Cooperation is the key, and everyone can have their say. The London is one of the few boats that have never lost any crew early because of a personality clash.",
+   "items": [
+    [
+     "Câu 1. Paragraph 1: ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 2. Paragraph 2: ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 3. Paragraph 3: ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 4. Paragraph 4: ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 5. Paragraph 5: ___",
+     [
+      "C"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Section E – Writing – Part I (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Success in the academic field depends on qualifications you amass.",
+     "The more",
+     [
+      "The more qualifications you amass, the more successful you are in the academic field.",
+      "The more qualifications you amass, the more successful you will be in the academic field.",
+      "The more qualifications you amass, the more successful you become in the academic field."
+     ]
+    ],
+    [
+     "Câu 2. I'm sure it wasn't Mrs. Elton you saw because she's in Bristol.",
+     "It can't",
+     [
+      "It can't have been Mrs. Elton you saw because she's in Bristol.",
+      "It can't have been Mrs. Elton that you saw because she's in Bristol.",
+      "It can't have been Mrs. Elton who you saw because she's in Bristol."
+     ]
+    ],
+    [
+     "Câu 3. It has been reported that children today expend approximately 600 kcal a day.",
+     "Children today",
+     [
+      "Children today have been reported to expend approximately 600 kcal a day.",
+      "Children today are reported to expend approximately 600 kcal a day."
+     ]
+    ],
+    [
+     "Câu 4. She didn't shed a tear when the story ended in tragedy.",
+     "Not a tear",
+     [
+      "Not a tear did she shed when the story ended in tragedy."
+     ]
+    ],
+    [
+     "Câu 5. He suddenly thought that he might have misunderstood her.",
+     "It crossed",
+     [
+      "It crossed his mind that he might have misunderstood her."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "kind": "rewrite",
+   "title": "Section E – Writing – Part II (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Dùng từ in hoa trong ngoặc (không được thay đổi từ đó) để viết câu thứ hai có nghĩa như câu gốc, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. They're telling me that I must make a decision soon. (PRESSURE)",
+     "They are",
+     [
+      "They are pressuring me to make a decision soon.",
+      "They are putting pressure on me to make a decision soon.",
+      "They are putting me under pressure to make a decision soon."
+     ]
+    ],
+    [
+     "Câu 2. The number of people out of work has been going down little by little. (GRADUAL)",
+     "There",
+     [
+      "There has been a gradual decrease in the number of people out of work.",
+      "There has been a gradual decline in the number of people out of work.",
+      "There has been a gradual fall in the number of people out of work.",
+      "There has been a gradual drop in the number of people out of work.",
+      "There has been a gradual reduction in the number of people out of work."
+     ]
+    ],
+    [
+     "Câu 3. Organic vegetables are said to be very healthy. (WONDERS)",
+     "Organic vegetables",
+     [
+      "Organic vegetables are said to work wonders for your health.",
+      "Organic vegetables are said to work wonders for health.",
+      "Organic vegetables are said to do wonders for your health.",
+      "Organic vegetables are said to do wonders for health."
+     ]
+    ],
+    [
+     "Câu 4. Nobody listened to what the politician was saying last night. (EARS)",
+     "What the politician was saying",
+     [
+      "What the politician was saying last night fell on deaf ears."
+     ]
+    ],
+    [
+     "Câu 5. He seems to be more active because he has won a scholarship to study overseas. (LEASE)",
+     "That he has won",
+     [
+      "That he has won a scholarship to study overseas seems to have given him a new lease of life.",
+      "That he has won a scholarship to study overseas has given him a new lease of life.",
+      "That he has won a scholarship to study overseas seems to have given him a new lease on life.",
+      "That he has won a scholarship to study overseas has given him a new lease on life."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_dropped_pre": {
+  "E9": [
+   6
+  ]
+ },
+ "gem_override": {
+  "E4": {},
+  "E5": {},
+  "E6": {},
+  "E7": {},
+  "E8": {},
+  "E11": {},
+  "E1": {
+   "3": {
+    "answer": "D",
+    "check": "",
+    "hint": "Tìm âm tiết chứa chữ o gạch chân ở từng từ: nó có mang trọng âm không?",
+    "explain": "Chữ o gạch chân ở *recognize* /ˈrekəɡnaɪz/, *opinion* /əˈpɪnjən/ và *adolescence* /ˌædəˈlesns/ đều nằm ở âm tiết không nhấn, đọc là /ə/. Riêng *conflict* /ˈkɒnflɪkt/ có o ở âm tiết mang trọng âm, đọc là /ɒ/ → **D**."
+   }
+  }
+ }
+}

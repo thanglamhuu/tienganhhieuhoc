@@ -1,0 +1,42 @@
+{
+ "lesson": "[Ninh Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Ninh Bình",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Ninh Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, tìm và sửa lỗi, đọc điền cụm từ/câu, đọc hiểu, chọn tiêu đề đoạn và hoàn thành tóm tắt; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe, bài viết email và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 2.I (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2.II (câu 11–15). Dạng đúng của từ: Flight behaviors"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2.III (câu 16–20). Tìm và sửa lỗi sai trong đoạn văn: TikTok and parental controls"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3.I (câu 1–5). Đọc điền cụm từ/câu: Festivals and young people"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3.II (câu 6–15). Đọc hiểu: Meteorite impact and dinosaur extinction"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 3.III (câu 16–21). Chọn tiêu đề cho đoạn: The big sleep"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 3.III (câu 22–25). Hoàn thành tóm tắt: The big sleep"
+  }
+ ]
+}

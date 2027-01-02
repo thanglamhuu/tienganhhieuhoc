@@ -1,0 +1,92 @@
+{
+ "title": "D. Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi từ đó), phần điền từ 2 đến 6 từ. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 6. The mistake in the accounts was not noticed until the figures were double-checked. (LIGHT)\n→ The mistake in the accounts only ___ the figures were double-checked.",
+   "keyword": "",
+   "secondSentenceTemplate": "The mistake in the accounts only ______",
+   "answer": "The mistake in the accounts only came to light when the figures were double-checked.",
+   "acceptedAnswers": [
+    "The mistake in the accounts only came to light when the figures were double-checked.",
+    "came to light when the figures were double-checked.",
+    "The mistake in the accounts only came to light after the figures were double-checked.",
+    "came to light after the figures were double-checked.",
+    "The mistake in the accounts only came to light once the figures were double-checked.",
+    "came to light once the figures were double-checked."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hạ Long năm học 2025–2026 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (đề chính thức)\n'Was not noticed until' được thay bằng 'only came to light' kết hợp liên từ chỉ thời gian 'when/after/once'.",
+   "hint": "Dùng thành ngữ 'come to light' (được phơi bày/nhận ra) ở thì quá khứ đơn với từ gợi ý LIGHT.",
+   "translation": "Dịch: Sai sót trong sổ sách chỉ được phát hiện khi các số liệu được kiểm tra lại."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 7. They have very little money to live on now that she is unemployed. (HAND)\n→ They have been living ___ she lost her job.",
+   "keyword": "",
+   "secondSentenceTemplate": "They have been living ______",
+   "answer": "They have been living from hand to mouth since she lost her job.",
+   "acceptedAnswers": [
+    "They have been living from hand to mouth since she lost her job.",
+    "from hand to mouth since she lost her job.",
+    "They have been living hand to mouth since she lost her job.",
+    "hand to mouth since she lost her job."
+   ],
+   "explanation": "Cụm 'have very little money to live on' tương đương thành ngữ 'live from hand to mouth' (hoặc 'hand to mouth').",
+   "hint": "Dùng thành ngữ 'live from hand to mouth' (sống chật vật qua ngày) với từ gợi ý HAND.",
+   "translation": "Dịch: Họ đã sống chật vật qua ngày kể từ khi cô ấy mất việc."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 8. A great many people will congratulate Brian if he wins the competition. (SHOWERED)\n→ Brian ___ if he wins the competition.",
+   "keyword": "",
+   "secondSentenceTemplate": "Brian ______",
+   "answer": "Brian will be showered with congratulations if he wins the competition.",
+   "acceptedAnswers": [
+    "Brian will be showered with congratulations if he wins the competition.",
+    "will be showered with congratulations if he wins the competition."
+   ],
+   "explanation": "'Shower someone with congratulations' (dành cho ai vô vàn lời chúc mừng) chuyển sang bị động lấy 'Brian' làm chủ ngữ.",
+   "hint": "Dùng thể bị động 'will be showered with + danh từ' với từ gợi ý SHOWERED.",
+   "translation": "Dịch: Brian sẽ nhận được vô số lời chúc mừng nếu anh ấy thắng cuộc thi."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 9. She knew nothing about the party that they were planning. (DARK)\n→ She ___ the party that they were planning.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She was in the dark about the party that they were planning.",
+   "acceptedAnswers": [
+    "She was in the dark about the party that they were planning.",
+    "was in the dark about the party that they were planning.",
+    "She was kept in the dark about the party that they were planning.",
+    "was kept in the dark about the party that they were planning.",
+    "She was completely in the dark about the party that they were planning.",
+    "was completely in the dark about the party that they were planning."
+   ],
+   "explanation": "'Knew nothing about' tương đương 'be in the dark about' (không hề hay biết về điều gì).",
+   "hint": "Dùng thành ngữ '(be/be kept) in the dark about something' với từ gợi ý DARK.",
+   "translation": "Dịch: Cô ấy hoàn toàn không biết gì về bữa tiệc mà họ đang lên kế hoạch."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 10. His irresponsible attitude is endangering his career as a doctor. (JEOPARDY)\n→ His irresponsible attitude is putting his career ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "His irresponsible attitude is putting his career ______",
+   "answer": "His irresponsible attitude is putting his career as a doctor in jeopardy.",
+   "acceptedAnswers": [
+    "His irresponsible attitude is putting his career as a doctor in jeopardy.",
+    "as a doctor in jeopardy."
+   ],
+   "explanation": "Động từ 'endanger' được chuyển thành cấu trúc 'put + tân ngữ + in jeopardy', giữ nguyên 'as a doctor'.",
+   "hint": "Dùng cụm 'put something in jeopardy' (đặt cái gì vào tình thế nguy hiểm) với từ gợi ý JEOPARDY.",
+   "translation": "Dịch: Thái độ vô trách nhiệm của anh ấy đang đẩy sự nghiệp bác sĩ của anh ấy vào tình thế nguy hiểm."
+  }
+ ]
+}

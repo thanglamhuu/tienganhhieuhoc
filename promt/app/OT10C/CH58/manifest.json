@@ -1,0 +1,52 @@
+{
+ "lesson": "[Sóc Trăng] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Sóc Trăng",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT (Sở GD&ĐT Sóc Trăng) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: ngữ âm, trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi trong đoạn văn, dạng đúng của từ, đọc hiểu, điền câu vào đoạn văn, sắp xếp câu và viết lại câu; đề gốc 120 phút, không có phần nghe (đã bỏ phần nghe và đoạn văn tự luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–14. Ngữ âm (trọng âm, phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–20. Từ vựng – ngữ pháp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Tìm và sửa lỗi sai trong đoạn văn: Living in Thailand"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–28. Dạng đúng của từ: Gardening advice"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–33. Đọc hiểu: Are modern children really less patient?"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 34–38. Điền câu vào đoạn văn: TikTok's Short Video Platform"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 39–41. Sắp xếp câu thành hội thoại / đoạn văn / lá thư"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 42–43. Viết lại câu với phần đầu cho sẵn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 44–45. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc đoạn 2 để kiểm tra xem bài có so sánh mức độ mạnh nhất của hiệu ứng giữa các đối tượng hay không.",
+  "explain": "Đoạn 2 chỉ nêu ví dụ phổ biến (androids, nhân vật game, búp bê giống người) và nói cảm nhận ghê rợn thay đổi tùy người, hoàn toàn không so sánh mức độ **strongest** (mạnh nhất) nên là **NOT GIVEN**. **TRUE** và **FALSE** đều sai vì thiếu căn cứ đối chiếu.",
+  "vi": "Câu hỏi: Hiệu ứng thung lũng kỳ lạ mạnh nhất đối với robot giống người. — Đáp án: C. KHÔNG ĐƯỢC ĐỀ CẬP."
+ },
+ {
+  "n": 2,
+  "answer": "B",
+  "check": "",
+  "hint": "Đọc câu đầu đoạn 3 để xem những ngành nào nghiên cứu về hiệu ứng này.",
+  "explain": "Bài viết nêu rõ nghiên cứu đến từ nhiều góc nhìn, gồm cả **philosophers** (triết gia) và **psychologists** (nhà tâm lý học), bác bỏ từ **exclusively** (chỉ dành riêng cho) nên là **FALSE**. **TRUE** trái thông tin văn bản; **NOT GIVEN** không đúng vì đã có dẫn chứng phủ định.",
+  "vi": "Câu hỏi: Việc nghiên cứu hiệu ứng thung lũng kỳ lạ chỉ thu hút các nhà chế tạo robot. — Đáp án: B. SAI."
+ },
+ {
+  "n": 3,
+  "answer": "C",
+  "check": "",
+  "hint": "Đọc đoạn 3 quanh chỗ nhắc đến bản dịch tiếng Anh và số lượng bài báo học thuật để tìm thông tin về ngôn ngữ.",
+  "explain": "Đoạn 3 chỉ nhắc việc dịch bài của Mori sang tiếng Anh năm 2005 và số lượng bài tham chiếu (510 năm 2015 so với 35 năm 2004), không đề cập tỷ lệ ngôn ngữ của đa số bài nghiên cứu nên là **NOT GIVEN**. **TRUE** và **FALSE** đều không có cơ sở xác minh.",
+  "vi": "Câu hỏi: Phần lớn các bài báo nghiên cứu về chủ đề này không viết bằng tiếng Anh. — Đáp án: C. KHÔNG ĐƯỢC ĐỀ CẬP."
+ },
+ {
+  "n": 4,
+  "answer": "A",
+  "check": "",
+  "hint": "Đọc đoạn 4 phần nói về nghiên cứu của Maya Mathur và David Reichling.",
+  "explain": "Dữ liệu của Mathur và Reichling cho thấy **rise-dip-rise** (đường tăng-giảm-tăng cổ điển) đúng như **Mori originally predicted** (Mori dự đoán ban đầu), nên **TRUE** là đáp án đúng. **FALSE** trái với kết quả thí nghiệm; **NOT GIVEN** không phù hợp vì có đối chiếu trực tiếp.",
+  "vi": "Câu hỏi: Thí nghiệm của Mathur và Reichling mang lại kết quả phù hợp với giả thuyết của Mori. — Đáp án: A. ĐÚNG."
+ }
+]

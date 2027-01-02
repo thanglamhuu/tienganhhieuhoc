@@ -1,0 +1,515 @@
+{
+ "lesson": "[Ninh Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Ninh Bình",
+ "order": 50,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Ninh Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, tìm và sửa lỗi, đọc điền cụm từ/câu, đọc hiểu, chọn tiêu đề đoạn và hoàn thành tóm tắt; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe, bài viết email và bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Ninh Bình 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH NINH BÌNH – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT, NĂM HỌC 2025 - 2026, Bài thi chuyên: TIẾNG ANH, Ngày thi: 04/6/2025, Thời gian làm bài: 150 phút” (04 phần, 10 trang) → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF.",
+  "Đáp án theo HDC CHÍNH THỨC của Sở (tệp đáp án riêng, 7 trang kèm tapescript). Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ PART 1: LISTENING (câu 1–20): có tapescript trong HDC nhưng không có file nghe. Bỏ PART 4: WRITING (viết email 120–150 từ đề xuất dùng tiếng Anh làm ngôn ngữ thứ hai trong trường học; bài luận 180–200 từ về việc thanh thiếu niên khó duy trì lối sống lành mạnh) vì là bài viết tự do.",
+  "Part 2.III (tìm và sửa 5 lỗi theo dòng): bỏ cột số dòng, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi; ví dụ “the → a” (dòng 1) ghi cuối đoạn. Câu 16 nhận Therefore/Thus/Consequently/Hence/As a result/For this reason theo HDC.",
+  "Part 3.III: câu 16–21 (chọn tiêu đề i–viii) soạn dạng điền số La Mã, danh sách tiêu đề đặt cuối bài. Câu 22–25 (tóm tắt) tách bài riêng để mỗi bài một đoạn văn. Câu 22 thêm biến thể “behaviour”; câu 23 thêm “circadian clock” (bài nêu “The SCN is also known as the circadian clock”; HDC dặn giám khảo bổ sung đáp án hợp lý)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)",
+   "3": "⚠️ Đáp án của Sở ghi socializing → socialize; tuy vậy *such as playing sports or socializing with family and friends* (socializing song song với playing) vẫn đúng ngữ pháp, nên có thể coi chỗ này không phải lỗi."
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Ninh Bình, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Từ vựng – ngữ pháp – Part 2.I (câu 1–10). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Jenny is complaining to John about losing her passport.\n- Jenny: “Oh no! I can’t find my passport!”\n- John: “___.”",
+     [
+      "Oh dear. Thanks for letting me know",
+      "Don’t worry. It will be back very soon",
+      "Chill out. You should be careful about it",
+      "Stay calm. Try to remember when you last put it"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. We just took it ___ that all the volunteers would be readily available for the Ninh Binh-Green Campaign.",
+     [
+      "for granted",
+      "easy",
+      "into account",
+      "into consideration"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. After taking some online tutorials, my English speaking skill is progressing in ___.",
+     [
+      "leaps and bounds",
+      "bounds and leaps",
+      "odds and ends",
+      "ends and odds"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. It is mandatory that producing and selling fake goods ___.",
+     [
+      "is prohibited",
+      "must be prohibited",
+      "prohibit",
+      "be prohibited"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. I know his name is “Jim”, but it was just a ___ of the tongue when I called him “Tim”.",
+     [
+      "slide",
+      "skid",
+      "skim",
+      "slip"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. More people in my hometown ___ a green lifestyle because it is good for the environment.",
+     [
+      "adopt",
+      "conclude",
+      "compose",
+      "create"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. If you leave your baggage ___ at the airport, it will be taken away.",
+     [
+      "inattentive",
+      "careless",
+      "unattended",
+      "neglectful"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. To decorate my condo, I bought a ___ sofa and put it in the middle of the living room.",
+     [
+      "nice brown big leather",
+      "nice big brown leather",
+      "brown nice leather big",
+      "brown leather nice big"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Young people are ambitious by nature, so they tend to ___ their sights on whatever they do.",
+     [
+      "set",
+      "view",
+      "catch",
+      "see"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. I ___ Pickleball by accident, but once I have started, I loved it.",
+     [
+      "got by",
+      "got over",
+      "got through",
+      "got into"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Từ vựng – ngữ pháp – Part 2.II (câu 11–15). Dạng đúng của từ: Flight behaviors",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "The response of most animals when suddenly faced with predator is to flee. Natural selection has acted in a variety of ways in different species to enhance the (11) ___ (EFFICACIOUS) of the behaviors, known as “flight behaviors” or escape behaviors that are used by prey in fleeing predators. Perhaps the most direct adaptation is enhanced flight speed and (12) ___ (AGILE).\n\nAdaptations for speed, however, are likely to require sacrifices, so we might expect only some species to adopt a simple fast flight strategy. Another way of enhancing the effectiveness of flight is to move in an erratic and (13) ___ (PREDICT) way. Many species, like ptarmigans, snipes, and various antelopes and gazelles, flee from predators in a characteristic zigzag fashion. Rapid (14) ___ (EXPECT) changes in flight direction make it difficult for a predator to track prey. In some species, like the European hare, erratic zigzag flight might be more effective in the (15) ___ (PRESENT) of predators that are faster than they are and straight flight more efficient against predators that are slower.",
+   "items": [
+    [
+     "Câu 11. Chỗ trống (11) ___ (EFFICACIOUS)",
+     [
+      "efficacy"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___ (AGILE)",
+     [
+      "agility"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___ (PREDICT)",
+     [
+      "unpredictable"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___ (EXPECT)",
+     [
+      "unexpected"
+     ]
+    ],
+    [
+     "Câu 15. Chỗ trống (15) ___ (PRESENT)",
+     [
+      "presence"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Từ vựng – ngữ pháp – Part 2.III (câu 16–20). Tìm và sửa lỗi sai trong đoạn văn: TikTok and parental controls",
+   "instruction": "Đoạn văn có NĂM lỗi sai (không kể ví dụ “the → a”). Tìm từ sai và sửa lại; câu 16–20 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "While TikTok can be fun and entertaining, there are the number of dangers that come with using TikTok. Nevertheless, it's so important for parents to set up parental controls on the app. By doing so, you can help to keep your children safe while they use TikTok. One of the risks of TikTok is that it can be highly addictive. If left checking, kids can easily spend hours on the app, which can interfere with their everyday lives. Parental controls can help parents limit their children's screen time on TikTok to a healthy amount. This can help kids balance their use of technology with other outdoor activities such as playing sports or socializing with family and friends. Another reason to set up parental controls on TikTok is to block appropriate content. The app's algorithm can expose users to mature content that is not suitable for children or teenagers. Parental controls can help parents block this type of content from being displayed in their children's feed. This can help to protect kids with seeing videos that are too violent, sexual or age-unsuitable.\n\n*Ví dụ (Example): the number of → the → a.*",
+   "items": [
+    [
+     "Câu 16. Lỗi thứ 1: ___ → ___",
+     [
+      "Nevertheless",
+      "Therefore/Thus/Consequently/Hence/As a result/For this reason"
+     ]
+    ],
+    [
+     "Câu 17. Lỗi thứ 2: ___ → ___",
+     [
+      "checking",
+      "unchecked"
+     ]
+    ],
+    [
+     "Câu 18. Lỗi thứ 3: ___ → ___",
+     [
+      "socializing",
+      "socialize"
+     ]
+    ],
+    [
+     "Câu 19. Lỗi thứ 4: ___ → ___",
+     [
+      "appropriate",
+      "inappropriate"
+     ]
+    ],
+    [
+     "Câu 20. Lỗi thứ 5: ___ → ___",
+     [
+      "with",
+      "from"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Đọc – Part 3.I (câu 1–5). Đọc điền cụm từ/câu: Festivals and young people",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Instead of just reading about different cultures in books, festivals let young people experience them firsthand. They get to try new foods, see amazing clothes, and learn cool dances from other countries. Imagine a kid trying on a colorful Mexican sombrero or dancing to the beat of Brazilian drums! This opens their eyes to new things, challenges their ideas about the world, and (1) ___.\n\nIn today's busy world, sometimes kids can feel lonely. But festivals bring people together, creating a big, happy community. (2) ___, they can share traditions, and have fun together. Whether it's singing along to a catchy song or cheering in a parade, these experiences make them feel a sense of belonging and help them connect with their own heritage (3) ___. Imagine shy kids laughing and making friends with people from different countries, such memories will last a lifetime!\n\nFestivals teach valuable lessons that stick with kids long after the fun is over. Seeing people from different cultures helps them be more open-minded and knowledgeable. (4) ___. When kids do voluntary work during a harvest festival, they will learn about helping others. The spirit of giving back is often part of these celebrations, (5) ___ for their communities.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "like global citizens makes them think",
+      "makes global citizens think like them",
+      "makes them think like global citizens",
+      "makes them like global citizens think"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "Meeting others from different backgrounds",
+      "To meet others from different backgrounds",
+      "Having met others from different backgrounds",
+      "Met others from different backgrounds"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "or learn about new cultures",
+      "but learn about new cultures",
+      "because of learning about new cultures",
+      "by learning about new cultures"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "It is very important in today's connected world",
+      "Being very important in today's connected world",
+      "This is very important in today's connected world",
+      "Which is very important in today's connected world"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "which teaches about responsibility and caring by kids",
+      "to teach kids about responsibility and caring",
+      "teaching kids about responsibility and caring",
+      "by teaching kids about responsibility and caring"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Đọc – Part 3.II (câu 6–15). Đọc hiểu: Meteorite impact and dinosaur extinction",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "**METEORITE IMPACT AND DINOSAUR EXTINCTION**\n\nThere is increasing evidence that the impacts of meteorites have had important effects on Earth, particularly in the field of biological evolution. Such impacts continue to pose a natural hazard to life on Earth. Twice in the twentieth century, large meteorite objects are known to have collided with Earth.\n\nIf an impact is large enough, it can disturb the environment of the entire Earth and cause an ecological catastrophe. The best-documented such impact took place 65 million years ago at the end of the Cretaceous period of geological history. This break in Earth’s history is marked by a mass extinction, when as many as half the species on the planet became extinct. While there are a dozen or more mass extinctions in the geological record, the Cretaceous mass extinction has always intrigued paleontologists because it marks the end of the age of the dinosaurs. For tens of millions of years, those great creatures had flourished. Then, suddenly, they disappeared.\n\nThe body that impacted Earth at the end of the Cretaceous period was a meteorite with a mass of more than a trillion tons and a diameter of at least 10 kilometers. Scientists first identified this impact in 1980 from the worldwide layer of sediment deposited from the dust cloud that enveloped the planet after the impact. This sediment layer is enriched in the rare metal iridium and other elements that are relatively abundant in a meteorite but very rare in the crust of Earth. Even diluted by the terrestrial material excavated from the crater, this component of meteorites is easily identified. By 1990 geologists had located the impact site itself in the Yucatán region of Mexico. The crater, now deeply buried in sediment, was originally about 200 kilometers in diameter.\n\nThis impact released an enormous amount of energy, excavating a crater about twice as large as the lunar crater Tycho. The explosion lifted about 100 trillion tons of dust into the atmosphere, and can be determined by measuring the thickness of the sediment layer formed when this dust settled to the surface. Such a quantity of material would have blocked the sunlight completely from reaching the surface, plunging Earth into a period of cold and darkness that lasted at least several months. The explosion is also calculated to have produced vast quantities of nitric acid and melted rock that sprayed out over much of Earth, starting widespread fires that must have consumed most terrestrial forests and grassland. Presumably, those environmental disasters could have been responsible for the mass extinction, including the death of the dinosaurs.\n\nSeveral other mass extinctions in the geological record have been tentatively identified with large impacts, but none is so dramatic as the Cretaceous event. But even without such specific documentation, it is clear that impacts of this size do occur and that their results can be catastrophic. What is a catastrophe for one group of living things, however, may create opportunities for another group. Following each mass extinction, there is a sudden evolutionary burst as new species develop to fill the ecological niches opened by the event.\n\nImpacts by meteorites represent one mechanism that could cause global catastrophes and seriously influence the evolution of life all over the planet. According to some estimates, the majority of all extinctions of species may be due to such impacts. Such a perspective fundamentally changes our view of biological evolution. The standard criterion for the survival of a species is its success in competing with other species and adapting to slowly changing environments. Yet an equally important criterion is the ability of a species to survive random global ecological catastrophes due to impacts.\n\nEarth is a target in a cosmic shooting gallery, subject to random violent events that were unsuspected a few decades ago. In 1991 the United States Congress asked NASA to investigate the hazard posed today by large impacts on Earth. The group conducting the study concluded from a detailed analysis that impacts from meteorites can indeed be hazardous. Although there is always some risk that a large impact could occur, careful study shows that this risk is quite small.",
+   "items": [
+    [
+     "Câu 6. In paragraph 2, why does the author include the information that dinosaurs had flourished for tens of millions of years and then suddenly disappeared?",
+     [
+      "To support the claim that the mass extinction at the end of the Cretaceous is the best-documented of the dozen or so mass extinctions in the geological record.",
+      "To explain why as many as half of the species on Earth at the time are believed to have become extinct at the end of the Cretaceous.",
+      "To explain why paleontologists have always been intrigued by the mass extinction at the end of the Cretaceous.",
+      "To provide evidence that an impact can be large enough to disturb the environment of the entire planet and cause an ecological disaster."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Which of the following can be inferred from paragraph 3 about the location of the meteorite impact in Mexico?",
+     [
+      "The location of the impact site in Mexico was kept secret by geologists from 1980 to 1990.",
+      "It was a well-known fact that the impact had occurred in the Yucatán region.",
+      "Geologists knew that there had been an impact before they knew where it had occurred.",
+      "The Yucatán region was chosen by geologists as the most probable impact site because of its climate."
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. According to paragraph 3, how did scientists determine that a large meteorite had impacted Earth?",
+     [
+      "They discovered a large crater in the Yucatán region of Mexico.",
+      "They found a unique layer of sediment worldwide.",
+      "They were alerted by archaeologists who had been excavating in the Yucatán region.",
+      "They located a meteorite with a mass of over a trillion tons."
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. The word “intrigued” in paragraph 2 is CLOSEST in meaning to ___.",
+     [
+      "inspired",
+      "conveyed",
+      "approached",
+      "prevented"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Which of the sentences below best expresses the essential information in the following sentence? “Earth is a target in a cosmic shooting gallery, subject to random violent events that were unsuspected a few decades ago”. Incorrect choices change the meaning in important ways or leave out essential information.",
+     [
+      "Until recently, nobody realized that Earth is exposed to unpredictable violent impacts from space.",
+      "In the last few decades, the risk of a random violent impact from space has increased.",
+      "Since most violent events on Earth occur randomly, nobody can predict when or where they will happen.",
+      "A few decades ago, Earth became the target of random violent events originating in outer space."
+     ],
+     "A"
+    ],
+    [
+     "Câu 11. According to the passage, which of the following is NOT TRUE about the meteorite at the end of the Cretaceous period?",
+     [
+      "Its size and weight were enormous.",
+      "It was rich in rare metal iridium and other elements.",
+      "Its component was simply discovered.",
+      "It could be identified by the density of the sediment layer."
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. The phrase “plunging…into” in paragraph 4 is CLOSEST in meaning to ___.",
+     [
+      "dropping…into",
+      "pushing…into",
+      "inserting…into",
+      "crashing…into"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. Paragraph 6 supports which of the following statements about the factors that are essential for the survival of a species?",
+     [
+      "The most important factor for the survival of a species is its ability to compete and adapt to gradual changes in its environment.",
+      "The ability of a species to compete and adapt to a gradually changing environment is not the only ability that is essential for survival.",
+      "Since most extinctions of species are due to major meteorite impacts, the ability to survive such impacts is the most important factor for the survival of a species.",
+      "The factors that are most important for the survival of a species vary significantly from one species to another."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. The word “catastrophe” in paragraph 5 is CLOSEST in meaning to ___.",
+     [
+      "disappearance",
+      "survival",
+      "disaster",
+      "evolution"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. According to the passage, in view of the standard criterion for the survival of a species, success in competing with other species and adapting to slowly changing environment is as critical as the ability to ___.",
+     [
+      "exist in unpredictable worldwide ecological catastrophes",
+      "overcome in a period of cold and darkness",
+      "evolve without being affected by ecological catastrophes at all",
+      "escape from unpredictable meteorites’ shootings outside the Earth"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Đọc – Part 3.III (câu 16–21). Chọn tiêu đề cho đoạn: The big sleep",
+   "instruction": "Chọn tiêu đề phù hợp (i–viii) cho các đoạn B–G (đoạn A là ví dụ: vii); có những tiêu đề không dùng. Điền số La Mã (i, ii, iii…).",
+   "passage": "**THE BIG SLEEP**\n\nThe nature of sleep and the role it plays in our lives has long fascinated science and been the focus of many studies and a great deal of research.\n\n**Paragraph A.** The benefit of receiving enough sleep is essential to our inner well-being. Not enough sleep, however, means that we lack the opportunity to restore ourselves physiologically, emotionally and cognitively. It affects our mood and can result in behavior and performance problems. When we sleep, our bodies rest but our brains are active. Sleep lays the groundwork for a productive day ahead. Although most people benefit the most from eight hours of sleep each night, this is not always what they manage to achieve. Men get slightly less sleep than women during the week (6.7 hours/night vs. 7.0 hours/night), but have fewer sleep problems, according to recent Sleep in America polls conducted annually by the National Sleep Foundation (NSF).\n\n**Paragraph B.** According to current scientific thought, the human body is pre-programmed for sleep. At nightfall, cells in the retina (a light sensitive membrane connected to the eye by the optic nerve) send a sleep signal to a cluster of nerve cells in the brain. These nerve cells are concentrated together in the suprachiasmatic nucleus (SCN) and are located in a part of the brain called the hypothalamus which helps regulate body temperature. The SCN is also known as the circadian clock. This biological ‘clock’ relays the message to other parts of the brain which then signals the body that it is time to sleep. For instance, the pineal gland, also located in the hypothalamus, produces a substance called melatonin, which lowers body temperature, and causes drowsiness.\n\n**Paragraph C.** A great deal of the information we now know about sleep and the physiological changes it causes in the brain can be traced back to the invention of the electroencephalogram in the 1950s. This machine allowed scientists to record the feeble electric currents generated on the brain without opening the skull and to depict them graphically onto a strip of paper. Brain-wave function could be examined and scientists could thereby observe sleep from moment to moment. In the 1970s it became possible for scientists to make assumptions about the role that correct breathing plays during sleep with the development of the technology to measure respiration. It was here that science really began to understand the nature of sleep and the role it plays in people's lives.\n\n**Paragraph D.** As well as uncovering the physiological changes occurring during sleep. The New England Journal of Medicine reported that sleep concerns were a public health threat as serious as smoking and in the years since, medical researchers have linked sleep disorders with many life-threatening diseases. Even though more than 70 million Americans have a sleeping problem, most cases go undiagnosed and untreated, so the true economic and sociological damage caused by these disorders is unknown although, the economic cost is conservatively estimated to be billions of dollars a year in health care costs and lost productivity. Breathing problems during sleep represent by far the greatest proportion of sleep disorders and cause the most concern, with studies showing that between 50% and 80% of stroke and heart failure patients have breathing problems during sleep.\n\n**Paragraph E.** Scientific studies have found that children who are identified as snorers or those who have poor sleeping patterns at around the age of four or five, scored lower than average in Intelligence Quotient (IQ) tests, not only during the sleep deprivation period but subsequent to that. There are also suggestions that ongoing sleep deprivation in adults can cause permanent damage.\n\n**Paragraph F.** Teenagers can have peculiar sleep requirements. It has always been known that adolescents spend more time sleeping than adults, but science has only recently isolated the reasons for this. Research now shows that growth hormones are secreted during slow-wave sleep and teenagers do indeed, need more of this kind of sleep than at any other stage in their lives. Chronic lack of sleep among teenagers means that as a group they are more likely to use stimulants and experience negative mood swings. Statistics also indicate that young drivers are responsible for more than one-half of fall-asleep crashes.\n\n**Paragraph G.** However, it is not just young people who pay the price for lack of proper sleep. Workers are robbing themselves of sleep in order to increase productivity in both their social and working lives. In recent years, however, the identification of driver fatigue as the possible cause of 1/3 of all accidents provides some indication of the price we are paying for such a trade-off. Extensive scientific research indicates that chronic tiredness has been the cause of environmental disasters, nuclear mishaps and several well-documented near misses in the air. Scientists are beginning to argue that the lengthening of the working day is harming workers, their families and society. In the long run, productivity will suffer.\n\n**List of headings**\n\ni. Tragic consequences derived from chronic sleep deprivation\nii. The scientific evidence of sleep to early development\niii. Remarkable contribution of technological advances to sleep research\niv. Huge influence and consequences caused by sleep issues\nv. The effect of lack of the right kind of sleep on behavior\nvi. Process of creating sleep relating to physiological changes\nvii. Vital function of sleep in our daily lives\nviii. Sleep research revolutionized by modern electronic devices and AI\n\n*Example: Paragraph A – vii*",
+   "items": [
+    [
+     "Câu 16. Paragraph B: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 17. Paragraph C: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 18. Paragraph D: ___",
+     [
+      "iv"
+     ]
+    ],
+    [
+     "Câu 19. Paragraph E: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 20. Paragraph F: ___",
+     [
+      "v"
+     ]
+    ],
+    [
+     "Câu 21. Paragraph G: ___",
+     [
+      "i"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Đọc – Part 3.III (câu 22–25). Hoàn thành tóm tắt: The big sleep",
+   "instruction": "Hoàn thành bản tóm tắt (cuối bài đọc), mỗi chỗ trống KHÔNG QUÁ HAI TỪ lấy từ bài đọc.",
+   "passage": "**THE BIG SLEEP**\n\nThe nature of sleep and the role it plays in our lives has long fascinated science and been the focus of many studies and a great deal of research.\n\n**Paragraph A.** The benefit of receiving enough sleep is essential to our inner well-being. Not enough sleep, however, means that we lack the opportunity to restore ourselves physiologically, emotionally and cognitively. It affects our mood and can result in behavior and performance problems. When we sleep, our bodies rest but our brains are active. Sleep lays the groundwork for a productive day ahead. Although most people benefit the most from eight hours of sleep each night, this is not always what they manage to achieve. Men get slightly less sleep than women during the week (6.7 hours/night vs. 7.0 hours/night), but have fewer sleep problems, according to recent Sleep in America polls conducted annually by the National Sleep Foundation (NSF).\n\n**Paragraph B.** According to current scientific thought, the human body is pre-programmed for sleep. At nightfall, cells in the retina (a light sensitive membrane connected to the eye by the optic nerve) send a sleep signal to a cluster of nerve cells in the brain. These nerve cells are concentrated together in the suprachiasmatic nucleus (SCN) and are located in a part of the brain called the hypothalamus which helps regulate body temperature. The SCN is also known as the circadian clock. This biological ‘clock’ relays the message to other parts of the brain which then signals the body that it is time to sleep. For instance, the pineal gland, also located in the hypothalamus, produces a substance called melatonin, which lowers body temperature, and causes drowsiness.\n\n**Paragraph C.** A great deal of the information we now know about sleep and the physiological changes it causes in the brain can be traced back to the invention of the electroencephalogram in the 1950s. This machine allowed scientists to record the feeble electric currents generated on the brain without opening the skull and to depict them graphically onto a strip of paper. Brain-wave function could be examined and scientists could thereby observe sleep from moment to moment. In the 1970s it became possible for scientists to make assumptions about the role that correct breathing plays during sleep with the development of the technology to measure respiration. It was here that science really began to understand the nature of sleep and the role it plays in people's lives.\n\n**Paragraph D.** As well as uncovering the physiological changes occurring during sleep. The New England Journal of Medicine reported that sleep concerns were a public health threat as serious as smoking and in the years since, medical researchers have linked sleep disorders with many life-threatening diseases. Even though more than 70 million Americans have a sleeping problem, most cases go undiagnosed and untreated, so the true economic and sociological damage caused by these disorders is unknown although, the economic cost is conservatively estimated to be billions of dollars a year in health care costs and lost productivity. Breathing problems during sleep represent by far the greatest proportion of sleep disorders and cause the most concern, with studies showing that between 50% and 80% of stroke and heart failure patients have breathing problems during sleep.\n\n**Paragraph E.** Scientific studies have found that children who are identified as snorers or those who have poor sleeping patterns at around the age of four or five, scored lower than average in Intelligence Quotient (IQ) tests, not only during the sleep deprivation period but subsequent to that. There are also suggestions that ongoing sleep deprivation in adults can cause permanent damage.\n\n**Paragraph F.** Teenagers can have peculiar sleep requirements. It has always been known that adolescents spend more time sleeping than adults, but science has only recently isolated the reasons for this. Research now shows that growth hormones are secreted during slow-wave sleep and teenagers do indeed, need more of this kind of sleep than at any other stage in their lives. Chronic lack of sleep among teenagers means that as a group they are more likely to use stimulants and experience negative mood swings. Statistics also indicate that young drivers are responsible for more than one-half of fall-asleep crashes.\n\n**Paragraph G.** However, it is not just young people who pay the price for lack of proper sleep. Workers are robbing themselves of sleep in order to increase productivity in both their social and working lives. In recent years, however, the identification of driver fatigue as the possible cause of 1/3 of all accidents provides some indication of the price we are paying for such a trade-off. Extensive scientific research indicates that chronic tiredness has been the cause of environmental disasters, nuclear mishaps and several well-documented near misses in the air. Scientists are beginning to argue that the lengthening of the working day is harming workers, their families and society. In the long run, productivity will suffer.\n\n**Summary**\n\nThe article discusses the importance of sleep, emphasizing that insufficient sleep affects mood, (22) ___, and performance. Sleep is essential for physical, emotional, and cognitive restoration, and studies suggest that most people need around eight hours of sleep each night. The human body has a (23) ___, influenced by light signals, that regulates sleep patterns. Research has pointed out the connection between (24) ___ and serious health risks like heart disease and stroke. Sleep deprivation in children and teens can impact IQ and mood, while in adults, (25) ___ fatigue contributes to workplace accidents and reduced productivity.",
+   "items": [
+    [
+     "Câu 22. Chỗ trống (22) ___",
+     [
+      "behavior/behaviour"
+     ]
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___",
+     [
+      "biological clock/circadian clock"
+     ]
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___",
+     [
+      "sleep disorders"
+     ]
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___",
+     [
+      "chronic"
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {
+   "3": {
+    "answer": "",
+    "check": "",
+    "hint": "Xét câu “This can help kids balance … or … with family and friends”: giao lưu với gia đình, bạn bè không phải hoạt động ngoài trời; vế sau “or” song song với động từ nào đứng sau “help kids”?",
+    "explain": [
+     "Từ sai là **socializing**: giao lưu với gia đình, bạn bè không thuộc nhóm *other outdoor activities such as playing sports*, nên vế này phải song song với động từ nguyên mẫu *balance* sau *help kids*.",
+     "Sửa thành **socialize**: *This can help kids balance their use of technology with other outdoor activities such as playing sports or socialize with family and friends* (giúp trẻ cân bằng việc dùng công nghệ với các hoạt động ngoài trời như chơi thể thao, hoặc giao lưu với gia đình và bạn bè)."
+    ]
+   }
+  },
+  "E6": {},
+  "E7": {},
+  "E4": {
+   "3": {
+    "answer": "A",
+    "check": "",
+    "hint": "Chỗ trống nối tiếp sau *help them connect with their own heritage*; xét xem vế mới là một việc song song do *help them* dẫn ra hay là cách thức để kết nối với di sản của chính mình.",
+    "explain": "Chọn **or learn about new cultures**: cụm này song song với *connect* sau *help them* – *help them connect with their own heritage or learn about new cultures* (giúp các em gắn kết với di sản của chính mình hoặc tìm hiểu các nền văn hóa mới), đúng với ý lễ hội vừa giữ gìn truyền thống vừa mở ra văn hóa khác. *but learn* tạo quan hệ đối lập không có trong mạch câu; *because of learning* và *by learning* biến việc tìm hiểu văn hóa **mới** thành nguyên nhân/cách thức để kết nối với di sản **của chính mình**, không hợp logic."
+   }
+  },
+  "E5": {
+   "7": {
+    "answer": "B",
+    "check": "",
+    "hint": "Trong *plunging Earth into a period of cold and darkness*, Trái Đất không tự rơi mà bị lớp bụi tác động; tìm cụm diễn tả việc đẩy một vật vào một trạng thái xấu một cách đột ngột.",
+    "explain": "Chọn **pushing…into**: *plunge sth into (a state)* nghĩa là đột ngột đẩy, nhấn chìm cái gì vào một tình trạng xấu – *Such a quantity of material would have blocked the sunlight completely from reaching the surface, plunging Earth into a period of cold and darkness* (lượng bụi ấy chặn hết ánh sáng mặt trời, đẩy Trái Đất vào thời kỳ lạnh giá và tối tăm). *dropping…into* (thả, làm rơi vào) mang nghĩa chuyển động vật lý rơi xuống; *inserting…into* (chèn vào) và *crashing…into* (đâm sầm vào) không hợp ngữ cảnh."
+   }
+  },
+  "E1": {
+   "9": {
+    "hint": "Nhận diện cụm động từ cố định “___ one’s sights on + N/V-ing” mang nghĩa đặt mục tiêu."
+   }
+  }
+ }
+}

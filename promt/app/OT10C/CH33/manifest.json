@@ -1,0 +1,57 @@
+{
+ "lesson": "[Bình Thuận] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bình Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Bình Thuận năm học 2025–2026, môn Tiếng Anh chuyên – đề dành cho thí sinh dự thi chuyên Tiếng Anh: ngữ âm, từ vựng – ngữ pháp, giao tiếp, đồng nghĩa – trái nghĩa, tìm lỗi sai, đọc điền từ, đọc hiểu, điền câu vào đoạn văn, dạng đúng của từ, điền một từ và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–14. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–39. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 40–43. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 44–45. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–53. Đọc điền từ: The Amazon’s “boiling” river"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 54–60. Đọc hiểu: The history of coffee"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 61–65. Điền câu vào đoạn văn: Building the Meccano bridge in Liverpool"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–73. Dạng đúng của từ: Acidifying the oceans"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 74–80. Điền một từ vào đoạn văn: Charles Dickens' childhood experiences"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–90. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

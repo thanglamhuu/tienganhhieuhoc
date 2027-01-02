@@ -1,0 +1,57 @@
+{
+ "lesson": "[Đồng Tháp] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đồng Tháp",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đồng Tháp năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp, tìm từ thừa theo dòng, dạng đúng của từ, điền tiểu từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ phần nghe và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Lexico-grammar – Part A (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Part B (câu 1–10). Tìm từ thừa trong từng dòng: Life in the past"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Part C (câu 1–5). Dạng đúng của từ: Florida"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Lexico-grammar – Part D (câu 1–5). Điền tiểu từ / giới từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Passage 1 (câu 1–5). Đọc hiểu: Tweenbots"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Passage 2 (câu 1–5). Đọc hiểu: Fast fashion"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Passage 3 (câu 1–5). Chọn tiêu đề cho đoạn: University six months on"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Passage 3 (câu 6–10). Yes / No / Not Given: University six months on"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part A (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Part B (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

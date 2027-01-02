@@ -1,0 +1,52 @@
+{
+ "lesson": "[Lai Châu] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Lai Châu",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 năm học 2025–2026 của Sở GD&ĐT Lai Châu, môn Tiếng Anh chuyên (môn chuyên, dành cho thí sinh thi vào lớp chuyên Anh; thi ngày 27/5/2025): ngữ âm, trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm lỗi sai, đọc điền cụm từ, đọc điền từ, đọc hiểu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm: phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–10. Ngữ âm: trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–28. Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–38. Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 39–42. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 43–52. Đọc điền cụm từ / mệnh đề: A healthy lifestyle"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 53–62. Đọc điền từ: Neighbours"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 63–72. Đọc hiểu: Volunteering and mental health"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 73–80. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

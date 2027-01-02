@@ -1,0 +1,86 @@
+{
+ "title": "Writing – Part 1 (câu 6–10). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào KHÔNG QUÁ NĂM TỪ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 6. My brother gets on well with his classmates. (TERMS)\n→ My brother is ___ his classmates.",
+   "keyword": "",
+   "secondSentenceTemplate": "My brother is ______",
+   "answer": "My brother is on good terms with his classmates.",
+   "acceptedAnswers": [
+    "My brother is on good terms with his classmates.",
+    "on good terms with his classmates."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kon Tum, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04/6/2025)\nCụm \"be on good terms with somebody\" tương đương với \"get on well with somebody\" (hòa thuận, có quan hệ tốt với ai).",
+   "hint": "Dùng thành ngữ chỉ mối quan hệ hòa thuận với từ khóa \"TERMS\".",
+   "translation": "Dịch: Anh trai tôi có mối quan hệ rất tốt với các bạn cùng lớp."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 7. My sister got some builders to repair and decorate her house this summer. (UP)\n→ My sister ___ by some builders this summer.",
+   "keyword": "",
+   "secondSentenceTemplate": "My sister ______",
+   "answer": "My sister had her house done up by some builders this summer.",
+   "acceptedAnswers": [
+    "My sister had her house done up by some builders this summer.",
+    "had her house done up by some builders this summer.",
+    "My sister got her house done up by some builders this summer.",
+    "got her house done up by some builders this summer."
+   ],
+   "explanation": "Cấu trúc \"have/get something done\" diễn tả việc thuê người khác làm gì; \"do up\" nghĩa là sửa sang, tân trang nhà cửa.",
+   "hint": "Kết hợp thể sai khiến bị động (have/get + tân ngữ + Vp2) với cụm động từ sửa sang/trang trí.",
+   "translation": "Dịch: Mùa hè này chị gái tôi đã thuê thợ sửa sang lại ngôi nhà."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 8. It's possible that someone stole your purse when we were in the restaurant. (MIGHT)\n→ Your purse ___ when we were in the restaurant.",
+   "keyword": "",
+   "secondSentenceTemplate": "Your purse ______",
+   "answer": "Your purse might have been stolen when we were in the restaurant.",
+   "acceptedAnswers": [
+    "Your purse might have been stolen when we were in the restaurant.",
+    "might have been stolen when we were in the restaurant."
+   ],
+   "explanation": "\"It's possible that + S + V-ed\" (quá khứ) chuyển sang bị động suy đoán là \"S + might have been + Vp2\".",
+   "hint": "Dùng động từ khuyết thiếu chỉ khả năng trong quá khứ ở dạng bị động với \"MIGHT\".",
+   "translation": "Dịch: Ví của bạn có lẽ đã bị mất trộm khi chúng ta ở trong nhà hàng."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 9. In the next few years, we’ll probably hear more about the environmental issues. (LIKELY)\n→ In the next few years, we ___ more about the environmental issues.",
+   "keyword": "",
+   "secondSentenceTemplate": "In the next few years, we ______",
+   "answer": "In the next few years, we are likely to hear more about the environmental issues.",
+   "acceptedAnswers": [
+    "In the next few years, we are likely to hear more about the environmental issues.",
+    "are likely to hear more about the environmental issues.",
+    "In the next few years, we're likely to hear more about the environmental issues.",
+    "'re likely to hear more about the environmental issues."
+   ],
+   "explanation": "\"Probably + will V\" (tương lai) tương đương với \"be likely to V\" khi giữ nguyên chủ ngữ \"we\" và mốc thời gian.",
+   "hint": "Dùng cấu trúc tính từ chỉ xác suất \"be likely to + V nguyên mẫu\" với từ khóa \"LIKELY\".",
+   "translation": "Dịch: Trong vài năm tới, chúng ta có khả năng sẽ nghe nhiều hơn về các vấn đề môi trường."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 10. She managed to catch the bus at the last possible moment. (TEETH)\n→ She managed to catch the bus by ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "She managed to catch the bus by ______",
+   "answer": "She managed to catch the bus by the skin of her teeth.",
+   "acceptedAnswers": [
+    "She managed to catch the bus by the skin of her teeth.",
+    "the skin of her teeth."
+   ],
+   "explanation": "Thành ngữ \"by the skin of one's teeth\" có nghĩa là suýt soát, trong gang tấc, đúng với ý \"at the last possible moment\".",
+   "hint": "Hoàn chỉnh thành ngữ chỉ sự thoát hiểm hoặc xoay xở trong gang tấc với từ khóa \"TEETH\".",
+   "translation": "Dịch: Cô ấy xoay xở bắt được xe buýt trong gang tấc."
+  }
+ ]
+}

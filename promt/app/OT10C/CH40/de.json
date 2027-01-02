@@ -1,0 +1,916 @@
+{
+ "lesson": "[Hà Tĩnh] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Tĩnh",
+ "order": 40,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh (Sở GD&ĐT Hà Tĩnh) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm ngữ pháp – từ vựng, dạng từ, thành ngữ, đọc điền từ, điền một từ, chọn tiêu đề đoạn, hoàn thành câu, nối thông tin, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, trên web không có phần nghe (đã bỏ phần nghe và bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Hà Tĩnh 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ TĨNH – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 TRƯỜNG THPT CHUYÊN HÀ TĨNH, NĂM HỌC 2025 - 2026, MÔN THI: TIẾNG ANH, Thời gian làm bài: 150 phút” (11 trang) → gắn nhãn chính thức. Đề 150 phút, có nghe 4 phần và bài luận 250 từ, dành cho thí sinh thi chuyên Anh → đề môn Tiếng Anh CHUYÊN (đề không ghi chữ “chuyên” ở tên môn). Không in mã đề, ngày thi.",
+  "Chép đề theo bản PDF có lớp chữ (PyMuPDF), đối chiếu bản scan “đề và đáp án”: hai bản cùng nội dung. Đề không có phần gạch chân.",
+  "Đáp án theo HƯỚNG DẪN CHẤM chính thức của Sở (hai trang cuối bản scan “đề và đáp án”, tiêu đề “HƯỚNG DẪN CHẤM”). Bỏ qua chữ viết tay trên bản scan (không thuộc HDC). Đưa đủ đáp án tương đương HDC cho phép: 17 every/at; 19 loud/louder; viết lại câu 1 allowed/permitted (by my parents); 2 have/need; 3 confirmation of/about … (yet) / our hotel booking confirmation (yet); 5 (later); 8 brought (it) home to me; 9 come to/go to/get to/reach; 10 flung his arms up / flung up his arms.",
+  "Các phần đánh số lại từ 1 (Section II câu 1–40; Section III câu 1–40; Section IV câu 1–10) → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ SECTION I. LISTENING (25 câu, 4 phần) vì không có file nghe. Bỏ Section IV Part 3 (bài luận khoảng 250 từ: chăm chỉ và quyết tâm có phải là chìa khóa thành công) vì là bài viết tự do.",
+  "Section II Part 3 (ghép cột A–B thành thành ngữ): soạn dạng điền cả cụm, liệt kê hai cột trong hướng dẫn. Section III Part 3 câu 21–26 (chọn tiêu đề i–x) soạn dạng điền số La Mã (ngân hàng từ); Part 4 (nối thông tin) soạn trắc nghiệm 4 lựa chọn Erin / Luke / Claire / Kieran (A–D).",
+  "Sửa lỗi gõ hiển nhiên: bài Colorado “a lifetime exciting nightlife” → “a lifetime, exciting nightlife”; “operations always keeps” → “always keep”; bài opium “opiods” → “opioids”.",
+  "Sửa lỗi in E7 câu 2: Lỗi chép/in: thiếu 'two' trước 'thousand tons' (đoạn E: 'Two thousand tons of opium are produced annually'); đáp án Medicinal giữ nguyên."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2025–2026 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Section II – Grammar and lexical items – Part 1 (câu 1–20). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Where have you been? You ___ here at 2 p.m, and it's almost 3 p.m.",
+     [
+      "must have been",
+      "were supposed to be",
+      "were able to be",
+      "are going to be"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. She was furious when she found her younger sister ___ on her clothes.",
+     [
+      "try",
+      "being tried",
+      "to try",
+      "trying"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Senegal, whose main source of foreign income comes from peanuts, relies heavily ___ the world markets.",
+     [
+      "to",
+      "of",
+      "on",
+      "from"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. We should be able to hire a car on the island, ___ you remember to take your driving licence.",
+     [
+      "or else",
+      "unless",
+      "as if",
+      "provided"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. You haven't heard from Bill since he left for India, ___?",
+     [
+      "did he",
+      "has he",
+      "have you",
+      "did you"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. My aunt is clearly bathing in the reflected ___ of her son's outstanding performance and enviable achievements in the National Contest.",
+     [
+      "glow",
+      "glory",
+      "fame",
+      "splendor"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. It's obvious that she's lying through her ___.",
+     [
+      "hat",
+      "teeth",
+      "head",
+      "back"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. It is desirable that the campaign to raise funds ___ at once.",
+     [
+      "be launched",
+      "is launched",
+      "to be launched",
+      "launched"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Never before ___ in an earnest attempt to resolve their differences.",
+     [
+      "have the leaders of these two countries met",
+      "the leaders of these two countries have met",
+      "the leaders of these two countries met",
+      "met the leaders of these two countries"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. ___ in large quantities in the Middle East, oil became known as black gold because of the large profit it brought.",
+     [
+      "That was discovered",
+      "Discovered",
+      "Discovering",
+      "Which was discovered"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. They escaped from the smoke-filled house just in the ___ of time.",
+     [
+      "nick",
+      "moment",
+      "course",
+      "fullness"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Look, the conservation volunteers ___ cheerfully in the sunshine all morning, unlike yesterday, when they ___ to work in the rain.",
+     [
+      "worked / were refusing",
+      "are working / were refusing",
+      "will be working / refused",
+      "have been working / refused"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. Jane: “Would you rather have coffee or orange juice?” – Susan: “___”",
+     [
+      "I like both.",
+      "Either, please.",
+      "I have either.",
+      "It's kind of you to say so."
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Nga is very modest, always ___ her success.",
+     [
+      "keeping down",
+      "turning around",
+      "playing down",
+      "pushing back"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. My neighbor is ___. He is always showing that he never cares about his bad behavior.",
+     [
+      "grim-faced",
+      "faceless",
+      "face-saving",
+      "barefaced"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. The police appeared and ___ the crowd.",
+     [
+      "disrupted",
+      "disturbed",
+      "distracted",
+      "dispersed"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. Mary, accompanied by her brothers on the piano, ___ very well received at the talent show yesterday.",
+     [
+      "was",
+      "were",
+      "have been",
+      "has been"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Although we argued with him for a long time, he ___ his ground.",
+     [
+      "remained",
+      "stood",
+      "kept",
+      "persisted"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. The airline offers travel insurance ___ cancellations.",
+     [
+      "in case of",
+      "on behalf of",
+      "by means of",
+      "in view of"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. The situation has become ___ worse, and it is now impossible to handle.",
+     [
+      "progressively",
+      "continuously",
+      "frequently",
+      "constantly"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Section II – Grammar and lexical items – Part 2 (câu 21–30). Dạng đúng của từ: Skiing holidays in Colorado",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "**SKIING HOLIDAYS IN COLORADO**\n\nTo ski or snowboard in Colorado is to experience the pinnacle of winter sports. The state of Colorado is known for its spectacular scenery and (21) ___ (BREATH) views, which inspire today's travelers as much as they spurred on the (22) ___ (SETTLE) who first arrived in this part of the US over a century ago. And whether you're seeking the outdoor adventure of a lifetime, exciting nightlife or a great family getaway, Colorado has everything you need.\n\nNovember through April, snow conditions are (23) ___ (CONSIST) and reliable, featuring Colorado's (24) ___ (LEGEND) “champagne powder” snow. Extensive snow making and grooming operations always keep trails in top shape.\n\n(25) ___ (ADD), the mountain destinations in the Colorado Rockies can turn your wildest ski dreams into thrilling (26) ___ (REAL). There, you'll find the best skiing and snowboarding resorts on (27) ___ (PICTURE) slopes, as well as the finest ski schools in the US. Together, they present a(n) (28) ___ (PARALLEL) winter paradise. And the best part is that you'll enjoy friendly (29) ___ (SERVE) in resorts that are (30) ___ (COMMIT) to delivering the highest quality amenities.",
+   "items": [
+    [
+     "Câu 21. Chỗ trống (21) ___ (BREATH)",
+     [
+      "breathtaking"
+     ]
+    ],
+    [
+     "Câu 22. Chỗ trống (22) ___ (SETTLE)",
+     [
+      "settlers"
+     ]
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___ (CONSIST)",
+     [
+      "consistent"
+     ]
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___ (LEGEND)",
+     [
+      "legendary"
+     ]
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___ (ADD)",
+     [
+      "Additionally"
+     ]
+    ],
+    [
+     "Câu 26. Chỗ trống (26) ___ (REAL)",
+     [
+      "realities"
+     ]
+    ],
+    [
+     "Câu 27. Chỗ trống (27) ___ (PICTURE)",
+     [
+      "picturesque"
+     ]
+    ],
+    [
+     "Câu 28. Chỗ trống (28) ___ (PARALLEL)",
+     [
+      "unparalleled"
+     ]
+    ],
+    [
+     "Câu 29. Chỗ trống (29) ___ (SERVE)",
+     [
+      "service"
+     ]
+    ],
+    [
+     "Câu 30. Chỗ trống (30) ___ (COMMIT)",
+     [
+      "committed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Section II – Grammar and lexical items – Part 3 (câu 31–40). Ghép từ thành thành ngữ",
+   "instruction": "Ghép mỗi từ ở cột A (burn, make, face, split, break, read, see, fan, pay, hit) với cụm phù hợp ở cột B (eye to eye, between the lines, the ice, ends meet, the difference, the midnight oil, through the nose, the music, the roof, the flames of) để tạo thành ngữ, rồi điền thành ngữ vào chỗ trống (viết cả cụm, đổi dạng động từ nếu cần).",
+   "items": [
+    [
+     "Câu 31. Mary broke a dining-room window and had to ___ when her father got home.",
+     [
+      "face the music"
+     ]
+    ],
+    [
+     "Câu 32. We have little income and so we are finding it difficult to ___.",
+     [
+      "make ends meet"
+     ]
+    ],
+    [
+     "Câu 33. I wouldn't say I never ___ with my employers but sometimes they can make extraordinary demands.",
+     [
+      "see eye to eye"
+     ]
+    ],
+    [
+     "Câu 34. Gordon ___ when he found out how much money he had lost on the unfortunate enterprise.",
+     [
+      "hit the roof"
+     ]
+    ],
+    [
+     "Câu 35. It is Jack's last chance to pass the exams, so he is trying to ___.",
+     [
+      "burn the midnight oil"
+     ]
+    ],
+    [
+     "Câu 36. He didn't put it straight, but I could ___ that he was not satisfied with the fee that he was offered.",
+     [
+      "read between the lines"
+     ]
+    ],
+    [
+     "Câu 37. If you want a good flat in London, you have to ___ for it.",
+     [
+      "pay through the nose"
+     ]
+    ],
+    [
+     "Câu 38. I offered to pay $100, and Sean insisted on $120. But finally, we agreed that we would ___, so I paid him $110 for the moped.",
+     [
+      "split the difference"
+     ]
+    ],
+    [
+     "Câu 39. You shouldn't mention anything about Steve's failed exam. It will ___ your brother's irritation.",
+     [
+      "fan the flames of"
+     ]
+    ],
+    [
+     "Câu 40. I was so nervous about meeting Sophie's parents for the first time that her dad had to ___ by asking about my job, and everything went on great after that.",
+     [
+      "break the ice"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Section III – Reading – Part 1 (câu 1–10). Đọc điền từ: Messages from the Stone Age",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**MESSAGES FROM THE STONE AGE**\n\nThe incredible pre-historic Chauvet cave art in France is painted in fair colours and dates (1) ___ to a period around thirty thousand years ago when early humans first started to create rock art. Although various (2) ___ of this art have been found in caves in Western Europe, very few people have seen the art at Chauvet because it is located (3) ___ inside an inaccessible underground cave system. Those who have seen it say that it is very impressive, showing animals (4) ___ horses, rhinos and cows, and that the artwork is good enough to (5) ___ modern compositions.\n\nThe first scientists to (6) ___ the Chauvet paintings missed some other important (7) ___ however. The walls of the cave are also marked with a series of lines and symbols, that were initially (8) ___ as insignificant. (9) ___ recent research has suggested that these marks may represent humankind's first steps towards the development of writing, which is (10) ___ people to rethink their ideas about when written communication first started.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "from",
+      "back",
+      "on",
+      "out"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "illustrations",
+      "models",
+      "cases",
+      "examples"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "deep",
+      "thick",
+      "long",
+      "dense"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "by means of",
+      "apart from",
+      "as well as",
+      "such as"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "rival",
+      "compare",
+      "compete",
+      "oppose"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "arrive",
+      "reach",
+      "meet",
+      "know"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "instances",
+      "matters",
+      "details",
+      "issues"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "believed",
+      "regarded",
+      "thought",
+      "agreed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "So",
+      "And",
+      "But",
+      "Or"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "resulting",
+      "having",
+      "making",
+      "causing"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Section III – Reading – Part 2 (câu 11–20). Điền một từ vào đoạn văn: A bug's sleep",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**A BUG'S SLEEP**\n\nEvery mammal needs sleep, as do birds and reptiles, such as snakes. But what about insects? Do they need sleep? Scientists have been trying to (11) ___ the truth about insect sleep behavior for years. Scientists first thought insects did not need sleep. According to them, the insect brain was not complex (12) ___ to need it. Scientists said that some kinds of brain activity, like dreaming, were sleep behaviors. Insects do not dream, so scientists said that they did not sleep. They believed that insects rested, instead.\n\nHowever, new studies (13) ___ shown that some insects may actually sleep. There are four types of behavior during sleep. First, sleeping people and animals don't move much. Also, they have a (14) ___ for sleeping; for example, they lie down. Moreover, they don't wake up easily when (15) ___ noises or seeing light. Lastly, they are able to come out of sleep quickly (16) ___ response to some intense stimulant.\n\nScientists have now seen similar behaviors in fruit flies. For example, fruit flies become still (17) ___ night for about seven hours. At (18) ___ times, they sit in a different way, let their antennae drop, and do not respond to quiet noises. The flies do begin to move around when (19) ___ noises are made. Scientists think that some insects may have their (20) ___ unique kind of sleep.",
+   "items": [
+    [
+     "Câu 11. Chỗ trống (11) ___",
+     [
+      "discover"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___",
+     [
+      "enough"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___",
+     [
+      "have"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___",
+     [
+      "position"
+     ]
+    ],
+    [
+     "Câu 15. Chỗ trống (15) ___",
+     [
+      "hearing"
+     ]
+    ],
+    [
+     "Câu 16. Chỗ trống (16) ___",
+     [
+      "in"
+     ]
+    ],
+    [
+     "Câu 17. Chỗ trống (17) ___",
+     [
+      "every/at"
+     ]
+    ],
+    [
+     "Câu 18. Chỗ trống (18) ___",
+     [
+      "these"
+     ]
+    ],
+    [
+     "Câu 19. Chỗ trống (19) ___",
+     [
+      "loud/louder"
+     ]
+    ],
+    [
+     "Câu 20. Chỗ trống (20) ___",
+     [
+      "own"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Section III – Reading – Part 3 (câu 21–26). Chọn tiêu đề cho đoạn văn: The story of opium",
+   "instruction": "Chọn tiêu đề đúng (i–x) cho các đoạn B–G. Đoạn A làm mẫu: ix. Điền số La Mã.",
+   "wordBank": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v",
+    "vi",
+    "vii",
+    "viii",
+    "ix",
+    "x"
+   ],
+   "passage": "**THE STORY OF OPIUM**\n\n**A.** Opium is a substance that is derived by collecting and later drying the milky juice that comes from the seed pods of the poppy plant. The substance can vary in colour and may be yellow or could range all the way to a very dark brown colour. Opium has a very bitter taste that is comparable to other plants from similar families and a distinct odour that is clearly identifiable. The primary component of opium is twelve per cent morphine, which is an alkaloid that is often processed chemically to produce illegal drugs, such as heroin. Codeine and other nonnarcotic alkaloids are also found in the latex that is derived from the opium poppy plant.\n\n**B.** The history of opium was as far as the Neolithic and ancient times, when the drug was widely used in anaesthesia, as well as for ritualistic purposes. In ancient Egypt, opium was used as an analgesic and the Indians as well as the Romans both used opium during surgical procedures. Throughout the American Civil War, opium and various derivatives of opium were used. Morphine, opioids and synthetic opiates are all derived or come directly from the opium poppy, even in today's medical use. While the medical world has evolved greatly and has manipulated opium to meet the needs of patients, the most raw form of opium, morphine, continues to be one of the most widely used analgesic drugs, even today.\n\n**C.** Opium use has many long- and short-term consequences that can be harmful to the body. Initially, the euphoric state that is caused by the drug can be relaxing and comforting, but long-term use of opium can lead to addiction and physical dependence. Many of the harmful consequences of using opium are related to the damage caused to the lungs from smoking the drug or to the consequences that are caused by derivatives of the drug. For many, the harmful consequences of opium will not present themselves until many years of use. However, for some, the effects of opium use are dangerous almost immediately and an overdose can lead to a risk of death.\n\n**D.** Today, heroin's long journey to final use begins with the planting of opium poppy seeds. Opium is grown mainly by impoverished farmers on small plots in remote regions of the world. It flourishes in dry, warm climates and the vast majority of opium poppies are grown in a narrow, 4,500-mile stretch of mountains extending across central Asia from Turkey through Pakistan and Burma. Recently, opium has been grown in Latin America, notably Colombia and Mexico. The farmer takes his crop of opium to the nearest village, where he will sell it to the dealer who offers him the best price.\n\n**E.** Legal growing of opium for medicinal use currently takes place in India, Turkey, and Australia. Two thousand tons of opium are produced annually and this supplies the world with the raw material needed to make medicinal products. Traditionally, opium was obtained from the latex of the poppy plant by scoring the seed pods by hand and allowing the latex to leak out and dry up. The sticky yellowish/brown residue is then scraped off and harvested for use. Today, modern methods of opium harvest include processing the mature poppy plant by machine in order to get the latex out of the flowering plant. Overall, opium production has changed very little over the years, however, selective breeding of the plant has led to an increase in the content of the phenanthrene alkaloids morphine, codeine and thebaine. Currently, there are three main sources for illegal opium: Burma, Afghanistan, and Colombia. Opium and heroin are ideal trade products: they are in great demand, are very profitable to produce, and the products take up little space. With modern transportation, opium and heroin can be moved from one country to another within days or a few weeks. Both drugs have a long and stable shelf life, allowing the products to be stored for long periods of time.\n\n**F.** Opium was used for recreational purposes in China during the fifteenth century and on through the seventeenth century. It was nearly 300 years before the Chinese first realised that smoking opium was actually dangerous and could lead to physical dependence. In 1909, the International Opium Commission was formed to help regulate the shipping, sale and use of opium due to the dangers that were now widely known pertaining to the regular use of the drug. At this time, opium was first being purified into morphine and heroin, which are both highly potent drugs that have proved to be very much more dangerous than the raw opium itself. Recreational use of these drugs is now illegal in most countries around the world.\n\n**G.** In the early days, people did not worry too much about the physical dependence that opium and its derivatives created. Today, the dangers are well recognised and there are a variety of ways to help people who have fallen victim to it. Most of the time, inpatient or residential treatment will be the basis for recovery. These programs will utilise counselling in both individual and group sessions to provide a foundation for success in recovery. Following the counselling in an inpatient treatment facility, those in recovery will continue treatment in an outpatient facility that provides similar counselling and therapy in a less supervised environment.\n\n---\n\n**List of Headings**\n\n- **i.** From Seed to Sale\n- **ii.** Government Agencies Chase Criminals\n- **iii.** Illegal Use\n- **iv.** Origins\n- **v.** Modern Production\n- **vi.** Effects\n- **vii.** High Profits Cause Conflicts\n- **viii.** Treating Addiction\n- **ix.** What is it?\n- **x.** Famous Users\n\n*Example: 0. Paragraph A – ix*",
+   "items": [
+    [
+     "Câu 21. Paragraph B: ___",
+     [
+      "iv"
+     ]
+    ],
+    [
+     "Câu 22. Paragraph C: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 23. Paragraph D: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 24. Paragraph E: ___",
+     [
+      "v"
+     ]
+    ],
+    [
+     "Câu 25. Paragraph F: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 26. Paragraph G: ___",
+     [
+      "viii"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Section III – Reading – Part 3 (câu 27–30). Hoàn thành câu: The story of opium",
+   "instruction": "Hoàn thành câu, mỗi chỗ trống CHỈ MỘT TỪ lấy từ bài đọc.",
+   "passage": "**THE STORY OF OPIUM**\n\n**A.** Opium is a substance that is derived by collecting and later drying the milky juice that comes from the seed pods of the poppy plant. The substance can vary in colour and may be yellow or could range all the way to a very dark brown colour. Opium has a very bitter taste that is comparable to other plants from similar families and a distinct odour that is clearly identifiable. The primary component of opium is twelve per cent morphine, which is an alkaloid that is often processed chemically to produce illegal drugs, such as heroin. Codeine and other nonnarcotic alkaloids are also found in the latex that is derived from the opium poppy plant.\n\n**B.** The history of opium was as far as the Neolithic and ancient times, when the drug was widely used in anaesthesia, as well as for ritualistic purposes. In ancient Egypt, opium was used as an analgesic and the Indians as well as the Romans both used opium during surgical procedures. Throughout the American Civil War, opium and various derivatives of opium were used. Morphine, opioids and synthetic opiates are all derived or come directly from the opium poppy, even in today's medical use. While the medical world has evolved greatly and has manipulated opium to meet the needs of patients, the most raw form of opium, morphine, continues to be one of the most widely used analgesic drugs, even today.\n\n**C.** Opium use has many long- and short-term consequences that can be harmful to the body. Initially, the euphoric state that is caused by the drug can be relaxing and comforting, but long-term use of opium can lead to addiction and physical dependence. Many of the harmful consequences of using opium are related to the damage caused to the lungs from smoking the drug or to the consequences that are caused by derivatives of the drug. For many, the harmful consequences of opium will not present themselves until many years of use. However, for some, the effects of opium use are dangerous almost immediately and an overdose can lead to a risk of death.\n\n**D.** Today, heroin's long journey to final use begins with the planting of opium poppy seeds. Opium is grown mainly by impoverished farmers on small plots in remote regions of the world. It flourishes in dry, warm climates and the vast majority of opium poppies are grown in a narrow, 4,500-mile stretch of mountains extending across central Asia from Turkey through Pakistan and Burma. Recently, opium has been grown in Latin America, notably Colombia and Mexico. The farmer takes his crop of opium to the nearest village, where he will sell it to the dealer who offers him the best price.\n\n**E.** Legal growing of opium for medicinal use currently takes place in India, Turkey, and Australia. Two thousand tons of opium are produced annually and this supplies the world with the raw material needed to make medicinal products. Traditionally, opium was obtained from the latex of the poppy plant by scoring the seed pods by hand and allowing the latex to leak out and dry up. The sticky yellowish/brown residue is then scraped off and harvested for use. Today, modern methods of opium harvest include processing the mature poppy plant by machine in order to get the latex out of the flowering plant. Overall, opium production has changed very little over the years, however, selective breeding of the plant has led to an increase in the content of the phenanthrene alkaloids morphine, codeine and thebaine. Currently, there are three main sources for illegal opium: Burma, Afghanistan, and Colombia. Opium and heroin are ideal trade products: they are in great demand, are very profitable to produce, and the products take up little space. With modern transportation, opium and heroin can be moved from one country to another within days or a few weeks. Both drugs have a long and stable shelf life, allowing the products to be stored for long periods of time.\n\n**F.** Opium was used for recreational purposes in China during the fifteenth century and on through the seventeenth century. It was nearly 300 years before the Chinese first realised that smoking opium was actually dangerous and could lead to physical dependence. In 1909, the International Opium Commission was formed to help regulate the shipping, sale and use of opium due to the dangers that were now widely known pertaining to the regular use of the drug. At this time, opium was first being purified into morphine and heroin, which are both highly potent drugs that have proved to be very much more dangerous than the raw opium itself. Recreational use of these drugs is now illegal in most countries around the world.\n\n**G.** In the early days, people did not worry too much about the physical dependence that opium and its derivatives created. Today, the dangers are well recognised and there are a variety of ways to help people who have fallen victim to it. Most of the time, inpatient or residential treatment will be the basis for recovery. These programs will utilise counselling in both individual and group sessions to provide a foundation for success in recovery. Following the counselling in an inpatient treatment facility, those in recovery will continue treatment in an outpatient facility that provides similar counselling and therapy in a less supervised environment.",
+   "items": [
+    [
+     "Câu 27. Poor farmers grow opium on small plots in ___ areas of the world.",
+     [
+      "remote"
+     ]
+    ],
+    [
+     "Câu 28. ___ products are made from the raw material supplied by the annual production of two thousand tons of opium.",
+     [
+      "Medicinal"
+     ]
+    ],
+    [
+     "Câu 29. During the fifteenth century and on through the seventeenth century, the Chinese utilised opium for ___ purposes.",
+     [
+      "recreational"
+     ]
+    ],
+    [
+     "Câu 30. The physical dependence on opium and its ___ didn't cause much worry to people in the early days.",
+     [
+      "derivatives"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Section III – Reading – Part 4 (câu 31–40). Nối thông tin: I love my bike",
+   "instruction": "Đọc bài về bốn người đi xe đạp (A–D). Khi nói về chiếc xe đạp của mình, người nào… (mỗi người có thể được chọn nhiều lần).",
+   "passage": "**I LOVE MY BIKE**\n\n**A. Erin**\nThis old second-hand bike gets me from A to B all right because you don't need flashy sets of gears or anything like that in a city this size and it makes it less of a target for thieves. But having said that, mine's a very bright colour - it cheers me up, especially when I have to cycle home in the pouring rain. I've always thought that the bike was a good reflection of the real me actually, and I usually wear jeans when I'm cycling. I might need to rethink that though because I've just started my own company, and my outlook on life has changed a little. There may be times when I need to turn up looking a bit more elegant! I'd say to anyone thinking of getting a bike, make sure the saddle's right before you part with your money. If you're going to use it a lot, you don't want to get sore.\n\n**B. Luke**\nI bought my bike from an Internet auction site and had to have it shipped from Germany in pieces. I then paid to have it assembled here in Dublin - but it was worth it. I use it every day and tend to wear everyday clothes and try and dodge the showers. I cycle all over the city because it's much quicker than walking and you don't get snarled up in the traffic, which can be a pain in a motor vehicle. At least on a bike you can keep moving. The only tip I'd give to novice cyclists round here is keep a lookout for drivers turning left, it's easy for them to miss you because you can see what they're doing but they can't necessarily see you. I worked briefly as a cycle courier — delivering letters and stuff. It was fun, but I wouldn't recommend making a career out of it!\n\n**C. Claire**\nMy parents picked this bike up for me in New York. It's a red and black cruiser with a burger-shaped bell — some of my friends think that's a bit uncool, but I don't really go along with that idea. I've got two helmets, a summer and a winter version but I still get too hot on really sunny days. Still, you can't really do without one, can you? I cycle down to college in no time at all, but the uphill trek home takes me around thirty-five minutes. I only take the bus if it's wet. It's quicker, but on the bike I can make my own mind up about when I travel. I cycle in high heels, which you might think would be tricky, but is actually easier than walking any distance in them. But I wouldn't really recommend them to other cyclists.\n\n**D. Kieran**\nMy bike's an early 1980s racer and I bought it off an old man who sells junk out of his garage. He reckoned it had once belonged to a professional cycling champion, but I think he was making it up. I was looking for old cameras, but when I saw it I couldn't resist it. It did get stolen on one occasion, but then later that week I saw someone riding it up my street. I grabbed him and gave him his taxi fare home so that I could take it back. My advice to cyclists would be to wear fluorescent armbands, especially at night or in poor weather conditions. They're less uncomfortable than the waistcoats or jackets in the same material. I've just invested in special raingear actually, but I don't find it very comfortable, to be honest, because as soon as the sun comes out, you feel overdressed.",
+   "items": [
+    [
+     "Câu 31. Which cyclist accepts the need to wear uncomfortable safety equipment?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. Which cyclist advises people to make sure a new bike is comfortable to ride?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. Which cyclist believes that false information was given by the seller?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "D"
+    ],
+    [
+     "Câu 34. Which cyclist disagrees with other people's opinion of one of the bike's features?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "C"
+    ],
+    [
+     "Câu 35. Which cyclist hopes not to get caught in bad weather on the bike?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "B"
+    ],
+    [
+     "Câu 36. Which cyclist feels that cycling is less frustrating than driving?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "B"
+    ],
+    [
+     "Câu 37. Which cyclist finds some cycle journeys easier than others?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. Which cyclist feels that the bike matches the owner's character?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "A"
+    ],
+    [
+     "Câu 39. Which cyclist was once the victim of bike crime?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "D"
+    ],
+    [
+     "Câu 40. Which cyclist was a professional cyclist for a short time?",
+     [
+      "Erin",
+      "Luke",
+      "Claire",
+      "Kieran"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Section IV – Writing – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. My parents let me go abroad alone for the first time last year.",
+     "I was",
+     [
+      "I was allowed to go abroad alone for the first time last year.",
+      "I was allowed to go abroad alone for the first time by my parents last year.",
+      "I was permitted to go abroad alone for the first time last year.",
+      "I was permitted to go abroad alone for the first time by my parents last year."
+     ]
+    ],
+    [
+     "Câu 2. It wasn't necessary for them to call for help after all.",
+     "They didn't",
+     [
+      "They didn't have to call for help after all.",
+      "They didn't need to call for help after all."
+     ]
+    ],
+    [
+     "Câu 3. Our hotel booking hasn't been confirmed.",
+     "We haven't received",
+     [
+      "We haven't received confirmation of our hotel booking.",
+      "We haven't received confirmation of our hotel booking yet.",
+      "We haven't received confirmation about our hotel booking.",
+      "We haven't received confirmation about our hotel booking yet.",
+      "We haven't received our hotel booking confirmation.",
+      "We haven't received our hotel booking confirmation yet."
+     ]
+    ],
+    [
+     "Câu 4. There weren't nearly as many people there as I had expected.",
+     "There were far",
+     [
+      "There were far fewer people there than I had expected."
+     ]
+    ],
+    [
+     "Câu 5. I only realized what I had missed when they told me about it later.",
+     "Only when",
+     [
+      "Only when they told me about it later did I realize what I had missed.",
+      "Only when they told me about it did I realize what I had missed."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Section IV – Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa như câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần điền vào từ 4 đến 7 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 6. My father is going to be really angry when he finds out that I've lost the car keys. (WALL)\n→ My father's going to ___ when he finds out that I've lost the car keys.",
+     "My father's going to",
+     [
+      "My father's going to go up the wall when he finds out that I've lost the car keys."
+     ]
+    ],
+    [
+     "Câu 7. His shop has now stopped trading after making heavy losses. (BUSINESS)\n→ His shop has ___ after making heavy losses.",
+     "His shop has",
+     [
+      "His shop has gone out of business after making heavy losses."
+     ]
+    ],
+    [
+     "Câu 8. I could tell by the tone of his voice how serious the situation was. (HOME)\n→ The tone of his voice ___ how serious the situation was.",
+     "The tone of his voice",
+     [
+      "The tone of his voice brought home to me how serious the situation was.",
+      "The tone of his voice brought it home to me how serious the situation was."
+     ]
+    ],
+    [
+     "Câu 9. This hotel is inaccessible in winter. (POSSIBLE)\n→ It's ___ this hotel in winter.",
+     "It's",
+     [
+      "It's not possible to come to this hotel in winter.",
+      "It's not possible to go to this hotel in winter.",
+      "It's not possible to get to this hotel in winter.",
+      "It's not possible to reach this hotel in winter."
+     ]
+    ],
+    [
+     "Câu 10. Mr Pat was completely shocked on hearing the bad news. (ARMS)\n→ Mr Pat ___ the bad news.",
+     "Mr Pat",
+     [
+      "Mr Pat flung his arms up in horror at the bad news.",
+      "Mr Pat flung up his arms in horror at the bad news."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E5": {},
+  "E6": {},
+  "E7": {},
+  "E8": {
+   "1": {
+    "hint": "Tìm đoạn có người nói về việc đội mũ bảo hiểm vào những ngày nắng nóng."
+   },
+   "2": {
+    "hint": "Tìm đoạn kết thúc bằng một lời khuyên trước khi mua xe."
+   },
+   "3": {
+    "hint": "Tìm đoạn có người kể lại lời người bán chiếc xe đua đời đầu thập niên 1980."
+   },
+   "4": {
+    "hint": "Tìm đoạn mở đầu bằng chuyện chiếc chuông xe và nhận xét của bạn bè."
+   },
+   "5": {
+    "hint": "Tìm đoạn nói về trang phục khi đạp xe và cách đi lại hằng ngày."
+   },
+   "6": {
+    "hint": "Tìm đoạn so sánh việc đi xe đạp với cảnh kẹt xe của xe cơ giới."
+   },
+   "7": {
+    "hint": "Tìm đoạn so sánh lượt đi đến trường với lượt về nhà."
+   },
+   "8": {
+    "hint": "Tìm câu nói rằng chiếc xe thể hiện con người của chủ nó."
+   },
+   "9": {
+    "hint": "Tìm đoạn kể chuyện xe bị lấy cắp rồi giành lại được."
+   },
+   "10": {
+    "answer": "B",
+    "check": "",
+    "hint": "Tìm người từng làm một công việc được trả lương bằng việc đạp xe, dù chỉ trong thời gian ngắn.",
+    "explain": "Đáp án **B. Luke**. Luke kể *I worked briefly as a cycle courier — delivering letters and stuff*: anh từng đi làm (kiếm tiền) bằng nghề đạp xe giao thư từ trong một thời gian ngắn (*briefly* = *for a short time*), tức là đạp xe như một nghề. Kieran (D) chỉ nghe người bán kể chiếc xe *had once belonged to a professional cycling champion* và chính anh không tin; Erin (A) và Claire (C) không nhắc việc đạp xe kiếm sống."
+   }
+  }
+ }
+}

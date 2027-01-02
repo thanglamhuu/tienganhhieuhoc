@@ -1,0 +1,568 @@
+{
+ "lesson": "[An Giang] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT An Giang",
+ "order": 29,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh An Giang năm học 2025–2026, môn Tiếng Anh chuyên (khóa ngày 03/6/2025): trắc nghiệm từ vựng, tìm lỗi sai, dạng đúng của từ, điền một từ, điền câu vào đoạn văn, đọc hiểu, đọc điền từ, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, không có phần nghe (đã bỏ phần nghe và bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT An Giang 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO AN GIANG – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN VÀO LỚP 10 THPT, Năm học 2025-2026, Khóa ngày: 03/6/2025, MÔN: TIẾNG ANH CHUYÊN, Thời gian làm bài: 150 phút” → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề.",
+  "Tệp là bản scan (đề + hướng dẫn chấm), không có lớp chữ: chép đề từ ảnh trang. Đề ghi “gồm 07 trang” nhưng bản scan chỉ có trang 1/7–6/7; trang 6/7 đã kết thúc ở Section D Part 3 (bài viết), hướng dẫn chấm khớp đủ mọi phần, nên trang 7 nhiều khả năng chỉ là dòng kẻ để viết bài.",
+  "Đáp án theo HƯỚNG DẪN CHẤM MÔN TIẾNG ANH CHUYÊN – ĐỀ CHÍNH THỨC của Sở (2 trang cuối tệp). Bản HDC có ghi tay của người chấm: đã thêm Nonetheless (Reading Part 1 câu 5), usually (Part 3 câu 3, có ⚠️), go to see a doctor / see a doctor, when I was a child / young; không lấy các cách bị trừ điểm (Could I use…, the doctor) và “to be on the trip” (không tự nhiên).",
+  "Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ SECTION A. LISTENING (3 phần, 15 câu) vì không có file nghe. Bỏ Section D Part 3 (đoạn văn 180–220 từ về ý kiến “Volunteering is the best way to improve a community”) vì là bài viết tự do. Còn 50 câu.",
+  "Bỏ các dòng (Adapted from …) dưới bài đọc. Reading Part 2 (chọn câu A–F, một câu thừa) soạn dạng điền chữ cái.",
+  "Câu viết lại: thêm biến thể If I was/were, I'd/I would, câu 2 có/không yet, while having/eating, while she was having/eating, let the/their children, it was raining heavily / it rained heavily."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)",
+   "3": "⚠️ Đáp án của Sở ghi “unusually”; bản hướng dẫn chấm có ghi tay chấp nhận thêm “usually”. Theo mạch văn (dù đôi khi mắc lỗi, Emma vẫn thường giữ bình tĩnh) thì “usually” hợp nghĩa hơn; web nhận cả hai."
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT An Giang, môn Tiếng Anh chuyên (đề chính thức, khóa ngày 03/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Jane improved her grades after changing her study ___ to active recall and spaced repetition.",
+     [
+      "action",
+      "method",
+      "routine",
+      "place"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The hospital invested in modern ___ to improve diagnostic accuracy.",
+     [
+      "strategy",
+      "equipment",
+      "judgement",
+      "staff"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. I stopped by the ___ store to grab some snacks before class.",
+     [
+      "pharmacy",
+      "stationery",
+      "convenience",
+      "electronics"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Regular exercise is crucial for maintaining ___ health.",
+     [
+      "mental",
+      "emotional",
+      "muscular",
+      "physical"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. When in Hanoi, don’t miss trying *Pho*, a local ___.",
+     [
+      "flavor",
+      "ingredient",
+      "speciality",
+      "brand"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Social ___ feeds can be added directly to the phone's home screen.",
+     [
+      "media",
+      "activity",
+      "life",
+      "event"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The Pyramids of Giza are a ___ wonder with deep historical significance.",
+     [
+      "cultural",
+      "modern",
+      "natural",
+      "artistic"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. They were quite ___, donating to several charities.",
+     [
+      "friendly",
+      "hospitable",
+      "selfish",
+      "generous"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. The Eiffel Tower is the most visited tourist ___ in France.",
+     [
+      "activity",
+      "venue",
+      "attraction",
+      "platform"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Many people are more interested in job satisfaction than in ___ large amounts of money.",
+     [
+      "paying",
+      "catching",
+      "earning",
+      "keeping"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–5). Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân (A, B, C hoặc D) cần phải sửa.",
+   "items": [
+    [
+     "Câu 1. If anyone <u>rings</u> for me, please tell <u>us</u> I'll be <u>back</u> in the office <u>at</u> four o'clock.",
+     [
+      "rings",
+      "us",
+      "back",
+      "at"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. I <u>don't</u> feel like <u>to walk</u> in the park <u>today</u>. <u>Let's go</u> tomorrow.",
+     [
+      "don't",
+      "to walk",
+      "today",
+      "Let's go"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. He <u>wanted</u> to know <u>that</u> I wanted <u>to go</u> to the concert <u>the following week</u>.",
+     [
+      "wanted",
+      "that",
+      "to go",
+      "the following week"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. It was <u>such</u> interesting a book that I <u>couldn’t</u> put <u>it</u> <u>down</u>.",
+     [
+      "such",
+      "couldn’t",
+      "it",
+      "down"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. I can sing <u>now</u> but I <u>shouldn’t</u> sing <u>very well</u> when I <u>was</u> a child.",
+     [
+      "now",
+      "shouldn’t",
+      "very well",
+      "was"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–5). Dạng đúng của từ: Starting a new job",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ trong ngoặc cho mỗi chỗ trống.",
+   "passage": "**STARTING A NEW JOB**\n\nEmma got her first job last week. She works in a small bakery near her house. On the first day, she felt nervous but also full of (1) ___ (excite). The manager was very pleasant and showed her how to use the machines and serve customers.\n\nEmma wanted to do well, so she tried to (2) ___ (clear) everything she didn’t understand. She asked questions and took notes. Sometimes, she made mistakes, but she (3) ___ (usual) stayed calm and positive. She knew that learning takes time.\n\nOne of her favorite parts of the job is working with the team. Everyone helps each other, and there is a strong sense of (4) ___ (friend) in the bakery. During lunch breaks, they laugh and share stories. Emma feels lucky to be part of a kind group.\n\nAfter one week, Emma feels more (5) ___ (confide). She still has more to learn, but she enjoys her work. Her goal is to become faster and better every day. For her, this job is more than just work – it’s the start of a new journey.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (excite)",
+     [
+      "excitement"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (clear)",
+     [
+      "clarify"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (usual)",
+     [
+      "unusually/usually"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (friend)",
+     [
+      "friendship"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (confide)",
+     [
+      "confident"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Đọc – Part 1 (câu 1–5). Điền một từ vào đoạn văn: Austin Hay",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**AUSTIN HAY**\n\nHave you ever wished you had your own place? That’s exactly how American teenager Austin Hay felt – before he built his own house, at the age of sixteen. Using materials (1) ___ mostly came from recycling centres, he constructed his own home. It’s got everything he needs, including a kitchen, a bathroom (with shower), a bedroom and a toilet. The house, which is only about 40 (2) ___ metres, is one of the world’s smallest houses. It’s unusual for another reason too – it’s built on wheels, so Austin can take it with him wherever he goes. He did most of the work himself although he had some help (3) ___ his father and family friends. The whole thing took less than two years.\n\nAs soon as the house was finished, Austin held the smallest party ever. Then he moved in, and he’s lived there ever (4) ___. He likes the independence, and he likes ‘living small’, he says, because it’s cheap and green. At the moment, the house is parked in his parents’ garden. (5) ___, when he leaves school and goes to university, he won’t leave it behind. He’s going to take it with him, and live in it while he studies. Then when he gets a job, he plans to take his little house with him once more.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "which/that"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "square"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "from"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "since"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "However/Nevertheless/Nonetheless"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Đọc – Part 2 (câu 1–5). Điền câu vào đoạn văn: Harry’s blog",
+   "instruction": "Đọc bài blog và chọn câu A–F phù hợp cho mỗi chỗ trống; có một câu không dùng. Điền chữ cái A–F.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "passage": "- **A.** I just don’t know which one offers the best courses for me.\n- **B.** I help manage an online creative writing magazine for teenagers.\n- **C.** It’s sometimes tricky to find the time to do everything I want!\n- **D.** I’m really interested in improving my writing skills.\n- **E.** There are two cinemas, too, and the live music scene is also pretty good.\n- **F.** I mean, I love sport, but not on Saturday mornings!\n\n**HARRY’S BLOG**\n\nHi, I’m Harry and this is the first sentence of my first ever blog! My English teacher suggested it, and I think it’s a great idea. (1) ___ So writing a blog might be a good way to achieve that. Right now I live with my parents and sister in a house in the centre of a town in the UK. I go to a secondary school called Westbridge College.\n\nWestbridge College is a friendly place and there aren’t too many difficult rules. I like Maths best, and I’m really keen on sport as well. I play football for the school team, which is great except for weekend matches. (2) ___ They’re for resting! My best friend does basketball and I’m thinking of taking that up too, if I can find the time.\n\nI’m into other things as well as sport. I’m learning salsa dancing, for example, which is great fun and very good exercise. I do that on Tuesday evenings. I like IT, too, and I do a lot of stuff on the Internet. (3) ___ And they actually pay me for it! I learnt the skills I needed at school, and it’s a great way to make a bit of money.\n\nI can’t imagine living far away from the town centre. On Saturdays and Sundays my friends and I quite often meet up in town and then just go round looking in shop windows. It’s fun! (4) ___ Of course we can’t always afford to do much, so we often just go to a café and chat.\n\nI’m 16 so I have to choose which subjects to study next year. It’s a hard decision to make. I definitely want to go to university. (5) ___ My ambition is to be a writer, especially a film reviewer, but I’m not sure how to get started on my career.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1): ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2): ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3): ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4): ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5): ___",
+     [
+      "A"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Đọc – Part 3 (câu 1–5). Đọc hiểu: Man and machine",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "**MAN AND MACHINE**\n\n*by Mark Ravens*\n\nScience and technology have developed a lot since the fifteenth century, when the artist Leonardo da Vinci drew mechanical figures that looked like men – the first known robot designs. Now, of course, robots are everywhere, from factories to space stations, and <u>they</u> safely carry out all sorts of tasks, from cutting the grass to performing surgery. However, until recently most of them haven’t looked like humans at all, as Leonardo imagined, and they certainly haven’t had feelings. But now all that is beginning to change.\n\nImagine a world in which robots not only look like us but also know our moods, and have feelings themselves. It might even be possible for robots to become our friends! Science fiction writers have written about a world just like that for many years, and scientists are now <u>**predicting**</u> that intelligent robots like these will exist quite soon. In fact, they’ve already produced one that recognizes sound, movement and touch. Its bright red heart, which you can see through its plastic body, beats faster if you are rough with the robot or shout at it. But its heart slows down if you are gentle with it. Although it can’t talk, it’s easy to believe the robot actually has feelings!\n\n<u>**It’s true that so far ‘human’ robots do not really move, talk or respond in the way we humans do, but they are becoming more advanced all the time.**</u> At some point in the future, a robot will definitely be created that may not look like us, but will be capable of doing anything that we can. And then we will truly be in the world of science fiction stories!",
+   "items": [
+    [
+     "Câu 1. What is the main idea of the passage?",
+     [
+      "Robots now move and act like humans all the time.",
+      "Robots are starting to become more human-like.",
+      "Robots have been used in science for many years.",
+      "Robots are only useful in dangerous environments."
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. What does the word “they” in paragraph 1 refer to?",
+     [
+      "people",
+      "machines",
+      "robots",
+      "factories"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Which piece of information is NOT mentioned in the passage?",
+     [
+      "A robot has a heart that reacts to human touch.",
+      "Robots may one day have human-like emotions.",
+      "Some robots can speak many different languages.",
+      "Robots are used in medical procedures like surgery."
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. What is the synonym of “predicting” in paragraph 2?",
+     [
+      "expecting",
+      "explaining",
+      "creating",
+      "watching"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Which of the following sentences best paraphrases the underlined sentence in paragraph 3?\n“It’s true that so far ‘human’ robots do not really move, talk or respond in the way we humans do, but they are becoming more advanced all the time.”",
+     [
+      "Human robots have fully learned to behave and communicate like humans.",
+      "Most human robots act like people and respond exactly as we expect.",
+      "Although human robots are perfect, more features are being added now.",
+      "Even though human robots are still limited, they are constantly improving."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Đọc – Part 4 (câu 1–5). Đọc điền từ: TV ads",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**TV ADS**\n\n*By Sarah Stevens*\n\nI was watching TV the other night and – as usual – there were all those (1) ___ advertisements in the middle of the film, disturbing my concentration! Well, I don’t usually (2) ___ any notice of the ads, in fact I quite often turn the volume down when they’re on, as they’re so boring. But this time I’m not quite sure what happened to me. One ad (3) ___ my attention. It was for a smartphone, and I was actually thinking of getting one at the time. So anyway, I decided to go for it, and I ordered one. The advertisement made it sound so brilliant!\n\nWell, it arrived the next day. It was super fast, and at first I was impressed. (4) ___, I really regret it now. I’m not at all happy with it, and I’m sure it’s faulty. For example, I texted a friend yesterday and the message went to the wrong person! That’s hopeless – and it could be quite embarrassing too. Another thing is, the battery doesn’t last for very long. I (5) ___ it last night but it’s almost dead again already. It’s very disappointing, and I hope they give me my money back.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "amazing",
+      "interesting",
+      "irritating",
+      "engaging"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "get",
+      "take",
+      "pay",
+      "have"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "made",
+      "did",
+      "paid",
+      "caught"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "Furthermore",
+      "Besides",
+      "However",
+      "Consequently"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "charged",
+      "fueled",
+      "changed",
+      "heated"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. Could you lend me your car until the weekend?",
+     "Could I",
+     [
+      "Could I borrow your car until the weekend?"
+     ]
+    ],
+    [
+     "Câu 2. Mary is still redecorating the dining room.",
+     "Mary hasn't",
+     [
+      "Mary hasn't finished redecorating the dining room yet.",
+      "Mary hasn't finished redecorating the dining room.",
+      "Mary hasn't yet finished redecorating the dining room."
+     ]
+    ],
+    [
+     "Câu 3. I think you should go and see a doctor.",
+     "If I",
+     [
+      "If I were you, I would go and see a doctor.",
+      "If I was you, I would go and see a doctor.",
+      "If I were you, I'd go and see a doctor.",
+      "If I was you, I'd go and see a doctor.",
+      "If I were you, I would go to see a doctor.",
+      "If I was you, I would go to see a doctor.",
+      "If I were you, I'd go to see a doctor.",
+      "If I was you, I'd go to see a doctor.",
+      "If I were you, I would see a doctor.",
+      "If I was you, I would see a doctor.",
+      "If I were you, I'd see a doctor.",
+      "If I was you, I'd see a doctor."
+     ]
+    ],
+    [
+     "Câu 4. When I was little I was often scared at night.",
+     "I used",
+     [
+      "I used to be scared at night when I was little.",
+      "I used to feel scared at night when I was little.",
+      "I used to be scared at night when I was a child.",
+      "I used to feel scared at night when I was a child.",
+      "I used to be scared at night when I was young.",
+      "I used to feel scared at night when I was young."
+     ]
+    ],
+    [
+     "Câu 5. \"Don't touch the fresh paint\", he told me.",
+     "He warned",
+     [
+      "He warned me not to touch the fresh paint.",
+      "He warned me against touching the fresh paint.",
+      "He warned me about touching the fresh paint."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Viết – Part 2 (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa tương tự câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào từ 2 đến 5 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. She didn’t answer the phone during dinner. (WHILE)\n→ She didn’t answer the phone ___ dinner.",
+     "She didn't answer the phone",
+     [
+      "She didn't answer the phone while having dinner.",
+      "She didn't answer the phone while eating dinner.",
+      "She didn't answer the phone while she was having dinner.",
+      "She didn't answer the phone while she was eating dinner."
+     ]
+    ],
+    [
+     "Câu 2. The trip was too expensive for me. (ENOUGH)\n→ I didn’t have ___ on the trip.",
+     "I didn't have",
+     [
+      "I didn't have enough money to go on the trip."
+     ]
+    ],
+    [
+     "Câu 3. The children are allowed to watch TV until 9 o’clock. (LET)\n→ The parents ___ until 9 o’clock.",
+     "The parents",
+     [
+      "The parents let the children watch TV until 9 o'clock.",
+      "The parents let their children watch TV until 9 o'clock."
+     ]
+    ],
+    [
+     "Câu 4. Take some summer clothes with you as the weather might improve. (CASE)\n→ Take some summer clothes with you ___ gets better.",
+     "Take some summer clothes with you",
+     [
+      "Take some summer clothes with you in case the weather gets better."
+     ]
+    ],
+    [
+     "Câu 5. I went for a run this morning in spite of the heavy rain. (HEAVILY)\n→ I went for a run even though ___ this morning.",
+     "I went for a run even though",
+     [
+      "I went for a run even though it was raining heavily this morning.",
+      "I went for a run even though it rained heavily this morning."
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Writing – Part A (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. “You did an excellent job securing the highest score,” the principal told him.",
+   "keyword": "",
+   "secondSentenceTemplate": "The principal congratulated ______",
+   "answer": "The principal congratulated him on securing the highest score.",
+   "acceptedAnswers": [
+    "The principal congratulated him on securing the highest score.",
+    "him on securing the highest score.",
+    "The principal congratulated him on having secured the highest score.",
+    "him on having secured the highest score.",
+    "The principal congratulated him on getting the highest score.",
+    "him on getting the highest score."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)\nCấu trúc 'congratulate sb on (doing) sth' dùng để chúc mừng ai về việc gì. Có thể dùng dạng hoàn thành 'having + V3/ed' để nhấn mạnh hành động xảy ra trước.",
+   "hint": "Dùng cấu trúc động từ tường thuật khen ngợi đi kèm giới từ và danh động từ (V-ing).",
+   "translation": "Dịch: Hiệu trưởng đã chúc mừng anh ấy vì đã đạt điểm cao nhất."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Bill finds it difficult to stay focused when he studies in a noisy environment.",
+   "keyword": "",
+   "secondSentenceTemplate": "Bill has ______",
+   "answer": "Bill has difficulty staying focused when he studies in a noisy environment.",
+   "acceptedAnswers": [
+    "Bill has difficulty staying focused when he studies in a noisy environment.",
+    "difficulty staying focused when he studies in a noisy environment.",
+    "Bill has difficulty in staying focused when he studies in a noisy environment.",
+    "difficulty in staying focused when he studies in a noisy environment.",
+    "Bill has trouble staying focused when he studies in a noisy environment.",
+    "trouble staying focused when he studies in a noisy environment."
+   ],
+   "explanation": "Cấu trúc 'have difficulty (in) + V-ing' tương đương với 'find it difficult to V'. Trong văn viết chuẩn, 'trouble' cũng có thể thay thế cho 'difficulty'.",
+   "hint": "Chuyển 'find it difficult to V' sang danh từ chỉ sự khó khăn kết hợp với V-ing.",
+   "translation": "Dịch: Bill gặp khó khăn trong việc duy trì sự tập trung khi học trong môi trường ồn ào."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Without her encouragement, I wouldn’t have had the confidence to start my own business.",
+   "keyword": "",
+   "secondSentenceTemplate": "If she ______",
+   "answer": "If she hadn't encouraged me, I wouldn't have had the confidence to start my own business.",
+   "acceptedAnswers": [
+    "If she hadn't encouraged me, I wouldn't have had the confidence to start my own business.",
+    "hadn't encouraged me, I wouldn't have had the confidence to start my own business.",
+    "If she had not encouraged me, I wouldn't have had the confidence to start my own business.",
+    "had not encouraged me, I wouldn't have had the confidence to start my own business.",
+    "If she hadn't encouraged me, I would not have had the confidence to start my own business.",
+    "hadn't encouraged me, I would not have had the confidence to start my own business.",
+    "If she had not encouraged me, I would not have had the confidence to start my own business.",
+    "had not encouraged me, I would not have had the confidence to start my own business."
+   ],
+   "explanation": "Cụm 'Without + N' mang nghĩa phủ định trong quá khứ được đổi thành mệnh đề 'If + S + had (not) + V3/ed'. Mệnh đề chính giữ nguyên 'wouldn't have + V3/ed'.",
+   "hint": "Viết câu điều kiện loại 3 để diễn tả giả thiết trái với quá khứ.",
+   "translation": "Dịch: Nếu cô ấy không động viên tôi, tôi đã không có đủ tự tin để khởi nghiệp."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 4. I had just finished writing the final paragraph of my report when the power went out.",
+   "keyword": "",
+   "secondSentenceTemplate": "Hardly ______",
+   "answer": "Hardly had I finished writing the final paragraph of my report when the power went out.",
+   "acceptedAnswers": [
+    "Hardly had I finished writing the final paragraph of my report when the power went out.",
+    "had I finished writing the final paragraph of my report when the power went out."
+   ],
+   "explanation": "Cấu trúc đảo ngữ 'Hardly + had + S + V3/ed + when + S + V2/ed' nghĩa là 'vừa mới... thì...'. Trợ động từ 'had' phải đảo lên trước chủ ngữ 'I'.",
+   "hint": "Áp dụng đảo ngữ với trạng từ phủ định đứng đầu câu để diễn tả hai hành động nối tiếp sát nhau ở quá khứ.",
+   "translation": "Dịch: Tôi vừa mới viết xong đoạn cuối của báo cáo thì mất điện."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 5. It was careless of the team to overlook the safety procedures during the construction project.",
+   "keyword": "",
+   "secondSentenceTemplate": "The team shouldn't ______",
+   "answer": "The team shouldn't have overlooked the safety procedures during the construction project.",
+   "acceptedAnswers": [
+    "The team shouldn't have overlooked the safety procedures during the construction project.",
+    "have overlooked the safety procedures during the construction project.",
+    "The team should not have overlooked the safety procedures during the construction project."
+   ],
+   "explanation": "Cấu trúc 'shouldn't have + V3/ed' diễn tả việc lẽ ra không nên làm nhưng đã làm trong quá khứ. Nó tương đương với nhận xét 'it was careless to overlook...'.",
+   "hint": "Dùng động từ khuyết thiếu chỉ sự phê bình một hành động sai đã xảy ra trong quá khứ.",
+   "translation": "Dịch: Đội thi công lẽ ra không nên bỏ qua các quy trình an toàn trong dự án xây dựng."
+  }
+ ]
+}

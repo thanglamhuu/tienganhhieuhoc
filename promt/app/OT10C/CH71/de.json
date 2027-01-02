@@ -1,0 +1,619 @@
+{
+ "lesson": "[Đồng Tháp] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đồng Tháp",
+ "order": 71,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đồng Tháp năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2025): trắc nghiệm từ vựng – ngữ pháp, tìm từ thừa theo dòng, dạng đúng của từ, điền tiểu từ, đọc hiểu, chọn tiêu đề đoạn, Yes/No/Not Given, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ phần nghe và bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Đồng Tháp 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH ĐỒNG THÁP – ĐỀ CHÍNH THỨC (Đề gồm có 06 trang) – KỲ THI TUYỂN SINH VÀO LỚP 10 NĂM HỌC 2025 - 2026, Môn: Tiếng Anh (chuyên), Ngày thi: 04/6/2025, Thời gian làm bài: 150 phút” → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề.",
+  "Đề là bản scan không có lớp chữ (có chữ viết tay, dấu khoanh của thí sinh – đã bỏ): chép theo ảnh trang (render 150 dpi, đủ 6/6 trang), đối chiếu lời giải tham khảo. Mỗi phần đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Đáp án: không có hướng dẫn chấm của Sở → đáp án tham khảo, đã tự giải lại từng câu; các đáp án trùng với lời giải tham khảo.",
+  "Bỏ I. LISTENING (Part 1: 5 câu điền ghi chú, Part 2: 5 câu trắc nghiệm) vì không có file nghe. Bỏ Writing Part C (bài luận ít nhất 250 từ về thanh thiếu niên dùng mạng xã hội) vì là bài viết tự do.",
+  "Lexico-grammar Part B (tìm từ thừa theo dòng, dòng đúng đánh dấu ✓): soạn dạng điền, dòng đúng gõ OK (nhận OK/✓/correct). Reading Passage 3 chọn tiêu đề i–viii soạn dạng điền số La Mã. Passage 2 không có tên bài, tiêu đề bài ghi “Fast fashion” theo nội dung.",
+  "Thêm biến thể cho câu viết lại (on having secured; difficulty in; had not; no/little point (in); take any/much notice of; cut down on screen time; he'd submitted)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Tháp, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 04/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Lexico-grammar – Part A (câu 1–10). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. By the end of this month, she ___ over 100 customer inquiries.",
+     [
+      "has responded",
+      "will have responded",
+      "responded",
+      "will be responding"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Neither the students nor the teacher ___ aware of the schedule change.",
+     [
+      "are",
+      "were",
+      "is",
+      "be"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. The two candidates, neither of ___ had previous experience in public office, impressed the panel with their confidence.",
+     [
+      "them",
+      "whom",
+      "who",
+      "which"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. After the factory closed last month, many employees found themselves out of ___ and struggling to pay their bills.",
+     [
+      "order",
+      "work",
+      "stock",
+      "date"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. At the school fair, Anna proudly displayed a ___ painting she had inherited from her father.",
+     [
+      "colorful big French",
+      "French big colorful",
+      "big colorful French",
+      "colorful French big"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. The new smartphone was released last week, ___ millions of customers worldwide.",
+     [
+      "impressing",
+      "impressed",
+      "to impress",
+      "that impressed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The teacher insisted that every student ___ the assignment on time.",
+     [
+      "complete",
+      "completes",
+      "completed",
+      "has completed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. ___ that physical activity enhances mental well-being.",
+     [
+      "The belief",
+      "It is believed",
+      "People are believed",
+      "They are believing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. The golf tournament continued though parts of the ___ were flooded.",
+     [
+      "pitch",
+      "court",
+      "ring",
+      "course"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. I clearly remember ___ my keys on the kitchen counter before leaving the house.",
+     [
+      "to put",
+      "putting",
+      "put",
+      "to be putting"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Lexico-grammar – Part B (câu 1–10). Tìm từ thừa trong từng dòng: Life in the past",
+   "instruction": "Đọc kỹ từng dòng (01–10). Dòng nào có một từ thừa (không nên có) thì viết từ đó; dòng nào đúng thì viết OK.",
+   "passage": "**LIFE IN THE PAST**\n\n**0** People lived very differently in the past. Before electricity was most  \n**00** common, most families relied on candles and fires for light. They also  \n**01** have cooked their food on wood or coal fires, which could be difficult to  \n**02** control. Many homes did not have a running water, so people used wells or  \n**03** rivers where to get water for drinking and washing. In the countryside,  \n**04** children often helped their parents with farming and took care of animals.  \n**05** They usually worked very hard and had little in free time. Schools were  \n**06** not always near, and some children who could not attend school every day  \n**07** because they had to help at home. Life was simpler in some ways, but it  \n**08** was also the more dangerous. Without modern medicine, illnesses could  \n**09** easily become serious. Many people were died young, and families  \n**10** sometimes they lost many children. Still, people found ways to enjoy their lives.  \n\n*Ví dụ: dòng 0 → most (từ thừa); dòng 00 → OK (dòng đúng).*",
+   "items": [
+    [
+     "Câu 1. Dòng 01: ___",
+     [
+      "have"
+     ]
+    ],
+    [
+     "Câu 2. Dòng 02: ___",
+     [
+      "a"
+     ]
+    ],
+    [
+     "Câu 3. Dòng 03: ___",
+     [
+      "where"
+     ]
+    ],
+    [
+     "Câu 4. Dòng 04: ___",
+     [
+      "OK/ok/✓/correct"
+     ]
+    ],
+    [
+     "Câu 5. Dòng 05: ___",
+     [
+      "in"
+     ]
+    ],
+    [
+     "Câu 6. Dòng 06: ___",
+     [
+      "who"
+     ]
+    ],
+    [
+     "Câu 7. Dòng 07: ___",
+     [
+      "OK/ok/✓/correct"
+     ]
+    ],
+    [
+     "Câu 8. Dòng 08: ___",
+     [
+      "the"
+     ]
+    ],
+    [
+     "Câu 9. Dòng 09: ___",
+     [
+      "were"
+     ]
+    ],
+    [
+     "Câu 10. Dòng 10: ___",
+     [
+      "they"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Lexico-grammar – Part C (câu 1–5). Dạng đúng của từ: Florida",
+   "instruction": "Dùng từ in hoa trong ngoặc để tạo từ phù hợp với chỗ trống. (0) làm mẫu: EXPLORE → explorer.",
+   "passage": "When the famous (0) explorer (EXPLORE), Columbus claimed Florida for Spain in 1492, he had never (1) ___ (LAY) eyes on it. The area's most important early (2) ___ (VISIT) thus set a pattern that has continued for centuries. There is a general belief amongst people, apparently quite unconnected with whether or not they've been there (3) ___ (THEY), that Florida is a good place to go.\n\nIn fact, it is almost (4) ___ (POSSIBLE) not to enjoy yourself in Florida today, given the wonderful selection of facilities available to tourists. Some of the world's most popular tourist attractions are located in the state whose (5) ___ (SAND) beaches welcome 40 million people each year.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "laid"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "visitor"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "themselves"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "impossible"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "sandy"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Lexico-grammar – Part D (câu 1–5). Điền tiểu từ / giới từ",
+   "instruction": "Điền tiểu từ (giới từ / trạng từ) thích hợp vào mỗi chỗ trống. (0) làm mẫu: It can be difficult to adapt to life in a new country.",
+   "items": [
+    [
+     "Câu 1. Have you made ___ your mind where to go for your summer holiday?",
+     [
+      "up"
+     ]
+    ],
+    [
+     "Câu 2. Using your cell phone while driving is ___ the law.",
+     [
+      "against"
+     ]
+    ],
+    [
+     "Câu 3. I can't account ___ the disappearance of the pictures; they were all there yesterday.",
+     [
+      "for"
+     ]
+    ],
+    [
+     "Câu 4. They succeeded ___ escaping the burning house.",
+     [
+      "in"
+     ]
+    ],
+    [
+     "Câu 5. His plan does not offer a real solution ___ the problem.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Reading – Passage 1 (câu 1–5). Đọc hiểu: Tweenbots",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "**TWEENBOTS**\n\nImagine the busy streets of New York City, an enormous place with millions of people. Every day, the streets are congested with people going about their daily lives. Now imagine a small robot in the middle of all of those people rolling down a busy sidewalk. Most people would not even notice the ten-inch smiling robot, called a Tweenbot, rolling along the street. This strange machine may interest some people, while others would ignore it completely. A researcher interested in studying how helpful people really are uses such robots in her experiments that take place on the streets of New York.\n\nThe Tweenbots experiment is the idea and creation of Kacie Kinzer. Kinzer’s idea was to make a robot that could navigate the city and reach its destination only if it was aided by pedestrians. Tweenbots rely on the kindness of warm-hearted strangers. Made simply of cardboard, wheels, and a device to turn the wheels, the Tweenbots face many dangers on the city streets. They could be run over by cars or smashed by careless kids. Kinzer thought her little robots might even be seen as some kind of terrorist device. The only real protection a Tweenbot has is its friendly smile. In addition to that, each of Kinzer’s robots is fitted with a flag that displays instructions for the robot’s destination. The only way these robots will reach their final point is if someone lends them a hand. Tweenbots are essentially a social experiment aimed at providing people a chance to show how caring they are.\n\nOn a daily basis, people in New York City are often in a hurry to get around. However, the Tweenbots, through their inability to look after themselves, took people out of their normal routines. The people who noticed the helpless little robots were actually interested in helping the Tweenbots find their way home. Tweenbots move at a constant speed and can only go in a straight line. If one was to get stuck, or was going in the wrong direction, it would be up to strangers to free it or turn it in the right direction. Surprisingly, no Tweenbot was lost or damaged, and each one arrived at its target in good condition. In fact, most people treated the robot in a gentle manner, and some even treated it as though it were a small living being.\n\nEven if you were in a rush to go somewhere, would you stop and help a Tweenbot successfully reach its destination?",
+   "items": [
+    [
+     "Câu 1. What is this reading about?",
+     [
+      "A place to buy robots",
+      "A new kind of toy",
+      "An experiment",
+      "An interesting idea for the future"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. What is a Tweenbot?",
+     [
+      "A person from New York City",
+      "A ten-inch smiling robot",
+      "A pedestrian",
+      "A very large machine"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. How did a Tweenbot get to its final destination?",
+     [
+      "With the help of other Tweenbots",
+      "With the help of kind pedestrians on the street",
+      "With the help of Kacie Kinzer",
+      "With the help of other robots in New York City"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Which of the following statements is NOT TRUE?",
+     [
+      "Most Tweenbots arrived at their destination damaged or broken.",
+      "Most people treated the Tweenbots in a gentle manner.",
+      "Tweenbots could not navigate the city on their own.",
+      "Tweenbots move at a constant speed and can only go in a straight line."
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. What can be inferred about the Tweenbot?",
+     [
+      "They were useful for research.",
+      "They were ignored by most people.",
+      "They were helpful for pedestrians.",
+      "They did not work as planned."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – Passage 2 (câu 1–5). Đọc hiểu: Fast fashion",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Staying on trend is an iconic symbol for many people, and by understanding this, clothes are no longer designed for sustainable use. This paves the way for the development of fast fashion. Fast fashion refers to fashionable clothes that copy the latest styles from catwalks and are sold at a low price. These copycat versions are mass-produced to meet consumers' appetites for up-to-the-minute styles, especially youngsters. However, such growth comes at a cost, as it has led to both environmental and social consequences.\n\nAccording to the UN Environment Program (UNEP), the fashion industry is the second-largest water consumer, requiring 2,700 litres of water to produce a plain T-shirt and 6,800 litres of water for a pair of jeans. Such depletion of non-renewable resources undoubtedly contributes to the clean water crisis in different parts of the world. **It** is also responsible for about 10% of carbon emissions which is more than the amount of aviation and maritime shipping pollution combined. From manufacturing to delivery, the entire process releases 1.2 billion tonnes of CO₂ into the environment every year.\n\nBesides environmental impacts, certain social consequences need to be taken into account. Workers in third countries, such as Bangladesh, are required to work up to 14 hours a day to meet order requirements from fashion companies. This situation has not only posed serious health risks to employees but has also exposed the exploitation of human labour. Moreover, workers have also faced unfair wages for their actual performance, as most brands want to maximise their profit. <u>With such low payments, employees are unable to cover daily expenses such as housing or childcare.</u>\n\nThe only way to tackle this issue is by shifting customers' shopping behaviours. Individuals should prioritise needs over desires for clothes ownership and try to extend the life cycle of clothes by selling old clothes and buying second-hand items.",
+   "items": [
+    [
+     "Câu 1. Which of the following is NOT mentioned about fast fashion in paragraph 1?",
+     [
+      "It meets the needs of fashion followers.",
+      "It refers to high-end products from renowned brands.",
+      "It has caused damage to our environment.",
+      "It creates products at much cheaper prices."
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The word “**It**” in paragraph 2 refers to ___.",
+     [
+      "the UNEP",
+      "water crisis",
+      "the fashion industry",
+      "the plain T-shirt"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Which of the following best paraphrases the underlined sentence in paragraph 3?",
+     [
+      "Employees receive a generous salary to cover housing and childcare expenses.",
+      "It is practicable for employees to afford housing and childcare expenses with such payments.",
+      "Due to insufficient wages, workers cannot cover essential daily expenses like rent or childcare.",
+      "Workers can manage their daily expenses, including housing and childcare, with their salary."
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Which of the following is TRUE according to the passage?",
+     [
+      "Those working in the fast fashion industry have received the highest wages in recent years.",
+      "Fast fashion promotes sustainable clothing production and focuses on protecting the environment.",
+      "The fashion industry consumes 6,800 litres of water to produce a plain T-shirt.",
+      "The fashion industry's high-water demand has led to severe water scarcity worldwide."
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. In which paragraph does the writer provide suggestions to address the problem?",
+     [
+      "Paragraph 1",
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 4"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Reading – Passage 3 (câu 1–5). Chọn tiêu đề cho đoạn: University six months on",
+   "instruction": "Chọn tiêu đề phù hợp (i–viii) trong danh sách cho mỗi đoạn A–E. Điền số La Mã (ví dụ: iii).",
+   "passage": "**UNIVERSITY SIX MONTHS ON**\n\n**A.** It only seems like yesterday that I left home but it’s already been six months. How time flies! Since I came here, I have not only learned a lot about Britain’s culture, but also made a lot of friends from all over the world. Even more importantly, my experience here has inspired me a lot and positively changed some of my perspectives. My studies have been going really well and I love my new course. Fitting in has been a major issue because my culture, food and background are completely different from everyone else. Still, I love these differences because it means that I have so much to learn.\n\n**B.** I really enjoy the intellectual atmosphere here as I can freely express my own views. I have always been taught to accept all information taught in textbooks, and the teacher was always right, there was no room for arguments or disagreements. I just had to accept and memorise facts. However, at the university, lecturers have a role in the development of my own thoughts and ideas. In fact, arguing and debating with tutors is encouraged, to promote independent thinking. My professor always encourages us to challenge his views or traditional thinking in class - students in Britain are encouraged to think critically.\n\n**C.** As a former journalist, I am amazed at the degree of independence and freedom that the media enjoys here in Britain. It is very easy to read or hear different points of view from the media. In such a relaxed atmosphere, I volunteered to be a student representative at the Students’ Union, participating actively in student union meetings and raising various issues concerning student rights. We successfully changed our school’s decision to cancel one of our modules. I also sent an e-mail to the Head of the Business School, suggesting a better way of running our course, and the Head has promised to reply. Now, I have learned not only to be more confident to talk about my views but also to be more open to consider different opinions.\n\n**D.** Now I would also like to tell you about my busy social life outside my studies. I am now teaching children in the city, although I am not being paid for this work. With my help, not only are their language and writing skills improving but also their bonds to Japanese culture are strengthened. Also, I often help the elderly people of Bristol. I helped them arrange a party and invited a group of local primary school children to join.\n\n**E.** Besides academic studies at university, there are numerous extra-curricular activities that I have participated in. This made me realise that as a student, the United Kingdom has much to offer. Although I am very busy, I have still managed to visit a lot of British cities even though the weather is colder here than the inside of a fridge. I find that Britain has a great sense of history and culture, which is in its own way as rich and varied as my country’s.\n\n---\n\n**List of Headings**\n- **i** style of education\n- **ii** voluntary work\n- **iii** finding accommodation\n- **iv** getting involved at university\n- **v** leisure time\n- **vi** nightlife\n- **vii** adapting to a different culture\n- **viii** taking part in sports",
+   "items": [
+    [
+     "Câu 1. Paragraph A: ___",
+     [
+      "vii"
+     ]
+    ],
+    [
+     "Câu 2. Paragraph B: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 3. Paragraph C: ___",
+     [
+      "iv"
+     ]
+    ],
+    [
+     "Câu 4. Paragraph D: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 5. Paragraph E: ___",
+     [
+      "v"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Reading – Passage 3 (câu 6–10). Yes / No / Not Given: University six months on",
+   "instruction": "Các nhận định có khớp với quan điểm của người viết không? YES (khớp với quan điểm người viết), NO (trái với quan điểm người viết), NOT GIVEN (không thể biết người viết nghĩ gì về điều này).",
+   "passage": "**UNIVERSITY SIX MONTHS ON**\n\n**A.** It only seems like yesterday that I left home but it’s already been six months. How time flies! Since I came here, I have not only learned a lot about Britain’s culture, but also made a lot of friends from all over the world. Even more importantly, my experience here has inspired me a lot and positively changed some of my perspectives. My studies have been going really well and I love my new course. Fitting in has been a major issue because my culture, food and background are completely different from everyone else. Still, I love these differences because it means that I have so much to learn.\n\n**B.** I really enjoy the intellectual atmosphere here as I can freely express my own views. I have always been taught to accept all information taught in textbooks, and the teacher was always right, there was no room for arguments or disagreements. I just had to accept and memorise facts. However, at the university, lecturers have a role in the development of my own thoughts and ideas. In fact, arguing and debating with tutors is encouraged, to promote independent thinking. My professor always encourages us to challenge his views or traditional thinking in class - students in Britain are encouraged to think critically.\n\n**C.** As a former journalist, I am amazed at the degree of independence and freedom that the media enjoys here in Britain. It is very easy to read or hear different points of view from the media. In such a relaxed atmosphere, I volunteered to be a student representative at the Students’ Union, participating actively in student union meetings and raising various issues concerning student rights. We successfully changed our school’s decision to cancel one of our modules. I also sent an e-mail to the Head of the Business School, suggesting a better way of running our course, and the Head has promised to reply. Now, I have learned not only to be more confident to talk about my views but also to be more open to consider different opinions.\n\n**D.** Now I would also like to tell you about my busy social life outside my studies. I am now teaching children in the city, although I am not being paid for this work. With my help, not only are their language and writing skills improving but also their bonds to Japanese culture are strengthened. Also, I often help the elderly people of Bristol. I helped them arrange a party and invited a group of local primary school children to join.\n\n**E.** Besides academic studies at university, there are numerous extra-curricular activities that I have participated in. This made me realise that as a student, the United Kingdom has much to offer. Although I am very busy, I have still managed to visit a lot of British cities even though the weather is colder here than the inside of a fridge. I find that Britain has a great sense of history and culture, which is in its own way as rich and varied as my country’s.",
+   "items": [
+    [
+     "Câu 6. Studying abroad has changed the writer’s opinions in a good way.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Tutors in this country like students to follow traditional thinking.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. It is very easy to become a student representative.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. The writer does a lot of things when she is not studying.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. The writer thinks that the UK is less historically interesting than her own country.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Writing – Part A (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 1. “You did an excellent job securing the highest score,” the principal told him.",
+     "The principal congratulated",
+     [
+      "The principal congratulated him on securing the highest score.",
+      "The principal congratulated him on having secured the highest score.",
+      "The principal congratulated him on getting the highest score."
+     ]
+    ],
+    [
+     "Câu 2. Bill finds it difficult to stay focused when he studies in a noisy environment.",
+     "Bill has",
+     [
+      "Bill has difficulty staying focused when he studies in a noisy environment.",
+      "Bill has difficulty in staying focused when he studies in a noisy environment.",
+      "Bill has trouble staying focused when he studies in a noisy environment."
+     ]
+    ],
+    [
+     "Câu 3. Without her encouragement, I wouldn’t have had the confidence to start my own business.",
+     "If she",
+     [
+      "If she hadn't encouraged me, I wouldn't have had the confidence to start my own business.",
+      "If she had not encouraged me, I would not have had the confidence to start my own business.",
+      "If she had not encouraged me, I wouldn't have had the confidence to start my own business."
+     ]
+    ],
+    [
+     "Câu 4. I had just finished writing the final paragraph of my report when the power went out.",
+     "Hardly",
+     [
+      "Hardly had I finished writing the final paragraph of my report when the power went out."
+     ]
+    ],
+    [
+     "Câu 5. It was careless of the team to overlook the safety procedures during the construction project.",
+     "The team shouldn't",
+     [
+      "The team shouldn't have overlooked the safety procedures during the construction project."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Writing – Part B (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào KHÔNG QUÁ NĂM TỪ. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Don’t bother asking her for help when she is clearly too busy. (POINT)\n→ There is ___ her for help when she’s clearly too busy.",
+     "There is",
+     [
+      "There is no point asking her for help when she's clearly too busy.",
+      "There is no point in asking her for help when she's clearly too busy.",
+      "There is little point asking her for help when she's clearly too busy.",
+      "There is little point in asking her for help when she's clearly too busy."
+     ]
+    ],
+    [
+     "Câu 2. The students paid little attention to what the teacher was saying. (NOTICE)\n→ The students didn't ___ what the teacher was saying.",
+     "The students didn't",
+     [
+      "The students didn't take much notice of what the teacher was saying.",
+      "The students didn't take any notice of what the teacher was saying.",
+      "The students didn't take notice of what the teacher was saying."
+     ]
+    ],
+    [
+     "Câu 3. The doctor advised the patients to reduce their screen time. (DOWN)\n→ The doctor told the patients to ___ screen time.",
+     "The doctor told the patients to",
+     [
+      "The doctor told the patients to cut down on their screen time.",
+      "The doctor told the patients to cut down on screen time."
+     ]
+    ],
+    [
+     "Câu 4. He regrets not submitting his application before the official deadline. (ONLY)\n→ If ___ his application before the official deadline.",
+     "If",
+     [
+      "If only he had submitted his application before the official deadline.",
+      "If only he'd submitted his application before the official deadline."
+     ]
+    ],
+    [
+     "Câu 5. She always tries to be optimistic about the future despite setbacks. (BRIGHT)\n→ She always tries to ___ of the future despite setbacks.",
+     "She always tries to",
+     [
+      "She always tries to look on the bright side of the future despite setbacks."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E4": {},
+  "E7": {}
+ }
+}

@@ -1,0 +1,988 @@
+{
+ "lesson": "[Đồng Nai] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đồng Nai",
+ "order": 70,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Đồng Nai năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, trắc nghiệm từ vựng – ngữ pháp, cụm động từ, tìm lỗi sai, dạng đúng của từ, điền một từ, đọc điền từ, điền đoạn vào bài, Yes/No/Not Given, hoàn thành tóm tắt, sắp xếp câu, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút, 96 câu, không có phần nghe (đã bỏ đoạn văn viết tự do).",
+ "source": "Đề chính thức Sở GD&ĐT Đồng Nai 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH ĐỒNG NAI – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 NĂM HỌC 2025-2026, Môn: TIẾNG ANH – CHUYÊN, Thời gian làm bài: 150 phút (Đề thi này gồm 08 trang, 96 câu)” → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi; không có phần nghe.",
+  "Đề là bản scan không có lớp chữ: chép theo ảnh trang (render 150 dpi, đủ 8/8 trang), đối chiếu lời giải tham khảo. Bỏ các dấu khoanh, chữ viết tay của thí sinh trên bản scan (câu 4, 13, 15). Gạch chân câu 1–3, 26–30 xem trên ảnh trang.",
+  "Đáp án: không có hướng dẫn chấm của Sở → đáp án tham khảo, đã tự giải lại từng câu; các đáp án trùng với lời giải tham khảo.",
+  "Bỏ câu 96 (viết đoạn văn 100–120 từ về tình bạn dựa theo câu chuyện Nguyễn Tất Minh – Ngô Văn Hiếu) vì là bài viết tự do. Còn 95 câu (1–95).",
+  "Câu 58–64 (điền đoạn A–H, thừa 1) và 69–71 (chọn từ A–H) soạn dạng điền chữ cái; 73–75 (sắp xếp) soạn trắc nghiệm.",
+  "Thêm biến thể: 39 compartmentalised; 40 undernourished; 43 upon; 47 if; 77 thêm “no intention to find”; 79, 82, 83, 84, 85, 89 (had got / had kept / had been in touch with), 90 (choice/option/alternative), 91 (great/any lengths), 93, 94, 95. Câu 86 đáp án “not to drive for fear of there being” dài hơn 6 từ (giới hạn của đề) nhưng là cách viết duy nhất hợp lý → giữ.",
+  "Sửa đáp án tham khảo E8 câu 9: Đáp án tham khảo A sai: không có 'up' thì 'break' không diễn tả vỡ vụn; 'fragment' là lựa chọn đúng."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E13": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E14": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  },
+  "E15": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 năm học 2025–2026 – Sở GD&ĐT Đồng Nai, môn Tiếng Anh – Chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–3. Ngữ âm: phát âm",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "b<u>ou</u>gh",
+      "dr<u>ou</u>ght",
+      "t<u>ou</u>gh",
+      "sc<u>ou</u>t"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "<u>ch</u>ronic",
+      "or<u>ch</u>ard",
+      "<u>ch</u>orus",
+      "or<u>ch</u>id"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "host<u>age</u>",
+      "bagg<u>age</u>",
+      "dam<u>age</u>",
+      "mass<u>age</u>"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 4–5. Ngữ âm: trọng âm",
+   "instruction": "Chọn từ có vị trí trọng âm chính khác với ba từ còn lại.",
+   "items": [
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác.",
+     [
+      "ecosystem",
+      "influential",
+      "opportunity",
+      "prehistoric"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chọn từ có trọng âm chính khác.",
+     [
+      "satisfactory",
+      "multilateral",
+      "inconceivable",
+      "recuperative"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 6–20. Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 6. ___ more time to prepare for the presentation, she would be able to deliver an impressive speech tomorrow.",
+     [
+      "If she has",
+      "Were she to have",
+      "Were she have",
+      "Had she have"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. At this time next week, we ___ a project on saving energy.",
+     [
+      "are done",
+      "were doing",
+      "will be doing",
+      "have done"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Chloe eventually ___ with language barriers after years of working in various countries.",
+     [
+      "got used to dealing",
+      "was used to deal",
+      "used to be dealing",
+      "was accustomed to deal"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Losing your wallet is annoying, but much ___ when you lose your passport abroad.",
+     [
+      "bad",
+      "worse",
+      "worst",
+      "the worst"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Ella added water to ___ the mixture because it was too strong.",
+     [
+      "dissolve",
+      "strengthen",
+      "dilute",
+      "expand"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. One of her novels that have been praised for their deep exploration of human emotions ___ into many languages.",
+     [
+      "are being adapted",
+      "is being arranged",
+      "are being turned",
+      "is being translated"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. ___ the time we do not notice that we are solving problems.",
+     [
+      "Many of",
+      "A large number of",
+      "A couple of",
+      "Much of"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. It is strongly advised that the final draft ___ by the end of this week.",
+     [
+      "be completed",
+      "is completed",
+      "should complete",
+      "complete"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. In 1901, Marconi made the announcement ___ he will always be remembered.",
+     [
+      "that",
+      "which",
+      "for which",
+      "for that"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. You say ‘Do you mind opening the window for me?’ to ___.",
+     [
+      "offer help",
+      "ask for help",
+      "give permission",
+      "express obligation"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. Elena ___ a good chance of passing her exam if she works hard.",
+     [
+      "holds",
+      "runs",
+      "possesses",
+      "stands"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. He’s written one or two books but journalism is his ___.",
+     [
+      "rice and salt",
+      "bread and salt",
+      "milk and bread",
+      "bread and butter"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. The accountant is responsible for the ___ of funds.",
+     [
+      "interaction",
+      "allotment",
+      "parting",
+      "sharing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. They were planning, ___ to Celia, to throw a surprise party for her.",
+     [
+      "unaware",
+      "unconventional",
+      "oblivious",
+      "unbeknown"
+     ],
+     "D"
+    ],
+    [
+     "Câu 20. During the peak season, tourists came in ___ to visit the castle.",
+     [
+      "blocks",
+      "piles",
+      "droves",
+      "litters"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Câu 21–25. Cụm động từ (chọn trong khung)",
+   "instruction": "Hoàn thành mỗi câu bằng dạng đúng của một cụm động từ trong khung. Mỗi cụm dùng một lần, có một cụm thừa.",
+   "passage": "**Khung:** come down with · fall through · cut down on · give off · drop by · take on",
+   "items": [
+    [
+     "Câu 21. We are encouraging the people in our community to ___ plastic bags.",
+     [
+      "cut down on"
+     ]
+    ],
+    [
+     "Câu 22. I’m ___ a cold. I have a runny nose and a sore throat.",
+     [
+      "coming down with"
+     ]
+    ],
+    [
+     "Câu 23. We found a buyer for our house, but then the sale ___.",
+     [
+      "fell through"
+     ]
+    ],
+    [
+     "Câu 24. The flowers in my back garden are ___ a fragrant perfume.",
+     [
+      "giving off"
+     ]
+    ],
+    [
+     "Câu 25. Olive has ___ more responsibilities, so she has to work overtime to complete the tasks on time.",
+     [
+      "taken on"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 26–30. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu (không cần sửa lỗi).",
+   "items": [
+    [
+     "Câu 26. <u>The</u> temperatures in this region <u>are</u> not <u>so high</u> as <u>that</u> in the northern parts of the country.",
+     [
+      "The",
+      "are",
+      "so high",
+      "that"
+     ],
+     "D"
+    ],
+    [
+     "Câu 27. Did you mention <u>to have</u> to <u>book</u> the restaurant <u>when</u> you <u>saw</u> Bella?",
+     [
+      "to have",
+      "book",
+      "when",
+      "saw"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. We had our <u>herb</u> garden <u>water</u> while we <u>were</u> <u>on</u> a package holiday.",
+     [
+      "herb",
+      "water",
+      "were",
+      "on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 29. To help policymakers and <u>another</u>, <u>the</u> U.S government spends <u>up to</u> $1.4 billion a year collecting <u>statistics</u>.",
+     [
+      "another",
+      "the",
+      "up to",
+      "statistics"
+     ],
+     "A"
+    ],
+    [
+     "Câu 30. Natural predators, <u>disturbing</u> by tourists and pollution, <u>have</u> contributed <u>to</u> the <u>decline</u> of the California condor.",
+     [
+      "disturbing",
+      "have",
+      "to",
+      "decline"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 31–40. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc cho mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 31. Finding a career that brings you ___ is crucial for long-term happiness. (SATISFY)",
+     [
+      "satisfaction"
+     ]
+    ],
+    [
+     "Câu 32. A large international meeting was held with the aim of promoting ___ development in all countries. (SUSTAIN)",
+     [
+      "sustainable"
+     ]
+    ],
+    [
+     "Câu 33. We find the idea of exploring new places ___, as it brings excitement and joy. (EXHILARATE)",
+     [
+      "exhilarating"
+     ]
+    ],
+    [
+     "Câu 34. Never try to mend a broken machine without ___ it from the electricity supply. (CONNECT)",
+     [
+      "disconnecting"
+     ]
+    ],
+    [
+     "Câu 35. The number 30 on a road sign ___ that the speed limit is 30 miles an hour. (SIGNIFICANT)",
+     [
+      "signifies"
+     ]
+    ],
+    [
+     "Câu 36. Hana’s scarf was ___ placed to hide a tear in her shirt. (STRATEGY)",
+     [
+      "strategically"
+     ]
+    ],
+    [
+     "Câu 37. David Attenborough, a passionate ___, fights tirelessly to keep the forests alive. (PRESERVE)",
+     [
+      "preservationist"
+     ]
+    ],
+    [
+     "Câu 38. In our modern days, stress has an ___ more serious effect on our lives than we realize. (MEASURE)",
+     [
+      "immeasurably"
+     ]
+    ],
+    [
+     "Câu 39. His life was carefully ___, with his work in one city and his social life in another. (COMPARTMENT)",
+     [
+      "compartmentalized/compartmentalised"
+     ]
+    ],
+    [
+     "Câu 40. Many of the children were clearly ___ and suffering from various diseases. (NOURISH)",
+     [
+      "malnourished/undernourished"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 41–47. Điền một từ vào đoạn văn: Fit for sports",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**FIT FOR SPORTS**\n\nIt’s not always easy to decide which sport to take up. When choosing, it is important to remember that excellence in sports results (41) ___ a number of factors. For some sports, the body shape and structure with (42) ___ you are born are important. Top runners are typical examples of individuals who have selected a sport because of their natural body type. Many other sports are more dependent (43) ___ training and technique, and anyone following a well-structured and appropriate training programme should do well.\n\nThe aim of all sports training is (44) ___ improve fitness and skills, and to develop training programmes that are both safe and effective. To do this properly, an understanding of the physical demands of sport is needed. All sports require a combination of strength, speed, endurance, agility and flexibility to varying degrees. (45) ___ is important is how these elements are combined to build up the skills of the sport in question. Other factors to be (46) ___ into account in a training programme are diet, the importance of avoiding injuries, your general state of health, and the nature and role of other team players.\n\nBearing such considerations in mind, anyone prepared to work at it can expect to progress to a very reasonable competitive level, even (47) ___ only a few people will go on to break world records.",
+   "items": [
+    [
+     "Câu 41. Chỗ trống (41) ___",
+     [
+      "from"
+     ]
+    ],
+    [
+     "Câu 42. Chỗ trống (42) ___",
+     [
+      "which"
+     ]
+    ],
+    [
+     "Câu 43. Chỗ trống (43) ___",
+     [
+      "on/upon"
+     ]
+    ],
+    [
+     "Câu 44. Chỗ trống (44) ___",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Câu 45. Chỗ trống (45) ___",
+     [
+      "What"
+     ]
+    ],
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "taken"
+     ]
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "though/if"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 48–57. Đọc điền từ: Food for astronauts",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**FOOD FOR ASTRONAUTS**\n\nIt used to be thought that people could not swallow well in space, so the food programmes for astronauts consisted of bite-sized pieces of food pushed out of tubes. But now it is (48) ___ that you can eat in space in the same way as on Earth.\n\nThe physical constraints lie in the body of the spaceship rather than the body of the astronaut. Limited storage and cooking facilities, with no space or power to (49) ___ for complex food preparation, mean that the (50) ___ for space nutritionists has gone beyond providing astronauts with food that is palatable and good for them. The solution has emerged in the (51) ___ of dehydrated foods. Simply add water to the freeze-dried granules and… bon appetit!\n\nWith space flights often (52) ___ more than a week, astronauts cannot live on granules alone. They also take pre-cooked meals (53) ___ in bags, which they (54) ___ up in a small oven. These are tastier than granules but, according to Dr Helen Lane, a research nutritionist, it is difficult to get astronauts to eat as much as they need. ‘It’s partly that they are so busy but also because there is no stimulation to eat.’ So tickling their taste buds is an (55) ___ struggle, especially since one of the effects of zero gravity is to reduce the sense of smell.\n\nWeightlessness is an important consideration in space food because of the danger that the food might (56) ___ and float off in different directions. ‘We need foods that coalesce,’ says Dr Lane. ‘Yoghurts, puddings, sauces all (57) ___ together in large droplets. Your spoon may float away, but the food will stay on it.’",
+   "items": [
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "expected",
+      "thought",
+      "revealed",
+      "known"
+     ],
+     "D"
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "spare",
+      "give",
+      "make",
+      "provide"
+     ],
+     "A"
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "opportunity",
+      "challenge",
+      "achievement",
+      "ambition"
+     ],
+     "B"
+    ],
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "type",
+      "way",
+      "form",
+      "order"
+     ],
+     "C"
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "enduring",
+      "going",
+      "flying",
+      "lasting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "sealed",
+      "tied",
+      "locked",
+      "fixed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "cook",
+      "make",
+      "warm",
+      "serve"
+     ],
+     "C"
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "anxious",
+      "intense",
+      "uphill",
+      "impossible"
+     ],
+     "C"
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "break",
+      "fragment",
+      "slip",
+      "drop"
+     ],
+     "B"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "maintain",
+      "link",
+      "keep",
+      "hold"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Câu 58–64. Điền đoạn vào bài: Timing a talk",
+   "instruction": "Chọn đoạn A–H phù hợp cho mỗi chỗ trống (58–64); có một đoạn thừa. Điền chữ cái.",
+   "passage": "**TIMING A TALK**\n\nWhen people groan that they have been to a dreadful talk, the most common reason they give for their misery is ‘he went on and on and on’. A poorly presented subject can be suffered, for the sake of the topic itself, if it keeps to time. But a talk which is both boring and drones on for endless minutes after the clock shows that the finishing time is passed, is a torture. Even an interesting, well presented talk which goes on for too long is remembered with little pleasure. The timing of a talk is, then, extremely important.\n\n**(58) ___**\n\nWhy does it matter so much? It is a question which I have thought about a great deal. It is quite obvious that speakers don’t think it matters greatly. It is equally obvious, both from listening to others, and from observing one’s own reactions when trapped in the audience for a talk which goes on far too long, that to the audience timing is vital.\n\n**(59) ___**\n\nThe first is the different adrenalin levels in speakers and listeners. Put quite simply, they perceive time differently. The excitement and fear produced by speaking causes adrenalin to flush into the veins in large quantities. The result is that speakers have a stamina, a resistance to tiring, an endurance, which is superhuman. They can go on all day.\n\n**(60) ___**\n\nSpeakers, then, are in an abnormal state. They are indifferent to time and tiredness and while they are speaking they feel as if they could go on all day. But the audience is in quite the opposite state. Sitting down and having nothing to do but listen actually reduces adrenalin below its normal level.\n\n**(61) ___**\n\nThe second reason is that audience and speaker probably have different emotional concerns about the subject. The speaker has been working on the topic for some time, preparing the talk. It is quite common for the effort of preparing a talk about a subject to produce a quite profound interest in the topic.\n\n**(62) ___**\n\nThe audience, as usual, feels quite differently. Their interest in the subject of the talk is unlikely to be so great. They may have no more than a polite interest in it. They may have no interest at all in it and may have come to listen in the hope that the speaker will arouse an interest.\n\n**(63) ___**\n\nThe third reason for the different attitudes between speaker and audience is contractual. The timing of your talk is in effect a contract with the audience. You were invited to talk for a specific time and you have agreed to talk for this time. The power of this contract is extraordinary. If you have been invited to give a ten-minute presentation, the audience will become disastrously restless after thirty minutes. They will feel that the talk was disgraceful and that the speaker is guilty of some great social crime.\n\n**(64) ___**\n\nOf these two mistakes there is no doubt that to over-run the agreed time is more disastrous than to under-run it. The explanation seems to be that the audience is quietly looking forward to the end of the talk. If that time comes and passes and the speaker is still industriously talking away, the listeners have lost their security.\n\n---\n\n- **A.** It is physically inactive; even the mental activity of talking to others is stopped. The audience, then, is at the other end of the scale from the speaker. This goes a long way to explain why they have such different views on the passage of time.\n- **B.** On the other hand, if you end early, the audience will feel cheated. What you say may be no different on both occasions, the organization and effectiveness of what you say may not have changed, but that commitment that you made has not been honoured.\n- **C.** Why is there this difference? I have evolved three explanations for it which can be briefly summarized. Let me outline them.\n- **D.** However, this kind of behavior occurs because the average person’s span of attention is limited. The simple fact is that about five to ten minutes is as long as most people can listen without a short day-dream. After a brief holiday to catch up with all the other thoughts floating round their head, people come back to a talk.\n- **E.** Worst of all, they may be there because they have to be, because they want to be seen there or because someone else (such as a boss) demands they should be. Even if they are keen, they are unlikely to feel as strongly as the speaker. They may enjoy listening for a reasonable length of time, but then will want to do something else, like have a break or simply stretch and relax. They will certainly not have the overbearing enthusiasm speakers often feel.\n- **F.** No other aspect of the presentation can do as much damage to the way the audience thinks of the talk. No other aspect is so easy to control, since it is a simple mechanical matter of looking at a clock face. And no other aspect is so easy to get wrong. Many people seem to have a casual attitude to the timing of a talk and this can be fatal.\n- **G.** I have seen this new-found concern develop in novice speakers who had difficulty choosing what to talk about for a practice presentation but who suddenly became passionate advocates for what they finally settled on and started button-holing people at coffee breaks and meal times to talk more about it. Speakers become deeply involved in what they are talking about.\n- **H.** It is this effect, too, which produces the strange pattern of elation and tiredness when you give a talk. Typically, you feel keyed-up and ready to go before the talk and are totally unaware of growing tiredness during it. The body’s responses are artificially heightened. You draw on a physical overdraft of energy. After the talk, this must be paid back and you suddenly feel worn out.",
+   "items": [
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "H"
+     ]
+    ],
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "B"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "Câu 65–68. Yes / No / Not Given: Attitudes to language",
+   "instruction": "Các nhận định có khớp với quan điểm của tác giả không? YES (khớp với quan điểm tác giả), NO (trái với quan điểm tác giả), NOT GIVEN (không thể biết tác giả nghĩ gì về điều này).",
+   "passage": "**ATTITUDES TO LANGUAGE**\n\nIt is not easy to be systematic and objective about language study. Popular linguistic debate regularly deteriorates into invective and polemic. Language belongs to everyone, so most people feel they have a right to hold an opinion about it. And when opinions differ, emotions can run high. Arguments can start as easily over minor points of usage as over major policies of linguistic education.\n\nLanguage, moreover, is a very public behavior, so it is easy for different usages to be noted and criticized. No part of society or social behavior is exempt: linguistic factors influence how we judge personality, intelligence, social status, educational standards, job aptitude, and many other areas of identity and social survival. As a result, it is easy to hurt, and to be hurt, when language use is unfeelingly attacked.\n\nIn its most general sense, prescriptivism is the view that one variety of language has an inherently higher value than others, and that this ought to be imposed on the whole of the speech community. The view is propounded especially in relation to grammar and vocabulary, and frequently with reference to pronunciation. The variety which is favoured, in this account, is usually a version of the ‘standard’ written language, especially as encountered in literature, or in the formal spoken language which most closely reflects this style. Adherents to this variety are said to speak or write ‘correctly’; deviations from it are said to be ‘incorrect’.\n\nAll the main languages have been studied prescriptively, especially in the 18th century approach to the writing of grammars and dictionaries. The aims of these early grammarians were threefold: (a) they wanted to codify the principles of their languages, to show that there was a system beneath the apparent chaos of usage, (b) they wanted a means of settling disputes over usage, and (c) they wanted to point out what they felt to be common errors, in order to ‘improve’ the language. The authoritarian nature of the approach is best characterised by its reliance on ‘rules’ of grammar. Some usages are ‘prescribed’, to be learnt and followed accurately; others are ‘proscribed’, to be avoided. In this early period, there were no half-measures: usage was either right or wrong, and it was the task of the grammarian not simply to record alternatives, but to pronounce judgement upon them.\n\nThese attitudes are still with us, and they motivate a widespread concern that linguistic standards should be maintained. Nevertheless, there is an alternative point of view that is concerned less with standards than with the *facts* of linguistic usage. This approach is summarized in the statement that it is the task of the grammarian to *describe*, not *prescribe* - to record the facts of linguistic diversity, and not to attempt the impossible tasks of evaluating language variation or halting language change. In the second half of the 18th century, we already find advocates of this view, such as Joseph Priestley, whose *Rudiments of English Grammar* (1761) insists that ‘the custom of speaking is the original and only just standard of any language’. Linguistic issues, it is argued, cannot be solved by logic and legislation. And this view has become the tenet of the modern linguistic approach to grammatical analysis.\n\nIn our own time, the opposition between ‘descriptivists’ and ‘prescriptivists’ has often become extreme, with both sides painting unreal pictures of the other. Descriptive grammarians have been presented as people who do not care about standards, because of the way they see all forms of usage as equally valid. Prescriptive grammarians have been presented as blind adherents to a historical tradition. The opposition has even been presented in quasi-political terms – of radical liberalism vs elitist conservatism.",
+   "items": [
+    [
+     "Câu 65. There are understandable reasons why arguments occur about language.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 66. People feel more strongly about language education than about small differences in language usage.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 67. Prescriptive grammar books cost a lot of money to buy in the 18th century.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 68. Both descriptivists and prescriptivists have been misrepresented.",
+     [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "fill",
+   "title": "Câu 69–71. Hoàn thành tóm tắt: Attitudes to language",
+   "instruction": "Hoàn thành bản tóm tắt “The language debate” bằng cách điền chữ cái A–H của từ / cụm từ thích hợp trong danh sách.",
+   "passage": "**ATTITUDES TO LANGUAGE**\n\nIt is not easy to be systematic and objective about language study. Popular linguistic debate regularly deteriorates into invective and polemic. Language belongs to everyone, so most people feel they have a right to hold an opinion about it. And when opinions differ, emotions can run high. Arguments can start as easily over minor points of usage as over major policies of linguistic education.\n\nLanguage, moreover, is a very public behavior, so it is easy for different usages to be noted and criticized. No part of society or social behavior is exempt: linguistic factors influence how we judge personality, intelligence, social status, educational standards, job aptitude, and many other areas of identity and social survival. As a result, it is easy to hurt, and to be hurt, when language use is unfeelingly attacked.\n\nIn its most general sense, prescriptivism is the view that one variety of language has an inherently higher value than others, and that this ought to be imposed on the whole of the speech community. The view is propounded especially in relation to grammar and vocabulary, and frequently with reference to pronunciation. The variety which is favoured, in this account, is usually a version of the ‘standard’ written language, especially as encountered in literature, or in the formal spoken language which most closely reflects this style. Adherents to this variety are said to speak or write ‘correctly’; deviations from it are said to be ‘incorrect’.\n\nAll the main languages have been studied prescriptively, especially in the 18th century approach to the writing of grammars and dictionaries. The aims of these early grammarians were threefold: (a) they wanted to codify the principles of their languages, to show that there was a system beneath the apparent chaos of usage, (b) they wanted a means of settling disputes over usage, and (c) they wanted to point out what they felt to be common errors, in order to ‘improve’ the language. The authoritarian nature of the approach is best characterised by its reliance on ‘rules’ of grammar. Some usages are ‘prescribed’, to be learnt and followed accurately; others are ‘proscribed’, to be avoided. In this early period, there were no half-measures: usage was either right or wrong, and it was the task of the grammarian not simply to record alternatives, but to pronounce judgement upon them.\n\nThese attitudes are still with us, and they motivate a widespread concern that linguistic standards should be maintained. Nevertheless, there is an alternative point of view that is concerned less with standards than with the *facts* of linguistic usage. This approach is summarized in the statement that it is the task of the grammarian to *describe*, not *prescribe* - to record the facts of linguistic diversity, and not to attempt the impossible tasks of evaluating language variation or halting language change. In the second half of the 18th century, we already find advocates of this view, such as Joseph Priestley, whose *Rudiments of English Grammar* (1761) insists that ‘the custom of speaking is the original and only just standard of any language’. Linguistic issues, it is argued, cannot be solved by logic and legislation. And this view has become the tenet of the modern linguistic approach to grammatical analysis.\n\nIn our own time, the opposition between ‘descriptivists’ and ‘prescriptivists’ has often become extreme, with both sides painting unreal pictures of the other. Descriptive grammarians have been presented as people who do not care about standards, because of the way they see all forms of usage as equally valid. Prescriptive grammarians have been presented as blind adherents to a historical tradition. The opposition has even been presented in quasi-political terms – of radical liberalism vs elitist conservatism.\n\n---\n\n**The language debate** (hoàn thành tóm tắt)\n\nAccording to (69) ___, there is only one correct form of language. Linguists who take this approach to language place great importance on grammatical rules.\nConversely, the view of (70) ___, such as Joseph Priestley, is that grammar should be based on (71) ___.\n\n**Word list:** **A.** descriptivists · **B.** language experts · **C.** popular speech · **D.** formal language · **E.** evaluation · **F.** modern linguists · **G.** prescriptivists · **H.** change",
+   "items": [
+    [
+     "Câu 69. Chỗ trống (69) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 70. Chỗ trống (70) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 71. Chỗ trống (71) ___",
+     [
+      "C"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "mcq",
+   "title": "Câu 72. Đọc hiểu: Attitudes to language",
+   "instruction": "Chọn đáp án đúng nhất.",
+   "passage": "**ATTITUDES TO LANGUAGE**\n\nIt is not easy to be systematic and objective about language study. Popular linguistic debate regularly deteriorates into invective and polemic. Language belongs to everyone, so most people feel they have a right to hold an opinion about it. And when opinions differ, emotions can run high. Arguments can start as easily over minor points of usage as over major policies of linguistic education.\n\nLanguage, moreover, is a very public behavior, so it is easy for different usages to be noted and criticized. No part of society or social behavior is exempt: linguistic factors influence how we judge personality, intelligence, social status, educational standards, job aptitude, and many other areas of identity and social survival. As a result, it is easy to hurt, and to be hurt, when language use is unfeelingly attacked.\n\nIn its most general sense, prescriptivism is the view that one variety of language has an inherently higher value than others, and that this ought to be imposed on the whole of the speech community. The view is propounded especially in relation to grammar and vocabulary, and frequently with reference to pronunciation. The variety which is favoured, in this account, is usually a version of the ‘standard’ written language, especially as encountered in literature, or in the formal spoken language which most closely reflects this style. Adherents to this variety are said to speak or write ‘correctly’; deviations from it are said to be ‘incorrect’.\n\nAll the main languages have been studied prescriptively, especially in the 18th century approach to the writing of grammars and dictionaries. The aims of these early grammarians were threefold: (a) they wanted to codify the principles of their languages, to show that there was a system beneath the apparent chaos of usage, (b) they wanted a means of settling disputes over usage, and (c) they wanted to point out what they felt to be common errors, in order to ‘improve’ the language. The authoritarian nature of the approach is best characterised by its reliance on ‘rules’ of grammar. Some usages are ‘prescribed’, to be learnt and followed accurately; others are ‘proscribed’, to be avoided. In this early period, there were no half-measures: usage was either right or wrong, and it was the task of the grammarian not simply to record alternatives, but to pronounce judgement upon them.\n\nThese attitudes are still with us, and they motivate a widespread concern that linguistic standards should be maintained. Nevertheless, there is an alternative point of view that is concerned less with standards than with the *facts* of linguistic usage. This approach is summarized in the statement that it is the task of the grammarian to *describe*, not *prescribe* - to record the facts of linguistic diversity, and not to attempt the impossible tasks of evaluating language variation or halting language change. In the second half of the 18th century, we already find advocates of this view, such as Joseph Priestley, whose *Rudiments of English Grammar* (1761) insists that ‘the custom of speaking is the original and only just standard of any language’. Linguistic issues, it is argued, cannot be solved by logic and legislation. And this view has become the tenet of the modern linguistic approach to grammatical analysis.\n\nIn our own time, the opposition between ‘descriptivists’ and ‘prescriptivists’ has often become extreme, with both sides painting unreal pictures of the other. Descriptive grammarians have been presented as people who do not care about standards, because of the way they see all forms of usage as equally valid. Prescriptive grammarians have been presented as blind adherents to a historical tradition. The opposition has even been presented in quasi-political terms – of radical liberalism vs elitist conservatism.",
+   "items": [
+    [
+     "Câu 72. What is the writer’s purpose in the reading passage?",
+     [
+      "to argue in favour of a particular approach to writing dictionaries and grammar books",
+      "to present a historical account of differing views of language",
+      "to describe the differences between spoken and written language",
+      "to show how a certain view of language has been discredited"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "kind": "mcq",
+   "title": "Câu 73–75. Sắp xếp câu thành đoạn hội thoại / đoạn văn",
+   "instruction": "Chọn cách sắp xếp hợp lý nhất để tạo thành đoạn hội thoại, lá thư hoặc đoạn văn có nghĩa.",
+   "items": [
+    [
+     "Câu 73. a. *Marina:* No, Michael, where is it?\nb. *Marina:* Oh. Is it good?\nc. *Michael:* In Long Road. You know, near Bridge Street, behind the station.\nd. *Michael:* Hello, Marina. Have you been to the new sports centre yet?\ne. *Michael:* Yes, it’s great! You can do a lot of sports. I played table-tennis and volleyball last week.",
+     [
+      "d – a – c – b – e",
+      "c – b – d – a – e",
+      "d – a – e – b – c",
+      "e – a – c – b – d"
+     ],
+     "A"
+    ],
+    [
+     "Câu 74. Dear Patty,\na. Looking forward to your suggestions and hearing from you soon.\nb. I know you have travelled to many beauty spots and I hope that you can make some suggestions for me.\nc. I would like to stay at a comfortable and peaceful hotel overlooking the beach, but I can’t spend too much money.\nd. How is everything?\ne. It’s been a while since we last caught up, and I’ve been thinking about planning a summer vacation soon.\nLove,\nCathy",
+     [
+      "e – b – d – a – c",
+      "c – d – e – a – b",
+      "d – e – b – c – a",
+      "d – b – e – a – c"
+     ],
+     "C"
+    ],
+    [
+     "Câu 75. a. Another advantage is personal growth, like joining a yoga class or learning how to cook a new dish you enjoy.\nb. For example, employees in multinational corporations may find that acquiring a new language enhances their remuneration or facilitates opportunities for international assignments.\nc. “Lifelong learning” refers to the continuous pursuit of new knowledge and competencies throughout one’s lifetime.\nd. In sum, lifelong learning constitutes a vital component of both personal and professional advancement.\ne. First, lifelong learning fosters significant benefits for career progression.",
+     [
+      "c – e – b – a – d",
+      "c – b – a – e – d",
+      "a – b – e – d – c",
+      "e – a – b – c – d"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E14",
+   "kind": "rewrite",
+   "title": "Câu 76–85. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 76. The teacher doesn’t let us use our phones in class.",
+     "We are not",
+     [
+      "We are not allowed to use our phones in class.",
+      "We are not permitted to use our phones in class."
+     ]
+    ],
+    [
+     "Câu 77. My younger brother doesn’t intend to find a part-time job this summer.",
+     "My younger brother has",
+     [
+      "My younger brother has no intention of finding a part-time job this summer.",
+      "My younger brother has no intention to find a part-time job this summer."
+     ]
+    ],
+    [
+     "Câu 78. I don’t think it was easy for Victoria to change her hairstyle.",
+     "It can't",
+     [
+      "It can't have been easy for Victoria to change her hairstyle."
+     ]
+    ],
+    [
+     "Câu 79. Her views on this subject are exactly the same as yours.",
+     "There isn't any",
+     [
+      "There isn't any difference between her views on this subject and yours.",
+      "There isn't any difference between her views and yours on this subject.",
+      "There isn't any difference between her views on this subject and your views."
+     ]
+    ],
+    [
+     "Câu 80. Could you guard my handbag while I go to the shop?",
+     "Could you keep",
+     [
+      "Could you keep an eye on my handbag while I go to the shop?"
+     ]
+    ],
+    [
+     "Câu 81. I’m surprised at her knowledge of French literature.",
+     "What surprises",
+     [
+      "What surprises me is her knowledge of French literature."
+     ]
+    ],
+    [
+     "Câu 82. Dad doesn’t mind if I stay out late as long as I phone.",
+     "Dad doesn't object",
+     [
+      "Dad doesn't object to my staying out late as long as I phone.",
+      "Dad doesn't object to me staying out late as long as I phone."
+     ]
+    ],
+    [
+     "Câu 83. “It’s your fault that we are late, Kelvin”, said Ciara.",
+     "Ciara put",
+     [
+      "Ciara put the blame on Kelvin for them being late.",
+      "Ciara put the blame on Kelvin for their being late.",
+      "Ciara put the blame on Kelvin for being late.",
+      "Ciara put the blame for them being late on Kelvin.",
+      "Ciara put the blame for their being late on Kelvin."
+     ]
+    ],
+    [
+     "Câu 84. Mark couldn’t open the door even though he tried hard.",
+     "No matter",
+     [
+      "No matter how hard Mark tried, he couldn't open the door.",
+      "No matter how hard he tried, Mark couldn't open the door."
+     ]
+    ],
+    [
+     "Câu 85. Donald was so nervous that he couldn’t make up his mind what to do next.",
+     "Such",
+     [
+      "Such was Donald's nervousness that he couldn't make up his mind what to do next.",
+      "Such was his nervousness that Donald couldn't make up his mind what to do next."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E15",
+   "kind": "rewrite",
+   "title": "Câu 86–95. Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào từ 3 đến 6 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 86. We chose not to drive because we thought there would be too much snow. (FEAR)\n→ We chose ___ too much snow.",
+     "We chose",
+     [
+      "We chose not to drive for fear of there being too much snow."
+     ]
+    ],
+    [
+     "Câu 87. People think that hunting has resulted in the extinction of the dodo. (BROUGHT)\n→ The extinction of the dodo is ___ by hunting.",
+     "The extinction of the dodo is",
+     [
+      "The extinction of the dodo is thought to have been brought about by hunting."
+     ]
+    ],
+    [
+     "Câu 88. The secretary said that there wasn’t any paper left for the photocopier. (RUN)\n→ The secretary said that they ___ for the photocopier.",
+     "The secretary said that they",
+     [
+      "The secretary said that they had run out of paper for the photocopier."
+     ]
+    ],
+    [
+     "Câu 89. She regrets not contacting Eddy when she was in California. (TOUCH)\n→ She wishes that she ___ Eddy when she was in California.",
+     "She wishes that she",
+     [
+      "She wishes that she had got in touch with Eddy when she was in California.",
+      "She wishes that she had gotten in touch with Eddy when she was in California.",
+      "She wishes that she had kept in touch with Eddy when she was in California.",
+      "She wishes that she had been in touch with Eddy when she was in California."
+     ]
+    ],
+    [
+     "Câu 90. After discovering the theft, the only option open to us was calling the police. (BUT)\n→ We had no ___ after our discovery of the theft.",
+     "We had no",
+     [
+      "We had no choice but to call the police after our discovery of the theft.",
+      "We had no option but to call the police after our discovery of the theft.",
+      "We had no alternative but to call the police after our discovery of the theft."
+     ]
+    ],
+    [
+     "Câu 91. Cindy would do almost anything to win a scholarship to Eton. (LENGTHS)\n→ Cindy would ___ a scholarship to Eton.",
+     "Cindy would",
+     [
+      "Cindy would go to great lengths to win a scholarship to Eton.",
+      "Cindy would go to any lengths to win a scholarship to Eton."
+     ]
+    ],
+    [
+     "Câu 92. She was amazed because there were no problems throughout the holiday. (WENT)\n→ To ___ throughout the holiday.",
+     "To",
+     [
+      "To her amazement, nothing went wrong throughout the holiday."
+     ]
+    ],
+    [
+     "Câu 93. David forgot his daughter’s birthday and didn’t know how to compensate for it. (AMENDS)\n→ David didn’t know how to ___ his daughter’s birthday.",
+     "David didn't know how to",
+     [
+      "David didn't know how to make amends for forgetting his daughter's birthday.",
+      "David didn't know how to make amends for his forgetting his daughter's birthday.",
+      "David didn't know how to make amends for having forgotten his daughter's birthday."
+     ]
+    ],
+    [
+     "Câu 94. Why did you reveal my plan to Cynthia? (BREATHED)\n→ I’d rather ___ my plan to Cynthia.",
+     "I'd rather",
+     [
+      "I'd rather you hadn't breathed a word about my plan to Cynthia.",
+      "I'd rather you had not breathed a word about my plan to Cynthia.",
+      "I'd rather you hadn't breathed a word of my plan to Cynthia."
+     ]
+    ],
+    [
+     "Câu 95. Nobody could believe the story Ellie told us although it was true. (BEYOND)\n→ The story ___ although it was true.",
+     "The story",
+     [
+      "The story Ellie told us was beyond belief although it was true.",
+      "The story that Ellie told us was beyond belief although it was true.",
+      "The story which Ellie told us was beyond belief although it was true."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E4": {},
+  "E6": {},
+  "E7": {},
+  "E9": {},
+  "E11": {},
+  "E8": {
+   "9": {
+    "answer": "B",
+    "check": "",
+    "hint": "Câu sau nói cần thức ăn 'coalesce' (kết dính lại) – chỗ trống cần động từ mang nghĩa ngược lại, tự đứng một mình không cần tiểu từ.",
+    "explain": "**Fragment** (động từ) = vỡ thành nhiều mảnh nhỏ, khớp với *float off in different directions* và đối lập với *foods that coalesce*. **Break** muốn mang nghĩa vỡ vụn phải là *break up*; đứng một mình (*might break*) chỉ là gãy/vỡ, không tự nhiên với thức ăn. **Slip** = trượt, **drop** = rơi – vô nghĩa trong môi trường không trọng lực."
+   }
+  }
+ }
+}

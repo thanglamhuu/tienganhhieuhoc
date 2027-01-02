@@ -1,0 +1,47 @@
+{
+ "lesson": "[Đà Nẵng] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đà Nẵng",
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên Sở GD&ĐT TP Đà Nẵng năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi trong đoạn văn, cụm động từ, dạng đúng của từ, điền một từ, đọc điền từ, điền câu vào đoạn văn và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section A – Part I (câu 1–20). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section A – Part II (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Ultraprocessed foods"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section A – Part III (câu 1–10). Điền tiểu từ (giới từ / trạng từ) của cụm động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section A – Part IV (câu 1–10). Dạng đúng của từ: Weathering the storm"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section B – Part I (câu 1–10). Điền một từ vào đoạn văn: Katara"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section B – Part II (câu 1–10). Đọc điền từ: Tech giants may not last forever"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section B – Part III (câu 1–10). Điền câu vào đoạn văn: Microplastics and a squid-bone sponge"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Section C – Part I (câu 1–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

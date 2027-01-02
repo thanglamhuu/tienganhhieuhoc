@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chú ý từ nối tương phản 'However' ở câu sau nói về chi phí vận hành thấp, nên câu trước cần nhắc đến chi phí ban đầu.",
+  "explain": [
+   "Câu C nêu chi phí đầu tư ban đầu rất lớn, tạo sự đối lập logic với 'However, once operational, the ongoing running costs are minimal' ở câu sau."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Thủy điện, một dạng năng lượng mặt trời do mặt trời điều khiển chu trình nước tạo mưa, là nguồn năng lượng tái tạo được sử dụng nhiều nhất trên toàn cầu. Các quốc gia như New Zealand và Nepal, được ưu đãi với lượng mưa dồi dào và địa hình đồi núi lý tưởng để trữ nước, tạo ra hơn một nửa điện năng nhờ thủy điện. Quá trình này liên quan đến việc nước đổ xuống các tua-bin làm chúng quay. Khoản đầu tư ban đầu – xây dựng đập, lắp đặt tua-bin và mạng lưới đường dây điện – là rất lớn. Tuy nhiên, khi đã vận hành, chi phí duy trì thường xuyên lại tối thiểu."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Câu ngay sau mở đầu bằng 'For example,' giới thiệu một cách làm cụ thể để tăng hiệu quả dùng nước.",
+  "explain": [
+   "Câu G nêu ý khái quát về các cách quản lý nhà máy thủy điện để bảo tồn nguồn nước, làm tiền đề cho ví dụ 'For example' ngay sau đó."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Có nhiều cách quản lý các cơ sở thủy điện để bảo tồn nguồn nước. Ví dụ, có thể xây dựng nhiều đập trên cùng một con sông. Điều này giúp nhân lên năng suất của dòng nước chảy qua."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Câu sau dùng cụm 'These pump-storage dams' nên chỗ trống cần giới thiệu lần đầu loại đập này như một giải pháp tiết kiệm tài nguyên khác.",
+  "explain": [
+   "Câu D giới thiệu 'pump-storage dams' như một chiến lược tiết kiệm tài nguyên khác, nối mạch mượt mà sang 'These pump-storage dams' ở câu kế tiếp."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Một chiến lược tiết kiệm tài nguyên khác là phát triển các đập tích năng bơm nước. Những đập tích năng này hoạt động hiệu quả khi các đập thủy điện bổ sung cho, chứ không thay thế, các nhà máy nhiệt điện than."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Câu trước nói nhà máy than vận hành liên tục, nên cần một câu đối lập về khả năng phản ứng nhanh của thủy điện.",
+  "explain": [
+   "Câu F mở đầu bằng 'In contrast' để so sánh tốc độ đáp ứng nhanh của thủy điện với đặc điểm vận hành liên tục của nhà máy than ở câu trước."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Các nhà máy than cần nhiều ngày để khởi động và thường vận hành liên tục. Ngược lại, các đập thủy điện phản ứng nhanh với nhu cầu điện biến động chỉ bằng cách điều chỉnh van."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Đoạn kết cần một câu tóm lược hệ quả của việc bơm nước ngược lên hồ trong lúc thừa điện.",
+  "explain": [
+   "Câu A giải thích kết quả trực tiếp của thao tác bơm nước lên hồ: nước được tái sử dụng hiệu quả cho đợt cao điểm tiếp theo."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ban đêm, nhu cầu điện thấp hơn nhiều so với ban ngày, nên các nhà máy than tạo ra lượng điện không cần thiết. Đập tích năng dùng một phần điện dư này để bơm nước ngược lên từ hồ này sang hồ khác trong khoảng thời gian đó. Điều này có nghĩa là nước được tái chế hiệu quả và sẵn sàng tái sử dụng khi đợt cao điểm tiếp theo xảy ra."
+ }
+]

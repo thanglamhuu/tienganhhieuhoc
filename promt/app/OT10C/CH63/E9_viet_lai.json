@@ -1,0 +1,72 @@
+{
+ "title": "Câu 76–78. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 76. They believed that Oliver failed his exam because he was nervous.\n→ Oliver's failure in his exam was put ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Oliver's failure in his exam was put ______",
+   "answer": "Oliver's failure in his exam was put down to the fact that he was nervous.",
+   "acceptedAnswers": [
+    "Oliver's failure in his exam was put down to the fact that he was nervous.",
+    "down to the fact that he was nervous.",
+    "Oliver's failure in his exam was put down to his nervousness.",
+    "down to his nervousness."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thái Bình, môn Tiếng Anh dành cho thí sinh thi môn chuyên Tiếng Anh, Pháp, Trung và Hàn (đề chính thức)\nCấu trúc 'put something down to somebody/something' có nghĩa là quy nguyên nhân cho ai/cái gì. Khi chuyển sang bị động, giữ nguyên 'put down to' theo sau bởi danh từ hoặc cụm danh từ.",
+   "hint": "Sử dụng cụm động từ bị động mang nghĩa đổ lỗi/quy nguyên nhân cho điều gì đó.",
+   "translation": "Dịch: Việc trượt kỳ thi của Oliver được cho là do sự lo lắng của anh ấy."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 77. Without her colleagues' assistance, she could not have finished her work.\n→ Had ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had ______",
+   "answer": "Had it not been for her colleagues' assistance, she could not have finished her work.",
+   "acceptedAnswers": [
+    "Had it not been for her colleagues' assistance, she could not have finished her work.",
+    "it not been for her colleagues' assistance, she could not have finished her work.",
+    "Had it not been for her colleagues' assistance, she couldn't have finished her work.",
+    "it not been for her colleagues' assistance, she couldn't have finished her work.",
+    "Had it not been for her colleagues' help, she could not have finished her work.",
+    "it not been for her colleagues' help, she could not have finished her work.",
+    "Had it not been for her colleagues' help, she couldn't have finished her work.",
+    "it not been for her colleagues' help, she couldn't have finished her work.",
+    "Had her colleagues not helped her, she could not have finished her work.",
+    "her colleagues not helped her, she could not have finished her work.",
+    "Had her colleagues not helped her, she couldn't have finished her work.",
+    "her colleagues not helped her, she couldn't have finished her work.",
+    "Had her colleagues not assisted her, she could not have finished her work.",
+    "her colleagues not assisted her, she could not have finished her work.",
+    "Had her colleagues not assisted her, she couldn't have finished her work.",
+    "her colleagues not assisted her, she couldn't have finished her work."
+   ],
+   "explanation": "Cấu trúc đảo ngữ 'Had it not been for + noun phrase' tương đương với 'If it had not been for...', dùng để diễn đạt điều kiện trái với quá khứ. Mệnh đề chính giữ nguyên 'could/would not have + V3/ed'.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 3 với cấu trúc giả định 'nếu không có'.",
+   "translation": "Dịch: Nếu không có sự hỗ trợ của đồng nghiệp, cô ấy đã không thể hoàn thành công việc."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 78. Tim can't believe that his brother passed the exam.\n→ Tim finds ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tim finds ______",
+   "answer": "Tim finds it hard to believe that his brother passed the exam.",
+   "acceptedAnswers": [
+    "Tim finds it hard to believe that his brother passed the exam.",
+    "it hard to believe that his brother passed the exam.",
+    "Tim finds it difficult to believe that his brother passed the exam.",
+    "it difficult to believe that his brother passed the exam.",
+    "Tim finds it unbelievable that his brother passed the exam.",
+    "it unbelievable that his brother passed the exam."
+   ],
+   "explanation": "Cấu trúc 'find it + tính từ + to V' hoặc 'find + tân ngữ + tính từ' diễn tả việc ai đó thấy điều gì ra sao. Trong câu này, 'it' đóng vai trò tân ngữ giả hoặc giữ mệnh đề danh từ theo sau.",
+   "hint": "Dùng cấu trúc 'find it + adj + to V / that-clause' để diễn tả cảm nhận.",
+   "translation": "Dịch: Tim thấy khó tin rằng anh/em trai mình đã đỗ kỳ thi."
+  }
+ ]
+}

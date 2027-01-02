@@ -1,0 +1,62 @@
+{
+ "lesson": "[Thanh Hóa] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Thanh Hóa",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT năm học 2025–2026 của Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (thi ngày 04/6/2025): ngữ âm, dạng đúng của động từ và của từ, tìm và sửa lỗi, trắc nghiệm từ vựng – ngữ pháp – giao tiếp, điền một từ, đọc điền từ trắc nghiệm, đọc hiểu, điền câu vào đoạn văn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–25. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 26–30. Dạng đúng của động từ"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 31–35. Dạng đúng của từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Tìm và sửa lỗi sai trong đoạn văn: TikTok"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–50. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 51–58. Điền một từ vào đoạn văn: Dogs' barks and numbers"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 59–66. Đọc điền từ: Rainforests"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 67–74. Đọc hiểu: Vietnamese cuisine"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 75–80. Điền câu vào đoạn văn: Infrastructure and urbanisation"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 86–90. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

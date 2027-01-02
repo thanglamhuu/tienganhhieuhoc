@@ -1,0 +1,65 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Xác định thể bị động của chủ ngữ số nhiều và thì tương lai gắn với mốc thời gian ngày mai.",
+  "explain": [
+   "Tăng thuế không thể tự công bố nên dùng bị động, gắn với 'tomorrow's budget'. Các dạng 'will be announced', 'are going to be announced' và 'are to be announced' đều đúng ngữ pháp."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Người ta kỳ vọng rằng các đợt tăng thuế sẽ được công bố trong ngân sách ngày mai."
+ },
+ {
+  "n": 2,
+  "check": "Đảo ngữ sau cụm trạng ngữ chỉ nơi chốn thường ưu tiên 'are standing some students'.",
+  "hint": "Chú ý dấu hiệu 'now' và hiện tượng đảo ngữ khi cụm chỉ nơi chốn đứng đầu câu.",
+  "explain": [
+   "Trạng ngữ chỉ nơi chốn 'Under the tree' đứng đầu thường kéo theo đảo ngữ động từ lên trước chủ ngữ ('are standing some students'). Trong văn cảnh linh hoạt, 'some students are standing' vẫn được chấp nhận."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Dưới gốc cây lúc này có vài học sinh đang đứng."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Tìm một thì diễn tả hành động kéo dài liên tục trước một mốc quá khứ ('weren't ready', 'by 8 o'clock').",
+  "explain": [
+   "Cụm 'all day' kết hợp với mốc quá khứ 'that evening' và 'by 8 o'clock' nhấn mạnh quá trình nấu nướng kéo dài trước đó. Dùng thì quá khứ hoàn thành tiếp diễn 'had been cooking'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi đã nấu ăn suốt cả ngày cho bữa tiệc tối hôm đó và đến 8 giờ vẫn chưa chuẩn bị xong."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng phân từ hoàn thành để diễn tả hành động xảy ra xong trước hành động chính ở mệnh đề sau.",
+  "explain": [
+   "Việc mua hoa hoàn tất trước khi anh ấy đi thẳng đến nhà cô ấy nên dùng phân từ hoàn thành 'Having bought'. Chủ ngữ ngầm hiểu trùng với 'he' ở mệnh đề chính."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Sau khi mua một bó hoa rất đẹp, anh ấy đi thẳng đến nhà cô ấy."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Nhận diện cấu trúc giả định trái quá khứ với 'But for' và chia bị động cho 'project'.",
+  "explain": [
+   "'But for his help' mang nghĩa điều kiện loại 3 trái với quá khứ nên mệnh đề chính dùng 'would not have + V3/ed'. Dự án được hoàn thành nên chia bị động 'would not have been completed'."
+  ],
+  "alt": [
+   [
+    "could not have been completed",
+    "couldn't have been completed"
+   ]
+  ],
+  "vi": "Nếu không có sự giúp đỡ của anh ấy, dự án của cô ấy đã không thể hoàn thành thành công như vậy."
+ }
+]

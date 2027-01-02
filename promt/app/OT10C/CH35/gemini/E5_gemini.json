@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "check": "Nên khoanh đúng cụm lỗi là 'most of them' thay vì chỉ 'them'.",
+  "hint": "Kiểm tra cách nối hai mệnh đề sau dấu phẩy để tránh lỗi nối câu sai (comma splice).",
+  "explain": [
+   "Cụm 'most of them' không thể nối trực tiếp với mệnh đề trước sau dấu phẩy.",
+   "Cần dùng đại từ quan hệ 'which' trong cụm 'most of which' để thay cho 'twenty windows'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Anh ấy trả tôi 5 đô la vì đã lau hai mươi ô cửa sổ, phần lớn trong số đó ít nhất một năm nay chưa được lau."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Xác định động từ chính của chủ ngữ 'Melons' và xem chủ ngữ tự thực hiện hay chịu tác động.",
+  "explain": [
+   "Chủ ngữ 'Melons' chịu tác động của hành động đưa vào châu Mỹ nên phải dùng thể bị động.",
+   "Dạng quá khứ đơn bị động số nhiều là 'were introduced'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Dưa, loại quả có lẽ có nguồn gốc từ Ba Tư, đã được đưa vào lục địa Bắc Mỹ trong thế kỷ XVI."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Nhận diện cấu trúc cố định đi với 'object to' xem 'to' là giới từ hay động từ nguyên mẫu.",
+  "explain": [
+   "Trong cấu trúc 'object to + V-ing', 'to' là giới từ nên không dùng động từ nguyên mẫu 'use'.",
+   "Chuyển 'use' thành danh động từ 'using'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Nhiều người phản đối việc sử dụng hình phạt thể chất để giải quyết các vấn đề kỷ luật ở trường."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Tìm chủ ngữ thật sự sau cụm đảo ngữ 'has there been' để kiểm tra sự hòa hợp chủ - vị.",
+  "explain": [
+   "Câu đảo ngữ với 'Never' có chủ ngữ thật là 'more people' (số nhiều) nên trợ động từ 'has' sai.",
+   "Đổi 'has' thành 'have' để hòa hợp với danh từ số nhiều."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Chưa bao giờ trong lịch sử nhân loại lại có nhiều người sống trên hành tinh tương đối nhỏ bé này đến thế."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Phân biệt tính từ chỉ tính chất gây ấn tượng với tính từ chỉ mức độ dễ bị ảnh hưởng, tác động.",
+  "explain": [
+   "'Impressive' nghĩa là gây ấn tượng, không hợp nghĩa với lứa tuổi dễ bị tác động bởi phim ảnh.",
+   "Dùng 'impressionable' nghĩa là dễ bị ảnh hưởng, dễ tiếp thu."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Tôi luôn muốn tập võ – có lẽ vì tôi đã xem quá nhiều phim của Thành Long khi còn ở độ tuổi dễ bị ảnh hưởng."
+ }
+]

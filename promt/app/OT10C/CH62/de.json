@@ -1,0 +1,774 @@
+{
+ "lesson": "[Thanh Hóa] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Thanh Hóa",
+ "order": 62,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT năm học 2025–2026 của Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (thi ngày 04/6/2025): ngữ âm, dạng đúng của động từ và của từ, tìm và sửa lỗi, trắc nghiệm từ vựng – ngữ pháp – giao tiếp, điền một từ, đọc điền từ trắc nghiệm, đọc hiểu, điền câu vào đoạn văn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Thanh Hóa 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THANH HÓA – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025 - 2026, MÔN THI: TIẾNG ANH (Dùng cho thí sinh thi vào lớp chuyên Tiếng Anh), Thời gian: 150 phút, Ngày thi: 04/6/2025 (Đề thi gồm 08 trang)” → gắn nhãn chính thức; là đề môn Tiếng Anh CHUYÊN.",
+  "Đề là bản scan không có lớp chữ (có watermark và vài nét gạch/khoanh tay của người làm bài): chép từ ảnh trang, bỏ watermark, logo, nét viết tay; gạch chân câu 21–23 xem trên ảnh phóng to 300 dpi.",
+  "Đáp án: không có hướng dẫn chấm của Sở → đáp án tham khảo, đã tự giải lại từng câu.",
+  "Câu 21: đáp án tham khảo ghi C (precision), đã sửa thành A: chỉ expansion đọc /ʃ/, invasion, precision, explosion đều đọc /ʒ/.",
+  "Bỏ PART A: LISTENING (câu 1–20) vì không có file nghe. Bỏ Essay writing (bài luận 200–220 từ về việc giới trẻ biết về ngôi sao nhiều hơn lịch sử đất nước) vì là bài viết tự do. Còn 70 câu (21–90).",
+  "Câu 36–40 (tìm và sửa lỗi theo dòng, lỗi mẫu allow → allows): bỏ cột số dòng, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi.",
+  "Câu 75–80 (chọn câu A–G, 1 câu thừa): soạn dạng điền chữ cái vì có 7 lựa chọn.",
+  "Thêm biến thể cho câu điền/viết lại (should have done/ought to have done/was supposed to do; reunification/unification; Despite/In spite of; made a pretence/pretense of …, made out that …; catch sight of/catch a glimpse of …).",
+  "Sửa lỗi in E6 câu 7: Lỗi in rõ ràng: thiếu 'be' (may be present = có thể tồn tại); đáp án 'descended' không đổi.",
+  "Sửa đáp án tham khảo E10 câu 2: Bỏ biến thể không có dấu phẩy: 'this reporter' đã xác định nên mệnh đề whose là không xác định, bắt buộc có hai dấu phẩy."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Thanh Hóa, môn Tiếng Anh dành cho thí sinh thi vào lớp chuyên Tiếng Anh (đề chính thức, thi ngày 04/6/2025)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 21–25. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Câu 21–23: chọn từ có phần gạch chân phát âm khác các từ còn lại; câu 24–25: chọn từ có trọng âm khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 21. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "expan<u>s</u>ion",
+      "inva<u>s</u>ion",
+      "preci<u>s</u>ion",
+      "explo<u>s</u>ion"
+     ],
+     "A"
+    ],
+    [
+     "Câu 22. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "wretch<u>ed</u>",
+      "bow-legg<u>ed</u>",
+      "believ<u>ed</u>",
+      "dogg<u>ed</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "comm<u>o</u>dity",
+      "kn<u>o</u>wledge",
+      "techn<u>o</u>logy",
+      "ec<u>o</u>system"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. Chọn từ có trọng âm khác.",
+     [
+      "mature",
+      "beneath",
+      "routine",
+      "cancel"
+     ],
+     "D"
+    ],
+    [
+     "Câu 25. Chọn từ có trọng âm khác.",
+     [
+      "entrepreneur",
+      "extravagant",
+      "demonstrative",
+      "legitimate"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Câu 26–30. Dạng đúng của động từ",
+   "instruction": "Viết dạng đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 26. Don't phone me at nine tomorrow, I ___ (watch) a football match then.",
+     [
+      "will be watching/'ll be watching/am going to be watching"
+     ]
+    ],
+    [
+     "Câu 27. Scarcely ___ (she/see) such a breathtaking view before.",
+     [
+      "had she seen"
+     ]
+    ],
+    [
+     "Câu 28. ___ (introduce) in 1988, the Road Traffic Act regulates all vehicles used on UK roads.",
+     [
+      "Introduced"
+     ]
+    ],
+    [
+     "Câu 29. My mentor is angry with me. I didn't do all the work that I ___ (do) last week.",
+     [
+      "should have done/ought to have done/was supposed to do"
+     ]
+    ],
+    [
+     "Câu 30. He was the only student ___ (award) the special prize in a poetry competition.",
+     [
+      "to be awarded"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Câu 31–35. Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc.",
+   "items": [
+    [
+     "Câu 31. The discussion was about whether the child was old enough to make a(n) ___ decision. (INFORM)",
+     [
+      "informed"
+     ]
+    ],
+    [
+     "Câu 32. There were reports that Bush's campaign team had been trying to dig up information that might ___ Clinton. (CREDIT)",
+     [
+      "discredit"
+     ]
+    ],
+    [
+     "Câu 33. The grand parade to celebrate the 50th anniversary of the liberation of southern Vietnam and national ___ hit the headlines last month. (UNIFY)",
+     [
+      "reunification/unification"
+     ]
+    ],
+    [
+     "Câu 34. Customers are willing to pay ___ for the anti-aging cosmetic products. (HAND)",
+     [
+      "handsomely"
+     ]
+    ],
+    [
+     "Câu 35. She was the sole ___ of her grandfather's will, inheriting all his assets and property. (BENEFIT)",
+     [
+      "beneficiary"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Câu 36–40. Tìm và sửa lỗi sai trong đoạn văn: TikTok",
+   "instruction": "Đoạn văn có SÁU lỗi sai, lỗi đầu đã làm mẫu (<u>allow</u> → allows). Tìm 5 lỗi còn lại và sửa; câu 36–40 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "**TikTok**\n\nTikTok is a social media platform that <u>allow</u> users to create short videos of themselves that can be edited using music, filters and effects. The rise of TikTok can be attributed with its appeal to younger audience who enjoy its user-friendly interface, entertaining content and opportunities for self-expression.\n\nTikTok has quickly become a cultural phenomenon, with its popular skyrocketing in recent years. As of 2021, the app has over one billion active users worldwide, making it one of the most popular social media platform in the world. Its prevalence has also led to the rise of TikTok influencers who use the platform to reach a wider audience and promote products as well as services.\n\nThe app has become particularly popular among young adults who appreciate its ability to showcase their creativity, humour and talents. TikTok's algorithm also plays a significant role in its success, as it allows users to discover new content that is tailored to their interests and preferences.\n\nTikTok's rise has not been without controversy, however. Some have risen concerns about the app's potential to compromise privacy and spread misinformation. Though these concerns, TikTok continues to be in widespread use among all ages around the world.",
+   "items": [
+    [
+     "Câu 36. Lỗi thứ 1: ___ → ___",
+     [
+      "with",
+      "to"
+     ]
+    ],
+    [
+     "Câu 37. Lỗi thứ 2: ___ → ___",
+     [
+      "popular",
+      "popularity"
+     ]
+    ],
+    [
+     "Câu 38. Lỗi thứ 3: ___ → ___",
+     [
+      "platform",
+      "platforms"
+     ]
+    ],
+    [
+     "Câu 39. Lỗi thứ 4: ___ → ___",
+     [
+      "risen",
+      "raised"
+     ]
+    ],
+    [
+     "Câu 40. Lỗi thứ 5: ___ → ___",
+     [
+      "Though",
+      "Despite/In spite of"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Câu 41–50. Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 41. The boy caused a ___ on the Internet when his video went viral.",
+     [
+      "sensation",
+      "marvel",
+      "miracle",
+      "wonder"
+     ],
+     "A"
+    ],
+    [
+     "Câu 42. It's very brave of her to ___ the bullies who frighten other children.",
+     [
+      "stand up to",
+      "stand back from",
+      "stand in for",
+      "stand out from"
+     ],
+     "A"
+    ],
+    [
+     "Câu 43. She's certainly a ___ writer. She has written many books in her career.",
+     [
+      "prolific",
+      "fruitful",
+      "fertile",
+      "barren"
+     ],
+     "A"
+    ],
+    [
+     "Câu 44. The US has ___ new tariffs on imported goods since April 2nd, which affects many nations.",
+     [
+      "depended",
+      "imposed",
+      "generated",
+      "implicated"
+     ],
+     "B"
+    ],
+    [
+     "Câu 45. He became a millionaire by ___ of hard work and a considerable amount of luck.",
+     [
+      "effect",
+      "process",
+      "cause",
+      "dint"
+     ],
+     "D"
+    ],
+    [
+     "Câu 46. ___ her job, her son and her housework, she doesn't have a minute for herself.",
+     [
+      "As long as",
+      "Even if",
+      "What with",
+      "But for"
+     ],
+     "C"
+    ],
+    [
+     "Câu 47. Listed as an endangered species, ___.",
+     [
+      "humans have destroyed the red panda's habitat",
+      "the habitat of the red panda has been destroyed by humans",
+      "the red panda has had its habitat destroyed by humans",
+      "destruction has been caused by humans to the red panda's habitat"
+     ],
+     "C"
+    ],
+    [
+     "Câu 48. Sarah: \"I'm having some friends over for lunch this Saturday. Would you like to join us?\"\nMr Johnson: \"___\"",
+     [
+      "Can I take a rain check?",
+      "Come on. It's your turn.",
+      "Thanks, but I mustn't.",
+      "As a matter of fact, I do."
+     ],
+     "A"
+    ],
+    [
+     "Câu 49. Round and round ___.",
+     [
+      "the wheels of the engine went",
+      "went the wheels of the engine",
+      "did the wheels of the engine go",
+      "going the wheels of the engine"
+     ],
+     "B"
+    ],
+    [
+     "Câu 50. It was ___ I borrowed a vast array of reference books which were instrumental in my linguistic study.",
+     [
+      "this library that",
+      "this library where",
+      "this library in which",
+      "from this library that"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 51–58. Điền một từ vào đoạn văn: Dogs' barks and numbers",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Animal behaviorists used to think that a dog's bark was simply a way of (51) ___ attention. Now a new study suggests that dogs have specific barks, and that they vary the pitch and pace of these to convey different messages. The scientists who (52) ___ out the research are now suggesting that dogs usually use high-pitched single barks when they are separated from their owners and a lower, harsher superbark when strangers move towards them or the doorbell rings.\n\nDuring their research, the scientists also wondered what other abilities dogs possessed; for example, were they (53) ___ to recognize quantity? To test this, the dogs were first shown treats before a screen was lowered so that the treats were out of sight. Then the treats were either left as they were, added (54) ___ reduced. If a treat was added or taken away, the dogs looked at them for longer, presumably because the numbers did not (55) ___ their expectations. The scientists concluded that dogs know they are receiving fewer treats because they have a basic mathematical ability that enables them to tell when one pile of objects is bigger than (56) ___. This ability may be present because dogs are (57) ___ from wolves, which not only have a large neocortex - the brain center of reasoning, but also live in large social groups. This mathematical ability could have been used to work (58) ___ how many enemies and allies they had in a pack.",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "attracting/getting/seeking/drawing/gaining/grabbing"
+     ]
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "carried"
+     ]
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "able"
+     ]
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "or"
+     ]
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "meet/match"
+     ]
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "another"
+     ]
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "descended"
+     ]
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "out"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 59–66. Đọc điền từ: Rainforests",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "What would happen if the rainforests suddenly disappeared? It would signal the collapse of ecosystems as we know them, leading to (59) ___ environmental damage. Earth is a vast and interconnected system, and we rely significantly on the rainforests for our survival.\n\nRainforests are often called the lungs of the planet because they absorb carbon dioxide, a major greenhouse gas, and produce oxygen. (60) ___, the destruction of the rainforests would result in an increase in harmful atmospheric gases, which would, in turn, accelerate global warming.\n\nApart from maintaining a (61) ___ climate, rainforests are the natural habitat for millions of species and provide shelter to tribes who have no contact (62) ___ the outside world.\n\nAnother vital function of the rainforests is the (63) ___ of precipitation. As they absorb sunlight, plants (64) ___ moisture into the atmosphere through their leaves. This moisture creates rain clouds. When forests are cut down, less moisture is released into the atmosphere, reducing rainfall and leading to drought. Moisture created by the rainforests travels around the globe. For instance, rainfall in southeastern Europe can be influenced by forests in Asia.\n\nRainforests are disappearing at an (65) ___ rapid rate. We must take action to plant trees in areas where they have been cleared and we should also (66) ___ sustainable practices that do not harm the environment.",
+   "items": [
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "irreconcilable",
+      "irreversible",
+      "irreproachable",
+      "irreverent"
+     ],
+     "B"
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "Nonetheless",
+      "Hereinafter",
+      "Thus",
+      "Furthermore"
+     ],
+     "C"
+    ],
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "hostile",
+      "stable",
+      "extreme",
+      "volatile"
+     ],
+     "B"
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "on",
+      "for",
+      "with",
+      "about"
+     ],
+     "C"
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "production",
+      "suggestion",
+      "congestion",
+      "protection"
+     ],
+     "A"
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "discharge",
+      "embargo",
+      "emancipate",
+      "dispel"
+     ],
+     "A"
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "uneventfully",
+      "unflinchingly",
+      "unprecedentedly",
+      "ungratefully"
+     ],
+     "C"
+    ],
+    [
+     "Câu 66. Chỗ trống (66) ___",
+     [
+      "adopt",
+      "adjure",
+      "abstain",
+      "affront"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 67–74. Đọc hiểu: Vietnamese cuisine",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Vietnamese cuisine is celebrated for its **harmonious** blend of flavors and cultural significance. It reflects the country's rich history and diverse regions, each contributing unique dishes and culinary practices. A notable characteristic of Vietnamese food is its emphasis on fresh ingredients and minimal use of oil, resulting in light yet flavorful meals. This approach not only enhances taste but also promotes health, aligning with the Vietnamese preference for balanced and nutritious diets.\n\nThe diversity of Vietnam's culinary landscape is evident across its three main regions: North, Central, and South. Each area offers distinct flavors and specialties. Northern cuisine is known for its subtle seasoning and traditional dishes like *Pho* and *Bun thang*. In contrast, Central Vietnam features spicier foods with complex flavors, exemplified by dishes such as *Bun bo Hue*. Southern cuisine tends to be sweeter and incorporates a wide variety of herbs and vegetables, with dishes like *Canh chua* and *Banh xeo* highlighting the region's agricultural abundance.\n\nA fundamental aspect of Vietnamese dining is the communal sharing of meals, **which** fosters a sense of togetherness and community. Traditional family meals often include multiple dishes placed at the center of the table, encouraging shared enjoyment and interaction. This practice reflects the cultural value placed on family bonds and collective harmony.\n\nMoreover, Vietnamese cuisine is distinguished by its delicate use of herbs and dipping sauces, which enhance the depth and complexity of flavors. The balance of sweet, sour, salty, and spicy flavors is a **hallmark** of Vietnamese dishes, reflecting the country's culinary philosophy of harmony. Commonly used herbs include coriander, mint, and basil, while dipping sauces like mixed fish sauce are tailored to complement specific dishes. This meticulous attention to seasoning and accompaniment underscores the Vietnamese commitment to culinary excellence and cultural expression through food.",
+   "items": [
+    [
+     "Câu 67. The word \"harmonious\" in paragraph 1 is OPPOSITE in meaning to ___.",
+     [
+      "balanced",
+      "consistent",
+      "discordant",
+      "complementary"
+     ],
+     "C"
+    ],
+    [
+     "Câu 68. According to the passage, which of the following is NOT true about Vietnamese cuisine?",
+     [
+      "It emphasizes fresh ingredients and avoids using too much oil in cooking.",
+      "Family meals typically involve sharing a single dish.",
+      "Different regions contribute unique culinary specialties.",
+      "Herbs and dipping sauces add depth to the flavors of Vietnamese dishes."
+     ],
+     "B"
+    ],
+    [
+     "Câu 69. The word \"which\" in paragraph 3 refers to ___.",
+     [
+      "the communal sharing of meals",
+      "a fundamental aspect",
+      "Vietnamese dining",
+      "togetherness and community"
+     ],
+     "A"
+    ],
+    [
+     "Câu 70. Which of the following best summarises paragraph 3?",
+     [
+      "Vietnamese meals are known for their diverse flavors, often combining fresh herbs, spices, and local ingredients to create a balanced and healthy cuisine.",
+      "A key highlight of Vietnamese meals is their vibrant presentation, with dishes showcasing a mix of colors and textures that reflect the country's rich culinary traditions.",
+      "Vietnamese dining emphasizes communal meals, with shared dishes at the table boosting family ties and collective harmony.",
+      "Vietnamese meals play a significant role in offering a wide variety of affordable and delicious options that capture the essence of the nation's flavors."
+     ],
+     "C"
+    ],
+    [
+     "Câu 71. Which of the following is TRUE according to the passage?",
+     [
+      "All Vietnamese dishes require complex and delicate preparation methods.",
+      "Central Vietnamese cuisine is primarily sweet, salty and mild in flavor.",
+      "Southern cooking avoids using too many herbs and vegetables in its dishes.",
+      "Northern cuisine is known for its subtle flavors and classic dishes like Pho."
+     ],
+     "D"
+    ],
+    [
+     "Câu 72. The phrase \"hallmark\" in paragraph 4 could best be replaced by ___.",
+     [
+      "ingredient",
+      "substitute",
+      "symbol",
+      "decoration"
+     ],
+     "C"
+    ],
+    [
+     "Câu 73. Which of the following can be inferred from the passage?",
+     [
+      "Vietnamese cuisine reflects the country's history, culture, and traditions.",
+      "Vietnamese food is appreciated because it is good for mental health.",
+      "Spices and herbs are rarely used in many traditional Vietnamese dishes.",
+      "Communal dining is considered less important in modern Vietnamese culture."
+     ],
+     "A"
+    ],
+    [
+     "Câu 74. Which of the following best summarises the passage?",
+     [
+      "Vietnamese dishes are well-known for their balance of flavors, combining various elements in a single meal.",
+      "Vietnamese cuisine blends fresh ingredients, regional diversity, and communal dining with cultural significance.",
+      "The heart of Vietnamese cooking lies in its use of different herbs, adding a fresh twist to every dish.",
+      "Popular dishes like Pho and Bun bo Hue reflect the country's vibrant culture and culinary creativity."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Câu 75–80. Điền câu vào đoạn văn: Infrastructure and urbanisation",
+   "instruction": "Chọn câu thích hợp trong danh sách A–G điền vào mỗi chỗ trống. Có MỘT câu thừa. Điền chữ cái A–G.",
+   "passage": "Infrastructure is widely understood to include roads, bridges, and public vehicles like buses and subways. (75) ___. Besides, social infrastructure and sanitation infrastructure are equally important components. They are considered fundamental factors for sustainable urbanisation.\n\n(76) ___. First, the most important thing for most people is a roof over their heads, so planning for residential areas is widely considered as the first priority of social infrastructure. Second, one of the pull factors of urbanisation is job opportunities with high income. (77) ___. Finally, it is imperative to construct facilities for the citizens, such as healthcare facilities, educational institutions and services, and recreational areas. To ensure a high quality of life, city residents often request access to modern medical treatments when they get sick. (78) ___.\n\nSanitation infrastructure involves how to ensure residents thrive in a safe environment. (79) ___. In addition, waste management is another matter affecting residents' health. If waste management is poorly planned or implemented, water pollution will occur, and waterborne diseases like cholera and dengue fever will spread quickly, threatening the locals' health and even causing fatalities. (80) ___.\n\nSocial infrastructure and sanitation infrastructure are two critical kinds of infrastructure in the big picture of urbanisation. Therefore, the two kinds of infrastructure must be planned appropriately to ensure a high quality of life in urban areas.\n\n**A.** Social infrastructure refers to three elements\n\n**B.** They also seek high-quality educational facilities and services for their children, as well as recreational spaces where they can spend their leisure time\n\n**C.** Therefore, sewage systems must be designed effectively, and household wastewater must be treated properly before being pumped into rivers\n\n**D.** Ensuring that residents can access clean water for their daily uses like cooking and bathing is crucial\n\n**E.** It is vital that city residents find secure jobs that provide adequate incomes\n\n**F.** Social and sanitation infrastructure are key elements in the overall process of urbanization\n\n**G.** These are examples of transportation infrastructure, which is just one type of infrastructure",
+   "items": [
+    [
+     "Câu 75. Chỗ trống (75) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 76. Chỗ trống (76) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 77. Chỗ trống (77) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 78. Chỗ trống (78) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 79. Chỗ trống (79) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 80. Chỗ trống (80) ___",
+     [
+      "C"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 81–85. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 81. I've spent hours by the phone just waiting for his call.\n→ Many's ___.",
+     "Many's",
+     [
+      "Many's the hour I've spent by the phone just waiting for his call.",
+      "Many's the hour I have spent by the phone just waiting for his call.",
+      "Many's the hour that I've spent by the phone just waiting for his call."
+     ]
+    ],
+    [
+     "Câu 82. I know this reporter's background well and he's 100% honest.\n→ This reporter ___.",
+     "This reporter",
+     [
+      "This reporter, whose background I know well, is 100% honest.",
+      "This reporter, whose background I know well, is one hundred percent honest.",
+      "This reporter, whose background I know well, is 100 percent honest."
+     ]
+    ],
+    [
+     "Câu 83. We have been able to increase our exports every year although we have some economic difficulties.\n→ No matter ___.",
+     "No matter",
+     [
+      "No matter what economic difficulties we have, we have been able to increase our exports every year.",
+      "No matter what economic difficulties we have had, we have been able to increase our exports every year.",
+      "No matter how many economic difficulties we have, we have been able to increase our exports every year."
+     ]
+    ],
+    [
+     "Câu 84. Although the papers claim that they are going to get divorced, they are not.\n→ Contrary ___.",
+     "Contrary",
+     [
+      "Contrary to the papers' claims, they are not going to get divorced.",
+      "Contrary to what the papers claim, they are not going to get divorced.",
+      "Contrary to the papers' claim, they are not going to get divorced.",
+      "Contrary to what the papers claim, they aren't going to get divorced.",
+      "Contrary to the papers' claims, they aren't going to get divorced."
+     ]
+    ],
+    [
+     "Câu 85. My brother pretended that he hadn't understood my request.\n→ My brother made ___.",
+     "My brother made",
+     [
+      "My brother made a pretence of not having understood my request.",
+      "My brother made a pretense of not having understood my request.",
+      "My brother made a pretence of not understanding my request.",
+      "My brother made out that he hadn't understood my request.",
+      "My brother made out he hadn't understood my request."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Câu 86–90. Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn trong ngoặc (không đổi dạng từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 86. Did you see Alan at the party last night? (CATCH)\n→ Did you ___?",
+     "Did you",
+     [
+      "Did you catch sight of Alan at the party last night?",
+      "Did you catch a glimpse of Alan at the party last night?"
+     ]
+    ],
+    [
+     "Câu 87. To tell the truth, I bought these shoes on the cheap. (SONG)\n→ To tell the truth, I ___.",
+     "To tell the truth, I",
+     [
+      "To tell the truth, I bought these shoes for a song.",
+      "To tell the truth, I got these shoes for a song."
+     ]
+    ],
+    [
+     "Câu 88. Ray's good work record enabled him to get promotion. (STRENGTH)\n→ Ray got ___.",
+     "Ray got",
+     [
+      "Ray got promotion on the strength of his good work record.",
+      "Ray got a promotion on the strength of his good work record.",
+      "Ray got promoted on the strength of his good work record."
+     ]
+    ],
+    [
+     "Câu 89. Julie always listens to my complaints about work. (EAR)\n→ Julie always ___.",
+     "Julie always",
+     [
+      "Julie always lends an ear to my complaints about work.",
+      "Julie always lends me an ear when I complain about work."
+     ]
+    ],
+    [
+     "Câu 90. Anna said that her life in the countryside was like a paradise. (LIKENED)\n→ Anna ___.",
+     "Anna",
+     [
+      "Anna likened her life in the countryside to paradise.",
+      "Anna likened her life in the countryside to a paradise."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E4": {},
+  "E6": {},
+  "E9": {
+   "1": {
+    "explain": [
+     "Câu trước liệt kê đường sá, cầu và phương tiện công cộng nên 'These' quy chiếu trực tiếp tới chúng như một loại hạ tầng giao thông. Sau đó 'Besides' bổ sung hai loại hạ tầng khác tạo sự chuyển ý mạch lạc."
+    ]
+   },
+   "2": {
+    "explain": [
+     "Đoạn văn triển khai ba ý đánh số First, Second và Finally về hạ tầng xã hội nên cần câu giới thiệu số lượng thành tố. Đáp án A nêu đúng cấu trúc ba yếu tố để các ý tiếp theo làm rõ."
+    ]
+   },
+   "3": {
+    "explain": [
+     "Câu trước nhắc tới cơ hội việc làm thu nhập cao như một yếu tố hút dân cư đô thị. Câu E phát triển trực tiếp ý đó bằng cách nhấn mạnh sự cần thiết của việc làm ổn định và thu nhập đủ sống."
+    ]
+   },
+   "4": {
+    "explain": [
+     "Câu trước mới nói tới y tế khi ốm đau, còn đáp án B bổ sung giáo dục và không gian giải trí cho 'They' (cư dân). Nhờ vậy ý cuối của đoạn hạ tầng xã hội được hoàn chỉnh trước khi sang đoạn vệ sinh."
+    ]
+   },
+   "5": {
+    "explain": [
+     "Câu mở đoạn nêu mục tiêu sống trong môi trường an toàn, và D đưa ra yếu tố nền tảng đầu tiên là nước sạch. Từ nối 'In addition' ở câu sau xác nhận đây là ý thứ nhất trong chuỗi vấn đề vệ sinh."
+    ]
+   },
+   "6": {
+    "explain": [
+     "Câu trước chỉ ra hậu quả nghiêm trọng của quản lý chất thải kém là ô nhiễm nước và bùng phát dịch bệnh. Đáp án C dùng 'Therefore' để đưa ra biện pháp xử lý hệ thống cống rãnh và nước thải sinh hoạt."
+    ]
+   }
+  },
+  "E10": {
+   "2": {
+    "answer": "",
+    "check": "",
+    "hint": "Gộp hai vế bằng đại từ quan hệ chỉ sở hữu; danh từ đã xác định (*this reporter*) nên mệnh đề chèn giữa cần dấu câu gì?",
+    "explain": "Dùng mệnh đề quan hệ sở hữu **whose + N**: *this reporter's background* → *whose background*. Vì *this reporter* đã xác định rõ người được nói tới, mệnh đề quan hệ là không xác định nên phải đặt giữa hai dấu phẩy: ***This reporter, whose background I know well, is 100% honest.***"
+   }
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "title": "Câu 81–85. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 81. Robert Pattinson is a British actor. He plays Edward Cullen in the Twilight saga.",
+   "keyword": "",
+   "secondSentenceTemplate": "Robert Pattinson ______",
+   "answer": "Robert Pattinson is a British actor who plays Edward Cullen in the Twilight saga.",
+   "acceptedAnswers": [
+    "Robert Pattinson is a British actor who plays Edward Cullen in the Twilight saga.",
+    "is a British actor who plays Edward Cullen in the Twilight saga.",
+    "Robert Pattinson is a British actor that plays Edward Cullen in the Twilight saga.",
+    "is a British actor that plays Edward Cullen in the Twilight saga.",
+    "Robert Pattinson, who plays Edward Cullen in the Twilight saga, is a British actor.",
+    ", who plays Edward Cullen in the Twilight saga, is a British actor."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Kiên Giang, môn Tiếng Anh chuyên (đề chính thức, thi ngày 31/5/2025)\nCâu dùng đại từ quan hệ 'who' (hoặc 'that' trong mệnh đề xác định) để thay thế cho 'He' và nối thông tin về Robert Pattinson. Cũng có thể chèn mệnh đề quan hệ giữa chủ ngữ và động từ chính.",
+   "hint": "Dùng mệnh đề quan hệ xác định hoặc không xác định để nối hai câu có cùng chủ ngữ chỉ người.",
+   "translation": "Dịch: Robert Pattinson là một nam diễn viên người Anh, người đóng vai Edward Cullen trong loạt phim Chạng vạng."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 82. “If Brian doesn’t train harder, I won’t select him for the team”, said the manager.",
+   "keyword": "",
+   "secondSentenceTemplate": "The manager threatened ______",
+   "answer": "The manager threatened not to select Brian for the team if he didn't train harder.",
+   "acceptedAnswers": [
+    "The manager threatened not to select Brian for the team if he didn't train harder.",
+    "not to select Brian for the team if he didn't train harder.",
+    "The manager threatened not to select Brian for the team if he did not train harder.",
+    "not to select Brian for the team if he did not train harder.",
+    "The manager threatened not to select Brian for the team unless he trained harder.",
+    "not to select Brian for the team unless he trained harder."
+   ],
+   "explanation": "Động từ 'threaten' đi với 'not to + V' để diễn tả lời đe dọa không làm gì. Khi chuyển sang câu gián tiếp, thì và đại từ được lùi phù hợp, có thể dùng 'if + phủ định' hoặc 'unless + khẳng định'.",
+   "hint": "Dùng động từ tường thuật 'threaten' với cấu trúc phủ định nguyên mẫu có 'to' kèm mệnh đề điều kiện.",
+   "translation": "Dịch: Người quản lý đã đe dọa sẽ không chọn Brian vào đội nếu anh ấy không tập luyện chăm chỉ hơn."
+  },
+  {
+   "id": "e12_3",
+   "number": 3,
+   "firstSentence": "Câu 83. She hasn’t gone to this restaurant for about 6 months.",
+   "keyword": "",
+   "secondSentenceTemplate": "It has ______",
+   "answer": "It has been about 6 months since she last went to this restaurant.",
+   "acceptedAnswers": [
+    "It has been about 6 months since she last went to this restaurant.",
+    "been about 6 months since she last went to this restaurant.",
+    "It has been about six months since she last went to this restaurant.",
+    "been about six months since she last went to this restaurant.",
+    "It has been about 6 months since she went to this restaurant.",
+    "been about 6 months since she went to this restaurant.",
+    "It has been about six months since she went to this restaurant.",
+    "been about six months since she went to this restaurant.",
+    "It has been 6 months since she last went to this restaurant.",
+    "been 6 months since she last went to this restaurant.",
+    "It has been about 6 months since she last came to this restaurant.",
+    "been about 6 months since she last came to this restaurant."
+   ],
+   "explanation": "Cấu trúc 'It has been + khoảng thời gian + since + mệnh đề quá khứ đơn' tương đương với việc đã bao lâu kể từ lần cuối ai đó làm gì. Thêm 'last' giúp nhấn mạnh tính chất 'lần cuối'.",
+   "hint": "Chuyển từ hiện tại hoàn thành phủ định với 'for' sang mẫu câu 'It has been + khoảng thời gian + since + S + V-ed'.",
+   "translation": "Dịch: Đã khoảng 6 tháng kể từ lần cuối cô ấy đến nhà hàng này."
+  },
+  {
+   "id": "e12_4",
+   "number": 4,
+   "firstSentence": "Câu 84. No one knows anything about his background, do they?",
+   "keyword": "",
+   "secondSentenceTemplate": "Nothing ______",
+   "answer": "Nothing is known about his background, is it?",
+   "acceptedAnswers": [
+    "Nothing is known about his background, is it?",
+    "is known about his background, is it?"
+   ],
+   "explanation": "Câu gốc chuyển sang bị động với chủ ngữ 'Nothing' (mang nghĩa phủ định nên câu hỏi đuôi ở dạng khẳng định). Với đại từ bất định 'nothing', câu hỏi đuôi dùng đại từ 'it'.",
+   "hint": "Đưa 'Nothing' lên làm chủ ngữ câu bị động ở hiện tại đơn và điều chỉnh câu hỏi đuôi cho phù hợp.",
+   "translation": "Dịch: Chẳng có gì được biết về lai lịch của anh ấy cả, phải không?"
+  },
+  {
+   "id": "e12_5",
+   "number": 5,
+   "firstSentence": "Câu 85. Children usually find the animal shows interesting.",
+   "keyword": "",
+   "secondSentenceTemplate": "The children usually feel ______",
+   "answer": "The children usually feel interested in the animal shows.",
+   "acceptedAnswers": [
+    "The children usually feel interested in the animal shows.",
+    "interested in the animal shows.",
+    "The children usually feel interested in animal shows.",
+    "interested in animal shows."
+   ],
+   "explanation": "Khi đổi sang chủ ngữ chỉ người cảm nhận ('feel'), ta dùng tính từ đuôi '-ed' ('interested') thay vì '-ing'. 'Interested' thường đi với giới từ 'in'.",
+   "hint": "Chuyển từ cấu trúc 'find + O + adj' sang chủ ngữ chỉ người kết hợp tính từ đuôi '-ed' và giới từ phù hợp.",
+   "translation": "Dịch: Bọn trẻ thường cảm thấy hứng thú với các buổi biểu diễn động vật."
+  }
+ ]
+}

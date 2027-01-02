@@ -1,0 +1,67 @@
+{
+ "lesson": "[Quảng Bình] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Bình",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Quảng Bình năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (khóa ngày 03/6/2025): phát âm – trọng âm, trắc nghiệm từ vựng – ngữ pháp, chia động từ, dạng từ, cụm động từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, viết lại câu, viết lại với từ cho sẵn và dựng câu từ gợi ý; đề gốc 150 phút (không có phần nghe).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Two – Phonetics (câu 21–24). Phát âm và trọng âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Three – Lexico-grammar – Part 1 (câu 25–34). Chọn đáp án đúng"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Three – Lexico-grammar – Part 2 (câu 35–40). Chia dạng đúng của động từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Three – Lexico-grammar – Part 3 (câu 41–45). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Three – Lexico-grammar – Part 4 (câu 46–50). Điền cụm động từ"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Three – Lexico-grammar – Part 5 (câu 51–55). Tìm và sửa lỗi sai trong câu"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Four – Reading – Part 1 (câu 56–65). Đọc điền từ: The ability to weep"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section Four – Reading – Part 2 (câu 66–75). Điền một từ vào đoạn văn: Students and money"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section Four – Reading – Part 3 (câu 76–80). Đọc hiểu: Cognitivism"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Section Five – Writing – Part 1 (câu 81–90). Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Section Five – Writing – Part 2 (câu 91–95). Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Section Five – Writing – Part 3 (câu 96–100). Viết câu hoàn chỉnh từ từ gợi ý"
+  }
+ ]
+}

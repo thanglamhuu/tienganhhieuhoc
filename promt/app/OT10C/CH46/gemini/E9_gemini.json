@@ -1,0 +1,57 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng đảo ngữ trợ động từ sau cụm trạng ngữ \"Only after + mệnh đề/V-ing\" ở thì quá khứ.",
+  "explain": "Khi đưa \"Only after...\" lên đầu câu, mệnh đề chính phải đảo ngữ (did + S + V nguyên mẫu). Có thể dùng quá khứ hoàn thành hoặc quá khứ đơn tùy sắc thái trước/sau.",
+  "alt": [
+   "Only after I left Kon Tum did I realize how much I loved it.",
+   "Only after leaving Kon Tum did I realize how much I loved it.",
+   "Only after having left Kon Tum did I realize how much I loved it."
+  ],
+  "vi": "Chỉ sau khi rời Kon Tum tôi mới nhận ra mình yêu nơi này đến nhường nào."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chuyển sang bị động gián tiếp với động từ tường thuật + động từ nguyên mẫu tiếp diễn.",
+  "explain": "Cấu trúc \"People think that S + is V-ing\" chuyển thành \"S + is thought to be V-ing\" để nhấn mạnh hành động đang diễn ra.",
+  "alt": [
+   "The company is thought to be planning a new advertising campaign."
+  ],
+  "vi": "Công ty được cho là đang lên kế hoạch cho một chiến dịch quảng cáo mới."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng mệnh đề nhượng bộ \"No matter how + tính từ + S + V\" rồi giữ nguyên mệnh đề chính.",
+  "explain": "\"No matter how + adj + S + V\" diễn tả sự tương phản (dù có... đến đâu). Các trợ động từ như may/might/are đều chấp nhận được trong ngữ cảnh này.",
+  "alt": [
+   "No matter how intelligent you are, you should be careful about this test.",
+   "No matter how intelligent you might be, you should be careful about this test."
+  ],
+  "vi": "Dù bạn có thông minh đến đâu, bạn vẫn nên cẩn thận với bài kiểm tra này."
+ },
+ {
+  "n": 4,
+  "check": "Sắc thái hơi lệch: \"accuse sb of\" nghiêng về buộc tội/trách cứ hơn là chỉ nêu việc không chú ý; ngoài ra bản gốc không rõ giới tính giáo viên nên cần cả he/she.",
+  "hint": "Dùng cấu trúc tường thuật \"accuse somebody of (not) doing/having done something\".",
+  "explain": "Động từ \"accuse\" đi với giới từ \"of\" và danh động từ (hoặc danh động từ hoàn thành để nhấn mạnh tính trước đó). Lùi thì từ quá khứ đơn sang quá khứ hoàn thành (hoặc giữ nguyên trong văn nói).",
+  "alt": [
+   "The teacher accused the boy of not paying attention to what she had said.",
+   "The teacher accused the boy of not having paid attention to what he had said.",
+   "The teacher accused the boy of not having paid attention to what she had said."
+  ],
+  "vi": "Giáo viên trách cậu bé đã không chú ý đến những gì thầy/cô đã nói."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Danh từ hóa mệnh đề quan hệ bằng tính từ sở hữu + tính từ + danh từ làm chủ ngữ.",
+  "explain": "Biến \"constantly encouraged her\" thành cụm danh từ \"constant encouragement\" làm chủ ngữ cho \"made her job easier\", bỏ mệnh đề quan hệ thừa.",
+  "alt": [
+   "Their constant encouragement of her made her job easier."
+  ],
+  "vi": "Sự động viên thường xuyên của họ đã giúp công việc của cô ấy dễ dàng hơn."
+ }
+]

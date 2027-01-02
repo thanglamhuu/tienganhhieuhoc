@@ -1,0 +1,119 @@
+{
+ "title": "Từ vựng – ngữ pháp – Part 2 (câu 11–15). Tìm và sửa lỗi sai trong câu",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có MỘT lỗi sai ở một trong các phần gạch chân A, B, C, D. Ô thứ nhất ghi chữ cái của phần sai, ô thứ hai ghi phần sửa lại. Ví dụ: The (A) <u>last</u> time we (B) <u>visited</u> the Statue of Liberty (C) <u>is</u> 3 years (D) <u>ago</u>. → C, was.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e2_1",
+   "sentence": "Câu 11. The Nobel Prize (A) <u>winning</u> candidate, together (B) <u>with</u> his wife and children, (C) <u>were</u> staying in Sweden (D) <u>after</u> the presentation.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2025–2026 – Sở GD&ĐT Quảng Trị, môn Tiếng Anh chuyên (đề chính thức) Chủ ngữ chính là 'The Nobel Prize winning candidate' (số ít) nên động từ chia theo chủ ngữ này, không chia theo 'his wife and children'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Động từ 'were' trong thì quá khứ tiếp diễn cần đổi thành 'was' để hòa hợp số ít."
+    }
+   ],
+   "hint": "Chú ý sự hòa hợp giữa chủ ngữ chính và động từ khi có cụm đi kèm nối bằng 'together with'.",
+   "translation": "Dịch: Ứng viên đoạt giải Nobel, cùng vợ và các con, đã ở lại Thụy Điển sau lễ trao giải."
+  },
+  {
+   "id": "e2_2",
+   "sentence": "Câu 12. (A) <u>John's giving up</u> smoking has caused him (B) <u>to put</u> weight and become (C) <u>irritable</u> with (D) <u>his</u> acquaintances.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Cụm từ đúng là 'put on weight' (tăng cân), thiếu giới từ 'on' nên phần B sai."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to put on"
+     ],
+     "explanation": "Thêm 'on' để hoàn chỉnh cụm động từ 'to put on weight'."
+    }
+   ],
+   "hint": "Kiểm tra cụm động từ cố định mang nghĩa 'tăng cân' sau cấu trúc 'cause somebody to...'.",
+   "translation": "Dịch: Việc John bỏ thuốc lá đã khiến anh ấy tăng cân và trở nên cáu kỉnh với những người quen."
+  },
+  {
+   "id": "e2_3",
+   "sentence": "Câu 13. Mary (A) <u>asked</u> George whether he (B) <u>knew</u> the post office had been (C) <u>at strike</u> (D) <u>for the past week</u>.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Thành ngữ cố định là 'be on strike' (đang đình công), không dùng 'at strike'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "on strike"
+     ],
+     "explanation": "Sửa 'at strike' thành 'on strike' cho đúng collocation."
+    }
+   ],
+   "hint": "Nhớ lại giới từ cố định đi với danh từ 'strike' khi diễn tả tình trạng đình công.",
+   "translation": "Dịch: Mary hỏi George liệu anh có biết bưu điện đã đình công suốt tuần qua hay không."
+  },
+  {
+   "id": "e2_4",
+   "sentence": "Câu 14. They didn't (A) <u>seem</u> to take (B) <u>any</u> notice of (C) <u>that</u> the teacher (D) <u>said</u>.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sau giới từ 'of' cần một mệnh đề danh từ có đại từ quan hệ bao hàm cả tiền ngữ ('những gì giáo viên nói'), nên 'that' không phù hợp."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "what"
+     ],
+     "explanation": "Dùng 'what' để tạo mệnh đề 'what the teacher said'."
+    }
+   ],
+   "hint": "Xét chức năng ngữ pháp của mệnh đề sau giới từ 'of' khi thiếu tân ngữ cho động từ 'said'.",
+   "translation": "Dịch: Họ dường như không hề để ý đến những gì giáo viên đã nói."
+  },
+  {
+   "id": "e2_5",
+   "sentence": "Câu 15. Although research has been ongoing (A) <u>since</u> 1930, the (B) <u>existence</u> of ESP – perception without the (C) <u>use</u> of the sight, (D) <u>tasty</u>, touch and smell – is still disputed.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Các từ liệt kê 'sight', 'touch', 'smell' đều là danh từ chỉ giác quan, trong khi 'tasty' là tính từ nên sai cấu trúc song song."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "taste"
+     ],
+     "explanation": "Đổi 'tasty' thành danh từ 'taste' (vị giác)."
+    }
+   ],
+   "hint": "Quan sát cấu trúc liệt kê song song các giác quan ở cuối câu để kiểm tra từ loại.",
+   "translation": "Dịch: Dù nghiên cứu vẫn diễn ra liên tục từ năm 1930, sự tồn tại của ngoại cảm – khả năng nhận thức không cần dùng thị giác, vị giác, xúc giác và khứu giác – vẫn còn gây tranh cãi."
+  }
+ ]
+}

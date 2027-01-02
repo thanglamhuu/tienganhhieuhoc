@@ -1,0 +1,931 @@
+{
+ "lesson": "[Vĩnh Phúc] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Vĩnh Phúc",
+ "order": 67,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Sở GD&ĐT Vĩnh Phúc năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên tiếng Anh, Pháp và Nhật: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False/Not Given và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Vĩnh Phúc 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO VĨNH PHÚC – ĐỀ CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2025-2026, ĐỀ THI MÔN: TIẾNG ANH – CHUYÊN, Dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật, Thời gian: 150 phút” (8 trang) → gắn nhãn chính thức. Đây là đề môn Tiếng Anh CHUYÊN (đề chung cho thí sinh thi ba lớp chuyên ngoại ngữ Anh, Pháp, Nhật), không phải đề Tiếng Anh chung, nên giữ lesson. Đề không in ngày thi.",
+  "Đề là bản scan (ảnh chụp) không có lớp chữ: chép tay từ ảnh trang 150 dpi; gạch chân câu 31–40 (Section 3) và từ gamut, this (bài đọc Section 3) xem trên ảnh. Tệp lời giải tham khảo không chép lại đề nên chỉ dùng để đối chiếu đáp án.",
+  "Đáp án tham khảo, đã tự giải lại (không có HDC của Sở). Mỗi PART đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ câu 19 (Lexico-grammar Section 1, đáp lời “That speech was quite compelling”): cả A “Couldn’t agree more” và C “You can say that again” đều là câu đồng tình phù hợp, không có một đáp án duy nhất.",
+  "Câu 38 (Section 3): phần sai B chắc chắn; cách sửa nhận cả would feel và wouldn't feel (xem ⚠️). Câu 37 sửa this → those (products số nhiều); câu 39 nhận contain/hold/assemble/compile/gather.",
+  "Thêm biến thể: Reading Section 2 câu 13 Due/Thanks/Owing, 17 tell/spot/detect, 19 despite/not; Section 2 câu 25 favouritism/favoritism, 27 counterproductive/counter-productive; Writing câu 1–10 thêm các cách diễn đạt tương đương (câu 8 nhận cả her/him vì đề dùng “she” cho Martin).",
+  "Bỏ PART A. LISTENING (3 section, câu 1–25) vì không có file nghe. Bỏ Writing Section 2 (bài luận ít nhất 250 từ về kỳ vọng học tập của cha mẹ) vì là bài viết tự do.",
+  "Section 3 (tìm và sửa lỗi câu 31–40) soạn dạng điền 2 ô: chữ cái phần sai và từ sửa. Section 4 câu 31–35 (chọn tiêu đề i–ix) soạn dạng điền số La Mã; danh sách tiêu đề đặt cuối passage. Sửa lỗi gõ hiển nhiên tên tác giả “Keith Rayncr a Barbara R Foorman” → “Keith Rayner and Barbara R. Foorman”; các chỗ khác giữ nguyên chữ của đề (“People in this village has”, “cables, pines”, “across American”, “The progressive challenge”, “student-centered learned”).",
+  "Sửa lỗi in E1 câu 3: Lỗi in rõ ràng 'pines' → 'pipes' (đường ống); không ảnh hưởng điểm ngữ pháp được kiểm tra (đảo ngữ), đáp án D giữ nguyên.",
+  "Sửa lỗi in E1 câu 15: Câu trắc nghiệm từ vựng (không phải câu tìm lỗi) nên 'has' là lỗi in; sửa 'have' không ảnh hưởng đáp án C insatiable."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)",
+   "8": "⚠️ Phần sai chắc chắn là B (điều kiện hỗn hợp, có “now” → would + V). Cách sửa nhận cả “would feel” (hợp nghĩa với unruffled = bình tĩnh) và “wouldn't feel” (chỉ sửa dạng động từ)."
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT Vĩnh Phúc, môn Tiếng Anh chuyên (đề chính thức, dành cho thí sinh thi chuyên tiếng Anh, Pháp và Nhật)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Lexico-grammar – Section 1 (câu 1–20). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu. Câu 20: chọn câu đáp phù hợp.",
+   "items": [
+    [
+     "Câu 1. It is imperative that products ___ carefully before they are sold to the public.",
+     [
+      "are tested",
+      "be tested",
+      "have to be tested",
+      "were tested"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. The new school complex cost ___ the city council had budgeted for.",
+     [
+      "almost twice as much as",
+      "twice more by far than",
+      "just twice as much as",
+      "twice much more than"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Beneath the streets of a modern city ___ of walls, columns, cables, pipes, and tunnels required to satisfy the needs of its inhabitants.",
+     [
+      "where exists",
+      "the existing network",
+      "the network’s existence",
+      "exists the network"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. ___ the low rainfall this year, the residents living in this area were warned not to be extravagant with water.",
+     [
+      "With a view to",
+      "In view of",
+      "In lieu of",
+      "Irrespective of"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Widely considered a literary masterpiece, ___.",
+     [
+      "Gabriel García Márquez wrote *One Hundred Years of Solitude*",
+      "the themes of solitude and fate are explored in *One Hundred Years of Solitude*",
+      "*One Hundred Years of Solitude* explores themes of solitude and fate",
+      "it is *One Hundred Years of Solitude* that explores themes of solitude and fate"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. She looked quite anxious. She seemed ___ there for hours.",
+     [
+      "to wait",
+      "to be waiting",
+      "to have waited",
+      "to have been waiting"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. That book is by a famous anthropologist. It’s about the people in Samoa ___ for two years.",
+     [
+      "that she lived",
+      "that she lived among them",
+      "among whom she lived",
+      "where she lived among them"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. We took CDs with us to our gatherings. Actually, we ___ that, for there was no CD player to play them on.",
+     [
+      "mustn't have done",
+      "didn't have to do",
+      "needn't have done",
+      "couldn't have done"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. ___ as taste is really a composite sense made up of both taste and smell.",
+     [
+      "That we refer to",
+      "What we refer to",
+      "To which we refer",
+      "What do we refer to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. I’m in a bit of a ___ as to what to wear to the wedding.",
+     [
+      "loss",
+      "quandary",
+      "problem",
+      "bewilderment"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. This great song has always ___ memories of Daisy’s schooldays.",
+     [
+      "tracked down",
+      "conjured up",
+      "brought in",
+      "coupled with"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. The other teams were so good that we obviously didn’t ___ any chance of winning the match.",
+     [
+      "blow",
+      "miss",
+      "give",
+      "stand"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. As the two competitions are taking place ___, I will have to decide which one to attend.",
+     [
+      "continually",
+      "concurrently",
+      "continuously",
+      "currently"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. Thieves got away with a ___ of jewelry worth thousands of pounds.",
+     [
+      "catch",
+      "loot",
+      "haul",
+      "snatch"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. People in this village have an ___ appetite for news.",
+     [
+      "inevitable",
+      "inexorable",
+      "insatiable",
+      "inedible"
+     ],
+     "C"
+    ],
+    [
+     "Câu 16. Mr. Wellbred went to a school which ___ good manners and self-discipline.",
+     [
+      "blossomed",
+      "planted",
+      "harvested",
+      "cultivated"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. Dr Johnson managed to ensure that the scientists in his research team were the ___ of the crop.",
+     [
+      "top",
+      "catch",
+      "cream",
+      "blend"
+     ],
+     "C"
+    ],
+    [
+     "Câu 18. The return on your investment will come in ___ at first, but you’ll see a more steady flow of income later.",
+     [
+      "bits and bobs",
+      "dribs and drabs",
+      "fingers and thumbs",
+      "bibs and tuckers"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. Lan: “Do you think that the teacher would let us leave early to watch the football match?”\nMinh: “___.”",
+     [
+      "Fat chance",
+      "Not at all",
+      "You’ll never guess",
+      "Not on your life"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Lexico-grammar – Section 2 (câu 21–30). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc.",
+   "items": [
+    [
+     "Câu 21. The ___ of the education system in Finland is famous all over Europe. (EFFICIENT)",
+     [
+      "efficiency"
+     ]
+    ],
+    [
+     "Câu 22. Bullying among school children can cause ___ of school, which can impact their academic development. (HATE)",
+     [
+      "hatred"
+     ]
+    ],
+    [
+     "Câu 23. Her contribution to the overall success of the project was ___ important. (MEASURE)",
+     [
+      "immeasurably"
+     ]
+    ],
+    [
+     "Câu 24. He won the discus event at the Olympic Games but was later ___ when a medical check proved that he had been taking drugs. (QUALIFY)",
+     [
+      "disqualified"
+     ]
+    ],
+    [
+     "Câu 25. The teacher was careful not to show ___ to any one student because this may cause discontentment among students. (FAVOR)",
+     [
+      "favouritism/favoritism"
+     ]
+    ],
+    [
+     "Câu 26. The account of his trips is rather repetitive and uninspired, ___ only by his humorous dealing with locals who could not speak English. (LIVE)",
+     [
+      "enlivened"
+     ]
+    ],
+    [
+     "Câu 27. Improved safety measures in cars can be ___ as they encourage people to drive faster. (PRODUCE)",
+     [
+      "counterproductive/counter-productive"
+     ]
+    ],
+    [
+     "Câu 28. The manager was ___ to the employees' concerns about long working hours, insisting that deadlines came first. (SYMPATHY)",
+     [
+      "unsympathetic"
+     ]
+    ],
+    [
+     "Câu 29. Her documentary highlighted the deep-rooted ___ that still affect women in rural areas. (EQUAL)",
+     [
+      "inequalities"
+     ]
+    ],
+    [
+     "Câu 30. The professor was praised for her ___ approach, encouraging students to challenge conventional theories. (INNOVATE)",
+     [
+      "innovative"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Lexico-grammar – Section 3 (câu 31–40). Tìm và sửa lỗi sai",
+   "instruction": "Mỗi câu có một phần gạch chân (A, B, C hoặc D) cần sửa. Ô thứ nhất: chữ cái của phần sai; ô thứ hai: từ / cụm từ sửa lại.",
+   "items": [
+    [
+     "Câu 31. A <u>considerable</u> (A) amount of <u>time</u> (B) and <u>effort</u> (C) <u>have</u> (D) gone into this exhibition.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "D",
+      "has"
+     ]
+    ],
+    [
+     "Câu 32. These <u>mental</u> (A) exercises <u>are</u> (B) designed to break linear thinking habits and <u>encourage</u> (C) the creativity <u>needing</u> (D) for innovation.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "D",
+      "needed"
+     ]
+    ],
+    [
+     "Câu 33. Everyone would <u>go into</u> (A) the hall for <u>a meeting</u> (B) and <u>afterwards</u> (C) we’d go to our <u>respectful</u> (D) classes.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "D",
+      "respective"
+     ]
+    ],
+    [
+     "Câu 34. Her <u>suite</u> (A) of rooms was cool and <u>restless</u> (B) and there <u>was</u> (C) a small balcony <u>beyond</u> (D) the bedroom window.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "B",
+      "restful"
+     ]
+    ],
+    [
+     "Câu 35. When a child <u>becomes</u> (A) a teenager, he <u>encounters</u> (B) many experiences which are new for him to <u>handle</u> (C) independently and on his own. Children of this age are often highly <u>suggested</u> (D).\nPhần sai: ___ → sửa thành: ___",
+     [
+      "D",
+      "suggestible"
+     ]
+    ],
+    [
+     "Câu 36. <u>Because</u> (A) there are <u>less</u> (B) members present tonight than <u>there were</u> (C) last night, we will wait until the next meeting <u>to vote</u> (D).\nPhần sai: ___ → sửa thành: ___",
+     [
+      "B",
+      "fewer"
+     ]
+    ],
+    [
+     "Câu 37. Trademarks <u>enable</u> (A) a company to <u>distinguish</u> (B) its products from <u>this</u> (C) of <u>another</u> (D) company.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "C",
+      "those"
+     ]
+    ],
+    [
+     "Câu 38. <u>Had Lam read</u> (A) unit 7 before his class, he <u>wouldn’t have felt</u> (B) unruffled when <u>being asked</u> (C) questions <u>by</u> (D) his English teacher now.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "B",
+      "would feel/wouldn't feel/would not feel/wouldn’t feel"
+     ]
+    ],
+    [
+     "Câu 39. The <u>privacy</u> (A) issue has been <u>raised</u> (B) most insistently with respect to the creation and maintenance of data files that <u>resemble</u> (C) information about persons from a <u>multitude</u> (D) of sources.\nPhần sai: ___ → sửa thành: ___",
+     [
+      "C",
+      "contain/hold/assemble/compile/gather"
+     ]
+    ],
+    [
+     "Câu 40. By rejecting <u>sociable</u> (A) norms and focusing on self-care and <u>healing</u> (B), new moms can better <u>manage</u> (C) their mental health and overall <u>well-being</u> (D).\nPhần sai: ___ → sửa thành: ___",
+     [
+      "A",
+      "social"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Reading – Section 1 (câu 1–10). Đọc điền từ: Attitudes to language",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "It is not easy to have a rational discussion with people about the nature of their language. They feel that the language belongs to them, and they are therefore entitled to hold (1) ___ and dried opinions about it. And when opinions differ, emotions can run high. Arguments can as easily stem from minor points of usage (2) ___ from major educational policies. In English, the origin of many popular misconceptions (3) ___ in the work of the linguists of the eighteenth century who first attempted to codify English grammar. Unfortunately, they worked on the (4) ___ that English grammar is derived from Latin grammar and that the rules of the latter necessarily (5) ___ the former. It was this fundamental misunderstanding that resulted in the absurd but time-honoured ‘never-end-a-sentence-with-a-preposition’ type of rules that many people still (6) ___ to. These days, many people complain that the internet is the source of much unforgivable distortion of English, and (7) ___ the ease and speed of email communication engenders a lazy approach to writing. This is probably a short-sighted view. Perhaps we should be more broad-minded and view such changes as potential enrichment (8) ___ corruption of the language. Perhaps those who argue it is only the latter are guilty of a stick-in-the-mud mentality which is often not (9) ___ to their own language. The American linguist Leonard Bloomfield tells the story of a doctor who was quite firm in his view that the Amerindian language Chippewa had only a few hundred words. When Bloomfield attempted to dispute the point, the doctor had no thoughts of backing (10) ___. He simply turned away and refused to listen.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "high",
+      "cut",
+      "hung",
+      "blow"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "as",
+      "so",
+      "such",
+      "like"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "stays",
+      "stands",
+      "sits",
+      "lies"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "premise",
+      "basis",
+      "stipulation",
+      "law"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "ascertain",
+      "discover",
+      "verify",
+      "determine"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "cling",
+      "clinging",
+      "clung",
+      "to cling"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "whether",
+      "when",
+      "that",
+      "which"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "rather than",
+      "other than",
+      "but for",
+      "as for"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "related",
+      "accustomed",
+      "supposed",
+      "confined"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "up",
+      "down",
+      "away",
+      "in"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Reading – Section 2 (câu 11–20). Điền một từ vào đoạn văn: Bottled water",
+   "instruction": "Điền MỘT từ thích hợp nhất vào mỗi chỗ trống.",
+   "passage": "The global bottled water industry is estimated to be (11) ___ between 75 and 100 billion dollars annually. In a recent survey, people who drank bottled water were twice as likely as (12) ___ who didn't to cite health reasons for their choice. (13) ___ to genius marketing over the last three decades, it's a common misconception that bottled water is healthier, safer and purer than tap water.\n\nHowever, nothing could be further from the truth. Studies have shown that plastic bottles release small amounts of harmful chemicals over time, especially when (14) ___ to sunlight. Among these chemicals is antimony, a toxin similar to lead, which causes nausea, dizziness and depression in small doses. In large doses, it can (15) ___ be fatal.\n\nBut many people who purchase bottled water claim they (16) ___ so purely for reasons of taste. But it's all in their mind. Taste test has revealed that people just can't (17) ___ the difference between bottled and tap water. What's (18) ___, bottled water is often not that much better than tap water. Up to 40% of all bottled water comes from urban water supplies, (19) ___ the 'springs', 'glaciers' or 'pristine wildernesses' depicted on their labels. So, while there indeed are times and places for drinking bottled water - in developing countries for example where water supplies are risky - you're much better (20) ___ drinking tap water.",
+   "items": [
+    [
+     "Câu 11. Chỗ trống (11) ___",
+     [
+      "worth"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___",
+     [
+      "those"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___",
+     [
+      "Due/Thanks/Owing"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___",
+     [
+      "exposed"
+     ]
+    ],
+    [
+     "Câu 15. Chỗ trống (15) ___",
+     [
+      "even"
+     ]
+    ],
+    [
+     "Câu 16. Chỗ trống (16) ___",
+     [
+      "do"
+     ]
+    ],
+    [
+     "Câu 17. Chỗ trống (17) ___",
+     [
+      "tell/spot/detect"
+     ]
+    ],
+    [
+     "Câu 18. Chỗ trống (18) ___",
+     [
+      "more"
+     ]
+    ],
+    [
+     "Câu 19. Chỗ trống (19) ___",
+     [
+      "despite/not"
+     ]
+    ],
+    [
+     "Câu 20. Chỗ trống (20) ___",
+     [
+      "off"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – Section 3 (câu 21–30). Đọc hiểu: Anthropological fieldwork",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "Anthropology distinguishes itself from the other social sciences by its greater emphasis on fieldwork as the source of new knowledge. The aim of such studies is to develop as intimate an understanding as possible of the phenomena investigated. Although the length of field studies varies from a few weeks to years, it is generally agreed that anthropologists should stay in the field long enough for their presence to be considered ‘natural’ by the permanent residents.\n\nRealistically, however, anthropologists may never reach this status. Their foreign mannerisms make them appear clownish, and so they are treated with curiosity and amusement. If they speak the local language at all, they do so with a strange accent and flawed grammar. They ask tactless questions and inadvertently break rules regarding how things are usually done. Arguably this could be an interesting starting point for research, though it is rarely exploited. Otherwise, anthropologists take on the role of the ‘superior expert’, in which case they are treated with deference and respect, only coming into contact with the most high-ranking members of the society. Anthropologists with this role may never witness the <u>**gamut**</u> of practices which take place in all levels of the society.\n\nNo matter which role one takes on, anthropologists generally find fieldwork extremely demanding. Anthropological texts may read like an exciting journey of exploration, but rarely is this so. Long periods of time spent in the field are generally characterised by boredom, illness and frustration. Anthropologists in the field encounter unfamiliar climates, strange food and low standards of hygiene. It is often particularly trying for researchers with middle-class, European backgrounds to adapt to societies where being alone is considered pitiful. It takes a dedicated individual to conduct research which is not in some way influenced by these personal discomforts.\n\nNonetheless, fieldwork requires the researcher to spend as much time as possible in local life. A range of research methodologies can be utilised to extract information. These can be classified as *emic* or *etic*. A native’s point of view of his own lifestyle is emic, while the analytical perspective of the outsider is etic. While emic descriptions are considered more desirable nowadays, they are difficult to attain, even if the researcher does his utmost to reproduce the facts from the natives’ point of view. More often than not, aspects of the researcher’s own culture, perspective and literary style seep into the narrative. Moreover, research generally involves translations from one language to another and from speech into writing. In doing <u>**this**</u>, the meaning of utterances is changed. The only truly emic descriptions can be those given by the natives themselves in their own vernacular.\n\nThe least invasive type of research methodology is observation. Here, the researcher studies the group and records findings without intruding too much on their privacy. This is not to say, however, that the presence of the researcher will have minimal impact on the findings. An example was Richard Borshay Lee, who, in studying local groups in the Kalahari refused to provide the people with food so as not to taint his research, leading to an inevitable hostility towards the researcher which would not otherwise have been present.\n\nA variant on the observation technique, participant observation requires that the anthropologist not only observes the culture, but participates in it too. It allows for deeper immersion into the culture studied, hence a deeper understanding of it. By developing a deeper rapport with the people of the culture, it is hoped they will open up and divulge more about their culture and way of life than can simply be observed. Participant observation is still an imperfect methodology, however, since populations may adjust their behavior around the researcher, knowing that they are the subject of research.\n\nThe participatory approach was conceived in an attempt to produce as emic a perspective as possible. The process involves not just the gathering of information from local people, but involves them in the interpretation of the findings. That is, rather than the researcher getting actively involved in the processes within the local community, the process is turned on its head. The local community is actively involved in the research process.",
+   "items": [
+    [
+     "Câu 21. The main premise of the text is ___.",
+     [
+      "the steps to be followed when undertaking anthropological fieldwork",
+      "a history of anthropological fieldwork methodology",
+      "the effects that an anthropological fieldwork has on local communities",
+      "the problems with conducting anthropological fieldwork"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. The main reason for anthropological researchers remaining in a community for an extended period of time is that ___.",
+     [
+      "they can gather as much information as possible",
+      "they can try out a range of different research methodologies",
+      "they want local people to behave naturally around them",
+      "they need time to become accustomed to the conditions"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. What does the passage say about researchers who are considered a ‘clown’ by locals?",
+     [
+      "They do culturally unacceptable things without realizing it.",
+      "They do not gain respect among high-ranking members of the community.",
+      "They cannot conduct any research of value.",
+      "They do not study the language and culture of the region before their arrival."
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. What does the word <u>gamut</u> in paragraph 2 mean?",
+     [
+      "idea or impression",
+      "prohibition or taboo",
+      "range or extent",
+      "secret or mystery"
+     ],
+     "C"
+    ],
+    [
+     "Câu 25. The writer believes that the most difficult aspect of fieldwork for educated westerners is ___.",
+     [
+      "the lack of companionship",
+      "poor sanitary conditions",
+      "failure to meet expectations",
+      "never being left alone"
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. In paragraph 3, it is implied that ___.",
+     [
+      "the fieldworker’s emotions and mood prejudice the research.",
+      "the longer a researcher spends in the field, the more depressed he gets.",
+      "middle-class Europeans find field research more difficult than researchers from other backgrounds.",
+      "anthropological texts tend to exaggerate the difficult conditions that researchers experience."
+     ],
+     "A"
+    ],
+    [
+     "Câu 27. What does the word <u>this</u> in paragraph 4 refer to?",
+     [
+      "language translation",
+      "emic description",
+      "meaning transference",
+      "perspective seepage"
+     ],
+     "A"
+    ],
+    [
+     "Câu 28. Why is the example of Richard Borshay Lee given in paragraph 5?",
+     [
+      "to demonstrate that observation is an ineffective method of gathering data.",
+      "to highlight why it is important that researchers minimize their impact on a community.",
+      "to show the dangers of researchers trying to lessen their impact on a community",
+      "to show how a researcher’s choice of methodology can influence the validity of his findings."
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. How does participant observation differ from straightforward observation?",
+     [
+      "It takes longer to perform this type of research effectively.",
+      "It allows the subjects of the research a greater degree of privacy.",
+      "It eradicates the problem of research subjects altering their behaviour towards researchers.",
+      "It requires the researcher to become actively involved in the daily lives of those being studied."
+     ],
+     "D"
+    ],
+    [
+     "Câu 30. Which of the following is NOT true of the participatory approach?",
+     [
+      "It attempts to reduce etic accounts of a culture to a minimum.",
+      "It does not require a researcher to be present.",
+      "It aims to involve the subjects in both information gathering and analysis.",
+      "It is the reverse of the participant observation technique."
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Reading – Section 4 (câu 31–35). Chọn tiêu đề cho đoạn: How should reading be taught?",
+   "instruction": "Bài đọc có sáu đoạn A–F. Chọn tiêu đề đúng cho các đoạn B–F từ danh sách tiêu đề (i–ix) cuối bài. Điền số La Mã (i, ii, iii…).",
+   "passage": "**HOW SHOULD READING BE TAUGHT?**\n\n*By Keith Rayner and Barbara R. Foorman*\n\n**A.** Learning to speak is automatic for almost all children, but learning to read requires elaborate instruction and conscious effort. Well aware of the difficulties, educators have given a great deal of thought to how they can best help children learn to read. No single method has triumphed. Indeed, heated arguments about the most appropriate form of reading instruction continue to polarize the teaching community.\n\n**B.** Three general approaches have been tried. In one, called whole-word instruction, children learn by rote how to recognize at a glance a vocabulary of 50 to 100 words. Then they gradually acquire other words, often through seeing them used over and over again in the context of a story. Speakers of most languages learn the relationship between letters and the sounds associated with them (phonemes). That is, children are taught how to use their knowledge of the alphabet to sound out words. This procedure constitutes a second approach to teaching reading – phonics. Many schools have adopted a different approach: the whole-language method. The strategy here relies on the child’s experience with the language. For example, students are offered engaging books and are encouraged to guess the words that they do not know by considering the context of the sentence or by looking for clues in the storyline and illustrations, rather than trying to sound them out. Many teachers adopted the whole-language approach because of its intuitive appeal. Making reading fun promises to keep children motivated, and learning to read depends more on what the student does than on what the teacher does. The presumed benefits of whole-language instruction – and the contrast to the perceived dullness of phonics – led to its growing acceptance across American during the 1990s and a movement away from phonics.\n\n**C.** However, many linguists and psychologists objected strongly to the abandonment of phonics in American schools. Why was this so? In short, because research had clearly demonstrated that understanding how letters related to the component sounds in words is critically important in reading. This conclusion rests, in part, on knowledge of how experienced readers make sense of words on a page. Advocates of whole-language instruction have argued forcefully that people often derive meanings directly from print without ever determining the sound of the word. Some psychologists today accept this view, but most believe that reading is typically a process of rapidly sounding out words mentally. Compelling evidence for this comes from experiments which show that subjects often confuse homophones (words that sound the same, such as rose and ‘rows’). This supports the idea that readers convert strings of letters to sounds.\n\n**D.** In order to evaluate different approaches to teaching reading, a number of experiments have been carried out, firstly with college students, then with school pupils. Investigators trained English-speaking college students to read using unfamiliar symbols such as Arabic letters (the phonics approach), while another group learned entire words associated with certain strings of Arabic letters (whole-word). Then both groups were required to read a new set of words constructed from the original characters. In general, readers who were taught the rules of phonics could read many more new words than those trained with a whole-word procedure. Classroom studies comparing phonics with either whole-word or whole-language instruction are also quite illuminating. One particulary persuasive study compared two programs used in 20 first-grade classrooms. Half the students were offered traditional reading instruction, which included the use of phonics drills and applications. The other half were taught using an individualized method that drew from their experiences with languages; these children produce their own booklets of stories and developed sets of words to be recognized (common components of the whole-language approach). This study found that the first group scored higher at year’s end on tests of reading and comprehension.\n\n**E.** If researchers are so convinced about the need for phonics instruction, why does the debate continue? Because the controversy is enmeshed in the philosophical differences between traditional and progressive (or new) approaches, differences that have divided educators for years. The progressive challenge the results of laboratory tests and classroom studies on the basis of a broad philosophical skepticism about the values of such research. They champion student-centered learned and teacher empowerment. Sadly, they fail to realize that these very admirable educational values are equally consistent with the teaching of phonics.\n\n**F.** If schools of education insisted that would-be reading teachers learned something about the vast research in linguistics and psychology that bears on reading, their graduates would be more eager to use phonics and would be prepared to do so effectively. They could allow their pupils to apply the principles of phonics while reading for pleasure. Using whole-language activities to supplement phonics instruction certainly helps to make reading fun and meaningful for children, so no one would want to see such tools discarded. Indeed, recent work has indicated that the combination of literature-based instruction and phonics is more powerful than either method used alone. Teachers need to strike a balance. But in doing so, we urge them to remember that reading must be grounded in a firm understanding of the connections between letters and sounds. Educators who deny this reality are neglecting decades of research. They are also neglecting the needs of their students.\n\n---\n\n**List of Headings**\n\ni. Disagreement about the reading process\n\nii. The roots of the debate\n\niii. A combined approach\n\niv. Methods of teaching reading\n\nv. A controversial approach\n\nvi. Inconclusive research\n\nvii. Research with learners\n\nviii. Allowing teachers more control\n\nix. A debate amongst educators\n\n*Example: Section A → ix*",
+   "items": [
+    [
+     "Câu 31. Section B: ___",
+     [
+      "iv"
+     ]
+    ],
+    [
+     "Câu 32. Section C: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 33. Section D: ___",
+     [
+      "vii"
+     ]
+    ],
+    [
+     "Câu 34. Section E: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 35. Section F: ___",
+     [
+      "iii"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Reading – Section 4 (câu 36–40). True / False / Not Given: How should reading be taught?",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: TRUE (khớp với thông tin trong bài), FALSE (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "passage": "**HOW SHOULD READING BE TAUGHT?**\n\n*By Keith Rayner and Barbara R. Foorman*\n\n**A.** Learning to speak is automatic for almost all children, but learning to read requires elaborate instruction and conscious effort. Well aware of the difficulties, educators have given a great deal of thought to how they can best help children learn to read. No single method has triumphed. Indeed, heated arguments about the most appropriate form of reading instruction continue to polarize the teaching community.\n\n**B.** Three general approaches have been tried. In one, called whole-word instruction, children learn by rote how to recognize at a glance a vocabulary of 50 to 100 words. Then they gradually acquire other words, often through seeing them used over and over again in the context of a story. Speakers of most languages learn the relationship between letters and the sounds associated with them (phonemes). That is, children are taught how to use their knowledge of the alphabet to sound out words. This procedure constitutes a second approach to teaching reading – phonics. Many schools have adopted a different approach: the whole-language method. The strategy here relies on the child’s experience with the language. For example, students are offered engaging books and are encouraged to guess the words that they do not know by considering the context of the sentence or by looking for clues in the storyline and illustrations, rather than trying to sound them out. Many teachers adopted the whole-language approach because of its intuitive appeal. Making reading fun promises to keep children motivated, and learning to read depends more on what the student does than on what the teacher does. The presumed benefits of whole-language instruction – and the contrast to the perceived dullness of phonics – led to its growing acceptance across American during the 1990s and a movement away from phonics.\n\n**C.** However, many linguists and psychologists objected strongly to the abandonment of phonics in American schools. Why was this so? In short, because research had clearly demonstrated that understanding how letters related to the component sounds in words is critically important in reading. This conclusion rests, in part, on knowledge of how experienced readers make sense of words on a page. Advocates of whole-language instruction have argued forcefully that people often derive meanings directly from print without ever determining the sound of the word. Some psychologists today accept this view, but most believe that reading is typically a process of rapidly sounding out words mentally. Compelling evidence for this comes from experiments which show that subjects often confuse homophones (words that sound the same, such as rose and ‘rows’). This supports the idea that readers convert strings of letters to sounds.\n\n**D.** In order to evaluate different approaches to teaching reading, a number of experiments have been carried out, firstly with college students, then with school pupils. Investigators trained English-speaking college students to read using unfamiliar symbols such as Arabic letters (the phonics approach), while another group learned entire words associated with certain strings of Arabic letters (whole-word). Then both groups were required to read a new set of words constructed from the original characters. In general, readers who were taught the rules of phonics could read many more new words than those trained with a whole-word procedure. Classroom studies comparing phonics with either whole-word or whole-language instruction are also quite illuminating. One particulary persuasive study compared two programs used in 20 first-grade classrooms. Half the students were offered traditional reading instruction, which included the use of phonics drills and applications. The other half were taught using an individualized method that drew from their experiences with languages; these children produce their own booklets of stories and developed sets of words to be recognized (common components of the whole-language approach). This study found that the first group scored higher at year’s end on tests of reading and comprehension.\n\n**E.** If researchers are so convinced about the need for phonics instruction, why does the debate continue? Because the controversy is enmeshed in the philosophical differences between traditional and progressive (or new) approaches, differences that have divided educators for years. The progressive challenge the results of laboratory tests and classroom studies on the basis of a broad philosophical skepticism about the values of such research. They champion student-centered learned and teacher empowerment. Sadly, they fail to realize that these very admirable educational values are equally consistent with the teaching of phonics.\n\n**F.** If schools of education insisted that would-be reading teachers learned something about the vast research in linguistics and psychology that bears on reading, their graduates would be more eager to use phonics and would be prepared to do so effectively. They could allow their pupils to apply the principles of phonics while reading for pleasure. Using whole-language activities to supplement phonics instruction certainly helps to make reading fun and meaningful for children, so no one would want to see such tools discarded. Indeed, recent work has indicated that the combination of literature-based instruction and phonics is more powerful than either method used alone. Teachers need to strike a balance. But in doing so, we urge them to remember that reading must be grounded in a firm understanding of the connections between letters and sounds. Educators who deny this reality are neglecting decades of research. They are also neglecting the needs of their students.",
+   "items": [
+    [
+     "Câu 36. The whole-language approach relates letters to sounds.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 37. Many educators believe the whole-language approach to be the most interesting way to teach children to read.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 38. Research supports the theory that we read without linking words to sounds.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 39. Research has shown that the whole-word approach is less effective than the whole-language approach.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. Research has shown that phonics is more successful than both the whole-word and whole-language approaches.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Writing – Section 1 (câu 1–10). Viết lại câu",
+   "instruction": "Viết lại câu cho nghĩa không đổi, bắt đầu bằng phần cho sẵn; câu có từ in hoa trong ngoặc thì phải dùng từ đó. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. There is nothing strange about this. (OUT)\n→ There is nothing ___ about this.",
+     "There is nothing",
+     [
+      "There is nothing out of the ordinary about this."
+     ]
+    ],
+    [
+     "Câu 2. I said nothing because I was afraid of offending her. (FEAR)\n→ I remained silent ___ offence.",
+     "I remained silent",
+     [
+      "I remained silent for fear of causing offence.",
+      "I remained silent for fear of causing her offence.",
+      "I remained silent for fear of giving offence.",
+      "I remained silent for fear of giving her offence.",
+      "I remained silent for fear of causing offense."
+     ]
+    ],
+    [
+     "Câu 3. If we take everything into account, the street party was a great success in the end. (CONSIDERED)\n→ All ___ out to be a great success in the end.",
+     "All",
+     [
+      "All things considered, the street party turned out to be a great success in the end."
+     ]
+    ],
+    [
+     "Câu 4. Noise is something that is not possible for me to tolerate. (PUT)\n→ I find ___.",
+     "I find",
+     [
+      "I find it impossible to put up with noise.",
+      "I find noise impossible to put up with.",
+      "I find it impossible for me to put up with noise."
+     ]
+    ],
+    [
+     "Câu 5. Carol has trouble communicating her ideas to others. (ACROSS)\n→ It is ___.",
+     "It is",
+     [
+      "It is difficult for Carol to get her ideas across to others.",
+      "It is hard for Carol to get her ideas across to others.",
+      "It is troublesome for Carol to get her ideas across to others.",
+      "It is difficult for Carol to get across her ideas to others.",
+      "It is hard for Carol to get across her ideas to others."
+     ]
+    ],
+    [
+     "Câu 6. Success in the academic field depends on your ability to amass qualifications.\n→ The more qualifications ___.",
+     "The more qualifications",
+     [
+      "The more qualifications you have, the more successful you are in the academic field.",
+      "The more qualifications you have, the more successful you become in the academic field.",
+      "The more qualifications you have, the more successful you will be in the academic field.",
+      "The more qualifications you amass, the more successful you are in the academic field.",
+      "The more qualifications you amass, the more successful you will be in the academic field.",
+      "The more qualifications you have, the more success you have in the academic field."
+     ]
+    ],
+    [
+     "Câu 7. When he arrived at the airport, his family welcomed him warmly.\n→ On ___ his family.",
+     "On",
+     [
+      "On arriving at the airport, he was warmly welcomed by his family.",
+      "On arriving at the airport, he was welcomed warmly by his family.",
+      "On arriving at the airport, he was given a warm welcome by his family.",
+      "On his arrival at the airport, he was warmly welcomed by his family.",
+      "On his arrival at the airport, he was given a warm welcome by his family."
+     ]
+    ],
+    [
+     "Câu 8. Martin may not be very well but she still manages to enjoy life.\n→ Martin's ___.",
+     "Martin's",
+     [
+      "Martin's poor health doesn't prevent her from enjoying life.",
+      "Martin's poor health doesn't prevent her from enjoying her life.",
+      "Martin's poor health doesn't prevent him from enjoying life.",
+      "Martin's poor health doesn't prevent him from enjoying his life.",
+      "Martin's poor health does not prevent her from enjoying life.",
+      "Martin's poor health does not prevent her from enjoying her life.",
+      "Martin's poor health does not prevent him from enjoying life.",
+      "Martin's poor health does not prevent him from enjoying his life.",
+      "Martin's poor health doesn't stop her from enjoying life.",
+      "Martin's poor health doesn't stop her from enjoying her life.",
+      "Martin's poor health doesn't stop him from enjoying life.",
+      "Martin's poor health doesn't stop him from enjoying his life.",
+      "Martin's poor health does not stop her from enjoying life.",
+      "Martin's poor health does not stop her from enjoying her life.",
+      "Martin's poor health does not stop him from enjoying life.",
+      "Martin's poor health does not stop him from enjoying his life.",
+      "Martin's poor health doesn't hold her back from enjoying life.",
+      "Martin's poor health doesn't hold him back from enjoying his life.",
+      "Martin's poor health doesn't keep her from enjoying life."
+     ]
+    ],
+    [
+     "Câu 9. I’m very much looking forward to seeing my great grandson for the first time.\n→ What ___.",
+     "What",
+     [
+      "What I'm very much looking forward to is seeing my great grandson for the first time.",
+      "What I am very much looking forward to is seeing my great grandson for the first time.",
+      "What I'm looking forward to very much is seeing my great grandson for the first time.",
+      "What I am looking forward to very much is seeing my great grandson for the first time."
+     ]
+    ],
+    [
+     "Câu 10. Her success went beyond her expectation.\n→ Never had ___.",
+     "Never had",
+     [
+      "Never had she expected to be so successful.",
+      "Never had she expected that she would be so successful.",
+      "Never had she expected she would be so successful.",
+      "Never had she expected such success."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {
+   "8": {
+    "answer": "",
+    "check": "",
+    "hint": "Mệnh đề 'Had Lam read…' nói về quá khứ, nhưng kết quả gắn với 'now' – thì của mệnh đề chính phải khớp với hiện tại.",
+    "explain": [
+     "Phần sai là **B**: câu điều kiện hỗn hợp (điều kiện trái quá khứ → kết quả trái hiện tại, có *now*) nên mệnh đề chính dùng *would + V*, không dùng *would have + V3*.",
+     "Sửa thành **would feel**: *Had Lam read unit 7 before his class, he would feel unruffled…* = nếu đã đọc bài thì giờ cậu ấy đã bình tĩnh (thực tế cậu không đọc nên đang lúng túng). Chấp nhận cả *wouldn't feel* vì lỗi được kiểm tra là thì của động từ."
+    ]
+   }
+  },
+  "E5": {
+   "9": {
+    "answer": "",
+    "check": "",
+    "hint": "Chỗ trống đứng trước cụm danh từ chỉ nguồn nước in trên nhãn, đối lập với 'urban water supplies'.",
+    "explain": [
+     "Điền **despite** (bất chấp những 'suối', 'sông băng'… in trên nhãn) hoặc **not** (*comes from urban water supplies, not the 'springs'…* = từ nguồn nước thành phố chứ không phải từ suối…). Cả hai đều tạo ý đối lập với *urban water supplies*."
+    ]
+   }
+  },
+  "E7": {},
+  "E1": {
+   "10": {
+    "hint": "Tìm danh từ đi trong cụm “in a ___” chỉ tình thế khó xử, phân vân không biết chọn gì."
+   }
+  },
+  "E4": {
+   "7": {
+    "hint": "So sánh vế trước “complain … the internet is …” với vế sau liên từ “and” để giữ cấu trúc song song (mệnh đề danh từ)."
+   }
+  }
+ }
+}

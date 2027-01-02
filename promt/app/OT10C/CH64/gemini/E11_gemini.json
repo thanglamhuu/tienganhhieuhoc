@@ -1,0 +1,64 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Đoạn B tập trung vào kích thước, màu sắc, vảy, lông và cấu tạo đầu/lưỡi của tê tê.",
+  "explain": [
+   "Toàn bộ đoạn B miêu tả chi tiết ngoại hình và đặc điểm giải phẫu của tê tê, khớp với tiêu đề ix ('Description of a pangolin')."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Đoạn B: Mô tả về loài tê tê."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Đoạn C nêu số loài, giống, họ, bộ và họ hàng gần nhất.",
+  "explain": [
+   "Việc xếp loại sinh học (genus, family, order, relatives) tương ứng trực tiếp với iv ('Taxonomy' – phân loại học)."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Đoạn C: Phân loại học."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Đoạn D nói về nơi sinh sống và hang ổ của các loài tê tê.",
+  "explain": [
+   "Đoạn D liệt kê các vùng/môi trường sống (forests, grasslands, burrows, trees), ứng với ii ('Distribution and habitats')."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Đoạn D: Phân bố và môi trường sống."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Đoạn E nêu tập tính kiếm ăn, ngủ, đào hang và tự vệ.",
+  "explain": [
+   "Các hoạt động sống về đêm, cách đào hang và cách cuộn tròn chống kẻ thù khớp với iii ('Pangolin behaviours')."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Đoạn E: Tập tính của tê tê."
+ },
+ {
+  "n": 5,
+  "check": "Có thể cân nhắc vi ('The pangolin trade') vì đoạn G nhấn mạnh nạn buôn bán trái phép, nhưng x bao quát cả mất môi trường sống.",
+  "hint": "Đoạn G tổng hợp cả săn bắt/buôn bán trái phép và suy thoái môi trường sống dẫn đến suy giảm số lượng.",
+  "explain": [
+   "Dù nạn buôn bán được nhắc nhiều, câu chốt nhấn mạnh tác động cộng gộp của săn bắt và mất môi trường sống khiến chúng đứng trước nguy cơ tuyệt chủng, nên x ('Why pangolins are endangered') bao quát hơn."
+  ],
+  "alt": [
+   [
+    "vi"
+   ]
+  ],
+  "vi": "Đoạn G: Lý do tê tê đứng trước nguy cơ tuyệt chủng."
+ }
+]

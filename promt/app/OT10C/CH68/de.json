@@ -1,0 +1,818 @@
+{
+ "lesson": "[Đà Nẵng] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Đà Nẵng",
+ "order": 68,
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên Sở GD&ĐT TP Đà Nẵng năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi trong đoạn văn, cụm động từ, dạng đúng của từ, điền một từ, đọc điền từ, điền câu vào đoạn văn và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Đà Nẵng 2025 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO THÀNH PHỐ ĐÀ NẴNG – ĐỀ CHÍNH THỨC – KÌ THI TUYỂN SINH LỚP 10 TRUNG HỌC PHỔ THÔNG NĂM HỌC 2025-2026, Môn thi: TIẾNG ANH (chuyên), Thời gian: 150 phút” (6 trang) → gắn nhãn chính thức, là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép theo chữ trích bằng PyMuPDF. Đề không có phần nghe (3 section: Grammar and Vocabulary, Reading, Writing).",
+  "Đáp án theo HƯỚNG DẪN CHẤM ĐỀ CHÍNH THỨC của Sở (HDC của Sở). Mỗi phần đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài. Đưa đủ đáp án tương đương HDC cho phép: Part III câu 5 across/over, câu 8 up/over; Writing câu 4 has been/come under fire, câu 8 (the) chances are (that), câu 10 round/around; thêm vài biến thể tương đương (had his heart set on, congratulated … on, dạng viết tắt).",
+  "Section A Part II (tìm và sửa 10 lỗi theo dòng): viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi trong đoạn; lỗi mẫu (0) healthy → health gạch chân trong đoạn. Bản đoạn văn trong HDC có câu khác đề (“may reduce access to” thay cho “may discourage consumption of”) → giữ chữ của đề. Section B Part III (điền câu A–K, thừa 1) soạn dạng điền chữ cái, các câu A–K đặt cuối passage.",
+  "Bỏ Section C Part II (viết đoạn văn khoảng 150 từ về an toàn thực phẩm) vì là bài viết tự do. Còn 90 câu."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)",
+   "4": "⚠️ Đáp án của Sở ghi D (on the increase); C (on the move – đang tiến triển, phát triển nhanh) cũng có thể được bảo vệ trong ngữ cảnh này."
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2025–2026 – Sở GD&ĐT TP Đà Nẵng, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Section A – Part I (câu 1–20). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Various TV channels have provided extensive ___ of the recent parade.",
+     [
+      "coverage",
+      "communication",
+      "correspondence",
+      "vision"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Nothing matters to Mrs. Smith apart from her family, ___?",
+     [
+      "don’t they",
+      "doesn’t it",
+      "do they",
+      "does it"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. What you decide now may have a considerable ___ on your future.",
+     [
+      "relevance",
+      "significance",
+      "bearing",
+      "application"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. There are two buses at 5.30 pm, and one always follows ___ in case the first one gets full.",
+     [
+      "another",
+      "the other",
+      "other",
+      "others"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Finding somewhere cheap to live in the city centre is ___ impossible.",
+     [
+      "virtually",
+      "vastly",
+      "amply",
+      "enormously"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. I didn’t want to ___ the news to him, but I had to.",
+     [
+      "launch",
+      "clear",
+      "notify",
+      "break"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. The film director’s rise to fame comes at the ___ of his privacy.",
+     [
+      "disadvantage",
+      "interference",
+      "expense",
+      "indulgence"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Celine is an outstanding candidate. Her performance stands ___ above the rest.",
+     [
+      "alive and kicking",
+      "head and shoulders",
+      "life and soul",
+      "short and sweet"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. ___ is of great importance.",
+     [
+      "That children get a good education",
+      "Children that get a good education",
+      "Children getting a good education",
+      "Children get a good education"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Jason made no ___ about telling his colleagues what he thought of them.",
+     [
+      "thumbs",
+      "ears",
+      "eyes",
+      "bones"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. Don’t expect Gillian to offer you a free drink - he’s too ___.",
+     [
+      "narrow-minded",
+      "tight-fisted",
+      "slow-witted",
+      "far-sighted"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. The locals are required to use water economically ___ the low rainfall over the past three months.",
+     [
+      "on behalf of",
+      "in accordance with",
+      "on account of",
+      "in compliance with"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. ___ relevant qualifications, she would be offered the job.",
+     [
+      "Unless Lucy has",
+      "If Lucy has",
+      "Did Lucy have",
+      "Were Lucy to have"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. I think you should ___ a thought for those who live in poverty.",
+     [
+      "gather",
+      "relish",
+      "spare",
+      "assign"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. My daughter has recently joined a basketball club, ___ are high school students.",
+     [
+      "most of whose members",
+      "of whose most members",
+      "of most members who",
+      "most of its members"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. Sarah and I ___ booked the rooms at the same hotel. She was really surprised to see me there.",
+     [
+      "naturally",
+      "practically",
+      "opportunistically",
+      "coincidentally"
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. This seems to be ___ of the two suggestions that have been put forward.",
+     [
+      "the more sensible",
+      "more sensible",
+      "the most sensible",
+      "most sensible"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Once the new Marketing Manager’s ideas were implemented, sales ___ and the company made huge profits.",
+     [
+      "upgraded",
+      "raised",
+      "rocketed",
+      "achieved"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Jane: “Did you enjoy the party last night?”\nTom: “No. I would rather ___ home.”",
+     [
+      "stay",
+      "have stayed",
+      "stayed",
+      "to stay"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. Soobin’s first concert was a roaring success owing to his ___ efforts.",
+     [
+      "energetic",
+      "dynamic",
+      "strenuous",
+      "vibrant"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Section A – Part II (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Ultraprocessed foods",
+   "instruction": "Đoạn văn có MƯỜI lỗi sai (chưa kể lỗi mẫu (0): <u>healthy</u> → health). Tìm từ sai và sửa lại; câu 1–10 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "A growing body of research has underscored the serious <u>healthy</u> (0) risks associated with the consumption of ultraprocessed foods (UPFs). A new meta-analysis involved over 240,000 individuals found that a 10% increase in caloric consumption from UPFs correlates with a nearly 3% rise in the risk of premature death from the ages of 30 and 69.\n\nUPFs, as defined by the NOVA classification system created by Professor Carlos Monteiro, contain no whole foods and are typically consisted of chemically manipulated ingredients and synthetic additives. They are designed for convenience and long shelf life, and are increasingly implicated in negative health outcomes.\n\nA study adds to existing evidence linking higher consumption of UPFs to elevated risks of cardiovascular mortality, obesity, type 2 diabetes, mental health disorders, sleep disturbances, cognitive decline, and certain cancers. Notably, some studies suggest these risks increase significantly even with just one additional daily serving.\n\nWhen researchers emphasize that causality cannot be definitively established, the consistency of findings across diverse populations heighten concerns. A theoretical model predicts that eliminating UPFs entirely could have prevented over 124,000 deaths in the U.S. in 2017 alone. Moreover, critics argue that such estimates may be inflated, as a zero-UPF diet is implausible in today’s globalized food systems.\n\nRepresentatives of the food industry warn that demonizing UPFs may discourage consumption of affordable, nutrient-fortified options, potentially worsening health outcomes. Nonetheless, the overwhelming consensus among independent experts is that a diet enriched in minimally processed foods is preferable. Reducing UPF uptake, even modestly, appears to be a practical and impactful step toward better long-term health condition.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "involved",
+      "involving"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "from",
+      "between"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "consisted",
+      "composed"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "and",
+      "but"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "A",
+      "The"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "When",
+      "While"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "heighten",
+      "heightens"
+     ]
+    ],
+    [
+     "Câu 8. Lỗi thứ 8: ___ → ___",
+     [
+      "Moreover",
+      "However"
+     ]
+    ],
+    [
+     "Câu 9. Lỗi thứ 9: ___ → ___",
+     [
+      "enriched",
+      "rich"
+     ]
+    ],
+    [
+     "Câu 10. Lỗi thứ 10: ___ → ___",
+     [
+      "uptake",
+      "intake"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Section A – Part III (câu 1–10). Điền tiểu từ (giới từ / trạng từ) của cụm động từ",
+   "instruction": "Điền MỘT tiểu từ thích hợp vào mỗi chỗ trống.",
+   "items": [
+    [
+     "Câu 1. Many people find it necessary to insure their valuables ___ theft and damage.",
+     [
+      "against"
+     ]
+    ],
+    [
+     "Câu 2. Lina sailed ___ all her exams with good results.",
+     [
+      "through"
+     ]
+    ],
+    [
+     "Câu 3. He is always showing ___ his collection of expensive watches.",
+     [
+      "off"
+     ]
+    ],
+    [
+     "Câu 4. It is advisable to narrow ___ the options before you make a decision.",
+     [
+      "down"
+     ]
+    ],
+    [
+     "Câu 5. The little boy had great difficulty putting his ideas ___.",
+     [
+      "across/over"
+     ]
+    ],
+    [
+     "Câu 6. This self-help book provides some useful tips on how to set ___ gardening.",
+     [
+      "about"
+     ]
+    ],
+    [
+     "Câu 7. The new hairstyle is expected to catch ___ with young people.",
+     [
+      "on"
+     ]
+    ],
+    [
+     "Câu 8. They make money by buying old houses and doing them ___.",
+     [
+      "up/over"
+     ]
+    ],
+    [
+     "Câu 9. When the business failed, we had to fall ___ on our savings.",
+     [
+      "back"
+     ]
+    ],
+    [
+     "Câu 10. Because the necklace was a family heirloom, the lady didn’t want to part ___ it.",
+     [
+      "with"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Section A – Part IV (câu 1–10). Dạng đúng của từ: Weathering the storm",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "**WEATHERING THE STORM: HOW SMALL BUSINESSES BOUNCE BACK**\n\nIn recent years, small businesses have faced (1) ___ (NUMBER) challenges, from global pandemics to economic (2) ___ (CERTAIN). Many experienced a decline in growth, with some being forced to shut down (3) ___ (TEMPORARY) or reduce their operations significantly.\n\nHowever, what distinguishes resilient enterprises is their ability to adapt and (4) ___ (GROW) these difficulties. Rather than being overwhelmed by obstacles, they innovate - exploring digital platforms, (5) ___ (STRUCTURE) business models, and targeting new customer bases. Some even report a surprising upturn in profits after (6) ___ (INITIATE) losses, proving that adversity can sometimes spark opportunity.\n\nOne notable case involves a local bakery that started as a modest family business. During lockdowns, it saw a (7) ___ (RUN) increase in online orders after introducing home (8) ___ (DELIVER) and social media marketing. The demand became so high that the (9) ___ (OWN) had to hire extra staff and expand their kitchen space - something they had not anticipated for at least another year. Such stories demonstrate that while (10) ___ (SET) are inevitable, they are not the end. With creativity, persistence, and a bit of luck, challenges can become stepping stones toward greater success.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (NUMBER)",
+     [
+      "numerous"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (CERTAIN)",
+     [
+      "uncertainty"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (TEMPORARY)",
+     [
+      "temporarily"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (GROW)",
+     [
+      "outgrow"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (STRUCTURE)",
+     [
+      "restructuring"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___ (INITIATE)",
+     [
+      "initial"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___ (RUN)",
+     [
+      "runaway"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___ (DELIVER)",
+     [
+      "delivery"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___ (OWN)",
+     [
+      "owners"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___ (SET)",
+     [
+      "setbacks"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Section B – Part I (câu 1–10). Điền một từ vào đoạn văn: Katara",
+   "instruction": "Điền MỘT từ thích hợp nhất vào mỗi chỗ trống.",
+   "passage": "**KATARA: THE CENTER OF QATAR’S CREATIVE SCENE**\n\nKatara Cultural Village is the jewel in the crown of Qatar’s artistic and cultural life. Since opening its doors in 2010, it has become a (1) ___ of activity, offering a wide range of events, from international art exhibitions to music festivals and traditional celebrations.\n\nTucked between the sleek towers of West Bay and the upscale Pearl, Katara is (2) ___ world apart, blending old-world charm with modern creativity. Its narrow cobbled alleys, shaded walkways, and sand-colored buildings are a sight for (3) ___ eyes, transporting visitors to a bygone era. It’s (4) ___ wonder that many describe it as a walk down memory lane.\n\nWith free (5) ___ to galleries and venues, Katara is a feast for the senses. (6) ___ you’re admiring striking photography, watching live performances, or attending cultural festivals like the Traditional Dhow Festival or falconry exhibitions, there’s always (7) ___ to keep you on your toes.\n\nThe village’s show-stopping amphitheater and the gleaming Golden Masjid are just the (8) ___ of the iceberg. Katara offers not only artistic inspiration but also family-friendly beach activities and quiet corners to relax. (9) ___ the end of the day, Katara isn’t just a place - it’s a cultural powerhouse that puts Qatar’s artistic spirit front and center. For anyone visiting Doha, it’s definitely not to be (10) ___.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "hive"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "a"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "sore"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "no"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "access"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "Whether"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "something"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "tip"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "At"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "missed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Section B – Part II (câu 1–10). Đọc điền từ: Tech giants may not last forever",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**GOOGLE SEARCH, FACEBOOK AND THE IPHONE MAY NOT LAST FOREVER**\n\nOnce dominating the tech world, giants like Apple, Google, and Meta are now being forced to face the (1) ___ - their once-groundbreaking products might not stand the test of time. During recent antitrust trials, executives (2) ___ that Facebook’s friend-adding days are dwindling, Google searches are declining on Apple devices, and even the iPhone might feel outdated in a decade. It’s a rare moment of honesty from companies that helped shape the digital (3) ___.\n\nSilicon Valley is known for always chasing the next big thing, but the race for relevance has never been more intense. With AI chatbots on the (4) ___ and young people shifting to newer platforms, tech titans are finding themselves on shaky (5) ___. Even Zuckerberg acknowledged that Facebook’s original purpose is fading, with (6) ___ now preferring direct messages and short-form video content.\n\n(7) ___, Apple’s iPhone - once the symbol of technological necessity, is no longer guaranteed a central role in the digital ecosystem. Tech leaders now envision a future (8) ___ on wearable AI like smart glasses and holographic interfaces.\n\nWhile these companies are still raking in the cash, they know they can’t (9) ___ on their laurels. Staying ahead now means reinventing themselves before someone else does it for them. In today’s fast-moving tech world, even the biggest (10) ___ must adapt or die.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "chord",
+      "tune",
+      "music",
+      "note"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "confessed",
+      "admitted",
+      "permitted",
+      "approved"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "age",
+      "period",
+      "stage",
+      "phase"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "development",
+      "progress",
+      "move",
+      "increase"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "ground",
+      "floor",
+      "land",
+      "surface"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "customers",
+      "clients",
+      "users",
+      "consumers"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "Therefore",
+      "However",
+      "Whereas",
+      "Meanwhile"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "involved",
+      "centered",
+      "adjusted",
+      "revolved"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "count",
+      "relax",
+      "rest",
+      "hold"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "faces",
+      "names",
+      "brands",
+      "heads"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Section B – Part III (câu 1–10). Điền câu vào đoạn văn: Microplastics and a squid-bone sponge",
+   "instruction": "Mười câu đã bị lấy ra khỏi bài. Chọn câu A–K (cuối bài) phù hợp với mỗi chỗ trống 1–10; có một câu thừa. Điền chữ cái A–K.",
+   "passage": "**MICROPLASTICS ARE CHOKING OUR WATERS. COULD A SPONGE MADE OF SQUID BONES HELP REMOVE THEM?**\n\nMicroplastics are everywhere. They have been found on the peak of Mount Everest and in creatures inhabiting the deepest trenches of the sea. (1) ___. These tiny plastic particles choke wildlife, disrupt ecosystems, and threaten human health - and they are notoriously difficult to remove. (2) ___.\n\nA research team from Wuhan University used chitin from squid bones and cellulose from cotton - two organic compounds known for eliminating pollution from wastewater - to create a biodegradable sponge. They then tested the sponge in four different water samples, taken from irrigation water, pond water, lake water and sea water, and found it removed up to 99.9% of microplastics, according to a study published last month in Science Advances. “The planet is under great threat from microplastics, and aquatic ecosystems are the first to suffer,” wrote the authors. “(3) ___.”\n\nMicroplastics are tiny shards of plastic smaller than 5 millimeters. (4) ___. One study from 2020 estimated there are 14 million metric tons of microplastics sitting on the ocean floor. Scientists have called microplastics “one of this generation’s key environmental challenges” and the problem is an internationally recognized environmental issue.\n\nPlastic is a persistent pollution that hurts wildlife, the ocean itself and there’s growing concern about the potential health risks it poses to humans. (5) ___. Even if we embarked on an immediate and globally coordinated effort to reduce plastic consumption, an estimated 710 million metric tons of plastic would still pollute the environment by 2040, according to another study. (6) ___.\n\n(7) ___. Previously studied methods for absorbing plastics tend to be expensive and difficult to make, limiting their scalability. Last year, researchers in Qingdao, China developed a synthetic sponge made of starch and gelatin designed to remove microplastics from water, though its efficacy varied depending on water conditions. (8) ___.\n\nShima Ziajahromi, a lecturer at Australia’s Griffith University who studies microplastics, called the squid-cotton-sponge method “promising” and said it could be an effective way to “clean up the high risk and vulnerable aquatic ecosystem.” (9) ___.\n\nAnother “critical issue” is the proper disposal of the sponges, Ziajahromi said. “Although the material is biodegradable, the microplastics it absorbs need to be disposed of properly,” she said. “(10) ___.” Ultimately, Ziajahromi added, minimizing plastic pollution should remain a “top priority.”\n\n---\n\n**A.** They come from everything from tires, which are then broken down into smaller pieces, to microbeads, a plastic found in beauty products such as exfoliants\n\n**B.** The low cost and wide availability of both cotton and squid bones mean the sponge created in Wuhan “has great potential to be used in the extraction of microplastic from complex water bodies,” according to the study\n\n**C.** But scientists in China have come up with a possible solution: a biodegradable sponge made of squid bones and cotton\n\n**D.** The sponge created by the Wuhan researchers was able to absorb microplastics both by physically intercepting them and through electromagnetic attraction, the study said\n\n**E.** Even under a variety of policies, including plastic product reduction, waste management, and environmental recycling, microplastic pollution is irreversible and escalating\n\n**F.** They’re in bottled water, human placentas and breast milk\n\n**G.** However, the study’s authors did not address whether the sponge can remove microplastics that sink to the sediment, which is the majority of microplastics in our waters, said Ziajahromi, who was not involved in the study\n\n**H.** That makes finding solutions to get rid of the plastics contaminating our oceans all the more urgent\n\n**I.** Chitin can also be found in the outer shell of insects and animals such as shrimp and lobster and in the cell wall of some fungi\n\n**J.** Without careful management, this process risks transferring microplastics from one ecosystem to another\n\n**K.** The problem is only set to get worse with plastic production and pollution expected to increase in the coming years",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "K"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "H"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "J"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Section C – Part I (câu 1–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Thomas has desired a full scholarship to the Royal College of Music for years. (HEART)\n→ Thomas has ___ the Royal College of Music for years.",
+     "Thomas has",
+     [
+      "Thomas has set his heart on a full scholarship to the Royal College of Music for years.",
+      "Thomas has had his heart set on a full scholarship to the Royal College of Music for years."
+     ]
+    ],
+    [
+     "Câu 2. “Your English is excellent,” said the teacher to William. (ON)\n→ The teacher ___ his excellent English.",
+     "The teacher",
+     [
+      "The teacher complimented William on his excellent English.",
+      "The teacher congratulated William on his excellent English."
+     ]
+    ],
+    [
+     "Câu 3. Mary and I had different views on the funding of the project. (ODDS)\n→ I ___ on the funding of the project.",
+     "I",
+     [
+      "I was at odds with Mary on the funding of the project."
+     ]
+    ],
+    [
+     "Câu 4. The actor has been severely criticized for his rude behavior. (FIRE)\n→ The actor ___ for his rude behavior.",
+     "The actor",
+     [
+      "The actor has come under fire for his rude behavior.",
+      "The actor has been under fire for his rude behavior.",
+      "The actor has come under heavy fire for his rude behavior."
+     ]
+    ],
+    [
+     "Câu 5. Seeing that there was not enough evidence, the judge decided to dismiss the case. (GROUNDS)\n→ The judge ___ not enough evidence.",
+     "The judge",
+     [
+      "The judge decided to dismiss the case on the grounds that there was not enough evidence."
+     ]
+    ],
+    [
+     "Câu 6. She is not an experienced archaeologist by any means. (NO)\n→ By ___.",
+     "By",
+     [
+      "By no means is she an experienced archaeologist."
+     ]
+    ],
+    [
+     "Câu 7. He is better than everyone else at creating believable characters. (SECOND)\n→ He ___ comes to creating believable characters.",
+     "He",
+     [
+      "He is second to none when it comes to creating believable characters.",
+      "He's second to none when it comes to creating believable characters."
+     ]
+    ],
+    [
+     "Câu 8. Meteorologists say that we will probably have a hard winter this month. (CHANCES)\n→ According to meteorologists, ___ a hard winter this month.",
+     "According to meteorologists,",
+     [
+      "According to meteorologists, the chances are that we will have a hard winter this month.",
+      "According to meteorologists, the chances are we will have a hard winter this month.",
+      "According to meteorologists, chances are that we will have a hard winter this month.",
+      "According to meteorologists, chances are we will have a hard winter this month.",
+      "According to meteorologists, the chances are that we'll have a hard winter this month.",
+      "According to meteorologists, chances are we'll have a hard winter this month."
+     ]
+    ],
+    [
+     "Câu 9. Someone stole all her jewels while she was away on holiday. (HAD)\n→ She ___ away on holiday.",
+     "She",
+     [
+      "She had all her jewels stolen while she was away on holiday."
+     ]
+    ],
+    [
+     "Câu 10. I am confident that I can persuade the general director of my proposal. (BRING)\n→ I am confident that I can ___ my proposal.",
+     "I am confident that I can",
+     [
+      "I am confident that I can bring the general director round to my proposal.",
+      "I am confident that I can bring the general director around to my proposal."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {},
+  "E3": {},
+  "E4": {},
+  "E5": {},
+  "E7": {},
+  "E6": {
+   "4": {
+    "answer": "D",
+    "check": "",
+    "hint": "Tìm danh từ đi với 'on the ___' tạo thành cụm nghĩa 'đang tăng lên, ngày càng nhiều'.",
+    "explain": "**On the increase** = đang gia tăng, ngày càng phổ biến: *With AI chatbots on the increase* – chatbot AI ngày càng nhiều, cùng lúc giới trẻ chuyển sang nền tảng mới nên các ông lớn công nghệ lâm vào thế bấp bênh. *Development*, *progress* không đi với *on the*; *on the move* nghĩa là đang di chuyển/đang bận rộn hoạt động, không nhấn vào sự gia tăng số lượng."
+   }
+  }
+ }
+}
