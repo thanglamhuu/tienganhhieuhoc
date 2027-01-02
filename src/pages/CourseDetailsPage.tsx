@@ -31,6 +31,8 @@ import { isTeacherRole, isAdminEmail } from "../utils/roles";
 import { courseTagStats } from "./TagPracticePage";
 import YearFilterChips, { matchYear, yearFilterLabel } from "../components/YearFilterChips";
 
+const QUICK_PROVINCES = ["Hà Nội", "TP.HCM", "Nghệ An", "Đà Nẵng", "Huế"];
+
 export default function CourseDetailsPage({ user }: { user: UserProfile | null }) {
   const { courseId } = useParams<{ courseId: string }>();
   const navigate = useNavigate();
@@ -720,7 +722,8 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
       <YearFilterChips titles={lessons.map((l) => l.title)} value={yearFilter} onChange={setYearFilter} />
 
       {lessons.length > 6 && (
-        <div className="relative mb-3">
+        <div className="flex flex-wrap items-center gap-2 mb-3">
+        <div className="relative flex-1 min-w-[260px]">
           <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
           <input
             type="search"
@@ -734,6 +737,27 @@ export default function CourseDetailsPage({ user }: { user: UserProfile | null }
               {shownLessons.length}/{lessons.length} bài
             </span>
           )}
+        </div>
+          <div className="flex flex-wrap gap-1.5">
+            {QUICK_PROVINCES.map((p) => {
+              const active = lessonQuery.trim() === p;
+              return (
+                <button
+                  key={p}
+                  type="button"
+                  onClick={() => setLessonQuery(active ? "" : p)}
+                  className={`px-3 py-1.5 rounded-full text-sm font-semibold border transition-colors ${
+                    active
+                      ? "bg-emerald-600 border-emerald-600 text-white"
+                      : "bg-white border-slate-300 text-slate-700 hover:border-emerald-500 hover:text-emerald-700"
+                  }`}
+                  title={active ? "Bỏ lọc" : `Lọc đề ${p}`}
+                >
+                  {p}
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 
