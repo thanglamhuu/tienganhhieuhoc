@@ -1,0 +1,41 @@
+{
+ "title": "Tự luận I. Câu 1–2. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e5_1",
+   "number": 1,
+   "firstSentence": "Câu 1. to give us / I / my teacher / didn’t expect / so much homework.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I didn’t expect my teacher to give us so much homework.",
+   "acceptedAnswers": [
+    "I didn’t expect my teacher to give us so much homework.",
+    "didn’t expect my teacher to give us so much homework.",
+    "I didn't expect my teacher to give us so much homework.",
+    "didn't expect my teacher to give us so much homework."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bắc Giang (đề chính thức)\nCấu trúc \"expect + O + to V\" diễn tả sự mong đợi ai đó làm gì. Ở thể phủ định quá khứ đơn, dùng \"didn't expect\" và giữ nguyên \"to give\".",
+   "hint": "Dùng cấu trúc phủ định ở quá khứ đơn với động từ expect đi kèm tân ngữ và to-infinitive.",
+   "translation": "Dịch: Tôi không ngờ thầy/cô giáo của chúng tôi lại giao nhiều bài tập về nhà đến vậy."
+  },
+  {
+   "id": "e5_2",
+   "number": 2,
+   "firstSentence": "Câu 2. yesterday / was / Emma / didn’t go / because / to school / she / ill.",
+   "keyword": "",
+   "secondSentenceTemplate": "Emma ______",
+   "answer": "Emma didn’t go to school yesterday because she was ill.",
+   "acceptedAnswers": [
+    "Emma didn’t go to school yesterday because she was ill.",
+    "didn’t go to school yesterday because she was ill.",
+    "Emma didn't go to school yesterday because she was ill.",
+    "didn't go to school yesterday because she was ill."
+   ],
+   "explanation": "Câu ghép chỉ nguyên nhân dùng liên từ \"because\" nối mệnh đề kết quả (quá khứ đơn) với mệnh đề nguyên nhân (quá khứ đơn của to be). Trạng ngữ \"yesterday\" đứng cuối mệnh đề chính hoặc cuối câu.",
+   "hint": "Kết hợp mệnh đề chính ở quá khứ đơn với mệnh đề chỉ nguyên nhân bắt đầu bằng because.",
+   "translation": "Dịch: Hôm qua Emma không đến trường vì cô ấy bị ốm."
+  }
+ ]
+}

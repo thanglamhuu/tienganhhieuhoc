@@ -1,0 +1,54 @@
+{
+ "title": "Câu 25–27. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 25. Despite the difficult question, Linda solved it in two minutes.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although the ______",
+   "answer": "Although the question was difficult, Linda solved it in two minutes.",
+   "acceptedAnswers": [
+    "Although the question was difficult, Linda solved it in two minutes.",
+    "question was difficult, Linda solved it in two minutes."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Quảng Bình (đề chính thức, thi ngày 07/6/2023)\nChuyển cụm danh từ sau Despite thành mệnh đề trạng ngữ chỉ sự nhượng bộ (Although + chủ ngữ + động từ), giữ nguyên thì quá khứ đơn.",
+   "hint": "Dùng mệnh đề nhượng bộ với Although + S + V để diễn đạt ý tương phản với mệnh đề chính.",
+   "translation": "Dịch: Mặc dù câu hỏi khó, Linda vẫn giải được nó trong hai phút."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 26. “I want to send my daughter to a university in Australia,” she said.",
+   "keyword": "",
+   "secondSentenceTemplate": "She said that ______",
+   "answer": "She said that she wanted to send her daughter to a university in Australia.",
+   "acceptedAnswers": [
+    "She said that she wanted to send her daughter to a university in Australia.",
+    "she wanted to send her daughter to a university in Australia."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ (said), động từ trong lời nói trực tiếp lùi từ hiện tại đơn (want) về quá khứ đơn (wanted) và đổi 'my' thành 'her'.",
+   "hint": "Áp dụng câu tường thuật và lùi thì động từ chính cũng như đại từ nhân xưng cho phù hợp.",
+   "translation": "Dịch: Cô ấy nói rằng cô ấy muốn gửi con gái đi học đại học ở Úc."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 27. I haven’t met my old teacher for 5 months.",
+   "keyword": "",
+   "secondSentenceTemplate": "The last time I ______",
+   "answer": "The last time I met my old teacher was 5 months ago.",
+   "acceptedAnswers": [
+    "The last time I met my old teacher was 5 months ago.",
+    "met my old teacher was 5 months ago.",
+    "The last time I met my old teacher was five months ago.",
+    "met my old teacher was five months ago."
+   ],
+   "explanation": "Câu hiện tại hoàn thành phủ định với 'for + khoảng thời gian' tương đương với mốc thời gian ở quá khứ đơn dùng 'ago'.",
+   "hint": "Dùng cấu trúc 'The last time + S + V-ed/V2 + was + khoảng thời gian + ago' để viết lại hiện tại hoàn thành phủ định.",
+   "translation": "Dịch: Lần cuối cùng tôi gặp thầy/cô giáo cũ là cách đây 5 tháng."
+  }
+ ]
+}

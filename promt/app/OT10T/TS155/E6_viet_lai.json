@@ -1,0 +1,39 @@
+{
+ "title": "Tự luận II. Câu 1–2. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 1. We have chosen Helen as the new monitor of our class.",
+   "keyword": "",
+   "secondSentenceTemplate": "Helen ______",
+   "answer": "Helen has been chosen as the new monitor of our class.",
+   "acceptedAnswers": [
+    "Helen has been chosen as the new monitor of our class.",
+    "has been chosen as the new monitor of our class."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bắc Giang (đề chính thức)\nBị động của thì hiện tại hoàn thành có dạng \"have/has + been + V3/ed\". Vì chủ ngữ là \"Helen\" (số ít) nên dùng \"has been chosen\".",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang bị động với chủ ngữ mới là Helen.",
+   "translation": "Dịch: Helen đã được chọn làm lớp trưởng mới của lớp chúng tôi."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “I will try to finish the work this afternoon,” the man said.",
+   "keyword": "",
+   "secondSentenceTemplate": "The man said ______",
+   "answer": "The man said he would try to finish the work that afternoon.",
+   "acceptedAnswers": [
+    "The man said he would try to finish the work that afternoon.",
+    "he would try to finish the work that afternoon.",
+    "The man said that he would try to finish the work that afternoon.",
+    "that he would try to finish the work that afternoon."
+   ],
+   "explanation": "Trong câu tường thuật, \"will\" lùi thành \"would\", đại từ \"I\" đổi thành \"he\" theo chủ ngữ \"the man\", và \"this afternoon\" đổi thành \"that afternoon\". Có thể giữ hoặc lược bỏ \"that\" sau \"said\".",
+   "hint": "Chuyển lời nói trực tiếp thì tương lai đơn sang gián tiếp, lùi thì và đổi trạng ngữ chỉ thời gian.",
+   "translation": "Dịch: Người đàn ông nói rằng ông ấy sẽ cố gắng hoàn thành công việc vào chiều hôm đó."
+  }
+ ]
+}

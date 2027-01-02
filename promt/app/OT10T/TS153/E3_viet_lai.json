@@ -1,0 +1,78 @@
+{
+ "title": "Đọc hiểu (câu 1–4), trả lời câu hỏi: Thomas Edison",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e3_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Where was Thomas Edison born?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "He was born in Milan, Ohio.",
+   "acceptedAnswers": [
+    "He was born in Milan, Ohio.",
+    "Thomas Edison was born in Milan, Ohio.",
+    "He was born in Milan, Ohio on February 11, 1847.",
+    "Thomas Edison was born on February 11, 1847 in Milan, Ohio."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bạc Liêu (đề chính thức, mã đề 203, thi ngày 30/5/2023)\nThông tin nằm ở câu đầu đoạn văn với cấu trúc bị động quá khứ đơn \"was born\". Khi trả lời đầy đủ, ta giữ đúng giới từ \"in\" trước địa danh.",
+   "hint": "Sử dụng câu trả lời đầy đủ ở thì quá khứ đơn bị động với giới từ chỉ nơi chốn (và thời gian nếu cần).",
+   "translation": "Dịch: Ông ấy được sinh ra ở Milan, bang Ohio."
+  },
+  {
+   "id": "e3_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Did Thomas Edison hate reading and conducting experiments?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "No, he didn’t.",
+   "acceptedAnswers": [
+    "No, he didn’t.",
+    "No, he didn't.",
+    "No, he did not.",
+    "No, Thomas Edison learned to love reading and conducting experiments from his mother at home.",
+    "No, he learned to love reading and conducting experiments from his mother at home.",
+    "No, he didn't. He learned to love reading and conducting experiments from his mother at home.",
+    "No, he did not. He learned to love reading and conducting experiments from his mother at home."
+   ],
+   "explanation": "Đây là câu hỏi Yes/No ở thì quá khứ đơn nên trả lời phủ định dùng \"didn't\". Có thể thêm câu khẳng định ý ngược lại để làm rõ thông tin.",
+   "hint": "Dùng câu trả lời phủ định ngắn với trợ động từ quá khứ đơn, có thể kèm câu đính chính từ đoạn văn.",
+   "translation": "Dịch: Không, ông ấy không."
+  },
+  {
+   "id": "e3_3",
+   "number": 3,
+   "firstSentence": "Câu 3. When did Edison invent the phonograph?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "Edison invented the phonograph in 1877.",
+   "acceptedAnswers": [
+    "Edison invented the phonograph in 1877.",
+    "In 1877, Edison invented the phonograph.",
+    "He invented the phonograph in 1877.",
+    "He invented it in 1877.",
+    "In 1877."
+   ],
+   "explanation": "Câu hỏi \"When\" yêu cầu nêu mốc thời gian ở thì quá khứ đơn với động từ \"invented\". Có thể thay danh từ bằng đại từ hoặc rút gọn trạng ngữ.",
+   "hint": "Viết câu khẳng định ở thì quá khứ đơn kèm trạng ngữ chỉ năm \"in 1877\".",
+   "translation": "Dịch: Edison đã phát minh ra máy hát vào năm 1877."
+  },
+  {
+   "id": "e3_4",
+   "number": 4,
+   "firstSentence": "Câu 4. What could generate electricity and deliver it to homes through a network of wires?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "The power grid system.",
+   "acceptedAnswers": [
+    "The power grid system.",
+    "The power grid system could generate electricity and deliver it to homes through a network of wires.",
+    "The power grid system, invented by Edison, could generate electricity and deliver it to homes through a network of wires."
+   ],
+   "explanation": "Câu hỏi \"What\" hỏi trực tiếp chủ ngữ thực hiện hành động nên có thể trả lời gọn bằng cụm danh từ hoặc viết đủ mệnh đề.",
+   "hint": "Nêu cụm danh từ làm chủ ngữ chỉ hệ thống được nhắc đến trong câu hỏi.",
+   "translation": "Dịch: Hệ thống lưới điện."
+  }
+ ]
+}

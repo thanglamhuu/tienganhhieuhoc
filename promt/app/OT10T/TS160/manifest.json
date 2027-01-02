@@ -1,0 +1,27 @@
+{
+ "lesson": "[Yên Bái] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Yên Bái",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Yên Bái năm học 2024–2025 (thi ngày 2/6/2024): 40 câu trắc nghiệm, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–25. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc hiểu: Healthy and unhealthy jobs"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Câu gần nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Tìm lỗi sai"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "title": "Câu 27–28. Đọc hiểu, trả lời câu hỏi: Travelling in the USA",
+ "type": "key_word_transformation",
+ "instruction": "Đọc lại đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 27. How many Americans travel abroad every year?",
+   "keyword": "",
+   "secondSentenceTemplate": "About ______",
+   "answer": "About 13 million Americans.",
+   "acceptedAnswers": [
+    "About 13 million Americans.",
+    "13 million Americans.",
+    "About 13 million Americans travel abroad every year.",
+    "13 million Americans travel abroad every year.",
+    "About 13 million.",
+    "13 million."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Thuận (đề chính thức, thi ngày 05/6/2023)\nĐáp án giữ nguyên phần mở đầu \"About\" và điền số liệu \"13 million (Americans)\" theo đúng thông tin trong bài. Có thể viết rút gọn hoặc đầy đủ câu đều chấp nhận được.",
+   "hint": "Dùng cụm số lượng lấy trực tiếp từ đoạn văn để trả lời câu hỏi How many.",
+   "translation": "Dịch: Khoảng 13 triệu người Mỹ đi du lịch nước ngoài mỗi năm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 28. Do excellent highways connect all the cities?",
+   "keyword": "",
+   "secondSentenceTemplate": "No ______",
+   "answer": "No, they don’t. Excellent highways only connect the major cities.",
+   "acceptedAnswers": [
+    "No, they don’t. Excellent highways only connect the major cities.",
+    ", they don’t. Excellent highways only connect the major cities.",
+    "No, they don't. Excellent highways only connect the major cities.",
+    ", they don't. Excellent highways only connect the major cities.",
+    "No, they don’t. They only connect the major cities.",
+    ", they don’t. They only connect the major cities.",
+    "No, they don't. They only connect the major cities.",
+    ", they don't. They only connect the major cities.",
+    "No, they don’t.",
+    ", they don’t.",
+    "No, they don't.",
+    ", they don't."
+   ],
+   "explanation": "Câu hỏi Yes/No ở thì hiện tại đơn với chủ ngữ số nhiều nên mở đầu bằng \"No, they don't.\". Phần sau dùng \"only\" để đính chính rằng hệ thống đường cao tốc chỉ nối các thành phố lớn, không phải tất cả.",
+   "hint": "Trả lời phủ định với trợ động từ \"don't\", sau đó nêu ý đối lập bằng trạng từ \"only\".",
+   "translation": "Dịch: Không, chúng không nối tất cả. Hệ thống đường cao tốc tuyệt vời chỉ nối các thành phố lớn."
+  }
+ ]
+}

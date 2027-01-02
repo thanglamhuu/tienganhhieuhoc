@@ -1,0 +1,71 @@
+{
+ "title": "Câu 7–10. Đọc hiểu, trả lời câu hỏi: Schools in Great Britain",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi (câu ngắn hoặc câu đầy đủ).",
+ "questions": [
+  {
+   "id": "e2_1",
+   "number": 1,
+   "firstSentence": "Câu 7. What are three main types of educational institutions?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "Primary schools, secondary schools, universities.",
+   "acceptedAnswers": [
+    "Primary schools, secondary schools, universities.",
+    "Primary schools, secondary schools and universities.",
+    "They are primary schools, secondary schools and universities.",
+    "The three main types of educational institutions are primary schools, secondary schools and universities."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Quảng Bình (đề chính thức, thi ngày 07/6/2023)\nĐoạn văn nêu rõ ba loại hình cơ sở giáo dục chính là tiểu học, trung học và đại học. Các đáp án cho sẵn đều đúng và đủ ý.",
+   "hint": "Liệt kê ba loại cơ sở giáo dục được nêu trong đoạn văn hoặc viết thành câu đầy đủ với chủ ngữ số nhiều.",
+   "translation": "Dịch: Ba loại cơ sở giáo dục chính là trường tiểu học, trường trung học và trường đại học."
+  },
+  {
+   "id": "e2_2",
+   "number": 2,
+   "firstSentence": "Câu 8. What time does morning school begin?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "At nine o'clock.",
+   "acceptedAnswers": [
+    "At nine o'clock.",
+    "At 9 o'clock.",
+    "Morning school begins at nine o'clock.",
+    "It begins at nine o'clock."
+   ],
+   "explanation": "Câu hỏi 'What time' có thể trả lời ngắn gọn bằng cụm giới từ 'At nine o'clock' hoặc câu đầy đủ ở thì hiện tại đơn. Các phương án đáp án đều khớp với ngữ liệu.",
+   "hint": "Dùng giới từ chỉ giờ 'at' hoặc chia động từ 'begin' ở thì hiện tại đơn số ít theo chủ ngữ.",
+   "translation": "Dịch: Buổi học sáng bắt đầu lúc chín giờ."
+  },
+  {
+   "id": "e2_3",
+   "number": 3,
+   "firstSentence": "Câu 9. Is school open five days a week?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "Yes, it is.",
+   "acceptedAnswers": [
+    "Yes, it is."
+   ],
+   "explanation": "Đoạn văn xác nhận 'School is open five days a week' nên câu trả lời ngắn gọn đúng ngữ pháp là 'Yes, it is.'",
+   "hint": "Dùng câu trả lời ngắn gọn khẳng định cho câu hỏi Yes/No với động từ 'to be' ở thì hiện tại đơn.",
+   "translation": "Dịch: Đúng, trường mở cửa năm ngày một tuần."
+  },
+  {
+   "id": "e2_4",
+   "number": 4,
+   "firstSentence": "Câu 10. When do pupils have holidays?",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "At Christmas, Easter and in summer.",
+   "acceptedAnswers": [
+    "At Christmas, Easter and in summer.",
+    "They have holidays at Christmas, Easter and in summer.",
+    "Pupils have holidays at Christmas, Easter and in summer."
+   ],
+   "explanation": "Đoạn văn nêu các kỳ nghỉ vào Giáng sinh, Phục sinh và mùa hè. Các đáp án cho sẵn (dạng cụm từ và câu đầy đủ) đều chính xác.",
+   "hint": "Dùng cụm trạng từ chỉ thời gian hoặc câu khẳng định ở thì hiện tại đơn để liệt kê các kỳ nghỉ.",
+   "translation": "Dịch: Học sinh có kỳ nghỉ vào dịp Giáng sinh, Phục sinh và mùa hè."
+  }
+ ]
+}

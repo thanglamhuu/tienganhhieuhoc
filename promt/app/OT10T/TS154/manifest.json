@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Bình] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Bình",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Quảng Bình năm học 2023–2024 (thi ngày 07/6/2023): 35 câu gồm điền từ vào đoạn văn, trả lời câu hỏi đọc hiểu, trắc nghiệm, ngữ âm, dạng từ, viết lại câu, viết câu từ gợi ý và chia động từ; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 1–6. Điền từ vào đoạn văn: Life in the city"
+  },
+  {
+   "file": "E2_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 7–10. Đọc hiểu, trả lời câu hỏi: Schools in Great Britain"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–18. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–20. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–22. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 23–24. Dạng đúng của từ"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 25–27. Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 28–29. Viết câu từ từ gợi ý"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 30–35. Chia động từ"
+  }
+ ]
+}

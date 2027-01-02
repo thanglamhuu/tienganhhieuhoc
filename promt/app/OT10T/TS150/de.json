@@ -1,0 +1,721 @@
+{
+ "lesson": "[Cà Mau] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cà Mau",
+ "order": 915,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Cà Mau năm học 2023–2024 (thi ngày 09/06/2023): ngữ âm, trắc nghiệm, tìm lỗi sai, dạng từ, đọc hiểu, viết lại và nối câu; 60 phút.",
+ "source": "Đề chính thức Sở GD&ĐT Cà Mau 2023",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO CÀ MAU – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC 2023-2024, Môn thi: Tiếng Anh, Ngày thi: 09/06/2023, thời gian 60 phút” → đề chung (đại trà), gắn nhãn chính thức. Tệp không in mã đề.",
+  "Đáp án theo phần ĐÁP ÁN kèm trong tệp (phương án tô màu, T/F, câu viết). Gạch chân câu 1–5, 31–35 lấy từ bản Word.",
+  "Câu 6: đáp án ghi C nhưng B (income) mới khác trọng âm → giữ đáp án của Sở, ghi ⚠️.",
+  "Sửa lỗi gõ: câu 13 “mein” → “me in”; câu 16 “couple of day” → “days”; câu 21 phương án “x” ghi rõ “(không dùng mạo từ)”; câu 22 “the team terrible” → “the team's terrible”; câu 30 “compliments on her work” → “compliments her on her work”, “made a good job” → “done a good job”; câu 32 “defore station” → “deforestation”; câu 33 “rummer” → “summer”; câu 39 đáp án “compeltely” → “completely”; đoạn văn 41–45 “doesn’t mean have to” → “doesn’t mean you have to”, “More it does” → “The more it does”; đoạn văn 46–50 “die painting” → “the painting”, “sell ft” → “sell it”; đoạn văn 51–55 “oversea” → “overseas”.",
+  "Câu 51–55 True/False → trắc nghiệm 2 phương án. Câu 36–40 dạng từ → fill; câu 56–63 → rewrite.",
+  "Đề gồm 63 câu + bài viết đoạn văn. BỎ phần viết đoạn văn 100–120 từ (Writing Part III – viết tự do)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023) ⚠️ Đáp án của Sở ghi C (career /kəˈrɪə/); nhưng income /ˈɪnkʌm/ nhấn âm 1 còn event, career, hotel nhấn âm 2 nên B mới là từ khác. Giữ đáp án của Sở."
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–5. Ngữ âm (phát âm)",
+   "instruction": "Chọn từ có phần gạch chân phát âm khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 1.",
+     [
+      "tak<u>es</u>",
+      "rid<u>es</u>",
+      "hop<u>es</u>",
+      "dat<u>es</u>"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2.",
+     [
+      "<u>wh</u>at",
+      "<u>wh</u>ole",
+      "<u>wh</u>en",
+      "<u>wh</u>ich"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3.",
+     [
+      "t<u>ou</u>gh",
+      "c<u>ou</u>nt",
+      "n<u>ou</u>n",
+      "s<u>ou</u>nd"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4.",
+     [
+      "lugg<u>age</u>",
+      "dam<u>age</u>",
+      "teen<u>age</u>",
+      "cabb<u>age</u>"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5.",
+     [
+      "te<u>ch</u>nology",
+      "ar<u>ch</u>itecture",
+      "or<u>ch</u>estra",
+      "<u>ch</u>ampagne"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 6–10. Ngữ âm (trọng âm)",
+   "instruction": "Chọn từ có trọng âm chính khác ba từ còn lại.",
+   "items": [
+    [
+     "Câu 6.",
+     [
+      "event",
+      "income",
+      "career",
+      "hotel"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7.",
+     [
+      "travel",
+      "amaze",
+      "achieve",
+      "reform"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8.",
+     [
+      "recipe",
+      "relative",
+      "refusal",
+      "reference"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9.",
+     [
+      "museum",
+      "adventure",
+      "component",
+      "confidence"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10.",
+     [
+      "applicant",
+      "character",
+      "assistant",
+      "manager"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 11–30. Hoàn thành câu và giao tiếp",
+   "instruction": "Chọn đáp án đúng để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 11. ___ English is not the language with the largest number of native or ‘first’ language speakers, it has become a lingua franca.",
+     [
+      "Since",
+      "Because",
+      "So",
+      "Although"
+     ],
+     "D"
+    ],
+    [
+     "Câu 12. She sat ___ the dentist's waiting room, nervously chewing at her nails.",
+     [
+      "for",
+      "in",
+      "of",
+      "on"
+     ],
+     "B"
+    ],
+    [
+     "Câu 13. I don't like ___ on clothes in shops because I don't want people to see me in something that doesn’t suit me.",
+     [
+      "putting",
+      "trying",
+      "wearing",
+      "handing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 14. I’ve got so ___ spare time now I’m thinking of taking in a new hobby like stamp collecting.",
+     [
+      "much",
+      "few",
+      "a lot of",
+      "little"
+     ],
+     "A"
+    ],
+    [
+     "Câu 15. ___ cousin and her friend are at the mall now.",
+     [
+      "My",
+      "Me",
+      "I",
+      "Mine"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. They ___ in the cave for a couple of days, but they were none the worse for their experience.",
+     [
+      "trapped",
+      "are trapped",
+      "were trapped",
+      "were trapping"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. I really dislike ___ the bus to school every day.",
+     [
+      "catching",
+      "to catch",
+      "being caught",
+      "to be caught"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Despite many recent ___ advances, there are parts where schools were not equipped with computers.",
+     [
+      "technologist",
+      "technologically",
+      "technological",
+      "technology"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. We need to ___ the language in this report.",
+     [
+      "simplify",
+      "simple",
+      "simplicity",
+      "simply"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. Many young people want to work for a humanitarian organization, ___?",
+     [
+      "doesn’t it",
+      "does it",
+      "do they",
+      "don’t they"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. More and more investors are pouring ___ money into food and beverage start-ups.",
+     [
+      "the",
+      "a",
+      "an",
+      "x (không dùng mạo từ)"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. The Turkish manager hasn’t got ___ to say about the team's terrible performance.",
+     [
+      "anything",
+      "everything",
+      "nothing",
+      "something"
+     ],
+     "A"
+    ],
+    [
+     "Câu 23. He went back to work in his country after he ___ his course on Advanced Engineering in London.",
+     [
+      "finishes",
+      "has finished",
+      "had finished",
+      "was finishing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. Before David left school, his mother told him to start thinking about choosing a(n) ___.",
+     [
+      "profession",
+      "career",
+      "work",
+      "occupation"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. Lam does not play badminton ___ her younger sister.",
+     [
+      "so good as",
+      "so well as",
+      "so better as",
+      "the best"
+     ],
+     "B"
+    ],
+    [
+     "Câu 26. If I don’t write you a note to say you have a doctor’s appointment, the teacher will think you are playing ___.",
+     [
+      "the fool",
+      "truant",
+      "for time",
+      "hard to get"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. Minh said that he had bought that car ___.",
+     [
+      "the next Monday",
+      "the following Monday",
+      "the Monday before",
+      "the Monday after"
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. I am interested in your community development projects because I really ___ about the life of people in the community and want to offer my services to you.",
+     [
+      "know",
+      "see",
+      "care",
+      "hear"
+     ],
+     "C"
+    ],
+    [
+     "Câu 29. Doctor: “How long has your headache been going on?” – Patient: “___”",
+     [
+      "After midnight.",
+      "For a week.",
+      "Last month.",
+      "Three times a day."
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. Jenny's teacher compliments her on her work.\nTeacher: “Jenny, you’ve done a good job on the project.” – Jenny: “___”",
+     [
+      "Thank you, teacher.",
+      "Never mention it.",
+      "Oh. I guess so.",
+      "Not really. I didn't."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 31–35. Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 31. The student <u>who</u> names <u>are</u> <u>on</u> the list <u>will join</u> the field trip.",
+     [
+      "who",
+      "are",
+      "on",
+      "will join"
+     ],
+     "A"
+    ],
+    [
+     "Câu 32. Countries <u>need to work</u> together to <u>deal with</u> global issues such as <u>deforestation</u> and <u>climate exchanges</u>.",
+     [
+      "need to work",
+      "deal with",
+      "deforestation",
+      "climate exchanges"
+     ],
+     "D"
+    ],
+    [
+     "Câu 33. Nancy <u>asked</u> me <u>why had I</u> not gone <u>to</u> New York the summer <u>before</u>.",
+     [
+      "asked",
+      "why had I",
+      "to",
+      "before"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. <u>Were I have</u> enough money, I would <u>go</u> abroad <u>to improve</u> <u>my</u> English.",
+     [
+      "Were I have",
+      "go",
+      "to improve",
+      "my"
+     ],
+     "A"
+    ],
+    [
+     "Câu 35. We should <u>be</u> <u>responsible</u> for the <u>destroy</u> <u>which</u> humans are doing to the environment.",
+     [
+      "be",
+      "responsible",
+      "destroy",
+      "which"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 36–40. Dạng đúng của từ: The environment – our responsibility",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa trong ngoặc cho mỗi chỗ trống.",
+   "passage": "**THE ENVIRONMENT: OUR RESPONSIBILITY**\n\nThese days, it is impossible to open a newspaper without reading about the damage we are doing to the environment. The Earth is being (36) ___ **(THREAT)** and the future looks bad. What can each of us do?\n\nWe cannot clean up our (37) ___ **(POLLUTE)** rivers and seas overnight. Nor can we stop the disappearance of plants and animals. But we can stop adding to the problem while (38) ___ **(SCIENCE)** search for answers, and laws are passed in nature’s defense.\n\nIt may not be easy to change your lifestyle (39) ___ **(COMPLETE)**, but some steps are easy to take: cut down the amount of driving you do, or use as little plastic as possible. It is also easy to save energy, which also reduces household bills. We must all make a personal (40) ___ **(DECIDE)** to work for the future of our planet if we want to ensure a better world for our grandchildren.",
+   "items": [
+    [
+     "Câu 36. The Earth is being ___ (THREAT) and the future looks bad.",
+     [
+      "threatened"
+     ]
+    ],
+    [
+     "Câu 37. We cannot clean up our ___ (POLLUTE) rivers and seas overnight.",
+     [
+      "polluted"
+     ]
+    ],
+    [
+     "Câu 38. … we can stop adding to the problem while ___ (SCIENCE) search for answers.",
+     [
+      "scientists"
+     ]
+    ],
+    [
+     "Câu 39. It may not be easy to change your lifestyle ___ (COMPLETE).",
+     [
+      "completely"
+     ]
+    ],
+    [
+     "Câu 40. We must all make a personal ___ (DECIDE) to work for the future of our planet.",
+     [
+      "decision"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 41–45. Đọc điền từ: Keeping fit",
+   "instruction": "Đọc đoạn văn và chọn từ / cụm từ phù hợp cho mỗi chỗ trống.",
+   "passage": "**KEEPING FIT**\n\nBodies are made to move! They are not (41) ___ for sitting around in front of the television or reading magazines. Keeping fit doesn’t mean you have to be a super-athlete, and even (42) ___ exercise can give you a lot of fun. When you are fit and healthy, you will find you look better and feel better. You will develop more energy and self-confidence.\n\nEvery time you move, you are exercising. The human body is designed to bend, stretch, run, jump and climb. The more it does, the stronger and fitter it will become. Best of all, exercise is fun. It's what your body likes doing most – keeping on the move.\n\nPhysical exercise is (43) ___ good for your body. People who take regular exercise are usually happier, more relaxed and more alert than people who sit around all day. Try an experiment next time when you are in a bad mood, go for a walk or play a ball game in the park. See how much better you feel after an hour.\n\nA good (44) ___ of achievement is yet another benefit of exercise. People feel good about themselves when they know they have improved their fitness. People (45) ___ exercise regularly will tell you that they have more energy to enjoy life. So have a go, you’ll soon see and feel the benefits!",
+   "items": [
+    [
+     "Câu 41. Chỗ trống (41)",
+     [
+      "planned",
+      "designed",
+      "programmed",
+      "caused"
+     ],
+     "B"
+    ],
+    [
+     "Câu 42. Chỗ trống (42)",
+     [
+      "a little",
+      "a few",
+      "little",
+      "few"
+     ],
+     "A"
+    ],
+    [
+     "Câu 43. Chỗ trống (43)",
+     [
+      "not only",
+      "if",
+      "either",
+      "both"
+     ],
+     "A"
+    ],
+    [
+     "Câu 44. Chỗ trống (44)",
+     [
+      "piece",
+      "feel",
+      "lot",
+      "sense"
+     ],
+     "D"
+    ],
+    [
+     "Câu 45. Chỗ trống (45)",
+     [
+      "whom",
+      "which",
+      "who",
+      "whose"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 46–50. Đọc hiểu: The Mona Lisa",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng cho mỗi câu hỏi.",
+   "passage": "Leonardo da Vinci began painting the Mona Lisa, one of the most famous paintings of all time, in 1503. He was working on a special painting for a church at the time, but it was not going well. The woman who can be seen in the Mona Lisa is said to be Madonna Lisa del Giocondo. She was the wife of an Italian businessman who asked da Vinci to paint a portrait of her.\n\nAfter Leonardo da Vinci finished the painting in 1506, he was invited by the French King, Francois I, to visit France, and he took the painting with him. Today, the Mona Lisa is kept in the Louvre, an art museum in Paris, and <u>**it**</u> is seen by about six million visitors a year.\n\nThe painting measures only 77 centimeters by 53 centimeters and is painted with oil on wood. In 1911, it was stolen by a worker at the Louvre, Vincenzo Peruggia, who took it out of the museum by <u>**hiding**</u> it under his coat. Two years later, police found the painting under Peruggia’s bed after he tried to sell it.\n\nIn 1962, the Mona Lisa was taken to Washington and New York for an exhibition. For the journey, it was insured for 100 million dollars, making it the most valuable painting ever!",
+   "items": [
+    [
+     "Câu 46. What is the best title for this passage?",
+     [
+      "Leonardo da Vinci – A Famous Painter",
+      "The Louvre – An Art Museum",
+      "Vincenzo Peruggia – the Man Who Stole the Mona Lisa",
+      "The Mona Lisa – the Valuable Painting of All Time"
+     ],
+     "D"
+    ],
+    [
+     "Câu 47. The word “<u>it</u>” in paragraph 2 refers to ___.",
+     [
+      "the Louvre",
+      "an art museum",
+      "the Mona Lisa",
+      "France"
+     ],
+     "C"
+    ],
+    [
+     "Câu 48. The word “<u>hiding</u>” in paragraph 3 is closest in meaning to ___.",
+     [
+      "covering",
+      "revealing",
+      "showing",
+      "taking"
+     ],
+     "A"
+    ],
+    [
+     "Câu 49. According to the passage, Leonardo da Vinci ___.",
+     [
+      "spent 3 years completing the Mona Lisa",
+      "painted the portrait of his wife",
+      "sold the Mona Lisa to the French King",
+      "painted the Mona Lisa for a church"
+     ],
+     "A"
+    ],
+    [
+     "Câu 50. What is NOT true about Vincenzo Peruggia?",
+     [
+      "He worked in an art museum.",
+      "He stole the Mona Lisa.",
+      "He sold the painting.",
+      "He hid the painting under his bed."
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "mcq",
+   "title": "Câu 51–55. Đọc hiểu đúng / sai: International students and English",
+   "instruction": "Đọc đoạn văn và chọn True (đúng) hoặc False (sai) cho mỗi câu.",
+   "passage": "Living in a country far from home, where everyone speaks a language you didn’t grow up with, can be a challenge. For some international students, the English language can be a barrier that makes them feel lonely and excluded. Once they get to America, a concern for international students is the “Test of English as a Foreign Language”, also known as the TOEFL test. It evaluates their listening, reading and writing skills and is required for non-native English speakers. However, many people think that TOEFL is of limited ability. It tests how fast you can read, some grammar or some vocabulary, but it doesn’t help you with the real problems you have to face once you've passed it. Many students still have to struggle with understanding lectures and interacting with professors. Basic skills such as taking notes, writing essays and coping with the quantity of reading for class can be big issues because they are not measured and tested by TOEFL.\n\nThen overseas students need to overcome those language difficulties. Practicing your language skills on your own is not a good idea. International students should focus on having real and meaningful conversations with native speakers. Students should step out of their first-language groups and leave their comfort zone in order to overcome the language barrier.",
+   "items": [
+    [
+     "Câu 51. Not having a good command of English may make students feel isolated.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 52. Many people think that TOEFL is a limited test.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 53. Doing a large number of readings in English is not a big problem to most international students.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 54. Students should practice communicative English on their own.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 55. Students should form a group of friends from the same country to learn English language together.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Câu 56–59. Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 56. They have just finished the project.",
+     "The project has",
+     [
+      "The project has just been finished."
+     ]
+    ],
+    [
+     "Câu 57. People say that Nam is playing for a big football club in London.",
+     "Nam is said",
+     [
+      "Nam is said to be playing for a big football club in London."
+     ]
+    ],
+    [
+     "Câu 58. “Are you interested in talking to the boss?”, he asked me.",
+     "He asked me",
+     [
+      "He asked me if I was interested in talking to the boss.",
+      "He asked me whether I was interested in talking to the boss."
+     ]
+    ],
+    [
+     "Câu 59. If Jack doesn't change his working style, he will get the sack sooner or later.",
+     "Unless",
+     [
+      "Unless Jack changes his working style, he will get the sack sooner or later."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 60–63. Nối câu dùng từ gợi ý",
+   "instruction": "Nối hai câu thành một câu có nghĩa tương đương, dùng từ cho sẵn trong ngoặc.",
+   "items": [
+    [
+     "Câu 60. The weather was very bad. They could not continue their trip. (too)",
+     "The weather",
+     [
+      "The weather was too bad for them to continue their trip."
+     ]
+    ],
+    [
+     "Câu 61. Eric plays the guitar for a small group. He can earn some extra money. (in order to)",
+     "Eric",
+     [
+      "Eric plays the guitar for a small group in order to earn some extra money."
+     ]
+    ],
+    [
+     "Câu 62. Mai does not have enough money. She can’t buy her favorite book. (If)",
+     "If",
+     [
+      "If Mai had enough money, she could buy her favorite book.",
+      "If Mai had enough money, she could buy her favourite book."
+     ]
+    ],
+    [
+     "Câu 63. Mary felt a bit under the weather. She tried to go to work. (although)",
+     "Although",
+     [
+      "Although Mary felt a bit under the weather, she tried to go to work."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {
+   "1": {
+    "answer": "C",
+    "check": "",
+    "hint": "Đọc to từng phương án và xác định âm tiết được nhấn trong mỗi từ hai âm tiết; tìm từ có trọng âm khác ba từ còn lại.",
+    "explain": "Đáp án của Sở ghi **C**. Xét trọng âm: *event* /ɪˈvent/, *career* /kəˈrɪə/, *hotel* /həʊˈtel/ đều nhấn âm tiết thứ hai, còn *income* /ˈɪnkʌm/ nhấn âm tiết thứ nhất. Vì vậy từ có trọng âm khác là **B. income**; *career* (C) nhấn âm 2 giống *event* và *hotel*."
+   }
+  }
+ }
+}

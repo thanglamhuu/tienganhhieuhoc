@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bình Dương] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Bình Dương năm học 2023–2024: đọc điền từ, đọc hiểu, từ vựng – ngữ pháp, ngữ âm và điền từ vào hội thoại (30 câu, đã bỏ phần nghe và bài viết).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–15. Đọc điền từ: The decline of insects"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 16–20. Đọc hiểu: Obesity"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–29. Hoàn thành câu"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 30–31. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 32. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 33–34. Câu gần nghĩa"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 35. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 37–40. Điền từ vào hội thoại: A bad memory"
+  }
+ ]
+}

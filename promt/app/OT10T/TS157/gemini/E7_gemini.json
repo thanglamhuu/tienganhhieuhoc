@@ -1,0 +1,24 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng cụm số lượng lấy trực tiếp từ đoạn văn để trả lời câu hỏi How many.",
+  "explain": "Đáp án giữ nguyên phần mở đầu \"About\" và điền số liệu \"13 million (Americans)\" theo đúng thông tin trong bài. Có thể viết rút gọn hoặc đầy đủ câu đều chấp nhận được.",
+  "alt": [
+   "About 13 million Americans.",
+   "About 13 million."
+  ],
+  "vi": "Khoảng 13 triệu người Mỹ đi du lịch nước ngoài mỗi năm."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Trả lời phủ định với trợ động từ \"don't\", sau đó nêu ý đối lập bằng trạng từ \"only\".",
+  "explain": "Câu hỏi Yes/No ở thì hiện tại đơn với chủ ngữ số nhiều nên mở đầu bằng \"No, they don't.\". Phần sau dùng \"only\" để đính chính rằng hệ thống đường cao tốc chỉ nối các thành phố lớn, không phải tất cả.",
+  "alt": [
+   "No, they don't. They only connect the major cities.",
+   "No, they don't."
+  ],
+  "vi": "Không, chúng không nối tất cả. Hệ thống đường cao tốc tuyệt vời chỉ nối các thành phố lớn."
+ }
+]

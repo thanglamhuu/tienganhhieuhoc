@@ -1,0 +1,27 @@
+{
+ "lesson": "[Bạc Liêu] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bạc Liêu (mã đề 203)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh tỉnh Bạc Liêu năm học 2023–2024 (mã đề 203, thi ngày 30/5/2023): 24 câu trắc nghiệm, 4 câu trả lời câu hỏi đọc hiểu, 8 câu sắp xếp từ thành câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–16. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–24. Đọc điền từ: Television"
+  },
+  {
+   "file": "E3_viet_lai.json",
+   "type": "keyword",
+   "title": "Đọc hiểu (câu 1–4), trả lời câu hỏi: Thomas Edison"
+  },
+  {
+   "file": "E4_viet_lai.json",
+   "type": "keyword",
+   "title": "Sắp xếp từ thành câu (câu 1–8)"
+  }
+ ]
+}

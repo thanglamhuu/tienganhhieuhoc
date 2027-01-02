@@ -1,0 +1,69 @@
+{
+ "title": "Câu 31–34. Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 31. Becoming famous [gap] is these students’ dream when they graduate from university. (football)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "footballer"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bến Tre (đề chính thức, thi ngày 05/6/2023) Cần danh từ chỉ người (cầu thủ bóng đá) đứng sau tính từ 'famous' để tạo thành cụm danh từ làm chủ ngữ."
+    }
+   ],
+   "hint": "Sau tính từ 'famous' cần một danh từ chỉ người để làm trung tâm của cụm danh từ làm chủ ngữ.",
+   "translation": "Dịch: Trở thành cầu thủ bóng đá nổi tiếng là ước mơ của những sinh viên này khi tốt nghiệp đại học."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 32. He [gap] in getting a place at art school because he had worked hard. (success)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "succeeded"
+     ],
+     "explanation": "Cấu trúc 'succeed in doing something' (thành công trong việc gì) đòi hỏi động từ 'succeed', chia quá khứ đơn 'succeeded' để phù hợp ngữ cảnh quá khứ."
+    }
+   ],
+   "hint": "Cụm giới từ 'in getting' gợi ý động từ đi kèm, và vế sau dùng thì quá khứ hoàn thành để xác định thì.",
+   "translation": "Dịch: Anh ấy đã thành công trong việc giành được một suất vào trường mỹ thuật vì đã chăm chỉ."
+  },
+  {
+   "id": "e8_3",
+   "sentence": "Câu 33. The movement of waves and tides can be used to generate [gap]. (electric)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "electricity"
+     ],
+     "explanation": "Sau ngoại động từ 'generate' (phát ra, tạo ra) cần danh từ 'electricity' (điện năng)."
+    }
+   ],
+   "hint": "Động từ 'generate' ở cuối câu cần một danh từ không đếm được chỉ năng lượng làm tân ngữ.",
+   "translation": "Dịch: Sự chuyển động của sóng và thủy triều có thể được sử dụng để tạo ra điện năng."
+  },
+  {
+   "id": "e8_4",
+   "sentence": "Câu 34. You look tired. I think you should [gap] for a while. (relaxation)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "relax"
+     ],
+     "explanation": "Sau 'should' cần động từ nguyên mẫu 'relax' (thư giãn) để diễn đạt lời khuyên."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu 'should' luôn là động từ nguyên mẫu không 'to'.",
+   "translation": "Dịch: Trông bạn mệt đấy. Tôi nghĩ bạn nên thư giãn một lát."
+  }
+ ]
+}

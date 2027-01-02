@@ -1,0 +1,73 @@
+{
+ "title": "Part 5 (câu 1–4). Hoàn thành câu (không quá 4 từ)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng KHÔNG QUÁ BỐN từ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. Students will take courses at their own pace.\n→ Courses [gap] at students' own pace.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "will be taken"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Định (đề chính thức) Câu gốc ở thì tương lai đơn chủ động nên chuyển sang bị động dùng 'will be taken'."
+    }
+   ],
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang bị động với cấu trúc will + be + V3/ed.",
+   "translation": "Dịch: Các khóa học sẽ được học theo tốc độ riêng của học sinh."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. We stayed at a 20-storey hotel last summer.\n→ The hotel [gap] at last summer has 20 storeys.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which we stayed",
+      "that we stayed",
+      "we stayed"
+     ],
+     "explanation": "Mệnh đề quan hệ chỉ vật có thể dùng 'which', 'that' hoặc lược bỏ đại từ quan hệ, không cần lặp lại động từ 'stayed'."
+    }
+   ],
+   "hint": "Xác định mệnh đề quan hệ bổ nghĩa cho danh từ chỉ vật và lưu ý giới từ 'at' đã có sẵn.",
+   "translation": "Dịch: Khách sạn mà chúng tôi đã ở vào mùa hè năm ngoái có 20 tầng."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. The child doesn't talk to you because you look serious.\n→ If you [gap], the child would talk to you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "didn’t look serious",
+      "didn't look serious",
+      "did not look serious"
+     ],
+     "explanation": "Tình huống hiện tại phủ định nên giả thiết điều kiện loại 2 dùng 'didn't look serious' (hoặc 'did not look serious')."
+    }
+   ],
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại, chia động từ ở quá khứ đơn.",
+   "translation": "Dịch: Nếu bạn không tỏ ra nghiêm nghị, đứa trẻ sẽ nói chuyện với bạn."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. I can't see Susan off at the airport tonight.\n→ I wish [gap] off at the airport tonight.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "I could see Susan"
+     ],
+     "explanation": "Câu gốc dùng 'can't' nên câu ước trái với thực tế dùng 'I could see Susan'."
+    }
+   ],
+   "hint": "Dùng cấu trúc câu ước trái với khả năng ở hiện tại hoặc tương lai với 'could + V'.",
+   "translation": "Dịch: Tôi ước mình có thể tiễn Susan ở sân bay tối nay."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "Câu 60–63. Nối câu dùng từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu có nghĩa tương đương, dùng từ cho sẵn trong ngoặc.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 60. The weather was very bad. They could not continue their trip. (too)",
+   "keyword": "",
+   "secondSentenceTemplate": "The weather ______",
+   "answer": "The weather was too bad for them to continue their trip.",
+   "acceptedAnswers": [
+    "The weather was too bad for them to continue their trip.",
+    "was too bad for them to continue their trip."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)\nKết hợp nguyên nhân và kết quả phủ định bằng 'too bad for them to continue their trip'.",
+   "hint": "Dùng cấu trúc 'too + tính từ + (for somebody) + to-V' để diễn tả mức độ không thể làm gì.",
+   "translation": "Dịch: Thời tiết quá tệ để họ có thể tiếp tục chuyến đi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 61. Eric plays the guitar for a small group. He can earn some extra money. (in order to)",
+   "keyword": "",
+   "secondSentenceTemplate": "Eric ______",
+   "answer": "Eric plays the guitar for a small group in order to earn some extra money.",
+   "acceptedAnswers": [
+    "Eric plays the guitar for a small group in order to earn some extra money.",
+    "plays the guitar for a small group in order to earn some extra money."
+   ],
+   "explanation": "Giữ mệnh đề chính và thay 'He can' bằng 'in order to' trước động từ 'earn'.",
+   "hint": "Dùng cụm từ chỉ mục đích 'in order to + động từ nguyên mẫu' để nối hai câu.",
+   "translation": "Dịch: Eric chơi guitar cho một nhóm nhỏ để có thể kiếm thêm tiền."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 62. Mai does not have enough money. She can’t buy her favorite book. (If)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If Mai had enough money, she could buy her favorite book.",
+   "acceptedAnswers": [
+    "If Mai had enough money, she could buy her favorite book.",
+    "Mai had enough money, she could buy her favorite book.",
+    "If Mai had enough money, she could buy her favourite book.",
+    "Mai had enough money, she could buy her favourite book."
+   ],
+   "explanation": "Sự việc ở hiện tại là phủ định nên mệnh đề 'If' lùi về quá khứ giả định ('had') và mệnh đề chính dùng 'could + V'.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với hiện tại.",
+   "translation": "Dịch: Nếu Mai có đủ tiền, cô ấy đã có thể mua cuốn sách yêu thích của mình."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 63. Mary felt a bit under the weather. She tried to go to work. (although)",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although Mary felt a bit under the weather, she tried to go to work.",
+   "acceptedAnswers": [
+    "Although Mary felt a bit under the weather, she tried to go to work.",
+    "Mary felt a bit under the weather, she tried to go to work."
+   ],
+   "explanation": "Đặt 'Although' trước mệnh đề chỉ sự nhượng bộ và giữ nguyên mệnh đề chỉ kết quả tương phản.",
+   "hint": "Dùng liên từ 'Although + mệnh đề (S + V)' để nối hai ý tương phản.",
+   "translation": "Dịch: Mặc dù Mary cảm thấy hơi không khỏe, cô ấy vẫn cố gắng đi làm."
+  }
+ ]
+}

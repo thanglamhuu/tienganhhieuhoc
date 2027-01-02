@@ -1,0 +1,52 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Sử dụng câu trả lời đầy đủ ở thì quá khứ đơn bị động với giới từ chỉ nơi chốn (và thời gian nếu cần).",
+  "explain": "Thông tin nằm ở câu đầu đoạn văn với cấu trúc bị động quá khứ đơn \"was born\". Khi trả lời đầy đủ, ta giữ đúng giới từ \"in\" trước địa danh.",
+  "alt": [
+   "Thomas Edison was born in Milan, Ohio.",
+   "He was born in Milan, Ohio on February 11, 1847.",
+   "Thomas Edison was born on February 11, 1847 in Milan, Ohio."
+  ],
+  "vi": "Ông ấy được sinh ra ở Milan, bang Ohio."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng câu trả lời phủ định ngắn với trợ động từ quá khứ đơn, có thể kèm câu đính chính từ đoạn văn.",
+  "explain": "Đây là câu hỏi Yes/No ở thì quá khứ đơn nên trả lời phủ định dùng \"didn't\". Có thể thêm câu khẳng định ý ngược lại để làm rõ thông tin.",
+  "alt": [
+   "No, he didn’t.",
+   "No, he did not.",
+   "No, Thomas Edison learned to love reading and conducting experiments from his mother at home.",
+   "No, he learned to love reading and conducting experiments from his mother at home.",
+   "No, he didn't. He learned to love reading and conducting experiments from his mother at home."
+  ],
+  "vi": "Không, ông ấy không."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Viết câu khẳng định ở thì quá khứ đơn kèm trạng ngữ chỉ năm \"in 1877\".",
+  "explain": "Câu hỏi \"When\" yêu cầu nêu mốc thời gian ở thì quá khứ đơn với động từ \"invented\". Có thể thay danh từ bằng đại từ hoặc rút gọn trạng ngữ.",
+  "alt": [
+   "In 1877, Edison invented the phonograph.",
+   "He invented the phonograph in 1877.",
+   "He invented it in 1877.",
+   "In 1877."
+  ],
+  "vi": "Edison đã phát minh ra máy hát vào năm 1877."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Nêu cụm danh từ làm chủ ngữ chỉ hệ thống được nhắc đến trong câu hỏi.",
+  "explain": "Câu hỏi \"What\" hỏi trực tiếp chủ ngữ thực hiện hành động nên có thể trả lời gọn bằng cụm danh từ hoặc viết đủ mệnh đề.",
+  "alt": [
+   "The power grid system could generate electricity and deliver it to homes through a network of wires.",
+   "The power grid system, invented by Edison, could generate electricity and deliver it to homes through a network of wires."
+  ],
+  "vi": "Hệ thống lưới điện."
+ }
+]

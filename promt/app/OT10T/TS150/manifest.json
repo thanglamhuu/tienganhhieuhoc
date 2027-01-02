@@ -1,0 +1,57 @@
+{
+ "lesson": "[Cà Mau] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cà Mau",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Cà Mau năm học 2023–2024 (thi ngày 09/06/2023): ngữ âm, trắc nghiệm, tìm lỗi sai, dạng từ, đọc hiểu, viết lại và nối câu; 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–10. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–30. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–40. Dạng đúng của từ: The environment – our responsibility"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Đọc điền từ: Keeping fit"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc hiểu: The Mona Lisa"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–55. Đọc hiểu đúng / sai: International students and English"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 56–59. Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 60–63. Nối câu dùng từ gợi ý"
+  }
+ ]
+}

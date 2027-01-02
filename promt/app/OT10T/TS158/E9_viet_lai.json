@@ -1,0 +1,36 @@
+{
+ "title": "Câu 35–36. Nối câu",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ cho sẵn trong ngoặc.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 35. We often go to the communal house. It always opens on weekdays. (which)",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "We often go to the communal house which always opens on weekdays.",
+   "acceptedAnswers": [
+    "We often go to the communal house which always opens on weekdays.",
+    "We often go to the communal house, which always opens on weekdays."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Phước (đề chính thức)\nĐại từ quan hệ 'which' thay thế cho 'the communal house' để nối mệnh đề phụ; có thể thêm dấu phẩy nếu coi đây là thông tin bổ sung, nhưng trong đề thi lớp 10 thường chấp nhận cả hai.",
+   "hint": "Nối hai câu bằng đại từ quan hệ 'which' thay cho danh từ chỉ vật/địa điểm ở câu trước.",
+   "translation": "Dịch: Chúng tôi thường đến đình làng, nơi luôn mở cửa vào các ngày trong tuần."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 36. My parents usually advise me to learn harder so that I can get high results. (in order to)",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "My parents usually advise me to learn harder in order to get high results.",
+   "acceptedAnswers": [
+    "My parents usually advise me to learn harder in order to get high results."
+   ],
+   "explanation": "Cấu trúc 'in order to + động từ nguyên mẫu' rút gọn mệnh đề chỉ mục đích khi cùng chủ ngữ ẩn/người thực hiện, giữ nguyên ý nghĩa của câu gốc.",
+   "hint": "Thay mệnh đề chỉ mục đích 'so that + S + can + V' bằng cụm 'in order to + V'.",
+   "translation": "Dịch: Bố mẹ tôi thường khuyên tôi học chăm chỉ hơn để có thể đạt kết quả cao."
+  }
+ ]
+}

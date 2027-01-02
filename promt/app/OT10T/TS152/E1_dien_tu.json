@@ -1,0 +1,99 @@
+{
+ "title": "Part 1 (câu 1–6). Điền từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền vào mỗi chỗ trống MỘT từ trong khung: after, who, because, down, before, despite, therefore, whose, on, though (thừa từ).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e1_1",
+   "sentence": "Câu 1. The girl [gap] parents are doctors has been working for an international company since she left school.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Định (đề chính thức) \"Whose\" dùng để chỉ sự sở hữu của \"the girl\" đối với \"parents\" trong mệnh đề quan hệ."
+    }
+   ],
+   "hint": "Cần một đại từ quan hệ chỉ sự sở hữu đứng trước danh từ chỉ người.",
+   "translation": "Dịch: Cô gái có bố mẹ là bác sĩ đã làm việc cho một công ty quốc tế kể từ khi rời ghế nhà trường."
+  },
+  {
+   "id": "e1_2",
+   "sentence": "Câu 2. I dropped my phone and it broke; [gap], I need to either borrow yours or buy a new one.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "therefore"
+     ],
+     "explanation": "\"Therefore\" (vì vậy) nối mệnh đề chỉ nguyên nhân với mệnh đề chỉ kết quả sau dấu chấm phẩy."
+    }
+   ],
+   "hint": "Sau dấu chấm phẩy và trước dấu phẩy cần trạng từ liên kết chỉ kết quả.",
+   "translation": "Dịch: Tôi làm rơi điện thoại và nó bị vỡ; vì vậy, tôi cần mượn của bạn hoặc mua một cái mới."
+  },
+  {
+   "id": "e1_3",
+   "sentence": "Câu 3. The school attempts to open practical study programmes for students [gap] lack of budget.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "despite"
+     ],
+     "explanation": "\"Despite\" đi trực tiếp với cụm danh từ \"lack of budget\" để diễn tả sự tương phản."
+    }
+   ],
+   "hint": "Phía sau chỗ trống là cụm danh từ nên cần giới từ chỉ sự nhượng bộ.",
+   "translation": "Dịch: Nhà trường cố gắng mở các chương trình học thực hành cho học sinh dù thiếu ngân sách."
+  },
+  {
+   "id": "e1_4",
+   "sentence": "Câu 4. I turned [gap] the radio and listened to the six o'clock news.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Cụm động từ \"turn on\" có nghĩa là bật/mở thiết bị (radio, tivi)."
+    }
+   ],
+   "hint": "Chú ý cụm động từ quen thuộc với thiết bị nghe nhìn khi muốn mở lên.",
+   "translation": "Dịch: Tôi bật đài và nghe bản tin lúc sáu giờ."
+  },
+  {
+   "id": "e1_5",
+   "sentence": "Câu 5. [gap] Nick had nowhere to go, he slept on the park bench.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "Because"
+     ],
+     "explanation": "\"Because\" (bởi vì) mở đầu mệnh đề trạng ngữ chỉ nguyên nhân dẫn đến hành động ngủ trên ghế công viên."
+    }
+   ],
+   "hint": "Đầu câu là mệnh đề đầy đủ nên cần liên từ chỉ nguyên nhân.",
+   "translation": "Dịch: Vì Nick không có chỗ nào để đi, cậu ấy đã ngủ trên ghế dài ở công viên."
+  },
+  {
+   "id": "e1_6",
+   "sentence": "Câu 6. My friend told me that he had sent me the book the day [gap].",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "before"
+     ],
+     "explanation": "Trong câu tường thuật, \"yesterday\" thường đổi thành \"the day before\"."
+    }
+   ],
+   "hint": "Đây là câu gián tiếp với thì quá khứ hoàn thành, cần cụm trạng ngữ thời gian lùi thì.",
+   "translation": "Dịch: Bạn tôi nói với tôi rằng anh ấy đã gửi cuốn sách cho tôi vào ngày hôm trước."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "title": "Câu 81–85. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào từ 3 đến 6 từ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 81. The young man was very embarrassed because his proposal was turned down. (REJECTION)\n→ The young man felt a great sense of embarrassment due to ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "The young man felt a great sense of embarrassment due to ______",
+   "answer": "The young man felt a great sense of embarrassment due to the rejection of his proposal.",
+   "acceptedAnswers": [
+    "The young man felt a great sense of embarrassment due to the rejection of his proposal.",
+    "the rejection of his proposal."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên, PTDTNT năm học 2023–2024 – Sở GD&ĐT Quảng Nam, môn Tiếng Anh chuyên (đề chính thức, thi ngày 06–08/6/2023)\nDanh từ 'rejection' kết hợp với 'of' tạo thành cụm danh từ chỉ sự từ chối lời đề nghị, gọn và đúng văn phong hơn mệnh đề gốc.",
+   "hint": "Dùng cụm danh từ 'the rejection of + N' sau giới từ 'due to' để thay cho mệnh đề bị động.",
+   "translation": "Dịch: Chàng trai trẻ cảm thấy vô cùng xấu hổ vì lời đề nghị của mình bị từ chối."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 82. Thomas was not given details of the company’s new project. (DARK)\n→ Thomas was ___ the details of the company’s new project.",
+   "keyword": "",
+   "secondSentenceTemplate": "Thomas was ______",
+   "answer": "Thomas was kept in the dark about the details of the company's new project.",
+   "acceptedAnswers": [
+    "Thomas was kept in the dark about the details of the company's new project.",
+    "kept in the dark about the details of the company's new project.",
+    "Thomas was kept in the dark about the details of the company’s new project.",
+    "kept in the dark about the details of the company’s new project."
+   ],
+   "explanation": "Thành ngữ 'keep someone in the dark about something' nghĩa là giấu kín thông tin; chuyển sang bị động ta dùng 'was kept in the dark about'.",
+   "hint": "Dùng thành ngữ bị động 'be kept in the dark about something' để diễn đạt việc không được cho biết thông tin.",
+   "translation": "Dịch: Thomas đã bị giấu kín thông tin chi tiết về dự án mới của công ty."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 83. I know I can convince Mary that I’m right about this matter. (THINKING)\n→ I am confident that I can bring Mary ___ about this matter.",
+   "keyword": "",
+   "secondSentenceTemplate": "I am confident that I can bring Mary ______",
+   "answer": "I am confident that I can bring Mary around to my way of thinking about this matter.",
+   "acceptedAnswers": [
+    "I am confident that I can bring Mary around to my way of thinking about this matter.",
+    "around to my way of thinking about this matter.",
+    "I am confident that I can bring Mary round to my way of thinking about this matter.",
+    "round to my way of thinking about this matter."
+   ],
+   "explanation": "'Bring sb around/round to sth' nghĩa là làm ai thay đổi ý kiến theo hướng của mình; 'my way of thinking' tương đương ý 'that I'm right'.",
+   "hint": "Dùng cụm động từ 'bring somebody around/round to something' kết hợp với 'way of thinking' để diễn đạt việc thuyết phục ai đồng ý.",
+   "translation": "Dịch: Tôi tin chắc rằng mình có thể thuyết phục Mary đồng tình với cách nghĩ của tôi về vấn đề này."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 84. Would you like to contribute something to our campaign? (MAKE)\n→ Would you like to ___ our campaign?",
+   "keyword": "",
+   "secondSentenceTemplate": "Would you like to ______",
+   "answer": "Would you like to make a contribution to our campaign?",
+   "acceptedAnswers": [
+    "Would you like to make a contribution to our campaign?",
+    "make a contribution to our campaign?"
+   ],
+   "explanation": "Danh từ 'contribution' đi với động từ 'make' và giới từ 'to' diễn tả hành động đóng góp cho một chiến dịch.",
+   "hint": "Dùng cụm động từ cố định 'make a contribution to something' để thay cho động từ 'contribute'.",
+   "translation": "Dịch: Bạn có muốn đóng góp cho chiến dịch của chúng tôi không?"
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 85. She was very relieved when she realized that her bag hadn’t been stolen. (BREATHED)\n→ She ___ when she realized that her bag hadn’t been stolen.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She breathed a sigh of relief when she realized that her bag hadn't been stolen.",
+   "acceptedAnswers": [
+    "She breathed a sigh of relief when she realized that her bag hadn't been stolen.",
+    "breathed a sigh of relief when she realized that her bag hadn't been stolen.",
+    "She breathed a sigh of relief when she realized that her bag had not been stolen.",
+    "breathed a sigh of relief when she realized that her bag had not been stolen.",
+    "She breathed a sigh of relief when she realized that her bag hadn’t been stolen.",
+    "breathed a sigh of relief when she realized that her bag hadn’t been stolen.",
+    "She breathed a sigh of relief when she realised that her bag hadn't been stolen.",
+    "breathed a sigh of relief when she realised that her bag hadn't been stolen.",
+    "She breathed a sigh of relief when she realised that her bag had not been stolen.",
+    "breathed a sigh of relief when she realised that her bag had not been stolen.",
+    "She breathed a sigh of relief when she realised that her bag hadn’t been stolen.",
+    "breathed a sigh of relief when she realised that her bag hadn’t been stolen."
+   ],
+   "explanation": "Cụm cố định 'breathe a sigh of relief' (thở phào nhẹ nhõm) thay thế trực tiếp cho 'was very relieved' mà giữ nguyên mệnh đề phụ.",
+   "hint": "Dùng thành ngữ 'breathe a sigh of relief' ở thì quá khứ đơn để diễn tả cảm giác nhẹ nhõm.",
+   "translation": "Dịch: Cô ấy thở phào nhẹ nhõm khi nhận ra túi của mình chưa bị lấy trộm."
+  }
+ ]
+}

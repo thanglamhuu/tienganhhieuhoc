@@ -1,0 +1,41 @@
+{
+ "title": "Câu 28–29. Viết câu từ từ gợi ý",
+ "type": "key_word_transformation",
+ "instruction": "Dùng các từ / cụm từ gợi ý để viết thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 28. Last week, he / suggest / go / Phong Nha cave / but / I / be / busy.",
+   "keyword": "",
+   "secondSentenceTemplate": "Last week, he ______",
+   "answer": "Last week, he suggested going to Phong Nha cave but I was busy.",
+   "acceptedAnswers": [
+    "Last week, he suggested going to Phong Nha cave but I was busy.",
+    "suggested going to Phong Nha cave but I was busy.",
+    "Last week, he suggested going to Phong Nha cave, but I was busy.",
+    "suggested going to Phong Nha cave, but I was busy."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Quảng Bình (đề chính thức, thi ngày 07/6/2023)\nCấu trúc gợi ý dùng 'suggest + V-ing' (going), nối với mệnh đề tương phản phía sau bằng liên từ 'but' và chia 'be' thành 'was'.",
+   "hint": "Chia động từ ở quá khứ đơn theo 'Last week', kết hợp 'suggest + V-ing' và liên từ 'but'.",
+   "translation": "Dịch: Tuần trước, anh ấy gợi ý đi động Phong Nha nhưng tôi bận."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 29. My mother / be / the person / teach / me / first lesson on kindness.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother ______",
+   "answer": "My mother is the person who taught me the first lesson on kindness.",
+   "acceptedAnswers": [
+    "My mother is the person who taught me the first lesson on kindness.",
+    "is the person who taught me the first lesson on kindness.",
+    "My mother is the person that taught me the first lesson on kindness.",
+    "is the person that taught me the first lesson on kindness."
+   ],
+   "explanation": "Nối danh từ chỉ người 'the person' với mệnh đề mô tả hành động đã xảy ra bằng đại từ quan hệ 'who' hoặc 'that' và chia 'teach' thành 'taught'.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ 'who' hoặc 'that' làm chủ ngữ cho động từ chia quá khứ đơn.",
+   "translation": "Dịch: Mẹ tôi là người đã dạy cho tôi bài học đầu tiên về lòng tốt."
+  }
+ ]
+}

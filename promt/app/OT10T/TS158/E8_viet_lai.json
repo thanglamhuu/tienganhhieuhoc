@@ -1,0 +1,43 @@
+{
+ "title": "Câu 33–34. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 33. She doesn’t study hard, so she cannot get good marks. (Use conditional sentences)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If she studied hard, she could get good marks.",
+   "acceptedAnswers": [
+    "If she studied hard, she could get good marks.",
+    "she studied hard, she could get good marks."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Phước (đề chính thức)\nKhi viết lại câu kết quả ở hiện tại bằng câu điều kiện loại 2, mệnh đề If dùng quá khứ đơn (studied) và mệnh đề chính dùng would/could + V (could get).",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại, lùi thì động từ ở cả hai mệnh đề.",
+   "translation": "Dịch: Nếu cô ấy học chăm chỉ, cô ấy có thể đạt điểm cao."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 34. “I play table tennis every afternoon.” Nam said. (Change into reported speech)",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam said ______",
+   "answer": "Nam said he played table tennis every afternoon.",
+   "acceptedAnswers": [
+    "Nam said he played table tennis every afternoon.",
+    "he played table tennis every afternoon.",
+    "Nam said that he played table tennis every afternoon.",
+    "that he played table tennis every afternoon.",
+    "Nam said he plays table tennis every afternoon.",
+    "he plays table tennis every afternoon.",
+    "Nam said that he plays table tennis every afternoon.",
+    "that he plays table tennis every afternoon."
+   ],
+   "explanation": "Trong câu gián tiếp, 'I' đổi thành 'he'; động từ 'play' thường lùi thì thành 'played', hoặc giữ 'plays' nếu diễn tả thói quen còn đúng ở hiện tại.",
+   "hint": "Chuyển câu tường thuật bằng cách đổi đại từ nhân xưng và cân nhắc lùi thì động từ.",
+   "translation": "Dịch: Nam nói rằng cậu ấy chơi bóng bàn mỗi buổi chiều."
+  }
+ ]
+}

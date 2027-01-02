@@ -1,0 +1,37 @@
+{
+ "title": "Part 4 (câu 1–2). Tìm và sửa lỗi sai",
+ "type": "key_word_transformation",
+ "instruction": "Mỗi câu có một lỗi sai. Viết lại câu đúng.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. We have to try harder so that our handicrafts can make up with theirs.",
+   "keyword": "",
+   "secondSentenceTemplate": "We have to ______",
+   "answer": "We have to try harder so that our handicrafts can keep up with theirs.",
+   "acceptedAnswers": [
+    "We have to try harder so that our handicrafts can keep up with theirs.",
+    "try harder so that our handicrafts can keep up with theirs."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Định (đề chính thức) · Lỗi: make → keep (keep up with: theo kịp).\nCụm \"keep up with\" có nghĩa là theo kịp, ngang bằng với ai/cái gì, trong khi \"make up with\" nghĩa là làm hòa hoặc bịa chuyện. Cần thay \"make up with\" bằng \"keep up with\" để đúng ngữ nghĩa.",
+   "hint": "Hãy dùng cụm động từ chỉ việc theo kịp, bắt kịp trình độ hoặc tốc độ của người khác/cái khác.",
+   "translation": "Dịch: Chúng ta phải cố gắng hơn nữa để các sản phẩm thủ công của chúng ta có thể theo kịp của họ."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The study of the sculptures of the Cham people is truly fascinated, and some books have been written about them.",
+   "keyword": "",
+   "secondSentenceTemplate": "The study ______",
+   "answer": "The study of the sculptures of the Cham people is truly fascinating, and some books have been written about them.",
+   "acceptedAnswers": [
+    "The study of the sculptures of the Cham people is truly fascinating, and some books have been written about them.",
+    "of the sculptures of the Cham people is truly fascinating, and some books have been written about them."
+   ],
+   "explanation": "Lỗi: fascinated → fascinating.\nTính từ phân từ hiện tại (V-ing) dùng để miêu tả tính chất của sự vật, sự việc gây ra cảm xúc. Chủ ngữ là \"The study\" nên dùng \"fascinating\" thay vì \"fascinated\".",
+   "hint": "Hãy chọn tính từ đuôi -ing để diễn tả bản chất gây hứng thú của chủ ngữ sự vật.",
+   "translation": "Dịch: Việc nghiên cứu các tác phẩm điêu khắc của người Chăm thực sự hấp dẫn, và một số cuốn sách đã được viết về chúng."
+  }
+ ]
+}

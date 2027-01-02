@@ -1,0 +1,39 @@
+{
+ "title": "Câu 29–30. Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 29. It is clear that regular exercise is part of [gap] lifestyle. (HEALTH)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "healthy"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Thuận (đề chính thức, thi ngày 05/6/2023) Trước danh từ “lifestyle” cần một tính từ để bổ nghĩa, nên dùng “healthy” (lành mạnh)."
+    }
+   ],
+   "hint": "Cần một tính từ đứng trước danh từ để bổ nghĩa cho lối sống.",
+   "translation": "Dịch: Rõ ràng là tập thể dục đều đặn là một phần của lối sống lành mạnh."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 30. When Minh opened an office file in the desktop app, he got the “Cannot download the [gap] you requested” error message. (INFORM)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "information"
+     ],
+     "explanation": "Chỗ trống làm tân ngữ cho động từ “download” sau “the”, nên dùng danh từ không đếm được “information” (thông tin)."
+    }
+   ],
+   "hint": "Sau mạo từ “the” và trước mệnh đề “you requested” cần một danh từ.",
+   "translation": "Dịch: Khi Minh mở một tệp văn phòng trên ứng dụng máy tính, anh ấy nhận được thông báo lỗi “Không thể tải xuống thông tin bạn đã yêu cầu”."
+  }
+ ]
+}

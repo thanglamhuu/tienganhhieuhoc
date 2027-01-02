@@ -1,0 +1,131 @@
+{
+ "title": "Sắp xếp từ thành câu (câu 1–8)",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh, có nghĩa.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Would / that / for me? / mind / mail / you / sending",
+   "keyword": "",
+   "secondSentenceTemplate": "Would ______",
+   "answer": "Would you mind sending that mail for me?",
+   "acceptedAnswers": [
+    "Would you mind sending that mail for me?",
+    "you mind sending that mail for me?"
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bạc Liêu (đề chính thức, mã đề 203, thi ngày 30/5/2023)\nCấu trúc \"Would you mind + V-ing\" dùng để nhờ ai làm gì một cách lịch sự. Cụm tân ngữ \"that mail\" đứng sau \"sending\" và \"for me\" ở cuối.",
+   "hint": "Áp dụng cấu trúc lời đề nghị lịch sự với động từ theo sau là V-ing.",
+   "translation": "Dịch: Bạn có phiền gửi thư đó giúp tôi không?"
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. If you / will / the goods / we / your / by fax, / immediately. / send / deliver / order",
+   "keyword": "",
+   "secondSentenceTemplate": "If you ______",
+   "answer": "If you send your order, we will deliver the goods immediately by fax.",
+   "acceptedAnswers": [
+    "If you send your order, we will deliver the goods immediately by fax.",
+    "send your order, we will deliver the goods immediately by fax.",
+    "If you send your order by fax, we will deliver the goods immediately.",
+    "send your order by fax, we will deliver the goods immediately."
+   ],
+   "explanation": "⚠️ Đáp án của Sở ghi “If you send your order, we will deliver the goods immediately by fax.”; theo dấu phẩy trong đề (“by fax,”) câu hợp lý là “If you send your order by fax, we will deliver the goods immediately.” – chấp nhận cả hai.\nCâu điều kiện loại 1 có dạng \"If + S + V(hiện tại đơn), S + will + V(nguyên mẫu)\". Cụm \"by fax\" nên đặt gần \"send your order\" để tránh hiểu lầm.",
+   "hint": "Sử dụng câu điều kiện loại 1 diễn tả kết quả có thể xảy ra trong tương lai.",
+   "translation": "Dịch: Nếu bạn gửi đơn đặt hàng bằng fax, chúng tôi sẽ giao hàng ngay lập tức."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 3. company. / I / the / were / manager / of / I / wish / this",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I wish I were the manager of this company.",
+   "acceptedAnswers": [
+    "I wish I were the manager of this company.",
+    "wish I were the manager of this company."
+   ],
+   "explanation": "Cấu trúc \"I wish + S + were/V2/ed\" diễn tả điều ước không có thật ở hiện tại. Trong văn chuẩn thi cử, \"were\" thường được dùng cho mọi ngôi.",
+   "hint": "Dùng câu ước cho hiện tại với động từ to be dạng giả định.",
+   "translation": "Dịch: Tôi ước mình là giám đốc của công ty này."
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 4. who / want / house. / The people / called / the / buy / yesterday / to",
+   "keyword": "",
+   "secondSentenceTemplate": "The people ______",
+   "answer": "The people who called yesterday want to buy the house.",
+   "acceptedAnswers": [
+    "The people who called yesterday want to buy the house.",
+    "who called yesterday want to buy the house."
+   ],
+   "explanation": "Cụm \"who called yesterday\" bổ nghĩa cho \"The people\" ở thì quá khứ đơn. Động từ chính của câu là \"want\" chia ở hiện tại đơn số nhiều.",
+   "hint": "Kết hợp mệnh đề quan hệ xác định với đại từ \"who\" làm chủ ngữ cho người.",
+   "translation": "Dịch: Những người đã gọi điện hôm qua muốn mua ngôi nhà."
+  },
+  {
+   "id": "e4_5",
+   "number": 5,
+   "firstSentence": "Câu 5. what / then. / He / was / I / asked / doing / me",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He asked me what I was doing then.",
+   "acceptedAnswers": [
+    "He asked me what I was doing then.",
+    "asked me what I was doing then.",
+    "He asked me what I was doing.",
+    "asked me what I was doing."
+   ],
+   "explanation": "Câu tường thuật dạng Wh-question dùng cấu trúc \"asked + O + từ để hỏi + S + V (lùi thì)\". Động từ \"was doing\" không đảo ngữ như câu hỏi trực tiếp.",
+   "hint": "Chuyển sang câu gián tiếp với từ để hỏi, lùi thì và giữ trật tự câu trần thuật.",
+   "translation": "Dịch: Anh ấy hỏi tôi lúc đó tôi đang làm gì."
+  },
+  {
+   "id": "e4_6",
+   "number": 6,
+   "firstSentence": "Câu 6. five / has / He / the / at / years / company / worked / for",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He has worked at the company for five years.",
+   "acceptedAnswers": [
+    "He has worked at the company for five years.",
+    "has worked at the company for five years."
+   ],
+   "explanation": "Thì hiện tại hoàn thành \"has worked\" diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại. Giới từ \"for\" đi trước khoảng thời gian \"five years\".",
+   "hint": "Chia động từ ở thì hiện tại hoàn thành với khoảng thời gian \"for + N\".",
+   "translation": "Dịch: Anh ấy đã làm việc ở công ty được năm năm."
+  },
+  {
+   "id": "e4_7",
+   "number": 7,
+   "firstSentence": "Câu 7. he / send / it / Because / late, / unacceptable / so / away. / found / to / was / it / them all",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because it was so late, he found it unacceptable to send them all away.",
+   "acceptedAnswers": [
+    "Because it was so late, he found it unacceptable to send them all away.",
+    "it was so late, he found it unacceptable to send them all away."
+   ],
+   "explanation": "Mệnh đề \"Because it was so late\" nêu lý do, theo sau là cấu trúc \"find + it + adj + to V\". \"them all away\" là cụm động từ tách được.",
+   "hint": "Dùng mệnh đề chỉ nguyên nhân với \"Because\" và tân ngữ giả \"it\" với tính từ.",
+   "translation": "Dịch: Vì đã quá muộn nên anh ấy thấy không thể chấp nhận việc cho tất cả họ về."
+  },
+  {
+   "id": "e4_8",
+   "number": 8,
+   "firstSentence": "Câu 8. looking / soon. / from / I / forward / hearing / am / to / you",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am looking forward to hearing from you soon.",
+   "acceptedAnswers": [
+    "I am looking forward to hearing from you soon.",
+    "am looking forward to hearing from you soon."
+   ],
+   "explanation": "Cấu trúc \"be looking forward to + V-ing\" diễn tả sự mong đợi điều gì. Trạng từ \"soon\" đặt ở cuối câu để hoàn chỉnh ý.",
+   "hint": "Dùng thì hiện tại tiếp diễn với cụm động từ có giới từ theo sau là V-ing.",
+   "translation": "Dịch: Tôi rất mong sớm nhận được tin từ bạn."
+  }
+ ]
+}

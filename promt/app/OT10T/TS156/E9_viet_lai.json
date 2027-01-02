@@ -1,0 +1,97 @@
+{
+ "title": "Câu 35–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 35. I think we should write to her now.",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest ______",
+   "answer": "I suggest writing to her now.",
+   "acceptedAnswers": [
+    "I suggest writing to her now.",
+    "writing to her now."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bến Tre (đề chính thức, thi ngày 05/6/2023)\nCấu trúc 'suggest + V-ing' dùng để đưa ra lời đề nghị chung khi người nói nằm trong nhóm thực hiện hành động. Câu gốc giữ nguyên thì hiện tại với trạng từ 'now'.",
+   "hint": "Dùng cấu trúc gợi ý với động từ suggest theo sau bởi danh động từ (V-ing) hoặc mệnh đề that.",
+   "translation": "Dịch: Tôi đề nghị chúng ta viết thư cho cô ấy ngay bây giờ."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 36. Peter cleaned the floor yesterday morning.",
+   "keyword": "",
+   "secondSentenceTemplate": "The floor ______",
+   "answer": "The floor was cleaned by Peter yesterday morning.",
+   "acceptedAnswers": [
+    "The floor was cleaned by Peter yesterday morning.",
+    "was cleaned by Peter yesterday morning."
+   ],
+   "explanation": "Tân ngữ 'the floor' trở thành chủ ngữ bị động, chia 'was cleaned' vì sự việc xảy ra trong quá khứ đơn. Cụm tác nhân 'by Peter' thường đứng trước trạng ngữ chỉ thời gian 'yesterday morning'.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang thể bị động với 'was/were + V3/ed'.",
+   "translation": "Dịch: Sàn nhà đã được Peter lau vào sáng hôm qua."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 37. “We will visit her this morning,” they said.",
+   "keyword": "",
+   "secondSentenceTemplate": "They said that ______",
+   "answer": "They said that they would visit her that morning.",
+   "acceptedAnswers": [
+    "They said that they would visit her that morning.",
+    "they would visit her that morning."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ ('said'), 'will' lùi thành 'would', 'we' đổi thành 'they' và 'this morning' đổi thành 'that morning'. Cấu trúc giữ nguyên trật tự khẳng định.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì 'will' thành 'would' và đổi đại từ, trạng ngữ chỉ thời gian.",
+   "translation": "Dịch: Họ nói rằng họ sẽ đến thăm cô ấy sáng hôm đó."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 38. We don’t know her address, so we can’t visit her.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we knew her address, we could visit her.",
+   "acceptedAnswers": [
+    "If we knew her address, we could visit her.",
+    "we knew her address, we could visit her."
+   ],
+   "explanation": "Tình huống gốc ở hiện tại ('don't know', 'can't visit') nên viết lại bằng câu điều kiện loại 2: 'If + S + V2/ed, S + would/could + V'. Động từ 'know' lùi thành 'knew' và 'can't' thành 'could'.",
+   "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại.",
+   "translation": "Dịch: Nếu chúng tôi biết địa chỉ của cô ấy, chúng tôi đã có thể đến thăm cô ấy."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 39. They don’t play basketball anymore.",
+   "keyword": "",
+   "secondSentenceTemplate": "They used ______",
+   "answer": "They used to play basketball.",
+   "acceptedAnswers": [
+    "They used to play basketball.",
+    "to play basketball."
+   ],
+   "explanation": "Cụm 'don't ... anymore' tương đương với việc từng có thói quen ở quá khứ nhưng hiện tại đã chấm dứt. Sau 'used to' là động từ nguyên mẫu 'play'.",
+   "hint": "Dùng cấu trúc 'used to + V' để nói về thói quen trong quá khứ nay không còn nữa.",
+   "translation": "Dịch: Họ từng chơi bóng rổ."
+  },
+  {
+   "id": "e9_6",
+   "number": 6,
+   "firstSentence": "Câu 40. Handicapped people find it difficult to shop in some supermarkets.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is difficult for handicapped people to shop in some supermarkets.",
+   "acceptedAnswers": [
+    "It is difficult for handicapped people to shop in some supermarkets.",
+    "difficult for handicapped people to shop in some supermarkets."
+   ],
+   "explanation": "Câu gốc dùng tân ngữ giả 'it' với 'find', khi viết lại chuyển sang chủ ngữ giả 'It is difficult' kết hợp 'for + tân ngữ' để chỉ đối tượng. Động từ nguyên mẫu có 'to' ('to shop') giữ nguyên.",
+   "hint": "Chuyển cấu trúc 'find it + adj + to V' sang câu chủ ngữ giả 'It is + adj + (for somebody) + to V'.",
+   "translation": "Dịch: Thật khó để người khuyết tật mua sắm ở một số siêu thị."
+  }
+ ]
+}

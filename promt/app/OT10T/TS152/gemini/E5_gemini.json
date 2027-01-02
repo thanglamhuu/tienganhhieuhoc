@@ -1,0 +1,59 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển câu chủ động thì tương lai đơn sang bị động với cấu trúc will + be + V3/ed.",
+  "explain": [
+   "Câu gốc ở thì tương lai đơn chủ động nên chuyển sang bị động dùng 'will be taken'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Các khóa học sẽ được học theo tốc độ riêng của học sinh."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án thừa 'stayed' vì câu đã có 'at' cuối mệnh đề; chỉ cần đại từ quan hệ 'which/that' hoặc lược bỏ.",
+  "hint": "Xác định mệnh đề quan hệ bổ nghĩa cho danh từ chỉ vật và lưu ý giới từ 'at' đã có sẵn.",
+  "explain": [
+   "Mệnh đề quan hệ chỉ vật có thể dùng 'which', 'that' hoặc lược bỏ đại từ quan hệ, không cần lặp lại động từ 'stayed'."
+  ],
+  "alt": [
+   [
+    "which",
+    "that",
+    ""
+   ]
+  ],
+  "vi": "Khách sạn mà chúng tôi đã ở vào mùa hè năm ngoái có 20 tầng."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để diễn tả giả thiết trái với hiện tại, chia động từ ở quá khứ đơn.",
+  "explain": [
+   "Tình huống hiện tại phủ định nên giả thiết điều kiện loại 2 dùng 'didn't look serious' (hoặc 'did not look serious')."
+  ],
+  "alt": [
+   [
+    "weren't so serious",
+    "didn't look so serious"
+   ]
+  ],
+  "vi": "Nếu bạn không tỏ ra nghiêm nghị, đứa trẻ sẽ nói chuyện với bạn."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng cấu trúc câu ước trái với khả năng ở hiện tại hoặc tương lai với 'could + V'.",
+  "explain": [
+   "Câu gốc dùng 'can't' nên câu ước trái với thực tế dùng 'I could see Susan'."
+  ],
+  "alt": [
+   [
+    "I were able to see Susan"
+   ]
+  ],
+  "vi": "Tôi ước mình có thể tiễn Susan ở sân bay tối nay."
+ }
+]

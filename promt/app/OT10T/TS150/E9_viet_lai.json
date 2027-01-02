@@ -1,0 +1,69 @@
+{
+ "title": "Câu 56–59. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 56. They have just finished the project.",
+   "keyword": "",
+   "secondSentenceTemplate": "The project has ______",
+   "answer": "The project has just been finished.",
+   "acceptedAnswers": [
+    "The project has just been finished.",
+    "just been finished."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Cà Mau (đề chính thức, thi ngày 09/06/2023)\nChuyển tân ngữ 'the project' lên làm chủ ngữ và dùng cấu trúc 'has/have + just + been + V3/ed'.",
+   "hint": "Dùng câu bị động ở thì hiện tại hoàn thành, giữ nguyên trạng từ 'just' giữa trợ động từ và quá khứ phân từ.",
+   "translation": "Dịch: Dự án vừa mới được hoàn thành."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 57. People say that Nam is playing for a big football club in London.",
+   "keyword": "",
+   "secondSentenceTemplate": "Nam is said ______",
+   "answer": "Nam is said to be playing for a big football club in London.",
+   "acceptedAnswers": [
+    "Nam is said to be playing for a big football club in London.",
+    "to be playing for a big football club in London."
+   ],
+   "explanation": "Khi mệnh đề sau 'say' ở thì hiện tại tiếp diễn, ta dùng cấu trúc 'be said + to be + V-ing'.",
+   "hint": "Dùng bị động tường thuật với động từ nguyên thể tiếp diễn để diễn tả hành động đang diễn ra.",
+   "translation": "Dịch: Người ta nói rằng Nam đang chơi cho một câu lạc bộ bóng đá lớn ở Luân Đôn."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 58. “Are you interested in talking to the boss?”, he asked me.",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked me ______",
+   "answer": "He asked me if I was interested in talking to the boss.",
+   "acceptedAnswers": [
+    "He asked me if I was interested in talking to the boss.",
+    "if I was interested in talking to the boss.",
+    "He asked me whether I was interested in talking to the boss.",
+    "whether I was interested in talking to the boss."
+   ],
+   "explanation": "Câu hỏi nghi vấn chuyển sang gián tiếp dùng 'if/whether + S + V' (lùi 'are' thành 'was') và bỏ dấu hỏi.",
+   "hint": "Dùng câu tường thuật dạng Yes/No với 'if' hoặc 'whether', lùi thì và đổi đại từ.",
+   "translation": "Dịch: Anh ấy hỏi tôi liệu tôi có hứng thú nói chuyện với sếp không."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 59. If Jack doesn't change his working style, he will get the sack sooner or later.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless Jack changes his working style, he will get the sack sooner or later.",
+   "acceptedAnswers": [
+    "Unless Jack changes his working style, he will get the sack sooner or later.",
+    "Jack changes his working style, he will get the sack sooner or later."
+   ],
+   "explanation": "'Unless' mang nghĩa 'trừ khi', nên mệnh đề đi kèm chia khẳng định ở thì hiện tại đơn ('changes').",
+   "hint": "Dùng liên từ 'Unless' thay cho 'If ... not' trong câu điều kiện loại 1.",
+   "translation": "Dịch: Trừ khi Jack thay đổi phong cách làm việc, sớm muộn gì anh ấy cũng sẽ bị sa thải."
+  }
+ ]
+}

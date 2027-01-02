@@ -1,0 +1,70 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần như không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 33. It’s a pity. She can’t go to the party with me.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish she could go to the party with me.",
+   "acceptedAnswers": [
+    "I wish she could go to the party with me.",
+    "she could go to the party with me."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Thuận (đề chính thức, thi ngày 05/6/2023)\nCâu 'It's a pity. She can't...' diễn tả điều tiếc nuối ở hiện tại nên dùng 'wish + S + could + V'. 'Can't' được chuyển thành 'could' để thể hiện sự không thể.",
+   "hint": "Dùng câu ước cho khả năng không có thật ở hiện tại với động từ khuyết thiếu lùi thì.",
+   "translation": "Dịch: Tôi ước cô ấy có thể đi dự tiệc cùng tôi."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 34. “I want to buy a new bike for my son,” said Mr. Nam.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Nam said ______",
+   "answer": "Mr. Nam said that he wanted to buy a new bike for his son.",
+   "acceptedAnswers": [
+    "Mr. Nam said that he wanted to buy a new bike for his son.",
+    "that he wanted to buy a new bike for his son.",
+    "Mr. Nam said he wanted to buy a new bike for his son.",
+    "he wanted to buy a new bike for his son."
+   ],
+   "explanation": "Động từ tường thuật 'said' ở quá khứ kéo theo lùi thì từ 'want' thành 'wanted'. Đại từ 'I' đổi thành 'he' và 'my' đổi thành 'his' để khớp với chủ ngữ Mr. Nam.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì động từ và đổi đại từ, tính từ sở hữu cho phù hợp.",
+   "translation": "Dịch: Ông Nam nói rằng ông ấy muốn mua một chiếc xe đạp mới cho con trai mình."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 35. My father last went to his doctor for regular check-ups six months ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father hasn’t ______",
+   "answer": "My father hasn’t gone to his doctor for regular check-ups for six months.",
+   "acceptedAnswers": [
+    "My father hasn’t gone to his doctor for regular check-ups for six months.",
+    "gone to his doctor for regular check-ups for six months.",
+    "My father hasn't gone to his doctor for regular check-ups for six months."
+   ],
+   "explanation": "Hành động không xảy ra từ một mốc thời gian trước đó đến nay dùng thì hiện tại hoàn thành phủ định 'hasn't + V3/ed'. Cụm 'six months ago' đổi thành 'for six months' để chỉ khoảng thời gian kéo dài.",
+   "hint": "Chuyển câu quá khứ đơn với 'last + V-ed ... ago' sang hiện tại hoàn thành phủ định với 'for'.",
+   "translation": "Dịch: Bố tôi đã không đến gặp bác sĩ để khám định kỳ trong sáu tháng qua."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 36. People think that Peter stole the money.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter ______",
+   "answer": "Peter is thought to have stolen the money.",
+   "acceptedAnswers": [
+    "Peter is thought to have stolen the money.",
+    "is thought to have stolen the money."
+   ],
+   "explanation": "Khi chuyển 'People think that S + V2/ed' sang bị động lấy chủ ngữ S, ta dùng 'S + is thought + to have + V3/ed'. Cách này dùng vì hành động 'stole' xảy ra trước thời điểm 'think'.",
+   "hint": "Dùng bị động tường thuật với chủ ngữ giả là đối tượng bị nhắc đến và động từ nguyên thể hoàn thành.",
+   "translation": "Dịch: Peter được cho là đã lấy trộm số tiền đó."
+  }
+ ]
+}

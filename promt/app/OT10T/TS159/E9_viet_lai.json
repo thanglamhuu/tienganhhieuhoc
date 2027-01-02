@@ -1,0 +1,36 @@
+{
+ "title": "Câu 33–34. Nối câu",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ cho sẵn trong ngoặc.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 33. The man is a famous actor. We saw the man’s daughter last week. (WHOSE)",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "The man whose daughter we saw last week is a famous actor.",
+   "acceptedAnswers": [
+    "The man whose daughter we saw last week is a famous actor."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT An Giang (đề chính thức, thi ngày 03/6/2024)\nWhose thay thế cho sở hữu cách the man's và đứng trước danh từ daughter trong mệnh đề quan hệ xác định. Đáp án đã cho chuẩn xác.",
+   "hint": "Dùng đại từ quan hệ chỉ sở hữu whose ngay sau danh từ chỉ người để nối hai câu.",
+   "translation": "Dịch: Người đàn ông mà tuần trước chúng tôi gặp con gái của ông ấy là một diễn viên nổi tiếng."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 34. Hoa doesn’t study hard. She will fail in the exam. (UNLESS)",
+   "keyword": "",
+   "secondSentenceTemplate": " ______",
+   "answer": "Unless Hoa studies hard, she will fail in the exam.",
+   "acceptedAnswers": [
+    "Unless Hoa studies hard, she will fail in the exam.",
+    "Hoa will fail in the exam unless she studies hard."
+   ],
+   "explanation": "Unless mang nghĩa 'trừ khi' nên mệnh đề đi kèm dùng thể khẳng định (studies hard) để tương đương với if ... doesn't study hard. Cả hai cách đặt mệnh đề trong đáp án đều đúng.",
+   "hint": "Dùng liên từ Unless (= if ... not) trong câu điều kiện loại 1 để diễn tả điều kiện phủ định.",
+   "translation": "Dịch: Trừ khi Hoa học chăm chỉ, cô ấy sẽ trượt kỳ thi."
+  }
+ ]
+}

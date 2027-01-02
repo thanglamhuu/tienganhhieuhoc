@@ -1,0 +1,37 @@
+{
+ "title": "Câu 31–32. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 31. by car / about two hours / It takes / from Ho Chi Minh City to Phan Thiet City / to travel /.",
+   "keyword": "",
+   "secondSentenceTemplate": "It takes ______",
+   "answer": "It takes about two hours to travel from Ho Chi Minh City to Phan Thiet City by car.",
+   "acceptedAnswers": [
+    "It takes about two hours to travel from Ho Chi Minh City to Phan Thiet City by car.",
+    "about two hours to travel from Ho Chi Minh City to Phan Thiet City by car."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Bình Thuận (đề chính thức, thi ngày 05/6/2023)\nCấu trúc 'It takes + khoảng thời gian + to V' diễn tả mất bao lâu để làm gì. Trong câu, cụm chỉ nơi chốn 'from Ho Chi Minh City to Phan Thiet City' đứng trước cụm phương tiện 'by car'.",
+   "hint": "Dùng cấu trúc thời gian với động từ nguyên thể có 'to' và sắp xếp cụm trạng ngữ nơi chốn trước phương tiện.",
+   "translation": "Dịch: Đi ô tô từ Thành phố Hồ Chí Minh đến Thành phố Phan Thiết mất khoảng hai tiếng."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 32. mobile phones / people continue / In spite of the law, / to use / while driving /.",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of the law, ______",
+   "answer": "In spite of the law, people continue to use mobile phones while driving.",
+   "acceptedAnswers": [
+    "In spite of the law, people continue to use mobile phones while driving.",
+    "people continue to use mobile phones while driving."
+   ],
+   "explanation": "Cụm 'In spite of + danh từ/cụm danh từ' chỉ sự tương phản với mệnh đề chính. Động từ 'continue' có thể đi với 'to V' hoặc 'V-ing', kết hợp mệnh đề phụ 'while driving'.",
+   "hint": "Giữ cụm nhượng bộ đứng đầu rồi nối với mệnh đề chính chứa động từ tiếp tục làm gì trong khi lái xe.",
+   "translation": "Dịch: Bất chấp luật lệ, mọi người vẫn tiếp tục sử dụng điện thoại di động khi đang lái xe."
+  }
+ ]
+}

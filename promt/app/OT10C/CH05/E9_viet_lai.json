@@ -1,0 +1,90 @@
+{
+ "title": "Câu 81–85. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào từ 3 đến 6 từ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 81. Parents who have overweight children should be given special help. (WHOSE)\n→ Parents ___ should be given special help.",
+   "keyword": "",
+   "secondSentenceTemplate": "Parents ______",
+   "answer": "Parents whose children are overweight should be given special help.",
+   "acceptedAnswers": [
+    "Parents whose children are overweight should be given special help.",
+    "whose children are overweight should be given special help."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên và PTDTNT năm học 2024–2025 – Sở GD&ĐT Quảng Nam, môn Tiếng Anh chuyên (đề chính thức, thi ngày 04–06/6/2024)\nĐại từ 'whose' nối danh từ chỉ người với danh từ chỉ vật/đối tượng thuộc về họ mà không cần lặp lại động từ 'have'. Cấu trúc này giữ nguyên chủ ngữ chính và động từ bị động phía sau.",
+   "hint": "Dùng đại từ quan hệ chỉ sự sở hữu để rút gọn mệnh đề 'who have ... children'.",
+   "translation": "Dịch: Phụ huynh có con thừa cân nên được hỗ trợ đặc biệt."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 82. The success of the local theatre has made our city famous. (MAP)\n→ The success of the local theatre has ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "The success of the local theatre has ______",
+   "answer": "The success of the local theatre has put our city on the map.",
+   "acceptedAnswers": [
+    "The success of the local theatre has put our city on the map.",
+    "put our city on the map."
+   ],
+   "explanation": "Thành ngữ 'put something/someone on the map' tương đương với 'make something/someone famous'. Giữ nguyên thì hiện tại hoàn thành để bảo toàn sắc thái kết quả của câu gốc.",
+   "hint": "Dùng thành ngữ với 'map' mang nghĩa làm cho ai/nơi nào trở nên nổi tiếng.",
+   "translation": "Dịch: Thành công của nhà hát địa phương đã đưa thành phố của chúng ta trở nên nổi tiếng."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 83. My siblings and I get on together very well. (TERMS)\n→ I ___ my siblings.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am on good terms with my siblings.",
+   "acceptedAnswers": [
+    "I am on good terms with my siblings.",
+    "am on good terms with my siblings.",
+    "I'm on good terms with my siblings.",
+    "'m on good terms with my siblings.",
+    "I keep on good terms with my siblings.",
+    "keep on good terms with my siblings."
+   ],
+   "explanation": "Cấu trúc '(be/keep) on good terms with somebody' đồng nghĩa với 'get on well with somebody'. Khi đổi chủ ngữ sang 'I', cần dùng giới từ 'with' trước 'my siblings'.",
+   "hint": "Dùng thành ngữ với 'terms' diễn đạt mối quan hệ hòa thuận với ai.",
+   "translation": "Dịch: Tôi có mối quan hệ rất hòa thuận với anh chị em của mình."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 84. The result of the final exam was not as good as Jim had hoped. (EXPECTATIONS)\n→ The result of the final exam didn’t ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "The result of the final exam didn't ______",
+   "answer": "The result of the final exam didn't come up to Jim's expectations.",
+   "acceptedAnswers": [
+    "The result of the final exam didn't come up to Jim's expectations.",
+    "come up to Jim's expectations.",
+    "The result of the final exam did not come up to Jim's expectations.",
+    "The result of the final exam didn't live up to Jim's expectations.",
+    "live up to Jim's expectations.",
+    "The result of the final exam did not live up to Jim's expectations."
+   ],
+   "explanation": "Cả 'come up to expectations' và 'live up to expectations' đều nghĩa là đạt mức kỳ vọng. Trong câu phủ định với 'didn't', động từ chính giữ nguyên mẫu.",
+   "hint": "Dùng cụm động từ với 'expectations' mang nghĩa đáp ứng kỳ vọng.",
+   "translation": "Dịch: Kết quả kỳ thi cuối kỳ đã không đáp ứng được kỳ vọng của Jim."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 85. I find it hard not to laugh when my little niece is talking. (FACE)\n→ I find it hard ___ when my little niece is talking.",
+   "keyword": "",
+   "secondSentenceTemplate": "I find it hard ______",
+   "answer": "I find it hard to keep a straight face when my little niece is talking.",
+   "acceptedAnswers": [
+    "I find it hard to keep a straight face when my little niece is talking.",
+    "to keep a straight face when my little niece is talking."
+   ],
+   "explanation": "Thành ngữ 'keep a straight face' nghĩa là nhịn cười, giữ vẻ mặt bình thản, tương đương với 'not to laugh' trong ngữ cảnh này. Cấu trúc 'find it hard to do something' giữ nguyên khung câu.",
+   "hint": "Dùng thành ngữ với 'face' chỉ việc giữ vẻ mặt nghiêm túc, nhịn cười.",
+   "translation": "Dịch: Tôi thấy khó nhịn cười khi cháu gái nhỏ của tôi đang nói chuyện."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Câu 29–32. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 29. “Are you a student?” he said to her.",
+   "keyword": "",
+   "secondSentenceTemplate": "He asked ______",
+   "answer": "He asked her if she was a student.",
+   "acceptedAnswers": [
+    "He asked her if she was a student.",
+    "her if she was a student.",
+    "He asked her whether she was a student.",
+    "her whether she was a student."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT An Giang (đề chính thức, thi ngày 03/6/2024)\nKhi chuyển câu hỏi Yes/No sang lời nói gián tiếp với asked, dùng if/whether theo sau là mệnh đề trật tự khẳng định và lùi thì hiện tại đơn thành quá khứ đơn. Đáp án đã cho đầy đủ và chính xác.",
+   "hint": "Dùng câu gián tiếp với từ hỏi if/whether, lùi thì và đổi đại từ cho phù hợp.",
+   "translation": "Dịch: Anh ấy hỏi cô ấy liệu cô ấy có phải là sinh viên không."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 30. Nobody told me that Jack was ill.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I was not told that Jack was ill.",
+   "acceptedAnswers": [
+    "I was not told that Jack was ill.",
+    "was not told that Jack was ill.",
+    "I wasn't told that Jack was ill.",
+    "wasn't told that Jack was ill.",
+    "I wasn’t told that Jack was ill.",
+    "wasn’t told that Jack was ill."
+   ],
+   "explanation": "Chủ ngữ phủ định Nobody chuyển thành dạng phủ định ở động từ bị động (was not told / wasn't told) để giữ nguyên nghĩa. Đáp án đã cho đúng ngữ pháp và tự nhiên.",
+   "hint": "Chuyển câu chủ động phủ định với Nobody sang thể bị động lấy tân ngữ trực tiếp làm chủ ngữ.",
+   "translation": "Dịch: Không ai nói cho tôi biết rằng Jack bị ốm."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 31. Wearing a helmet when you do any dangerous sport is important.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is important to wear a helmet when you do any dangerous sport.",
+   "acceptedAnswers": [
+    "It is important to wear a helmet when you do any dangerous sport.",
+    "important to wear a helmet when you do any dangerous sport."
+   ],
+   "explanation": "Cấu trúc It is + adjective + to-infinitive giúp câu gọn và đúng trọng tâm mở đầu bằng It is. Đáp án đã cho chính xác.",
+   "hint": "Dùng cấu trúc chủ ngữ giả It is + tính từ + to V để thay cho mệnh đề danh từ/danh động từ.",
+   "translation": "Dịch: Đội mũ bảo hiểm khi tham gia bất kỳ môn thể thao nguy hiểm nào là điều quan trọng."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 32. Although she is not good at English, she still tries to talk with native speakers.",
+   "keyword": "",
+   "secondSentenceTemplate": "Despite ______",
+   "answer": "Despite not being good at English, she still tries to talk with native speakers.",
+   "acceptedAnswers": [
+    "Despite not being good at English, she still tries to talk with native speakers.",
+    "not being good at English, she still tries to talk with native speakers.",
+    "Despite the fact that she is not good at English, she still tries to talk with native speakers.",
+    "the fact that she is not good at English, she still tries to talk with native speakers.",
+    "Despite the fact that she isn't good at English, she still tries to talk with native speakers.",
+    "the fact that she isn't good at English, she still tries to talk with native speakers."
+   ],
+   "explanation": "Despite không đi trực tiếp với mệnh đề nên cần dùng dạng phủ định not being good at English hoặc cụm danh từ the fact that + mệnh đề. Cả hai phương án trong đáp án đều đúng.",
+   "hint": "Dùng cấu trúc nhượng bộ với Despite + V-ing (phủ định) hoặc Despite the fact that + mệnh đề.",
+   "translation": "Dịch: Mặc dù không giỏi tiếng Anh, cô ấy vẫn cố gắng trò chuyện với người bản ngữ."
+  }
+ ]
+}
