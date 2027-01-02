@@ -1,0 +1,87 @@
+{
+ "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 1. He is the clumsiest person in the world when it comes to mending anything. (FINGERS)\n→ He’s all ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "He's all ______",
+   "answer": "He's all fingers and thumbs when it comes to mending anything.",
+   "acceptedAnswers": [
+    "He's all fingers and thumbs when it comes to mending anything.",
+    "fingers and thumbs when it comes to mending anything."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2025–2026 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)\nThành ngữ 'be all fingers and thumbs' có nghĩa là rất vụng về, lóng ngóng khi làm việc bằng tay. Cấu trúc này giữ nguyên sắc thái nghĩa của 'the clumsiest person ... when it comes to mending anything'.",
+   "hint": "Dùng thành ngữ chỉ sự vụng về với đôi tay đi kèm từ FINGERS.",
+   "translation": "Dịch: Anh ấy cực kỳ vụng về mỗi khi sửa chữa thứ gì đó."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Jim felt uncomfortable because he didn’t know anyone at the party. (EASE)\n→ Jim felt ill ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Jim felt ill ______",
+   "answer": "Jim felt ill at ease because he didn't know anyone at the party.",
+   "acceptedAnswers": [
+    "Jim felt ill at ease because he didn't know anyone at the party.",
+    "at ease because he didn't know anyone at the party.",
+    "Jim felt ill at ease because he did not know anyone at the party.",
+    "at ease because he did not know anyone at the party."
+   ],
+   "explanation": "Cụm 'feel ill at ease' tương đương với 'feel uncomfortable/uneasy'. Đưa cụm này vào sau 'ill' giữ đúng cấu trúc gợi ý và nghĩa gốc của câu.",
+   "hint": "Dùng cụm giới từ cố định đi với 'ill' để diễn tả cảm giác không thoải mái, gượng gạo.",
+   "translation": "Dịch: Jim cảm thấy không thoải mái vì chẳng quen ai ở bữa tiệc."
+  },
+  {
+   "id": "e12_3",
+   "number": 3,
+   "firstSentence": "Câu 3. I’m sick of that program because I’ve watched it too often. (OFF)\n→ I’ve ___ because I’ve watched it too often.",
+   "keyword": "",
+   "secondSentenceTemplate": "I've ______",
+   "answer": "I've gone off that program because I've watched it too often.",
+   "acceptedAnswers": [
+    "I've gone off that program because I've watched it too often.",
+    "gone off that program because I've watched it too often."
+   ],
+   "explanation": "Cụm động từ 'go off something' (chia quá khứ phân từ là 'gone off') nghĩa là chán, không còn thích thứ gì nữa. Cấu trúc này thay thế tự nhiên cho 'be sick of'.",
+   "hint": "Dùng cụm động từ ở thì hiện tại hoàn thành với OFF để diễn tả sự chán hoặc hết thích.",
+   "translation": "Dịch: Tôi đã chán chương trình đó vì xem quá nhiều lần rồi."
+  },
+  {
+   "id": "e12_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Why don’t you two forget the differences and become friends again? (HATCHET)\n→ Why don’t you two ___ and become friends again?",
+   "keyword": "",
+   "secondSentenceTemplate": "Why don't you two ______",
+   "answer": "Why don't you two bury the hatchet and become friends again?",
+   "acceptedAnswers": [
+    "Why don't you two bury the hatchet and become friends again?",
+    "bury the hatchet and become friends again?",
+    "Why do not you two bury the hatchet and become friends again?"
+   ],
+   "explanation": "Thành ngữ 'bury the hatchet' nghĩa là làm hòa, bỏ qua bất đồng. Trong câu hỏi gợi ý 'Why don't you two...', động từ giữ ở dạng nguyên thể không 'to'.",
+   "hint": "Dùng thành ngữ làm hòa, gác lại hiềm khích có chứa HATCHET.",
+   "translation": "Dịch: Sao hai bạn không làm hòa và làm bạn lại với nhau nhỉ?"
+  },
+  {
+   "id": "e12_5",
+   "number": 5,
+   "firstSentence": "Câu 5. At your age, you should have learnt to do things for yourself, Henry. (FEET)\n→ At your age, you should have learnt to ___, Henry.",
+   "keyword": "",
+   "secondSentenceTemplate": "At your age, you should have learnt to ______",
+   "answer": "At your age, you should have learnt to stand on your own feet, Henry.",
+   "acceptedAnswers": [
+    "At your age, you should have learnt to stand on your own feet, Henry.",
+    "stand on your own feet, Henry.",
+    "At your age, you should have learnt to stand on your own two feet, Henry.",
+    "stand on your own two feet, Henry."
+   ],
+   "explanation": "Thành ngữ 'stand on one's own (two) feet' nghĩa là tự lập, tự lo cho bản thân. Sau 'learnt to' dùng động từ nguyên thể 'stand' và đổi đại từ sở hữu thành 'your'.",
+   "hint": "Dùng thành ngữ tự lập, tự lo liệu cho bản thân có chứa FEET.",
+   "translation": "Dịch: Ở tuổi của con, con lẽ ra phải học cách tự lập rồi, Henry ạ."
+  }
+ ]
+}

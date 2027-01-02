@@ -50,6 +50,7 @@ for d in dirs:
         if e['type']=='csv': s=csv_section(p,lid,exid.lower(),exs.get(exid,{}))
         else: s=json.load(open(p,encoding='utf8'))
         s['title']=e['title']; s['id']=f'{lid}_{exid.lower()}'
+        if exs.get(exid,{}).get('audio'): s['audioUrl']=exs[exid]['audio']   # phần nghe: de.json exercise "audio": "/audio/..."
         if not d.startswith('CD'):   # thẻ dạng bài cho từng câu
             ex=exs.get(exid,{}); k=ex.get('kind','mcq'); items=ex.get('items',[])
             for qi,q in enumerate(s.get('questions',[])):

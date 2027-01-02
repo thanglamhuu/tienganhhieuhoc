@@ -1,0 +1,67 @@
+{
+ "lesson": "[Nghệ An] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nghệ An (THPT Chuyên Phan Bội Châu)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu (Sở GD&ĐT Nghệ An) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: có phần nghe (3 phần, nghe file âm thanh), trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False/Not Given và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ bài viết thư và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Nghe – Part 1 (câu 1–10). Điền bảng: Cookery classes"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Nghe – Part 2 (câu 1–10). Năm người kể về một trải nghiệm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Nghe – Part 3 (câu 1–5). Thảo luận về mua sắm bốc đồng"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–10). Dạng đúng của từ: TikTok"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Changing habits in 30 days"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 1 (câu 1–10). Đọc điền từ: Soap operas"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 1–10). Điền một từ vào đoạn văn: Why is history education important?"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 1–5, 7). Đọc hiểu: Speech and writing"
+  },
+  {
+   "file": "E10_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 4 (câu 1–7). Chọn tiêu đề cho đoạn: Conservation strategies"
+  },
+  {
+   "file": "E11_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 4 (câu 8, 12, 13). True / False / Not Given: Conservation strategies"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

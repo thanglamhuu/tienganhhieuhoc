@@ -1,0 +1,67 @@
+{
+ "lesson": "[Nghệ An] [2025–2026] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nghệ An (THPT Chuyên Phan Bội Châu)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu (Sở GD&ĐT Nghệ An) năm học 2025–2026, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: có phần nghe (3 phần, nghe file âm thanh), trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, True/False/Not Given, hoàn thành tóm tắt và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ bài viết thư và bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_dien_tu.json",
+   "type": "wordbank",
+   "title": "Nghe – Part 1 (câu 1–10). Điền ghi chú: Social programme và Weekend trips"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Nghe – Part 2 (câu 1–10). Năm người nói về trải nghiệm học tập"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Nghe – Part 3 (câu 1–5). Phỏng vấn về hành vi lái xe"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–10). Dạng đúng của từ: Lakes"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Rewarding children"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 1 (câu 1–10). Đọc điền từ: The true price of organic farming"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 2 (câu 1–10). Điền một từ vào đoạn văn: Kids and cell phones"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 1–7). Đọc hiểu: Teenage brains"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 4 (câu 1–7). True / False / Not Given: A history of the handshake"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 4 (câu 8–13). Hoàn thành tóm tắt và trả lời câu hỏi: A history of the handshake"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

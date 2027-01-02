@@ -1,0 +1,992 @@
+{
+ "lesson": "[Nghệ An] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nghệ An (THPT Chuyên Phan Bội Châu)",
+ "order": 7,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu (Sở GD&ĐT Nghệ An) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: có phần nghe (3 phần, nghe file âm thanh), trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, True/False/Not Given và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ bài viết thư và bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Nghệ An 2024 (Tiếng Anh chuyên, THPT Chuyên Phan Bội Châu)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO NGHỆ AN – KỲ THI TUYỂN SINH VÀO LỚP 10 TRƯỜNG THPT CHUYÊN PHAN BỘI CHÂU, NĂM HỌC 2024 – 2025, Môn thi: TIẾNG ANH, Thời gian: 150 phút – Đề chính thức” (12 trang, đủ trang) → gắn nhãn chính thức. Đề 150 phút có phần nghe, bài luận → là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF; gạch chân câu 8, 9 (Section B Part 1) lấy theo định dạng chữ đậm/gạch chân của PDF (fortnight, on the safe side).",
+  "Đề không kèm hướng dẫn chấm: đáp án tự giải. Phần nghe lấy đáp án theo bản chữ tự động của file nghe (đối chiếu ngữ cảnh; câu 7 tên trung tâm được đánh vần A-R-E-T-S-A → Aretsa). Mỗi phần của đề đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Phần nghe (Section A, 3 phần) giữ lại, mỗi bài gắn audio /audio/ot10c/NgheAn24.mp3 (file chứa cả 3 phần). Part 2 (ghép A–H) soạn dạng điền chữ cái, gộp Task 1 và Task 2 vào một bài vì nghe đồng thời.",
+  "Section B Part 3 (tìm và sửa 10 lỗi theo dòng): bỏ cột số dòng, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi trong đoạn; lỗi “why not to give” ghi dạng to give → give. Thêm biến thể: what → that/which.",
+  "Thêm biến thể tương đương: Section B Part 2 câu 9 misinformation/disinformation; Section C Part 2 câu 2 distinguish/tell, câu 7 sheds/casts/throws, câu 8 an/some, câu 10 not/never; Section D Part 1 nhiều cách diễn đạt (came as a (complete) surprise / shock; not to take sides / avoid taking sides; under threat from / because of / due to; not open to (further) discussion; caught a glimpse of / caught sight of).",
+  "Bỏ Section C Part 3 câu 6 (How does the author organize the passage? – A. Cause and effect / B. Chronological narrative / C. Persuasive argument / D. Contrastive analysis): không có đáp án chính thức, C và D đều có thể bảo vệ (bài vừa nêu lý lẽ bảo vệ luận điểm “speech is primary”, vừa đối chiếu nói – viết).",
+  "Bỏ Section C Part 4 câu 10 (The Earth’s natural environment has been damaged beyond repair.): không có đáp án chính thức, FALSE (“When left undisturbed, nature finds a way to restore itself”) và NOT GIVEN đều có thể bảo vệ.",
+  "Tách Section C Part 4 thành 2 bài cùng đoạn văn: chọn tiêu đề (câu 1–7, điền số La Mã i–viii) và True/False/Not Given (câu 8–13). Sửa lỗi gõ hiển nhiên trong bài Conservation Strategies: “conservation strategics” → “strategies”, “planet s wildlife” → “planet’s wildlife”; bài đọc Part 3 “modem world” → “modern world” (phương án câu 2); câu T/F/NG 12 “‘flagships’ species” → “‘flagship’ species”.",
+  "Bỏ Section D Part 2 (viết thư 100–120 từ đề cử người đóng góp cho cộng đồng) và Part 3 (bài luận ít nhất 250 từ về trí tuệ nhân tạo) vì là bài viết tự do.",
+  "Section C Part 4 bỏ thêm câu 9 (TRUE/FALSE đều bảo vệ được: tuyệt chủng tự nhiên giúp cân bằng nhưng \"for the sake of\" hàm ý mục đích) và câu 11 (condor chỉ là ví dụ về chi phí, TRUE/NOT GIVEN đều bảo vệ được). Section C Part 2 thêm biến thể câu 2 separate/differentiate, câu 8 greater/deeper."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Phan Bội Châu năm học 2024–2025 – Sở GD&ĐT Nghệ An, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "fill",
+   "audio": "/audio/ot10c/NgheAn24.mp3",
+   "title": "Nghe – Part 1 (câu 1–10). Điền bảng: Cookery classes",
+   "instruction": "Nghe phần 1 trong file nghe (nghe 2 lần): cuộc điện thoại giữa một người phụ nữ muốn học nấu ăn và nhân viên trung tâm thông tin du lịch. Hoàn thành bảng, mỗi chỗ trống điền MỘT TỪ.",
+   "passage": "**COOKERY CLASSES**\n\n| Cookery Classes | Focus | Other information |\n|---|---|---|\n| The food studio | how to (1) ___ and cook with seasonal products | – small classes<br>– also offers (2) ___ classes<br>– clients who return get a 20% (3) ___ |\n| Bond’s cookery school | food that is (4) ___ | – include recipes to strengthen your (5) ___<br>– they have a free (6) ___ every Thursday |\n| The (7) ___ Centre | mainly (8) ___ food | – located near the (9) ___<br>– a special course in skills with a (10) ___ is sometimes available |",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "choose"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "private"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "discount"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "healthy"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "bones"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "lecture"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "Aretsa"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "vegetarian"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "market"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "knife"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "audio": "/audio/ot10c/NgheAn24.mp3",
+   "title": "Nghe – Part 2 (câu 1–10). Năm người kể về một trải nghiệm",
+   "instruction": "Nghe phần 2 trong file nghe (nghe 2 lần): năm người kể về một trải nghiệm của mình. Khi nghe mỗi người, làm đồng thời hai nhiệm vụ: Task 1 (câu 1–5) chọn lý do người đó tham gia hoạt động; Task 2 (câu 6–10) chọn điều người đó học được. Điền chữ cái A–H.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "passage": "**TASK 1 (câu 1–5).** The reason why each speaker took part in the activity:\n\n- **A.** to confront a long-standing fear\n- **B.** to support a worthy cause\n- **C.** to acquire new friendships\n- **D.** to achieve a personal milestone\n- **E.** to satisfy their curiosity\n- **F.** to experience competing with others\n- **G.** to break the monotony in their life\n- **H.** to avoid causing disappointment\n\n**TASK 2 (câu 6–10).** What each speaker learnt from the experience:\n\n- **A.** how talent can be developed\n- **B.** how to make decisions under pressures\n- **C.** the importance of focusing on the process rather than the end result\n- **D.** how to prioritize their time\n- **E.** how fear can prevent you from seeing something clearly\n- **F.** the power of the determination\n- **G.** the importance of effective teamwork\n- **H.** the significance of thorough planning",
+   "items": [
+    [
+     "Câu 1. Task 1 – Speaker 1 (reason): ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 2. Task 1 – Speaker 2 (reason): ___",
+     [
+      "H"
+     ]
+    ],
+    [
+     "Câu 3. Task 1 – Speaker 3 (reason): ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 4. Task 1 – Speaker 4 (reason): ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 5. Task 1 – Speaker 5 (reason): ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 6. Task 2 – Speaker 1 (what they learnt): ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 7. Task 2 – Speaker 2 (what they learnt): ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 8. Task 2 – Speaker 3 (what they learnt): ___",
+     [
+      "H"
+     ]
+    ],
+    [
+     "Câu 9. Task 2 – Speaker 4 (what they learnt): ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 10. Task 2 – Speaker 5 (what they learnt): ___",
+     [
+      "A"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "audio": "/audio/ot10c/NgheAn24.mp3",
+   "title": "Nghe – Part 3 (câu 1–5). Thảo luận về mua sắm bốc đồng",
+   "instruction": "Nghe phần 3 trong file nghe (nghe 2 lần): Florence (chuyên gia marketing) và Mark (chuyên gia phân tích bán lẻ) thảo luận về việc mua sắm bốc đồng (impulse buying). Chọn đáp án đúng nhất.",
+   "items": [
+    [
+     "Câu 1. What does Mark imply when talking about the items people purchase through impulse shopping?",
+     [
+      "Many expensive items are often purchased in this way.",
+      "Impulse shopping can result in consumers buying unnecessary items.",
+      "Most impulse buys take place in clothes shops.",
+      "People very often purchase items that they cannot afford."
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. What point do both Mark and Florence make about the retail industry?",
+     [
+      "It actively encourages impulse-buying behaviours.",
+      "It maximises its profits by offering promotions on expensive items.",
+      "It has conducted extensive research into influencing people's way of thinking.",
+      "It often presents products of lesser quality as a good deal."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. What do Mark and Florence agree has made impulse buying easier?",
+     [
+      "More disposable income",
+      "The availability of cheaper products",
+      "A wider variety of payment methods",
+      "Advances in technology"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. When describing the relationship between stress and shopping, Florence says that ___.",
+     [
+      "shopping may help to briefly reduce stress levels",
+      "all impulse buys are done when the consumer is stressed",
+      "the act of shopping can be stressful in itself",
+      "consumers shop online to avoid stress"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. What advice does Mark have for anyone wanting to curb their spending habits?",
+     [
+      "Avoid the shops altogether",
+      "Be aware that emotions guide purchasing decisions",
+      "Delay making a purchase",
+      "Set a monthly budget for one's spending"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất. Câu 8: chọn từ GẦN NGHĨA NHẤT với phần gạch chân; câu 9: chọn từ TRÁI NGHĨA với phần gạch chân; câu 10: chọn câu đáp phù hợp.",
+   "items": [
+    [
+     "Câu 1. They ___ their task by the time you come back.",
+     [
+      "will finish",
+      "will have finished",
+      "will be finished",
+      "have finished"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. They rarely let her stay out late, ___?",
+     [
+      "do they",
+      "don’t they",
+      "are they",
+      "aren’t they"
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Our refrigerator ___ just a month after the guarantee had expired.",
+     [
+      "broke off",
+      "broke up",
+      "broke into",
+      "broke down"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Despite the initial ___ result, they decided to go on with the proposed scheme.",
+     [
+      "courage",
+      "courageous",
+      "discouraged",
+      "discouraging"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Some English words have the same pronunciation ___ they are spelled differently, for example, dear and deer.",
+     [
+      "as if",
+      "even though",
+      "if only",
+      "as though"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. We suggest that all students ___ of the change in the timetable as soon as possible.",
+     [
+      "be informed",
+      "have to inform",
+      "informed",
+      "inform"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. The company can’t expect me to move my home and family ___.",
+     [
+      "at the drop of a hat",
+      "on the fence",
+      "off the top of my head",
+      "in hot water"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. (Closest in meaning) The Australian Open is a tennis tournament held annually over the last <u>fortnight</u> of January in Melbourne, Australia.",
+     [
+      "one week",
+      "one month",
+      "two weeks",
+      "two months"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. (Opposite in meaning) I’m sure it won’t rain, but I’ll take an umbrella just to be <u>on the safe side</u>.",
+     [
+      "careful",
+      "easy",
+      "careless",
+      "difficult"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. Pit and Jenny are talking about the air quality in their city.\nPit: “The air quality in our city is getting worse and worse.”\nJenny: “___. I can’t see anything in the morning because of too much smoke.”",
+     [
+      "I don’t really think so",
+      "I don’t quite agree",
+      "You can say that again",
+      "That’s not a matter"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–10). Dạng đúng của từ: TikTok",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "**TikTok**\n\nTikTok is a social media-platform that allows users to create short videos of themselves that can be edited using music, filters and effects. The rise of TikTok can be attributed to its appeal to younger audiences who enjoy its user-friendly interface, (1) ___ (ENTERTAIN) content and opportunities for self-expression.\n\nTikTok has quickly become a (2) ___ (CULTURE) phenomenon, with its popularity skyrocketing in recent years. As of 2021, the app has over one billion active users (3) ___ (WORLD), making it one of the most popular social media platforms in the world. Its popularity has also (4) ___ (LEAD) to the rise of TikTok influencers who use the platform to reach large audiences and promote products and services.\n\nThe app has become particularly popular among teenagers and young adults who appreciate its (5) ___ (ABLE) to showcase their (6) ___ (CREATE), humour and talents. TikTok's algorithm also plays a significant role in the widening of success, as it allows users to discover new content that is tailored to their interests and (7) ___ (PREFER).\n\nTikTok's rise has not been without (8) ___ (CONTROVERSIAL), however. Some have raised concerns about the app's potential to compromise user privacy and its potential to spread (9) ___ (INFORM). Despite these concerns, TikTok continues to be in (10) ___ (SPREAD) use among all ages, all over the world.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (ENTERTAIN)",
+     [
+      "entertaining"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (CULTURE)",
+     [
+      "cultural"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (WORLD)",
+     [
+      "worldwide"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (LEAD)",
+     [
+      "led"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (ABLE)",
+     [
+      "ability"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___ (CREATE)",
+     [
+      "creativity"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___ (PREFER)",
+     [
+      "preferences"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___ (CONTROVERSIAL)",
+     [
+      "controversy"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___ (INFORM)",
+     [
+      "misinformation/disinformation"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___ (SPREAD)",
+     [
+      "widespread"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Changing habits in 30 days",
+   "instruction": "Đoạn văn có MƯỜI lỗi sai. Tìm từ sai và sửa lại; câu 1–10 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "Making changes to our habits can pose a formidable challenge, yet even small adjustments can wield a significant impact for our lives. By adding or eliminating just one thing for 30 days, we can establish fresh patterns of behaviour what can lead to lasting improvements.\n\nFor instance, if you aspire to elevate your physical well-being, cutting out sugar from your diet for 30 days can be a game-changer. This might require going with desserts or sugary beverages, but the benefits can be truly worthwhile. Not only will you feel better, so you may also notice improvements in your skin, energy levels, and overall sense of vitality.\n\nConversely, adding a habit can also be transformative. For instance, if you want to be more productively, adding a daily meditation practice can help you bolster focus and reduce stress. This might involve simply finding a quiet place to sit and introspect for few minutes each day, but the rewards can be significant. You may detect a heightened sense of concentration and invigoration throughout the day, produce a greater sense of calm and clarity.\n\nAs the old saying goes, ‘Rome wasn’t built in a day’. Making lasting changes to our habits take time and effort, but by focusing in just one thing for 30 days, we can establish a new, healthier routine. So why not to give it a try? Take the first step towards a healthier, happier you by adding or eliminating just one thing for the next 30 days.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "for",
+      "on"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "what",
+      "that/which"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "with",
+      "without"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "so",
+      "but"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "productively",
+      "productive"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "few",
+      "a few"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "produce",
+      "producing"
+     ]
+    ],
+    [
+     "Câu 8. Lỗi thứ 8: ___ → ___",
+     [
+      "take",
+      "takes"
+     ]
+    ],
+    [
+     "Câu 9. Lỗi thứ 9: ___ → ___",
+     [
+      "in",
+      "on"
+     ]
+    ],
+    [
+     "Câu 10. Lỗi thứ 10: ___ → ___",
+     [
+      "to give",
+      "give"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Đọc – Part 1 (câu 1–10). Đọc điền từ: Soap operas",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "It is surely beyond (1) ___ that soap opera is the most consistently popular type of television programme in the world. It has succeeded in (2) ___ the imagination of millions since it first (3) ___ as a genre back in the 1930s. The word 'soap’ alludes to the role originally played by detergent manufacturers, who promoted their products during commercial breaks. Soap operas have been (4) ___ as mindless entertainment, with viewers only (5) ___ to these programmes in order to escape from reality.\n\nSoaps are often (6) ___ in friendly, tightly-knit neighbourhoods, evoking nostalgic feelings in some viewers, since such communities may no longer exist in many areas. The subject matter of soaps also (7) ___ great appeal for viewers since the stories (8) ___ focus on domestic problems they may have experienced themselves.\n\nThere has been a significant shift in attitudes with many soaps now (9) ___ moral and social issues. The characters and situations (10) ___ are complex and ambiguous, providing much food for thought and no easy answers.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "dispute",
+      "argument",
+      "dissent",
+      "challenge"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "commanding",
+      "capturing",
+      "carrying",
+      "conquering"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "originated",
+      "emerged",
+      "established",
+      "inaugurated"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "disregarded",
+      "deplored",
+      "disapproved",
+      "dismissed"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "resorting",
+      "applying",
+      "resigning",
+      "adopting"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "set",
+      "put",
+      "taken",
+      "made"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "catches",
+      "holds",
+      "bears",
+      "brings"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "permanently",
+      "uniformly",
+      "perpetually",
+      "invariably"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "enquiring",
+      "addressing",
+      "commenting",
+      "interpreting"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "symbolised",
+      "illustrated",
+      "depicted",
+      "represented"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Đọc – Part 2 (câu 1–10). Điền một từ vào đoạn văn: Why is history education important?",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**WHY IS HISTORY EDUCATION IMPORTANT?**\n\nHistory is incredibly popular today. We all want to learn about the past, discover new evidence, and explain historical mysteries. For educators, teaching history is crucial for nurturing critical (1) ___ and empathy in students. By studying history, they can learn to (2) ___ fact from opinion and develop a better understanding of their place in the world.\n\n(3) ___ than viewing history as a lifeless subject, it's more apt to see it (4) ___ a dynamic force shaping our present. History teachers are striving to (5) ___ their lessons more inclusive, incorporating diverse perspectives and sources to create a well-rounded curriculum.\n\nRenowned historians have played a vital role in reshaping the (6) ___ history is taught. Their work (7) ___ light on contemporary issues such as racism and migration, making history more relevant to students' lives. Understanding historical events like statue removals and social movements requires (8) ___ awareness of their historical context. By learning about migration, colonization, and civil rights movements, students can better comprehend modern-day challenges like systemic racism. (9) ___ essence, history is (10) ___ a thing of the past; it's a vibrant and essential part of every student's education, offering valuable lessons about humanity and the world we live in.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "thinking"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "distinguish/tell/separate/differentiate"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "Rather"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "as"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "make"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "way"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "sheds/casts/throws"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "an/some/greater/deeper"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "In"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "not/never"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "Đọc – Part 3 (câu 1–5, 7). Đọc hiểu: Speech and writing",
+   "instruction": "Đọc bài và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "**Speech and writing**\n\nOne of the basic assumptions of modern linguistics is that speech is primary and writing is secondary. The most immediate manifestation of language is speech and not writing. Writing is simply the representation of speech in another physical medium. Spoken language encodes thought into a physically transmittable form, while writing, in turn, encodes spoken language into a physically preservable form. Writing is a three-stage process: thinking of an idea, expressing it in mental grammar, and then transferring it to written form. All units of writing, whether letters or characters, are based on units of speech, i.e., words, sounds, or syllables. When linguists study language, therefore, they take the spoken language as their best source of data and their object of description except in instances of languages like Latin for which there are no longer any speakers. \n\nYou may think that with the advent of so many “instant messaging” programs, writing can now be as immediate as speech. But it is important to remember that even though the written form can be nearly immediate these days, there is still an extra step between conceptualizing the message you want to communicate and the reception of that idea, if you have to write it - regardless of whether you do so longhand or type it into a computer. \n\nThere are several reasons for maintaining that speech is primary and writing is secondary. Writing is a later historical development than spoken language. Archeological evidence indicates that writing was first utilized in Sumer, that is, modern-day Iraq, about 6,000 years ago. The Sumerians probably devised written characters for the purpose of maintaining inventories of livestock and merchandise. As far as physical and cultural anthropologists can tell, spoken language has probably been used by humans for hundreds of thousands of years. \n\nWriting does not exist everywhere that spoken language does. This seems hard to imagine in our highly literate society, but the fact is that there are still many communities in the world where a written form of language is not used. Even in those cultures using a writing system there are individuals who fail to learn the written form of their language. In fact, the majority of the Earth's inhabitants are illiterate, though quite capable of spoken communication. However, no society uses only a written language with no spoken form. \n\nWriting must be taught, whereas spoken language is acquired automatically. All children, except children with serious learning disabilities, naturally learn to speak the language of the community in which they are brought up. They acquire the basics of their native language before they enter school, and even if they never attend school, they become fully competent speakers. Writing systems vary in complexity, but regardless of their level of sophistication, they must all be taught. \n\nNeurolinguistic evidence (studies of the brain in action during language use) demonstrates that the processing and production of written language is overlaid on the spoken language centers in the brain. Spoken language involves several distinct areas of the brain; writing uses these areas and others as well. \n\nDespite all this evidence, it is a widely held misconception that writing is more perfect than speech. To many people, writing somehow seems more correct and more stable, whereas speech can be careless, corrupted, and susceptible to change. Some people even go so far as to identify \"language\" with writing and to regard speech as a secondary form of language used imperfectly to approximate the ideals of the written language. \n\nWhat gives rise to the misconception that writing is more perfect than speech? There are several reasons. Writing can be edited, and so the product of writing is usually more aptly worded and better organized, containing fewer errors, hesitations, and incomplete sentences than are found in speech. This “perfection of writing” can be explained by the fact that writing is the result of deliberation, correction, and revision, while speech is the spontaneous and simultaneous formulation of ideas; writing is therefore less subject to the constraint of time than speech is. Writing must be taught and is therefore ultimately associated with education and educated speech. Since the speech of the educated is more often than not set up as the “standard language,” writing is associated indirectly with the varieties of language that people tend to view as \"correct.\" However, the association of writing with the standard variety is not a necessary one, as evidenced by the attempts of writers to transcribe faithfully the speech of their characters. Mark Twain's Huckleberry Finn and John Steinbeck's Of Mice and Men contain examples of this. Writing is more physically stable than spoken language, which consists of nothing more than sound waves traveling through the air, and is therefore ephemeral and transient. Writing tends to last, because of its physical medium (characters on some surface), and can be preserved for a very long time. Spelling does not seem to vary from individual to individual or from place to place as easily as pronunciation does. Thus, writing has the appearance of being more stable especially in the modern era. Of course, spelling does vary, as exemplified by the differences between the American ways of spelling gray and words with the suffixes -ize and -ization as compared with the British spelling of grey and -ise and -isation. Writing could also change if it were made to follow the changes of speech. The fact that people at various times try to carry out spelling reforms amply illustrates this possibility.",
+   "items": [
+    [
+     "Câu 1. According to paragraph 1, what can be inferred about linguistic research?",
+     [
+      "Linguists do not usually study Latin.",
+      "Research on writing is much easier.",
+      "Studies always require several sources.",
+      "Researchers prefer speech samples."
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. According to paragraph 4, what is TRUE about literacy?",
+     [
+      "Only a minority of the world's population can read and write.",
+      "Literate populations are more capable than other groups.",
+      "The modern world has a very highly literate population.",
+      "Many people fail to become literate because it is difficult."
+     ],
+     "A"
+    ],
+    [
+     "Câu 3. Why does the author mention \"Mark Twain\" and \"John Steinbeck\" in paragraph 8?",
+     [
+      "To demonstrate that speech cannot be transcribed",
+      "To provide examples of two good writing styles",
+      "To prove that a nonstandard variety can be written",
+      "To contrast varieties of speech for their characters"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. According to paragraph 8, what is TRUE about spelling?",
+     [
+      "Spelling does not change from one geographical region to another.",
+      "British and American spellings are more similar than pronunciation.",
+      "Pronunciation in English is not related to spelling changes.",
+      "Changes in spelling are occasionally initiated because of speech."
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Which of the following statements most closely represents the author's opinion?",
+     [
+      "Speech and writing have historical similarities.",
+      "Standard speech is the best model for writing.",
+      "Writing is not more perfect than speech.",
+      "Writing should not change like speech does."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Which characteristic does not relate to writing?",
+     [
+      "A three-stage process",
+      "Associated with education",
+      "Contain fewer errors",
+      "Not observable in brain activity"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "fill",
+   "title": "Đọc – Part 4 (câu 1–7). Chọn tiêu đề cho đoạn: Conservation strategies",
+   "instruction": "Bài đọc có 7 đoạn A–G. Chọn tiêu đề phù hợp (i–viii) cho mỗi đoạn; có một tiêu đề không dùng. Điền số La Mã.",
+   "wordBank": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v",
+    "vi",
+    "vii",
+    "viii"
+   ],
+   "passage": "**Conservation Strategies**\n\n**A.** Although estimates vary, it is believed that approximately 900 different animal species have died out in the last 500 years. A further 35,000 species are officially recorded as at risk of extinction, though this is unquestionably an underrepresentation of the true number under threat. The survival chances of only a tiny proportion of the world's wildlife have been assessed, so it’s highly likely that far more species are at risk of dying out. In fact, estimates on the true number vary enormously but range from 10 million to almost 50 million. Experts have also calculated that 25% of the world's mammals are under threat, and 40% of amphibians are endangered. Such statistics are undoubtedly alarming. However, numbers alone are not enough to highlight the seriousness of the issue, or the solutions.\n\n**B.** Of course, it's important to distinguish between cases of preventable animal extinction and extinction that occurs due to natural evolutionary reasons. Somewhere between 90% and 99% of all the species that have ever existed have died out. Many species gradually disappear when they are unable to adapt to changing circumstances such as availability of food or the appearance of new predators. In these cases, other species evolve to fill the vacant role. The Earth's ecosystems are complex networks of living things, in which animals, plants and waterways are dependent on one another. Natural extinction helps to maintain the planet’s delicate ecological balance. =====PAGE 7===== Page 8 of 12\n\n**C.** When left undisturbed, nature finds a way to restore itself. However, the natural balance of the world's ecosystems is changing, leading to significant biodiversity loss. Construction, tourism, mining, manufacturing and other aspects of human life are responsible for much of the environmental destruction we see in the world nowadays. Such activities directly lead to the loss of natural habitats, increase pollution and soil erosion, and also play a major role in climate change. All of this is having a disastrous impact on the planet's wildlife. Species are disappearing at rates estimated to be between 1,000 and 10,000 higher than rates of natural extinction. There's no doubt that humans have a disproportionately negative impact on the world. What's less clear is how best to resolve this.\n\n**D.** Wildlife management is far from straightforward, especially given the fact that it requires vast financial resources. To put this in context, it has been estimated that it costs over a million dollars a year to save just one single species of condor bird native to one particular area of North America. Since there are currently fewer than four hundred of these endangered condors in existence, saving each one comes at a cost of over $2,500 a year. With this in mind, wildlife management often involves weighing up competing environmental needs, and making painful strategic decisions to prioritise some species over others. The factors influencing such decisions are extremely complex, and often controversial.\n\n**E.** In recent years, the concept of \"conservation triage\" has gained increasing attention. This involves leaving some species to face extinction in order to allocate more resources to species with a greater chance of survival, or which are perceived to be more important in some way. Conservation triage recognises that it makes sense to invest our limited resources in species that will have the best environmental outcomes. However, there is no accepted formula to evaluate the relative merits of saving one species over another. The lack of consensus regarding which species should be prioritised means that wildlife agencies often adopt differing approaches when it comes to conservation efforts.\n\n**F.** Some conservation strategies focus entirely on \"flagship\" species. These are animals promoted as icons to raise public awareness of environmental issues. They are selected on the basis that they are commonly regarded as attractive or charismatic, and therefore valued in society. For instance, the possibility that the beloved giant panda may become extinct has highlighted the importance of protecting natural habitats and having tighter controls against deforestation. However, while cute animals may generate public sympathy, there is little evidence that this leads to significant environmental gains, in fact, if images of flagship species appear too often in marketing, the public may even assume they are no longer endangered.\n\n**G.** Although flagship species may be \"cute\", the arguments for alternative approaches are more compelling. It surely makes more sense to prioritise species which make the greatest overall contribution to nature, regardless of whether they are perceived to be attractive. Keystone species perform essential functions in ecosystems. For instance, elephants in the wild clear pathways for small animals. Insects and bees are essential for the pollination and dispersal of tree and plant seeds. Should keystone species disappear, the survival of all the forms of life in that environment would be at risk. Likewise, indicator species are vital as they provide valuable information about the condition of natural habitats. Some types of crayfish are used as indicator species. By monitoring crayfish populations, ecologists can understand more about the overall condition of our waterways. This clearly highlights the need for a pragmatic rather than a sentimental approach to conservation.\n\n**List of Headings**\n\n- **i** Helpful species\n- **ii** Humanity's ecological footprint\n- **iii** The complexity of conservation\n- **iv** The extent of the problem\n- **v** Ranking species\n- **vi** Species as symbols\n- **vii** The failure of wildlife conservation\n- **viii** A natural phenomenon",
+   "items": [
+    [
+     "Câu 1. Section A: ___",
+     [
+      "iv"
+     ]
+    ],
+    [
+     "Câu 2. Section B: ___",
+     [
+      "viii"
+     ]
+    ],
+    [
+     "Câu 3. Section C: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 4. Section D: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 5. Section E: ___",
+     [
+      "v"
+     ]
+    ],
+    [
+     "Câu 6. Section F: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 7. Section G: ___",
+     [
+      "i"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "mcq",
+   "title": "Đọc – Part 4 (câu 8, 12, 13). True / False / Not Given: Conservation strategies",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: TRUE (khớp với thông tin trong bài), FALSE (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "passage": "**Conservation Strategies**\n\n**A.** Although estimates vary, it is believed that approximately 900 different animal species have died out in the last 500 years. A further 35,000 species are officially recorded as at risk of extinction, though this is unquestionably an underrepresentation of the true number under threat. The survival chances of only a tiny proportion of the world's wildlife have been assessed, so it’s highly likely that far more species are at risk of dying out. In fact, estimates on the true number vary enormously but range from 10 million to almost 50 million. Experts have also calculated that 25% of the world's mammals are under threat, and 40% of amphibians are endangered. Such statistics are undoubtedly alarming. However, numbers alone are not enough to highlight the seriousness of the issue, or the solutions.\n\n**B.** Of course, it's important to distinguish between cases of preventable animal extinction and extinction that occurs due to natural evolutionary reasons. Somewhere between 90% and 99% of all the species that have ever existed have died out. Many species gradually disappear when they are unable to adapt to changing circumstances such as availability of food or the appearance of new predators. In these cases, other species evolve to fill the vacant role. The Earth's ecosystems are complex networks of living things, in which animals, plants and waterways are dependent on one another. Natural extinction helps to maintain the planet’s delicate ecological balance. =====PAGE 7===== Page 8 of 12\n\n**C.** When left undisturbed, nature finds a way to restore itself. However, the natural balance of the world's ecosystems is changing, leading to significant biodiversity loss. Construction, tourism, mining, manufacturing and other aspects of human life are responsible for much of the environmental destruction we see in the world nowadays. Such activities directly lead to the loss of natural habitats, increase pollution and soil erosion, and also play a major role in climate change. All of this is having a disastrous impact on the planet's wildlife. Species are disappearing at rates estimated to be between 1,000 and 10,000 higher than rates of natural extinction. There's no doubt that humans have a disproportionately negative impact on the world. What's less clear is how best to resolve this.\n\n**D.** Wildlife management is far from straightforward, especially given the fact that it requires vast financial resources. To put this in context, it has been estimated that it costs over a million dollars a year to save just one single species of condor bird native to one particular area of North America. Since there are currently fewer than four hundred of these endangered condors in existence, saving each one comes at a cost of over $2,500 a year. With this in mind, wildlife management often involves weighing up competing environmental needs, and making painful strategic decisions to prioritise some species over others. The factors influencing such decisions are extremely complex, and often controversial.\n\n**E.** In recent years, the concept of \"conservation triage\" has gained increasing attention. This involves leaving some species to face extinction in order to allocate more resources to species with a greater chance of survival, or which are perceived to be more important in some way. Conservation triage recognises that it makes sense to invest our limited resources in species that will have the best environmental outcomes. However, there is no accepted formula to evaluate the relative merits of saving one species over another. The lack of consensus regarding which species should be prioritised means that wildlife agencies often adopt differing approaches when it comes to conservation efforts.\n\n**F.** Some conservation strategies focus entirely on \"flagship\" species. These are animals promoted as icons to raise public awareness of environmental issues. They are selected on the basis that they are commonly regarded as attractive or charismatic, and therefore valued in society. For instance, the possibility that the beloved giant panda may become extinct has highlighted the importance of protecting natural habitats and having tighter controls against deforestation. However, while cute animals may generate public sympathy, there is little evidence that this leads to significant environmental gains, in fact, if images of flagship species appear too often in marketing, the public may even assume they are no longer endangered.\n\n**G.** Although flagship species may be \"cute\", the arguments for alternative approaches are more compelling. It surely makes more sense to prioritise species which make the greatest overall contribution to nature, regardless of whether they are perceived to be attractive. Keystone species perform essential functions in ecosystems. For instance, elephants in the wild clear pathways for small animals. Insects and bees are essential for the pollination and dispersal of tree and plant seeds. Should keystone species disappear, the survival of all the forms of life in that environment would be at risk. Likewise, indicator species are vital as they provide valuable information about the condition of natural habitats. Some types of crayfish are used as indicator species. By monitoring crayfish populations, ecologists can understand more about the overall condition of our waterways. This clearly highlights the need for a pragmatic rather than a sentimental approach to conservation.",
+   "items": [
+    [
+     "Câu 8. It is estimated that around 75,000 species are on the verge of extinction.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. Efforts to save ‘flagship’ species via marketing can become counterproductive.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. The author concludes that both emotional and practical arguments should be taken into account when conducting conservation campaigns.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Nobody expected Nick to resign. (CAME)\n→ Nick’s resignation ___.",
+     "Nick's resignation",
+     [
+      "Nick's resignation came as a surprise to everyone.",
+      "Nick's resignation came as a surprise to everybody.",
+      "Nick's resignation came as a surprise.",
+      "Nick's resignation came as a complete surprise.",
+      "Nick's resignation came as a complete surprise to everyone.",
+      "Nick's resignation came as a shock to everyone.",
+      "Nick's resignation came out of the blue."
+     ]
+    ],
+    [
+     "Câu 2. Mira tried to stay out of the argument between her two colleagues. (SIDES)\n→ Mira tried ___.",
+     "Mira tried",
+     [
+      "Mira tried not to take sides in the argument between her two colleagues.",
+      "Mira tried to avoid taking sides in the argument between her two colleagues.",
+      "Mira tried not to take sides in the argument between her colleagues."
+     ]
+    ],
+    [
+     "Câu 3. A lack of support is threatening the success of the carnival. (UNDER)\n→ The carnival’s ___.",
+     "The carnival's",
+     [
+      "The carnival's success is under threat from a lack of support.",
+      "The carnival's success is under threat because of a lack of support.",
+      "The carnival's success is under threat due to a lack of support.",
+      "The carnival's success is being put under threat by a lack of support.",
+      "The carnival's success is under threat owing to a lack of support."
+     ]
+    ],
+    [
+     "Câu 4. The manager refused to discuss his decision further. (OPEN)\n→ The manager stated that ___.",
+     "The manager stated that",
+     [
+      "The manager stated that his decision was not open to further discussion.",
+      "The manager stated that his decision wasn't open to further discussion.",
+      "The manager stated that his decision was not open to any further discussion.",
+      "The manager stated that his decision wasn't open to any further discussion.",
+      "The manager stated that his decision was not open to discussion.",
+      "The manager stated that his decision wasn't open to discussion."
+     ]
+    ],
+    [
+     "Câu 5. I just saw Emma for a moment as she walked past the restaurant. (CAUGHT)\n→ I just ___.",
+     "I just",
+     [
+      "I just caught a glimpse of Emma as she walked past the restaurant.",
+      "I just caught sight of Emma as she walked past the restaurant.",
+      "I just caught a glimpse of Emma as she was walking past the restaurant."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E3": {
+   "1": {
+    "answer": "B",
+    "check": "",
+    "hint": "Nghe ví dụ Mark đưa ra: đi mua cà vạt nhưng mang về món gì, dù người đó có hay dùng nó không?",
+    "explain": "**B** đúng. Mark kể tình huống quen thuộc: ra ngoài định mua *a new tie for work* nhưng về nhà lại có *a new pair of trainers even though you seldom jog* (đôi giày chạy bộ dù hiếm khi chạy). Ví dụ này ngầm cho thấy mua bốc đồng khiến người ta mua **những món không cần thiết**. A sai vì anh nói với món đắt như ô tô thì người ta ít mua bốc đồng; C, D không được nói đến."
+   },
+   "2": {
+    "answer": "A",
+    "check": "",
+    "hint": "Nghe cả hai khách mời nói ngành bán lẻ làm gì với người mua: dồn dập khuyến mãi, biển “sale”, các kỹ thuật bán hàng…",
+    "explain": "**A** đúng. Một người nói ngành bán lẻ *bombards shoppers with promotional offers and reduced prices* và có vô số chiến lược *to persuade consumers to part with their cash*; người kia thêm rằng các biển *sale – limited time only* khiến khách mua ngoài dự định, và ngành này đã phát triển *a vast multitude of effective selling techniques*. Cả hai đều cho rằng ngành bán lẻ **chủ động thúc đẩy mua bốc đồng**. B sai vì khuyến mãi không gắn với đồ đắt tiền; C chỉ là chi tiết một người nhắc tới, không phải ý cả hai cùng nêu; D không có trong bài."
+   },
+   "3": {
+    "answer": "D",
+    "check": "",
+    "hint": "Nghe đoạn nói về mua sắm trên mạng và điện thoại thông minh, và câu người kia đáp lại để đồng tình.",
+    "explain": "**D** đúng. Một người nói không thể bỏ qua *the huge influence that online shopping and smartphone devices have had on impulse buying* – internet cho phép mua sắm mọi lúc mọi nơi. Người kia đồng tình *That's for sure* và bổ sung rằng thông tin thẻ đã lưu sẵn, *in just a click of a button the purchase is made*. Điều cả hai đồng ý là **tiến bộ công nghệ**. *Disposable income* (A) chỉ được nhắc trong câu, không phải nguyên nhân; B, C không được nói đến."
+   },
+   "4": {
+    "answer": "A",
+    "check": "",
+    "hint": "Nghe đoạn nói về “internal triggers”: khi căng thẳng người ta mua sắm nhiều hơn, và việc đó tác động ra sao – lâu dài hay chỉ trong chốc lát?",
+    "explain": "**A** đúng. Người nói cho biết các nhà nghiên cứu cho rằng một số người mua sắm bốc đồng *as a way of alleviating our stress levels*, và *momentarily at least this seems to offer a remedy for their stress* – mua sắm **có thể giúp giảm căng thẳng trong thời gian ngắn**. B sai vì không nói *mọi* món mua bốc đồng đều do căng thẳng; C và D không được nhắc đến."
+   },
+   "5": {
+    "answer": "C",
+    "check": "",
+    "hint": "Nghe lời khuyên cuối bài: cách để cưỡng lại cơn muốn mua là gì, và “24 giờ sau” liên quan thế nào?",
+    "explain": "**C** đúng. Lời khuyên là phải cưỡng lại cơn bốc đồng, và *one way to do that is to postpone buying something for a while. Even 24 hours later a person may find that they've had a change of heart* – tức là **hoãn việc mua lại**. Ý tránh xa cửa hàng (A) là do người còn lại nói và chỉ khi *feeling down*, không phải tránh hẳn; B, D không được nêu."
+   }
+  },
+  "E1": {
+   "7": {
+    "answer": "Aretsa",
+    "check": "",
+    "hint": "Tên riêng của trung tâm: người nói đánh vần từng chữ cái ngay sau khi nêu tên.",
+    "explain": [
+     "Người nói giới thiệu trung tâm có *a rather strange name* và đánh vần ngay: *A-R-E-T-S-A*. Vì vậy đáp án là **Aretsa** – với tên riêng, luôn chép theo đúng phần đánh vần."
+    ],
+    "alt": []
+   }
+  },
+  "E11": {
+   "2": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc cuối đoạn F về tác dụng của việc đưa hình ảnh loài biểu tượng vào tiếp thị.",
+    "explain": "Đoạn F nêu nếu hình ảnh loài biểu tượng xuất hiện quá nhiều trong tiếp thị, công chúng có thể tưởng chúng không còn nguy cấp, gây tác dụng ngược. Vì vậy **A (TRUE)** đúng; **B** và **C** bỏ qua ý phản tác dụng này.",
+    "vi": "Những nỗ lực cứu các loài biểu tượng thông qua tiếp thị có thể trở nên phản tác dụng. (TRUE — nhận định đúng với bài đọc)"
+   },
+   "3": {
+    "answer": "B",
+    "check": "",
+    "hint": "Đọc câu kết của đoạn G để xem tác giả nhấn mạnh cách tiếp cận thực dụng hay cảm tính.",
+    "explain": "Đoạn G kết luận rõ ràng về sự cần thiết của cách tiếp cận thực dụng thay vì cảm tính (**a pragmatic rather than a sentimental approach**), trái với việc kết hợp cả hai lập luận. Do đó **B (FALSE)** đúng; **A** ngược kết luận tác giả, **C** sai vì đoạn kết có nêu quan điểm.",
+    "vi": "Tác giả kết luận rằng cần cân nhắc cả lập luận cảm xúc lẫn thực tế khi thực hiện các chiến dịch bảo tồn. (FALSE — nhận định sai với bài đọc)"
+   }
+  }
+ }
+}

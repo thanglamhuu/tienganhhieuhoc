@@ -1,0 +1,62 @@
+{
+ "lesson": "[Nghệ An] [2022–2023] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Nghệ An (THPT Chuyên Phan Bội Châu)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT Chuyên Phan Bội Châu và THPT Chuyên – Trường ĐH Vinh năm học 2022–2023 (Sở GD&ĐT Nghệ An), môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu (trắc nghiệm, chọn tiêu đề, nối, True/False/Not Given), viết lại câu; đề gốc 150 phút (không có phần nghe – đã bỏ phần nghe và phần viết thư, viết luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section B – Part 1. Câu 1–10. Từ vựng, ngữ pháp, đồng nghĩa – trái nghĩa và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section B – Part 2. Câu 1–10. Dạng đúng của từ: Managing change"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section B – Part 3. Câu 1–10. Tìm và sửa lỗi sai trong đoạn văn: Travelling by plane"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section C – Part 1. Câu 1–10. Đọc điền từ: You must remember this..."
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Part 2. Câu 1–10. Điền một từ vào đoạn văn: Language variety"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section C – Part 3. Câu 1–7. Đọc hiểu: Music at school"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Part 4. Câu 1–6. Đọc hiểu: Mobile phones and driving – chọn tiêu đề đoạn"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section C – Part 4. Câu 7–9. Đọc hiểu: Mobile phones and driving – nối nhận định với người / tổ chức"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section C – Part 4. Câu 10–13. Đọc hiểu: Mobile phones and driving – True / False / Not Given"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Section D – Part 1. Câu 1–3. Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Section D – Part 1. Câu 4–5. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}
