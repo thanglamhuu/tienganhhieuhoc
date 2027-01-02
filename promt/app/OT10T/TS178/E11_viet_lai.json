@@ -1,0 +1,117 @@
+{
+ "title": "Phần IX. Câu 1–6. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 1. The volunteers took that old lady to hospital in an ambulance twenty minutes ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "That old ______",
+   "answer": "That old lady was taken to hospital in an ambulance by the volunteers twenty minutes ago.",
+   "acceptedAnswers": [
+    "That old lady was taken to hospital in an ambulance by the volunteers twenty minutes ago.",
+    "lady was taken to hospital in an ambulance by the volunteers twenty minutes ago.",
+    "That old lady was taken to hospital by the volunteers in an ambulance twenty minutes ago.",
+    "lady was taken to hospital by the volunteers in an ambulance twenty minutes ago.",
+    "That old lady was taken to hospital in an ambulance twenty minutes ago by the volunteers.",
+    "lady was taken to hospital in an ambulance twenty minutes ago by the volunteers."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Phú Thọ (đề chính thức)\nTân ngữ 'That old lady' lên làm chủ ngữ của câu bị động quá khứ đơn 'was taken'. Cụm 'by the volunteers' thường đứng trước trạng từ thời gian 'twenty minutes ago'.",
+   "hint": "Chuyển sang câu bị động thì quá khứ đơn: 'was/were + V3/ed', giữ đúng trật tự trạng từ nơi chốn, cách thức và thời gian.",
+   "translation": "Dịch: Bà cụ đó đã được các tình nguyện viên đưa đến bệnh viện bằng xe cứu thương cách đây hai mươi phút."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “Are you coming with me now?” Mark said to Linda.",
+   "keyword": "",
+   "secondSentenceTemplate": "Mark asked ______",
+   "answer": "Mark asked Linda if she was coming with him then.",
+   "acceptedAnswers": [
+    "Mark asked Linda if she was coming with him then.",
+    "Linda if she was coming with him then.",
+    "Mark asked Linda whether she was coming with him then.",
+    "Linda whether she was coming with him then.",
+    "Mark asked Linda if she was coming with him at that time.",
+    "Linda if she was coming with him at that time.",
+    "Mark asked Linda whether she was coming with him at that time.",
+    "Linda whether she was coming with him at that time."
+   ],
+   "explanation": "Câu hỏi gián tiếp dạng Yes/No dùng 'if' hoặc 'whether' theo sau bởi trật tự câu khẳng định (S + V). Đổi 'are coming' -> 'was coming', 'me' -> 'him', 'now' -> 'then'.",
+   "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với 'if/whether', lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi đại từ/trạng từ.",
+   "translation": "Dịch: Mark hỏi Linda liệu lúc đó cô ấy có đi cùng anh ấy không."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Don't park your car here, or you will get a fine ticket.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If you park your car here, you will get a fine ticket.",
+   "acceptedAnswers": [
+    "If you park your car here, you will get a fine ticket.",
+    "you park your car here, you will get a fine ticket."
+   ],
+   "explanation": "Cấu trúc 'Mệnh đề mệnh lệnh, or + mệnh đề tương lai' tương đương câu điều kiện loại 1 khẳng định. Giữ thì hiện tại đơn ở mệnh đề 'if' và 'will get' ở mệnh đề chính.",
+   "hint": "Dùng câu điều kiện loại 1 'If + S + V(hiện tại đơn), S + will + V' để diễn tả cảnh báo.",
+   "translation": "Dịch: Nếu bạn đỗ xe ở đây, bạn sẽ bị phạt."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 4. I last used my laptop two weeks ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I haven't used my laptop for two weeks.",
+   "acceptedAnswers": [
+    "I haven't used my laptop for two weeks.",
+    "haven't used my laptop for two weeks.",
+    "I have not used my laptop for two weeks.",
+    "have not used my laptop for two weeks."
+   ],
+   "explanation": "Hành động chấm dứt ở mốc quá khứ 'two weeks ago' khi viết lại sang hiện tại hoàn thành phủ định sẽ dùng 'haven't/hasn't + V3/ed + for + khoảng thời gian'. Không dùng thêm 'last'.",
+   "hint": "Chuyển từ quá khứ đơn với 'last ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Tôi đã không dùng máy tính xách tay được hai tuần rồi."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 5. He is a more fluent English speaker than any other students in our school.",
+   "keyword": "",
+   "secondSentenceTemplate": "He speaks English ______",
+   "answer": "He speaks English more fluently than any other students in our school.",
+   "acceptedAnswers": [
+    "He speaks English more fluently than any other students in our school.",
+    "more fluently than any other students in our school.",
+    "He speaks English more fluently than any other students in our school do.",
+    "more fluently than any other students in our school do.",
+    "He speaks English more fluently than any other student in our school.",
+    "more fluently than any other student in our school.",
+    "He speaks English more fluently than any other student in our school does.",
+    "more fluently than any other student in our school does."
+   ],
+   "explanation": "Chuyển từ tính từ bổ nghĩa danh từ sang trạng từ bổ nghĩa động từ ('speaks English more fluently than...'). Sau 'any other' phải dùng danh từ đếm được số ít 'student'.",
+   "hint": "Đổi tính từ 'fluent' thành trạng từ 'fluently' để bổ nghĩa cho 'speaks English', giữ cấu trúc so sánh hơn.",
+   "translation": "Dịch: Anh ấy nói tiếng Anh lưu loát hơn bất kỳ học sinh nào khác trong trường chúng tôi."
+  },
+  {
+   "id": "e11_6",
+   "number": 6,
+   "firstSentence": "Câu 6. Despite his badly injured foot, he managed to walk home from school.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although his foot was badly injured, he managed to walk home from school.",
+   "acceptedAnswers": [
+    "Although his foot was badly injured, he managed to walk home from school.",
+    "his foot was badly injured, he managed to walk home from school.",
+    "Although he had a badly injured foot, he managed to walk home from school.",
+    "he had a badly injured foot, he managed to walk home from school."
+   ],
+   "explanation": "Sau 'Although' là một mệnh đề đầy đủ có chủ ngữ và động từ chia thì. Có thể tách riêng chủ ngữ 'his foot' hoặc giữ chủ ngữ 'he' với động từ 'had'.",
+   "hint": "Chuyển cụm danh từ sau 'Despite' thành mệnh đề nhượng bộ 'Although + S + V' ở thì quá khứ đơn.",
+   "translation": "Dịch: Mặc dù bàn chân bị thương nặng, anh ấy vẫn xoay xở đi bộ từ trường về nhà."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "title": "Câu 29–36. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ cho sẵn thành câu hoàn chỉnh, có nghĩa (phần đầu câu đã cho sẵn).",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 29. wishes / well / he / could speak / English / He /.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He wishes he could speak English well.",
+   "acceptedAnswers": [
+    "He wishes he could speak English well.",
+    "wishes he could speak English well."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bạc Liêu (đề chính thức, mã đề 201, thi ngày 23/5/2024)\nĐộng từ 'wishes' đi với mệnh đề lùi thì dùng 'could + V' thể hiện mong ước về năng lực ở hiện tại. Trạng từ 'well' đặt cuối mệnh đề.",
+   "hint": "Dùng cấu trúc 'wish + S + could + V (nguyên mẫu)' để diễn tả điều ước không có thật ở hiện tại.",
+   "translation": "Dịch: Anh ấy ước rằng mình có thể nói tiếng Anh giỏi."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 30. Peter/ She/ why /he /asked /was /for /late /school/.",
+   "keyword": "",
+   "secondSentenceTemplate": "She ______",
+   "answer": "She asked Peter why he was late for school.",
+   "acceptedAnswers": [
+    "She asked Peter why he was late for school.",
+    "asked Peter why he was late for school."
+   ],
+   "explanation": "Trong câu hỏi gián tiếp, trật tự từ trở về dạng khẳng định (S + V) và động từ lùi thì quá khứ đơn ('was'). Không đảo trợ động từ như câu hỏi trực tiếp.",
+   "hint": "Dùng câu tường thuật với 'asked + tân ngữ + từ để hỏi (why) + S + V (lùi thì)'.",
+   "translation": "Dịch: Cô ấy hỏi Peter tại sao cậu ấy đi học muộn."
+  },
+  {
+   "id": "e4_3",
+   "number": 3,
+   "firstSentence": "Câu 31. using / bulbs / energy-saving / about / instead of / 100-watt light bulbs / What /?",
+   "keyword": "",
+   "secondSentenceTemplate": "What ______",
+   "answer": "What about using energy-saving bulbs instead of 100-watt light bulbs?",
+   "acceptedAnswers": [
+    "What about using energy-saving bulbs instead of 100-watt light bulbs?",
+    "about using energy-saving bulbs instead of 100-watt light bulbs?"
+   ],
+   "explanation": "Cụm 'What about + V-ing' dùng để đề xuất một hành động, đi kèm 'instead of' để chỉ sự thay thế. Giữ đúng thứ tự tính từ ghép và cụm danh từ.",
+   "hint": "Dùng cấu trúc gợi ý 'What about + V-ing' kết hợp 'instead of + N'.",
+   "translation": "Dịch: Thế còn việc dùng bóng đèn tiết kiệm điện thay cho bóng đèn 100 watt thì sao?"
+  },
+  {
+   "id": "e4_4",
+   "number": 4,
+   "firstSentence": "Câu 32. pleased/ you/ hard/ am/ at/ that/ I/ school/ work/.",
+   "keyword": "",
+   "secondSentenceTemplate": "I ______",
+   "answer": "I am pleased that you work hard at school.",
+   "acceptedAnswers": [
+    "I am pleased that you work hard at school.",
+    "am pleased that you work hard at school."
+   ],
+   "explanation": "Cấu trúc 'S + be + pleased + that-clause' diễn tả sự hài lòng về một sự việc. Mệnh đề sau 'that' chia ở thì hiện tại đơn để nêu thực tế.",
+   "hint": "Dùng cấu trúc tính từ chỉ cảm xúc 'be pleased + that + mệnh đề'.",
+   "translation": "Dịch: Tôi rất vui vì bạn chăm chỉ học tập ở trường."
+  },
+  {
+   "id": "e4_5",
+   "number": 5,
+   "firstSentence": "Câu 33. like / What / for / you / would / dinner /?",
+   "keyword": "",
+   "secondSentenceTemplate": "What ______",
+   "answer": "What would you like for dinner?",
+   "acceptedAnswers": [
+    "What would you like for dinner?",
+    "would you like for dinner?"
+   ],
+   "explanation": "Cụm 'would like' là cách nói lịch sự của 'want', khi đặt câu hỏi thì đảo 'would' lên trước chủ ngữ 'you'. Giới từ 'for' đứng trước tên bữa ăn.",
+   "hint": "Dùng câu hỏi lời mời/đề nghị lịch sự với 'What would you like + for + bữa ăn?'.",
+   "translation": "Dịch: Bạn muốn ăn gì cho bữa tối?"
+  },
+  {
+   "id": "e4_6",
+   "number": 6,
+   "firstSentence": "Câu 34. They/ to / classroom/ be/ the / outside/ prefer/.",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They prefer to be outside the classroom.",
+   "acceptedAnswers": [
+    "They prefer to be outside the classroom.",
+    "prefer to be outside the classroom."
+   ],
+   "explanation": "Động từ 'prefer' có thể đi với 'to be' để diễn tả sở thích ở một trạng thái hoặc vị trí cụ thể. Cụm 'outside the classroom' giữ nguyên trật tự.",
+   "hint": "Dùng cấu trúc 'prefer + to V' (hoặc 'prefer + V-ing') kèm cụm trạng ngữ chỉ nơi chốn.",
+   "translation": "Dịch: Họ thích ở bên ngoài lớp học."
+  },
+  {
+   "id": "e4_7",
+   "number": 7,
+   "firstSentence": "Câu 35. we/ the/ If /water/, /we /pollute /will /no /fresh/have/water /to /use/.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If we pollute the water, we will have no fresh water to use.",
+   "acceptedAnswers": [
+    "If we pollute the water, we will have no fresh water to use.",
+    "we pollute the water, we will have no fresh water to use."
+   ],
+   "explanation": "Câu điều kiện loại 1 diễn tả tình huống có thể xảy ra ở hiện tại hoặc tương lai. Mệnh đề chính dùng 'will have' và cụm 'no + N + to V'.",
+   "hint": "Dùng câu điều kiện loại 1: 'If + S + V (hiện tại đơn), S + will + V (nguyên mẫu)'.",
+   "translation": "Dịch: Nếu chúng ta làm ô nhiễm nguồn nước, chúng ta sẽ không có nước sạch để dùng."
+  },
+  {
+   "id": "e4_8",
+   "number": 8,
+   "firstSentence": "Câu 36. reaches/ called/ tropical/ per/ typhoon/ storm/ it/ kilometers/ a/ a/ is/ 120/ When/ Asia/ hour/,/ in/.",
+   "keyword": "",
+   "secondSentenceTemplate": "When ______",
+   "answer": "When a tropical storm reaches 120 kilometers per hour, it is called a typhoon in Asia.",
+   "acceptedAnswers": [
+    "When a tropical storm reaches 120 kilometers per hour, it is called a typhoon in Asia.",
+    "a tropical storm reaches 120 kilometers per hour, it is called a typhoon in Asia.",
+    "When a tropical storm reaches 120 kilometers per hour, in Asia it is called a typhoon.",
+    "a tropical storm reaches 120 kilometers per hour, in Asia it is called a typhoon."
+   ],
+   "explanation": "Mệnh đề 'When' nêu điều kiện/thời điểm ở hiện tại đơn ('reaches'), mệnh đề chính dùng bị động 'is called' để chỉ tên gọi. Trạng ngữ chỉ nơi chốn đặt cuối câu hoặc trước tân ngữ/chủ ngữ phù hợp.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ thời gian với 'When' kết hợp câu bị động thì hiện tại đơn.",
+   "translation": "Dịch: Khi một cơn bão nhiệt đới đạt vận tốc 120 km mỗi giờ, ở châu Á nó được gọi là bão (typhoon)."
+  }
+ ]
+}

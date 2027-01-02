@@ -1,0 +1,79 @@
+{
+ "title": "Câu 29–32. Viết lại câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, dùng từ cho sẵn trong ngoặc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 29. Peter is too young to drive a car. (ENOUGH)",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter ______",
+   "answer": "Peter is not old enough to drive a car.",
+   "acceptedAnswers": [
+    "Peter is not old enough to drive a car.",
+    "is not old enough to drive a car.",
+    "Peter isn't old enough to drive a car.",
+    "isn't old enough to drive a car.",
+    "Peter isn’t old enough to drive a car.",
+    "isn’t old enough to drive a car."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Ninh Thuận (đề chính thức, thi ngày 1/6/2024)\nCấu trúc 'to be + not + adj + enough + to V' tương đương với 'too + trái nghĩa + to V'. Ở đây 'young' đổi thành 'old' và thêm 'not'.",
+   "hint": "Dùng cấu trúc phủ định với 'enough' và tính từ trái nghĩa để diễn đạt không đủ tuổi làm gì.",
+   "translation": "Dịch: Peter không đủ tuổi để lái ô tô."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 30. Although the weather was terrible, we had a good time. (IN SPITE OF)",
+   "keyword": "",
+   "secondSentenceTemplate": "In spite of ______",
+   "answer": "In spite of the terrible weather, we had a good time.",
+   "acceptedAnswers": [
+    "In spite of the terrible weather, we had a good time.",
+    "the terrible weather, we had a good time.",
+    "In spite of the weather being terrible, we had a good time.",
+    "the weather being terrible, we had a good time.",
+    "In spite of the fact that the weather was terrible, we had a good time.",
+    "the fact that the weather was terrible, we had a good time."
+   ],
+   "explanation": "'In spite of' đi với danh từ/cụm danh từ (hoặc 'the fact that + mệnh đề') để chỉ sự tương phản. Khi chuyển từ mệnh đề 'Although', ta rút gọn thành cụm danh từ hoặc giữ mệnh đề sau 'the fact that'.",
+   "hint": "Dùng cụm giới từ chỉ sự nhượng bộ theo sau bởi cụm danh từ, V-ing hoặc 'the fact that + mệnh đề'.",
+   "translation": "Dịch: Mặc dù thời tiết tệ, chúng tôi vẫn có khoảng thời gian vui vẻ."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 31. Do your parents allow you to watch TV late at night? (LET)",
+   "keyword": "",
+   "secondSentenceTemplate": "Do your parents ______",
+   "answer": "Do your parents let you watch TV late at night?",
+   "acceptedAnswers": [
+    "Do your parents let you watch TV late at night?",
+    "let you watch TV late at night?"
+   ],
+   "explanation": "'Allow somebody to do something' đồng nghĩa với 'let somebody do something'. Sau 'let', động từ theo sau ở dạng nguyên mẫu không 'to'.",
+   "hint": "Dùng động từ chỉ sự cho phép theo sau bởi tân ngữ và động từ nguyên mẫu không 'to'.",
+   "translation": "Dịch: Bố mẹ bạn có cho bạn xem TV muộn vào ban đêm không?"
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 32. I don’t have a map, so I can’t show you the way. (IF)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I had a map, I could show you the way.",
+   "acceptedAnswers": [
+    "If I had a map, I could show you the way.",
+    "I had a map, I could show you the way.",
+    "If I had a map, I would be able to show you the way.",
+    "I had a map, I would be able to show you the way.",
+    "If I had a map, I could show the way.",
+    "I had a map, I could show the way."
+   ],
+   "explanation": "Câu gốc ở hiện tại đơn phủ định nên chuyển sang câu điều kiện loại 2: 'If + S + V2/ed, S + could/would + V'. Trong đáp án đã cho có lặp lại phương án dùng 'could'.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định một tình huống trái với hiện tại.",
+   "translation": "Dịch: Nếu tôi có bản đồ, tôi có thể chỉ đường cho bạn."
+  }
+ ]
+}

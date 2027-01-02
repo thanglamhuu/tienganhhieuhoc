@@ -1,0 +1,73 @@
+{
+ "title": "Part 5 (câu 1–4). Hoàn thành câu (không quá 4 từ)",
+ "type": "word_bank_gap_fill",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa không đổi, dùng KHÔNG QUÁ BỐN từ.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e5_1",
+   "sentence": "Câu 1. People believe that the man escaped in a stolen car.\n→ It [gap] the man escaped in a stolen car.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is believed that"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bình Định (đề chính thức, thi ngày 4/6/2024) Câu chủ động có động từ tường thuật 'believe' nên khi chuyển sang bị động với 'It' ta dùng 'It is believed that'."
+    }
+   ],
+   "hint": "Dùng cấu trúc bị động giả định với chủ ngữ giả It và liên từ nối mệnh đề.",
+   "translation": "Dịch: Người ta tin rằng người đàn ông đó đã tẩu thoát trên một chiếc xe bị đánh cắp."
+  },
+  {
+   "id": "e5_2",
+   "sentence": "Câu 2. Tom has watched a very interesting film.\n→ The film [gap] is very interesting.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "which Tom has watched",
+      "that Tom has watched",
+      "Tom has watched"
+     ],
+     "explanation": "'The film' là tân ngữ của 'watched', nên có thể dùng 'which/that' hoặc lược bỏ đại từ quan hệ."
+    }
+   ],
+   "hint": "Dùng mệnh đề quan hệ xác định (có thể rút gọn/lược đại từ) để bổ nghĩa cho danh từ chỉ vật.",
+   "translation": "Dịch: Bộ phim mà Tom đã xem rất thú vị."
+  },
+  {
+   "id": "e5_3",
+   "sentence": "Câu 3. I don’t have her phone number, so I can’t tell you.\n→ If I [gap], I could tell you.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "had her phone number",
+      "had her number"
+     ],
+     "explanation": "Mệnh đề chính dùng 'could tell' và tình huống gốc ở hiện tại đơn phủ định nên vế 'If' dùng thì quá khứ đơn 'had'."
+    }
+   ],
+   "hint": "Nhận diện câu điều kiện loại 2 trái với hiện tại để chia động từ ở vế 'If'.",
+   "translation": "Dịch: Nếu tôi có số điện thoại của cô ấy, tôi đã có thể nói cho bạn biết."
+  },
+  {
+   "id": "e5_4",
+   "sentence": "Câu 4. “I will travel around the world in the future,” my brother said.\n→ My brother said [gap] around the world in the future.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "that he would travel",
+      "he would travel"
+     ],
+     "explanation": "Trong câu tường thuật, 'I will travel' lùi thì thành '(that) he would travel' để khớp với chủ ngữ 'my brother'."
+    }
+   ],
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: lùi thì 'will' và đổi đại từ nhân xưng cho phù hợp.",
+   "translation": "Dịch: Anh/em trai tôi nói rằng anh/cậu ấy sẽ đi du lịch vòng quanh thế giới trong tương lai."
+  }
+ ]
+}

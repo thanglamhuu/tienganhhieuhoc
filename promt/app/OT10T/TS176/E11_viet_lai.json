@@ -1,0 +1,45 @@
+{
+ "title": "Câu 69–70. Nối câu dùng từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Nối hai câu thành một câu, dùng từ cho sẵn trong ngoặc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 69. The roads were slippery. We had to drive slowly. (BECAUSE OF)",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We had to drive slowly because of the slippery roads.",
+   "acceptedAnswers": [
+    "We had to drive slowly because of the slippery roads.",
+    "had to drive slowly because of the slippery roads.",
+    "We had to drive slowly because of the roads being slippery.",
+    "had to drive slowly because of the roads being slippery."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Lào Cai (đề chính thức, thi ngày 5/6/2024)\n'Because of' không đi trực tiếp với mệnh đề mà cần danh từ/cụm danh từ ('the slippery roads') hoặc cấu trúc sở hữu/tân ngữ + V-ing ('the roads being slippery'). Khi chuyển sang cụm danh từ, tính từ 'slippery' đứng trước danh từ 'roads'.",
+   "hint": "Dùng 'because of' theo sau bởi cụm danh từ hoặc danh động từ (V-ing) để chỉ nguyên nhân.",
+   "translation": "Dịch: Chúng tôi đã phải lái xe chậm vì đường trơn trượt."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 70. This stadium was built last year. The stadium can hold 90.000 people. (WHICH)",
+   "keyword": "",
+   "secondSentenceTemplate": "This stadium ______",
+   "answer": "This stadium, which can hold 90.000 people, was built last year.",
+   "acceptedAnswers": [
+    "This stadium, which can hold 90.000 people, was built last year.",
+    ", which can hold 90.000 people, was built last year.",
+    "This stadium, which can hold 90,000 people, was built last year.",
+    ", which can hold 90,000 people, was built last year.",
+    "This stadium, which was built last year, can hold 90.000 people.",
+    ", which was built last year, can hold 90.000 people.",
+    "This stadium, which was built last year, can hold 90,000 people.",
+    ", which was built last year, can hold 90,000 people."
+   ],
+   "explanation": "Vì 'This stadium' đã xác định rõ nên mệnh đề quan hệ chứa 'which' phải có hai dấu phẩy ngăn cách. Bạn có thể chọn một ý làm mệnh đề chính và đưa ý còn lại vào giữa hai dấu phẩy.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với ', which ...,' để bổ sung thông tin cho danh từ riêng/xác định.",
+   "translation": "Dịch: Sân vận động này, nơi có thể chứa 90.000 người, được xây dựng vào năm ngoái."
+  }
+ ]
+}

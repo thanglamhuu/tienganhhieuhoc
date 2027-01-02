@@ -39,4 +39,5 @@ def card(out,c1,c2,acc,tag,title,sub,chips,big):
 o='E:/eng/srcEng/public/img/thumb/'
 card(o+'ot10_luyen_de.jpg',(6,78,59),(13,148,136),(245,158,11),'ĐẠI TRÀ · LUYỆN ĐỀ',[('Ôn thi vào 10',80),('Luyện đề Tiếng Anh',58)],'Làm như thi thật · chấm thang 10 · giải thích từng câu',['Đề các tỉnh 2021–2027','Bộ đề luyện','Theo dạng bài'],'ĐỀ THI')
 card(o+'ot10_chuyen_de.jpg',(30,27,75),(79,70,229),(236,72,153),'30 CHUYÊN ĐỀ',[('Ôn thi vào 10',80),('Tiếng Anh theo chuyên đề',52)],'Lý thuyết dễ hiểu · bài tập có gợi ý và giải thích',['Ngữ âm','Ngữ pháp','Từ vựng','Đọc hiểu','Viết lại câu'],'CHUYÊN ĐỀ')
+card(o+'ot10_truong_chuyen.jpg',(76,5,25),(190,18,60),(234,179,8),'TRƯỜNG CHUYÊN',[('Ôn thi vào 10',80),('Tiếng Anh Trường Chuyên',52)],'Đề các tỉnh · chấm thang 10 · giải thích từng câu',['Tiếng Anh chung','Tiếng Anh chuyên','Đề chính thức'],'ĐỀ CHUYÊN')
 print('ok')

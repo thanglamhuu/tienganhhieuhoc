@@ -1,0 +1,27 @@
+{
+ "lesson": "[Bạc Liêu] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bạc Liêu (mã đề 201)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh (không chuyên) tỉnh Bạc Liêu năm học 2024–2025 (mã đề 201, thi ngày 23/5/2024): 24 câu trắc nghiệm, 4 câu trả lời câu hỏi đọc hiểu, 8 câu sắp xếp từ thành câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–16. Hoàn thành câu"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–24. Đọc điền từ: Free time in Australia"
+  },
+  {
+   "file": "E3_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 25–28. Đọc hiểu, trả lời câu hỏi: The Internet"
+  },
+  {
+   "file": "E4_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–36. Sắp xếp từ thành câu"
+  }
+ ]
+}

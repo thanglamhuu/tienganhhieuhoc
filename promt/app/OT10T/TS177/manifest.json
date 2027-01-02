@@ -1,0 +1,57 @@
+{
+ "lesson": "[Ninh Thuận] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Ninh Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Ninh Thuận năm học 2024–2025 (thi ngày 1/6/2024): 28 câu trắc nghiệm, 8 câu viết lại câu, 90 phút (bỏ câu viết email).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 2. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3. Từ đồng nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 4–9. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 10–12. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 13–20. Đọc điền từ: Television"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Đọc hiểu: Solar energy"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Đọc biển báo, thông báo, tin nhắn"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 29–32. Viết lại câu dùng từ cho sẵn"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "lesson": "[Phú Yên] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Phú Yên",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Phú Yên năm học 2024–2025 (thi ngày 02/6/2024): 28 câu trắc nghiệm, 4 câu biến đổi từ, 4 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 5–8. Biến đổi từ"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 9–20. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–24. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–28. Đọc điền từ: Floods – Earth's common and destructive threat"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–32. Đọc hiểu: Travel enjoyment"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

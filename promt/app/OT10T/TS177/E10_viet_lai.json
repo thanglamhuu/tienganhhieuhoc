@@ -1,0 +1,73 @@
+{
+ "title": "Câu 33–36. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 33. They built a supermarket near the airport last year.",
+   "keyword": "",
+   "secondSentenceTemplate": "A supermarket ______",
+   "answer": "A supermarket was built near the airport last year.",
+   "acceptedAnswers": [
+    "A supermarket was built near the airport last year.",
+    "was built near the airport last year.",
+    "A supermarket was built near the airport by them last year.",
+    "was built near the airport by them last year."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Ninh Thuận (đề chính thức, thi ngày 1/6/2024)\nCâu bị động quá khứ đơn có cấu trúc 'S + was/were + V3/ed'. Khi chủ ngữ chủ động là 'they' không xác định rõ, có thể lược bỏ 'by them'.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang thể bị động tương ứng.",
+   "translation": "Dịch: Một siêu thị đã được xây gần sân bay vào năm ngoái."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 34. The boys said, “We have to try our best to win the match.”",
+   "keyword": "",
+   "secondSentenceTemplate": "The boys said ______",
+   "answer": "The boys said they had to try their best to win the match.",
+   "acceptedAnswers": [
+    "The boys said they had to try their best to win the match.",
+    "they had to try their best to win the match.",
+    "The boys said that they had to try their best to win the match.",
+    "that they had to try their best to win the match."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ ('said'), ta lùi thì 'have to' thành 'had to' và đổi 'we/our' thành 'they/their'. Từ nối 'that' có thể giữ hoặc lược bỏ.",
+   "hint": "Chuyển lời nói trực tiếp sang câu gián tiếp, lùi thì và đổi đại từ/tính từ sở hữu.",
+   "translation": "Dịch: Các bạn nam nói rằng họ phải cố gắng hết sức để thắng trận đấu."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 35. Julia has worked for this company for six years.",
+   "keyword": "",
+   "secondSentenceTemplate": "Julia started ______",
+   "answer": "Julia started working for this company six years ago.",
+   "acceptedAnswers": [
+    "Julia started working for this company six years ago.",
+    "working for this company six years ago.",
+    "Julia started to work for this company six years ago.",
+    "to work for this company six years ago."
+   ],
+   "explanation": "Hiện tại hoàn thành với 'for + khoảng thời gian' tương đương 'started + V-ing/to V + khoảng thời gian + ago'. Cả 'working' và 'to work' đều đúng sau 'started'.",
+   "hint": "Dùng quá khứ đơn với mốc thời gian 'ago' để diễn đạt thời điểm bắt đầu hành động.",
+   "translation": "Dịch: Julia bắt đầu làm việc cho công ty này cách đây sáu năm."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 36. My friend has decided to buy a bicycle. His motorbike was stolen last week.",
+   "keyword": "",
+   "secondSentenceTemplate": "My friend, whose ______",
+   "answer": "My friend, whose motorbike was stolen last week, has decided to buy a bicycle.",
+   "acceptedAnswers": [
+    "My friend, whose motorbike was stolen last week, has decided to buy a bicycle.",
+    "motorbike was stolen last week, has decided to buy a bicycle."
+   ],
+   "explanation": "'Whose' thay thế cho tính từ sở hữu 'his' để nối hai câu có cùng chủ thể. Vì 'My friend' đã xác định rõ nên mệnh đề quan hệ được tách bằng dấu phẩy.",
+   "hint": "Dùng mệnh đề quan hệ không xác định với đại từ quan hệ chỉ sự sở hữu nằm giữa hai dấu phẩy.",
+   "translation": "Dịch: Bạn tôi, người bị mất xe máy vào tuần trước, đã quyết định mua một chiếc xe đạp."
+  }
+ ]
+}

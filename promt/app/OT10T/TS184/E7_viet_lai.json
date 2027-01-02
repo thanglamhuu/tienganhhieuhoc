@@ -1,0 +1,77 @@
+{
+ "title": "Phần IV – Câu 1–4. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu theo yêu cầu trong ngoặc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 1. He bought a lot of books. They are about well-known football players in the world. (Combine the sentences, using Relative clause)",
+   "keyword": "",
+   "secondSentenceTemplate": "He bought ______",
+   "answer": "He bought a lot of books which are about well-known football players in the world.",
+   "acceptedAnswers": [
+    "He bought a lot of books which are about well-known football players in the world.",
+    "a lot of books which are about well-known football players in the world.",
+    "He bought a lot of books that are about well-known football players in the world.",
+    "a lot of books that are about well-known football players in the world."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bà Rịa – Vũng Tàu (đề chính thức, bài thi môn Tiếng Anh chung)\nNối hai câu bằng mệnh đề quan hệ dùng \"which\" hoặc \"that\" thay cho \"They\" để bổ sung thông tin cho \"a lot of books\". Giữ nguyên thì hiện tại đơn \"are\" vì nêu sự thật/nội dung sách.",
+   "hint": "Dùng mệnh đề quan hệ xác định với đại từ quan hệ chỉ vật ngay sau danh từ \"books\".",
+   "translation": "Dịch: Anh ấy đã mua rất nhiều cuốn sách viết về các cầu thủ bóng đá nổi tiếng trên thế giới."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Mr. Andrew said, “Robots will help people with this kind of work”. (Complete the sentence, using Reported speech)",
+   "keyword": "",
+   "secondSentenceTemplate": "Mr. Andrew said ______",
+   "answer": "Mr. Andrew said that robots would help people with that kind of work.",
+   "acceptedAnswers": [
+    "Mr. Andrew said that robots would help people with that kind of work.",
+    "that robots would help people with that kind of work.",
+    "Mr. Andrew said robots would help people with that kind of work.",
+    "robots would help people with that kind of work."
+   ],
+   "explanation": "Động từ tường thuật \"said\" ở quá khứ nên lùi thì \"will help\" thành \"would help\". Đồng thời đổi đại từ chỉ định \"this\" thành \"that\" trong \"that kind of work\".",
+   "hint": "Chuyển câu gián tiếp bằng cách lùi thì \"will\" thành \"would\" và đổi \"this\" thành \"that\".",
+   "translation": "Dịch: Ông Andrew nói rằng rô-bốt sẽ giúp con người làm loại công việc đó."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 3. I don’t have a camera. I can’t take photos of the castle. (Combine the sentences, using Conditional sentence – Type 2)",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If I had a camera, I could take photos of the castle.",
+   "acceptedAnswers": [
+    "If I had a camera, I could take photos of the castle.",
+    "I had a camera, I could take photos of the castle.",
+    "If I had a camera, I would be able to take photos of the castle.",
+    "I had a camera, I would be able to take photos of the castle.",
+    "If I had a camera, I would take photos of the castle.",
+    "I had a camera, I would take photos of the castle."
+   ],
+   "explanation": "Tình huống gốc ở hiện tại đơn phủ định nên viết lại bằng câu điều kiện loại 2 với \"had\" ở mệnh đề If. Mệnh đề chính dùng \"could\" (hoặc \"would/would be able to\") để diễn tả khả năng.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định điều trái với hiện tại: \"If + S + V2/ed, S + would/could + V\".",
+   "translation": "Dịch: Nếu tôi có máy ảnh, tôi đã có thể chụp ảnh lâu đài."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 4. People know that Jack was surprised by what happened. (Complete the sentence, using the word “aback”)",
+   "keyword": "",
+   "secondSentenceTemplate": "Jack ______",
+   "answer": "Jack is known to have been taken aback by what happened.",
+   "acceptedAnswers": [
+    "Jack is known to have been taken aback by what happened.",
+    "is known to have been taken aback by what happened.",
+    "Jack is known to have been taken aback by what had happened.",
+    "is known to have been taken aback by what had happened."
+   ],
+   "explanation": "Vì hành động bị bất ngờ (\"was surprised\" / \"taken aback\") xảy ra trước thời điểm được biết (\"know\"), dùng \"to have been taken aback\". Cụm \"taken aback\" giữ đúng nghĩa ngạc nhiên của đề bài.",
+   "hint": "Dùng bị động tường thuật \"S + be known + to have been + V3/ed\" kết hợp thành ngữ \"take aback\".",
+   "translation": "Dịch: Người ta biết rằng Jack đã bị bất ngờ trước những gì đã xảy ra."
+  }
+ ]
+}

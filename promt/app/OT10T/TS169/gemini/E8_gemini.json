@@ -1,0 +1,78 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển câu chủ động \"They told me...\" sang thể bị động với chủ ngữ \"I\".",
+  "explain": [
+   "Động từ \"told\" ở quá khứ đơn chuyển sang bị động là \"was told\", có thể giữ hoặc lược \"that\" trước mệnh đề phụ."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi được cho biết rằng dự án đã kết thúc."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Lùi thì hiện tại tiếp diễn và đổi đại từ khi chuyển sang câu gián tiếp với \"told me\".",
+  "explain": [
+   "Đổi \"I\" thành \"he\" và lùi \"am listening\" thành \"was listening\" theo quy tắc câu tường thuật."
+  ],
+  "alt": [
+   [
+    "that he was listening"
+   ]
+  ],
+  "vi": "Anh ấy bảo với tôi rằng anh ấy đang nghe nhạc."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng cấu trúc diễn tả thói quen trong quá khứ không còn ở hiện tại: S + used to + V.",
+  "explain": [
+   "\"Doesn't now write\" ở hiện tại đối lập với thói quen cũ nên dùng \"used to\" theo sau là động từ nguyên mẫu \"write home\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Anna từng viết thư về nhà mỗi tuần một lần."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Sau \"suggest\" khi rủ rê chung thường dùng danh động từ (V-ing).",
+  "explain": [
+   "Cấu trúc \"suggest + V-ing\" diễn đạt lời đề nghị; chuyển \"go out for\" thành \"going out for\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tôi đề nghị ra ngoài uống gì đó."
+ },
+ {
+  "n": 5,
+  "check": "Đáp án có biến thể dư dấu phẩy cuối chỗ trống (\"weather was fine,/\").",
+  "hint": "Tình huống trái với hiện tại dùng câu điều kiện loại 2 với động từ to be dạng quá khứ giả định.",
+  "explain": [
+   "Câu gốc ở hiện tại đơn phủ định nên viết lại bằng điều kiện loại 2: \"If + S + were/was + adj, S + could/would + V\"."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Nếu thời tiết đẹp thì chúng ta đã có thể ra ngoài."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Chuyển \"started ... ago\" sang thì hiện tại hoàn thành với giới từ chỉ khoảng thời gian \"for\".",
+  "explain": [
+   "Hành động bắt đầu trong quá khứ và kéo dài đến hiện tại dùng \"have + V3/ed\", kết hợp \"for + seven years\"."
+  ],
+  "alt": [
+   [
+    "been learning English for"
+   ]
+  ],
+  "vi": "Tôi đã học tiếng Anh được bảy năm."
+ }
+]

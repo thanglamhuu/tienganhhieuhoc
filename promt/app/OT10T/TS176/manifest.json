@@ -1,0 +1,62 @@
+{
+ "lesson": "[Lào Cai] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Lào Cai",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Lào Cai năm học 2024–2025 (thi ngày 5/6/2024): 65 câu trắc nghiệm, 5 câu viết lại và nối câu, 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–39. Hoàn thành câu"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 40–41. Giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 42–43. Từ đồng nghĩa"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 44–45. Từ trái nghĩa"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Tìm lỗi sai"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–55. Đọc thông báo, tin nhắn"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 56–60. Đọc điền từ: Camping"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 61–65. Đọc hiểu: Healthy lifestyle"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 66–68. Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 69–70. Nối câu dùng từ cho sẵn"
+  }
+ ]
+}

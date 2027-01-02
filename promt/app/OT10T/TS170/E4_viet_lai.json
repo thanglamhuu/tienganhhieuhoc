@@ -1,0 +1,37 @@
+{
+ "title": "Part 4 (câu 1–2). Tìm và sửa lỗi sai",
+ "type": "key_word_transformation",
+ "instruction": "Mỗi câu có một lỗi sai. Viết lại câu đúng.",
+ "questions": [
+  {
+   "id": "e4_1",
+   "number": 1,
+   "firstSentence": "Câu 1. My mother has already prepared dinner when I came home last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "My mother ______",
+   "answer": "My mother had already prepared dinner when I came home last night.",
+   "acceptedAnswers": [
+    "My mother had already prepared dinner when I came home last night.",
+    "had already prepared dinner when I came home last night."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bình Định (đề chính thức, thi ngày 4/6/2024) · Lỗi: has → had (hành động xảy ra trước một hành động quá khứ).\nTrong câu có mốc quá khứ đơn \"came home last night\", nên hành động chuẩn bị bữa tối xảy ra trước đó phải chia ở thì quá khứ hoàn thành (had + V3/ed).",
+   "hint": "Dùng thì quá khứ hoàn thành để diễn tả một hành động đã hoàn tất trước một hành động quá khứ đơn khác.",
+   "translation": "Dịch: Mẹ tôi đã chuẩn bị xong bữa tối khi tôi về nhà tối qua."
+  },
+  {
+   "id": "e4_2",
+   "number": 2,
+   "firstSentence": "Câu 2. London includes a wide range of peoples, cultures, and religions than many other places.",
+   "keyword": "",
+   "secondSentenceTemplate": "London ______",
+   "answer": "London includes a wider range of peoples, cultures, and religions than many other places.",
+   "acceptedAnswers": [
+    "London includes a wider range of peoples, cultures, and religions than many other places.",
+    "includes a wider range of peoples, cultures, and religions than many other places."
+   ],
+   "explanation": "Lỗi: wide → wider (so sánh hơn với than).\nKhi có liên từ so sánh \"than\", tính từ \"wide\" cần chuyển sang dạng so sánh hơn là \"wider\" để tạo cấu trúc so sánh hơn (wider ... than).",
+   "hint": "Dùng dạng so sánh hơn của tính từ ngắn trước \"than\" để so sánh mức độ đa dạng.",
+   "translation": "Dịch: London có nhiều dân tộc, nền văn hóa và tôn giáo đa dạng hơn nhiều nơi khác."
+  }
+ ]
+}

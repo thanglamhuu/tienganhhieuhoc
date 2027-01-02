@@ -1,0 +1,179 @@
+{
+ "title": "Câu 36–45. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần nhất với câu gốc, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 36. Peter started learning Vietnamese 9 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "Peter has ______",
+   "answer": "Peter has learnt Vietnamese for 9 years.",
+   "acceptedAnswers": [
+    "Peter has learnt Vietnamese for 9 years.",
+    "learnt Vietnamese for 9 years.",
+    "Peter has learned Vietnamese for 9 years.",
+    "learned Vietnamese for 9 years.",
+    "Peter has been learning Vietnamese for 9 years.",
+    "been learning Vietnamese for 9 years.",
+    "Peter has learnt Vietnamese for nine years.",
+    "learnt Vietnamese for nine years.",
+    "Peter has learned Vietnamese for nine years.",
+    "learned Vietnamese for nine years.",
+    "Peter has been learning Vietnamese for nine years.",
+    "been learning Vietnamese for nine years."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ngãi (đề chính thức, thi ngày 07/6/2024)\nCấu trúc 'S + started + V-ing + khoảng thời gian + ago' viết lại thành 'S + have/has + V3/ed (hoặc been V-ing) + for + khoảng thời gian'. Vì ngữ cảnh nhấn mạnh quá trình học kéo dài nên cả hai dạng hoàn thành đều chấp nhận được.",
+   "hint": "Chuyển từ quá khứ đơn với 'started ... ago' sang hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for'.",
+   "translation": "Dịch: Peter đã học tiếng Việt được 9 năm."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 37. The boys and the girls redecorated the Christmas tree last night.",
+   "keyword": "",
+   "secondSentenceTemplate": "The Christmas tree ______",
+   "answer": "The Christmas tree was redecorated by the boys and the girls last night.",
+   "acceptedAnswers": [
+    "The Christmas tree was redecorated by the boys and the girls last night.",
+    "was redecorated by the boys and the girls last night.",
+    "The Christmas tree was redecorated last night by the boys and the girls.",
+    "was redecorated last night by the boys and the girls."
+   ],
+   "explanation": "Tân ngữ 'The Christmas tree' đưa lên làm chủ ngữ, động từ 'redecorated' đổi thành 'was redecorated' và tác nhân đặt sau 'by'. Trạng ngữ thời gian 'last night' có thể đứng cuối câu hoặc trước cụm 'by...'.",
+   "hint": "Chuyển câu chủ động thì quá khứ đơn sang câu bị động với 'was + V3/ed'.",
+   "translation": "Dịch: Cây thông Noel đã được các bạn nam và các bạn nữ trang trí lại tối qua."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 38. John was so busy that he couldn't go to the party.",
+   "keyword": "",
+   "secondSentenceTemplate": "John was too ______",
+   "answer": "John was too busy to go to the party.",
+   "acceptedAnswers": [
+    "John was too busy to go to the party.",
+    "busy to go to the party."
+   ],
+   "explanation": "Khi hai mệnh đề cùng chủ ngữ và mệnh đề sau mang nghĩa phủ định khả năng, ta dùng 'S + be + too + adj + (for O) + to V'. Cấu trúc này giữ nguyên ý quá bận đến mức không thể tham dự.",
+   "hint": "Chuyển cấu trúc 'so + adj + that + mệnh đề phủ định' sang 'too + adj + to + V'.",
+   "translation": "Dịch: John quá bận nên không thể đến dự bữa tiệc."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 39. If we are not aware of protecting the environment, our world will get more polluted.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless ______",
+   "answer": "Unless we are aware of protecting the environment, our world will get more polluted.",
+   "acceptedAnswers": [
+    "Unless we are aware of protecting the environment, our world will get more polluted.",
+    "we are aware of protecting the environment, our world will get more polluted."
+   ],
+   "explanation": "Trong câu điều kiện loại 1, 'Unless' tương đương với 'If ... not', vì vậy ta bỏ 'not' ở mệnh đề điều kiện và giữ nguyên mệnh đề chính. Động từ ở mệnh đề sau 'Unless' vẫn chia ở hiện tại đơn.",
+   "hint": "Thay 'If + mệnh đề phủ định' bằng 'Unless + mệnh đề khẳng định' trong câu điều kiện loại 1.",
+   "translation": "Dịch: Trừ khi chúng ta nhận thức được việc bảo vệ môi trường, thế giới của chúng ta sẽ ngày càng ô nhiễm hơn."
+  },
+  {
+   "id": "e7_5",
+   "number": 5,
+   "firstSentence": "Câu 40. The children were very tired, but they tried to finish their homework.",
+   "keyword": "",
+   "secondSentenceTemplate": "Although ______",
+   "answer": "Although the children were very tired, they tried to finish their homework.",
+   "acceptedAnswers": [
+    "Although the children were very tired, they tried to finish their homework.",
+    "the children were very tired, they tried to finish their homework.",
+    "Although they were very tired, the children tried to finish their homework.",
+    "they were very tired, the children tried to finish their homework."
+   ],
+   "explanation": "Cấu trúc 'Although + S + V, S + V' diễn tả sự tương phản tương đương với liên từ kết hợp 'but'. Không dùng 'but' lặp lại trong cùng câu có 'Although'.",
+   "hint": "Dùng liên từ chỉ sự nhượng bộ 'Although' thay cho 'but' để nối hai mệnh đề tương phản.",
+   "translation": "Dịch: Mặc dù bọn trẻ rất mệt nhưng chúng vẫn cố gắng làm xong bài tập về nhà."
+  },
+  {
+   "id": "e7_6",
+   "number": 6,
+   "firstSentence": "Câu 41. He gained weight because he ate a lot of fast food.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because of ______",
+   "answer": "Because of eating a lot of fast food, he gained weight.",
+   "acceptedAnswers": [
+    "Because of eating a lot of fast food, he gained weight.",
+    "eating a lot of fast food, he gained weight.",
+    "Because of eating a lot of fast food, he put on weight.",
+    "eating a lot of fast food, he put on weight.",
+    "Because of his eating a lot of fast food, he gained weight.",
+    "his eating a lot of fast food, he gained weight.",
+    "Because of eating a lot of fast food he gained weight.",
+    "eating a lot of fast food he gained weight."
+   ],
+   "explanation": "Cấu trúc 'Because of + V-ing/N/tính từ sở hữu + V-ing' thay thế cho 'because + S + V' khi giữ cùng chủ ngữ. Mệnh đề chính giữ nguyên thì quá khứ đơn.",
+   "hint": "Chuyển mệnh đề chỉ nguyên nhân sau 'because' sang cụm danh từ hoặc V-ing sau 'Because of'.",
+   "translation": "Dịch: Vì ăn nhiều đồ ăn nhanh nên anh ấy đã tăng cân."
+  },
+  {
+   "id": "e7_7",
+   "number": 7,
+   "firstSentence": "Câu 42. Why don't you play football after school this afternoon?",
+   "keyword": "",
+   "secondSentenceTemplate": "I suggest that ______",
+   "answer": "I suggest that you play football after school this afternoon.",
+   "acceptedAnswers": [
+    "I suggest that you play football after school this afternoon.",
+    "you play football after school this afternoon.",
+    "I suggest that you should play football after school this afternoon.",
+    "you should play football after school this afternoon."
+   ],
+   "explanation": "Sau 'suggest that', động từ dùng dạng nguyên mẫu không 'to' (subjunctive) hoặc 'should + V'. Đại từ nhân xưng và trạng ngữ thời gian được giữ nguyên theo câu gốc.",
+   "hint": "Giữ nguyên cấu trúc câu đề nghị 'suggest that + S + (should) + V nguyên mẫu'.",
+   "translation": "Dịch: Tôi đề nghị bạn chơi bóng đá sau giờ học chiều nay."
+  },
+  {
+   "id": "e7_8",
+   "number": 8,
+   "firstSentence": "Câu 43. The woman is a famous doctor. Her son won the first prize in the maths contest.",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman whose ______",
+   "answer": "The woman whose son won the first prize in the maths contest is a famous doctor.",
+   "acceptedAnswers": [
+    "The woman whose son won the first prize in the maths contest is a famous doctor.",
+    "son won the first prize in the maths contest is a famous doctor."
+   ],
+   "explanation": "Cấu trúc 'N + whose + N + V' thay thế cho tính từ sở hữu 'her' nhằm nối mệnh đề quan hệ vào danh từ 'The woman'. Động từ chính của câu là 'is' chia theo chủ ngữ số ít 'The woman'.",
+   "hint": "Dùng đại từ quan hệ sở hữu 'whose' để gộp hai câu có quan hệ sở hữu 'Her son'.",
+   "translation": "Dịch: Người phụ nữ có con trai giành giải nhất cuộc thi toán là một bác sĩ nổi tiếng."
+  },
+  {
+   "id": "e7_9",
+   "number": 9,
+   "firstSentence": "Câu 44. What a pity! He can't come to my birthday party.",
+   "keyword": "",
+   "secondSentenceTemplate": "I wish ______",
+   "answer": "I wish he could come to my birthday party.",
+   "acceptedAnswers": [
+    "I wish he could come to my birthday party.",
+    "he could come to my birthday party."
+   ],
+   "explanation": "Khi muốn ước một khả năng trái với thực tế hiện tại ('can't come'), ta dùng cấu trúc 'wish + S + could + V'. Phần tân ngữ chỉ địa điểm giữ nguyên.",
+   "hint": "Dùng câu ước ở hiện tại với 'wish + S + could + V' để diễn tả điều không thể ở hiện tại.",
+   "translation": "Dịch: Tôi ước anh ấy có thể đến dự tiệc sinh nhật của tôi."
+  },
+  {
+   "id": "e7_10",
+   "number": 10,
+   "firstSentence": "Câu 45. \"What are our sons doing in the room?\", the woman said to her husband.",
+   "keyword": "",
+   "secondSentenceTemplate": "The woman asked her husband ______",
+   "answer": "The woman asked her husband what their sons were doing in the room.",
+   "acceptedAnswers": [
+    "The woman asked her husband what their sons were doing in the room.",
+    "what their sons were doing in the room."
+   ],
+   "explanation": "Với câu hỏi Wh- trong lời nói gián tiếp, ta dùng 'asked + O + Wh-word + S + V' (lùi thì từ hiện tại tiếp diễn sang quá khứ tiếp diễn). Đại từ sở hữu 'our' đổi thành 'their' cho phù hợp người được tường thuật.",
+   "hint": "Chuyển câu hỏi có từ để hỏi sang câu tường thuật với trật tự chủ ngữ - động từ và lùi thì.",
+   "translation": "Dịch: Người phụ nữ hỏi chồng rằng các con trai của họ đang làm gì trong phòng."
+  }
+ ]
+}

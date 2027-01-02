@@ -1,0 +1,58 @@
+{
+ "title": "Câu 58–60. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ cho sẵn thành câu hoàn chỉnh, có nghĩa (phần đầu câu đã cho sẵn).",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 58. discuss/ We/ problem/ should/ with/ our teammates/ this/.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We should discuss this problem with our teammates.",
+   "acceptedAnswers": [
+    "We should discuss this problem with our teammates.",
+    "should discuss this problem with our teammates."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Kạn (đề chính thức)\nĐộng từ khuyết thiếu 'should' đứng trước động từ nguyên mẫu 'discuss', theo sau là tân ngữ 'this problem' và cụm 'with our teammates'.",
+   "hint": "Sắp xếp theo trật tự S + modal verb + V + O + cụm giới từ chỉ đối tượng.",
+   "translation": "Dịch: Chúng ta nên thảo luận vấn đề này với các đồng đội của mình."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 59. was standing/ saw/ his old friend/ Tom/ when/ at/ he / bus stop/ the/.",
+   "keyword": "",
+   "secondSentenceTemplate": "Tom ______",
+   "answer": "Tom saw his old friend when he was standing at the bus stop.",
+   "acceptedAnswers": [
+    "Tom saw his old friend when he was standing at the bus stop.",
+    "saw his old friend when he was standing at the bus stop."
+   ],
+   "explanation": "Hành động ngắn xảy ra xen ngang dùng quá khứ đơn (saw), còn hành động đang diễn ra dùng quá khứ tiếp diễn (was standing). Trạng từ nơi chốn 'at the bus stop' đứng cuối mệnh đề.",
+   "hint": "Kết hợp mệnh đề quá khứ đơn chỉ hành động xen vào với mệnh đề quá khứ tiếp diễn bằng 'when'.",
+   "translation": "Dịch: Tom đã gặp người bạn cũ khi anh ấy đang đứng ở trạm xe buýt."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 60. he/ doesn’t/ his writing skill/ practice/ If/ every day/, / he/ improve/ can’t/ writing/.",
+   "keyword": "",
+   "secondSentenceTemplate": "If ______",
+   "answer": "If he doesn’t practice writing every day, he can’t improve his writing skill.",
+   "acceptedAnswers": [
+    "If he doesn’t practice writing every day, he can’t improve his writing skill.",
+    "he doesn’t practice writing every day, he can’t improve his writing skill.",
+    "If he doesn't practice writing every day, he can't improve his writing skill.",
+    "he doesn't practice writing every day, he can't improve his writing skill.",
+    "If he doesn’t practise writing every day, he can’t improve his writing skill.",
+    "he doesn’t practise writing every day, he can’t improve his writing skill.",
+    "If he doesn't practise writing every day, he can't improve his writing skill.",
+    "he doesn't practise writing every day, he can't improve his writing skill."
+   ],
+   "explanation": "Cấu trúc If + S + V(hiện tại đơn), S + can/can't + V diễn tả khả năng xảy ra ở hiện tại/tương lai. Cần ghép đúng cụm từ 'practice writing' và 'writing skill'.",
+   "hint": "Dùng câu điều kiện loại 1 với mệnh đề 'If' ở hiện tại đơn và mệnh đề chính có 'can't'.",
+   "translation": "Dịch: Nếu anh ấy không luyện viết mỗi ngày, anh ấy không thể cải thiện kỹ năng viết của mình."
+  }
+ ]
+}

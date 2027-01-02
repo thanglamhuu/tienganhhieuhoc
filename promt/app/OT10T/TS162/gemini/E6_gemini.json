@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án có biến thể sai 'harder-working'; chỉ dùng 'more hard-working'.",
+  "hint": "Chuyển cấu trúc so sánh kém hơn sang so sánh hơn với tính từ ghép.",
+  "explain": "Dùng cấu trúc so sánh hơn 'more + adj + than' để đảo ngược vế so sánh khi câu gốc dùng 'not as... as'. Tính từ ghép 'hard-working' không chia '-er'.",
+  "alt": [
+   "Holly is more hard-working than Sam is.",
+   "Holly is more hard-working than Sam was."
+  ],
+  "vi": "Holly chăm chỉ hơn Sam."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng thì quá khứ đơn với trạng từ 'last' và mốc thời gian 'ago'.",
+  "explain": "Cấu trúc 'S + last + V-ed + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'. Khi chuyển sang quá khứ đơn, động từ 'work' chia thành 'worked'.",
+  "alt": [
+   "They last worked with him 10 months ago."
+  ],
+  "vi": "Lần cuối họ làm việc với anh ấy là mười tháng trước."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển câu khuyên phủ định sang thể bị động với động từ khuyết thiếu.",
+  "explain": "Thể bị động của động từ khuyết thiếu ở dạng phủ định là 'modal + not + be + V3/ed'. Đưa tân ngữ 'your window' lên làm chủ ngữ và giữ nguyên trạng từ chỉ thời gian.",
+  "alt": [
+   "Your window should not be opened late at night."
+  ],
+  "vi": "Cửa sổ của bạn không nên được mở vào đêm muộn."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Dùng cụm thành ngữ sinh con kết hợp trạng từ chỉ sự hạn chế.",
+  "explain": "Cụm 'give birth to' có nghĩa là sinh con. Để diễn đạt ý 'con một', có thể dùng 'only one child' hoặc giới hạn trực tiếp vào đại từ 'him'.",
+  "alt": [
+   "His mother gave birth to only him.",
+   "His mother gave birth to him only.",
+   "His mother gave birth to just one child.",
+   "His mother gave birth to no other child."
+  ],
+  "vi": "Mẹ anh ấy chỉ sinh một mình anh ấy."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Dùng thành ngữ 'come in for / come under + criticism' để diễn đạt ý bị chỉ trích.",
+  "explain": "Cụm 'come in for' hoặc 'come under criticism' mang nghĩa bị chỉ trích, tương đương với dạng bị động 'be criticized'. Giữ nguyên thì hiện tại hoàn thành và trạng từ 'recently'.",
+  "alt": [
+   "The Government’s policy has come under strong criticism recently.",
+   "The Government’s policy has come in for a lot of criticism recently.",
+   "The Government’s policy has come under a lot of criticism recently."
+  ],
+  "vi": "Chính sách của Chính phủ gần đây đã vấp phải sự chỉ trích mạnh mẽ."
+ }
+]

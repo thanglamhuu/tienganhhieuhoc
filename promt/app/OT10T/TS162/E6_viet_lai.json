@@ -1,0 +1,114 @@
+{
+ "title": "Câu 36–40. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e6_1",
+   "number": 1,
+   "firstSentence": "Câu 36. Sam is not as hard-working as Holly.",
+   "keyword": "",
+   "secondSentenceTemplate": "Holly is ______",
+   "answer": "Holly is more hard-working than Sam.",
+   "acceptedAnswers": [
+    "Holly is more hard-working than Sam.",
+    "more hard-working than Sam.",
+    "Holly is more hard-working than Sam is.",
+    "more hard-working than Sam is.",
+    "Holly is harder-working than Sam.",
+    "harder-working than Sam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Hà Tĩnh (đề chính thức, mã đề 01)\nDùng cấu trúc so sánh hơn 'more + adj + than' để đảo ngược vế so sánh khi câu gốc dùng 'not as... as'. Tính từ ghép 'hard-working' không chia '-er'.",
+   "hint": "Chuyển cấu trúc so sánh kém hơn sang so sánh hơn với tính từ ghép.",
+   "translation": "Dịch: Holly chăm chỉ hơn Sam."
+  },
+  {
+   "id": "e6_2",
+   "number": 2,
+   "firstSentence": "Câu 37. They haven’t worked with him for ten months.",
+   "keyword": "",
+   "secondSentenceTemplate": "They last ______",
+   "answer": "They last worked with him ten months ago.",
+   "acceptedAnswers": [
+    "They last worked with him ten months ago.",
+    "worked with him ten months ago.",
+    "They last worked with him 10 months ago.",
+    "worked with him 10 months ago."
+   ],
+   "explanation": "Cấu trúc 'S + last + V-ed + khoảng thời gian + ago' tương đương với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian'. Khi chuyển sang quá khứ đơn, động từ 'work' chia thành 'worked'.",
+   "hint": "Dùng thì quá khứ đơn với trạng từ 'last' và mốc thời gian 'ago'.",
+   "translation": "Dịch: Lần cuối họ làm việc với anh ấy là mười tháng trước."
+  },
+  {
+   "id": "e6_3",
+   "number": 3,
+   "firstSentence": "Câu 38. You shouldn’t open your window late at night.",
+   "keyword": "",
+   "secondSentenceTemplate": "Your window ______",
+   "answer": "Your window shouldn’t be opened late at night.",
+   "acceptedAnswers": [
+    "Your window shouldn’t be opened late at night.",
+    "shouldn’t be opened late at night.",
+    "Your window shouldn't be opened late at night.",
+    "shouldn't be opened late at night.",
+    "Your window should not be opened late at night.",
+    "should not be opened late at night."
+   ],
+   "explanation": "Thể bị động của động từ khuyết thiếu ở dạng phủ định là 'modal + not + be + V3/ed'. Đưa tân ngữ 'your window' lên làm chủ ngữ và giữ nguyên trạng từ chỉ thời gian.",
+   "hint": "Chuyển câu khuyên phủ định sang thể bị động với động từ khuyết thiếu.",
+   "translation": "Dịch: Cửa sổ của bạn không nên được mở vào đêm muộn."
+  },
+  {
+   "id": "e6_4",
+   "number": 4,
+   "firstSentence": "Câu 39. He is the only child in his family.",
+   "keyword": "",
+   "secondSentenceTemplate": "His mother gave ______",
+   "answer": "His mother gave birth to only one child.",
+   "acceptedAnswers": [
+    "His mother gave birth to only one child.",
+    "birth to only one child.",
+    "His mother gave birth to only him.",
+    "birth to only him.",
+    "His mother gave birth to him only.",
+    "birth to him only.",
+    "His mother gave birth to just one child.",
+    "birth to just one child.",
+    "His mother gave birth to no other child.",
+    "birth to no other child.",
+    "His mother gave birth to no child but him.",
+    "birth to no child but him.",
+    "His mother gave birth to no other children.",
+    "birth to no other children."
+   ],
+   "explanation": "Cụm 'give birth to' có nghĩa là sinh con. Để diễn đạt ý 'con một', có thể dùng 'only one child' hoặc giới hạn trực tiếp vào đại từ 'him'.",
+   "hint": "Dùng cụm thành ngữ sinh con kết hợp trạng từ chỉ sự hạn chế.",
+   "translation": "Dịch: Mẹ anh ấy chỉ sinh một mình anh ấy."
+  },
+  {
+   "id": "e6_5",
+   "number": 5,
+   "firstSentence": "Câu 40. The Government’s policy has been strongly criticized recently.",
+   "keyword": "",
+   "secondSentenceTemplate": "The Government’s policy has come ______",
+   "answer": "The Government’s policy has come in for strong criticism recently.",
+   "acceptedAnswers": [
+    "The Government’s policy has come in for strong criticism recently.",
+    "in for strong criticism recently.",
+    "The Government's policy has come in for strong criticism recently.",
+    "The Government’s policy has come under strong criticism recently.",
+    "under strong criticism recently.",
+    "The Government's policy has come under strong criticism recently.",
+    "The Government’s policy has come in for a lot of criticism recently.",
+    "in for a lot of criticism recently.",
+    "The Government's policy has come in for a lot of criticism recently.",
+    "The Government’s policy has come under a lot of criticism recently.",
+    "under a lot of criticism recently.",
+    "The Government's policy has come under a lot of criticism recently."
+   ],
+   "explanation": "Cụm 'come in for' hoặc 'come under criticism' mang nghĩa bị chỉ trích, tương đương với dạng bị động 'be criticized'. Giữ nguyên thì hiện tại hoàn thành và trạng từ 'recently'.",
+   "hint": "Dùng thành ngữ 'come in for / come under + criticism' để diễn đạt ý bị chỉ trích.",
+   "translation": "Dịch: Chính sách của Chính phủ gần đây đã vấp phải sự chỉ trích mạnh mẽ."
+  }
+ ]
+}

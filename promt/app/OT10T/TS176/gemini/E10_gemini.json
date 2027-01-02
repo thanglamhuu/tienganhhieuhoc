@@ -1,0 +1,40 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Dùng cấu trúc so sánh hơn (tính từ ngắn + -er + than) để đảo ngược vế so sánh bằng phủ định.",
+  "explain": "Câu gốc dùng 'not as + adj + as' nên khi đổi sang 'George’s brother' ta chuyển thành so sánh hơn với 'taller than'. Cả ba dạng tân ngữ/đại từ chủ ngữ sau 'than' đều đúng ngữ pháp.",
+  "alt": [
+   "George’s brother is taller than George.",
+   "George’s brother is taller than him.",
+   "George’s brother is taller than he is."
+  ],
+  "vi": "Anh/em trai của George cao hơn George."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 2 để giả định trái với tình huống ở hiện tại.",
+  "explain": "Vì câu gốc diễn tả sự thật hiện tại ('is', 'can’t'), ta lùi thì về quá khứ giả định ở mệnh đề 'If' và dùng 'could + V' ở mệnh đề chính. Trong văn viết chuẩn, 'were' được ưu tiên hơn 'was' cho mọi ngôi, dù 'was' vẫn thường được chấp nhận.",
+  "alt": [
+   "If the weather weren’t bad, we could go hiking in the mountains.",
+   "If the weather were not bad, we could go hiking in the mountains.",
+   "If the weather wasn’t bad, we could go hiking in the mountains.",
+   "If the weather was not bad, we could go hiking in the mountains.",
+   "If the weather were good, we could go hiking in the mountains.",
+   "If the weather was good, we could go hiking in the mountains."
+  ],
+  "vi": "Nếu thời tiết không xấu, chúng tôi đã có thể đi bộ đường dài trên núi."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Chuyển câu chủ động thì hiện tại tiếp diễn sang câu bị động với 'are being + V3/ed'.",
+  "explain": "Đưa tân ngữ 'Chemicals' lên làm chủ ngữ và biến đổi 'are overusing' thành 'are being overused'. Cụm trạng ngữ chỉ nơi chốn thường đứng trước 'by + tác nhân' hoặc cuối câu đều tự nhiên.",
+  "alt": [
+   "Chemicals are being overused in the crops by some farmers.",
+   "Chemicals are being overused by some farmers in the crops."
+  ],
+  "vi": "Hóa chất đang bị một số nông dân lạm dụng trên hoa màu."
+ }
+]

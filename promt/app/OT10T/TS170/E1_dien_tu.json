@@ -1,0 +1,99 @@
+{
+ "title": "Part 1 (câu 1–6). Điền từ cho sẵn",
+ "type": "word_bank_gap_fill",
+ "instruction": "Điền vào mỗi chỗ trống MỘT từ trong khung: therefore, whose, despite, because, down, would, on, who, than, though (thừa từ).",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e1_1",
+   "sentence": "Câu 1. Many students often lose marks [gap] they do not read the exam questions carefully.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bình Định (đề chính thức, thi ngày 4/6/2024) Mệnh đề sau chỗ trống nêu lý do học sinh bị mất điểm nên cần liên từ chỉ nguyên nhân."
+    }
+   ],
+   "hint": "Xác định liên từ chỉ nguyên nhân nối hai mệnh đề giải thích lý do bị mất điểm.",
+   "translation": "Dịch: Nhiều học sinh thường bị mất điểm vì không đọc kỹ câu hỏi đề thi."
+  },
+  {
+   "id": "e1_2",
+   "sentence": "Câu 2. Nothing is worse [gap] being stuck in a traffic jam.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "than"
+     ],
+     "explanation": "Tính từ so sánh hơn 'worse' đi kèm 'than' để tạo cấu trúc so sánh hơn."
+    }
+   ],
+   "hint": "Chú ý tính từ so sánh hơn 'worse' để chọn từ nối vế so sánh.",
+   "translation": "Dịch: Không gì tệ hơn việc bị kẹt xe."
+  },
+  {
+   "id": "e1_3",
+   "sentence": "Câu 3. Stevenson is an architect [gap] designs have won international praise.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Chỗ trống cần đại từ quan hệ chỉ sở hữu nối 'architect' với danh từ 'designs'."
+    }
+   ],
+   "hint": "Chọn đại từ quan hệ chỉ sự sở hữu đứng trước danh từ 'designs'.",
+   "translation": "Dịch: Stevenson là một kiến trúc sư có các thiết kế nhận được lời khen ngợi quốc tế."
+  },
+  {
+   "id": "e1_4",
+   "sentence": "Câu 4. They didn’t win the game, [gap] they played very well.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "though"
+     ],
+     "explanation": "Dù chơi rất hay nhưng họ vẫn thua nên cần liên từ chỉ sự nhượng bộ nối hai mệnh đề."
+    }
+   ],
+   "hint": "Hai vế mang sắc thái tương phản và đứng sau dấu phẩy cần một liên từ nhượng bộ.",
+   "translation": "Dịch: Họ đã không thắng trận đấu, mặc dù họ chơi rất hay."
+  },
+  {
+   "id": "e1_5",
+   "sentence": "Câu 5. Do you think the people in this village can live [gap] selling silk scarves as souvenirs?",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Cụm 'live on' có nghĩa là sống dựa vào nguồn thu nhập hoặc thức ăn nào đó."
+    }
+   ],
+   "hint": "Nhớ cụm giới từ đi với 'live' khi nói về nguồn thu nhập để sinh sống.",
+   "translation": "Dịch: Bạn có nghĩ người dân ở ngôi làng này có thể sống nhờ bán khăn lụa làm quà lưu niệm không?"
+  },
+  {
+   "id": "e1_6",
+   "sentence": "Câu 6. If Angela had more free time, she [gap] join the badminton club.",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Đây là câu điều kiện loại 2 giả định điều không có thật ở hiện tại nên vế chính dùng trợ động từ khuyết thiếu dạng quá khứ."
+    }
+   ],
+   "hint": "Nhận diện mệnh đề 'If' chia quá khứ đơn để chọn trợ động từ cho câu điều kiện.",
+   "translation": "Dịch: Nếu Angela có nhiều thời gian rảnh hơn, cô ấy sẽ tham gia câu lạc bộ cầu lông."
+  }
+ ]
+}

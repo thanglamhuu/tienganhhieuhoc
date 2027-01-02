@@ -1,0 +1,83 @@
+{
+ "title": "Phần VIII. Câu 1–4. Đọc hiểu, trả lời câu hỏi: Grass",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi bằng câu hoàn chỉnh, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. How many types of grass are found in every region on the earth?",
+   "keyword": "",
+   "secondSentenceTemplate": "There are ______",
+   "answer": "There are over 9,000 different types of grass found in every region on the earth.",
+   "acceptedAnswers": [
+    "There are over 9,000 different types of grass found in every region on the earth.",
+    "over 9,000 different types of grass found in every region on the earth.",
+    "There are over 9,000 different types of grass.",
+    "over 9,000 different types of grass.",
+    "There are over 9,000 types of grass.",
+    "over 9,000 types of grass.",
+    "There are over 9,000 different types.",
+    "over 9,000 different types.",
+    "There are more than 9,000 different types of grass.",
+    "more than 9,000 different types of grass."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Phú Thọ (đề chính thức)\nCâu hỏi 'How many' được trả lời bằng mệnh đề 'There are' nối với số liệu trích từ đoạn văn. Có thể giữ nguyên cụm phân từ 'found in every region on the earth' hoặc rút gọn cho súc tích.",
+   "hint": "Dùng cấu trúc 'There are + số lượng + danh từ số nhiều' kèm cụm phân từ rút gọn để trả lời trực tiếp số lượng.",
+   "translation": "Dịch: Có hơn 9.000 loại cỏ khác nhau được tìm thấy ở mọi vùng trên Trái Đất."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Do animals depend on grass?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, they do.",
+   "acceptedAnswers": [
+    "Yes, they do.",
+    ", they do.",
+    "Yes, they do. All of them depend on grass in one way or another.",
+    ", they do. All of them depend on grass in one way or another."
+   ],
+   "explanation": "Với câu hỏi đảo 'Do animals depend...', câu trả lời ngắn chuẩn là 'Yes, they do.' (thay 'animals' bằng đại từ 'they'). Có thể thêm câu khẳng định đầy đủ để làm rõ ý.",
+   "hint": "Trả lời câu hỏi Yes/No ở thì hiện tại đơn với trợ động từ 'do', có thể mở rộng thêm câu giải thích từ đoạn văn.",
+   "translation": "Dịch: Đúng vậy, tất cả chúng đều phụ thuộc vào cỏ theo cách này hay cách khác."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Do the new leaves of grass grow from below the soil or from the top of the plant?",
+   "keyword": "",
+   "secondSentenceTemplate": "They ______",
+   "answer": "They grow from below the soil.",
+   "acceptedAnswers": [
+    "They grow from below the soil.",
+    "grow from below the soil.",
+    "They grow from below the soil, not from the top of the plant.",
+    "grow from below the soil, not from the top of the plant."
+   ],
+   "explanation": "Câu hỏi lựa chọn (or-question) không trả lời bằng Yes/No mà nêu vế đúng từ đoạn văn. Giữ thì hiện tại đơn phù hợp với 'They'.",
+   "hint": "Dùng động từ thường 'grow' ở thì hiện tại đơn theo sau 'They' và nêu đúng vị trí mọc lá mới.",
+   "translation": "Dịch: Chúng mọc từ bên dưới mặt đất, chứ không phải từ ngọn cây."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Why is a fresh meal always available for animals although they have eaten all the grass there?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because the plants start to grow again.",
+   "acceptedAnswers": [
+    "Because the plants start to grow again.",
+    "the plants start to grow again.",
+    "Because the grass starts to grow again.",
+    "the grass starts to grow again.",
+    "Because grass recovers very quickly and the plants start to grow again.",
+    "grass recovers very quickly and the plants start to grow again."
+   ],
+   "explanation": "Câu hỏi 'Why' bắt đầu bằng 'Because' được trả lời bằng mệnh đề chỉ nguyên nhân dựa trên đoạn cuối. Cần giữ thì hiện tại đơn thống nhất với ngữ cảnh.",
+   "hint": "Dùng mệnh đề nguyên nhân 'Because + S + V' ở thì hiện tại đơn để nêu lý do cỏ có lại ngay.",
+   "translation": "Dịch: Vì các cây cỏ bắt đầu mọc lại."
+  }
+ ]
+}

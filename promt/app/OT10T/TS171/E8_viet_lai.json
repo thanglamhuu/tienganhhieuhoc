@@ -1,0 +1,39 @@
+{
+ "title": "Câu 31–32. Sắp xếp từ thành câu",
+ "type": "key_word_transformation",
+ "instruction": "Sắp xếp các từ / cụm từ thành câu hoàn chỉnh (phần đầu câu đã cho sẵn).",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 31. every night / an hour and a half / He spends / with his friends / playing video games /.",
+   "keyword": "",
+   "secondSentenceTemplate": "He spends ______",
+   "answer": "He spends an hour and a half playing video games with his friends every night.",
+   "acceptedAnswers": [
+    "He spends an hour and a half playing video games with his friends every night.",
+    "an hour and a half playing video games with his friends every night.",
+    "He spends an hour and a half every night playing video games with his friends.",
+    "an hour and a half every night playing video games with his friends."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bình Thuận (đề chính thức, lớp 10 chung)\nCấu trúc 'spend + time + V-ing' diễn tả việc dành bao nhiêu thời gian làm gì. Cụm trạng ngữ chỉ tần suất 'every night' có thể đứng cuối câu hoặc ngay sau cụm thời gian.",
+   "hint": "Dùng cấu trúc spend + thời gian + V-ing rồi đặt cụm tân ngữ và trạng ngữ chỉ thời gian hợp lý.",
+   "translation": "Dịch: Anh ấy dành một tiếng rưỡi chơi điện tử với bạn bè mỗi tối."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 32. we will suffer / clean, / Unless we keep / from pollution / our environment /.",
+   "keyword": "",
+   "secondSentenceTemplate": "Unless we keep ______",
+   "answer": "Unless we keep our environment clean, we will suffer from pollution.",
+   "acceptedAnswers": [
+    "Unless we keep our environment clean, we will suffer from pollution.",
+    "our environment clean, we will suffer from pollution."
+   ],
+   "explanation": "Mệnh đề 'Unless' đứng đầu câu cần dấu phẩy ngăn cách với mệnh đề chính. Sau 'keep + tân ngữ' là tính từ 'clean' để chỉ kết quả.",
+   "hint": "Dùng câu điều kiện loại 1 với 'Unless + S + V(hiện tại đơn), S + will + V'.",
+   "translation": "Dịch: Trừ khi chúng ta giữ cho môi trường sạch sẽ, chúng ta sẽ chịu ảnh hưởng từ ô nhiễm."
+  }
+ ]
+}

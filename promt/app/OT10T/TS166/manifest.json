@@ -1,0 +1,47 @@
+{
+ "lesson": "[Bắc Kạn] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bắc Kạn",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Bắc Kạn năm học 2024–2025: 50 câu trắc nghiệm, 3 câu chia động từ, 4 câu viết lại câu, 3 câu sắp xếp từ thành câu, 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–35. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 36–40. Tìm lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 41–45. Đọc điền từ: Health"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–50. Đọc hiểu: Jane’s business"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 51–53. Chia động từ"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 54–57. Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 58–60. Sắp xếp từ thành câu"
+  }
+ ]
+}

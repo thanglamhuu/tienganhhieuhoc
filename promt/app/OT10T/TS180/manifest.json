@@ -1,0 +1,42 @@
+{
+ "lesson": "[Quảng Ngãi] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Quảng Ngãi",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Quảng Ngãi năm học 2024–2025 (thi ngày 07/6/2024): 20 câu trắc nghiệm, 10 câu biến đổi từ / điền từ cho sẵn, 5 câu trả lời câu hỏi đọc hiểu, 10 câu viết lại câu, 90 phút (bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–15. Hoàn thành câu"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 16–20. Biến đổi từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Điền từ cho sẵn vào đoạn văn: Natural resources"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc điền từ: Travel and tourism"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–35. Đọc hiểu, trả lời câu hỏi: Sending cards"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–45. Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "title": "Câu IX (câu 1–6). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn chỉnh câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 1. They will announce their detailed plan next week.",
+   "keyword": "",
+   "secondSentenceTemplate": "Their detailed plan ______",
+   "answer": "Their detailed plan will be announced next week.",
+   "acceptedAnswers": [
+    "Their detailed plan will be announced next week.",
+    "will be announced next week.",
+    "Their detailed plan will be announced by them next week.",
+    "will be announced by them next week."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Phú Thọ (đề chính thức)\nCấu trúc bị động thì tương lai đơn là 'S + will be + P2 (+ by O)'. Trong văn viết gọn, có thể lược bỏ 'by them'.",
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang câu bị động với 'will be + V3/V-ed'.",
+   "translation": "Dịch: Kế hoạch chi tiết của họ sẽ được công bố vào tuần tới."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 2. “I am going to the school library now,” said Bill.",
+   "keyword": "",
+   "secondSentenceTemplate": "Bill said ______",
+   "answer": "Bill said he was going to the school library then.",
+   "acceptedAnswers": [
+    "Bill said he was going to the school library then.",
+    "he was going to the school library then.",
+    "Bill said that he was going to the school library then.",
+    "that he was going to the school library then.",
+    "Bill said he was going to the school library at that time.",
+    "he was going to the school library at that time.",
+    "Bill said that he was going to the school library at that time.",
+    "that he was going to the school library at that time."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ ('said'), câu gián tiếp lùi thì 'am going' thành 'was going', đổi đại từ và đổi trạng từ chỉ thời gian.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp: lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi 'now'.",
+   "translation": "Dịch: Bill nói rằng lúc đó cậu ấy đang đi đến thư viện trường."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Some people don’t care much about the environment, so they keep making it worse.",
+   "keyword": "",
+   "secondSentenceTemplate": "If some people ______",
+   "answer": "If some people cared more about the environment, they wouldn’t keep making it worse.",
+   "acceptedAnswers": [
+    "If some people cared more about the environment, they wouldn’t keep making it worse.",
+    "cared more about the environment, they wouldn’t keep making it worse.",
+    "If some people cared more about the environment, they wouldn't keep making it worse.",
+    "cared more about the environment, they wouldn't keep making it worse.",
+    "If some people cared more about the environment, they would not keep making it worse.",
+    "cared more about the environment, they would not keep making it worse.",
+    "If some people cared much about the environment, they wouldn’t keep making it worse.",
+    "cared much about the environment, they wouldn’t keep making it worse.",
+    "If some people cared much about the environment, they wouldn't keep making it worse.",
+    "cared much about the environment, they wouldn't keep making it worse.",
+    "If some people cared much about the environment, they would not keep making it worse.",
+    "cared much about the environment, they would not keep making it worse.",
+    "If some people cared more about the environment, they wouldn’t make it worse.",
+    "cared more about the environment, they wouldn’t make it worse.",
+    "If some people cared more about the environment, they wouldn't make it worse.",
+    "cared more about the environment, they wouldn't make it worse.",
+    "If some people cared much about the environment, they wouldn’t make it worse.",
+    "cared much about the environment, they wouldn’t make it worse.",
+    "If some people cared much about the environment, they wouldn't make it worse.",
+    "cared much about the environment, they wouldn't make it worse."
+   ],
+   "explanation": "Tình huống thực tế ở hiện tại là phủ định/không quan tâm nên viết câu điều kiện loại 2 với quá khứ đơn ở mệnh đề 'if' và 'wouldn’t + V' ở mệnh đề chính.",
+   "hint": "Dùng câu điều kiện loại 2 để giả định trái với hiện tại: 'If + S + V2/V-ed, S + would/wouldn’t + V'.",
+   "translation": "Dịch: Nếu một số người quan tâm đến môi trường nhiều hơn, họ đã không tiếp tục làm nó tệ hơn."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 4. My father started working for an engineering company 15 years ago.",
+   "keyword": "",
+   "secondSentenceTemplate": "My father has ______",
+   "answer": "My father has worked for an engineering company for 15 years.",
+   "acceptedAnswers": [
+    "My father has worked for an engineering company for 15 years.",
+    "worked for an engineering company for 15 years.",
+    "My father has been working for an engineering company for 15 years.",
+    "been working for an engineering company for 15 years.",
+    "My father has worked for an engineering company for fifteen years.",
+    "worked for an engineering company for fifteen years.",
+    "My father has been working for an engineering company for fifteen years.",
+    "been working for an engineering company for fifteen years."
+   ],
+   "explanation": "Hành động bắt đầu trong quá khứ và còn kéo dài đến hiện tại dùng 'has + P2' hoặc 'has been + V-ing' kèm 'for 15 years'.",
+   "hint": "Chuyển từ 'started V-ing ... ago' sang thì hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn với 'for + khoảng thời gian'.",
+   "translation": "Dịch: Bố tôi đã làm việc cho một công ty kỹ thuật được 15 năm."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Playing ice hockey is more dangerous than playing basketball.",
+   "keyword": "",
+   "secondSentenceTemplate": "Playing basketball is ______",
+   "answer": "Playing basketball is less dangerous than playing ice hockey.",
+   "acceptedAnswers": [
+    "Playing basketball is less dangerous than playing ice hockey.",
+    "less dangerous than playing ice hockey.",
+    "Playing basketball is not as dangerous as playing ice hockey.",
+    "not as dangerous as playing ice hockey.",
+    "Playing basketball isn't as dangerous as playing ice hockey.",
+    "n't as dangerous as playing ice hockey.",
+    "Playing basketball isn’t as dangerous as playing ice hockey.",
+    "n’t as dangerous as playing ice hockey.",
+    "Playing basketball is not so dangerous as playing ice hockey.",
+    "not so dangerous as playing ice hockey.",
+    "Playing basketball isn't so dangerous as playing ice hockey.",
+    "n't so dangerous as playing ice hockey.",
+    "Playing basketball is safer than playing ice hockey.",
+    "safer than playing ice hockey."
+   ],
+   "explanation": "Câu so sánh hơn 'A is more adj than B' tương đương với 'B is less adj than A', 'B is not as/so adj as A', hoặc dùng tính từ trái nghĩa.",
+   "hint": "Đảo hai vế so sánh hơn và dùng cấu trúc so sánh kém hơn hoặc so sánh không bằng.",
+   "translation": "Dịch: Chơi bóng rổ ít nguy hiểm hơn chơi khúc côn cầu trên băng."
+  },
+  {
+   "id": "e11_6",
+   "number": 6,
+   "firstSentence": "Câu 6. Because of the extremely bad weather in the mountains, we are no longer considering our skiing trip.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because the ______",
+   "answer": "Because the weather in the mountains is extremely bad, we are no longer considering our skiing trip.",
+   "acceptedAnswers": [
+    "Because the weather in the mountains is extremely bad, we are no longer considering our skiing trip.",
+    "weather in the mountains is extremely bad, we are no longer considering our skiing trip.",
+    "Because the weather in the mountains is extremely bad, we’re no longer considering our skiing trip.",
+    "weather in the mountains is extremely bad, we’re no longer considering our skiing trip.",
+    "Because the weather in the mountains is extremely bad, we're no longer considering our skiing trip.",
+    "weather in the mountains is extremely bad, we're no longer considering our skiing trip."
+   ],
+   "explanation": "Cấu trúc 'Because of + cụm danh từ' được viết lại thành 'Because + mệnh đề', giữ nguyên thì hiện tại tiếp diễn ở mệnh đề chính.",
+   "hint": "Đổi cụm danh từ sau 'Because of' thành mệnh đề trạng ngữ chỉ lý do với 'Because + S + V'.",
+   "translation": "Dịch: Vì thời tiết trên núi cực kỳ xấu nên chúng tôi không còn cân nhắc chuyến đi trượt tuyết nữa."
+  }
+ ]
+}

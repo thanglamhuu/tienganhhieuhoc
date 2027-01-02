@@ -1,0 +1,79 @@
+{
+ "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu thứ hai sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 5. Minh hasn’t got enough money, so he cannot buy this new smartphone.",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because Minh hasn’t got enough money, he cannot buy this new smartphone.",
+   "acceptedAnswers": [
+    "Because Minh hasn’t got enough money, he cannot buy this new smartphone.",
+    "Minh hasn’t got enough money, he cannot buy this new smartphone.",
+    "Because Minh hasn’t got enough money, he can't buy this new smartphone.",
+    "Minh hasn’t got enough money, he can't buy this new smartphone.",
+    "Because Minh hasn't got enough money, he cannot buy this new smartphone.",
+    "Minh hasn't got enough money, he cannot buy this new smartphone.",
+    "Because Minh hasn't got enough money, he can't buy this new smartphone.",
+    "Minh hasn't got enough money, he can't buy this new smartphone.",
+    "Because Minh has not got enough money, he can't buy this new smartphone.",
+    "Minh has not got enough money, he can't buy this new smartphone.",
+    "Because Minh has not got enough money, he cannot buy this new smartphone.",
+    "Minh has not got enough money, he cannot buy this new smartphone."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Cần Thơ (đề chính thức, mã đề 223, thi ngày 5/6/2024)\nLiên từ because mở đầu mệnh đề chỉ nguyên nhân, giữ nguyên chủ ngữ và thì của vế nguyên nhân. Sau dấu phẩy là mệnh đề kết quả không đổi nghĩa.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ nguyên nhân với cấu trúc Because + S + V để thay cho vế nối với so.",
+   "translation": "Dịch: Vì Minh không có đủ tiền nên cậu ấy không thể mua chiếc điện thoại thông minh mới này."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 6. “Daisy is studying hard for the coming exam,” he said.",
+   "keyword": "",
+   "secondSentenceTemplate": "He said that ______",
+   "answer": "He said that Daisy was studying hard for the coming exam.",
+   "acceptedAnswers": [
+    "He said that Daisy was studying hard for the coming exam.",
+    "Daisy was studying hard for the coming exam."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ (said), thì present continuous (is studying) lùi thành past continuous (was studying). Các thành phần khác giữ nguyên vì không có đại từ hay trạng từ cần đổi.",
+   "hint": "Chuyển câu trực tiếp sang gián tiếp bằng cách lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn.",
+   "translation": "Dịch: Anh ấy nói rằng Daisy đang học chăm chỉ cho kỳ thi sắp tới."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 7. Why don’t we buy flowers to decorate our living room?",
+   "keyword": "",
+   "secondSentenceTemplate": "What about ______",
+   "answer": "What about buying flowers to decorate our living room?",
+   "acceptedAnswers": [
+    "What about buying flowers to decorate our living room?",
+    "buying flowers to decorate our living room?"
+   ],
+   "explanation": "Cụm 'Why don't we + V nguyên mẫu' tương đương với 'What about + V-ing' khi đưa ra lời rủ rê. Phần mục đích 'to decorate our living room' giữ nguyên.",
+   "hint": "Dùng cấu trúc gợi ý với What about + V-ing để thay thế cho Why don't we + V.",
+   "translation": "Dịch: Thế còn việc mua hoa để trang trí phòng khách của chúng ta thì sao?"
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 8. I will finish my English homework on time.",
+   "keyword": "",
+   "secondSentenceTemplate": "My English homework ______",
+   "answer": "My English homework will be finished on time.",
+   "acceptedAnswers": [
+    "My English homework will be finished on time.",
+    "will be finished on time.",
+    "My English homework will be finished on time by me.",
+    "will be finished on time by me."
+   ],
+   "explanation": "Tân ngữ 'my English homework' lên làm chủ ngữ của câu bị động theo cấu trúc will be + past participle. Có thể lược bỏ 'by me' nếu không cần nhấn mạnh tác nhân.",
+   "hint": "Chuyển câu chủ động thì tương lai đơn sang câu bị động với will be + V3/ed.",
+   "translation": "Dịch: Bài tập về nhà môn Tiếng Anh của tôi sẽ được hoàn thành đúng hạn."
+  }
+ ]
+}

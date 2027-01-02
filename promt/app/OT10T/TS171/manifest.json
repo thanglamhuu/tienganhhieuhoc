@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bình Thuận] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bình Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT công lập tỉnh Bình Thuận năm học 2024–2025 (lớp 10 chung): 28 câu trắc nghiệm, 2 câu dạng từ, 6 câu sắp xếp và viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–2. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 3–4. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 5–16. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–18. Tìm lỗi sai"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 19–23. Đọc điền từ: Benefits of Laughter Yoga"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 24–28. Đọc hiểu: Cooking classes for children"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 29–30. Dạng đúng của từ"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 31–32. Sắp xếp từ thành câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 33–36. Viết lại câu"
+  }
+ ]
+}

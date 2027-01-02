@@ -1,0 +1,62 @@
+{
+ "lesson": "[Phú Thọ] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Phú Thọ",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Phú Thọ năm học 2023–2024: 36 câu trắc nghiệm, 8 câu chia động từ / dạng đúng của từ, 4 câu trả lời câu hỏi đọc hiểu, 6 câu viết lại câu, 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu I (câu 1–4). Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu II (câu 1–12). Hoàn thành câu"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu II (câu 13–14). Từ đồng nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu II (câu 15–16). Giao tiếp"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu III (câu 1–4). Tìm lỗi sai"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu IV (câu 1–4). Chia động từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu V (câu 1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu VI (câu 1–4). Đọc điền từ: Homelessness"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu VII (câu 1–4). Đọc hiểu: Building vocabulary"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu VIII (câu 1–4). Đọc hiểu: The Eiffel Tower (trả lời câu hỏi)"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu IX (câu 1–6). Viết lại câu"
+  }
+ ]
+}

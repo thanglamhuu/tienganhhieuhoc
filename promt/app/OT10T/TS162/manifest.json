@@ -1,0 +1,37 @@
+{
+ "lesson": "[Hà Tĩnh] [2023–2024] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Hà Tĩnh (mã đề 01)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Hà Tĩnh năm học 2023–2024 (mã đề 01): 30 câu trắc nghiệm, 5 câu điền từ cho sẵn vào đoạn văn, 5 câu viết lại câu, 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–20. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 21–25. Điền từ cho sẵn vào đoạn văn: Cultural traditions"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 26–30. Đọc hiểu: Countryside living"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–35. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 36–40. Viết lại câu"
+  }
+ ]
+}

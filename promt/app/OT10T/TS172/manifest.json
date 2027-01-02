@@ -1,0 +1,52 @@
+{
+ "lesson": "[Cần Thơ] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Cần Thơ (mã đề 223)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT thành phố Cần Thơ năm học 2024–2025 (mã đề 223, thi ngày 5/6/2024): 35 câu trắc nghiệm và 12 câu tự luận (dạng từ, viết lại câu, viết câu từ gợi ý), 60 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Đọc điền từ: The Suzuki method"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–24. Hoàn thành câu"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 25–26. Ngữ âm (trọng âm)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 27–28. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 29–33. Đọc hiểu: Daisy wants to be a dancer"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 34–35. Giao tiếp"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Tự luận – Part 1 (câu 1–4). Dạng đúng của từ"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 2 (câu 5–8). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Tự luận – Part 3 (câu 9–12). Viết câu từ từ gợi ý"
+  }
+ ]
+}

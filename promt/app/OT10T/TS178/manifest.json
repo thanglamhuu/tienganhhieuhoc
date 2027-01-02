@@ -1,0 +1,62 @@
+{
+ "lesson": "[Phú Thọ] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Phú Thọ",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT tỉnh Phú Thọ năm học 2024–2025: 36 câu trắc nghiệm, 8 câu chia động từ / biến đổi từ, 4 câu trả lời câu hỏi đọc hiểu, 6 câu viết lại câu, 90 phút.",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần I. Câu 1–4. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II. Câu 1–12. Hoàn thành câu"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II. Câu 13–14. Từ gần nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II. Câu 15–16. Giao tiếp"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III. Câu 1–4. Tìm lỗi sai"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV. Câu 1–4. Chia động từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần V. Câu 1–4. Biến đổi từ"
+  },
+  {
+   "file": "E8_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI. Câu 1–4. Đọc điền từ: The driest place on Earth"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VII. Câu 1–4. Đọc hiểu: Cat Ba Island"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VIII. Câu 1–4. Đọc hiểu, trả lời câu hỏi: Grass"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần IX. Câu 1–6. Viết lại câu"
+  }
+ ]
+}

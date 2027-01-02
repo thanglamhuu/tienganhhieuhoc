@@ -1,0 +1,42 @@
+{
+ "lesson": "[Bà Rịa – Vũng Tàu] [2024–2025] Đề thi tuyển sinh vào lớp 10 – Sở GD&ĐT Bà Rịa – Vũng Tàu",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT môn Tiếng Anh (chung) tỉnh Bà Rịa – Vũng Tàu năm học 2024–2025: 20 câu trắc nghiệm và 4 câu viết lại câu, 60 phút (bỏ phần nghe và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II – Câu 1. Ngữ âm (phát âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II – Câu 2–8. Hoàn thành câu và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II – Câu 9. Tìm lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II – Câu 10. Đọc thông báo"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III – Câu 1–5. Đọc điền từ: Teenagers and stress"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần III – Câu 1–5. Đọc hiểu: Choosing your foods"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần IV – Câu 1–4. Viết lại câu"
+  }
+ ]
+}

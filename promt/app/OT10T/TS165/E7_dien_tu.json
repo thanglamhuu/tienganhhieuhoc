@@ -1,0 +1,69 @@
+{
+ "title": "Câu V (câu 1–4). Dạng đúng của từ",
+ "type": "word_bank_gap_fill",
+ "instruction": "Viết dạng đúng của từ trong ngoặc.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e7_1",
+   "sentence": "Câu 1. He was considered to be the greatest [gap] in our country. (music)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "musician"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Phú Thọ (đề chính thức) Ngữ cảnh 'the greatest' chỉ người nổi bật trong lĩnh vực âm nhạc, nên cần danh từ chỉ người 'musician'."
+    }
+   ],
+   "hint": "Sau tính từ so sánh nhất (the greatest) cần một danh từ chỉ người phù hợp với ngữ cảnh.",
+   "translation": "Dịch: Ông ấy được coi là nhạc sĩ vĩ đại nhất ở đất nước chúng tôi."
+  },
+  {
+   "id": "e7_2",
+   "sentence": "Câu 2. The children are playing [gap] in the garden. (happy)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "happily"
+     ],
+     "explanation": "Động từ 'are playing' cần trạng từ chỉ cách thức đứng sau để bổ nghĩa, nên dùng 'happily'."
+    }
+   ],
+   "hint": "Cần một từ loại bổ nghĩa cho động từ 'are playing' để chỉ cách thức hành động.",
+   "translation": "Dịch: Bọn trẻ đang chơi đùa vui vẻ trong khu vườn."
+  },
+  {
+   "id": "e7_3",
+   "sentence": "Câu 3. Why can’t they [gap] the break so that we have more time for a coffee? (long)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "lengthen"
+     ],
+     "explanation": "Sau 'can't' cần động từ nguyên thể; từ 'long' chuyển thành ngoại động từ 'lengthen' có nghĩa là kéo dài."
+    }
+   ],
+   "hint": "Sau động từ khuyết thiếu 'can't' cần một động từ nguyên thể mang nghĩa 'làm cho dài ra'.",
+   "translation": "Dịch: Tại sao họ không thể kéo dài giờ nghỉ để chúng ta có thêm thời gian uống cà phê?"
+  },
+  {
+   "id": "e7_4",
+   "sentence": "Câu 4. Our visit to Hung King Temple was such a(n) [gap] experience. We all felt happy. (forget)",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "unforgettable"
+     ],
+     "explanation": "Câu sau 'We all felt happy' cho thấy chuyến đi mang ấn tượng tốt đẹp, nên dùng tính từ 'unforgettable' (khó quên)."
+    }
+   ],
+   "hint": "Trước danh từ 'experience' cần tính từ mang nghĩa tích cực, đáng nhớ phù hợp với câu sau.",
+   "translation": "Dịch: Chuyến thăm Đền Hùng của chúng tôi là một trải nghiệm khó quên. Tất cả chúng tôi đều cảm thấy vui."
+  }
+ ]
+}

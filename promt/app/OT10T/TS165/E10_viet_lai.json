@@ -1,0 +1,97 @@
+{
+ "title": "Câu VIII (câu 1–4). Đọc hiểu: The Eiffel Tower (trả lời câu hỏi)",
+ "type": "key_word_transformation",
+ "instruction": "Đọc đoạn văn và trả lời câu hỏi, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Did the Eiffel Tower get its name from its designer?",
+   "keyword": "",
+   "secondSentenceTemplate": "Yes ______",
+   "answer": "Yes, it did.",
+   "acceptedAnswers": [
+    "Yes, it did.",
+    ", it did.",
+    "Yes, it did. It was named after the engineer who designed it, Alexandre Eiffel.",
+    ", it did. It was named after the engineer who designed it, Alexandre Eiffel.",
+    "Yes, it did. It was named after Alexandre Eiffel.",
+    ", it did. It was named after Alexandre Eiffel.",
+    "Yes, it was named after the engineer who designed it, Alexandre Eiffel.",
+    ", it was named after the engineer who designed it, Alexandre Eiffel.",
+    "Yes, it was named after Alexandre Eiffel.",
+    ", it was named after Alexandre Eiffel."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2023–2024 – Sở GD&ĐT Phú Thọ (đề chính thức)\nCâu hỏi Yes/No ở thì quá khứ đơn trả lời bằng 'Yes, it did.' và có thể bổ sung câu bị động 'was named after' để làm rõ.",
+   "hint": "Dùng câu trả lời ngắn khẳng định với trợ động từ quá khứ đơn, sau đó nêu thông tin đối chiếu từ đoạn văn.",
+   "translation": "Dịch: Đúng vậy. Tháp Eiffel được đặt theo tên của kỹ sư thiết kế ra nó, Alexandre Eiffel."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. When was Alexandre Eiffel asked to build the tower?",
+   "keyword": "",
+   "secondSentenceTemplate": "He was asked ______",
+   "answer": "He was asked to build the tower when France decided to have a big fair to exhibit its goods and wares.",
+   "acceptedAnswers": [
+    "He was asked to build the tower when France decided to have a big fair to exhibit its goods and wares.",
+    "to build the tower when France decided to have a big fair to exhibit its goods and wares.",
+    "He was asked to build it when France decided to have a big fair to exhibit its goods and wares.",
+    "to build it when France decided to have a big fair to exhibit its goods and wares.",
+    "He was asked to build the tower when France decided to have a big fair.",
+    "to build the tower when France decided to have a big fair."
+   ],
+   "explanation": "Dùng mệnh đề trạng ngữ chỉ thời gian với 'when' để nêu bối cảnh diễn ra hành động ở thì quá khứ đơn.",
+   "hint": "Giữ cấu trúc bị động 'was asked to do something' và nối với mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'when'.",
+   "translation": "Dịch: Ông ấy được yêu cầu xây dựng ngọn tháp khi Pháp quyết định tổ chức một hội chợ lớn để trưng bày hàng hóa và sản phẩm."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Why didn’t the people of France like the tower at first?",
+   "keyword": "",
+   "secondSentenceTemplate": "Because ______",
+   "answer": "Because they thought it looked like a giant skeleton and was not attractive at all.",
+   "acceptedAnswers": [
+    "Because they thought it looked like a giant skeleton and was not attractive at all.",
+    "they thought it looked like a giant skeleton and was not attractive at all.",
+    "Because they thought it looked like a giant skeleton and wasn't attractive at all.",
+    "they thought it looked like a giant skeleton and wasn't attractive at all.",
+    "Because they thought it looked like a giant skeleton and wasn’t attractive at all.",
+    "they thought it looked like a giant skeleton and wasn’t attractive at all.",
+    "Because they thought the tower looked like a giant skeleton and was not attractive at all.",
+    "they thought the tower looked like a giant skeleton and was not attractive at all.",
+    "Because they thought the tower looked like a giant skeleton and wasn't attractive at all.",
+    "they thought the tower looked like a giant skeleton and wasn't attractive at all.",
+    "Because they thought it looked like a giant skeleton.",
+    "they thought it looked like a giant skeleton."
+   ],
+   "explanation": "Trả lời câu hỏi 'Why' bằng mệnh đề 'Because + S + V', giữ đúng thì quá khứ đơn theo đoạn văn.",
+   "hint": "Dùng mệnh đề chỉ lý do với 'Because' kết hợp động từ tường thuật suy nghĩ ở quá khứ đơn.",
+   "translation": "Dịch: Vì họ nghĩ nó trông giống một bộ xương khổng lồ và hoàn toàn không hấp dẫn."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. Is the Eiffel Tower sometimes considered a man-made or natural wonder?",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is sometimes considered a man-made wonder.",
+   "acceptedAnswers": [
+    "It is sometimes considered a man-made wonder.",
+    "sometimes considered a man-made wonder.",
+    "It is considered a man-made wonder.",
+    "considered a man-made wonder.",
+    "It is a man-made wonder.",
+    "a man-made wonder.",
+    "It is sometimes considered one of the seven man-made wonders of the modern world.",
+    "sometimes considered one of the seven man-made wonders of the modern world.",
+    "It is considered one of the seven man-made wonders of the modern world.",
+    "considered one of the seven man-made wonders of the modern world."
+   ],
+   "explanation": "Với câu hỏi lựa chọn 'A or B', chọn phương án đúng theo văn bản và giữ trạng từ tần suất 'sometimes' trước động từ chính.",
+   "hint": "Dùng cấu trúc bị động ở hiện tại đơn với trạng từ tần suất 'sometimes' để chọn đúng vế trong câu hỏi lựa chọn.",
+   "translation": "Dịch: Tháp Eiffel đôi khi được coi là một kỳ quan nhân tạo."
+  }
+ ]
+}

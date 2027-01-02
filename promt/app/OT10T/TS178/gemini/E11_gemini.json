@@ -1,0 +1,64 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Chuyển sang câu bị động thì quá khứ đơn: 'was/were + V3/ed', giữ đúng trật tự trạng từ nơi chốn, cách thức và thời gian.",
+  "explain": "Tân ngữ 'That old lady' lên làm chủ ngữ của câu bị động quá khứ đơn 'was taken'. Cụm 'by the volunteers' thường đứng trước trạng từ thời gian 'twenty minutes ago'.",
+  "alt": [
+   "That old lady was taken to hospital in an ambulance twenty minutes ago."
+  ],
+  "vi": "Bà cụ đó đã được các tình nguyện viên đưa đến bệnh viện bằng xe cứu thương cách đây hai mươi phút."
+ },
+ {
+  "n": 2,
+  "check": "Đáp án 'Mark asked Linda to come with him then.' sai nghĩa vì đây là câu hỏi Yes/No, không phải lời yêu cầu/mệnh lệnh.",
+  "hint": "Chuyển câu hỏi Yes/No sang gián tiếp với 'if/whether', lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn và đổi đại từ/trạng từ.",
+  "explain": "Câu hỏi gián tiếp dạng Yes/No dùng 'if' hoặc 'whether' theo sau bởi trật tự câu khẳng định (S + V). Đổi 'are coming' -> 'was coming', 'me' -> 'him', 'now' -> 'then'.",
+  "alt": [
+   "Mark asked Linda whether she was coming with him at that moment."
+  ],
+  "vi": "Mark hỏi Linda liệu lúc đó cô ấy có đi cùng anh ấy không."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Dùng câu điều kiện loại 1 'If + S + V(hiện tại đơn), S + will + V' để diễn tả cảnh báo.",
+  "explain": "Cấu trúc 'Mệnh đề mệnh lệnh, or + mệnh đề tương lai' tương đương câu điều kiện loại 1 khẳng định. Giữ thì hiện tại đơn ở mệnh đề 'if' và 'will get' ở mệnh đề chính.",
+  "alt": [
+   "If you park your car here, you'll get a fine ticket."
+  ],
+  "vi": "Nếu bạn đỗ xe ở đây, bạn sẽ bị phạt."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chuyển từ quá khứ đơn với 'last ... ago' sang hiện tại hoàn thành phủ định với 'for + khoảng thời gian'.",
+  "explain": "Hành động chấm dứt ở mốc quá khứ 'two weeks ago' khi viết lại sang hiện tại hoàn thành phủ định sẽ dùng 'haven't/hasn't + V3/ed + for + khoảng thời gian'. Không dùng thêm 'last'.",
+  "alt": [
+   "I have not used my laptop for two weeks."
+  ],
+  "vi": "Tôi đã không dùng máy tính xách tay được hai tuần rồi."
+ },
+ {
+  "n": 5,
+  "check": "Đáp án có 'any other students' sai ngữ pháp ('any other' phải đi với danh từ số ít 'student'); dạng so sánh nhất cũng lệch cấu trúc gốc.",
+  "hint": "Đổi tính từ 'fluent' thành trạng từ 'fluently' để bổ nghĩa cho 'speaks English', giữ cấu trúc so sánh hơn.",
+  "explain": "Chuyển từ tính từ bổ nghĩa danh từ sang trạng từ bổ nghĩa động từ ('speaks English more fluently than...'). Sau 'any other' phải dùng danh từ đếm được số ít 'student'.",
+  "alt": [
+   "He speaks English more fluently than any other student in our school.",
+   "He speaks English more fluently than any other student in our school does."
+  ],
+  "vi": "Anh ấy nói tiếng Anh lưu loát hơn bất kỳ học sinh nào khác trong trường chúng tôi."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Chuyển cụm danh từ sau 'Despite' thành mệnh đề nhượng bộ 'Although + S + V' ở thì quá khứ đơn.",
+  "explain": "Sau 'Although' là một mệnh đề đầy đủ có chủ ngữ và động từ chia thì. Có thể tách riêng chủ ngữ 'his foot' hoặc giữ chủ ngữ 'he' với động từ 'had'.",
+  "alt": [
+   "Although his foot was badly injured, he managed to walk home from school.",
+   "Although he had a badly injured foot, he managed to walk home from school."
+  ],
+  "vi": "Mặc dù bàn chân bị thương nặng, anh ấy vẫn xoay xở đi bộ từ trường về nhà."
+ }
+]

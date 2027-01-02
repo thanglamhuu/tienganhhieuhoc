@@ -1,0 +1,73 @@
+{
+ "title": "Câu 54–57. Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa gần nhất với câu đã cho, bắt đầu bằng phần cho sẵn.",
+ "questions": [
+  {
+   "id": "e7_1",
+   "number": 1,
+   "firstSentence": "Câu 54. Our team has finished the report.",
+   "keyword": "",
+   "secondSentenceTemplate": "The report ______",
+   "answer": "The report has been finished by our team.",
+   "acceptedAnswers": [
+    "The report has been finished by our team.",
+    "has been finished by our team.",
+    "The report has been finished.",
+    "has been finished."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Kạn (đề chính thức)\nCấu trúc bị động hiện tại hoàn thành là S + have/has + been + V3/ed (+ by O). Có thể lược bỏ cụm tác nhân nếu không cần nhấn mạnh.",
+   "hint": "Chuyển câu chủ động thì hiện tại hoàn thành sang thể bị động với tân ngữ làm chủ ngữ.",
+   "translation": "Dịch: Bản báo cáo đã được đội của chúng tôi hoàn thành."
+  },
+  {
+   "id": "e7_2",
+   "number": 2,
+   "firstSentence": "Câu 55. Linda said, “I work as a doctor in a big hospital.”",
+   "keyword": "",
+   "secondSentenceTemplate": "Linda said ______",
+   "answer": "Linda said she worked as a doctor in a big hospital.",
+   "acceptedAnswers": [
+    "Linda said she worked as a doctor in a big hospital.",
+    "she worked as a doctor in a big hospital.",
+    "Linda said that she worked as a doctor in a big hospital.",
+    "that she worked as a doctor in a big hospital."
+   ],
+   "explanation": "Khi động từ tường thuật ở quá khứ, thì hiện tại đơn (work) lùi thành quá khứ đơn (worked) và đại từ nhân xưng đổi phù hợp. Có thể thêm hoặc lược bỏ 'that'.",
+   "hint": "Đổi câu trực tiếp sang câu tường thuật với động từ giới thiệu ở thì quá khứ và lùi thì.",
+   "translation": "Dịch: Linda nói rằng cô ấy làm bác sĩ ở một bệnh viện lớn."
+  },
+  {
+   "id": "e7_3",
+   "number": 3,
+   "firstSentence": "Câu 56. Chatting online with friends is very exciting.",
+   "keyword": "",
+   "secondSentenceTemplate": "It is ______",
+   "answer": "It is very exciting to chat online with friends.",
+   "acceptedAnswers": [
+    "It is very exciting to chat online with friends.",
+    "very exciting to chat online with friends."
+   ],
+   "explanation": "Cấu trúc It + be + adj + to V dùng để diễn đạt nhận xét về một hành động. Cụm danh từ làm chủ ngữ được chuyển thành 'to chat online with friends'.",
+   "hint": "Dùng chủ ngữ giả 'It' kết hợp tính từ và động từ nguyên mẫu có 'to' để giữ nghĩa tương đương.",
+   "translation": "Dịch: Trò chuyện trực tuyến với bạn bè rất thú vị."
+  },
+  {
+   "id": "e7_4",
+   "number": 4,
+   "firstSentence": "Câu 57. My daughter often watched cartoons when she was a kid.",
+   "keyword": "",
+   "secondSentenceTemplate": "My daughter used to ______",
+   "answer": "My daughter used to watch cartoons when she was a kid.",
+   "acceptedAnswers": [
+    "My daughter used to watch cartoons when she was a kid.",
+    "watch cartoons when she was a kid.",
+    "My daughter used to often watch cartoons when she was a kid.",
+    "often watch cartoons when she was a kid."
+   ],
+   "explanation": "Cấu trúc used to + V (nguyên mẫu) đã tự hàm ý thói quen lặp lại trong quá khứ nên không cần thêm 'often'. Viết lại chuẩn là 'My daughter used to watch cartoons when she was a kid.'",
+   "hint": "Dùng cấu trúc diễn tả thói quen trong quá khứ không còn ở hiện tại, bỏ trạng từ tần suất thừa.",
+   "translation": "Dịch: Con gái tôi từng xem phim hoạt hình khi còn nhỏ."
+  }
+ ]
+}
