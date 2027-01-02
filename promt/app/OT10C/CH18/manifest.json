@@ -1,0 +1,72 @@
+{
+ "lesson": "[Hà Nam] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Nam",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Trường THPT Chuyên Biên Hòa) của Sở GD&ĐT Hà Nam năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, chia động từ, cụm động từ, điền một từ, đọc điền từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Phonetics – Part I (câu 1–5). Phát âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Phonetics – Part II (câu 1–5). Trọng âm"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Lexico and Grammar – Part I (câu 1–10). Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Lexico and Grammar – Part II (câu 1–10). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Lexico and Grammar – Part III (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Wilderness tourism"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Lexico and Grammar – Part IV (câu 1–5). Chia động từ"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Lexico and Grammar – Part V (câu 1–10). Điền cụm động từ"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "D. Reading – Part I (câu 1–10). Điền một từ vào đoạn văn: Getting on with people"
+  },
+  {
+   "file": "E9_trac_nghiem.csv",
+   "type": "csv",
+   "title": "D. Reading – Part II (câu 1–10). Đọc điền từ: Carnivorous plants"
+  },
+  {
+   "file": "E10_trac_nghiem.csv",
+   "type": "csv",
+   "title": "D. Reading – Part III (câu 1–5). Đọc hiểu: Wild pigs"
+  },
+  {
+   "file": "E11_dien_tu.json",
+   "type": "wordbank",
+   "title": "D. Reading – Part IV (câu 1–5). Chọn tiêu đề cho đoạn: The end of the silver screen?"
+  },
+  {
+   "file": "E12_viet_lai.json",
+   "type": "keyword",
+   "title": "E. Writing – Part I (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E13_viet_lai.json",
+   "type": "keyword",
+   "title": "E. Writing – Part II (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

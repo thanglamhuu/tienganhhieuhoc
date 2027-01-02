@@ -1,0 +1,47 @@
+{
+ "lesson": "[Tây Ninh] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Tây Ninh",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (THPT Chuyên Hoàng Lê Kha) của Sở GD&ĐT Tây Ninh năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 04/6/2024): trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi, dạng từ, đọc hiểu, đọc ghép thông tin, đọc điền từ, điền một từ và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–30. Từ vựng – ngữ pháp (Lexico-grammar Part 1): thành ngữ, cụm động từ, cấu trúc câu"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 31–35. Tìm và sửa lỗi sai trong đoạn văn (Lexico-grammar Part 2): Traditional clothes"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–45. Dạng đúng của từ (Lexico-grammar Part 3): Sword and Spirit – the world of the Samurai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–51. Đọc hiểu (Reading Part 1): The History of Coca-Cola"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 52–60. Đọc ghép thông tin (Reading Part 2): Where do you think you came from?"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 61–65. Đọc điền từ (Reading Part 3): Mt Vesuvius"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–75. Điền một từ vào đoạn văn (Reading Part 4): From Bad to Good – Mastering the Art of Habits"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 76–80. Viết lại câu (Writing Part 1)"
+  }
+ ]
+}

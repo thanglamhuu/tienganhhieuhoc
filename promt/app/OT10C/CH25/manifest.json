@@ -1,0 +1,52 @@
+{
+ "lesson": "[Ninh Thuận] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Ninh Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Ninh Thuận năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 01/6/2024): ngữ âm, từ vựng – ngữ pháp, tìm lỗi sai, điền một từ, dạng đúng của từ, đọc hiểu, đọc và ghép, đọc điền từ, viết lại câu với từ cho sẵn, viết lại câu và viết câu từ từ gợi ý; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 2 – Part 1 (câu 21–28). Ngữ âm, từ vựng, ngữ pháp, giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section 2 – Part 2 (câu 29–34). Điền một từ vào đoạn văn: Phuoc Binh National Park"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section 2 – Part 3 (câu 35–40). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 3 – Part 1 (câu 41–48). Đọc hiểu: Road transport in Britain and the US"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section 3 – Part 2 (câu 49–53). Đọc và ghép: Summer camps"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section 3 – Part 3 (câu 54–60). Đọc điền từ: Thomas Edison"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Section 4 – Part 1 (câu 61–65). Viết lại câu với từ cho sẵn"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Section 4 – Part 2 (câu 66–70). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section 4 – Part 3 (câu 71–72). Viết câu hoàn chỉnh từ từ gợi ý"
+  }
+ ]
+}

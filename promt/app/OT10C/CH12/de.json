@@ -1,0 +1,869 @@
+{
+ "lesson": "[Hà Tĩnh] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Tĩnh (THPT Chuyên Hà Tĩnh)",
+ "order": 12,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh (Sở GD&ĐT Hà Tĩnh) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, ghép cụm collocation/thành ngữ, đọc điền từ, điền một từ, chọn tiêu đề đoạn, True/False/Not Given, tìm đoạn chứa thông tin, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "source": "Đề chính thức Sở GD&ĐT Hà Tĩnh 2024 (Tiếng Anh chuyên, THPT Chuyên Hà Tĩnh)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ TĨNH – KỲ THI TUYỂN SINH VÀO LỚP 10 TRƯỜNG THPT CHUYÊN HÀ TĨNH, NĂM HỌC 2024 - 2025, MÔN THI: TIẾNG ANH, Thời gian làm bài: 150 phút” (đề thi có 10 trang) → gắn nhãn chính thức. Đề 150 phút, có phần nghe và bài luận → là đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF. Đề không có câu gạch chân.",
+  "Đáp án theo HƯỚNG DẪN CHẤM chính thức của Sở (in ngay sau đề, cùng tiêu đề Sở GD&ĐT Hà Tĩnh). Mỗi section đánh số lại từ 1 → giữ số gốc, tên section/part ghi trong tiêu đề bài. Câu 18 (Section II) Sở ghi A, giữ nguyên, thêm ⚠️ (increasing cũng hay dùng).",
+  "Bỏ SECTION I. LISTENING (25 câu, 4 part) vì không có file nghe. Bỏ Part 3 Essay writing (khoảng 250 từ: mua sắm trực tuyến hay mua sắm truyền thống) vì là bài viết tự do. Còn 90 câu.",
+  "Sửa lỗi gõ hiển nhiên: Section II câu 18 “no regrets of all” → “no regrets at all”; Section IV câu 8 “almost goods” → “almost all goods” (cả câu gốc và đáp án). Câu 13 thêm dấu chấm trong ngoặc kép.",
+  "Thêm biến thể: câu 21 distrust (bên cạnh mistrust của HDC); câu 22 effect/effects; Section IV câu 1 would/could (viết tắt và không viết tắt), câu 2 denied that he had copied, câu 3 rumored, câu 5 prefers to play … rather than (to) watch, câu 6 had not, câu 8 belt/belts × because of/due to/owing to/on account of/by dint of (theo HDC), câu 9 suggested (that) there (should) be a freeze (theo HDC), câu 10 as/though × does not/doesn’t.",
+  "Section II Part 3 (ghép cột A–B rồi điền): soạn dạng điền nguyên cụm; bảng cột A–B đặt trong passage. Section III Part 3 (chọn tiêu đề) và Part 4 (tìm đoạn A–F) soạn dạng điền chữ, có wordBank; T/F/NG câu 27–30 soạn trắc nghiệm 3 lựa chọn, dùng lại bài đọc."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)",
+   "18": "⚠️ Đáp án của Sở ghi A (growing disparity); *increasing disparity* cũng là kết hợp thường gặp, nên C khó bị coi là sai hoàn toàn."
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh năm học 2024–2025 – Sở GD&ĐT Hà Tĩnh, môn Tiếng Anh chuyên (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Section II – Part 1 (câu 1–20). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. It is necessary that he ___ English because it is useful for his work.",
+     [
+      "learn",
+      "learns",
+      "to learn",
+      "has learnt"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. Nowadays, children would prefer history ___ in more practical ways.",
+     [
+      "teach",
+      "be taught",
+      "to be taught",
+      "to be teaching"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Take the shortcut round the church ___ late for school.",
+     [
+      "in order not be",
+      "in order that we won’t be",
+      "so that not to be",
+      "so that we couldn’t"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Paul has just sold his ___ car and intends to buy a new one.",
+     [
+      "black old Japanese",
+      "Japanese old black",
+      "old black Japanese",
+      "old Japanese black"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. ___ classical dance for six years, Jane finally felt ready to perform in public.",
+     [
+      "Having learned",
+      "Learning",
+      "To learn",
+      "Being learned"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. The role of teachers is still very important ___ the use of computers in teaching has increased.",
+     [
+      "although",
+      "yet",
+      "so that",
+      "because"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. Tim runs ___ his roommate though he is two years younger.",
+     [
+      "the fastest",
+      "much as fast",
+      "twice as fast than",
+      "twice as fast as"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. Mike painted his bedroom black. It looks dark and dreary. He ___ a different colour.",
+     [
+      "must have chosen",
+      "had to choose",
+      "should have chosen",
+      "could have been choosing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 9. ___ that all mountain roads were closed.",
+     [
+      "So dangerous weather conditions became",
+      "Weather conditions become so dangerous",
+      "So did weather conditions become dangerous",
+      "So dangerous did weather conditions become"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. - “___ any character in *Game of Thrones*, who would you choose?”\n- “Definitely Jon Snow!”",
+     [
+      "Supposing you had been",
+      "Imagine that you be",
+      "Say you could be",
+      "What if you would be"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. Tuan, along with his friends, ___ soccer when it started to rain.",
+     [
+      "has played",
+      "was playing",
+      "were playing",
+      "have played"
+     ],
+     "B"
+    ],
+    [
+     "Câu 12. John and Mary are talking about online learning.\n- John: “Online learning is useful and convenient.”\n- Mary: “___. Nowadays, more and more students are using this type of education.”",
+     [
+      "You are right",
+      "It’s not true",
+      "I don’t quite agree",
+      "You’re wrong"
+     ],
+     "A"
+    ],
+    [
+     "Câu 13. - Peter: “I’ll bring my invention in on Monday.”\n- Mary: “___.”",
+     [
+      "Really? You were great",
+      "Have a good time",
+      "Watch out",
+      "Great! I am looking forward to seeing it"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. Sonia found the psychology course too demanding and had to ___.",
+     [
+      "clamp down",
+      "cross out",
+      "drop out",
+      "hand in"
+     ],
+     "C"
+    ],
+    [
+     "Câu 15. The careers fair is an excellent opportunity for students to meet ___ employers and find out what they are looking for in interviewees.",
+     [
+      "compulsory",
+      "productive",
+      "conspicuous",
+      "prospective"
+     ],
+     "D"
+    ],
+    [
+     "Câu 16. Our role as teachers is to guide our students and create ___ learners, who know what their goals in life are and are able to develop with our guidance.",
+     [
+      "autonomous",
+      "official",
+      "ambiguous",
+      "educational"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. The women’s competition was a two ___ race between last year’s winners Surrey and the previous champions Essex.",
+     [
+      "horse",
+      "boat",
+      "road",
+      "drag"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. I have no regrets at all about my career change despite the ___ disparity between what I earn now and the salaries of my ex-colleagues.",
+     [
+      "growing",
+      "rising",
+      "increasing",
+      "extending"
+     ],
+     "A"
+    ],
+    [
+     "Câu 19. One of the TV cameramen was hit in the leg when they were caught in a(n) ___ of bullets outside the gang’s hideout.",
+     [
+      "ice",
+      "hail",
+      "cloud",
+      "storm"
+     ],
+     "B"
+    ],
+    [
+     "Câu 20. The schoolboy’s excuse wasn’t ___ at all. Nobody in the classroom believed in the far-fetched story he told.",
+     [
+      "credential",
+      "credible",
+      "creditable",
+      "credulous"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Section II – Part 2 (câu 21–30). Dạng đúng của từ: Fake news",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "Fake news stories can be hard to control for several reasons. Many people (21) ___ (TRUST) established news sources and others just don’t read them, so the debunking of a fake story by a serious newspaper or TV channel has limited (22) ___ (AFFECT). In addition, the internet is very hard to police. When users are caught (23) ___ (USE) one media platform, they simply go to another one or start up a website themselves. There are also (24) ___ (VARIETY) reasons why people create fake news. Some have political motives, to belittle or (25) ___ (CRIME) their opponents. Other websites, like *The Onion*, deliberately publish fake news as satire – humorous comments on society and current affairs. Another group is in it for the profit: many people clicking on (26) ___ (ENTERTAIN) fake news stories can bring in a lot of advertising revenue. One man running fake news sites from Los Angeles said he was making up to US$ 30,000 a month in this way. There are also those, like the small-town teenagers in Macedonia who wrote fake news stories about Donald Trump, who seem to be motivated partly by money and partly by (27) ___ (BORING). So, what can we do to stop fake news spreading? First, make sure that the websites you read are (28) ___ (LEGITIMIZE), for example by looking carefully at the domain name and the About Us section. Check the sources of any quotes or figures given in the story. Remember that (29) ___ (AMAZE) stories about famous people will be covered by the mainstream media if they are true. Only share stories you know are true and let your (30) ___ (FRIENDSHIP) know, tactfully, when they unknowingly share fake news. Together we can turn around the post-truth world!",
+   "items": [
+    [
+     "Câu 21. Chỗ trống (21) ___ (TRUST)",
+     [
+      "mistrust/distrust"
+     ]
+    ],
+    [
+     "Câu 22. Chỗ trống (22) ___ (AFFECT)",
+     [
+      "effect/effects"
+     ]
+    ],
+    [
+     "Câu 23. Chỗ trống (23) ___ (USE)",
+     [
+      "misusing"
+     ]
+    ],
+    [
+     "Câu 24. Chỗ trống (24) ___ (VARIETY)",
+     [
+      "various"
+     ]
+    ],
+    [
+     "Câu 25. Chỗ trống (25) ___ (CRIME)",
+     [
+      "incriminate"
+     ]
+    ],
+    [
+     "Câu 26. Chỗ trống (26) ___ (ENTERTAIN)",
+     [
+      "entertaining"
+     ]
+    ],
+    [
+     "Câu 27. Chỗ trống (27) ___ (BORING)",
+     [
+      "boredom"
+     ]
+    ],
+    [
+     "Câu 28. Chỗ trống (28) ___ (LEGITIMIZE)",
+     [
+      "legitimate"
+     ]
+    ],
+    [
+     "Câu 29. Chỗ trống (29) ___ (AMAZE)",
+     [
+      "amazing"
+     ]
+    ],
+    [
+     "Câu 30. Chỗ trống (30) ___ (FRIENDSHIP)",
+     [
+      "friends"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Section II – Part 3 (câu 31–40). Ghép cụm từ (collocation, thành ngữ) rồi điền vào câu",
+   "instruction": "Ghép mỗi từ ở cột A với cụm phù hợp nhất ở cột B, rồi điền NGUYÊN CỤM (động từ ở dạng nguyên mẫu) vào chỗ trống của câu thích hợp.",
+   "passage": "| A | B |\n|---|---|\n| win | off the fat of the land |\n| keep | the reins |\n| pay | cats and dogs |\n| live | wonders |\n| hold | the ceiling |\n| attract | the ultimate price |\n| do | her political spurs |\n| hit | the waiter’s attention |\n| break | the record |\n| rain | fit |",
+   "items": [
+    [
+     "Câu 31. It’s more polite to raise your hand to ___. You shouldn’t shout like that, Tom.",
+     [
+      "attract the waiter’s attention/attract the waiter's attention"
+     ]
+    ],
+    [
+     "Câu 32. I think she will ___ for the 5,000 meters in the next race.",
+     [
+      "break the record"
+     ]
+    ],
+    [
+     "Câu 33. It’s believed that keeping pets in your house can really ___ for your health.",
+     [
+      "do wonders"
+     ]
+    ],
+    [
+     "Câu 34. My mother will surely ___ when she knows that I have broken her favourite vase.",
+     [
+      "hit the ceiling"
+     ]
+    ],
+    [
+     "Câu 35. I think you had better repair your roof immediately as it may ___ tonight.",
+     [
+      "rain cats and dogs"
+     ]
+    ],
+    [
+     "Câu 36. Soldiers are all ready to ___ for their country’s freedom.",
+     [
+      "pay the ultimate price"
+     ]
+    ],
+    [
+     "Câu 37. Tim is the boss but it is his secretary that seems to ___.",
+     [
+      "hold the reins"
+     ]
+    ],
+    [
+     "Câu 38. One reason people do a lot of sports regularly is that it helps ___ and stay healthy.",
+     [
+      "keep fit"
+     ]
+    ],
+    [
+     "Câu 39. Selling her company at a huge profit can easily guarantee her to ___.",
+     [
+      "live off the fat of the land"
+     ]
+    ],
+    [
+     "Câu 40. Mrs. Janes deserved to ___ fighting hospital closures during her time as a local councilor in Bristol.",
+     [
+      "win her political spurs"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Section III – Part 1 (câu 1–10). Đọc điền từ: Inventions that failed",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "History is full of inventions that looked good at the time, but why nobody wanted to buy them. New ideas may fail for one of several reasons. Firstly, there are those (1) ___ do not actually work very well when put to the (2) ___. Then, there are the ideas which are good in themselves, but which do not fulfill a real need. In (3) ___ words, people can do without them, so do not buy them. A third group are those which are (4) ___ expensive to manufacture. But none of these reasons explains why, in the 1990s, no new technology was successful in replacing the compact disc as the means of packaging recorded music. The 1990s was a period of rapid technological change, particularly in the area of electronic (5) ___ for the home. During this time, a number of alternative technologies were (6) ___ that could have replaced the CD, but none of them (7) ___ on. The new ideas worked, and they were not costly to make and would have provided consumers with (8) ___ quality recordings. Despite all this, few people bought them. And this can only be explained by the (9) ___ that people who had invested in CD players and discs of their favorite music did not think the improvement in quality on (10) ___ was great enough to make it worth the effort and expense of changing.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "where",
+      "which",
+      "whom",
+      "whose"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "experiment",
+      "hypothesis",
+      "test",
+      "practice"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "other",
+      "another",
+      "others",
+      "each"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "such",
+      "enough",
+      "too",
+      "so"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "tool",
+      "supply",
+      "machinery",
+      "equipment"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "supplied",
+      "recovered",
+      "discovered",
+      "invented"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "kept",
+      "held",
+      "caught",
+      "took"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "broader",
+      "greater",
+      "further",
+      "higher"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "fact",
+      "answer",
+      "reason",
+      "response"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "production",
+      "demand",
+      "offer",
+      "available"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Section III – Part 2 (câu 11–20). Điền một từ vào đoạn văn: Confidence tricks",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**CONFIDENCE TRICKS**\n\nWhether it is a job interview, a wedding speech or just asking someone out, there are times when we all want to appear confident, despite not feeling that way inside. Some people are (11) ___ self-assured than others, it is true, but there are also a number of tricks that are (12) ___ remembering. The important thing, after all, is that you appear confident to others, and also that you do not allow a negative attitude to defeat you before the game has even begun.\n\nOur bodies give us (13) ___ most; a case of nerves produces adrenalin, which (14) ___ havoc with our systems, causing the shaky voice, the trembling hands and the sweaty forehead. So (15) ___ from the mental preparation, there are a (16) ___ of physical steps you can take.\n\nThe first is to stand straight, head up and shoulders back (though not (17) ___ much; or you will look (18) ___ a sergeant major); a drooping posture immediately sends out a message of resignation. One way (19) ___ quickly achieve this is to look up at the ceiling or sky (20) ___ five seconds or so; this will have the added benefit of lifting your facial expression upwards, banishing the frown and the downturned mouth.",
+   "items": [
+    [
+     "Câu 11. Chỗ trống (11) ___",
+     [
+      "more"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___",
+     [
+      "worth"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___",
+     [
+      "away"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___",
+     [
+      "plays"
+     ]
+    ],
+    [
+     "Câu 15. Chỗ trống (15) ___",
+     [
+      "apart/aside"
+     ]
+    ],
+    [
+     "Câu 16. Chỗ trống (16) ___",
+     [
+      "number/lot"
+     ]
+    ],
+    [
+     "Câu 17. Chỗ trống (17) ___",
+     [
+      "too"
+     ]
+    ],
+    [
+     "Câu 18. Chỗ trống (18) ___",
+     [
+      "like"
+     ]
+    ],
+    [
+     "Câu 19. Chỗ trống (19) ___",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Câu 20. Chỗ trống (20) ___",
+     [
+      "for"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Section III – Part 3 (câu 21–26). Chọn tiêu đề cho đoạn: The spice of life!",
+   "instruction": "Chọn tiêu đề phù hợp (i–x) cho các đoạn B–G. Điền số La Mã. (0) làm mẫu: Paragraph A → iv.",
+   "wordBank": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v",
+    "vi",
+    "vii",
+    "viii",
+    "ix",
+    "x"
+   ],
+   "passage": "**List of Headings**\n\n- i. Uses of spice\n- ii. Spices for cooking\n- iii. Changing leaders\n- iv. A strange choice\n- v. Preserving flavours\n- vi. Famous spice routes\n- vii. The power of spice\n- viii. Some spices\n- ix. Medicinal spices\n- x. Spice providers\n\n---\n\n**THE SPICE OF LIFE!**\n\n**A.** When thinking of the most popular restaurant dish in the UK, the answer “chicken tikka masala” does not spring readily to mind. But it is indeed the answer, often now referred to as a true “British national dish”. It may even have been invented by Indian immigrants in Scotland, who roasted chicken chunks (tikka), mixed them with spices and yoghurt, and served this in a bowl of masala sauce. The exact ingredients of the sauce vary from restaurant to restaurant, but the dish usually includes pureed tomatoes and cream, coloured orange by turmeric and paprika. British cuisine? Yes, spices have come a long way.\n\n**B.** Spices are dried seeds, fruit, roots, bark, or vegetative parts of plants, added to food in small amounts to enhance flavour or colour. Herbs, in contrast, are only from the leaves, and only used for flavouring. Looking at the sources of some common spices, mustard and black pepper are from seeds, cinnamon from bark, cloves from dried flower buds, ginger and turmeric from roots, while mace and saffron are from seed covers and stigma tips, respectively. In the face of such variety, it is becoming increasingly common for spices to be offered in pre-made combinations. Chili powder is a blend of chili peppers with other spices, often cumin, oregano, garlic powder, and salt. Mixed spice, which is often used in baking, is a British blend of sweet spices, with cinnamon being the dominant flavour. The ever-popular masala, as noted, could be anything, depending on the chef.\n\n**C.** Although human communities were using spices tens of thousands of years ago, the trade of this commodity only began about 2000 BC, around the Middle East. Early uses were less connected with cooking, and more with such diverse functions as embalming, medicine, religion, and food preservation. Eventually, extensive overland trade routes, such as the Silk Road, were established, yet it was maritime advances into India and East Asia which led to the most dramatic growth in commercial activities. From then on, spices were the driving force of the world economy, commanding such high prices that it pitted nation against nation, and became the major impetus to exploration and conquest. It would be hard to underestimate the role spices have played in human history.\n\n**D.** Originally, Muslim traders dominated these routes, seeing spice-laden ships from the Orient crossing the Indian Ocean to Red Sea and Persian Gulf ports, from where camel caravans transported the goods overland. However, although slow to develop, European nations, using aggressive exploration and colonisation strategies, eventually came to rule the Far East and, consequently, control of the spice trade. At first, Portugal was the dominant power, but the British and Dutch eventually gained the upper hand, so that by the 19th century, the British controlled India, while the Dutch had the greater portion of the East Indies (Indonesia). Cloves, nutmeg, and pepper were some of the most valuable spices of the time.\n\n**E.** But why were spices always in such demand? There are many answers. In the early days, they were thought to have strong medicinal properties by balancing ‘humours’, or excesses of emotions in the blood. Other times they were thought to prevent maladies such as the plague, which often saw prices of recommended spices soar. But most obviously, spices flavoured the bland meat-based European cuisines. Pepper, historically, has always been in highest demand for this reason, and even today, peppercorns (dried black pepper kernels) remain, by monetary value, the most widely traded spice in the world. However, saffron, by being produced within the small saffron flower, has always been among the world’s most costly spice by weight, valued mostly for its vivid colour.\n\n**F.** Predictably, the majority of the world’s spices are produced in India, although specific spices are often produced in greater amounts in other countries. Vietnam is the largest producer and exporter of pepper, meeting nearly one third of the world’s demand. Indonesia holds a clear lead in nutmeg production, Iran in saffron, and Sri Lanka in cinnamon. However, exportation of such spices is not always simple. Most are dried as a whole product, or dried and ground into powder, both forms allowing bulk purchase, easier storage and shipping, and a longer shelf life. For example, the rhizomes (underground stems) of turmeric are boiled for several hours, then dried in ovens, after which they are ground into the yellow powder popular in South-Asian and Middle-Eastern cuisines.\n\n**G.** However, there are disadvantages in grinding spices. It increases their surface area many fold, accelerating the rate of evaporation and oxidation of their flavour-bearing and aromatic compounds. In contrast, whole dried spices retain these for much longer. Thus, seed-based varieties (which can be packaged and stored well) are often purchased in this form. This allows grinding to be done at the moment of cooking or eating, maximising the flavour and effect, a fact which often results in pepper ‘grinders’, instead of ‘shakers’, gracing the tables of the better restaurants around the world.",
+   "items": [
+    [
+     "Câu 21. Paragraph B: ___",
+     [
+      "viii"
+     ]
+    ],
+    [
+     "Câu 22. Paragraph C: ___",
+     [
+      "vii"
+     ]
+    ],
+    [
+     "Câu 23. Paragraph D: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 24. Paragraph E: ___",
+     [
+      "i"
+     ]
+    ],
+    [
+     "Câu 25. Paragraph F: ___",
+     [
+      "x"
+     ]
+    ],
+    [
+     "Câu 26. Paragraph G: ___",
+     [
+      "v"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Section III – Part 3 (câu 27–30). True / False / Not Given: The spice of life!",
+   "instruction": "Đọc bài và cho biết mỗi nhận định: TRUE (khớp với thông tin trong bài), FALSE (trái với thông tin trong bài) hay NOT GIVEN (bài không có thông tin).",
+   "passage": "**THE SPICE OF LIFE!**\n\n**A.** When thinking of the most popular restaurant dish in the UK, the answer “chicken tikka masala” does not spring readily to mind. But it is indeed the answer, often now referred to as a true “British national dish”. It may even have been invented by Indian immigrants in Scotland, who roasted chicken chunks (tikka), mixed them with spices and yoghurt, and served this in a bowl of masala sauce. The exact ingredients of the sauce vary from restaurant to restaurant, but the dish usually includes pureed tomatoes and cream, coloured orange by turmeric and paprika. British cuisine? Yes, spices have come a long way.\n\n**B.** Spices are dried seeds, fruit, roots, bark, or vegetative parts of plants, added to food in small amounts to enhance flavour or colour. Herbs, in contrast, are only from the leaves, and only used for flavouring. Looking at the sources of some common spices, mustard and black pepper are from seeds, cinnamon from bark, cloves from dried flower buds, ginger and turmeric from roots, while mace and saffron are from seed covers and stigma tips, respectively. In the face of such variety, it is becoming increasingly common for spices to be offered in pre-made combinations. Chili powder is a blend of chili peppers with other spices, often cumin, oregano, garlic powder, and salt. Mixed spice, which is often used in baking, is a British blend of sweet spices, with cinnamon being the dominant flavour. The ever-popular masala, as noted, could be anything, depending on the chef.\n\n**C.** Although human communities were using spices tens of thousands of years ago, the trade of this commodity only began about 2000 BC, around the Middle East. Early uses were less connected with cooking, and more with such diverse functions as embalming, medicine, religion, and food preservation. Eventually, extensive overland trade routes, such as the Silk Road, were established, yet it was maritime advances into India and East Asia which led to the most dramatic growth in commercial activities. From then on, spices were the driving force of the world economy, commanding such high prices that it pitted nation against nation, and became the major impetus to exploration and conquest. It would be hard to underestimate the role spices have played in human history.\n\n**D.** Originally, Muslim traders dominated these routes, seeing spice-laden ships from the Orient crossing the Indian Ocean to Red Sea and Persian Gulf ports, from where camel caravans transported the goods overland. However, although slow to develop, European nations, using aggressive exploration and colonisation strategies, eventually came to rule the Far East and, consequently, control of the spice trade. At first, Portugal was the dominant power, but the British and Dutch eventually gained the upper hand, so that by the 19th century, the British controlled India, while the Dutch had the greater portion of the East Indies (Indonesia). Cloves, nutmeg, and pepper were some of the most valuable spices of the time.\n\n**E.** But why were spices always in such demand? There are many answers. In the early days, they were thought to have strong medicinal properties by balancing ‘humours’, or excesses of emotions in the blood. Other times they were thought to prevent maladies such as the plague, which often saw prices of recommended spices soar. But most obviously, spices flavoured the bland meat-based European cuisines. Pepper, historically, has always been in highest demand for this reason, and even today, peppercorns (dried black pepper kernels) remain, by monetary value, the most widely traded spice in the world. However, saffron, by being produced within the small saffron flower, has always been among the world’s most costly spice by weight, valued mostly for its vivid colour.\n\n**F.** Predictably, the majority of the world’s spices are produced in India, although specific spices are often produced in greater amounts in other countries. Vietnam is the largest producer and exporter of pepper, meeting nearly one third of the world’s demand. Indonesia holds a clear lead in nutmeg production, Iran in saffron, and Sri Lanka in cinnamon. However, exportation of such spices is not always simple. Most are dried as a whole product, or dried and ground into powder, both forms allowing bulk purchase, easier storage and shipping, and a longer shelf life. For example, the rhizomes (underground stems) of turmeric are boiled for several hours, then dried in ovens, after which they are ground into the yellow powder popular in South-Asian and Middle-Eastern cuisines.\n\n**G.** However, there are disadvantages in grinding spices. It increases their surface area many fold, accelerating the rate of evaporation and oxidation of their flavour-bearing and aromatic compounds. In contrast, whole dried spices retain these for much longer. Thus, seed-based varieties (which can be packaged and stored well) are often purchased in this form. This allows grinding to be done at the moment of cooking or eating, maximising the flavour and effect, a fact which often results in pepper ‘grinders’, instead of ‘shakers’, gracing the tables of the better restaurants around the world.",
+   "items": [
+    [
+     "Câu 27. The ingredients of masala are fairly standardised.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. The demand for spices led to greater exploration.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. Vietnam consumes a lot of pepper.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. Seed-based spices can be easily stored.",
+     [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Section III – Part 4 (câu 31–40). Tìm đoạn chứa thông tin: A giant leap for mankind",
+   "instruction": "Mỗi thông tin sau được nhắc đến ở đoạn nào (A–F)? Điền chữ cái; một đoạn có thể dùng nhiều lần.",
+   "wordBank": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "passage": "**A GIANT LEAP FOR MANKIND**\n\n**A.** In 1859, Charles Darwin published his classic study, *The Origin of Species*, in which he presented his theory of evolution by natural selection. Though many people ridiculed the connection he made between man and ape at the time (pictures of him in *Punch* caricatured him as half-monkey), the idea has come to be accepted by nearly everyone. One thing that remains is the question of how human beings managed to get so far ahead of gorillas, chimpanzees and the rest so quickly. After all, the first recognisably human foot trod the earth a mere 150,000 years ago; a long time if you're waiting for your coffee to arrive, but not long enough in evolutionary terms for large shifts in our physical stature.\n\n**B.** It cannot be denied, however, that the gap between ape and human societies is enormous. Apes live a day-to-day existence in small groups, without making shelter or clothing, subsisting mostly on fruit and berries. This is how our predecessors lived, but now we live in our millions in huge cities, cultivate our food and have done things as extreme as reaching the moon and plumbing the mysteries of the oceans.\n\n**C.** One of the arguments proposed to explain how we evolved so quickly cites the advantages of human hands and the use of tools. The dexterity our hands have is unparalleled in the animal kingdom, and there is no doubt that the availability of tools has allowed us to do things otherwise impossible. Some apes, however, display primitive tool use (chimpanzees use blades of grass to “fish” for termites in mounds), so it seems that we have simply developed that which was already there.\n\n**D.** Other candidates put forward for the post of most influential cause of human advancement include our upright stature (allowing us to see further; but apes can also stand on two legs) and our weakness (forcing us to find other means of defence; however, if you see chimpanzees scaring away lions with sticks and stones, you can assume we were at least as resourceful). The other candidate is language. Apes are highly sociable, intelligent and communicative, yet they communicate in terms of sounds (denoting, for example, anger), facial expressions and gestures. A language is not just sounds or even words, but a system. In other words, it must have a structure, a grammar, that allows users to manipulate the sounds to vary their meaning. Though apes can get a lot of information across in their way, there are obvious limitations, such as the impossibility of conveying abstract ideas.\n\n**E.** Extensive research has gone into the ability of apes to learn language. The theory was that if they showed a capability, it would indicate that the rudiments of language could have come before the explosion in human development. Attempts to teach them to speak ended in failure due to the fact that the ape’s larynx is not well enough developed to produce such complex sounds. Sign language, however, was more successful. Apes could learn up to 200 signs, and one gorilla in particular began to put signs into different orders to express different things; the beginnings of a grammar.\n\n**F.** It would appear that apes are perfectly capable of using words, which implies that we are still not very far from them in terms of brain structure. This suggests that it was language that produced the giant leap forward our ancestors took all those years ago. Language is, after all, a unique way of communicating the unseen, and of imagining the future and hypothetical. It is perhaps the ultimate tool in the struggle for survival, and enabled us to spread to the four corners of the world.",
+   "items": [
+    [
+     "Câu 31. a range of theories to explain our rapid evolution: ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 32. the considerable time span required for major advances in development: ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 33. apes being successfully taught an alternative communication system: ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 34. physiology preventing advanced language use: ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 35. other species demonstrating rudimentary handling skills: ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 36. the contrast in lifestyles due to evolutionary leaps: ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 37. apes being unable to express theoretical concepts: ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 38. highly-developed spoken language allowing humanity to dominate the world: ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 39. the widespread derision of a theory: ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 40. grammatical awareness shown through an alternative form of communication: ___",
+     [
+      "E"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Section IV – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. She performed well on the stage last month and earned a place on the talent show.\n→ Had it not ___.",
+     "Had it not",
+     [
+      "Had it not been for her good performance on the stage last month, she wouldn't have earned a place on the talent show.",
+      "Had it not been for her good performance on the stage last month, she would not have earned a place on the talent show.",
+      "Had it not been for her good performance on the stage last month, she couldn't have earned a place on the talent show.",
+      "Had it not been for her good performance on the stage last month, she could not have earned a place on the talent show.",
+      "Had it not been for her performing well on the stage last month, she wouldn't have earned a place on the talent show.",
+      "Had it not been for her performing well on the stage last month, she would not have earned a place on the talent show.",
+      "Had it not been for her performing well on the stage last month, she couldn't have earned a place on the talent show.",
+      "Had it not been for her performing well on the stage last month, she could not have earned a place on the talent show."
+     ]
+    ],
+    [
+     "Câu 2. Jason said that he hadn’t copied his essay from the Internet.\n→ Jason denied ___.",
+     "Jason denied",
+     [
+      "Jason denied copying his essay from the Internet.",
+      "Jason denied having copied his essay from the Internet.",
+      "Jason denied that he had copied his essay from the Internet."
+     ]
+    ],
+    [
+     "Câu 3. There is rumour that the famous spy escaped to Russia.\n→ The famous spy ___.",
+     "The famous spy",
+     [
+      "The famous spy is rumoured to have escaped to Russia.",
+      "The famous spy is rumored to have escaped to Russia."
+     ]
+    ],
+    [
+     "Câu 4. Our science teacher never remembers to correct our homework.\n→ Our science teacher is always ___.",
+     "Our science teacher is always",
+     [
+      "Our science teacher is always forgetting to correct our homework."
+     ]
+    ],
+    [
+     "Câu 5. My brother likes watching football. He even likes playing it more.\n→ My brother prefers ___.",
+     "My brother prefers",
+     [
+      "My brother prefers playing football to watching it.",
+      "My brother prefers to play football rather than watch it.",
+      "My brother prefers to play football rather than to watch it."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Section IV – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó); phần thêm vào từ 4 đến 10 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 6. Her promotion to Sales Manager made her parents extremely happy. (CLOUD)\n→ Her parents wouldn't ___ to Sales Manager.",
+     "Her parents wouldn't",
+     [
+      "Her parents wouldn't have been on cloud nine if she hadn't been promoted to Sales Manager.",
+      "Her parents wouldn't have been on cloud nine if she had not been promoted to Sales Manager."
+     ]
+    ],
+    [
+     "Câu 7. I finally managed to persuade Simon to tell me his big secret – he’s getting married! (BEANS)\n→ I finally got Simon to ___ his wedding.",
+     "I finally got Simon to",
+     [
+      "I finally got Simon to spill the beans about his wedding."
+     ]
+    ],
+    [
+     "Câu 8. That the prices of almost all goods increased forced people to spend less money. (BELT)\n→ People had to ___ the increase in the price of almost all goods.",
+     "People had to",
+     [
+      "People had to tighten their belt because of the increase in the price of almost all goods.",
+      "People had to tighten their belt due to the increase in the price of almost all goods.",
+      "People had to tighten their belt owing to the increase in the price of almost all goods.",
+      "People had to tighten their belt on account of the increase in the price of almost all goods.",
+      "People had to tighten their belt by dint of the increase in the price of almost all goods.",
+      "People had to tighten their belts because of the increase in the price of almost all goods.",
+      "People had to tighten their belts due to the increase in the price of almost all goods.",
+      "People had to tighten their belts owing to the increase in the price of almost all goods.",
+      "People had to tighten their belts on account of the increase in the price of almost all goods.",
+      "People had to tighten their belts by dint of the increase in the price of almost all goods."
+     ]
+    ],
+    [
+     "Câu 9. The marketing manager suggested not appointing any new staff. (FREEZE)\n→ The marketing manager ___ of new staff.",
+     "The marketing manager",
+     [
+      "The marketing manager suggested a freeze on the appointment of new staff.",
+      "The marketing manager suggested there be a freeze on the appointment of new staff.",
+      "The marketing manager suggested there should be a freeze on the appointment of new staff.",
+      "The marketing manager suggested that there be a freeze on the appointment of new staff.",
+      "The marketing manager suggested that there should be a freeze on the appointment of new staff."
+     ]
+    ],
+    [
+     "Câu 10. His song is catchy, but we find it a let-down. (COME)\n→ Catchy ___ our expectations.",
+     "Catchy",
+     [
+      "Catchy as his song is, it does not come up to our expectations.",
+      "Catchy as his song is, it doesn't come up to our expectations.",
+      "Catchy though his song is, it does not come up to our expectations.",
+      "Catchy though his song is, it doesn't come up to our expectations."
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lesson": "[Phú Yên] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Phú Yên",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (THPT Chuyên Lương Văn Chánh) Sở GD&ĐT Phú Yên năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 02/6/2024): trắc nghiệm từ vựng – ngữ pháp, tìm từ thừa trong đoạn văn, dạng đúng của từ, đọc điền từ, đọc hiểu, điền một từ, viết lại câu và viết lại câu với từ cho sẵn; đề gốc 150 phút (đã bỏ phần nghe và bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 17–24. Phần III – Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 25–38. Phần IV – Tìm từ thừa trong đoạn văn: Our holiday to Africa"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 39–46. Phần V – Dạng đúng của từ: Machine-made versions spark legislative requirements"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 47–54. Phần VI – Đọc điền từ: The Value of Walking"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 55–62. Phần VII – Đọc hiểu: Bảo vệ iPhone khỏi kẻ trộm"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 63–70. Phần VIII – Điền một từ vào đoạn văn: Self-confidence"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 71–74. Phần IX – Viết lại câu"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 75–78. Phần X – Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "lesson": "[Ninh Bình] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Ninh Bình",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Ninh Bình) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 03/6/2024): trắc nghiệm từ vựng, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, đọc hiểu, chọn tiêu đề đoạn và hoàn thành tóm tắt; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết thư và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part 2 – I (câu 1–10). Từ vựng: chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 2 – II (câu 1–5). Dạng đúng của từ: Dreams"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 2 – III (câu 1–5). Tìm và sửa lỗi sai trong đoạn văn: Stargazing in Hawaii"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part 3 – I (câu 1–10). Đọc điền từ: Advice on language courses"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Part 3 – II (câu 1–10). Đọc hiểu: Emotional expressions across cultures"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 3 – III (câu 1–6). Đọc hiểu: Non-motorized vehicles in Asia – chọn tiêu đề đoạn"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Part 3 – III (câu 7–10). Đọc hiểu: Non-motorized vehicles in Asia – hoàn thành tóm tắt"
+  }
+ ]
+}

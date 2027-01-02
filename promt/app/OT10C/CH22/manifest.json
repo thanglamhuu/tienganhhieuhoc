@@ -1,0 +1,47 @@
+{
+ "lesson": "[Tuyên Quang] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Tuyên Quang",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Tuyên Quang năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, True/False và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 21–35. Từ vựng, ngữ pháp (Vocabulary and Structure – Part 1)"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 36–45. Dạng đúng của từ (Vocabulary and Structure – Part 2)"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 46–50. Tìm và sửa lỗi sai trong đoạn văn: Reading books (Vocabulary and Structure – Part 3)"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 51–60. Đọc điền từ: The Fourth Industrial Revolution (Reading – Part 1)"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 61–65. Điền một từ vào đoạn văn: Digital footprints (Reading – Part 2)"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 66–73. Đọc hiểu: Healthy lifestyle and life expectancy (Reading – Part 3)"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 74–80. True / False: Greta Thunberg (Reading – Part 4)"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu (Writing – Part 1)"
+  }
+ ]
+}

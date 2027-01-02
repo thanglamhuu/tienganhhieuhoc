@@ -1,0 +1,62 @@
+{
+ "lesson": "[Hà Nội] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Trường THPT Chuyên ĐHSP Hà Nội",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Đại học Sư phạm (Trường ĐHSP Hà Nội) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: ngữ âm, từ vựng – ngữ pháp, đồng nghĩa – trái nghĩa, đọc hiểu nối thông tin, điền một từ, điền đoạn văn bị lược, dạng từ, một từ cho ba câu, tìm và sửa lỗi, viết lại câu và viết lại với từ cho sẵn; đề gốc 120 phút, không có phần nghe (đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 1–5. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 6–26. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 27–30. Từ đồng nghĩa, trái nghĩa"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 31–40. Đọc hiểu (nối thông tin với đoạn): Helping the world to go green"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 41–50. Điền một từ vào đoạn văn: Learning disabilities are up"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 51–56. Điền đoạn văn bị lược: The big game of Africa"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 57–66. Dạng đúng của từ: Feng Shui"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 67–70. Một từ dùng chung cho cả ba câu"
+  },
+  {
+   "file": "E9_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 71–75. Tìm và sửa lỗi sai trong đoạn văn: Red brick batteries"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 76–80. Viết lại câu"
+  },
+  {
+   "file": "E11_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–85. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Với mốc thời gian '4000 BCE' kéo dài đến hiện tại ('have been around'), giới từ chỉ điểm bắt đầu phù hợp hơn.",
+  "explain": [
+   "Cụm 'from at least 4000 BCE' dùng sai giới từ chỉ mốc thời gian kéo dài đến hiện tại.",
+   "Dùng 'since' để chỉ điểm khởi đầu gắn với thì hiện tại hoàn thành 'have been around'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Gạch đỏ đã tồn tại từ ít nhất khoảng năm 4000 TCN và là một trong những vật liệu xây dựng phổ biến 'xanh' nhất."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Sau dấu phẩy là mệnh đề phụ chỉ kết quả, không thể dùng động từ nguyên thể chia thì độc lập.",
+  "explain": [
+   "Động từ 'reduce' đứng sau dấu phẩy không thể chia rời rạc như vậy.",
+   "Dùng phân từ hiện tại 'reducing' (hoặc mệnh đề quan hệ/trạng từ chỉ kết quả) để chỉ hệ quả của việc hấp thụ và tỏa nhiệt."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Các lỗ li ti trong gạch hấp thụ và tích trữ nhiệt vào ban ngày rồi tỏa ra vào ban đêm, giúp giảm mức tiêu thụ năng lượng cho sưởi ấm và làm mát."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Sau 'such as' khi liệt kê ví dụ chung chung mà không có mạo từ, danh từ đếm được cần dạng số nhiều.",
+  "explain": [
+   "'Solar panel' thiếu mạo từ hoặc dạng số nhiều trong cụm ví dụ 'such as'.",
+   "Sửa thành 'panels' để đồng nhất với danh từ số nhiều 'bricks' phía trước."
+  ],
+  "alt": [
+   [],
+   [
+    "a solar panel"
+   ]
+  ],
+  "vi": "Khi những viên gạch này được nối với nguồn điện như các tấm pin mặt trời, chúng có thể tích trữ lượng năng lượng đáng kinh ngạc."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Chủ ngữ là 'each recharge' (thời gian cần thiết để sạc), không dùng 'spend' theo cách này.",
+  "explain": [
+   "Động từ 'spends' dùng sai cấu trúc thời gian với chủ ngữ 'each recharge'.",
+   "Dùng 'takes' trong mẫu 'sth takes + khoảng thời gian'."
+  ],
+  "alt": [
+   [],
+   []
+  ],
+  "vi": "Hơn nữa, gạch có thể sạc lại ít nhất 10.000 lần và mỗi lần sạc chỉ mất vài phút."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Tính từ ghép đứng trước 'bricks' cần mang nghĩa chủ động 'có khả năng lưu trữ năng lượng'.",
+  "explain": [
+   "'Energy-stored' mang nghĩa bị động không tự nhiên cho loại gạch có chức năng lưu trữ năng lượng.",
+   "Sửa thành 'energy-storing' để chỉ đặc tính lưu trữ năng lượng của gạch."
+  ],
+  "alt": [
+   [],
+   [
+    "energy-storage"
+   ]
+  ],
+  "vi": "Ứng dụng tiềm năng của những viên gạch lưu trữ năng lượng này là vô tận và các nhà phát triển cho rằng họ hình dung ra thời điểm bạn có thể cấp điện cho laptop trực tiếp từ tường nhà."
+ }
+]

@@ -1,0 +1,104 @@
+{
+ "title": "E. Writing – Part I (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e12_1",
+   "number": 1,
+   "firstSentence": "Câu 1. People believe that he won a lot of money on lottery.\n→ He ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "He ______",
+   "answer": "He is believed to have won a lot of money on the lottery.",
+   "acceptedAnswers": [
+    "He is believed to have won a lot of money on the lottery.",
+    "is believed to have won a lot of money on the lottery.",
+    "He is believed to have won a lot of money on lottery.",
+    "is believed to have won a lot of money on lottery."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)\nĐộng từ 'believe' chuyển sang bị động 'is believed', theo sau là 'to have + V3/ed' vì hành động trúng số xảy ra trước thời điểm được tin. Mạo từ 'the' trước 'lottery' chuẩn xác hơn.",
+   "hint": "Dùng cấu trúc bị động gián tiếp với động từ tường thuật kết hợp động từ nguyên mẫu hoàn thành để diễn tả hành động xảy ra trước.",
+   "translation": "Dịch: Người ta tin rằng anh ấy đã trúng nhiều tiền xổ số."
+  },
+  {
+   "id": "e12_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The only thing that prevented the passing the bill was the sudden death of the Prime Minister.\n→ Had it ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Had it ______",
+   "answer": "Had it not been for the sudden death of the Prime Minister, the bill would have been passed.",
+   "acceptedAnswers": [
+    "Had it not been for the sudden death of the Prime Minister, the bill would have been passed.",
+    "not been for the sudden death of the Prime Minister, the bill would have been passed.",
+    "Had it not been for the sudden death of the Prime Minister, the bill could have been passed.",
+    "not been for the sudden death of the Prime Minister, the bill could have been passed.",
+    "Had it not been for the fact that the Prime Minister died suddenly, the bill would have been passed.",
+    "not been for the fact that the Prime Minister died suddenly, the bill would have been passed.",
+    "Had it not been for the fact that the Prime Minister died suddenly, the bill could have been passed.",
+    "not been for the fact that the Prime Minister died suddenly, the bill could have been passed."
+   ],
+   "explanation": "Cấu trúc 'Had it not been for + N/NP' tương đương 'But for + N/NP', kết hợp mệnh đề chính 'would/could have + V3/ed'. Câu gốc cũng thiếu giới từ 'of' trước 'the passing'.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 3 với cụm từ chỉ sự thiếu vắng hoặc một biến cố ngăn cản kết quả trong quá khứ.",
+   "translation": "Dịch: Nếu không có cái chết đột ngột của Thủ tướng thì dự luật đã được thông qua."
+  },
+  {
+   "id": "e12_3",
+   "number": 3,
+   "firstSentence": "Câu 3. She started to clean up the house right after the last guests had left.\n→ No sooner ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "No sooner ______",
+   "answer": "No sooner had the last guests left than she started to clean up the house.",
+   "acceptedAnswers": [
+    "No sooner had the last guests left than she started to clean up the house.",
+    "had the last guests left than she started to clean up the house.",
+    "No sooner had the last guests left than she started cleaning up the house.",
+    "had the last guests left than she started cleaning up the house."
+   ],
+   "explanation": "Cấu trúc 'No sooner + had + S + V3/ed + than + S + V2/ed' diễn tả hành động sau nối tiếp ngay hành động trước. Sau 'started' có thể dùng cả 'to V' lẫn 'V-ing'.",
+   "hint": "Dùng cấu trúc đảo ngữ chỉ sự việc xảy ra ngay sau một sự việc khác trong quá khứ với liên từ tương ứng.",
+   "translation": "Dịch: Ngay khi những vị khách cuối cùng rời đi thì cô ấy bắt đầu dọn dẹp nhà cửa."
+  },
+  {
+   "id": "e12_4",
+   "number": 4,
+   "firstSentence": "Câu 4. My father is very busy, but he doesn’t mind lending us a hand with house chores.\n→ No ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "No ______",
+   "answer": "No matter how busy my father is, he doesn't mind lending us a hand with house chores.",
+   "acceptedAnswers": [
+    "No matter how busy my father is, he doesn't mind lending us a hand with house chores.",
+    "matter how busy my father is, he doesn't mind lending us a hand with house chores.",
+    "No matter how busy my father is, he does not mind lending us a hand with house chores.",
+    "matter how busy my father is, he does not mind lending us a hand with house chores."
+   ],
+   "explanation": "Cấu trúc 'No matter how + adj/adv + S + V' diễn tả sự tương phản tương đương 'Although/Though'. Mệnh đề chính giữ nguyên thì hiện tại đơn và 'mind + V-ing'.",
+   "hint": "Dùng mệnh đề trạng ngữ chỉ sự nhượng bộ bắt đầu bằng cụm từ hỏi mức độ kết hợp tính từ và chủ ngữ.",
+   "translation": "Dịch: Dù bố tôi có bận đến đâu, ông vẫn không ngại giúp chúng tôi làm việc nhà."
+  },
+  {
+   "id": "e12_5",
+   "number": 5,
+   "firstSentence": "Câu 5. Nobody expected her to lose the game but she did.\n→ Against ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Against ______",
+   "answer": "Against everybody's expectations, she lost the game.",
+   "acceptedAnswers": [
+    "Against everybody's expectations, she lost the game.",
+    "everybody's expectations, she lost the game.",
+    "Against everyone's expectations, she lost the game.",
+    "everyone's expectations, she lost the game.",
+    "Against everybody's expectations, she didn't win the game.",
+    "everybody's expectations, she didn't win the game.",
+    "Against everybody's expectations, she did not win the game.",
+    "everybody's expectations, she did not win the game.",
+    "Against everyone's expectations, she didn't win the game.",
+    "everyone's expectations, she didn't win the game.",
+    "Against everyone's expectations, she did not win the game.",
+    "everyone's expectations, she did not win the game."
+   ],
+   "explanation": "⚠️ Hướng dẫn chấm ghi “he lost/did not win the game” (lỗi gõ); câu gốc nói về “her”, nên đáp án dùng “she”.\nCụm 'Against everybody's/everyone's expectations' có nghĩa trái với kỳ vọng của tất cả mọi người. Vế sau nêu kết quả thực tế ở thì quá khứ đơn.",
+   "hint": "Dùng thành ngữ giới từ chỉ sự trái ngược với dự đoán của mọi người.",
+   "translation": "Dịch: Trái với kỳ vọng của mọi người, cô ấy đã thua trận."
+  }
+ ]
+}

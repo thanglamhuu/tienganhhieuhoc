@@ -1,0 +1,658 @@
+{
+ "lesson": "[Vĩnh Long] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Vĩnh Long",
+ "order": 23,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Vĩnh Long năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 01/06/2024): ngữ âm, từ vựng – ngữ pháp, tiểu từ, dạng từ, đọc điền từ, đọc hiểu, điền câu vào bài, đọc tìm thông tin và viết lại câu với từ cho sẵn; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Vĩnh Long 2024 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO VĨNH LONG – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT CHUYÊN, Môn thi: TIẾNG ANH (Chuyên), Ngày thi: 01/06/2024, Thời gian làm bài: 120 phút” (đề gồm 04 phần) → gắn nhãn chính thức; là đề môn Tiếng Anh CHUYÊN. Năm học 2024–2025 suy ra từ ngày thi. Đề không in mã đề.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF; gạch chân câu 1–2 (Part Two Section A) xem trên ảnh trang và nét vẽ gạch chân (câu 1 D gạch chân chữ “o” của alone).",
+  "Đáp án theo HƯỚNG DẪN CHẤM chính thức của Sở (kèm ngay sau đề). Mỗi phần đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ PART ONE: LISTENING (câu 1–20, 3 section) vì không có file nghe. Bỏ PART FOUR Section B (đoạn văn 120–150 từ: cha mẹ có nên kiểm tra điện thoại, máy tính của con) vì là bài viết tự do.",
+  "Section C Reading (câu 15–20) và Section D (câu 21–30) soạn dạng điền chữ cái. Section D: các cặp câu 22–23, 25–26, 29–30 gộp thành một câu 2 ô, yêu cầu ghi theo thứ tự chữ cái (A, C / B, D / C, D); HDC cho phép đổi thứ tự trong mỗi cặp.",
+  "Biến thể đáp án: câu 24 Section B điền cụm “a loss” (at a loss for words); câu 27 nhận pleasure/pleasures theo HDC; câu 29 thêm preventive (đồng nghĩa preventative); Writing câu 1 nhận stressed/tense/nervous/anxious theo HDC, câu 2 nhận took up (playing) golf, câu 4 nhận có/không dấu phẩy và wouldn't, câu 5 thêm “delivered to him”.",
+  "Chuẩn hóa chữ ghép “ﬁ/ﬂ” của PDF. Giữ nguyên chính tả đề (Traveling, jewelry, fertilizer)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)",
+   "3": "⚠️ Đáp án của Sở ghi A (ground glass); phương án B (string) cũng bảo vệ được vì vết cứa do cầm, kéo sợi dây đấu (glass-coated string) mà ra."
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Use of Language – Section A (câu 1–4). Phát âm và trọng âm",
+   "instruction": "Câu 1–2: chọn từ có phần gạch chân phát âm khác các từ còn lại; câu 3–4: chọn từ có trọng âm chính ở vị trí khác các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "b<u>oa</u>t",
+      "br<u>oa</u>d",
+      "c<u>oa</u>st",
+      "al<u>o</u>ne"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "s<u>ch</u>olar",
+      "<u>ch</u>oir",
+      "<u>ch</u>erish",
+      "<u>ch</u>orus"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm khác.",
+     [
+      "fantasise",
+      "desperate",
+      "improvise",
+      "perspective"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm khác.",
+     [
+      "solitary",
+      "prioritise",
+      "tutorial",
+      "curriculum"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Use of Language – Section A (câu 5–20). Từ vựng và ngữ pháp",
+   "instruction": "Chọn từ hoặc cụm từ đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 5. Of course I ___ you! We went to school together, didn’t we?",
+     [
+      "hold",
+      "consider",
+      "see",
+      "recognise"
+     ],
+     "D"
+    ],
+    [
+     "Câu 6. I think the ___ thing to do is phone before you go and ask for directions.",
+     [
+      "sensitive",
+      "sensible",
+      "selfish",
+      "sympathetic"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. The government ___ major changes to the education system today.",
+     [
+      "informed",
+      "declared",
+      "announced",
+      "expressed"
+     ],
+     "C"
+    ],
+    [
+     "Câu 8. You have to find a good ___ for being late, otherwise you’ll get into trouble.",
+     [
+      "purpose",
+      "excuse",
+      "cause",
+      "objective"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. Kick-off is in twenty minutes, so in the ___, do your warm-up exercises.",
+     [
+      "while",
+      "time",
+      "moment",
+      "meantime"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Even though I don’t agree with your overall argument, I do agree with you in some ___.",
+     [
+      "sides",
+      "respects",
+      "basis",
+      "grounds"
+     ],
+     "B"
+    ],
+    [
+     "Câu 11. The place was full of hotels and shops selling souvenirs, and was much too ___ for us.",
+     [
+      "touristy",
+      "beaten",
+      "modest",
+      "exclusive"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. The priceless jewelry ___ from the exhibition by people who worked in the building.",
+     [
+      "might have took",
+      "might have be taken",
+      "might have been taken",
+      "might be taken"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. If only my mother ___ me stay in that night; I probably wouldn’t be in trouble now.",
+     [
+      "has made",
+      "was made",
+      "is made",
+      "had made"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. – “That was the ___ meal I have ever eaten in the school canteen.”\n– “Oh, come on. It wasn’t that bad.”",
+     [
+      "more tasty",
+      "tastier",
+      "less tasty",
+      "least tasty"
+     ],
+     "D"
+    ],
+    [
+     "Câu 15. We were pleased to hear that the plane ___ safely.",
+     [
+      "had landed",
+      "was landed",
+      "has landed",
+      "was landing"
+     ],
+     "A"
+    ],
+    [
+     "Câu 16. Being fit and healthy does not mean ___ 20 km a day.",
+     [
+      "running",
+      "to run",
+      "that ran",
+      "being run"
+     ],
+     "A"
+    ],
+    [
+     "Câu 17. The moon is not a planet ___ the planets in many ways.",
+     [
+      "resembling",
+      "which resembles",
+      "but resemblance to",
+      "although it resembles"
+     ],
+     "D"
+    ],
+    [
+     "Câu 18. Near the White House is another famous landmark ___ the Washington Monument.",
+     [
+      "is which",
+      "which call",
+      "called",
+      "it is called"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Public transport in most of the nation is expanding. ___, the use of subways and buses is declining in some metropolitan areas.",
+     [
+      "Nevertheless",
+      "Consequently",
+      "Despite the fact",
+      "Although"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. ___, but it also filters out harmful sun rays.",
+     [
+      "The atmosphere gives us air to breathe",
+      "Not only the atmosphere gives us air to breathe",
+      "The atmosphere which gives us air to breathe",
+      "Not only does the atmosphere give us air to breathe"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Use of Language – Section B (câu 21–25). Điền tiểu từ / giới từ",
+   "instruction": "Điền tiểu từ (giới từ, trạng từ) đúng vào chỗ trống. Ví dụ: You should read the introduction at the beginning of the book. / I really need to go on a diet before the holiday.",
+   "items": [
+    [
+     "Câu 21. Simon is too young to take ___ such a big responsibility.",
+     [
+      "on"
+     ]
+    ],
+    [
+     "Câu 22. After the match the players were completely worn ___.",
+     [
+      "out"
+     ]
+    ],
+    [
+     "Câu 23. It is not easy to get ___ these days unless you have a secure job.",
+     [
+      "by"
+     ]
+    ],
+    [
+     "Câu 24. Jane’s bad behavior left everyone at ___ for words.",
+     [
+      "a loss"
+     ]
+    ],
+    [
+     "Câu 25. I find it very difficult to agree with you ___ times. Your views can sometimes be extreme.",
+     [
+      "at"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Use of Language – Section C (câu 26–30). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ trong ngoặc. Ví dụ (0): The government should preserve historic buildings in the city. (history)",
+   "items": [
+    [
+     "Câu 26. Children ___ their clothes quickly. (grow)",
+     [
+      "outgrow"
+     ]
+    ],
+    [
+     "Câu 27. Being a cook, she gets a lot of ___ out of creating amazing dishes. (please)",
+     [
+      "pleasure/pleasures"
+     ]
+    ],
+    [
+     "Câu 28. Traveling ___ our minds. (broad)",
+     [
+      "broadens"
+     ]
+    ],
+    [
+     "Câu 29. We should take ___ measures to stop car accidents. (prevent)",
+     [
+      "preventative/preventive"
+     ]
+    ],
+    [
+     "Câu 30. In spite of her parents’ advice, she keeps spending her money ___. (thought)",
+     [
+      "thoughtlessly"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Reading – Section A (câu 1–6). Đọc điền từ: City living",
+   "instruction": "Đọc đoạn văn và chọn từ đúng cho mỗi chỗ trống.",
+   "passage": "Pushing and shoving. Stress and anxiety. For many people, that’s what city living is. There are crowds everywhere and there’s very little (1) ___ space. Cities like Shanghai, Cairo, and Mexico City have a high (2) ___ density, that is, the number of people per square kilometer, so they are always crowded. In order to provide accommodation for millions of city dwellers, apartment buildings have sprung up everywhere and some cities have become concrete jungles. Cities are also incredibly noisy due to the constant traffic and such (3) ___ pollution often leads to stress for the inhabitants. They’re always rushing here and there, (4) ___ their busy lives. Surely they want some peace and quiet, away to escape the (5) ___ race.\n\nInterestingly, however, there are people who thrive in such environments. New Yorkers, for example, enjoy living life in the fast lane and taking advantage of everything the city has to offer. Where else, they ask, would they come across the people from all (6) ___ of life? And where else could they make their dreams come true?",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "private",
+      "personal",
+      "only",
+      "individual"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "number",
+      "people",
+      "population",
+      "expansion"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "sound",
+      "human",
+      "hearing",
+      "noise"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "dealing",
+      "walking",
+      "leading",
+      "watching"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "rat",
+      "cat",
+      "horse",
+      "dog"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "walks",
+      "works",
+      "departments",
+      "stages"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Reading – Section B (câu 7–14). Đọc hiểu: Kite fighting in Kabul",
+   "instruction": "Đọc đoạn trích tiểu thuyết và chọn đáp án đúng nhất (A, B, C hoặc D) theo nội dung bài.",
+   "passage": "Every winter, districts in Kabul held a kite-fighting tournament. And if you were a boy living in Kabul, the day of the tournament was undeniably the highlight of the cold season. I never slept the night before the tournament. I’d roll from side to side, make shadow animals on the wall, even sit on the balcony in the dark, a blanket wrapped around me. I felt like a soldier trying to sleep in the trenches the night before a major battle. And that wasn’t so far off. In Kabul, fighting kites was a little like going to war.\n\nAs with any war, you had to ready yourself for battle. For a while, Hassan and I used to build our own kites. We saved our weekly allowances in the fall, dropped the money in a little porcelain horse Baba had brought one time from Herat. When the winds of winter began to blow and snow fell in chunks, we undid the snap under the horse’s belly. We went to the bazaar and bought bamboo, glue, string, and paper. We spent hours every day shaving bamboo for the center and cross spars, cutting the thin tissue paper which made for easy dipping and recovery. And then, of course, we had to make our own string, or tar. If the kite was the gun, then tar, the glass-coated cutting line, was the bullet in the chamber. We’d go out in the yard and feed up to five hundred feet of string through a mixture of ground glass and glue. We’d then hang the line between the trees, leave it to dry. The next day, we’d wind the battle-ready line around a wooden spool. By the time the snow melted and the rains of spring swept in, every boy in Kabul bore telltale horizontal gashes on his fingers from a whole winter of fighting kites. I remember how my classmates and I used to huddle, compare our battle scars on the first day of school. The cuts stung and didn’t heal for a couple of weeks, but I didn’t mind. They were reminders of a beloved season that had once again passed too quickly. Then the class captain would blow his whistle and we’d march in a single file to our classrooms, longing for winter already, greeted instead by the specter of yet another long school year.\n\nBut it quickly became apparent that Hassan and I were better kite fighters than kite makers. Some flaw or other in our design always spelled its doom. So Baba started taking us to Saifo’s to buy our kites. Saifo was a nearly blind old man who was a moochi by profession - a shoe repairman. But he was also the city’s most famous kite maker, working out of a tiny hovel on Jadeh Maywand, the crowded street south of the muddy banks of the Kabul River. I remember you had to crouch to enter the prison cell–sized store, and then had to lift a trapdoor to creep down a set of wooden steps to the dank basement where Saifo stored his coveted kites. Baba would buy us each three identical kites and spools of glass string. If I changed my mind and asked for a bigger and fancier kite, Baba would buy it for me - but then he’d buy it for Hassan too. Sometimes I wished he wouldn’t do that. Wished he’d let me be the favorite.\n\nThe kite-fighting tournament was an old winter tradition in Afghanistan. It started early in the morning on the day of the contest and didn’t end until only the winning kite flew in the sky - I remember one year the tournament outlasted daylight. People gathered on sidewalks and roofs to cheer for their kids. The streets filled with kite fighters, jerking and tugging on their lines, squinting up to the sky, trying to gain position to cut the opponent’s line. Every kite fighter had an assistant - in my case, Hassan - who held the spool and fed the line.\n\nOne time, a bratty Hindi kid whose family had recently moved into the neighborhood told us that in his hometown, kite fighting had strict rules and regulations. “You have to play in a boxed area and you have to stand at a right angle to the wind,” he said proudly. “And you can’t use aluminum to make your glass string.”\n\nHassan and I looked at each other. Cracked up. The Hindi kid would soon learn what the British learned earlier in the century, and what the Russians would eventually learn by the late 1980s: that Afghans are an independent people. Afghans cherish custom but abhor rules. And so it was with kite fighting. The rules were simple: No rules. Fly your kite. Cut the opponents. Good luck.\n\nExcept that wasn’t all. The real fun began when a kite was cut. That was where the kite runners came in, those kids who chased the windblown kite drifting through the neighborhoods until it came spiraling down in a field, dropping in someone’s yard, on a tree, or a rooftop. The chase got pretty fierce; hordes of kite runners swarmed the streets, shoved past each other like those people from Spain I’d read about once, the ones who ran from the bulls. One year a neighborhood kid climbed a pine tree for a kite. A branch snapped under his weight and he fell thirty feet. Broke his back and never walked again. But he fell with the kite still in his hands. And when a kite runner had his hands on a kite, no one could take it from him. That wasn’t a rule. That was custom.\n\nFor kite runners, the most coveted prize was the last fallen kite of a winter tournament. It was a trophy of honor, something to be displayed on a mantle for guests to admire. When the sky cleared of kites and only the final two remained, every kite runner readied himself for the chance to land this prize. He positioned himself at a spot that he thought would give him a head start. Tense muscles readied themselves to uncoil. Necks craned. Eyes crinkled. Fights broke out. And when the last kite was cut, all hell broke loose.",
+   "items": [
+    [
+     "Câu 7. How did the narrator feel before the kite-flying tournament?",
+     [
+      "relaxed",
+      "excited",
+      "aggressive",
+      "uncomfortable"
+     ],
+     "B"
+    ],
+    [
+     "Câu 8. How did they get the materials to make their kites with?",
+     [
+      "They found them.",
+      "They were given them.",
+      "They gambled for them.",
+      "They used their pocket money to buy them."
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. The cuts on their hands were caused by ___.",
+     [
+      "ground glass",
+      "string",
+      "knives",
+      "wood"
+     ],
+     "A"
+    ],
+    [
+     "Câu 10. The tournament would usually take ___.",
+     [
+      "a morning",
+      "all day and all night",
+      "most of the day",
+      "part of the day and part of the night"
+     ],
+     "C"
+    ],
+    [
+     "Câu 11. The word “shoved” (paragraph 4) describes a way of ___.",
+     [
+      "standing",
+      "talking",
+      "pushing",
+      "running"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. The kite runners ___.",
+     [
+      "started running before the kite had been cut",
+      "kept away from others as they ran",
+      "fought for the fallen kites when they found them",
+      "would follow a fallen kite anywhere"
+     ],
+     "D"
+    ],
+    [
+     "Câu 13. The kite runners wanted the last fallen kite in order to ___.",
+     [
+      "show off to other people",
+      "fly it themselves",
+      "prove their speed",
+      "get a prize"
+     ],
+     "A"
+    ],
+    [
+     "Câu 14. The writer uses the phrase “all hell broke loose” (the last paragraph) to emphasize ___.",
+     [
+      "how much he feared this moment",
+      "how much noise and activity there suddenly was",
+      "how hot it was",
+      "how terrible the fighting was"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Reading – Section C (câu 15–20). Điền câu vào bài: I think the captain’s dead",
+   "instruction": "Sáu câu đã bị lược khỏi bài báo. Chọn câu (A–F) phù hợp với mỗi chỗ trống (15–20), ghi chữ cái.",
+   "passage": "**Các câu bị lược:**\n\n**A.** Some of them could see Tim out of the window.\n\n**B.** Papers were blowing around everywhere and it was impossible to hear air-traffic control.\n\n**C.** Fortunately, his body had just shut down and he’d been in a coma throughout the ordeal.\n\n**D.** All I could think was, ‘It’s a bomb.’\n\n**E.** I left him hanging on and staggered back into the main cabin.\n\n**F.** This meant that the plane was now hurtling down, at nearly 650 kmph, through some of the most congested skies in the world.\n\n---\n\n**I think the captain’s dead**\n\n*Nigel Ogden had been an air steward for twelve years when the unthinkable happened. Here, he describes how he saved his pilot’s life.*\n\nI think about what happened every day. It was a beautiful morning and I was up early because I was working on the British Airways 7.30 a.m. flight from Birmingham to Malaga. I was thirty-six, had been an air steward for twelve years and loved my job with a passion. I expected that day to be especially enjoyable. It was a holiday flight, so the eighty-one passengers would be relaxed, and the crew had worked together for years.\n\nIt was thirteen minutes after take-off. We had just reached 5,200 metres and everything had been going well. I went through to the cockpit and asked the pilots if they’d like tea. I was just stepping out, with my hand on the door handle, when there was an enormous explosion and the door was blown out of my hands. (15) ___ The whole cabin was filled with mist for a second - then the plane started to plummet.\n\nI whipped round, peering through the mist. I saw that the front windscreen had disappeared and Tim, the captain, was going out through it. I grabbed him round the waist to stop him being sucked out completely. At the same time, somehow, the autopilot had become disconnected and the flight door had landed on the controls. (16) ___\n\nEverything was being sucked out of the aircraft. I was holding on like grim death but I could feel myself being pulled out, too. John - one of the other stewards - rushed in and grabbed my trouser belt to stop me slipping further.\n\nThe aircraft was losing height so quickly, however, that the pressure soon equalised and the wind started rushing in at 620 kph and -17°C. (17) ___ Simon, another steward, came rushing through and, with John, managed to free the controls so that Alistair, the co-pilot, could get the autopilot back on.\n\nI was still holding onto Tim, but the pressure made him weigh the equivalent of 225 kilograms. My arms were getting colder and colder and I could feel them being pulled out of their sockets. I felt my arms weaken and Tim slipping. I thought I was going to lose him, but he ended up bent in a u-shape around the windows, his face banging against the window with blood coming out of his nose and the side of his head. His arms were flailing around and they seemed about two metres long. I couldn’t hold on anymore, so Simon strapped himself into the third pilot’s seat and took a hold of Tim’s ankles. (18) ___\n\nBy now, Alistair was in communication with air-traffic control, who were talking him through the landing. He asked for a runway of 2,500 metres because he was worried that the plane was so heavy with fuel, a tyre would burst or it would go off the runway, but all they could give us was 1,800 metres.\n\nOver the intercom, Alistair told the passengers we’d lost the windscreen. (19) ___ The cabin was silent as the grave as we walked up and down, preparing everyone for an emergency landing. I remember one man at the very back, with a little baby on his knee, saying to me: ‘We’re going to die,’ and I said: ‘No, we’re not,’ lying through my teeth.\n\nIt seemed impossible, but Alistair did the most amazing landing - completely smooth and stopping the aircraft only three-quarters of the way down the runway. The entire episode from the explosion to the landing had lasted just eighteen minutes, but it seemed like hours.\n\nThe paramedics came on board and put Tim on a stretcher. He was lying there, covered in blood, but to my amazement I heard him say: ‘I want to eat.’ I just exclaimed: ‘Typical pilot!’ (20) ___ I went out onto the front steps, and shouted to the others, ‘He’s alive!’ and then I cried my eyes out.",
+   "items": [
+    [
+     "Câu 15. Chỗ trống (15) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 16. Chỗ trống (16) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 17. Chỗ trống (17) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 18. Chỗ trống (18) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 19. Chỗ trống (19) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 20. Chỗ trống (20) ___",
+     [
+      "C"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Reading – Section D (câu 21–30). Đọc tìm thông tin: Food Traditions Around the World",
+   "instruction": "Đọc bài về bốn truyền thống ẩm thực (A–D) và ghi chữ cái của đoạn phù hợp với mỗi câu hỏi. Một đoạn có thể được chọn nhiều lần. Câu cần 2 đoạn: ghi theo thứ tự chữ cái (ví dụ A rồi C).",
+   "passage": "**Food Traditions Around the World**\n\n**A. Austin Ice Cream Festival, USA**\n\nIn boiling hot Austin, Texas, ice cream is more than a treat, it is a necessity. Austinites take their ice creams so seriously that they established the Austin Ice Cream Festival, where contestants compete to make the best homemade ice cream the old-fashioned way. The festival began in 2007 and since then, hundreds of hopefuls have taken part. Contestants must use their own recipes and bring their own ingredients, ice-cream makers and utensils. The festival organisers bring the ice. Once everyone has made their ice cream, the judges conduct a taste test and the winner is awarded The Spoon. Over the years, some astonishing ingredients have been used, but perhaps none stranger than 2009’s winning entry, Bacon Maple Crunch. Americans say everything tastes better with bacon and it seems that includes ice cream too!\n\n**B. Maslenitsa, Russia**\n\nMaslenitsa week, also known as Pancake week, began as a pagan ritual and was later adopted by the Eastern Orthodox religion in Russia. Originally, Maslenitsa celebrated the end of winter and the coming of spring. Once Russia became an Orthodox country, Maslenitsa was absorbed into the celebrations that took place before the start of the 40-day Easter fast, known as Lent. Meat is forbidden in the week before the start of Lent, but eggs, butter, milk and other dairy products are permitted. The pancakes called blini are made from flour, milk and eggs and the name for the festival comes from the Russian word for butter, maslo. The pancakes are an integral part of the celebration of Maslenitsa. In pagan times, they symbolised the sun because they were warm, round, and golden. Today, blini are offered to friends and family throughout the week and are eaten with jam, sour cream, caviar, mushrooms, and of course, lots of butter!\n\n**C. Nochevieja, Spain**\n\nNew Year’s Eve in Spain is called Nochevieja, which means The Old Night. Before midnight on New Year’s Eve, thousands of people gather in Madrid’s central square, Puerta del Sol, to wait for the chimes of the clock on the tower that dominates the square. There is a sense of excitement and anticipation as midnight approaches. Finally, at the stroke of midnight and the dawn of the new year, everyone eats twelve grapes, one for each chime of the clock. The Spanish believe that eating all 12 grapes brings good luck for the coming year. Though you might think the 12 ‘lucky grapes’ are a religious tradition, they do, in fact, have a commercial basis. The story goes that in 1909 the grape growers in the province of Alicante had a huge grape harvest on their hands and had to come up with a solution... and thus the tradition was born.\n\n**D. The Thirteen Desserts, France**\n\nAt Christmas in Provence, in the south of France, there is a tradition of a Christmas Eve meal containing no meat followed by 13 desserts. To have good luck for the whole year, diners must taste each dessert. The desserts can vary depending on region and family tradition. Generally though, they are black nougat (symbolising evil) and white nougat (symbolising good); dried figs, raisins, dates; almonds, hazelnuts or walnuts; fruit such as oranges, apples, tangerines, pears, grapes and melons; quince paste; a cake made with orange flower water and olive oil; and marzipan, an almond-paste pastry, which is the most popular of the desserts. Marzipan was created in the 15th century, initially without almonds. Once almonds were brought to Provence in the 16th century, ground almond was included in the recipe and it became world famous.",
+   "items": [
+    [
+     "Câu 21. Which tradition takes place in the summer? ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 22–23. Which traditions do not have a religious foundation? ___ – ___",
+     [
+      "A",
+      "C"
+     ]
+    ],
+    [
+     "Câu 24. Which tradition solved a problem? ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 25–26. Which traditions include food that represent something? ___ – ___",
+     [
+      "B",
+      "D"
+     ]
+    ],
+    [
+     "Câu 27. Which tradition is the newest? ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 28. Which tradition was originally connected to the seasons? ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 29–30. Which traditions are said to bring year-long good fortune? ___ – ___",
+     [
+      "C",
+      "D"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Writing – Section A (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa tương tự câu thứ nhất, dùng từ cho sẵn trong ngoặc; phần thêm vào từ 2 đến 5 từ. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. She looks more relaxed than she did before the exam. (so)\n→ She doesn’t look ___ she did before the exam.",
+     "She doesn't look",
+     [
+      "She doesn't look so stressed as she did before the exam.",
+      "She doesn't look so tense as she did before the exam.",
+      "She doesn't look so nervous as she did before the exam.",
+      "She doesn't look so anxious as she did before the exam."
+     ]
+    ],
+    [
+     "Câu 2. Kevin started playing golf when he was twelve. (took)\n→ Kevin ___ the age of twelve.",
+     "Kevin",
+     [
+      "Kevin took up golf at the age of twelve.",
+      "Kevin took up playing golf at the age of twelve."
+     ]
+    ],
+    [
+     "Câu 3. “What’s the height of the building?” Linda asked me. (high)\n→ Linda asked me ___ was.",
+     "Linda asked me",
+     [
+      "Linda asked me how high the building was."
+     ]
+    ],
+    [
+     "Câu 4. I am a policeman today because my father encouraged me to become one. (would)\n→ If my father hadn’t encouraged me to become a policeman ___ today.",
+     "If my father hadn't encouraged me to become a policeman",
+     [
+      "If my father hadn't encouraged me to become a policeman, I would not be one today.",
+      "If my father hadn't encouraged me to become a policeman, I wouldn't be one today.",
+      "If my father hadn't encouraged me to become a policeman I would not be one today.",
+      "If my father hadn't encouraged me to become a policeman I wouldn't be one today."
+     ]
+    ],
+    [
+     "Câu 5. They will deliver the fertilizer to Farmer Jones tomorrow. (have)\n→ Farmer Jones ___ tomorrow.",
+     "Farmer Jones",
+     [
+      "Farmer Jones will have the fertilizer delivered tomorrow.",
+      "Farmer Jones will have the fertilizer delivered to him tomorrow."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E6": {
+   "3": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc đoạn 2 chỗ tả cách làm dây *tar*: thứ gì trong hỗn hợp khiến sợi dây thành *cutting line*?",
+    "explain": "Đoạn 2 cho biết dây đấu *tar* là *the glass-coated cutting line*, được làm bằng cách *feed up to five hundred feet of string through a mixture of ground glass and glue*. Sợi dây bình thường không cắt được tay; chính lớp **ground glass** (thủy tinh nghiền) phủ lên dây mới tạo lưỡi cắt, để lại *telltale horizontal gashes on his fingers* sau một mùa đấu diều → chọn **A**. **C** (*knives*) và **D** (*wood*) không được nhắc là nguyên nhân: tre chỉ được *shaving* để làm khung diều. **B** (*string*) chỉ là vật mang lớp thủy tinh."
+   }
+  }
+ }
+}

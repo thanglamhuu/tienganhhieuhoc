@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Ninh] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ninh (THPT Chuyên Hạ Long)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT năm học 2024–2025 của Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên – dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, dạng đúng của từ, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Lexico-grammar – Part 1 (câu 1–10). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "B. Lexico-grammar – Part 2 (câu 11–15). Tìm lỗi sai"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "B. Lexico-grammar – Part 3 (câu 16–20). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Reading – Part 1 (câu 1–8). Đọc điền từ: Hearing in Color"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Reading – Part 2 (câu 9–15). Điền một từ vào đoạn văn: What is Genealogy?"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "C. Reading – Part 3 (câu 16–25). Đọc hiểu: Extinction"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "C. Reading – Part 4 (câu 26–30). Chọn tiêu đề cho đoạn: Stress and the brain"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "D. Writing – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "D. Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

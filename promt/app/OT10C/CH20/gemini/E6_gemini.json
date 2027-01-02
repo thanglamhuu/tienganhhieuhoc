@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "check": "Đáp án D có lỗi in thiếu giới từ 'with' ('deals the' thay vì 'deals with').",
+  "hint": "Tìm câu mở đầu định nghĩa AI ngay sau câu hỏi 'What is AI?' và trước câu giải thích khả năng mô phỏng hành vi.",
+  "explain": [
+   "Câu D đưa ra định nghĩa khái quát về AI như một nhánh của khoa học máy tính, nối mạch trực tiếp với câu sau giải thích chi tiết hơn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "AI là một nhánh của khoa học máy tính chuyên nghiên cứu hành vi thông minh của máy móc."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chú ý cụm 'center of focus for developers' ở câu trước và đại từ 'They' ở câu sau.",
+  "explain": [
+   "Câu F nêu mục tiêu cốt lõi của các nhà phát triển AI, làm tiền đề cho câu sau giải thích nhiệm vụ thay thế sức lao động trực tiếp."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Hầu hết các nhà phát triển AI hiện nay đang được huy động để hướng tới một mục tiêu cơ bản."
+ },
+ {
+  "n": 3,
+  "check": "",
+  "hint": "Tìm ví dụ cụ thể minh họa cho việc khắc phục sự thiếu chính xác của con người, nối với 'Thus' ở câu sau.",
+  "explain": [
+   "Câu C đưa ra ví dụ về y học chính xác nhờ AI, khớp trực tiếp với câu tiếp theo nói về phẫu thuật chính xác hơn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Ví dụ, trí tuệ nhân tạo được chỉ ra là có tiềm năng mang lại thực hành y khoa chính xác hơn."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Liên kết ý giảm bớt tự làm nhiều việc với ví dụ về trợ lý AI đi chợ, đặt lịch hẹn ở câu sau.",
+  "explain": [
+   "Câu B giới thiệu trợ lý AI cá nhân giúp loại bỏ các việc lặt vặt, mở đường cho loạt ví dụ cụ thể ngay sau đó."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Với một trợ lý AI cá nhân, chúng ta sẽ có thể loại bỏ những công việc đời thường tẻ nhạt khỏi cuộc sống."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Tìm câu mang ý tương phản/giới hạn trước từ nối 'Hence' so sánh phạm vi ứng dụng của các AI.",
+  "explain": [
+   "Câu A nêu giới hạn rằng AI chỉ hoạt động theo lập trình, tạo sự chuyển ý hợp lý sang việc so sánh phạm vi hẹp hay rộng."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Tuy nhiên, AI sẽ chỉ hoạt động theo chương trình được phát triển cho nó."
+ }
+]

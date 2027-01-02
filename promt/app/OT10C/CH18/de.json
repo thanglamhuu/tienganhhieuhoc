@@ -1,0 +1,950 @@
+{
+ "lesson": "[Hà Nam] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Nam",
+ "order": 18,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Trường THPT Chuyên Biên Hòa) của Sở GD&ĐT Hà Nam năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: phát âm, trọng âm, từ vựng – ngữ pháp, dạng từ, tìm và sửa lỗi, chia động từ, cụm động từ, điền một từ, đọc điền từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Hà Nam 2024 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO HÀ NAM – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT CHUYÊN NĂM HỌC 2024-2025, Môn: Tiếng Anh (Đề chuyên), Thời gian làm bài: 150 phút” (10 trang) → gắn nhãn chính thức, đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "Nguồn: T4.pdf trang 67–72 (đề), 73–79 (ĐÁP ÁN, BIỂU ĐIỂM – đáp án chính thức của Sở, kèm transcript phần nghe); trang 80–97 là phần giải chi tiết của người biên soạn sách, không dùng; trang 98 trống. PDF có lớp chữ, chép theo chữ trích bằng PyMuPDF; gạch chân B Part I lấy từ nét vẽ trên trang 68 (câu 2 đề gốc không có gạch chân → gạch “ch”, ghi ⚠️).",
+  "Đáp án theo HDC của Sở. Tự giải lại đối chiếu; ⚠️: D Part III câu 3 (Sở ghi B, C khớp đoạn 3 hơn), C Part V câu 8 (got up, câu đề gượng), C Part III (lỗi “tourism is” → “has been” ngoài 10 lỗi), E Part I câu 5 (HDC gõ “he”, dùng “she”).",
+  "Mỗi section đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ SECTION A. LISTENING (Part I–III, 20 câu) vì không có file nghe (đáp án có transcript nhưng không có âm thanh). Bỏ E Part III (viết đoạn văn 180–200 từ đề xuất giải pháp cho tình trạng quá tải dân số ở Hà Nội, TP HCM) vì là bài viết tự do.",
+  "Sửa lỗi gõ hiển nhiên: C Part III “evergreen platues” → “plateaus” (không thuộc 10 lỗi của HDC), “highly – spending” viết thành “highly-spending” như HDC; D Part II phương án 9D “reffered” → “referred”; bài E-cinema “call itself This” → “itself.”, “Tut for that” → “'But for that”; bài Wild pigs “some, of the wild pigs” → “some of”.",
+  "C Part III (10 lỗi): soạn dạng 2 ô (từ sai → từ sửa) theo thứ tự lỗi; câu 3, 5 nhận cả từ đơn hoặc cụm (highly/highly-spending → high/high-spending; of/vulnerable of → to/vulnerable to). C Part V: khung cụm động từ đặt trong passage, không dùng wordBank vì phải chia dạng. D Part IV soạn dạng điền số La Mã có wordBank I–VI.",
+  "E Part I–II: thêm biến thể theo HDC (would/could; the fact that…; everybody’s/everyone’s; lost/did not win; take into consideration/account/regard; out of bounds to/for) và dạng viết tắt/không viết tắt; thêm biến thể tương đương: “on lottery”, “started cleaning”, “take the maintenance cost into account/consideration”, “in this school”, “would lend itself / lends itself”."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)",
+   "2": "⚠️ Đề gốc không gạch chân câu 2; câu này so sánh cách đọc “ch” (scholarship, chaos, chorus /k/ – cherish /tʃ/) nên đã gạch chân “ch”."
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)\n⚠️ Hướng dẫn chấm chỉ tính 10 lỗi như trên; câu “For several years, tourism is the primary source…” cũng nên dùng “has been”, nhưng không nằm trong đáp án của Sở."
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)",
+   "8": "⚠️ Đáp án của Sở ghi “got up” (get up speed: tăng tốc); câu đề viết hơi gượng (“got up to maximize the speed”)."
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)",
+   "3": "⚠️ Đáp án của Sở ghi B; tuy nhiên ý “wild pigs first came from Europe” nằm ở đoạn 2, còn đoạn 3 nói con lợn rừng có 2.000 bông hoa quý trong dạ dày, nên C (wild pigs eat flowers) khớp với câu hỏi “From paragraph 3” hơn."
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  },
+  "E12": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)",
+   "5": "⚠️ Hướng dẫn chấm ghi “he lost/did not win the game” (lỗi gõ); câu gốc nói về “her”, nên đáp án dùng “she”."
+  },
+  "E13": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hà Nam, môn Tiếng Anh (đề chuyên) (đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "B. Phonetics – Part I (câu 1–5). Phát âm",
+   "instruction": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "f<u>i</u>xture",
+      "w<u>i</u>lderness",
+      "exam<u>i</u>ne",
+      "str<u>i</u>ke"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "s<u>ch</u>olarship",
+      "<u>ch</u>erish",
+      "<u>ch</u>aos",
+      "<u>ch</u>orus"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "nak<u>ed</u>",
+      "belov<u>ed</u>",
+      "need<u>ed</u>",
+      "mask<u>ed</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "e<u>x</u>aggerate",
+      "e<u>x</u>istence",
+      "e<u>x</u>hibition",
+      "e<u>x</u>haustion"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "celes<u>t</u>ial",
+      "infec<u>t</u>ious",
+      "residen<u>t</u>ial",
+      "ini<u>t</u>iate"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "B. Phonetics – Part II (câu 1–5). Trọng âm",
+   "instruction": "Chọn từ có trọng âm khác với các từ còn lại.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có trọng âm khác.",
+     [
+      "exclude",
+      "comment",
+      "event",
+      "expire"
+     ],
+     "B"
+    ],
+    [
+     "Câu 2. Chọn từ có trọng âm khác.",
+     [
+      "police",
+      "hotel",
+      "common",
+      "reduce"
+     ],
+     "C"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm khác.",
+     [
+      "period",
+      "cultural",
+      "advocate",
+      "consider"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm khác.",
+     [
+      "applicant",
+      "magazine",
+      "expertise",
+      "represent"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chọn từ có trọng âm khác.",
+     [
+      "accessible",
+      "perseverance",
+      "magnificent",
+      "considerate"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "C. Lexico and Grammar – Part I (câu 1–10). Từ vựng và ngữ pháp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. Doctors advise people who are deficient ___ Vitamin C to eat more fruits and vegetables.",
+     [
+      "of",
+      "for",
+      "in",
+      "with"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Her father is a(n) ___ drinker. He is always drinking alcohol and many other spirits.",
+     [
+      "deep",
+      "additive",
+      "strong",
+      "heavy"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Professor Alan insisted that every student ___ their report by Friday.",
+     [
+      "finish",
+      "finishes",
+      "had finished",
+      "finished"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. I could not turn in my assignment paper according to deadline because my word processor suddenly ___ last night.",
+     [
+      "fell down",
+      "broke down",
+      "tore down",
+      "turned down"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. This job ___ working very long hours even at the weekend when you are called to.",
+     [
+      "consists",
+      "includes",
+      "involves",
+      "contains"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. There was ___ evidence to bring charges against the man.",
+     [
+      "insubstantial",
+      "inferior",
+      "ineffective",
+      "insufficient"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. The thick fog ___ out any possibility of our plane taking off before morning.",
+     [
+      "ruled",
+      "struck",
+      "stamped",
+      "crossed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. It must be true because ___.",
+     [
+      "a little bird told me that",
+      "I heard it straight from the horse’s mouth",
+      "the shoes have a big mouth",
+      "the walls have ears"
+     ],
+     "B"
+    ],
+    [
+     "Câu 9. They had a four-day holiday, and then began to work ___.",
+     [
+      "on end",
+      "at their wits’ end",
+      "in earnest",
+      "in proportion"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. He won the case on an appeal by a(n) ___ decision, which encouraged other actors to struggle for an authentic implement of the copyright.",
+     [
+      "landmass",
+      "landscape",
+      "landslip",
+      "landmark"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "C. Lexico and Grammar – Part II (câu 1–10). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. The anti-doping association believes that all sports must be free of drug ___. (USE)",
+     [
+      "abuse"
+     ]
+    ],
+    [
+     "Câu 2. The political activist had been ___ for 5 years before he was finally released, thanks to a long struggle by his supporters. (PRISON)",
+     [
+      "imprisoned"
+     ]
+    ],
+    [
+     "Câu 3. In most countries worldwide, it is ___ to own a gun without a special license. (LEGAL)",
+     [
+      "illegal"
+     ]
+    ],
+    [
+     "Câu 4. Japan rapidly became ___ in the late nineteenth century. (INDUSTRY)",
+     [
+      "industrialized/industrialised"
+     ]
+    ],
+    [
+     "Câu 5. A smart phone is a(n) ___ device. It is versatile and can perform various functions. (MIRACLE)",
+     [
+      "miraculous"
+     ]
+    ],
+    [
+     "Câu 6. Due to climate change, weather patterns are now ___. We can almost hardly make necessary precautions for such weather extremes. (PREDICT)",
+     [
+      "unpredictable"
+     ]
+    ],
+    [
+     "Câu 7. Jack will never go back on his words. You see, he is such a(n) ___ person on whom we can put our trust. (DEPEND)",
+     [
+      "dependable"
+     ]
+    ],
+    [
+     "Câu 8. According to behavioral psychologists, children who grow up in the time of war are likely to be more ___ than others. (ADJUST)",
+     [
+      "maladjusted"
+     ]
+    ],
+    [
+     "Câu 9. When her husband passed away, she broke her neck to raise her four children ___. (HAND)",
+     [
+      "single-handedly"
+     ]
+    ],
+    [
+     "Câu 10. How ___ the book was! It was so interesting that I was completely engrossed into it and continued reading it until the last page. (PUT)",
+     [
+      "unputdownable"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "C. Lexico and Grammar – Part III (câu 1–10). Tìm và sửa lỗi sai trong đoạn văn: Wilderness tourism",
+   "instruction": "Đoạn văn có MƯỜI lỗi sai. Tìm từ sai và sửa lại; câu 1–10 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "The market for tourism in remote areas is booming faster than ever before. Countries across the world are active promoting their “wilderness” regions – such as mountains, Arctic lands, desserts, small islands and wetlands – to highly-spending tourists. The attraction of these areas is obvious: by definition, wilderness tourism requires little or no initial investment. But that does not mean that there is no cost. Like the 1992 UN Conference on Environment and Development recognized, these regions are fragile (i.e. highly vulnerable of abnormal pressures) not just in terms of the culture of their local inhabits. The three most significant types of fragile environment in these respects are evergreen plateaus, mountains and Arctic areas. An important characteristic is their marked seasonability. Consequently, most human’s activeness, including tourism, are limited to clearly defined parts of the year.\n\nTourists are drawn to these regions by their natural beauty and the unique culture of its people. And poor governments in these areas have welcomed the “adventure tourists”, grateful for the currency they bring. For several years, tourism is the primary source of foreign exchange in Nepal and Bhutan. Tourism is also a key element in the regional economics of Arctic zones such as Lapland and Alaska’s Monument Valley.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "active",
+      "actively"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "desserts",
+      "deserts"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "highly-spending/highly",
+      "high-spending/high"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "Like",
+      "As"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "vulnerable of/of",
+      "vulnerable to/to"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "inhabits",
+      "inhabitants"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "seasonability",
+      "seasonality"
+     ]
+    ],
+    [
+     "Câu 8. Lỗi thứ 8: ___ → ___",
+     [
+      "activeness",
+      "activities"
+     ]
+    ],
+    [
+     "Câu 9. Lỗi thứ 9: ___ → ___",
+     [
+      "its",
+      "their"
+     ]
+    ],
+    [
+     "Câu 10. Lỗi thứ 10: ___ → ___",
+     [
+      "economics",
+      "economies"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "C. Lexico and Grammar – Part IV (câu 1–5). Chia động từ",
+   "instruction": "Viết thì hoặc dạng đúng của động từ trong ngoặc.",
+   "items": [
+    [
+     "Câu 1. He expected ___ (admit) to such prestigious university. Then he would meet his parents’ expectation.",
+     [
+      "to be admitted"
+     ]
+    ],
+    [
+     "Câu 2. Novels ___ (write) by world-famous American author namely Jack London are still well read in our modern days.",
+     [
+      "written"
+     ]
+    ],
+    [
+     "Câu 3. I am sure Mrs. Baker ___ (not be) at home last night because the door and the gate was closed when I came over her house.",
+     [
+      "cannot have been/can't have been/can’t have been/could not have been/couldn't have been/couldn’t have been"
+     ]
+    ],
+    [
+     "Câu 4. He pretended ___ (write) when the teacher came into the classroom. He expected she did not notice him.",
+     [
+      "to be writing"
+     ]
+    ],
+    [
+     "Câu 5. Rather than ___ (disturb), he left the management-board meeting in silence.",
+     [
+      "disturb/disturbing"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "C. Lexico and Grammar – Part V (câu 1–10). Điền cụm động từ",
+   "instruction": "Điền vào mỗi câu một cụm động từ trong khung, chia dạng đúng nếu cần.",
+   "passage": "**Cụm động từ:** take off · bottle up · turn down · come in for · go along with · go out · get over · get up · rub up on · keep up with",
+   "items": [
+    [
+     "Câu 1. Hurry up. The plane will ___ in 30 minutes. I don’t like to miss this flight.",
+     [
+      "take off"
+     ]
+    ],
+    [
+     "Câu 2. It took him a long time to ___ the shock of his mother’s sudden death.",
+     [
+      "get over"
+     ]
+    ],
+    [
+     "Câu 3. In his family, it is his wife who wears the pants. He seems to ___ whatever she says.",
+     [
+      "go along with"
+     ]
+    ],
+    [
+     "Câu 4. His reckless comment ___ a lot of criticisms from press and widespread public.",
+     [
+      "came in for"
+     ]
+    ],
+    [
+     "Câu 5. Hellen even studied at the weekend to ___ other classmates.",
+     [
+      "keep up with"
+     ]
+    ],
+    [
+     "Câu 6. The company will offer him that position but I think he will ___ that job offer.",
+     [
+      "turn down"
+     ]
+    ],
+    [
+     "Câu 7. When I was reading a book, the lights suddenly ___.",
+     [
+      "went out"
+     ]
+    ],
+    [
+     "Câu 8. They soon ___ to maximize the speed because they wanted to arrive in the city before the dark fell down.",
+     [
+      "got up"
+     ]
+    ],
+    [
+     "Câu 9. She tried to ___ her anger but she could not, and finally broke into tears.",
+     [
+      "bottle up"
+     ]
+    ],
+    [
+     "Câu 10. The landlady advised us to ___ all the lesson for the final exam.",
+     [
+      "rub up on"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "D. Reading – Part I (câu 1–10). Điền một từ vào đoạn văn: Getting on with people",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**Getting on with people**\n\nMost of us have to cope with everyday world, whether or not we go out to a full time job. Even a trip to the supermarket brings us up against people (1) ___ could easily upset our equilibrium. There are those who jump the queues hit us with their trolleys or block our way, paying (2) ___ attention to those who want to get past. The secret of stress-free shopping, along with all other aspects of getting along with people, must surely (3) ___ within ourselves.\n\n(4) ___ thoughtful you may be yourself, you are constantly faced by tired or neurotic folk who cannot, or will not, play his/her (5) ___ in making life as easy and pleasant as possible. Some people simply do not care how much trouble they cause. They have probably been (6) ___ to such unkindness themselves that they get a perverse pleasure (7) ___ of being difficult. They subconsciously believe that they deserve to suffer and they invite friction when there is no need for it. “I’m not happy,” they seem to think, “so why should anyone else be?”\n\nI think we should avoid nervous tension as far as possible by disregarding most of the offensive behavior we (8) ___ in our everyday life. (9) ___ someone bangs your leg with their supermarket trolley, you can shout at them or give them an angry stare, or you can take no notice, try to ignore the pain, and remind yourself that there must have been occasions when you have accidentally hurt someone with a trolley. If you take the latter option, you will go on your way feeling more relaxed than if you (10) ___ up angrily.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "who/that"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "no/little"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "lie"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "However"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "part/role"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "subjected"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "out"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "encounter"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "If/When"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "flare"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "mcq",
+   "title": "D. Reading – Part II (câu 1–10). Đọc điền từ: Carnivorous plants",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**CARNIVOROUS PLANTS**\n\nAll plants rely on nutrients taken from the soil in order to survive. However, in areas where the soil does not (1) ___ enough vital nutrients, some plants have adapted to supplement their diets from (2) ___ source: living organisms. Though they are few in number, carnivorous plants are, (3) ___, fascinating beings that “eat” anything from one-celled organisms to insects in order to survive. They are commonly found in marshlands. Carnivorous plants feature one of several types of “traps” prey, which they consume to make up for nutrients that may be missing from the soil. While there are over 400 species of carnivorous plants in the world today, some are more (4) ___ than others.\n\nThe most well-known of these plants are the snap traps, which include the Venus flytrap. Snap traps are easily identified by their leaves, which are separated into two lobes that have the ability to fold together. Inside the lobes, the surface is covered with tiny hairs that are (5) ___ to movement. When the plant’s prey brushes against the hairs, it triggers a closing mechanism that rapidly brings the two lobes together, trapping the prey (6) ___ inside. The response of the traps is phenomenal in (7) ___ to speed: the time between triggering the hairs and snapping shut is less than a second. As the prey struggles inside the trap, it only triggers more hairs, causing the leaves to (8) ___ their grip. The plant then secretes liquid chemicals from special glands into the trap to dissolve the prey and absorb all of its nutrients. Besides the Venus flytrap, only one other type of snap trap exists today, (9) ___ to as the waterwheel plant. The two share a common ancestor and differ only in a few ways. For instance, the waterwheel is an aquatic plant, while the flytrap is exclusively terrestrial. In addition, the flytrap feeds primarily (10) ___ arthropods like spiders, while the waterwheel lives off simple invertebrates, like certain types of plankton.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "consist",
+      "include",
+      "remain",
+      "contain"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "other",
+      "the other",
+      "others",
+      "another"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "though",
+      "whereas",
+      "however",
+      "yet"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "specific",
+      "domineering",
+      "common",
+      "prevailing"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "vulnerable",
+      "sensitive",
+      "prone",
+      "liable"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "closely",
+      "securely",
+      "gradually",
+      "steadily"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "regard",
+      "search",
+      "accordance",
+      "case"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "tighten",
+      "tightness",
+      "tightening",
+      "tight"
+     ],
+     "A"
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "denoted",
+      "implicated",
+      "indicated",
+      "referred"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "with",
+      "onto",
+      "for",
+      "on"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "mcq",
+   "title": "D. Reading – Part III (câu 1–5). Đọc hiểu: Wild pigs",
+   "instruction": "Đọc bài và chọn đáp án A, B, C hoặc D đúng nhất cho mỗi câu hỏi.",
+   "passage": "Throughout history, pigs have been useful to humans. Their bodies work much like ours. Doctors have used chemicals from pigs' bodies to help treat diseases in people. We also use pigs for food. We even make objects from their skin, such as bags and balls. Domestic pigs live on farms. These kinds are useful for people. Wild pigs live in the mountains and forests. They are causing big problems in the United States.\n\nIn the early 1900s, wild pigs – called boars – were brought from Europe to North Carolina. Boars have two sharp horns, or tusks, on each side of their mouth. They are aggressive and mean. At first, people kept the boars together in a forest. Hunters enjoyed trying to shoot them. But by the 1920s, some boars had escaped. Boars have lived in the mountains of North Carolina ever since. Problems began when the boars entered a national park. They dug holes in the soil and destroyed plants that other animals need for food.\n\nCalifornia has the same problem. **(\\*)** Wild pigs in that state are not just hurting national parks. They are destroying the grass on golf courses and eating plants in people's gardens. **(\\*\\*)** Some more of these pigs came from North Carolina in 1925. Some hunters brought them. They built a fence around the boars. However, several pigs escaped. **(\\*\\*\\*)** Later, some of the wild pigs mated with escaped domestic pigs. Today, the number of wild pigs keeps growing. **(\\*\\*\\*\\*)** They are ruining lots of land. A scientist found 2,000 rare flowers in the stomach of one dead boar.\n\nHow can people stop these hungry pigs? There are no easy answers. One national park in Hawaii built a 15-meter fence around its entire 28,000 acres. Other states encourage hunters to kill the animals. However, pigs are intelligent, stubborn, and tough. We domesticated them for use on the farm. Now, our challenge is to control them when they leave the barnyard.",
+   "items": [
+    [
+     "Câu 1. All of the following are mentioned in the passage EXCEPT ___.",
+     [
+      "how boars got to Europe",
+      "the types of damage boars cause",
+      "how boars come to the US",
+      "the characteristics of boars"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. What is the topic of paragraph 3?",
+     [
+      "Differences between domestic pigs and wild pigs",
+      "The problems pigs are making in one state",
+      "How Californian pigs are different from other pigs",
+      "Why people in California like wild pigs"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. From paragraph 3, we can infer that ___.",
+     [
+      "there are many farms in North Carolina",
+      "wild pigs first came from Europe",
+      "wild pigs eat flowers",
+      "North Carolina is not very beautiful"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. The word “stubborn” in the last paragraph could best be replaced by which of the following?",
+     [
+      "swift",
+      "fierce",
+      "inhospitable",
+      "obstinate"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. Where would the sentence “Some of these boars are descendants of domestic pigs the Spanish settlers brought with them in the 1760s.” be best added to the passage?",
+     [
+      "(**)",
+      "(****)",
+      "(***)",
+      "(*)"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "fill",
+   "title": "D. Reading – Part IV (câu 1–5). Chọn tiêu đề cho đoạn: The end of the silver screen?",
+   "instruction": "Chọn tiêu đề phù hợp nhất (I–VI) cho mỗi đoạn A–E; có một tiêu đề không dùng. Điền số La Mã.",
+   "wordBank": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+   ],
+   "passage": "**List of headings**\n\n- **I.** The plans for the future of films\n- **II.** The history of cinema\n- **III.** Too true to life?\n- **IV.** Uncertainty about financial advantages\n- **V.** Indecision about a name\n- **VI.** The contrasts of cinema today\n\n**The end of the silver screen?**\n\n*Cinema technology has remained much the same for a century, so when will it go digital? Kevin Hilton views the projections.*\n\n**A.** Cinema is full of contradictions. It is high-tech and old-fashioned at the same time. Today's films are full of digital sound and computer-generated special effects. Yet they are still stored on celluloid film, the basis of which is more than 100 years old. They are also displayed with projectors and screens that seem to belong to our great grandparents' generation.\n\n**B.** Now that we are in the second century of cinema, there are moves to bring the medium right up to date. This will involve revolutionising not just how films are made but also how they are distributed and presented. The aim is not only to produce and prepare films digitally, but to be able to send them to movie theatres by digital, electronic means. High-resolution digital projectors would then show the film. Supporters say this will make considerable savings at all stages of this chain, particularly for distribution.\n\n**C.** With such a major technological revolution on the horizon, it seems strange that the industry is still not sure what to call itself. This may appear a minor point, but the choices, 'digital' cinema and 'electronic' cinema (e-cinema), suggest different approaches to, and aspects of, the business. Digital cinema refers to the physical capture of images; e-cinema covers the whole chain, from production through post-production (editing, addition of special effects and construction of soundtrack) to distribution and projection.\n\n**D.** And what about the effects of the new medium? The main selling point of digital cinema is the high resolution and sharpness of the final image. But those who support the old-fashioned approach to film point to the celluloid medium's quality of warmth. A recurring criticism of video is that it may be too good: uncomfortably real, rather like looking through an open window. In 1989, the director of the first full-length American digital high-definition movie admitted that the picture had a 'stark, strange reality to it'.\n\n**E.** Even the money-saving aspect of e-cinema is doubted. One expert says that existing cinemas will have to show the new material and not all of them will readily or rapidly furnish themselves with the right equipment. 'E-cinema is seen as a way of saving money, because print costs a lot,' he says. 'But for that to work, cinemas have to be showing the films because cinemas are the engine that drives the film industry.'\n\n**F.** This view has prompted some pro-digital entrepreneurs to take a slightly different approach. HD Thames is looking at reinventing the existing cinema market, moving towards e-theatre, which would use digital video and projection to present plays, musicals and some sporting events to the public. This is not that different from the large-screen TV system that was set up in New York in 1930, and John Logie Baird's experiments with TV in the late 1920s and early 30s.",
+   "items": [
+    [
+     "Câu 1. Paragraph A: ___",
+     [
+      "VI"
+     ]
+    ],
+    [
+     "Câu 2. Paragraph B: ___",
+     [
+      "I"
+     ]
+    ],
+    [
+     "Câu 3. Paragraph C: ___",
+     [
+      "V"
+     ]
+    ],
+    [
+     "Câu 4. Paragraph D: ___",
+     [
+      "III"
+     ]
+    ],
+    [
+     "Câu 5. Paragraph E: ___",
+     [
+      "IV"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "rewrite",
+   "title": "E. Writing – Part I (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. People believe that he won a lot of money on lottery.\n→ He ___.",
+     "He",
+     [
+      "He is believed to have won a lot of money on the lottery.",
+      "He is believed to have won a lot of money on lottery."
+     ]
+    ],
+    [
+     "Câu 2. The only thing that prevented the passing the bill was the sudden death of the Prime Minister.\n→ Had it ___.",
+     "Had it",
+     [
+      "Had it not been for the sudden death of the Prime Minister, the bill would have been passed.",
+      "Had it not been for the sudden death of the Prime Minister, the bill could have been passed.",
+      "Had it not been for the fact that the Prime Minister died suddenly, the bill would have been passed.",
+      "Had it not been for the fact that the Prime Minister died suddenly, the bill could have been passed."
+     ]
+    ],
+    [
+     "Câu 3. She started to clean up the house right after the last guests had left.\n→ No sooner ___.",
+     "No sooner",
+     [
+      "No sooner had the last guests left than she started to clean up the house.",
+      "No sooner had the last guests left than she started cleaning up the house."
+     ]
+    ],
+    [
+     "Câu 4. My father is very busy, but he doesn’t mind lending us a hand with house chores.\n→ No ___.",
+     "No",
+     [
+      "No matter how busy my father is, he doesn't mind lending us a hand with house chores.",
+      "No matter how busy my father is, he does not mind lending us a hand with house chores."
+     ]
+    ],
+    [
+     "Câu 5. Nobody expected her to lose the game but she did.\n→ Against ___.",
+     "Against",
+     [
+      "Against everybody's expectations, she lost the game.",
+      "Against everyone's expectations, she lost the game.",
+      "Against everybody's expectations, she didn't win the game.",
+      "Against everybody's expectations, she did not win the game.",
+      "Against everyone's expectations, she didn't win the game.",
+      "Against everyone's expectations, she did not win the game."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E13",
+   "kind": "rewrite",
+   "title": "E. Writing – Part II (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa giống câu gốc, dùng từ in hoa cho sẵn (không được thay đổi từ đó). Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. Graham has spent all his time doing research. (DEVOTED)\n→ Graham ___.",
+     "Graham",
+     [
+      "Graham has devoted all his time to doing research."
+     ]
+    ],
+    [
+     "Câu 2. You should think about the maintenance cost before you decide to buy a second-hand car. (TAKE)\n→ You should ___.",
+     "You should",
+     [
+      "You should take into consideration the maintenance cost before you decide to buy a second-hand car.",
+      "You should take into account the maintenance cost before you decide to buy a second-hand car.",
+      "You should take into regard the maintenance cost before you decide to buy a second-hand car.",
+      "You should take the maintenance cost into consideration before you decide to buy a second-hand car.",
+      "You should take the maintenance cost into account before you decide to buy a second-hand car."
+     ]
+    ],
+    [
+     "Câu 3. My friend took no notice of my warnings. (DEAF)\n→ My friend ___.",
+     "My friend",
+     [
+      "My friend turned a deaf ear to my warnings."
+     ]
+    ],
+    [
+     "Câu 4. Students in this school are not allowed to go into the RainsBow disco. (BOUNDS)\n→ ___.",
+     "",
+     [
+      "The RainsBow disco is out of bounds to students at this school.",
+      "The RainsBow disco is out of bounds for students at this school.",
+      "The RainsBow disco is out of bounds to students in this school.",
+      "The RainsBow disco is out of bounds for students in this school."
+     ]
+    ],
+    [
+     "Câu 5. It would be easy to make a film adaption of Danielle Steel’s latest novel. (ITSELF)\n→ Danielle ___.",
+     "Danielle",
+     [
+      "Danielle Steel's latest novel lent itself to being made into a film.",
+      "Danielle Steel's latest novel would lend itself to being made into a film.",
+      "Danielle Steel's latest novel lends itself to being made into a film."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E1": {
+   "5": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc to từng từ: chữ t gạch chân ở đâu đọc là /t/, ở đâu đọc là /ʃ/?",
+    "explain": "**A. celestial** đúng. Trong *celestial* /səˈlestiəl/, chữ **t** đứng sau **s** nên đọc là **/t/**. Ở ba từ còn lại, *t* đứng trước *-ious / -ial / -iate* và đọc là **/ʃ/**: *infectious* /ɪnˈfekʃəs/, *residential* /ˌrezɪˈdenʃl/, *initiate* /ɪˈnɪʃieɪt/."
+   }
+  },
+  "E10": {
+   "5": {
+    "answer": "A",
+    "check": "",
+    "hint": "Câu cần chèn nói về nguồn gốc lợn rừng ở California từ thời người Tây Ban Nha (thế kỷ 18). Tìm câu liền sau bắt đầu bằng “Some more of these pigs…”.",
+    "explain": "**A. (\\*\\*)** đúng. Câu cần chèn nói *một số* lợn rừng ở California là hậu duệ của lợn nhà do người Tây Ban Nha mang tới từ những năm 1760. Câu ngay sau vị trí (\\*\\*) là *Some **more** of these pigs came from North Carolina in 1925* – chữ **more** (thêm một số nữa) chỉ hợp lý khi trước đó đã nói về nhóm lợn đầu tiên, và mốc 1760 cũng đứng trước 1925 theo trình tự thời gian. Các vị trí khác hoặc ở trước khi nói đến vấn đề của California (\\*), hoặc đã sang chuyện lợn trốn thoát và giao phối (\\*\\*\\*), (\\*\\*\\*\\*), nên không khớp."
+   }
+  }
+ }
+}

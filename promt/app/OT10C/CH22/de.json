@@ -1,0 +1,693 @@
+{
+ "lesson": "[Tuyên Quang] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Tuyên Quang",
+ "order": 22,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Tuyên Quang năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, dạng đúng của từ, tìm và sửa lỗi, đọc điền từ, điền một từ, đọc hiểu, True/False và viết lại câu; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Tuyên Quang 2024 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TUYÊN QUANG – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC 2024-2025, MÔN THI: TIẾNG ANH (CHUYÊN), Thời gian làm bài: 150 phút” (8 trang) → gắn nhãn chính thức. Đề không in mã đề, không in ngày thi.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang. Các từ in đậm trong bài đọc câu 66–73 (cumulative, them, moderately) giữ in đậm.",
+  "Đáp án theo HƯỚNG DẪN CHẤM chính thức của Sở (kèm trong tệp nguồn). Câu 34 và 72: giữ đáp án Sở, thêm ⚠️.",
+  "Bỏ I. LISTENING (câu 1–20) vì không có file nghe. Bỏ IV. Writing Part 2 (đoạn văn khoảng 150 từ: vì sao trẻ em thích chơi game online) vì là bài viết tự do. Còn 65 câu (21–85).",
+  "Câu 46–50 (tìm và sửa lỗi theo dòng): bỏ cột số dòng (số dòng trong HDC lệch với bảng của đề), viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi; câu 47 nhận thêm “focus on”; câu 49 HDC in “knowledgable”, đoạn văn in “knowledgeable” → dùng chữ của đoạn văn.",
+  "Sửa lỗi gõ hiển nhiên: câu 27 thêm chỗ trống đầu câu; bài Greta “tell it like is” → “tell it like it is”; câu 82 phần đầu “On no conditions are” → “On no condition are”. Giữ nguyên chữ đề ở câu 68 (“deduct”) và 73 (“Wholesome lifestyles produces”).",
+  "Câu 81–85: thêm biến thể (Mrs/Mrs.; her age/her old age/being (very) old/the fact that…; allowed/permitted; hadn't/had not, wouldn't/would not; not taking/not having taken/that he hadn't taken; any longer/any more).",
+  "Bỏ câu 34: phương án in lỗi, không phương án nào ghép đúng thành ngữ light at the end of the tunnel.",
+  "Đọc điền câu 52: bổ sung động từ \"grow\" bị sót trong đề in (stem-cell extraction to grow human bones)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)",
+   "7": "⚠️ Đề gốc in thiếu chỗ trống ở đầu câu 27 (“I’d like to help you out, …”); đã thêm ___ ở đầu câu."
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)",
+   "7": "⚠️ Đáp án của Sở ghi A; bài chỉ nói hút thuốc gắn với chết sớm còn béo phì gắn với nhiều năm sống tàn tật, không nói rõ hút thuốc gây bệnh nặng hơn thừa cân; các phương án khác cũng không có trong bài."
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)",
+   "6": "⚠️ Đáp án của Sở ghi True; bài chỉ nói các nhà lãnh đạo không đủ trưởng thành để nói thẳng sự thật, không nhắc rõ việc đưa thông tin sai lệch (và lời nói hướng tới Tổng thư ký), nên False cũng có lý."
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Tuyên Quang, môn Tiếng Anh chuyên (đề chính thức)",
+   "2": "⚠️ Đề gốc in phần đầu “On no conditions are”; đã sửa thành “On no condition are” theo hướng dẫn chấm."
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 21–35. Từ vựng, ngữ pháp (Vocabulary and Structure – Part 1)",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 21. By the time Peter came back, I ___ for Singapore.",
+     [
+      "left",
+      "have left",
+      "had left",
+      "will leave"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. It is important ___ gifted students to develop self-study habits.",
+     [
+      "on",
+      "in",
+      "for",
+      "with"
+     ],
+     "C"
+    ],
+    [
+     "Câu 23. I can’t ___ this noise any longer. I’m going to write a letter of complaint to the local authority about this problem.",
+     [
+      "put up with",
+      "make use of",
+      "get back to",
+      "make out of"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. She is a good doctor and she doesn’t mind ___ at nights when there’s an emergency.",
+     [
+      "calling",
+      "being called",
+      "to call",
+      "to be calling"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. The man on the phone claimed to be a policeman, but the woman wasn’t ___.",
+     [
+      "taken on",
+      "taken off",
+      "taken over",
+      "taken in"
+     ],
+     "D"
+    ],
+    [
+     "Câu 26. The college is thought ___ students with both personal and work problems.",
+     [
+      "to helped",
+      "to have helped",
+      "help",
+      "helped"
+     ],
+     "B"
+    ],
+    [
+     "Câu 27. ___ I’d like to help you out, I’m afraid I just haven’t got any spare money at the moment.",
+     [
+      "Try as",
+      "Despite",
+      "Much as",
+      "However"
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. No sooner ___ the house than the phone started to ring.",
+     [
+      "had she entered",
+      "she had entered",
+      "entered she",
+      "had entered she"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. The Complex of Hue Monuments was the first site in Viet Nam ___ to the World Heritage List.",
+     [
+      "adding",
+      "to add",
+      "to be added",
+      "add"
+     ],
+     "C"
+    ],
+    [
+     "Câu 30. It ___ to reason that Jason passed the exam with flying colours on account of his working hard during the term.",
+     [
+      "lays",
+      "confounds",
+      "gets",
+      "stands"
+     ],
+     "D"
+    ],
+    [
+     "Câu 31. Nowadays, teachers should encourage students to debate different questions in class to boost their ___ thinking skills.",
+     [
+      "civilized",
+      "critical",
+      "complex",
+      "controversial"
+     ],
+     "B"
+    ],
+    [
+     "Câu 32. James had a cosy birthday party at home last Friday in the ___ of his close friends.",
+     [
+      "residence",
+      "atmosphere",
+      "business",
+      "company"
+     ],
+     "D"
+    ],
+    [
+     "Câu 33. Your store needs a bold sign that will catch the ___ of anyone walking down the street. That may help to sell more products.",
+     [
+      "eye",
+      "peek",
+      "glimpse",
+      "flash"
+     ],
+     "A"
+    ],
+    [
+     "Câu 35. I was left out in the ___ in the annual promotions in the marketing department.",
+     [
+      "cold",
+      "rain",
+      "sun",
+      "snow"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Câu 36–45. Dạng đúng của từ (Vocabulary and Structure – Part 2)",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 36. The teacher asked us to ___ the main ideas in the chapter we had read in class. (SUMMARY)",
+     [
+      "summarize/summarise"
+     ]
+    ],
+    [
+     "Câu 37. Meditation is great as a means of ___. (RELAX)",
+     [
+      "relaxation"
+     ]
+    ],
+    [
+     "Câu 38. The singer’s ___ lifestyle attracts the attention of the press. (CONVENTION)",
+     [
+      "unconventional"
+     ]
+    ],
+    [
+     "Câu 39. The cancellation of the case resulted from the ___ in court of the defendant. (APPEAR)",
+     [
+      "non-appearance"
+     ]
+    ],
+    [
+     "Câu 40. Michael Spencer’s ___ book is likely to be a huge success. (COME)",
+     [
+      "upcoming"
+     ]
+    ],
+    [
+     "Câu 41. Tim won’t get angry with you, he has a very calm ___. (TEMPER)",
+     [
+      "temperament"
+     ]
+    ],
+    [
+     "Câu 42. The meeting has been ___ arranged for 3 p.m. next Friday. (PROVIDE)",
+     [
+      "provisionally"
+     ]
+    ],
+    [
+     "Câu 43. The ship is an exact ___ of the original Golden Hind. (REPLICATE)",
+     [
+      "replica"
+     ]
+    ],
+    [
+     "Câu 44. Simon feels much better since he decided to stop eating ___ food. (PROCESS)",
+     [
+      "processed"
+     ]
+    ],
+    [
+     "Câu 45. The weather is so ___ that we do not know what to wear. (PREDICT)",
+     [
+      "unpredictable"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Câu 46–50. Tìm và sửa lỗi sai trong đoạn văn: Reading books (Vocabulary and Structure – Part 3)",
+   "instruction": "Đoạn văn có NĂM lỗi sai (chưa kể lỗi mẫu (0): <u>are</u> → is). Tìm từ sai và sửa lại; câu 46–50 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "It is often said that books are always good friends and reading <u>are</u> (0) an active mental process. Unlike TV, books make you use your brain. By reading, you think more and become smarter. Reading improve concentration and focus. Reading books takes brain power. It requires you to focusing what you are reading for long periods. Unlike magazines, Internet posts or e-mails that might contain small pieces of information. “Books tell the whole story”. Because you must concentrate in order to read, you will get better of concentration. Many studies show if you do not use memory, you lose it. Reading helps you stretch your memory muscles.\n\nBooks give you knowledgeable of other cultures and places. The more information you have got, the richer your knowledge is. Books can expand your horizon by letting you see which other cities and countries have to offer before you visit them.",
+   "items": [
+    [
+     "Câu 46. Lỗi thứ 1: ___ → ___",
+     [
+      "improve",
+      "improves"
+     ]
+    ],
+    [
+     "Câu 47. Lỗi thứ 2: ___ → ___",
+     [
+      "focusing",
+      "focus/focus on"
+     ]
+    ],
+    [
+     "Câu 48. Lỗi thứ 3: ___ → ___",
+     [
+      "of",
+      "at"
+     ]
+    ],
+    [
+     "Câu 49. Lỗi thứ 4: ___ → ___",
+     [
+      "knowledgeable",
+      "knowledge"
+     ]
+    ],
+    [
+     "Câu 50. Lỗi thứ 5: ___ → ___",
+     [
+      "which",
+      "what"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 51–60. Đọc điền từ: The Fourth Industrial Revolution (Reading – Part 1)",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "Disruptive technologies are now dictating our future, as new innovations increasingly (51) ___ the lines between physical, digital and biological realms. Robots are already in our operating rooms and fast-food restaurants; we can now use 3D imaging and stem-cell (52) ___ grow human bones from a patient’s own cells; and 3D printing is creating a circular economy in which we can use and then reuse raw materials.\n\nThis (53) ___ of technological innovation will continue to (54) ___ change how we live and work, and how our societies operate. In what is now called the Fourth Industrial Revolution, technologies that are coming of age - including robotics, nanotechnology, virtual reality, 3D printing, the Internet of Things, artificial intelligence and advanced biology - will (55) ___. And as these technologies continue to be developed and widely adopted, they will bring about (56) ___ shifts in all disciplines, industries and economies, and in the way that we produce, distribute, consume and dispose of goods and services.\n\nThese developments have provoked anxious questions about what role humans will play in a technology-driven world. A 2013 University of Oxford study estimates that (57) ___ half of all jobs in the United States could be lost to automation over the next two decades. On the other hand, economists such as Boston University’s James Bessen argue that automation often goes (58) ___ with the creation of new jobs. So which is it - new jobs or massive structural unemployment?\n\nAt this point, we can be certain that the Fourth Industrial Revolution will have a disruptive impact on employment, but no one can yet predict the scale of change. So, before we (59) ___ all the bad news, we should look at history, which suggests that technological change more often affects the nature of work, (60) ___ the opportunity to participate in work itself.",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51)",
+     [
+      "gloss",
+      "blur",
+      "tamper",
+      "distort"
+     ],
+     "B"
+    ],
+    [
+     "Câu 52. Chỗ trống (52)",
+     [
+      "creation of",
+      "addition to",
+      "introduction to",
+      "extraction to"
+     ],
+     "D"
+    ],
+    [
+     "Câu 53. Chỗ trống (53)",
+     [
+      "bore",
+      "thunder",
+      "tsunami",
+      "quake"
+     ],
+     "C"
+    ],
+    [
+     "Câu 54. Chỗ trống (54)",
+     [
+      "similarly",
+      "thoroughly",
+      "oppositely",
+      "profoundly"
+     ],
+     "D"
+    ],
+    [
+     "Câu 55. Chỗ trống (55)",
+     [
+      "converge",
+      "suppose",
+      "disperse",
+      "conclude"
+     ],
+     "A"
+    ],
+    [
+     "Câu 56. Chỗ trống (56)",
+     [
+      "high",
+      "radical",
+      "extreme",
+      "severe"
+     ],
+     "B"
+    ],
+    [
+     "Câu 57. Chỗ trống (57)",
+     [
+      "close to",
+      "proximity to",
+      "near",
+      "verge on"
+     ],
+     "A"
+    ],
+    [
+     "Câu 58. Chỗ trống (58)",
+     [
+      "all in all",
+      "side by side",
+      "hand in hand",
+      "little by little"
+     ],
+     "C"
+    ],
+    [
+     "Câu 59. Chỗ trống (59)",
+     [
+      "perpetual",
+      "swallow",
+      "expel",
+      "regurgitate"
+     ],
+     "B"
+    ],
+    [
+     "Câu 60. Chỗ trống (60)",
+     [
+      "besides",
+      "except",
+      "due to",
+      "rather than"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 61–65. Điền một từ vào đoạn văn: Digital footprints (Reading – Part 2)",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Every time you deliberately post a photo, “like” a comment, or update your online personal profile, you are leaving an active digital footprint. (61) ___ means that all your friends can see what you are doing and thinking, but be aware that this type of data trail can also be public - it could be as easy for a potential employer to see a photo of you at a party as it is for your best friend.\n\nOn the other hand, your “passive” digital footprint is the one you leave behind unintentionally. Websites can (62) ___ information on how many times you visit them and at what time of day. This tells advertisers about your online shopping habits. Also, unguarded information left (63) ___ social media or search engines can provide criminals with a detailed view of your life, leading to fraud and identity theft.\n\nSo how can you control your footprint? First of all, don’t post (64) ___ online you wouldn’t be comfortable showing to a room of people (including your boss!). When using social media, check your privacy settings so you limit (65) ___ can read your profile or posts. And finally, use a secure password for logging into your email account - and make sure it’s different than the one you use for online banking!",
+   "items": [
+    [
+     "Câu 61. Chỗ trống (61) ___",
+     [
+      "This"
+     ]
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___",
+     [
+      "collect/gather/get"
+     ]
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___",
+     [
+      "on"
+     ]
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___",
+     [
+      "anything"
+     ]
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___",
+     [
+      "who"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Câu 66–73. Đọc hiểu: Healthy lifestyle and life expectancy (Reading – Part 3)",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+   "passage": "People who do not smoke, are not obese, and consume alcohol moderately can expect to live seven years longer than the general population, and to spend most of these extra years in good health, according to a new study published today in Health Affairs.\n\nThis study was the first to analyze the **cumulative** impact of several key health behaviours on disability-free and total life expectancy. Previous studies have looked at single health behaviours. Mikko Myrskylä and his colleague instead examined several behaviors simultaneously, which allowed **them** to determine how long and healthy the lives of people who had avoided most of the well-known individual behavioral risk factors were.\n\nThe researchers noted that each of the three unhealthy behaviours – obesity, smoking, and unhealthy consumption of alcohol – was linked to a reduction in life expectancy and to an earlier occurrence of disabilities. But there were also differences: smoking was found to be associated with an early death but not with an increase in the number of years with disability, whereas obesity was shown to be associated with a long period of time with disability. Excessive alcohol consumption was found to be associated with both decreased lifespan and a reduced number of healthy years. However, the absence of all of these risky healthy behaviors was found to be associated with the greatest number of healthy years.\n\nThe most striking finding was the discovery of a large difference in average lifespan between the groups who were the most and the least at risk. Men who were not overweight, had never smoked, and drank **moderately** were found to live an average of 11 years longer than men who were overweight, had smoked, and drank excessively. For women, the gap between these two groups was found to be even greater, at 12 years.\n\n“Our results show how important it is to focus on prevention. Those who avoid risky health behaviours are achieving very long and healthy lives. Effective policy interventions targeting health behaviors could help larger fractions of the population to achieve the health benefits observed in this study,” the researcher emphasized. These results are important not only for individuals, but also for society. In an aging society, the health of the elderly determines the amount of money spent on the health system. In addition, healthy elderly people are better able to participate in the labor market and to perform social roles, such as caring for grandchildren.",
+   "items": [
+    [
+     "Câu 66. What is the best title for the passage?",
+     [
+      "A healthy lifestyle increases life expectancy by up to seven years.",
+      "Why is life expectancy faltering?",
+      "Healthy status of modern people.",
+      "Misconception about life expectancy."
+     ],
+     "A"
+    ],
+    [
+     "Câu 67. The word “cumulative” in paragraph 2 is closest in meaning to ___.",
+     [
+      "enhanced",
+      "decreasing",
+      "collective",
+      "profound"
+     ],
+     "C"
+    ],
+    [
+     "Câu 68. According to paragraph 3, what can we deduct from the benefits of avoiding harmful behaviors?",
+     [
+      "Most people choose to refrain from smoking but not drinking.",
+      "The years we gain through a healthy lifestyle are years in good health.",
+      "The experiment cannot provide an indefinite result concerning obesity.",
+      "Greater longevity is not equal to increased strength and a sound mind."
+     ],
+     "B"
+    ],
+    [
+     "Câu 69. The word “moderately” in paragraph 4 is closest in meaning to ___.",
+     [
+      "massively",
+      "reasonably",
+      "satisfactorily",
+      "limitedly"
+     ],
+     "B"
+    ],
+    [
+     "Câu 70. The word “them” in paragraph 2 refers to ___.",
+     [
+      "factors",
+      "Mikko Myrskylä and his colleague",
+      "Mikko Myrskylä and student",
+      "behaviors"
+     ],
+     "B"
+    ],
+    [
+     "Câu 71. Where was the passage possibly taken from?",
+     [
+      "A pamphlet",
+      "Linguistics materials",
+      "A Science journal",
+      "A novel"
+     ],
+     "C"
+    ],
+    [
+     "Câu 72. Which of the following statements is TRUE, according to the passage?",
+     [
+      "Smoking is more likely to cause serious illnesses than overweight.",
+      "Women generally outlive men by 1 year if they follow the same healthy pattern.",
+      "Increases in life expectancy have been consistently underestimated.",
+      "There is an inverse correlation between medical investment and rate of sickness in the USA."
+     ],
+     "A"
+    ],
+    [
+     "Câu 73. Which of the following can be inferred from the passage?",
+     [
+      "Despite living longer, we are experiencing more age-related disease.",
+      "Three factors undermining life expectancy have been tackled by science advancement.",
+      "You cannot forcibly increase one’s lifespan as it is inherent.",
+      "Wholesome lifestyles produces far-reaching effect by improving overall longevity."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Câu 74–80. True / False: Greta Thunberg (Reading – Part 4)",
+   "instruction": "Đọc đoạn văn và cho biết mỗi nhận định là True (đúng) hay False (sai) theo nội dung bài.",
+   "passage": "Greta Thunberg is a Swedish climate youth activist who sparked an international movement to fight climate change beginning in 2018. With the simple message “School strike for climate” handwritten on poster board, Thunberg began skipping school on Fridays and protesting outside the Swedish Parliament. Thanks to social media, her actions have spread and influenced millions of young people all over the world to organise and protest. Launching “Fridays For Future,” Thunberg and other concerned youths throughout Europe have continued to pressure leaders and lawmakers to act on climate change through their regular walkouts.\n\nThunberg has also travelled the world, meeting with global leaders and speaking at assemblies to demand climate solutions and a recommitment to the Paris Agreement. Recently diagnosed with Asperger’s, the activist has publicly shared her views on her disorder, referring to it as her “superpower.” In 2019, she was nominated for the Nobel Peace Prize.\n\nThunberg was only eight when she first learned about the climate crisis. Since then, she has made efforts to lower her carbon footprint by not flying and becoming vegan and has influenced her family to do the same.\n\nAs the face of the climate youth movement, Thunberg has been invited to speak at numerous rallies including ones in Stockholm, London and Brussels. In December 2018, her speech at the United Nations COP24 in Katowice, Poland, went viral.\n\n“You are not mature enough to tell it like it is,” she said at the summit, addressing the Secretary-General. “Even that burden you leave to us children. But I don’t care about being popular. I care about climate justice and the living planet.”",
+   "items": [
+    [
+     "Câu 74. Greta Thunberg began protesting against climate change prior to 2018.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 75. International protests, helmed by youths from around the world, have involved young people not attending classes on Friday.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 76. Greta does not believe her diagnosis of a developmental disorder will negatively affect her work.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 77. Greta made no attempt to reduce the emission of carbon dioxide.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ],
+    [
+     "Câu 78. In 2019, Greta was one of the Nobel Peace Prize nominees for her work as a climate change activist.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 79. When speaking at the United Nations in December 2018, Greta accused its members of misleading the public with inaccurate information about climate change.",
+     [
+      "True",
+      "False"
+     ],
+     "A"
+    ],
+    [
+     "Câu 80. Greta wants to become the most popular climate change activist in the world.",
+     [
+      "True",
+      "False"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Câu 81–85. Viết lại câu (Writing – Part 1)",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn.",
+   "items": [
+    [
+     "Câu 81. Although Mrs Cindy was very old, she looked very beautiful.",
+     "Despite",
+     [
+      "Despite her age, Mrs Cindy looked very beautiful.",
+      "Despite her age, Mrs. Cindy looked very beautiful.",
+      "Despite her old age, Mrs Cindy looked very beautiful.",
+      "Despite her old age, Mrs. Cindy looked very beautiful.",
+      "Despite being old, Mrs Cindy looked very beautiful.",
+      "Despite being old, Mrs. Cindy looked very beautiful.",
+      "Despite being very old, Mrs Cindy looked very beautiful.",
+      "Despite being very old, Mrs. Cindy looked very beautiful.",
+      "Despite her being very old, Mrs Cindy looked very beautiful.",
+      "Despite her being very old, Mrs. Cindy looked very beautiful.",
+      "Despite the fact that she was very old, Mrs Cindy looked very beautiful.",
+      "Despite the fact that she was very old, Mrs. Cindy looked very beautiful.",
+      "Despite the fact that Mrs Cindy was very old, she looked very beautiful.",
+      "Despite the fact that Mrs. Cindy was very old, she looked very beautiful."
+     ]
+    ],
+    [
+     "Câu 82. Press photographers are banned from taking photographs backstage.",
+     "On no condition are",
+     [
+      "On no condition are press photographers allowed to take photographs backstage.",
+      "On no condition are press photographers permitted to take photographs backstage."
+     ]
+    ],
+    [
+     "Câu 83. Thanks to her trainer’s encouragement, she decided to take part in the marathon.",
+     "If it",
+     [
+      "If it hadn't been for her trainer's encouragement, she wouldn't have decided to take part in the marathon.",
+      "If it hadn't been for her trainer's encouragement, she would not have decided to take part in the marathon.",
+      "If it had not been for her trainer's encouragement, she wouldn't have decided to take part in the marathon.",
+      "If it had not been for her trainer's encouragement, she would not have decided to take part in the marathon."
+     ]
+    ],
+    [
+     "Câu 84. Colin was sorry he hadn’t taken the job as an editor in a publishing company.",
+     "Colin regretted",
+     [
+      "Colin regretted not taking the job as an editor in a publishing company.",
+      "Colin regretted not having taken the job as an editor in a publishing company.",
+      "Colin regretted having not taken the job as an editor in a publishing company.",
+      "Colin regretted that he hadn't taken the job as an editor in a publishing company.",
+      "Colin regretted that he had not taken the job as an editor in a publishing company."
+     ]
+    ],
+    [
+     "Câu 85. Fiona doesn’t intend to invest money in the project any longer.",
+     "Fiona has",
+     [
+      "Fiona has no intention of investing money in the project any longer.",
+      "Fiona has no intention of investing money in the project any more.",
+      "Fiona has no intention of investing money in the project anymore."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E7": {
+   "6": {
+    "answer": "A",
+    "check": "",
+    "hint": "Đọc câu trích đầu tiên trong bài phát biểu tại COP24 và tìm nghĩa thành ngữ *tell it like it is*.",
+    "explain": "Tại COP24, Greta nói: *You are not mature enough to tell it like it is*. Thành ngữ *tell it like it is* nghĩa là nói thẳng sự thật, nói đúng như thực tế. Bảo các nhà lãnh đạo *không đủ trưởng thành để nói thật* tức là cáo buộc họ không nói cho công chúng biết đúng thực trạng khí hậu, nói cách khác là đang làm công chúng hiểu sai. Cô còn nói *Even that burden you leave to us children* – việc nói ra sự thật họ cũng đẩy cho trẻ em. Vì vậy nhận định là **True**."
+   }
+  }
+ },
+ "gem_dropped": {
+  "E1": [
+   14
+  ]
+ }
+}

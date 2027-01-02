@@ -1,0 +1,101 @@
+{
+ "title": "III. Error correction (câu 1–5). Tìm và sửa lỗi sai trong đoạn văn: The Great Pacific Garbage Patch",
+ "type": "word_bank_gap_fill",
+ "instruction": "Đoạn văn (đánh số dòng) có 4 lỗi sai. Mỗi câu dưới đây cho biết dòng có lỗi: ô thứ nhất ghi từ sai, ô thứ hai ghi từ sửa.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e8_1",
+   "sentence": "Câu 1. Dòng 2: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "improperly"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT TP. Hồ Chí Minh, môn Tiếng Anh chuyên (đề chính thức, thi ngày 07/6/2024) Danh từ 'disposal' cần tính từ 'improper' bổ nghĩa thay vì trạng từ 'improperly'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "improper"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Kiểm tra từ loại đứng trước danh từ 'disposal' để bổ nghĩa cho danh từ đó.",
+   "translation": "Dịch: Tuy nhiên, việc xử lý nhựa không đúng cách đã tạo nên Bãi rác Thái Bình Dương, một sự tích tụ rác thải khổng lồ và xấu xí."
+  },
+  {
+   "id": "e8_2",
+   "sentence": "Câu 2. Dòng 3: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "recycle"
+     ],
+     "explanation": "Nhựa được tái chế nên động từ khuyết thiếu 'would' cần dạng bị động 'be recycled'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "be recycled"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Xác định chủ ngữ 'all plastic' là người thực hiện hay đối tượng chịu tác động của 'recycle'.",
+   "translation": "Dịch: Lý tưởng nhất là toàn bộ nhựa sẽ được tái chế, nhưng phần lớn lại trôi ra đại dương do sự bất cẩn."
+  },
+  {
+   "id": "e8_3",
+   "sentence": "Câu 4. Dòng 5: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "preserving"
+     ],
+     "explanation": "Sau 'help' thường dùng nguyên mẫu có 'to' hoặc không 'to' ('preserve' / 'to preserve'), ít dùng danh động từ 'preserving'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "preserve",
+      "to preserve"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Nhớ lại các dạng động từ có thể theo sau 'help' trong câu chủ động.",
+   "translation": "Dịch: Bằng cách chịu trách nhiệm với rác thải của mình, chúng ta có thể góp phần bảo vệ sức khỏe của các đại dương và sinh vật sống trong đó."
+  },
+  {
+   "id": "e8_4",
+   "sentence": "Câu 5. Dòng 6: [gap] → [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "mitigating"
+     ],
+     "explanation": "'Crucial' thường đi với 'to + V' ('to mitigate') hoặc 'in/to + V-ing' ('in mitigating', 'to mitigating')."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to mitigating",
+      "in mitigating",
+      "for mitigating",
+      "to mitigate"
+     ],
+     "explanation": "Xem giải thích ở ô thứ nhất."
+    }
+   ],
+   "hint": "Kiểm tra giới từ và dạng động từ thường đi kèm tính từ 'crucial' trong ngữ cảnh này.",
+   "translation": "Dịch: Hành động tập thể và các quy định chặt chẽ hơn rất quan trọng để giảm thiểu cuộc khủng hoảng môi trường ngày càng trầm trọng này."
+  }
+ ]
+}

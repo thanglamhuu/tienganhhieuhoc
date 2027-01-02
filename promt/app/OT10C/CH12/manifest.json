@@ -1,0 +1,57 @@
+{
+ "lesson": "[Hà Tĩnh] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hà Tĩnh (THPT Chuyên Hà Tĩnh)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Hà Tĩnh (Sở GD&ĐT Hà Tĩnh) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, dạng đúng của từ, ghép cụm collocation/thành ngữ, đọc điền từ, điền một từ, chọn tiêu đề đoạn, True/False/Not Given, tìm đoạn chứa thông tin, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section II – Part 1 (câu 1–20). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section II – Part 2 (câu 21–30). Dạng đúng của từ: Fake news"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section II – Part 3 (câu 31–40). Ghép cụm từ (collocation, thành ngữ) rồi điền vào câu"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 1 (câu 1–10). Đọc điền từ: Inventions that failed"
+  },
+  {
+   "file": "E5_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 2 (câu 11–20). Điền một từ vào đoạn văn: Confidence tricks"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 3 (câu 21–26). Chọn tiêu đề cho đoạn: The spice of life!"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Section III – Part 3 (câu 27–30). True / False / Not Given: The spice of life!"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Section III – Part 4 (câu 31–40). Tìm đoạn chứa thông tin: A giant leap for mankind"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Part 1 (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E10_viet_lai.json",
+   "type": "keyword",
+   "title": "Section IV – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

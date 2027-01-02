@@ -97,7 +97,7 @@ def cmd_apply(res,dirs):
     for cd in dirs:
         base=os.path.basename(cd.rstrip('/\\')); d=load(cd); os.makedirs(f'{cd}/gemini',exist_ok=True)
         mine={k:v for k,v in R.items() if k.split('#')[0]==base and not k.endswith('#v') and not k.endswith('#c')}
-        valid={f"{e['id']}.{i}" for e in d['exercises'] for i in range(1,len(e['items'])+1)}
+        valid={f"{e['id']}.{i}" for e in d['exercises'] for i in range(1,len(e['items'])+1+len(d.get('gem_dropped',{}).get(e['id'],[])))}
         got={}
         for k in sorted(mine,key=lambda k:('fix' in k,k)):     # job fix ghi đè sau cùng
             try: arr=json.loads(mine[k])
@@ -106,6 +106,14 @@ def cmd_apply(res,dirs):
                 x['_job']=k; n=str(x.get('n'))
                 if n not in valid and re.match(r'^E\d',n) and 'BT'+n[1:] in valid: n='BT'+n[1:]
                 if n in valid and (n not in got or 'fix' in k): got[n]=x
+        gd=d.get('gem_dropped',{})   # {ex: [số thứ tự gốc đã bỏ sau khi chạy Gemini]} -> dịch lại chỉ số kết quả
+        if gd:
+            g2={}
+            for k,v in got.items():
+                ex,i=k.rsplit('.',1); i=int(i); dl=gd.get(ex,[])
+                if i in dl: continue
+                g2[f"{ex}.{i-sum(1 for x in dl if x<i)}"]=v
+            got=g2
         mm={}; miss=[]; doubt=[]
         notes=d.get('item_notes',{})
         for ex in d['exercises']:

@@ -1,0 +1,42 @@
+{
+ "lesson": "[Bà Rịa – Vũng Tàu] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bà Rịa – Vũng Tàu (THPT Chuyên Lê Quý Đôn)",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Lê Quý Đôn (Sở GD&ĐT Bà Rịa – Vũng Tàu) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 07/6/2024): trắc nghiệm ngữ âm, từ vựng – ngữ pháp, tìm lỗi sai, giao tiếp, dạng đúng của từ, điền một từ, đọc điền từ, hai bài đọc hiểu và viết lại câu với từ cho sẵn; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–14). Ngữ âm, từ vựng – ngữ pháp, tìm lỗi sai và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần III (câu 1–5). Dạng đúng của từ: A great staycation"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV (câu 1–5). Điền một từ vào đoạn văn: Too much on our plates"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần V (câu 1–5). Đọc điền từ: Diversity of language"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI – Reading 1 (câu 1–6). Đọc hiểu: Using video gaming in education"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI – Reading 2 (câu 1–5). Đọc hiểu: Io and Titan"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần VII (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

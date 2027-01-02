@@ -1,0 +1,90 @@
+{
+ "title": "Câu 81–85. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), từ 3 đến 8 từ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e11_1",
+   "number": 1,
+   "firstSentence": "Câu 81. This club admits people from all professions. (LIFE)\n→ People from all ___ to this club.",
+   "keyword": "",
+   "secondSentenceTemplate": "People from all ______",
+   "answer": "People from all walks of life are admitted to this club.",
+   "acceptedAnswers": [
+    "People from all walks of life are admitted to this club.",
+    "walks of life are admitted to this club.",
+    "People from all walks of life can be admitted to this club.",
+    "walks of life can be admitted to this club."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)\nThành ngữ 'all walks of life' nghĩa là mọi tầng lớp, ngành nghề trong xã hội. Động từ 'admit' đi với giới từ 'to' khi nói về việc nhận người vào câu lạc bộ.",
+   "hint": "Kết hợp thành ngữ chỉ mọi tầng lớp nghề nghiệp với câu bị động của 'admit'.",
+   "translation": "Dịch: Mọi người thuộc mọi tầng lớp đều được nhận vào câu lạc bộ này."
+  },
+  {
+   "id": "e11_2",
+   "number": 2,
+   "firstSentence": "Câu 82. They have very little money to live on now she is unemployed. (HAND)\n→ They have been living ___ her job.",
+   "keyword": "",
+   "secondSentenceTemplate": "They have been living ______",
+   "answer": "They have been living from hand to mouth since she lost her job.",
+   "acceptedAnswers": [
+    "They have been living from hand to mouth since she lost her job.",
+    "from hand to mouth since she lost her job.",
+    "They have been living hand to mouth since she lost her job.",
+    "hand to mouth since she lost her job."
+   ],
+   "explanation": "Thành ngữ 'live (from) hand to mouth' diễn tả cuộc sống túng thiếu, kiếm được bao nhiêu tiêu bấy nhiêu. Câu gốc nêu trạng thái hiện tại nên dùng 'now that she is unemployed' sẽ sát nghĩa hơn.",
+   "hint": "Dùng thành ngữ chỉ cảnh sống chật vật từng bữa với giới từ chỉ thời gian phù hợp.",
+   "translation": "Dịch: Họ đang sống túng thiếu từng bữa kể từ khi cô ấy mất việc."
+  },
+  {
+   "id": "e11_3",
+   "number": 3,
+   "firstSentence": "Câu 83. Thomas is quite open about his four marriages. (SECRET)\n→ Thomas ___ he has been married four times.",
+   "keyword": "",
+   "secondSentenceTemplate": "Thomas ______",
+   "answer": "Thomas makes no secret of the fact that he has been married four times.",
+   "acceptedAnswers": [
+    "Thomas makes no secret of the fact that he has been married four times.",
+    "makes no secret of the fact that he has been married four times.",
+    "Thomas makes no secret of the fact he has been married four times.",
+    "makes no secret of the fact he has been married four times."
+   ],
+   "explanation": "Cụm 'make no secret of the fact that + mệnh đề' nghĩa là không giấu giếm việc gì. Cấu trúc này giữ đúng ý 'is quite open about' của câu gốc.",
+   "hint": "Dùng cụm cố định với 'make no secret of' để diễn tả sự công khai, không giấu giếm.",
+   "translation": "Dịch: Thomas không giấu giếm việc mình đã kết hôn bốn lần."
+  },
+  {
+   "id": "e11_4",
+   "number": 4,
+   "firstSentence": "Câu 84. If the need arises, she can prepare a delicious meal in about half an hour. (RUSTLE)\n→ Should the ___ a delicious meal in about half an hour.",
+   "keyword": "",
+   "secondSentenceTemplate": "Should the ______",
+   "answer": "Should the need arise, she can rustle up a delicious meal in about half an hour.",
+   "acceptedAnswers": [
+    "Should the need arise, she can rustle up a delicious meal in about half an hour.",
+    "need arise, she can rustle up a delicious meal in about half an hour.",
+    "Should the need arise, she could rustle up a delicious meal in about half an hour.",
+    "need arise, she could rustle up a delicious meal in about half an hour."
+   ],
+   "explanation": "Đảo ngữ 'Should + S + V(nguyên thể)' thay cho 'If + S + V(hiện tại đơn)' khi sự việc có thể xảy ra. Cụm 'rustle up' nghĩa là chuẩn bị nhanh một bữa ăn.",
+   "hint": "Dùng đảo ngữ câu điều kiện loại 1 với 'Should' kết hợp cụm động từ nấu nướng nhanh.",
+   "translation": "Dịch: Nếu cần thiết, cô ấy có thể nấu nhanh một bữa ăn ngon trong khoảng nửa giờ."
+  },
+  {
+   "id": "e11_5",
+   "number": 5,
+   "firstSentence": "Câu 85. Everybody knows that he always breaks his promises. (KNOWLEDGE)\n→ It's ___ on his promises.",
+   "keyword": "",
+   "secondSentenceTemplate": "It's ______",
+   "answer": "It's common knowledge that he always goes back on his promises.",
+   "acceptedAnswers": [
+    "It's common knowledge that he always goes back on his promises.",
+    "common knowledge that he always goes back on his promises."
+   ],
+   "explanation": "Cụm 'It's common knowledge that + mệnh đề' tương đương với 'Everybody knows that'. Cụm 'go back on one's promises' nghĩa là thất hứa, nuốt lời.",
+   "hint": "Dùng tính từ đi với 'knowledge' cho nghĩa ai cũng biết, kết hợp cụm nuốt lời hứa.",
+   "translation": "Dịch: Ai cũng biết rằng anh ta luôn nuốt lời hứa của mình."
+  }
+ ]
+}

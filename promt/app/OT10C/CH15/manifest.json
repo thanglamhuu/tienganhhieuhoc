@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bắc Giang] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bắc Giang",
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên Bắc Giang năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 05/6/2024): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, điền một từ, tìm và sửa lỗi, dạng từ, đọc điền từ, điền câu vào đoạn văn, đọc hiểu, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe trên web, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần II (câu 1–10). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần III (câu 1–8). Điền một từ vào đoạn văn: Vegetarians"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần IV (câu 1–9). Tìm và sửa lỗi sai trong đoạn văn: The ozone layer"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần V (câu 1–10). Dạng đúng của từ: A new way to view masterpieces"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VI (câu 1–8). Đọc điền từ: Future History"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần VII (câu 1–6). Điền câu vào đoạn văn: Time for some fun"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần VIII (câu 1–8). Đọc hiểu: Teenagers and parents"
+  },
+  {
+   "file": "E8_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần IX (câu 1–5). Viết lại câu"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần X (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

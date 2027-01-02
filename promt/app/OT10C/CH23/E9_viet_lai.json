@@ -1,0 +1,106 @@
+{
+ "title": "Writing – Section A (câu 1–5). Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai sao cho nghĩa tương tự câu thứ nhất, dùng từ cho sẵn trong ngoặc; phần thêm vào từ 2 đến 5 từ. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e9_1",
+   "number": 1,
+   "firstSentence": "Câu 1. She looks more relaxed than she did before the exam. (so)\n→ She doesn’t look ___ she did before the exam.",
+   "keyword": "",
+   "secondSentenceTemplate": "She doesn't look ______",
+   "answer": "She doesn't look so stressed as she did before the exam.",
+   "acceptedAnswers": [
+    "She doesn't look so stressed as she did before the exam.",
+    "so stressed as she did before the exam.",
+    "She does not look so stressed as she did before the exam.",
+    "She doesn't look so tense as she did before the exam.",
+    "so tense as she did before the exam.",
+    "She does not look so tense as she did before the exam.",
+    "She doesn't look so nervous as she did before the exam.",
+    "so nervous as she did before the exam.",
+    "She does not look so nervous as she did before the exam.",
+    "She doesn't look so anxious as she did before the exam.",
+    "so anxious as she did before the exam.",
+    "She does not look so anxious as she did before the exam."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Vĩnh Long, môn Tiếng Anh chuyên (đề chính thức, thi ngày 01/06/2024)\nCấu trúc 'not so + adj + as' diễn đạt mức độ kém hơn hoặc không bằng. Khi chuyển từ 'more relaxed' sang phủ định, đề dùng các từ trái nghĩa như stressed, tense, nervous, anxious.",
+   "hint": "Dùng cấu trúc so sánh không ngang bằng ở dạng phủ định với từ trái nghĩa chỉ trạng thái tâm lý.",
+   "translation": "Dịch: Cô ấy trông không căng thẳng như trước kỳ thi."
+  },
+  {
+   "id": "e9_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Kevin started playing golf when he was twelve. (took)\n→ Kevin ___ the age of twelve.",
+   "keyword": "",
+   "secondSentenceTemplate": "Kevin ______",
+   "answer": "Kevin took up golf at the age of twelve.",
+   "acceptedAnswers": [
+    "Kevin took up golf at the age of twelve.",
+    "took up golf at the age of twelve.",
+    "Kevin took up playing golf at the age of twelve.",
+    "took up playing golf at the age of twelve."
+   ],
+   "explanation": "Cụm động từ 'take up + N/V-ing' có nghĩa là bắt đầu theo đuổi một môn thể thao hoặc sở thích. Cụm 'at the age of + số tuổi' dùng để chỉ thời điểm ở độ tuổi nào đó.",
+   "hint": "Dùng cụm động từ bắt đầu bén duyên với một môn thể thao/sở thích kết hợp giới từ chỉ độ tuổi.",
+   "translation": "Dịch: Kevin bắt đầu chơi golf ở tuổi mười hai."
+  },
+  {
+   "id": "e9_3",
+   "number": 3,
+   "firstSentence": "Câu 3. “What’s the height of the building?” Linda asked me. (high)\n→ Linda asked me ___ was.",
+   "keyword": "",
+   "secondSentenceTemplate": "Linda asked me ______",
+   "answer": "Linda asked me how high the building was.",
+   "acceptedAnswers": [
+    "Linda asked me how high the building was.",
+    "how high the building was."
+   ],
+   "explanation": "Trong câu tường thuật với 'asked me', cụm 'what's the height of...' được đổi thành 'how high + S + was'. Động từ lùi từ 'is' thành 'was' và không đảo ngữ.",
+   "hint": "Chuyển câu hỏi Wh- sang câu gián tiếp với 'how + adj', giữ trật tự câu trần thuật (S + V) và lùi thì.",
+   "translation": "Dịch: Linda hỏi tôi tòa nhà đó cao bao nhiêu."
+  },
+  {
+   "id": "e9_4",
+   "number": 4,
+   "firstSentence": "Câu 4. I am a policeman today because my father encouraged me to become one. (would)\n→ If my father hadn’t encouraged me to become a policeman ___ today.",
+   "keyword": "",
+   "secondSentenceTemplate": "If my father hadn't encouraged me to become a policeman ______",
+   "answer": "If my father hadn't encouraged me to become a policeman, I would not be one today.",
+   "acceptedAnswers": [
+    "If my father hadn't encouraged me to become a policeman, I would not be one today.",
+    ", I would not be one today.",
+    "If my father had not encouraged me to become a policeman, I would not be one today.",
+    "If my father hadn't encouraged me to become a policeman, I wouldn't be one today.",
+    ", I wouldn't be one today.",
+    "If my father had not encouraged me to become a policeman, I wouldn't be one today.",
+    "If my father hadn't encouraged me to become a policeman I would not be one today.",
+    "I would not be one today.",
+    "If my father had not encouraged me to become a policeman I would not be one today.",
+    "If my father hadn't encouraged me to become a policeman I wouldn't be one today.",
+    "I wouldn't be one today.",
+    "If my father had not encouraged me to become a policeman I wouldn't be one today."
+   ],
+   "explanation": "Mệnh đề 'If + S + had + V3/ed' giả định điều không có thật ở quá khứ, còn mệnh đề chính 'S + would (not) + V_inf' nêu kết quả trái với hiện tại ('today').",
+   "hint": "Dùng câu điều kiện hỗn hợp (loại 3 ở mệnh đề If, loại 2 ở mệnh đề chính) để nói về kết quả hiện tại của một hành động quá khứ.",
+   "translation": "Dịch: Nếu bố tôi không khuyến khích tôi trở thành cảnh sát thì hôm nay tôi đã không phải là cảnh sát."
+  },
+  {
+   "id": "e9_5",
+   "number": 5,
+   "firstSentence": "Câu 5. They will deliver the fertilizer to Farmer Jones tomorrow. (have)\n→ Farmer Jones ___ tomorrow.",
+   "keyword": "",
+   "secondSentenceTemplate": "Farmer Jones ______",
+   "answer": "Farmer Jones will have the fertilizer delivered tomorrow.",
+   "acceptedAnswers": [
+    "Farmer Jones will have the fertilizer delivered tomorrow.",
+    "will have the fertilizer delivered tomorrow.",
+    "Farmer Jones will have the fertilizer delivered to him tomorrow.",
+    "will have the fertilizer delivered to him tomorrow."
+   ],
+   "explanation": "Cấu trúc 'have + tân ngữ (vật) + V3/ed' dùng khi chủ ngữ nhờ hoặc thuê người khác thực hiện hành động. Ở đây 'will have the fertilizer delivered' giữ nguyên nghĩa tương lai.",
+   "hint": "Dùng thể truyền khiến bị động ở thì tương lai đơn để diễn đạt việc ai đó được làm dịch vụ cho mình.",
+   "translation": "Dịch: Bác nông dân Jones sẽ được giao phân bón vào ngày mai."
+  }
+ ]
+}

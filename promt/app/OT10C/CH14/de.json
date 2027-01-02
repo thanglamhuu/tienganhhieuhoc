@@ -1,0 +1,889 @@
+{
+ "lesson": "[Hà Nội] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Trường THPT Chuyên ĐHSP Hà Nội",
+ "order": 14,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 Trường THPT Chuyên Đại học Sư phạm (Trường ĐHSP Hà Nội) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: ngữ âm, từ vựng – ngữ pháp, đồng nghĩa – trái nghĩa, đọc hiểu nối thông tin, điền một từ, điền đoạn văn bị lược, dạng từ, một từ cho ba câu, tìm và sửa lỗi, viết lại câu và viết lại với từ cho sẵn; đề gốc 120 phút, không có phần nghe (đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Trường Đại học Sư phạm Hà Nội 2024 (Tiếng Anh chuyên, THPT Chuyên ĐHSP)",
+ "notes": [
+  "Đề in “BỘ GIÁO DỤC VÀ ĐÀO TẠO – TRƯỜNG ĐẠI HỌC SƯ PHẠM HÀ NỘI – KỲ THI TUYỂN SINH LỚP 10 TRƯỜNG THPT CHUYÊN ĐẠI HỌC SƯ PHẠM NĂM 2024 – ĐỀ CHÍNH THỨC, Mã đề thi: 209 (8 trang), MÔN THI: TIẾNG ANH (Dành cho thí sinh thi vào lớp chuyên Tiếng Anh), Thời gian: 120 phút” → gắn nhãn chính thức. Đề môn Tiếng Anh CHUYÊN. Đề không có phần nghe.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang; gạch chân câu 1–2 và câu 27–30 xem trên ảnh trang đề.",
+  "Đáp án: trong khoảng trang không có hướng dẫn chấm của trường ĐHSP, chỉ có lời giải của người biên soạn → đáp án tham khảo, đã tự giải lại từng câu; đáp án khớp lời giải tham khảo ở mọi câu.",
+  "Bỏ bài viết đoạn văn khoảng 140 từ (lợi ích của tính kỷ luật tự giác đối với thanh thiếu niên) vì là bài viết tự do. Còn 85 câu (1–85).",
+  "Câu 31–40 (nối thông tin với đoạn A–D): soạn dạng trắc nghiệm 4 phương án là tên 4 địa danh. Câu 51–56 (điền đoạn văn bị lược A–G): soạn dạng điền chữ cái, các đoạn A–G đặt cuối passage. Câu 67–70: ba câu viết với dấu …, một ô đáp án. Câu 71–75: bỏ cột số dòng, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi; lỗi ví dụ (0) “more → most” giữ nguyên trong đoạn và nêu trong hướng dẫn.",
+  "Thêm biến thể đáp án: 42 some/a; 44 in/for/among; 47 made/given/obtained; 48 able/equipped/placed; 50 lacking/deficient; 66 impediment(s); 72 reducing/which reduces/thus reducing/thereby reducing; 76 widely/generally assumed, widely believed; 77 resemblance/relation; 78 my aunt / my aunt's (with us); 79 as/though + nhiều cách chủ ngữ; 81 are admitted / can be admitted / are accepted; 82 (from) hand to mouth; 83 the fact (that); 84 can/could.",
+  "Sửa lỗi gõ hiển nhiên của bản PDF: bài Fukushima “a capacity of IGW” → “1GW”."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E10": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  },
+  "E11": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 Trường THPT Chuyên ĐHSP Hà Nội năm 2024 (năm học 2024–2025) – Trường Đại học Sư phạm Hà Nội, môn Tiếng Anh chuyên (đề chính thức, mã đề 209)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Câu 1–5. Ngữ âm (phát âm, trọng âm)",
+   "instruction": "Câu 1–2: chọn từ có phần gạch chân phát âm khác với ba từ còn lại. Câu 3–5: chọn từ có trọng âm chính rơi vào vị trí khác.",
+   "items": [
+    [
+     "Câu 1. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "di<u>zz</u>y",
+      "embe<u>zz</u>le",
+      "qui<u>zz</u>es",
+      "papara<u>zz</u>i"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chọn từ có phần gạch chân phát âm khác.",
+     [
+      "exagger<u>ate</u>",
+      "illustr<u>ate</u>",
+      "evalu<u>ate</u>",
+      "corpor<u>ate</u>"
+     ],
+     "D"
+    ],
+    [
+     "Câu 3. Chọn từ có trọng âm chính khác.",
+     [
+      "delegate",
+      "elevate",
+      "cathedral",
+      "discipline"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. Chọn từ có trọng âm chính khác.",
+     [
+      "confront",
+      "venture",
+      "curtail",
+      "impinge"
+     ],
+     "B"
+    ],
+    [
+     "Câu 5. Chọn từ có trọng âm chính khác.",
+     [
+      "geocentric",
+      "prerequisite",
+      "diminutive",
+      "impolitic"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Câu 6–26. Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 6. The old train chugged along the tracks, leaving behind a ___ of smoke as it travelled through the scenic countryside.",
+     [
+      "puff",
+      "drove",
+      "wad",
+      "dash"
+     ],
+     "A"
+    ],
+    [
+     "Câu 7. As we failed to reach a consensus on which is more suitable, there's no choice but ___ and come up with something new.",
+     [
+      "to abandon both ideas",
+      "to either abandon the idea",
+      "abandoning the idea",
+      "abandon either of the ideas"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. I'm sure he would have reported the problem ___ hackers had gotten into the main server.",
+     [
+      "he had known",
+      "would he have known",
+      "he would have known",
+      "had he known"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. It's difficult to emerge from this scandal ___.",
+     [
+      "when your reputation still intact",
+      "or your reputation still being intact",
+      "with your reputation still intact",
+      "without keeping your reputation intact"
+     ],
+     "C"
+    ],
+    [
+     "Câu 10. I don't think the boss was in a good mood. He was quite ___ with me when I asked about the campaign.",
+     [
+      "just",
+      "fast",
+      "poor",
+      "short"
+     ],
+     "D"
+    ],
+    [
+     "Câu 11. If you want to make it in the field of technology, study hard and be ahead of the ___.",
+     [
+      "twist",
+      "spin",
+      "game",
+      "circle"
+     ],
+     "C"
+    ],
+    [
+     "Câu 12. An earthquake hit the area last year, the consequences ___ catastrophic.",
+     [
+      "of whose were",
+      "being far more",
+      "of which have been",
+      "in which having been"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. Each time I visited Aunt Ada, she ___ the most fascinating stories from her childhood.",
+     [
+      "would have recounted",
+      "was often recounting",
+      "was used to recounting",
+      "would recount"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. You shouldn't have ___ her ___ like that. You really hurt her feelings.",
+     [
+      "rounded ... up",
+      "put ... down",
+      "put ... back",
+      "run ... over"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. We all decreed that ___.",
+     [
+      "their quarrel should put an end to",
+      "there be an end to their quarrel",
+      "they ended their quarrel then",
+      "their quarrel be coming to an end"
+     ],
+     "B"
+    ],
+    [
+     "Câu 16. **Professor Jack:** Did you enjoy your holiday?\n**Nancy:** It was ___ time to relax completely, Sir.",
+     [
+      "a too short",
+      "such short a",
+      "too short a",
+      "a such short"
+     ],
+     "C"
+    ],
+    [
+     "Câu 17. The country used to be an economic ___ with chronic unemployment and rampant crime.",
+     [
+      "basket case",
+      "false dawn",
+      "dark horse",
+      "lost cause"
+     ],
+     "A"
+    ],
+    [
+     "Câu 18. Many social scientists believe that ___ from sounds such as grunts and barks made by early ancestors of human beings.",
+     [
+      "language which, was very slow to develop",
+      "language developed very slowly",
+      "the very slow development of language",
+      "language, very slowly developing"
+     ],
+     "B"
+    ],
+    [
+     "Câu 19. While the new restaurant was decent, it wasn't a patch ___ the old one that used to be at the same location, with its excellent cuisine and cozy atmosphere.",
+     [
+      "on",
+      "to",
+      "with",
+      "over"
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. That new TV series had viewers ___ to their screens.",
+     [
+      "nailed",
+      "fixed",
+      "screwed",
+      "riveted"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. Often celebrated for their vivid portrayal of nature, ___.",
+     [
+      "countless readers are inspired by the writings of John Muir",
+      "it was John Muir's writings that inspired countless readers",
+      "John Muir's writings inspire countless readers",
+      "John Muir inspired countless readers through his writings"
+     ],
+     "C"
+    ],
+    [
+     "Câu 22. The lyrics came to him in ___ during this and other catnaps.",
+     [
+      "few and far",
+      "bits and pieces",
+      "leaps and bounds",
+      "length and breadth"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. It was the best holiday ever because for once everyone got along ___.",
+     [
+      "distinctively",
+      "notoriously",
+      "flawlessly",
+      "famously"
+     ],
+     "D"
+    ],
+    [
+     "Câu 24. **Mary:** Are you happy with your new haircut?\n**Peter:** Yes, I am. Lots of people have ___ on it.",
+     [
+      "complimented me",
+      "remarked me",
+      "recommended me",
+      "commented me"
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. Given the state of the planet, it is clear that we have failed to ___ protecting the environment and satisfying our own needs.",
+     [
+      "strike a balance between",
+      "take a hard line on",
+      "strike an attitude of",
+      "take priority over"
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. The new prime minister ___ his commitment to free health care for the elderly.",
+     [
+      "assured",
+      "resolved",
+      "affirmed",
+      "agreed"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "mcq",
+   "title": "Câu 27–30. Từ đồng nghĩa, trái nghĩa",
+   "instruction": "Câu 27–28: chọn từ GẦN NGHĨA NHẤT với phần gạch chân. Câu 29–30: chọn từ TRÁI NGHĨA với phần gạch chân.",
+   "items": [
+    [
+     "Câu 27. (GẦN NGHĨA) A defense attorney's role is not only to obtain <u>exculpation</u> for his or her client, but also to reduce the risk of lengthy incarceration.",
+     [
+      "mortification",
+      "acquittal",
+      "elation",
+      "dishonour"
+     ],
+     "B"
+    ],
+    [
+     "Câu 28. (GẦN NGHĨA) The purpose of environmental water retention areas is to slow down the <u>permeation</u> of water into the soil in order to reduce harmful chemicals reaching the ground water and waterways.",
+     [
+      "infiltration",
+      "fermentation",
+      "dissipation",
+      "evaporation"
+     ],
+     "A"
+    ],
+    [
+     "Câu 29. (TRÁI NGHĨA) The use of colorful and complicated arrangements of <u>perennial</u> plants in borders, as opposed to beds, stems from the grand gardens of the Victorian and Edwardian times.",
+     [
+      "fast-growing",
+      "ephemeral",
+      "fertile",
+      "enduring"
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. (TRÁI NGHĨA) Some marine animals are able to <u>propel</u> themselves by moving their tails and bodies from side to side.",
+     [
+      "immobilise",
+      "submerge",
+      "advance",
+      "disguise"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "Câu 31–40. Đọc hiểu (nối thông tin với đoạn): Helping the world to go green",
+   "instruction": "Đọc bài viết về năng lượng tái tạo. Theo bài đọc, nơi nào (A, B, C hay D) ứng với mỗi thông tin?",
+   "passage": "**HELPING THE WORLD TO GO GREEN**\n\n*As the global demand for energy continues to rise, the need for cleaner alternatives to fossil fuels becomes greater. Here are four places that are pioneers in the quest for a greener future.*\n\n**A. Greensburg, Kansas**\nGreensburg on the Kansas prairie, was transformed into America's greenest town after a massive tornado in 2007 left 95 per cent of the buildings in the town destroyed. About half the 1,400 townspeople left, but of those who remained, a group of residents decided to rebuild the town, making use of energy-saving technologies and renewable energy. A 12.5MW wind farm, which supplies 300 per cent of the town's electricity, was built a short distance from the town. The excess electricity is pumped into the Kansas grid. Greensburg was rebuilt from scratch and the most modern, energy-efficient building techniques were applied. As a result, the greatest concentration of gold and platinum eco-design rated buildings in the US are to be found there, including large government buildings which are rated platinum. This resulted in an annual saving for the town of more than $200,000 and a reduction in its energy needs.\n\n**B. Iceland**\nAll of Iceland's electricity is generated from renewable sources; 75 per cent from hydroelectric dams and the rest from geothermal energy. Its unique position on one of the major fault lines of the earth, the mid-Atlantic ridge, means that it is perfectly placed to make use of this heat which comes from the earth. Iceland, once completely dependent on peat and expensive imported coal from Europe, has harnessed this heat to transform its power supply. When water is pumped down bore holes drilled 1-2 miles into the thin crust of the earth, it returns as high-pressure steam, which is used to turn turbines and so generate electricity. This heat is also used directly in the streets of the capital, Reykjavik. They are kept free from snow and ice in winter by a system of underground heated water pipes.\n\n**C. Copenhagen**\nCopenhagen, awarded the title of Europe's Green Capital 2014, is blazing a trail in reducing carbon emissions. It aims to become carbon neutral by 2025. To do this, it is expected to halve its emissions and produce more renewable energy than it consumes. Measures will include switching from coal to biomass in the capital's heat and power plants. The ultimate goal of the city is to be independent of fossil fuels by 2050. It is also believed that the city can reduce its energy consumption by focusing on improving building standards and energy efficiency. In addition, the capital's green mobility initiative plays a major part in its ambition to become carbon neutral. In 2015, a plan was announced to have half the city's street lamps replaced with LED bulbs. As well as saving energy, these lamps will help keep cyclists safe at night. The move is part of a huge investment in bicycle infrastructure to encourage even more bicycle use in one of the world's most bicycle-friendly cities. The measure, along with the expansion of the public transport system, is part of the plan for 75 per cent of all journeys to be on foot, or by public transport or bicycle by 2025. These transport solutions contribute to a vision of a city based entirely on renewable energy, and one that could be widely copied.\n\n**D. Fukushima**\nAfter being devastated by the 2011 tsunami, which led to radiation leaks from the Daiichi Nuclear Power Plant, the district of Fukushima aims to rebuild itself as a renewable energy beacon. Japan was seriously damaged by the nuclear disaster which resulted in nuclear reactors across the country being switched off. This led to a steep rise in carbon emissions as the country had to revert to fossil fuels. A commitment has been made by Fukushima's government to provide its two million residents with electricity from renewable sources by 2040. Community-scale solar and wind plants are planned. The goal is to have 143 floating wind turbines with a capacity of 1GW installed by 2020.",
+   "items": [
+    [
+     "Câu 31. Which place will be an example that others can follow?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. Which place exploits its unusual geographical location for renewable energy sources?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "B"
+    ],
+    [
+     "Câu 33. Which place used to buy fuel from other countries?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "B"
+    ],
+    [
+     "Câu 34. Which place aims to cover its future needs using energy from the wind and sun?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "D"
+    ],
+    [
+     "Câu 35. Which place uses clean energy sources to combat dangerous driving conditions?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "B"
+    ],
+    [
+     "Câu 36. Which place has had its efforts to reduce emissions officially recognised?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "C"
+    ],
+    [
+     "Câu 37. Which place had its energy source disrupted by a natural disaster?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "D"
+    ],
+    [
+     "Câu 38. Which place creates much more energy than it needs?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "A"
+    ],
+    [
+     "Câu 39. Which place has a strategy to reduce traffic emissions?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "C"
+    ],
+    [
+     "Câu 40. Which place turned a natural disaster into an opportunity for green town planning?",
+     [
+      "Greensburg, Kansas",
+      "Iceland",
+      "Copenhagen",
+      "Fukushima"
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "Câu 41–50. Điền một từ vào đoạn văn: Learning disabilities are up",
+   "instruction": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**LEARNING DISABILITIES ARE UP**\n\nAre learning disabilities really (41) ___ the rise or are we just more aware of them? Recent statistics indicate that up to 10% of school-age children, that's two or three individuals in every classroom, are thought to have (42) ___ kind of learning disorder, the causes of (43) ___ are both complex and multiple. More worrying still are recent findings by the Science journal which suggest that (44) ___ up to 45% of children, more than one disorder is likely. An ADHD child (attention deficit hyperactivity disorder) may also (45) ___ from dyslexia (a reading and writing disability) or dyscalculia (a maths learning disability). \n\nMany of the learning disabilities included in the research and findings are numbered amongst the autistic spectrum disorders, which would push figures to appear higher (46) ___ in the past when diagnosis was less easily (47) ___. Demographic analysis also indicates that many of the children under six who are diagnosed are from within the higher income bracket, suggesting that parents are likely to be more aware of potential problems and better (48) ___ to address them. \n\nUnfortunately, despite this worrying rise, the current school system is not equipped to deal (49) ___ the greatly differing teaching methods required to address the variety of learning difficulties that the disorders entail. The devastating result of this is leaving many children totally (50) ___ in the basic skills required to survive in the secondary school system. The prevalence of learning disabilities in the lower economic bracket is undisputed, yet sadly these children are more likely to have undiagnosed disabilities which will never be addressed.",
+   "items": [
+    [
+     "Câu 41. Chỗ trống (41) ___",
+     [
+      "on"
+     ]
+    ],
+    [
+     "Câu 42. Chỗ trống (42) ___",
+     [
+      "some/a"
+     ]
+    ],
+    [
+     "Câu 43. Chỗ trống (43) ___",
+     [
+      "which"
+     ]
+    ],
+    [
+     "Câu 44. Chỗ trống (44) ___",
+     [
+      "in/for/among"
+     ]
+    ],
+    [
+     "Câu 45. Chỗ trống (45) ___",
+     [
+      "suffer"
+     ]
+    ],
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "than"
+     ]
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "made/obtained"
+     ]
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "able/equipped"
+     ]
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "with"
+     ]
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "lacking/deficient"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Câu 51–56. Điền đoạn văn bị lược: The big game of Africa",
+   "instruction": "Sáu đoạn văn đã bị lược khỏi bài. Chọn đoạn A–G phù hợp với mỗi chỗ trống (51–56); có MỘT đoạn thừa. Điền chữ cái A–G.",
+   "passage": "**THE BIG GAME OF AFRICA**\n\nWe all know, in an academic sense, that man as a species has existed for a very long time and that we have only emerged with our present dominance in the comparatively recent past. The game country of Kenya puts this piece of knowledge into context and enables us to experience it at the deep, intuitive level where all knowledge is felt as well as known. When something is learnt in this deep sense the knowledge becomes part of ourselves and enriches our lives.\n\n**(51) ___**\n\nToday this area is a network of roads and tracks and is almost entirely under cultivation. True, it contains the remnants of the Nandi and Kakamega forests but even these are rapidly being turned into charcoal and paper. I have driven over many roads in the area and walked the Nandi Hills without seeing any game. There are a few giraffe left on the high land between Kitale and Eldoret; the remaining antelope are rare and shy; the rhino and the lion have definitely gone. It is the same over vast tracts of Kenya; where seventy years ago there was an abundance of animals, today you will find almost nothing. I was hoping to see elephants.\n\n**(52) ___**\n\nA number of cases of elephants aiding an injured comrade have been recorded by hunters and mother elephants have been seen to carry a dead baby around for several days. It has been known for a hunter to track a wounded elephant only to come on the corpse minus the valuable tusks, these having been broken off and smashed by his companions. It is common knowledge that wild elephants coming upon a skeleton of one of their own kind will examine the bones, carry them away, and scatter them far and wide, although they will ignore the remnants of other animals.\n\n**(53) ___**\n\nBut now pressure on the elephants' land is increasing. New strains of maize now make it feasible to grow crops in areas where only five years ago there was virtually no human population. The Masai, who up to now have grazed their cattle alongside the plains game are beginning to plough their lands for wheat and corn. Other threats are posed by the increased use of insecticides; the expansion of cities and towns; and most worrying of all, the increase in the human population. Things must change.\n\n**(54) ___**\n\nAbove all the pace at which we disturb the natural environment must slow down. Our startling success with the physical sciences has convinced us that we can solve problems quickly by pushing the right buttons. But in nature, problems are not solved quickly, although they can be created overnight. A disturbance of the established order is a wound, quickly inflicted but slow to heal, with the ever-present possibility that the wound may cause a fatal infection. Even a carefully thought-out and well-controlled change is still a form of surgery from which the environment must recover by adjusting its complex mechanisms and balances to the new situation.\n\n**(55) ___**\n\nNow, we humans and our greed are out of control all over the world; and in the same sense that a city child must visit a farm to find that milk comes from cows, not bottles, so most of us need to visit Africa to find where mankind came from. Even here there is a danger of losing touch with the past. Today the parks and reserves are last-ditch defences for Kenya's wildlife. The long-term outcome is far from certain, but meanwhile it is our privilege that enough remains for us to glimpse the original glory first hand.\n\n**(56) ___**\n\nTry to stay longer with each group of animals. They will reward you in their time not yours remember they are making the decisions. There is so much to see one is tempted to rush; more than one hundred species of mammals in Kenya, ninety-five in the Masai Mara Reserve alone. But these animals are not postage stamps or locomotive numbers to be ticked off on a list. Each of them has an individual character and fits into its own place in this complex system.\n\n---\n\n**MISSING PARAGRAPHS**\n\n**A.** The men who started Kenya's wildlife sanctuaries were men of vision. They worked against heavy odds often with inadequate resources. What is now needed is a sense of vision in society as a whole - values which accept that man is a lesser part of a greater whole - an unfashionable idea in our rushing, modern world. We now need measures designed to preserve wildlife for centuries, conceived and administered at the international level.\n\n**B.** Since life began the environment has been adjusting to change; today it is the speed of change which is new and potentially disastrous. A century ago man himself was part of the established order. The elephant hunters did not threaten the survival of the elephant any more than lions. The men of the Lingula tribe great elephant hunters who used strong bows had a toughness and knowledge which gave them nobility, in strong contrast to the furtive moral squalor of the international racketeers involved in today's ivory trade.\n\n**C.** There is something inexorable about a herd like this moving across country. No browsing, no pausing to pluck branches or bunches of grass, no moving this way and that. Instead a steady marching, the young ones trotting to keep up. Other animals do not deflect them; they stride majestically, as though conscious they are invulnerable, and all give way before them.\n\n**D.** In Kenya's game country, man is not yet the dominant animal and hopefully he never will be. Here, one can come to grips with the fact that for around half a million centuries mammals have been the dominant form of life in Africa and that only in the last of these centuries has man become the dominant mammal. But things are changing. In 1905 an army captain marching from Kitale to Nandi Fort in western Kenya, counted 124 giraffes, 85 waterbucks, 4 rhinos, 62 zebras, 27 ostriches and 4 lions in around 10 miles.\n\n**E.** The slender security of this privilege makes it doubly sad that many visitors bring their own pace with them when they visit Kenya's wildlife. Too much dashing from one Game Park to another does not allow the visitor to attune himself. The use of a vehicle is an advantage in that it can approach the animals without alarming them. However, if it imposes a 21st-century rhythm on your visit to an area which still has the slow pulse of pre-history, you have failed to make the best of your privilege.\n\n**F.** As well as being the biggest and in some ways the most interesting of the animals, elephants are in a sense the most tragic. A century ago they were the masters of the land. They had the run of the continent and generally managed their own affairs. No other large animal has had so wide a range of habitat, from mountain forests through savannah and semi-desert to the coast.\n\n**G.** Like me, many visitors and scientists find elephants the most interesting animals to observe. There is the constant feeling that the elephants, too, understand, make decisions, have feelings, have friends. Stories of elephants are legion. Modern hunters say elephants know the boundaries of the National Parks and will smartly step inside when hunters are around. If only the poachers knew the rules and stuck to them as carefully as their victims.",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "E"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "Câu 57–66. Dạng đúng của từ: Feng Shui",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống. Ví dụ: (0) Chinese.",
+   "passage": "**FENG SHUI**\n\nFeng Shui is the ancient (0) **Chinese** (CHINA) art of bringing balance to one's immediate surroundings. It aims to harness energy flow within the home to make it a nice, (57) ___ (HEALTH) place in which to live. Although in the West it has only recently gained (58) ___ (ACCEPT), in China it is considered (59) ___ (DISPENSE) to consult a Feng Shui practitioner before (60) ___ (LOCATE) house or establishing a business. On a mundane level, it is the art of furniture placement, but under stricter (61) ___ (SCRUTINIZE) meaningful philosophical and religious roots are found (62) ___ (PIN) this venerable art form. The Taoist philosophy out of which it grew sees the world as made up of potent but invisible energy which it calls 'chi'. Feng Shui aims to divert this hidden flow to create a harmonious environment. Although this is an unfamiliar concept to the Western world, the rise of Feng Shui continues (63) ___ (ABATE). Feng Shui offers some basic rules with which to augment the potential of one's environment. Removal of clutter is said to promote feelings of (64) ___ (LUCID) and calmness. The utilisation of plants (65) ___ (ACT) the detrimental effect of machinery, computers and so on. Finally, because chi energy enters through the front door, it is provident to keep one's door in perfect condition to remove any (66) ___ (IMPEDE) to the passage of entering chi energy.",
+   "items": [
+    [
+     "Câu 57. Chỗ trống (57) ___ (HEALTH)",
+     [
+      "healthy"
+     ]
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___ (ACCEPT)",
+     [
+      "acceptance"
+     ]
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___ (DISPENSE)",
+     [
+      "indispensable"
+     ]
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___ (LOCATE)",
+     [
+      "relocating"
+     ]
+    ],
+    [
+     "Câu 61. Chỗ trống (61) ___ (SCRUTINIZE)",
+     [
+      "scrutiny"
+     ]
+    ],
+    [
+     "Câu 62. Chỗ trống (62) ___ (PIN)",
+     [
+      "underpinning"
+     ]
+    ],
+    [
+     "Câu 63. Chỗ trống (63) ___ (ABATE)",
+     [
+      "unabated"
+     ]
+    ],
+    [
+     "Câu 64. Chỗ trống (64) ___ (LUCID)",
+     [
+      "lucidity"
+     ]
+    ],
+    [
+     "Câu 65. Chỗ trống (65) ___ (ACT)",
+     [
+      "counteracts"
+     ]
+    ],
+    [
+     "Câu 66. Chỗ trống (66) ___ (IMPEDE)",
+     [
+      "impediment/impediments"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "fill",
+   "title": "Câu 67–70. Một từ dùng chung cho cả ba câu",
+   "instruction": "Tìm MỘT từ dùng được cho cả ba câu (điền vào chỗ …). Ví dụ: time – “it was about time…”, “over time”, “took time to…”.",
+   "items": [
+    [
+     "Câu 67.\n• My doctor believes I need a … of physiotherapy.\n• They're on … to finish the project by tonight.\n• Joseph did a three-year … in Mechanical Engineering at university.\n→ ___",
+     [
+      "course"
+     ]
+    ],
+    [
+     "Câu 68.\n• He … a hint that he wanted an MP3 player for his birthday.\n• My dad … me off at the station on his way home.\n• Profits … last year by 10%, so the management cut some jobs.\n→ ___",
+     [
+      "dropped"
+     ]
+    ],
+    [
+     "Câu 69.\n• The police caught the burglar in the … of climbing out of the window.\n• The psychiatrist told her to … out her frustration.\n• The toddler was warned by its mother not to … up.\n→ ___",
+     [
+      "act"
+     ]
+    ],
+    [
+     "Câu 70.\n• The two cars are completely different – they're worlds … .\n• The book fell … after she threw it into the water.\n• … from the problem with your ankle, how do you feel?\n→ ___",
+     [
+      "apart"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "fill",
+   "title": "Câu 71–75. Tìm và sửa lỗi sai trong đoạn văn: Red brick batteries",
+   "instruction": "Đoạn văn có 6 lỗi sai; lỗi đầu tiên (0) đã được chỉ ra làm ví dụ: “more” → “most” (one of the world's oldest and most abundant materials). Tìm 5 lỗi còn lại theo thứ tự xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "**RED BRICK BATTERIES**\n\nA project at Washington University is looking to combine emerging nanotechnology with one of the world's oldest and more abundant materials in order to create more sustainable buildings. Red bricks have been around from at least 4000 BCE and are one of the 'greenest of common building materials. The minute holes in bricks absorb and store heat during the day and emit it at night, reduce energy consumption for heating and cooling. Now scientists at Washington University have developed a method to modify these bricks to store electricity as well. Scientists use a material called PEDOT to cover the bricks with an external layer of nanofibers which, when absorbed, mixes with the natural materials of the brick and allows them to store electricity. When these bricks are connected to an electrical source, such as solar panel, they can store an astounding amount of energy ‒ just 50 bricks are enough to power emergency LED lighting for a small building for up to five hours. What is more, the bricks can be recharged at least 10,000 times and each recharge spends only a few minutes. Potential applications for these energy-stored bricks are endless and developers say they imagine a time when you could 'power a laptop directly from the walls of the house.'",
+   "items": [
+    [
+     "Câu 71. Lỗi thứ 1: ___ → ___",
+     [
+      "from",
+      "since"
+     ]
+    ],
+    [
+     "Câu 72. Lỗi thứ 2: ___ → ___",
+     [
+      "reduce",
+      "reducing/which reduces/thus reducing/thereby reducing"
+     ]
+    ],
+    [
+     "Câu 73. Lỗi thứ 3: ___ → ___",
+     [
+      "panel",
+      "panels"
+     ]
+    ],
+    [
+     "Câu 74. Lỗi thứ 4: ___ → ___",
+     [
+      "spends",
+      "takes"
+     ]
+    ],
+    [
+     "Câu 75. Lỗi thứ 5: ___ → ___",
+     [
+      "energy-stored",
+      "energy-storing"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "kind": "rewrite",
+   "title": "Câu 76–80. Viết lại câu",
+   "instruction": "Hoàn thành câu thứ hai sao cho nghĩa gần nhất với câu gốc. Viết cả câu.",
+   "items": [
+    [
+     "Câu 76. It is a widespread assumption that George was wrongly accused.\n→ George ___.",
+     "George",
+     [
+      "George is widely assumed to have been wrongly accused.",
+      "George is generally assumed to have been wrongly accused.",
+      "George is widely believed to have been wrongly accused."
+     ]
+    ],
+    [
+     "Câu 77. His description of the incident was completely different from what really happened.\n→ His description of the incident bore ___.",
+     "His description of the incident bore",
+     [
+      "His description of the incident bore no resemblance to what really happened.",
+      "His description of the incident bore no relation to what really happened."
+     ]
+    ],
+    [
+     "Câu 78. My aunt is coming to stay and I'm not really looking forward to it.\n→ I dread ___.",
+     "I dread",
+     [
+      "I dread my aunt coming to stay.",
+      "I dread my aunt's coming to stay.",
+      "I dread my aunt coming to stay with us.",
+      "I dread my aunt's coming to stay with us."
+     ]
+    ],
+    [
+     "Câu 79. The committee had a long discussion but they could not make up their mind.\n→ Lengthy ___.",
+     "Lengthy",
+     [
+      "Lengthy as their discussion was, the committee could not make up their mind.",
+      "Lengthy as their discussion was, the committee couldn't make up their mind.",
+      "Lengthy as their discussion was, the committee could not reach a decision.",
+      "Lengthy as the committee's discussion was, they could not make up their mind.",
+      "Lengthy as the committee's discussion was, they couldn't make up their mind.",
+      "Lengthy as the discussion was, the committee could not make up their mind.",
+      "Lengthy as the discussion was, the committee couldn't make up their mind.",
+      "Lengthy as the discussion was, the committee could not reach a decision.",
+      "Lengthy though their discussion was, the committee could not make up their mind.",
+      "Lengthy though their discussion was, the committee couldn't make up their mind.",
+      "Lengthy though their discussion was, the committee could not reach a decision.",
+      "Lengthy though the committee's discussion was, they could not make up their mind.",
+      "Lengthy though the committee's discussion was, they couldn't make up their mind.",
+      "Lengthy though the discussion was, the committee could not make up their mind.",
+      "Lengthy though the discussion was, the committee couldn't make up their mind.",
+      "Lengthy though the discussion was, the committee could not reach a decision."
+     ]
+    ],
+    [
+     "Câu 80. Only when he was confronted with the evidence did he confess to the crime.\n→ It was not ___.",
+     "It was not",
+     [
+      "It was not until he was confronted with the evidence that he confessed to the crime."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E11",
+   "kind": "rewrite",
+   "title": "Câu 81–85. Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), từ 3 đến 8 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 81. This club admits people from all professions. (LIFE)\n→ People from all ___ to this club.",
+     "People from all",
+     [
+      "People from all walks of life are admitted to this club.",
+      "People from all walks of life can be admitted to this club."
+     ]
+    ],
+    [
+     "Câu 82. They have very little money to live on now she is unemployed. (HAND)\n→ They have been living ___ her job.",
+     "They have been living",
+     [
+      "They have been living from hand to mouth since she lost her job.",
+      "They have been living hand to mouth since she lost her job."
+     ]
+    ],
+    [
+     "Câu 83. Thomas is quite open about his four marriages. (SECRET)\n→ Thomas ___ he has been married four times.",
+     "Thomas",
+     [
+      "Thomas makes no secret of the fact that he has been married four times.",
+      "Thomas makes no secret of the fact he has been married four times."
+     ]
+    ],
+    [
+     "Câu 84. If the need arises, she can prepare a delicious meal in about half an hour. (RUSTLE)\n→ Should the ___ a delicious meal in about half an hour.",
+     "Should the",
+     [
+      "Should the need arise, she can rustle up a delicious meal in about half an hour.",
+      "Should the need arise, she could rustle up a delicious meal in about half an hour."
+     ]
+    ],
+    [
+     "Câu 85. Everybody knows that he always breaks his promises. (KNOWLEDGE)\n→ It's ___ on his promises.",
+     "It's",
+     [
+      "It's common knowledge that he always goes back on his promises."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E2": {
+   "18": {
+    "answer": "D",
+    "check": "",
+    "hint": "Có một cụm cố định “get along / get on ___” nghĩa là rất hợp nhau, rất thân thiết.",
+    "explain": "**D. famously** đúng. *Get along/get on famously* là cụm cố định nghĩa là **rất hợp nhau, rất vui vẻ với nhau** – khớp với ngữ cảnh “kỳ nghỉ tuyệt nhất vì lần này mọi người đều hòa thuận”. *Flawlessly* (hoàn hảo, không tì vết) thường dùng cho việc thực hiện, không đi với *get along*; *distinctively* (một cách đặc trưng) và *notoriously* (khét tiếng, theo nghĩa xấu) không hợp nghĩa."
+   }
+  },
+  "E8": {
+   "1": {
+    "explain": [
+     "'A course of physiotherapy' là một liệu trình vật lý trị liệu. 'On course to' nghĩa là trên đà, đúng tiến độ để hoàn thành. 'A three-year course' nghĩa là khóa học kéo dài ba năm."
+    ]
+   },
+   "2": {
+    "explain": [
+     "'Drop a hint' nghĩa là bóng gió, gợi ý. 'Drop someone off' nghĩa là cho ai xuống xe/đưa tới nơi. 'Profits dropped' nghĩa là lợi nhuận sụt giảm."
+    ]
+   },
+   "3": {
+    "explain": [
+     "'In the act of' nghĩa là đang trong lúc thực hiện hành vi. 'Act out' nghĩa là bộc lộ cảm xúc/ức chế qua hành động. 'Act up' nghĩa là quấy, làm loạn hoặc trục trặc."
+    ],
+    "hint": "Tìm một động từ ngắn vừa làm danh từ chỉ “hành vi” (… of violence), vừa tạo cụm động từ với out (diễn lại) và với up (cư xử không ngoan)."
+   },
+   "4": {
+    "explain": [
+     "'Worlds apart' nghĩa là khác biệt một trời một vực. 'Fall apart' nghĩa là vỡ ra, rã ra từng mảnh. 'Apart from' nghĩa là ngoài... ra, không kể..."
+    ]
+   }
+  }
+ }
+}

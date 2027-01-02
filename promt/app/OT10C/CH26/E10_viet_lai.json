@@ -1,0 +1,94 @@
+{
+ "title": "Part D – II. Câu 1–5. Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không đổi dạng từ đó), phần thêm vào KHÔNG QUÁ NĂM TỪ kể cả từ cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e10_1",
+   "number": 1,
+   "firstSentence": "Câu 1. Laura’s teacher says she doesn’t have a serious enough attitude to her work. (SERIOUSLY)\n→ Laura doesn’t take ___ according to her teacher.",
+   "keyword": "",
+   "secondSentenceTemplate": "Laura doesn't take ______",
+   "answer": "Laura doesn't take her work seriously enough according to her teacher.",
+   "acceptedAnswers": [
+    "Laura doesn't take her work seriously enough according to her teacher.",
+    "her work seriously enough according to her teacher.",
+    "Laura does not take her work seriously enough according to her teacher.",
+    "Laura doesn't take her work seriously according to her teacher.",
+    "her work seriously according to her teacher.",
+    "Laura does not take her work seriously according to her teacher."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 Trường THPT chuyên năm học 2024–2025 – Sở GD&ĐT Nam Định, môn Tiếng Anh chuyên (đề chính thức)\nCụm từ take something seriously mang nghĩa coi trọng hoặc làm việc gì nghiêm túc, thay cho diễn đạt có thái độ nghiêm túc. Trạng từ enough đứng sau tính từ/trạng từ seriously trong cấu trúc đủ mức độ.",
+   "hint": "Dùng thành ngữ take something seriously kết hợp với trạng từ enough để diễn đạt thái độ nghiêm túc.",
+   "translation": "Dịch: Theo giáo viên của Laura, cô ấy không làm việc đủ nghiêm túc."
+  },
+  {
+   "id": "e10_2",
+   "number": 2,
+   "firstSentence": "Câu 2. The collision didn’t damage his car much. (DONE)\n→ Not a great ___ to his car in the collision.",
+   "keyword": "",
+   "secondSentenceTemplate": "Not a great ______",
+   "answer": "Not a great deal of damage was done to his car in the collision.",
+   "acceptedAnswers": [
+    "Not a great deal of damage was done to his car in the collision.",
+    "deal of damage was done to his car in the collision.",
+    "Not a great amount of damage was done to his car in the collision.",
+    "amount of damage was done to his car in the collision."
+   ],
+   "explanation": "Cấu trúc do damage to something được chuyển sang bị động với chủ ngữ mở đầu là Not a great deal/amount of damage. Việc giữ nguyên trật tự đảo phủ định ở đầu câu giúp nhấn mạnh mức độ hư hại rất nhỏ.",
+   "hint": "Dùng cụm danh từ chỉ lượng với a great deal/amount of kết hợp thể bị động của do damage.",
+   "translation": "Dịch: Không có nhiều hư hại gây ra cho xe của anh ấy trong vụ va chạm."
+  },
+  {
+   "id": "e10_3",
+   "number": 3,
+   "firstSentence": "Câu 3. Because he was injured, he couldn’t play in the next game. (PREVENTED)\n→ His ___ in the next game.",
+   "keyword": "",
+   "secondSentenceTemplate": "His ______",
+   "answer": "His injury prevented him from playing in the next game.",
+   "acceptedAnswers": [
+    "His injury prevented him from playing in the next game.",
+    "injury prevented him from playing in the next game.",
+    "His injuries prevented him from playing in the next game.",
+    "injuries prevented him from playing in the next game."
+   ],
+   "explanation": "Tính từ injured được danh từ hóa thành injury (hoặc injuries) để làm chủ ngữ sau His. Động từ prevent đi với tân ngữ và from + V-ing để diễn tả việc ngăn cản ai tham gia hoạt động nào.",
+   "hint": "Chuyển mệnh đề chỉ nguyên nhân thành danh từ làm chủ ngữ và dùng cấu trúc prevent someone from doing something.",
+   "translation": "Dịch: Chấn thương của anh ấy đã ngăn cản anh ấy thi đấu ở trận tiếp theo."
+  },
+  {
+   "id": "e10_4",
+   "number": 4,
+   "firstSentence": "Câu 4. He was not given details of the company’s new plans. (DARK)\n→ He was ___ details of the company’s new plans.",
+   "keyword": "",
+   "secondSentenceTemplate": "He was ______",
+   "answer": "He was kept in the dark about details of the company's new plans.",
+   "acceptedAnswers": [
+    "He was kept in the dark about details of the company's new plans.",
+    "kept in the dark about details of the company's new plans.",
+    "He was left in the dark about details of the company's new plans.",
+    "left in the dark about details of the company's new plans."
+   ],
+   "explanation": "Cụm từ keep/leave someone in the dark (about something) nghĩa là không cho ai biết thông tin gì. Câu gốc ở dạng bị động nên giữ nguyên chủ ngữ He và chia be + kept/left in the dark.",
+   "hint": "Dùng thành ngữ bị động keep/leave someone in the dark about something để diễn đạt việc bị giấu thông tin.",
+   "translation": "Dịch: Anh ấy đã bị giữ kín thông tin về chi tiết các kế hoạch mới của công ty."
+  },
+  {
+   "id": "e10_5",
+   "number": 5,
+   "firstSentence": "Câu 5. David tried to remain impartial in the quarrel between his two sisters. (SIDES)\n→ David tried ___ the quarrel between his two sisters.",
+   "keyword": "",
+   "secondSentenceTemplate": "David tried ______",
+   "answer": "David tried not to take sides in the quarrel between his two sisters.",
+   "acceptedAnswers": [
+    "David tried not to take sides in the quarrel between his two sisters.",
+    "not to take sides in the quarrel between his two sisters.",
+    "David tried to avoid taking sides in the quarrel between his two sisters.",
+    "to avoid taking sides in the quarrel between his two sisters."
+   ],
+   "explanation": "Cụm từ take sides nghĩa là đứng về phe nào trong một cuộc tranh cãi. Sau tried, có thể dùng not to take sides hoặc avoid taking sides để giữ đúng nghĩa cố gắng giữ thái độ trung lập.",
+   "hint": "Dùng thành ngữ take sides kết hợp với động từ nguyên thể phủ định hoặc avoid + V-ing để diễn đạt sự trung lập.",
+   "translation": "Dịch: David đã cố gắng không đứng về phe nào trong cuộc cãi vã giữa hai chị em gái."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–5). Tìm và sửa lỗi sai trong câu",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có MỘT lỗi sai ở một trong các phần gạch chân A, B, C, D. Ô thứ nhất ghi chữ cái của phần sai, ô thứ hai ghi phần sửa lại. Ví dụ: The (A) <u>last</u> time we (B) <u>visited</u> the Statue of Liberty (C) <u>is</u> 3 years (D) <u>ago</u>. → C, was.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e2_1",
+   "sentence": "Câu 1. Michael recommended that his son (A) <u>does</u> a (B) <u>twenty-minute</u> workout (C) <u>every morning</u> to (D) <u>stay healthy</u>.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Quảng Trị, môn Tiếng Anh chuyên (đề chính thức) Cụm A chứa động từ chia theo ngôi thứ ba số ít 'does', vi phạm cấu trúc giả định."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "do",
+      "should do"
+     ],
+     "explanation": "Sau 'recommend that + S', dùng động từ nguyên mẫu 'do' hoặc 'should do'."
+    }
+   ],
+   "hint": "Sau động từ gợi ý với mệnh đề that, động từ chính thường ở dạng nguyên mẫu không to hoặc có modal.",
+   "translation": "Dịch: Michael khuyên con trai nên tập một bài thể dục 20 phút mỗi sáng để giữ sức khỏe."
+  },
+  {
+   "id": "e2_2",
+   "sentence": "Câu 2. (A) <u>Blowing out</u> birthday candles is an ancient test (B) <u>to see</u> if a growing child is (C) <u>enough strong</u> to blow out (D) <u>a greater number</u> each year.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Đảo ngược trật tự của 'enough' và tính từ 'strong' là sai ngữ pháp."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "strong enough"
+     ],
+     "explanation": "Tính từ đứng trước 'enough' trong cấu trúc 'adj + enough (to V)'."
+    }
+   ],
+   "hint": "Chú ý vị trí của 'enough' khi đi kèm với tính từ.",
+   "translation": "Dịch: Thổi nến sinh nhật là một phép thử cổ xưa để xem đứa trẻ đang lớn có đủ khỏe để thổi tắt nhiều ngọn nến hơn mỗi năm hay không."
+  },
+  {
+   "id": "e2_3",
+   "sentence": "Câu 3. For a (A) <u>better</u> memory, I prefer (B) <u>having</u> an (C) <u>early</u> night (D) <u>rather than</u> staying up late.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "'rather than' không phải giới từ chuẩn để nối hai vế trong cấu trúc so sánh với 'prefer'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Dùng cấu trúc 'prefer doing sth to doing sth' nên sửa thành 'to'."
+    }
+   ],
+   "hint": "Kiểm tra giới từ chuẩn đi với động từ 'prefer' khi so sánh hai hành động.",
+   "translation": "Dịch: Để có trí nhớ tốt hơn, tôi thích đi ngủ sớm hơn là thức khuya."
+  },
+  {
+   "id": "e2_4",
+   "sentence": "Câu 4. I wonder (A) <u>if</u> you (B) <u>could</u> tell me how (C) <u>do you work</u> this (D) <u>ticket machine</u>.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Cụm C mượn trợ động từ 'do' và đảo ngữ như câu hỏi trực tiếp, không đúng cho mệnh đề phụ."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "you work"
+     ],
+     "explanation": "Câu hỏi gián tiếp giữ trật tự khẳng định: 'how + S + V' -> 'you work'."
+    }
+   ],
+   "hint": "Trong câu hỏi gián tiếp sau 'tell me how', trật tự từ có đảo trợ động từ như câu hỏi trực tiếp không?",
+   "translation": "Dịch: Tôi tự hỏi liệu bạn có thể cho tôi biết cách vận hành máy bán vé này không."
+  },
+  {
+   "id": "e2_5",
+   "sentence": "Câu 5. Transplanting organs (A) <u>such as</u> hearts and kidneys (B) <u>has</u> proved (C) <u>more easily</u> than (D) <u>transplanting</u> muscles.\n→ Phần sai (A, B, C hoặc D): [gap] ; sửa thành: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Trạng từ so sánh 'more easily' không phù hợp sau động từ mang tính liên kết ở đây."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "easier"
+     ],
+     "explanation": "Dùng tính từ so sánh hơn 'easier' để bổ nghĩa cho chủ ngữ."
+    }
+   ],
+   "hint": "Sau động từ nối 'proved' mang nghĩa 'tỏ ra/chứng tỏ là', ta dùng tính từ hay trạng từ?",
+   "translation": "Dịch: Việc ghép các cơ quan như tim và thận đã tỏ ra dễ dàng hơn so với ghép cơ."
+  }
+ ]
+}

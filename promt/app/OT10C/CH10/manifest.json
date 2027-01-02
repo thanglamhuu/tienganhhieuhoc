@@ -1,0 +1,42 @@
+{
+ "lesson": "[Hải Dương] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hải Dương",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Hải Dương năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 03/6/2024): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, dạng từ, điền câu vào đoạn văn, đọc điền từ, đọc hiểu và viết lại câu; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết thư và đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần B.I (câu 21–35). Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần B.II (câu 36–40). Tìm lỗi sai"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần B.III (câu 41–45). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Phần C.I (câu 46–50). Điền câu vào đoạn văn: Finding the right leisure activity"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần C.II (câu 51–60). Đọc điền từ: The Earth Galleries"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Phần C.III (câu 61–70). Đọc hiểu: Acid rain"
+  },
+  {
+   "file": "E7_viet_lai.json",
+   "type": "keyword",
+   "title": "Phần D.I (câu 71–75). Viết lại câu"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "title": "Part B – III. Câu 1–5. Tìm và sửa lỗi sai trong câu",
+ "type": "word_bank_gap_fill",
+ "instruction": "Mỗi câu có MỘT từ sai. Ô thứ nhất: ghi từ sai; ô thứ hai: ghi MỘT từ sửa lại. Ví dụ (0): He collided with a car because he was driving too <u>fastly</u>. → fast.",
+ "wordBank": [],
+ "reuseAllowed": true,
+ "questions": [
+  {
+   "id": "e3_1",
+   "sentence": "Câu 1. A number of small children is educated at home.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "📌 Đề thi tuyển sinh lớp 10 Trường THPT chuyên năm học 2024–2025 – Sở GD&ĐT Nam Định, môn Tiếng Anh chuyên (đề chính thức) Cụm 'A number of + danh từ số nhiều' mang nghĩa nhiều nên đi với động từ chia số nhiều."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Đổi 'is' thành 'are' để hòa hợp với chủ ngữ số nhiều 'A number of small children'."
+    }
+   ],
+   "hint": "Chú ý sự hòa hợp giữa chủ ngữ và động từ với cụm từ chỉ số lượng nhiều.",
+   "translation": "Dịch: Nhiều trẻ nhỏ được giáo dục tại nhà."
+  },
+  {
+   "id": "e3_2",
+   "sentence": "Câu 2. All shops were closed, so we couldn’t buy some food.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Trong câu phủ định 'couldn't buy', từ chỉ lượng thông thường là 'any' chứ không phải 'some'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Dùng 'any' trước danh từ không đếm được 'food' trong mệnh đề phủ định."
+    }
+   ],
+   "hint": "Xem lại cách dùng từ hạn định chỉ lượng trong câu phủ định.",
+   "translation": "Dịch: Tất cả các cửa hàng đều đóng cửa nên chúng tôi không thể mua bất kỳ thực phẩm nào."
+  },
+  {
+   "id": "e3_3",
+   "sentence": "Câu 3. It’s worth remember that prices go up on 1 February.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "remember"
+     ],
+     "explanation": "Sau 'be worth' phải dùng V-ing chứ không dùng động từ nguyên thể."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "remembering"
+     ],
+     "explanation": "Đổi 'remember' thành 'remembering' để hoàn chỉnh cấu trúc 'be worth + V-ing'."
+    }
+   ],
+   "hint": "Nhớ cấu trúc cố định đi sau 'worth' khi nói về việc đáng làm.",
+   "translation": "Dịch: Đáng để nhớ rằng giá cả sẽ tăng vào ngày 1 tháng 2."
+  },
+  {
+   "id": "e3_4",
+   "sentence": "Câu 4. It was not until Mary was eight when she began to read.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "when"
+     ],
+     "explanation": "Trong câu chẻ nhấn mạnh mốc thời gian 'It was not until ...', mệnh đề sau dùng 'that' chứ không dùng 'when'."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "that"
+     ],
+     "explanation": "Thay 'when' bằng 'that' để đúng chuẩn cấu trúc câu chẻ."
+    }
+   ],
+   "hint": "Chú ý liên từ nối trong câu chẻ với cấu trúc 'It was not until ...'.",
+   "translation": "Dịch: Mãi đến khi Mary tám tuổi thì cô mới bắt đầu biết đọc."
+  },
+  {
+   "id": "e3_5",
+   "sentence": "Câu 5. The steak was really underdone so I sent it back with instructions to cook it for other five minutes.\nTừ sai: [gap] → sửa: [gap]",
+   "gaps": [
+    {
+     "id": "gap_0",
+     "acceptedAnswers": [
+      "other"
+     ],
+     "explanation": "Không dùng 'other' trực tiếp trước 'five minutes' trong ngữ cảnh thêm một khoảng thời gian nữa."
+    },
+    {
+     "id": "gap_1",
+     "acceptedAnswers": [
+      "another"
+     ],
+     "explanation": "Dùng 'another' trước 'five minutes' để diễn đạt thêm năm phút nữa."
+    }
+   ],
+   "hint": "Kiểm tra cách dùng từ chỉ lượng/số lượng đứng trước cụm số đếm chỉ khoảng thời gian.",
+   "translation": "Dịch: Miếng bít tết thực sự chưa chín kỹ nên tôi đã gửi lại kèm hướng dẫn nấu thêm năm phút nữa."
+  }
+ ]
+}

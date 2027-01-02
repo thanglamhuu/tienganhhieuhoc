@@ -1,0 +1,628 @@
+{
+ "lesson": "[Hải Dương] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Hải Dương",
+ "order": 10,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên Hải Dương năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 03/6/2024): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, dạng từ, điền câu vào đoạn văn, đọc điền từ, đọc hiểu và viết lại câu; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết thư và đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Hải Dương 2024 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO HẢI DƯƠNG – KỲ THI TUYỂN SINH LỚP 10 TRUNG HỌC PHỔ THÔNG NĂM HỌC 2024-2025, Môn thi: Tiếng Anh (CHUYÊN), Ngày thi: 03/6/2024, Thời gian làm bài: 120 phút” (đề 06 trang) → gắn nhãn chính thức. Bản trong tài liệu là bản gõ lại, không có dòng “ĐỀ CHÍNH THỨC”, không mã đề. Đề môn Tiếng Anh CHUYÊN (dành cho lớp chuyên Anh, Trường THPT Chuyên Nguyễn Trãi).",
+  "PDF có lớp chữ: chép theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang; gạch chân câu 36–40 xem trên ảnh trang; từ in đậm (trigger, these, they, vulnerable) và câu tô nền (câu 68) lấy từ định dạng/ảnh trang, câu tô nền đổi thành gạch chân.",
+  "Đáp án: trong khoảng trang không có hướng dẫn chấm của Sở, chỉ có lời giải của người biên soạn → đáp án tham khảo, đã tự giải lại từng câu. Đã sửa theo đáp án đúng: câu 31 (C. ask after), câu 56 (D. upside down) – lời giải ghi đúng cụm từ nhưng sai chữ cái; câu 43 dùng “commemorates” (chủ ngữ số ít, hiện tại đơn) thay cho “commemorate”.",
+  "Bỏ phần A. LISTENING (câu 1–20, 4 phần) vì không có file nghe. Bỏ D.II (viết thư khoảng 120 từ trả lời thầy Christian về những thay đổi ở Việt Nam 10 năm qua) và D.III (đoạn văn 150–170 từ về tác động tiêu cực của du lịch) vì là bài viết tự do. Còn 55 câu (21–75).",
+  "Câu 46–50 (điền câu A–G vào đoạn, 7 phương án) soạn dạng điền chữ cái vì mcq chỉ cho tối đa 4 phương án; đoạn văn không có tiêu đề nên tự đặt tên bài trong tiêu đề exercise.",
+  "Sửa lỗi gõ hiển nhiên: câu 37 phương án B “musn’t be” → “mustn’t be” (khớp phần gạch chân trong câu). Giữ nguyên các chỗ khác của đề (“has usually high levels”, “discussing about”, “Once you’ve mastered”).",
+  "Câu 41, 43, 45, 71–75: thêm biến thể đúng (ill-mannered/bad-mannered; commemorates/memorializes; forgo/forego; turned down … offer of money/a loan; got on/along like a house on fire…; the extent to which his brother influenced him / of his brother's influence on him; Never had Lucy expected to be so/that successful / such success; shouldn't have been criticized so savagely / received such savage criticism)."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT chuyên năm học 2024–2025 – Sở GD&ĐT Hải Dương, môn Tiếng Anh chuyên (đề chính thức, thi ngày 03/6/2024)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần B.I (câu 21–35). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 21. Daniel roamed the supermarket the whole morning just to buy a ___ for his new house.",
+     [
+      "square dining wooden table",
+      "dining square wooden table",
+      "wooden square dining table",
+      "square wooden dining table"
+     ],
+     "D"
+    ],
+    [
+     "Câu 22. She was the nurse ___ after the patients at the time.",
+     [
+      "to look",
+      "looking",
+      "looked",
+      "to be looked"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. I ___ for my husband to come home for dinner, so I took my kids to a pizza restaurant to enjoy our weekend.",
+     [
+      "didn’t need to wait",
+      "wouldn’t need to wait",
+      "needn’t have waited",
+      "needn’t wait"
+     ],
+     "A"
+    ],
+    [
+     "Câu 24. If Charlie weren’t such an absent-minded person, he ___ the house unlocked when going out last night.",
+     [
+      "wouldn’t leave",
+      "wouldn’t have left",
+      "won’t leave",
+      "didn’t leave"
+     ],
+     "B"
+    ],
+    [
+     "Câu 25. In this prison ___ some of the most dangerous criminals.",
+     [
+      "are housed",
+      "housed",
+      "housing",
+      "is housed"
+     ],
+     "A"
+    ],
+    [
+     "Câu 26. Georgia is ___ to meet the personnel manager at 8 o’clock to finish the recruiting process.",
+     [
+      "bound",
+      "about",
+      "due",
+      "likely"
+     ],
+     "C"
+    ],
+    [
+     "Câu 27. Tim and Will are discussing about technology.\n- Tim: “It’s beneficial to have CCTV cameras installed throughout the school.”\n- Will: “___. They help guarantee the safety for both the staff and the students.”",
+     [
+      "It’s nonsense.",
+      "It isn’t the case.",
+      "You’ve got a point.",
+      "I can’t believe it."
+     ],
+     "C"
+    ],
+    [
+     "Câu 28. Quang and An are hanging out after a long time not seeing each other.\n- Quang: “What have you been up to these days?”\n- An: “___. Just finishing my history project.”",
+     [
+      "I’m doing nothing",
+      "I’m very busy",
+      "I stay at home",
+      "Nothing much"
+     ],
+     "D"
+    ],
+    [
+     "Câu 29. Mike ___ his brain, trying to recall what his mother had told him to do.",
+     [
+      "picked",
+      "racked",
+      "took",
+      "brought"
+     ],
+     "B"
+    ],
+    [
+     "Câu 30. Higher ___ material costs have pushed up the price of many manufactured goods.",
+     [
+      "raw",
+      "fossil",
+      "undercooked",
+      "toxic"
+     ],
+     "A"
+    ],
+    [
+     "Câu 31. Despite being up to her ears with parenting tasks, she never forgets to ___ her parents.",
+     [
+      "ask about",
+      "chat up",
+      "ask after",
+      "talk back"
+     ],
+     "C"
+    ],
+    [
+     "Câu 32. He was paid ___ for holding different positions in the company.",
+     [
+      "good money",
+      "high cash",
+      "high income",
+      "big salary"
+     ],
+     "A"
+    ],
+    [
+     "Câu 33. Christ’s achievements speak ___ for his determination.",
+     [
+      "volumes",
+      "terms",
+      "minds",
+      "levels"
+     ],
+     "A"
+    ],
+    [
+     "Câu 34. Teenagers of Gen Z are often criticized for being ___ to their parents’ hardships.",
+     [
+      "forgetful",
+      "indifferent",
+      "ignorant",
+      "misbehaved"
+     ],
+     "B"
+    ],
+    [
+     "Câu 35. No one is ___ the law, even those of the highest power.",
+     [
+      "under",
+      "above",
+      "on",
+      "up"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "Phần B.II (câu 36–40). Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân A, B, C hoặc D cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 36. My sister, <u>struggled</u> <u>with</u> earning <u>a living</u>, never spends money <u>on</u> expensive clothes.",
+     [
+      "struggled",
+      "with",
+      "a living",
+      "on"
+     ],
+     "A"
+    ],
+    [
+     "Câu 37. <u>Someone</u> is in the house, it <u>mustn’t be</u> Jenny, she <u>has been away</u> and won’t be back <u>until</u> Monday.",
+     [
+      "Someone",
+      "mustn’t be",
+      "has been away",
+      "until"
+     ],
+     "B"
+    ],
+    [
+     "Câu 38. The job <u>turns out</u> to <u>suit</u> Sam just <u>finely</u>, which leaves everyone <u>in awe</u>.",
+     [
+      "turns out",
+      "suit",
+      "finely",
+      "in awe"
+     ],
+     "C"
+    ],
+    [
+     "Câu 39. <u>Flight attendees</u> <u>may</u> seem elegant to the <u>outsiders</u>, but they have to be <u>on their feet</u> all day.",
+     [
+      "Flight attendees",
+      "may",
+      "outsiders",
+      "on their feet"
+     ],
+     "A"
+    ],
+    [
+     "Câu 40. <u>Walking</u> in the dark, Tim could <u>barely</u> see things, so he was hit <u>with</u> a branch <u>by accident</u>.",
+     [
+      "Walking",
+      "barely",
+      "with",
+      "by accident"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Phần B.III (câu 41–45). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc.",
+   "items": [
+    [
+     "Câu 41. One Montessori principle goes against the idea of offering rewards for behaved kids and punishing ___ (MANNER).",
+     [
+      "ill-mannered/bad-mannered/ill mannered/bad mannered"
+     ]
+    ],
+    [
+     "Câu 42. When Liz’s father passed away, she became the sole ___ (BENEFIT) of his will.",
+     [
+      "beneficiary"
+     ]
+    ],
+    [
+     "Câu 43. This statue ___ (MEMORY) the soldiers who sacrificed their lives to protect the country.",
+     [
+      "commemorates/memorializes/memorialises"
+     ]
+    ],
+    [
+     "Câu 44. ___ (MAMMAL) species tend to live and hunt in groups and enjoy social activities.",
+     [
+      "Mammalian"
+     ]
+    ],
+    [
+     "Câu 45. Hardly anyone is willing to ___ (GO) their shares when it comes to dividing inheritance.",
+     [
+      "forgo/forego"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Phần C.I (câu 46–50). Điền câu vào đoạn văn: Finding the right leisure activity",
+   "instruction": "Chọn câu A–G phù hợp với mỗi chỗ trống (46)–(50); có hai câu không dùng. Điền chữ cái.",
+   "passage": "**A.** Most people try activities they think they will be good at.  \n**B.** Actually, lots of people give hobbies up within a couple of months of starting them.  \n**C.** If you are interested when a classmate talks about her martial arts class, ask if you can join her.  \n**D.** Only then is the time to pay for the full course.  \n**E.** Parents may also have good ideas for activities, too.  \n**F.** After an exhausting day at school, all they want to do is sit in front of the TV or go online.  \n**G.** Do you regret giving up those music lessons when you were ten?\n\n---\n\nLeisure activities help us de-stress, socialize and nurture creativity. But if you are too busy, it can be challenging to find something suitable for you. Some people ask why they should take up a hobby at all. (46) ___ They don’t realize that being more active and doing something enjoyable can improve their energy levels and their mood.\n\nOne strategy for finding the right leisure activity is to think about what you enjoyed when you were a young child. (47) ___ Now here’s your chance to try again. Perhaps you wish you could spend time exploring on your bicycle again, or continue with some unfinished artworks. Consider going back to similar activities. Another approach is to think about the hobbies your friends have taken up. (48) ___ Training together will give both of you a boost in motivation.\n\nBear in mind that an activity may not interest you after you’ve tried it. (49) ___ So don’t ask your parents for some expensive equipment or long subscription right away. Begin slowly, borrow what you need, and see if the activity is right for you. If it still attracts you after one month, it might suit you. (50) ___ Once you’ve mastered, think about asking for some equipment for your next birthday present.",
+   "items": [
+    [
+     "Câu 46. Chỗ trống (46) ___",
+     [
+      "F"
+     ]
+    ],
+    [
+     "Câu 47. Chỗ trống (47) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 48. Chỗ trống (48) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 49. Chỗ trống (49) ___",
+     [
+      "B"
+     ]
+    ],
+    [
+     "Câu 50. Chỗ trống (50) ___",
+     [
+      "D"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Phần C.II (câu 51–60). Đọc điền từ: The Earth Galleries",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**THE EARTH GALLERIES**\n\nTo many people, the word ‘geology’ conjures (51) ___ rather dull images of lumps of rock in glass cases. People tend to regard geology as an academic subject that you don’t need to know about (52) ___ you have to study it at school. If you visit the Earth Galleries at London’s Natural History Museum, however, you’ll discover that this image couldn’t be (53) ___ from the truth.\n\nThe (54) ___ of the exhibition is not to produce future geologists, but rather to inspire interest in a subject which is (55) ___ to everyday life. The Earth Galleries turn the traditional idea of the geological museum (56) ___ literally because you begin at the top. The central space in the museum is a glass-topped atrium. As you enter, you (57) ___ up to the top of this by escalator. On the way, the escalator passes through a massive revolving globe, measuring eleven meters (58) ___ diameter. This represents a planet, not necessarily the Earth. (59) ___ at the top, you work your way down through the six different exhibitions that (60) ___ the museum.",
+   "items": [
+    [
+     "Câu 51. Chỗ trống (51) ___",
+     [
+      "up",
+      "to",
+      "off",
+      "with"
+     ],
+     "A"
+    ],
+    [
+     "Câu 52. Chỗ trống (52) ___",
+     [
+      "despite",
+      "owing",
+      "unless",
+      "whether"
+     ],
+     "C"
+    ],
+    [
+     "Câu 53. Chỗ trống (53) ___",
+     [
+      "further",
+      "greater",
+      "wider",
+      "nearer"
+     ],
+     "A"
+    ],
+    [
+     "Câu 54. Chỗ trống (54) ___",
+     [
+      "ambition",
+      "aim",
+      "reason",
+      "topic"
+     ],
+     "B"
+    ],
+    [
+     "Câu 55. Chỗ trống (55) ___",
+     [
+      "part",
+      "relevant",
+      "joined",
+      "referred"
+     ],
+     "B"
+    ],
+    [
+     "Câu 56. Chỗ trống (56) ___",
+     [
+      "head to toe",
+      "inside out",
+      "back to front",
+      "upside down"
+     ],
+     "D"
+    ],
+    [
+     "Câu 57. Chỗ trống (57) ___",
+     [
+      "drive",
+      "ride",
+      "run",
+      "steer"
+     ],
+     "B"
+    ],
+    [
+     "Câu 58. Chỗ trống (58) ___",
+     [
+      "on",
+      "around",
+      "across",
+      "in"
+     ],
+     "D"
+    ],
+    [
+     "Câu 59. Chỗ trống (59) ___",
+     [
+      "From",
+      "Once",
+      "Got",
+      "Yet"
+     ],
+     "B"
+    ],
+    [
+     "Câu 60. Chỗ trống (60) ___",
+     [
+      "bring together",
+      "consist of",
+      "make up",
+      "show off"
+     ],
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "Phần C.III (câu 61–70). Đọc hiểu: Acid rain",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi. Từ in đậm là từ được hỏi; câu gạch chân là câu được tô đậm nền trong đề gốc (câu 68).",
+   "passage": "**ACID RAIN**\n\nAcid rain is rain that has usually high levels of acids in it, and is a result of air pollution. When fossil fuels are burned, they release chemicals containing sulfur and nitrogen into the air. Once in the air, these chemicals combine with water vapor to form sulfuric and nitric acids, which then return to Earth when it rains.\n\nAcid rain has the greatest effect on aquatic life. Acid rain increases the acidity of lakes, rivers, and streams. If the acidity of the water increases too much, it simply kills the fish in the water. But even at lower levels acid rain has a number of negative effects on fish. Increased levels of acidity can prevent the growth of the water plants on which smaller fish feed. This interrupts the food chain and can have serious consequences, since a decrease in the population of small fish will **trigger** that of their predators. Acid rain also allows minerals in the bed of lakes or rivers to dissolve and enter the water. Many of **these** are harmful to fish, not to mention humans who may eat the fish.\n\nOn land, acid rain causes damage to trees and other plants. Most leaves have a thin, waxy covering on them that protects them from insects, infection, and other possible dangers. Acid rain can strip away this covering, leaving the leaf unprotected. As the leaves of a plant become damaged, this reduces that plant’s ability to take in energy from the sun. In addition, acid rain causes the roots of plants to grow more slowly, and this reduces the plant’s ability to take nutrients from the ground. Finally, acid rain can kill the small germs that live in the soil. These are important to plants because **they** renew the nutrients in the soil and keep it productive. Soil in which all of these germs have died will become unsuitable for plants in just a few years. Therefore, acid rain has a basic effect of starving plants of their essential sources of energy and nutrition.\n\nAcid rain also has negative effects in city environments. <u>Acid rain, being a corrosive substance, can eat away at the materials used to construct buildings, bridges, and roads, weakening their structures and requiring more frequent repairs.</u> More importantly, acid rain can seriously damage historic buildings. Unlike most modern buildings built with materials resistant to acid rain or painted with a protective coating, historic buildings were usually built before such protective technology was available, and so they are especially **vulnerable** to acid rain.",
+   "items": [
+    [
+     "Câu 61. What does the passage mainly discuss?",
+     [
+      "What acid rain is and how it is formed.",
+      "How acid rain causes great damage to different species and constructions.",
+      "How acid rain negatively affects humans’ life and production.",
+      "How acid rain destroys the city and countryside environments."
+     ],
+     "B"
+    ],
+    [
+     "Câu 62. What can be inferred from paragraph 1 about burning fossil fuels?",
+     [
+      "It greatly contributes to rain making process.",
+      "It requires a high level of acid to be successful.",
+      "It leads to air pollution, which causes acid rain.",
+      "It is the result of reactions between sulfur and nitric acids."
+     ],
+     "C"
+    ],
+    [
+     "Câu 63. The word **trigger** in the passage is CLOSEST in meaning to ___.",
+     [
+      "indicate",
+      "initiate",
+      "follow",
+      "hinder"
+     ],
+     "B"
+    ],
+    [
+     "Câu 64. According to paragraph 2, how does acid rain harm fish?",
+     [
+      "It removes the oxygen from the water.",
+      "It damages fish eggs, making reproduction impossible.",
+      "It disrupts the food supply for fish species.",
+      "It removes important minerals from the water."
+     ],
+     "C"
+    ],
+    [
+     "Câu 65. The word **these** in the passage refers to ___.",
+     [
+      "small fish’s predators",
+      "minerals dissolved in fish’s habitat",
+      "water bodies where fish inhabit",
+      "humans consuming the fish"
+     ],
+     "B"
+    ],
+    [
+     "Câu 66. According to paragraph 3, acid rain harms plant species in all the following ways EXCEPT ___.",
+     [
+      "it interferes with the process of photosynthesis.",
+      "it destroys their fruit and flowers.",
+      "it damages the soil they grow in.",
+      "it hinders the growth of their root systems."
+     ],
+     "B"
+    ],
+    [
+     "Câu 67. The word **they** in the passage refers to ___.",
+     [
+      "plants",
+      "soils",
+      "nutrients",
+      "germs"
+     ],
+     "D"
+    ],
+    [
+     "Câu 68. Which of the sentences below best expresses the essential information in the highlighted sentence in the passage? (câu được gạch chân ở đoạn 4)",
+     [
+      "Acid rain is a corrosive substance when it comes in contact with construction materials, so it can weaken structures that are under repair.",
+      "Acid rain is a corrosive substance that will eat away and weaken many man-made structures, meaning they must be repaired more often.",
+      "Buildings, roads and bridges all require more frequent repairs if there is acid rain during their construction.",
+      "Weakened structures that already need repairs are further damaged by the corrosive effects of acid rain."
+     ],
+     "B"
+    ],
+    [
+     "Câu 69. The word **vulnerable** in the passage is CLOSEST in meaning to ___.",
+     [
+      "unaffected",
+      "damaged",
+      "exposed",
+      "problematic"
+     ],
+     "C"
+    ],
+    [
+     "Câu 70. Why are historical buildings more prone to the damage caused by acid rain?",
+     [
+      "They were constructed with more corrosive substances.",
+      "Their original materials have been eaten away after numerous repairs.",
+      "They fail to get attention from investors to get them repaired.",
+      "They lack the protective features entitled to modern buildings."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "rewrite",
+   "title": "Phần D.I (câu 71–75). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 71. Mike offered to lend Lisa money for a holiday, but she refused.",
+     "Lisa turned",
+     [
+      "Lisa turned down Mike's offer to lend her money for a holiday.",
+      "Lisa turned down Mike's offer of money for a holiday.",
+      "Lisa turned down Mike's offer of a loan for a holiday.",
+      "Lisa turned Mike's offer to lend her money for a holiday down.",
+      "Lisa turned Mike's offer of money for a holiday down."
+     ]
+    ],
+    [
+     "Câu 72. When I met my cousin from America for the first time, we became close friends immediately.",
+     "My cousin and I got",
+     [
+      "My cousin and I got on like a house on fire when we met for the first time.",
+      "My cousin and I got on like a house on fire when we first met.",
+      "My cousin and I got on like a house on fire when I met my cousin from America for the first time.",
+      "My cousin and I got along like a house on fire when we met for the first time.",
+      "My cousin and I got along like a house on fire when we first met.",
+      "My cousin and I got on like a house on fire the first time we met."
+     ]
+    ],
+    [
+     "Câu 73. I didn’t realize how much he was influenced by his brother.",
+     "I didn't realize the extent",
+     [
+      "I didn't realize the extent to which he was influenced by his brother.",
+      "I didn't realize the extent to which his brother influenced him.",
+      "I didn't realize the extent of his brother's influence on him.",
+      "I didn't realize the extent of the influence his brother had on him."
+     ]
+    ],
+    [
+     "Câu 74. Lucy’s success went beyond her expectation.",
+     "Never",
+     [
+      "Never had Lucy expected to be so successful.",
+      "Never had Lucy expected to be that successful.",
+      "Never had Lucy expected such success.",
+      "Never had Lucy expected that she would be so successful.",
+      "Never had Lucy expected she would be so successful.",
+      "Never had Lucy expected to succeed so much.",
+      "Never had Lucy imagined that she would be so successful.",
+      "Never did Lucy expect to be so successful.",
+      "Never did Lucy expect such success."
+     ]
+    ],
+    [
+     "Câu 75. His efforts to find a solution didn’t deserve such savage criticism.",
+     "He shouldn't",
+     [
+      "He shouldn't have been criticized so savagely for his efforts to find a solution.",
+      "He shouldn't have been criticised so savagely for his efforts to find a solution.",
+      "He shouldn't have been so savagely criticized for his efforts to find a solution.",
+      "He shouldn't have been so savagely criticised for his efforts to find a solution.",
+      "He shouldn't have received such savage criticism for his efforts to find a solution.",
+      "He shouldn't have received such savage criticism of his efforts to find a solution.",
+      "He shouldn't have been given such savage criticism for his efforts to find a solution."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E6": {
+   "7": {
+    "hint": "Đọc cuối đoạn 3: tác giả nói đến những sinh vật rất nhỏ sống trong đất và việc chúng bị ảnh hưởng ra sao."
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "title": "Câu 75–78. Phần X – Viết lại câu với từ cho sẵn",
+ "type": "key_word_transformation",
+ "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa trong ngoặc (không được thay đổi từ đó). Viết cả câu.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 75. Sergei is depressed because the university refused him. (DOWN)\n→ If the university ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "If the university ______",
+   "answer": "If the university hadn't turned him down, Sergei wouldn't be depressed.",
+   "acceptedAnswers": [
+    "If the university hadn't turned him down, Sergei wouldn't be depressed.",
+    "hadn't turned him down, Sergei wouldn't be depressed.",
+    "If the university had not turned him down, Sergei wouldn't be depressed.",
+    "had not turned him down, Sergei wouldn't be depressed.",
+    "If the university hadn't turned him down, Sergei would not be depressed.",
+    "hadn't turned him down, Sergei would not be depressed.",
+    "If the university had not turned him down, Sergei would not be depressed.",
+    "had not turned him down, Sergei would not be depressed.",
+    "If the university hadn't turned Sergei down, he wouldn't be depressed.",
+    "hadn't turned Sergei down, he wouldn't be depressed.",
+    "If the university had not turned Sergei down, he wouldn't be depressed.",
+    "had not turned Sergei down, he wouldn't be depressed.",
+    "If the university hadn't turned Sergei down, he would not be depressed.",
+    "hadn't turned Sergei down, he would not be depressed.",
+    "If the university had not turned Sergei down, he would not be depressed.",
+    "had not turned Sergei down, he would not be depressed."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Phú Yên, môn Tiếng Anh chuyên (đề chính thức, thi ngày 02/6/2024)\nHành động từ chối xảy ra trong quá khứ nên mệnh đề 'If' dùng quá khứ hoàn thành 'hadn't turned ... down'. Trạng thái buồn bã kéo dài ở hiện tại nên mệnh đề chính dùng 'wouldn't be depressed'.",
+   "hint": "Dùng câu điều kiện hỗn hợp (loại 3 ở vế điều kiện, loại 2 ở vế kết quả) với cụm 'turn somebody down'.",
+   "translation": "Dịch: Nếu trường đại học không từ chối anh ấy, Sergei đã không chán nản như vậy."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 76. Learning that no one was hurt during the earthquake was a great relief. (RELIEVED)\n→ We ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "We ______",
+   "answer": "We were greatly relieved to learn that no one was hurt during the earthquake.",
+   "acceptedAnswers": [
+    "We were greatly relieved to learn that no one was hurt during the earthquake.",
+    "were greatly relieved to learn that no one was hurt during the earthquake.",
+    "We were relieved to learn that no one was hurt during the earthquake.",
+    "were relieved to learn that no one was hurt during the earthquake.",
+    "We were very relieved to learn that no one was hurt during the earthquake.",
+    "were very relieved to learn that no one was hurt during the earthquake."
+   ],
+   "explanation": "Cấu trúc 'be (greatly/very) relieved to do something' diễn đạt cảm giác nhẹ nhõm khi biết tin. Cụm mệnh đề danh từ 'that no one was hurt...' giữ nguyên.",
+   "hint": "Chuyển danh từ 'a great relief' sang tính từ 'relieved' theo sau là 'to + V'.",
+   "translation": "Dịch: Chúng tôi vô cùng nhẹ nhõm khi biết rằng không ai bị thương trong trận động đất."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 77. “I’m sorry but there’s no way I’m going to sleep on the floor,” said Naomi. (CLEAR)\n→ Naomi ___.",
+   "keyword": "",
+   "secondSentenceTemplate": "Naomi ______",
+   "answer": "Naomi made it clear that she wasn't prepared to sleep on the floor.",
+   "acceptedAnswers": [
+    "Naomi made it clear that she wasn't prepared to sleep on the floor.",
+    "made it clear that she wasn't prepared to sleep on the floor.",
+    "Naomi made it clear that she was not prepared to sleep on the floor.",
+    "made it clear that she was not prepared to sleep on the floor.",
+    "Naomi made it clear she wasn't prepared to sleep on the floor.",
+    "made it clear she wasn't prepared to sleep on the floor.",
+    "Naomi made it clear she was not prepared to sleep on the floor.",
+    "made it clear she was not prepared to sleep on the floor.",
+    "Naomi made it clear that she wasn't going to sleep on the floor.",
+    "made it clear that she wasn't going to sleep on the floor.",
+    "Naomi made it clear that she was not going to sleep on the floor.",
+    "made it clear that she was not going to sleep on the floor.",
+    "Naomi made it clear she wasn't going to sleep on the floor.",
+    "made it clear she wasn't going to sleep on the floor.",
+    "Naomi made it clear she was not going to sleep on the floor.",
+    "made it clear she was not going to sleep on the floor."
+   ],
+   "explanation": "Cụm 'make it clear that...' thay cho lời nói trực tiếp 'there's no way...'. Khi chuyển sang gián tiếp, lùi thì và đổi đại từ cho phù hợp với 'Naomi'.",
+   "hint": "Dùng cấu trúc 'make it clear (that) + mệnh đề' để tường thuật lời khẳng định dứt khoát.",
+   "translation": "Dịch: Naomi nói rõ rằng cô ấy không sẵn sàng ngủ trên sàn nhà."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 78. The hotel was terrible, but the wonderful beach didn’t make us disappointed. (FOR)\n→ The wonderful beach ___ the terrible hotel.",
+   "keyword": "",
+   "secondSentenceTemplate": "The wonderful beach ______",
+   "answer": "The wonderful beach made up for our disappointment about the terrible hotel.",
+   "acceptedAnswers": [
+    "The wonderful beach made up for our disappointment about the terrible hotel.",
+    "made up for our disappointment about the terrible hotel.",
+    "The wonderful beach compensated for our disappointment about the terrible hotel.",
+    "compensated for our disappointment about the terrible hotel.",
+    "The wonderful beach came up for our disappointment about the terrible hotel.",
+    "came up for our disappointment about the terrible hotel.",
+    "The wonderful beach made up for our disappointment with the terrible hotel.",
+    "made up for our disappointment with the terrible hotel.",
+    "The wonderful beach compensated for our disappointment with the terrible hotel.",
+    "compensated for our disappointment with the terrible hotel.",
+    "The wonderful beach made up for the terrible hotel.",
+    "made up for the terrible hotel.",
+    "The wonderful beach compensated for the terrible hotel.",
+    "compensated for the terrible hotel."
+   ],
+   "explanation": "⚠️ Đáp án của Sở ghi “came up for/ compensated for our disappointment about the terrible hotel”; cụm đúng là “made up for” (came up for có lẽ là lỗi gõ) – đã giữ cả ba và thêm “made up for the terrible hotel”.\nCấu trúc 'A makes up for / compensates for B' diễn tả yếu tố tích cực bù lại cho điều tiêu cực. Giữ nguyên tính chất đối lập giữa bãi biển đẹp và khách sạn tệ.",
+   "hint": "Dùng cụm động từ 'make up for' hoặc 'compensate for' để diễn đạt sự bù đắp.",
+   "translation": "Dịch: Bãi biển tuyệt đẹp đã bù đắp cho sự thất vọng của chúng tôi về khách sạn tệ hại."
+  }
+ ]
+}

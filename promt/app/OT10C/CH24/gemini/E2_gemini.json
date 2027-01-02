@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "check": "",
+  "hint": "Kiểm tra xem giới từ có cần đi kèm với 'near' khi đứng trước cụm danh từ chỉ địa điểm không.",
+  "explain": [
+   "'Near' trong ngữ cảnh này đã đủ chức năng nối với 'the base' nên 'to' là từ thừa."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Kỳ nghỉ của chúng tôi ở châu Phi bắt đầu bằng chuyến bay tới sân bay Arusha, sau đó là chặng lái xe dài tới Trại Tây Kilimanjaro – một cụm lều bán cố định kiểu nhà thám hiểm gần chân ngọn núi lửa lớn, nơi hé lộ cho chúng tôi những khoảnh khắc hiếm hoi nhìn thấy đỉnh tuyết cao 5.895 mét."
+ },
+ {
+  "n": 2,
+  "check": "",
+  "hint": "Chú ý đại từ quan hệ 'which' đã thay thế cho danh từ phía trước nên không lặp lại chủ ngữ đại từ.",
+  "explain": [
+   "Đại từ 'it' dư thừa vì mệnh đề quan hệ đã có 'which' đảm nhiệm vai trò quy chiếu tới đỉnh núi."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Kỳ nghỉ của chúng tôi ở châu Phi bắt đầu bằng chuyến bay tới sân bay Arusha, sau đó là chặng lái xe dài tới Trại Tây Kilimanjaro – một cụm lều bán cố định kiểu nhà thám hiểm gần chân ngọn núi lửa lớn, nơi hé lộ cho chúng tôi những khoảnh khắc hiếm hoi nhìn thấy đỉnh tuyết cao 5.895 mét."
+ },
+ {
+  "n": 3,
+  "check": "Vị trí 'a' không khớp rõ với ngữ cảnh câu chứa 'because of it was...'; đề bài gốc có thể lệch đánh số.",
+  "hint": "Rà soát các mạo từ đứng trước danh từ đếm được số ít xem có bị lặp hoặc dư ngữ pháp không.",
+  "explain": [
+   "Mạo từ 'a' bị thừa nếu xuất hiện dư trước danh từ đã có cấu trúc xác định hoặc cụm từ tương đương trong đoạn."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi chọn ở tại Trại Mdonya Old River vì đó là nơi tránh sự xa hoa như giường êm hay khăn lông dày."
+ },
+ {
+  "n": 4,
+  "check": "",
+  "hint": "Phân biệt liên từ nối mệnh đề với cụm giới từ trước khi xét 'because of'.",
+  "explain": [
+   "'Of' thừa trong cụm 'because of' khi theo sau là mệnh đề có động từ chia thì."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Chúng tôi chọn ở tại Trại Mdonya Old River vì nơi này tránh những tiện nghi xa xỉ như giường êm và khăn tắm dày."
+ },
+ {
+  "n": 5,
+  "check": "",
+  "hint": "Đọc kỹ cụm “obstacles … for connecting”: giữa danh từ và giới từ có một từ làm câu sai cấu trúc.",
+  "explain": [
+   "'Which' thừa vì phía sau dùng 'for connecting' chứ không phải một mệnh đề quan hệ hoàn chỉnh."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Theo tôi, những thứ đó có thể trở thành rào cản cho việc hòa mình vào thiên nhiên nguyên sơ."
+ },
+ {
+  "n": 6,
+  "check": "",
+  "hint": "Câu đã có một mệnh đề chỉ nơi chốn ở cuối; tìm từ lặp lại ý nơi chốn thừa ra.",
+  "explain": [
+   "'There' ở cuối câu lặp lại nghĩa chỉ nơi chốn đã có trong mệnh đề quan hệ 'where there were...'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Thay vào đó, năm người chúng tôi ở chung một chiếc lều đơn giản, đủ dùng bên bờ dòng sông cát khô cạn, nơi không có hàng rào, sự phân tâm hay thậm chí là điện."
+ },
+ {
+  "n": 7,
+  "check": "",
+  "hint": "Sau 'it was' trong câu chẻ/câu miêu tả, kiểm tra xem có cần thêm 'being' trước cụm danh từ không.",
+  "explain": [
+   "'Being' dư thừa sau 'it was' khi phần bổ ngữ đã là cụm danh từ 'game drives'."
+  ],
+  "alt": [
+   []
+  ],
+  "vi": "Nếu có điều gì khiến việc ngắm động vật hoang dã ở Tanzania kém trọn vẹn thì đó là các chuyến xe săn ảnh không được phép diễn ra ở bất kỳ khu vực nào trong vườn quốc gia sau chạng vạng."
+ }
+]

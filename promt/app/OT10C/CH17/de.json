@@ -1,0 +1,644 @@
+{
+ "lesson": "[Quảng Ninh] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Ninh (THPT Chuyên Hạ Long)",
+ "order": 17,
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT năm học 2024–2025 của Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên – dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long: trắc nghiệm từ vựng – ngữ pháp – giao tiếp, tìm lỗi sai, dạng đúng của từ, đọc điền từ, điền một từ, đọc hiểu, chọn tiêu đề đoạn, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Quảng Ninh 2024 (Tiếng Anh chuyên, THPT Chuyên Hạ Long)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH QUẢNG NINH – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH VÀO LỚP 10 THPT NĂM HỌC 2024 – 2025, Môn thi: TIẾNG ANH (chuyên) (Dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long), Thời gian làm bài: 150 phút” (10 trang) → gắn nhãn chính thức, đề môn Tiếng Anh CHUYÊN. Đề không in mã đề, không in ngày thi.",
+  "Nguồn: T4.pdf trang 41–51 (đề), 52–53 (hướng dẫn chấm của Sở); trang 54–66 là phần giải chi tiết của người biên soạn sách, không dùng. PDF có lớp chữ, chép theo chữ trích bằng PyMuPDF; gạch chân câu 11–15 (B Part 2) xem trên ảnh trang 44–45.",
+  "Đáp án theo HDC của Sở (HƯỚNG DẪN CHẤM THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2024-2025, Tiếng Anh chuyên). Tự giải lại đối chiếu: không thấy câu nào sai. Câu 14 (B Part 2): câu gốc “The number of … reserves have been established” vốn ý là “A number of”, nhưng phần gạch chân chỉ sửa được B (have → has), khớp HDC.",
+  "Mỗi phần của đề đánh số lại từ 1 (B: 1–20, C: 1–30, D: 1–10) → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Bỏ A. LISTENING (4 phần, câu 1–25) vì không có file nghe. Bỏ D Part 3 (viết đoạn văn 160–180 từ về hạn chế của việc học sinh phụ thuộc quá nhiều vào ứng dụng/trang web hỗ trợ học tập) vì là bài viết tự do.",
+  "Sửa lỗi gõ hiển nhiên trong bài đọc C Part 3: “a change environment” → “a changed environment”; “affection even organisms” → “affecting even organisms”; “some of revolutionary history” → “some of evolutionary history”. Bỏ dấu chấm thừa ở phương án “monkey.” (câu B7).",
+  "D Part 1–2: thêm biến thể theo HDC (Under no circumstances/condition; Impressed as/though; bore little/no resemblance, didn't bear much/any resemblance; got in/into the swing) và dạng viết tắt/không viết tắt. HDC yêu cầu viết đúng chính tả như đáp án kể cả dấu phẩy. Bài chọn tiêu đề C Part 4 soạn dạng điền số La Mã có wordBank i–viii."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh vào lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Quảng Ninh, môn Tiếng Anh chuyên (dành cho thí sinh thi vào Trường THPT Chuyên Hạ Long, đề chính thức)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "B. Lexico-grammar – Part 1 (câu 1–10). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành câu.",
+   "items": [
+    [
+     "Câu 1. In a formal interview, it is essential that the interviewee ___ good eye contact with the interviewers.",
+     [
+      "maintain",
+      "maintained",
+      "must maintain",
+      "had to maintain"
+     ],
+     "A"
+    ],
+    [
+     "Câu 2. In order to learn a new language well, you should ___ the initiative to learn independently and purposefully.",
+     [
+      "pursue",
+      "take",
+      "lead",
+      "adopt"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. You can buy goods on the Internet with a credit card, but there is a danger of ___ if someone else obtains the number.",
+     [
+      "corruption",
+      "disruption",
+      "fraud",
+      "embezzlement"
+     ],
+     "C"
+    ],
+    [
+     "Câu 4. The operation of the newly constructed plants is likely to lead to ___ environmental consequences.",
+     [
+      "far-sighted",
+      "far-flung",
+      "far-off",
+      "far-reaching"
+     ],
+     "D"
+    ],
+    [
+     "Câu 5. The effect of the painkiller is ___ and Rose begins to feel the soreness again.",
+     [
+      "wearing off",
+      "fading away",
+      "turning out",
+      "looking down"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. There is no excuse for your late submission. You ___ the report by last Friday.",
+     [
+      "mightn’t have finished",
+      "needn’t have finished",
+      "should have finished",
+      "must have finished"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. The teacher suspected that there had been some ___ business going on while she was out of the room.",
+     [
+      "horse",
+      "fox",
+      "moose",
+      "monkey"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. The work would have been completed ___.",
+     [
+      "hadn’t we disturbed",
+      "when we were not disturbed",
+      "for we had not been disturbed",
+      "had we not been disturbed"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. My mother ___ when she came back home and found out I had forgotten to cook the rice.",
+     [
+      "brought the house down",
+      "hit the ceiling",
+      "had her blood boiled",
+      "hit the wall"
+     ],
+     "B"
+    ],
+    [
+     "Câu 10. *Eric and Kevin are talking in their classroom.*\nEric: “Would you like to go to the beach tomorrow? It’s going to be a sunny day.”\nKevin: “___”",
+     [
+      "Can I take a rain check?",
+      "Yes, just one of those things.",
+      "Sorry, it’s only a matter of time.",
+      "Sure, I’m high and dry."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "mcq",
+   "title": "B. Lexico-grammar – Part 2 (câu 11–15). Tìm lỗi sai",
+   "instruction": "Chọn phần gạch chân A, B, C hoặc D cần sửa trong mỗi câu.",
+   "items": [
+    [
+     "Câu 11. The paintings <u>reproduced</u> the <u>cultural features</u> of the <u>coastal region</u> can <u>attract</u> many tourists.",
+     [
+      "reproduced",
+      "cultural features",
+      "coastal region",
+      "attract"
+     ],
+     "A"
+    ],
+    [
+     "Câu 12. Upon <u>reaching</u> the destination, many of the personnel <u>are</u> expected to change <u>its</u> reservations and <u>proceed to</u> Hawaii.",
+     [
+      "reaching",
+      "are",
+      "its",
+      "proceed to"
+     ],
+     "C"
+    ],
+    [
+     "Câu 13. <u>Some</u> methods <u>to prevent</u> soil erosion <u>are</u> plowing parallel with the slope of hills, <u>to plant</u> trees on unproductive land, and rotating crops.",
+     [
+      "Some",
+      "to prevent",
+      "are",
+      "to plant"
+     ],
+     "D"
+    ],
+    [
+     "Câu 14. The number of <u>wildlife habitat</u> reserves <u>have</u> been <u>established</u> to save endangered <u>species</u>.",
+     [
+      "wildlife habitat",
+      "have",
+      "established",
+      "species"
+     ],
+     "B"
+    ],
+    [
+     "Câu 15. Though his <u>generosity</u> goes <u>noticeable</u>, he still <u>dedicates</u> himself to helping those in <u>need</u>.",
+     [
+      "generosity",
+      "noticeable",
+      "dedicates",
+      "need"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "B. Lexico-grammar – Part 3 (câu 16–20). Dạng đúng của từ",
+   "instruction": "Viết dạng đúng của từ in hoa trong ngoặc.",
+   "items": [
+    [
+     "Câu 16. The project went over budget because of (CALCULATE) ___ at the planning stage.",
+     [
+      "miscalculation"
+     ]
+    ],
+    [
+     "Câu 17. Every product must be (EXHAUST) ___ tested before being sold.",
+     [
+      "exhaustively"
+     ]
+    ],
+    [
+     "Câu 18. You have to find a(n) (INTEREST) ___ person to ask for an objective judgement.",
+     [
+      "disinterested"
+     ]
+    ],
+    [
+     "Câu 19. Cigarettes, coffee and alcohol and other (ADD) ___ are known to have an adverse influence upon human health.",
+     [
+      "additives"
+     ]
+    ],
+    [
+     "Câu 20. Our bodies are naturally (TOXIC) ___ by our organs of elimination – the skin, lungs, intestines, kidneys and liver.",
+     [
+      "detoxified"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "mcq",
+   "title": "C. Reading – Part 1 (câu 1–8). Đọc điền từ: Hearing in Color",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**Hearing in Color**\n\nA number of scientists around the world are now investigating a phenomenon called *synaesthesia* that may (1) ___ as many as one in 2,000 people. The name (2) ___ from the Greek words for *together* and *perception* and means that some people’s senses work in combination. For example, some people see color when they hear particular sounds. Similarly, a smell or taste may be (3) ___ as a reaction to information received from the eyes. However, the most common form of synaesthesia occurs among people who (4) ___ certain letters or words with colors. Scientists at Cambridge University (5) ___ experiments to determine whether this is actually a product of mental activity or just highly imaginative. They discovered that people who experience synaesthesia (6) ___ associate the same letters or words with the same colours. Brain scans revealed unusual activity in the brain when subjects were listening to words, suggesting that it is a physical condition. The most plausible explanation is that synaesthetes have slightly different connections between the areas of the brain which control their (7) ___. Synaesthesia is not a medical problem, and synaesthetes often benefit from an unusually good memory because they have extra information to help them (8) ___ things like names and numbers.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "effect",
+      "infect",
+      "suffer",
+      "affect"
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "deprives",
+      "derives",
+      "prescribes",
+      "distracts"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "retained",
+      "perceived",
+      "thought",
+      "responded"
+     ],
+     "B"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "associate",
+      "elaborate",
+      "conceive",
+      "comply"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "bring in",
+      "put up",
+      "carry out",
+      "lay down"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "perfectly",
+      "earnestly",
+      "practically",
+      "consistently"
+     ],
+     "D"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "senses",
+      "consciences",
+      "attitudes",
+      "conditions"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "reminisce",
+      "react",
+      "remind",
+      "recall"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "fill",
+   "title": "C. Reading – Part 2 (câu 9–15). Điền một từ vào đoạn văn: What is Genealogy?",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "**What is Genealogy?**\n\nGenealogy is a branch of history. It concerns family history (9) ___ than the national or world history studied at school. It doesn’t merely involve drawing a tree, however – tracing your family history can also (10) ___ in learning about your roots and your identity. The internet enables millions of people worldwide to access information about their family history, (11) ___ great expense.\n\nPeople who research their family history often remark that it’s a fascinating hobby (12) ___ reveals a lot about where they come from and whether they have famous ancestors. According to a survey involving 900 people who had researched their family history, the chances of (13) ___ a celebrity in your past are one in ten. The survey also concluded that the further back you follow your family line, the more likely you are to find a relation who was (14) ___ wealthier than you are. However, the vast majority of people who participated in the survey discovered they were better (15) ___ than their ancestors.",
+   "items": [
+    [
+     "Câu 9. Chỗ trống (9) ___",
+     [
+      "rather"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___",
+     [
+      "result"
+     ]
+    ],
+    [
+     "Câu 11. Chỗ trống (11) ___",
+     [
+      "without"
+     ]
+    ],
+    [
+     "Câu 12. Chỗ trống (12) ___",
+     [
+      "which/that"
+     ]
+    ],
+    [
+     "Câu 13. Chỗ trống (13) ___",
+     [
+      "discovering/finding"
+     ]
+    ],
+    [
+     "Câu 14. Chỗ trống (14) ___",
+     [
+      "much/far"
+     ]
+    ],
+    [
+     "Câu 15. Chỗ trống (15) ___",
+     [
+      "off"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "mcq",
+   "title": "C. Reading – Part 3 (câu 16–25). Đọc hiểu: Extinction",
+   "instruction": "Đọc bài và chọn đáp án A, B, C hoặc D đúng nhất cho mỗi câu hỏi.",
+   "passage": "It is estimated that over 99 percent of all species that ever existed have become extinct. What causes extinction? When a species is no longer adapted to a changed environment, it may perish. The exact causes of a species’ death vary from situation to situation. Rapid ecological change may render an environment hostile to a species. For example, temperatures may change and a species may not adapt. Food resources may be affected by environmental changes, which will then cause problems for a species requiring these resources. Other species may become better adapted to an environment, resulting in competition and, ultimately, in the death of a species.\n\nThe fossil record reveals that extinction has occurred throughout the history of Earth. Recent analyses have also revealed that on some occasions many species became extinct at the same time – a mass extinction. One of the best-known examples of mass extinction occurred 65 million years ago with the demise of dinosaurs and many other forms of life. Perhaps the largest mass extinction was the one that occurred 225 million years ago, when approximately 95 percent of all species died. Mass extinctions can be caused by a relatively rapid change in the environment and can be worsened by the close interrelationship of many species. If, for example, something were to happen to destroy much of the plankton in the oceans, then the oxygen content of Earth would drop, affecting even organisms not living in the oceans. Such a change would probably lead to a mass extinction.\n\nOne interesting, and controversial finding is that extinctions during the past 250 million years have tended to be more intense every 26 million years. The periodic extinction might be due to intersection of the earth’s orbit with a cloud of comets, but this theory is purely speculative. Some researchers have also speculated that extinction may often be random. That is, certain species may be eliminated, and others may survive for no particular reason. A species’ survival may have nothing to do with its ability or inability to adapt. If so, some of evolutionary history may reflect a sequence of essentially random events.",
+   "items": [
+    [
+     "Câu 16. What does the author say in paragraph 1 regarding most species in Earth’s history?",
+     [
+      "They have been able to adapt to ecological changes.",
+      "They have caused rapid change in the environment.",
+      "They have remained basically unchanged from their original forms.",
+      "They are no longer in existence."
+     ],
+     "D"
+    ],
+    [
+     "Câu 17. The word “ultimately” in paragraph 1 is closest in meaning to ___.",
+     [
+      "exceptionally",
+      "eventually",
+      "unfortunately",
+      "dramatically"
+     ],
+     "B"
+    ],
+    [
+     "Câu 18. The word “it” in paragraph 1 refers to ___.",
+     [
+      "extinction",
+      "situation",
+      "a species",
+      "environment"
+     ],
+     "C"
+    ],
+    [
+     "Câu 19. Which of the following is NOT mentioned in paragraph 1 as resulting from rapid ecological change?",
+     [
+      "Introduction of new species.",
+      "Availability of food resources.",
+      "Temperature changes.",
+      "Competition among species."
+     ],
+     "A"
+    ],
+    [
+     "Câu 20. The word “demise” in paragraph 2 is closest in meaning to ___.",
+     [
+      "help",
+      "recovery",
+      "change",
+      "death"
+     ],
+     "D"
+    ],
+    [
+     "Câu 21. Why is “plankton” mentioned in paragraph 2?",
+     [
+      "To emphasize the importance of food resources in preventing mass extinction.",
+      "To demonstrate the interdependence of different species.",
+      "To illustrate a comparison between organisms that live on the land and those that live in the ocean.",
+      "To point out that certain species could never become extinct."
+     ],
+     "B"
+    ],
+    [
+     "Câu 22. According to paragraph 2, evidence from fossils suggests that ___.",
+     [
+      "there has been only one mass extinction in Earth’s history",
+      "extinction of species has occurred from time to time throughout Earth’s history",
+      "extinctions on Earth have generally been massive",
+      "dinosaurs became extinct much earlier than scientists originally believed"
+     ],
+     "B"
+    ],
+    [
+     "Câu 23. The word “finding” in paragraph 3 is closest in meaning to ___.",
+     [
+      "published information",
+      "research method",
+      "scientific discovery",
+      "ongoing experiment"
+     ],
+     "C"
+    ],
+    [
+     "Câu 24. Which of the following can be inferred from the theory of periodic extinction?",
+     [
+      "Many scientists could be expected to disagree with it.",
+      "The theory is no longer seriously considered.",
+      "Most scientists believe the theory to be accurate.",
+      "Evidence to support the theory has recently been found."
+     ],
+     "A"
+    ],
+    [
+     "Câu 25. According to paragraph 3, which of the following statements is TRUE about a species’ survival?",
+     [
+      "It is associated with astronomical condition.",
+      "It does not vary greatly from species to species.",
+      "It reflects the interrelationship of many species.",
+      "It may depend on chance events."
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "fill",
+   "title": "C. Reading – Part 4 (câu 26–30). Chọn tiêu đề cho đoạn: Stress and the brain",
+   "instruction": "Bài đọc có 5 đoạn A–E. Chọn tiêu đề phù hợp (i–viii) cho mỗi đoạn; có ba tiêu đề không dùng. Điền số La Mã.",
+   "wordBank": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v",
+    "vi",
+    "vii",
+    "viii"
+   ],
+   "passage": "**List of headings**\n\n- i. Effect of city life on mental health\n- ii. Two types of stress\n- iii. The fallout of cell death\n- iv. The best type of exercise\n- v. How stress can be useful\n- vi. One reason behind bad tempers\n- vii. Neuron loss in childhood\n- viii. Regrowing the brain with exercise\n\n---\n\n**A.** Despite its bad reputation, stress historically had a vital role to play. Commonly referred to as the ‘fight or flight’ mode, the sudden release of stress hormones like adrenalin and cortisol causes the heart to beat faster, airways to dilate and blood vessels to open up, all of which push the body towards optimal performance and, ultimately, survival. In the rest of the animal kingdom, this is still often the difference between life and death. As he springs off to freedom, the lucky gazelle who escapes the lion can thank this primal evolutionary response.\n\n**B.** In ordinary modern life, although we’re in little danger of being stalked by wild beasts down city streets, our bodies react to stress in the same ways. Experiencing anxiety, fear and stress is considered a normal part of life when it is occasional and temporary, such as feeling anxious and stressed before an exam or a job interview. It is when these acute reactions are prolonged or cannot be switched off, however, that serious physical, social and cognitive issues can result. In contrast to the normal everyday stress of modern life, chronic stress is a pathological state which can significantly interfere with daily living activities such as work, school and relationships, wreaking havoc on the body’s immune, metabolic and cardiovascular systems.\n\n**C.** Of major concern is the impact on the brain. Researchers have found that the hippocampus, the control centre of memory and our ability to learn, can physically shrink in response to prolonged release of stress hormones like cortisol which result from chronic stress. Neurons in this area do not just get smaller, but actually die, which weakens the neural connections, affecting the way memories are organized and stored in the brain. A chronically stressed person would recognize this as a ‘brain fog’, and it also has ramifications for other areas such as creativity and adaptability.\n\n**D.** While this part of the brain gets smaller, another area, the amygdala, which is involved in processing emotions, can grow with chronic stress. Across species, a larger amygdala has been found to correlate with aggression and this, coupled with the weakened connection to the prefrontal cortex, the brain’s decision-making centre, can profoundly impact mood and behaviour. With the link between emotions and decision-making compromised, a person is much less able to stop and reflect, becoming instead reactive and short-fused. Think of the difference between being able to tolerate a screaming child and instead giving in to the desire to scream back.\n\n**E.** In the past, it was accepted that there was a limited number of neurons in the brain and as they died off as a result of ageing, stress or substance abuse, for instance, they were lost forever. It turns out, however, that this is not the case and that stem cells within the brain are actually able to create new neurons. In other words, lost neurons can be replaced. What makes this discovery even more powerful is the fact that replenishing neurons is rather straightforward. One of the most powerful stimulants for neuron growth is physical activity. So, in addition to its role in the reduction of stress hormones in the first place, and its ability to stimulate the release of endorphins, exercise has now been shown to contribute to the repair of the chronically stressed brain.",
+   "items": [
+    [
+     "Câu 26. Paragraph A: ___",
+     [
+      "v"
+     ]
+    ],
+    [
+     "Câu 27. Paragraph B: ___",
+     [
+      "ii"
+     ]
+    ],
+    [
+     "Câu 28. Paragraph C: ___",
+     [
+      "iii"
+     ]
+    ],
+    [
+     "Câu 29. Paragraph D: ___",
+     [
+      "vi"
+     ]
+    ],
+    [
+     "Câu 30. Paragraph E: ___",
+     [
+      "viii"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "D. Writing – Part 1 (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. You should never let anyone know your credit card password.\n→ Under ___.",
+     "Under",
+     [
+      "Under no circumstances should you let anyone know your credit card password.",
+      "Under no condition should you let anyone know your credit card password."
+     ]
+    ],
+    [
+     "Câu 2. We were very impressed by the new cinema, but we found it rather expensive.\n→ Impressed ___.",
+     "Impressed",
+     [
+      "Impressed as we were by the new cinema, we found it rather expensive.",
+      "Impressed though we were by the new cinema, we found it rather expensive."
+     ]
+    ],
+    [
+     "Câu 3. She was very relieved when she realized that her bag hadn’t been stolen.\n→ She breathed a ___.",
+     "She breathed a",
+     [
+      "She breathed a sigh of relief when she realized that her bag hadn't been stolen.",
+      "She breathed a sigh of relief when she realized that her bag had not been stolen."
+     ]
+    ],
+    [
+     "Câu 4. Yolanda’s family persuaded her to enter the competition.\n→ Yolanda was talked ___.",
+     "Yolanda was talked",
+     [
+      "Yolanda was talked into entering the competition by her family."
+     ]
+    ],
+    [
+     "Câu 5. Bill reckoned that the firm’s success was due to the efforts of the managing director.\n→ Bill attributed ___.",
+     "Bill attributed",
+     [
+      "Bill attributed the firm's success to the efforts of the managing director."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "D. Writing – Part 2 (câu 6–10). Viết lại câu với từ cho sẵn",
+   "instruction": "Hoàn thành câu thứ hai cho nghĩa gần nhất với câu gốc, dùng từ in hoa cho sẵn (không được thay đổi từ đó), từ 3 đến 8 từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 6. Olivia had nothing to do so she decided to see a movie. (END)\n→ Olivia ___ so she decided to see a movie.",
+     "Olivia",
+     [
+      "Olivia was at a loose end so she decided to see a movie."
+     ]
+    ],
+    [
+     "Câu 7. His persistence finally paid off when she agreed to marry him. (BORE)\n→ His persistence finally ___ to marry him.",
+     "His persistence finally",
+     [
+      "His persistence finally bore fruit when she agreed to marry him."
+     ]
+    ],
+    [
+     "Câu 8. The film script was very different from the novel it was based on. (RESEMBLANCE)\n→ The film script ___ the novel it was based on.",
+     "The film script",
+     [
+      "The film script bore little resemblance to the novel it was based on.",
+      "The film script bore no resemblance to the novel it was based on.",
+      "The film script didn't bear much resemblance to the novel it was based on.",
+      "The film script didn't bear any resemblance to the novel it was based on.",
+      "The film script did not bear much resemblance to the novel it was based on.",
+      "The film script did not bear any resemblance to the novel it was based on."
+     ]
+    ],
+    [
+     "Câu 9. He was finally able to adjust himself to the new working condition. (SWING)\n→ He finally ___ the new working condition.",
+     "He finally",
+     [
+      "He finally got into the swing of the new working condition.",
+      "He finally got in the swing of the new working condition."
+     ]
+    ],
+    [
+     "Câu 10. Sally became known throughout the country thanks to her popular TV series. (HOUSEHOLD)\n→ Sally became ___ thanks to her popular TV series.",
+     "Sally became",
+     [
+      "Sally became a household name thanks to her popular TV series."
+     ]
+    ]
+   ]
+  }
+ ]
+}

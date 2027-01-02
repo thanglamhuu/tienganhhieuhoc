@@ -1,0 +1,130 @@
+{
+ "title": "Phần IX (câu 1–5). Viết lại câu",
+ "type": "key_word_transformation",
+ "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+ "questions": [
+  {
+   "id": "e8_1",
+   "number": 1,
+   "firstSentence": "Câu 1. As the plane landed on the narrow runway, all the passengers began to cheer.\n→ Scarcely ___",
+   "keyword": "",
+   "secondSentenceTemplate": "Scarcely ______",
+   "answer": "Scarcely had the plane landed on the narrow runway when all the passengers began to cheer.",
+   "acceptedAnswers": [
+    "Scarcely had the plane landed on the narrow runway when all the passengers began to cheer.",
+    "had the plane landed on the narrow runway when all the passengers began to cheer.",
+    "Scarcely had the plane landed on the narrow runway before all the passengers began to cheer.",
+    "had the plane landed on the narrow runway before all the passengers began to cheer."
+   ],
+   "explanation": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)\nCấu trúc đảo ngữ Scarcely had + S + V3/ed + when/before + S + V2/ed diễn tả hai hành động xảy ra nối tiếp nhau rất nhanh trong quá khứ.",
+   "hint": "Sử dụng đảo ngữ với trạng từ phủ định Scarcely ở quá khứ hoàn thành kết hợp liên từ chỉ thời gian.",
+   "translation": "Dịch: Máy bay vừa hạ cánh xuống đường băng hẹp thì tất cả hành khách bắt đầu reo hò."
+  },
+  {
+   "id": "e8_2",
+   "number": 2,
+   "firstSentence": "Câu 2. Maybe the package was delivered to the wrong address.\n→ The package could ___",
+   "keyword": "",
+   "secondSentenceTemplate": "The package could ______",
+   "answer": "The package could have been delivered to the wrong address.",
+   "acceptedAnswers": [
+    "The package could have been delivered to the wrong address.",
+    "have been delivered to the wrong address."
+   ],
+   "explanation": "Cấu trúc could have been + V3/ed diễn tả suy đoán một việc có lẽ đã được thực hiện theo cách nào đó trong quá khứ nhưng chưa chắc chắn.",
+   "hint": "Dùng động từ khuyết thiếu ở dạng bị động quá khứ để suy đoán khả năng đã xảy ra.",
+   "translation": "Dịch: Bưu kiện có lẽ đã được giao nhầm địa chỉ."
+  },
+  {
+   "id": "e8_3",
+   "number": 3,
+   "firstSentence": "Câu 3. As Taylor Swift becomes more famous, it is more difficult for her to avoid reporters.\n→ The more ___",
+   "keyword": "",
+   "secondSentenceTemplate": "The more ______",
+   "answer": "The more famous Taylor Swift becomes, the more difficult it is for her to avoid reporters.",
+   "acceptedAnswers": [
+    "The more famous Taylor Swift becomes, the more difficult it is for her to avoid reporters.",
+    "famous Taylor Swift becomes, the more difficult it is for her to avoid reporters.",
+    "The more famous Taylor Swift becomes, the more difficult it becomes for her to avoid reporters.",
+    "famous Taylor Swift becomes, the more difficult it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift becomes, the more difficult it gets for her to avoid reporters.",
+    "famous Taylor Swift becomes, the more difficult it gets for her to avoid reporters.",
+    "The more famous Taylor Swift becomes, the harder it is for her to avoid reporters.",
+    "famous Taylor Swift becomes, the harder it is for her to avoid reporters.",
+    "The more famous Taylor Swift becomes, the harder it becomes for her to avoid reporters.",
+    "famous Taylor Swift becomes, the harder it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift becomes, the harder it gets for her to avoid reporters.",
+    "famous Taylor Swift becomes, the harder it gets for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the more difficult it is for her to avoid reporters.",
+    "famous Taylor Swift gets, the more difficult it is for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the more difficult it becomes for her to avoid reporters.",
+    "famous Taylor Swift gets, the more difficult it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the more difficult it gets for her to avoid reporters.",
+    "famous Taylor Swift gets, the more difficult it gets for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the harder it is for her to avoid reporters.",
+    "famous Taylor Swift gets, the harder it is for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the harder it becomes for her to avoid reporters.",
+    "famous Taylor Swift gets, the harder it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift gets, the harder it gets for her to avoid reporters.",
+    "famous Taylor Swift gets, the harder it gets for her to avoid reporters.",
+    "The more famous Taylor Swift is, the more difficult it is for her to avoid reporters.",
+    "famous Taylor Swift is, the more difficult it is for her to avoid reporters.",
+    "The more famous Taylor Swift is, the more difficult it becomes for her to avoid reporters.",
+    "famous Taylor Swift is, the more difficult it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift is, the more difficult it gets for her to avoid reporters.",
+    "famous Taylor Swift is, the more difficult it gets for her to avoid reporters.",
+    "The more famous Taylor Swift is, the harder it is for her to avoid reporters.",
+    "famous Taylor Swift is, the harder it is for her to avoid reporters.",
+    "The more famous Taylor Swift is, the harder it becomes for her to avoid reporters.",
+    "famous Taylor Swift is, the harder it becomes for her to avoid reporters.",
+    "The more famous Taylor Swift is, the harder it gets for her to avoid reporters.",
+    "famous Taylor Swift is, the harder it gets for her to avoid reporters."
+   ],
+   "explanation": "Cấu trúc The + so sánh hơn + S + V, the + so sánh hơn + S + V diễn tả sự thay đổi tỉ lệ thuận giữa hai vế.",
+   "hint": "Áp dụng cấu trúc so sánh kép đồng tiến với tính từ ở cả hai vế.",
+   "translation": "Dịch: Taylor Swift càng trở nên nổi tiếng thì cô ấy càng khó tránh các phóng viên."
+  },
+  {
+   "id": "e8_4",
+   "number": 4,
+   "firstSentence": "Câu 4. She worked hard because she wanted to be promoted.\n→ She worked hard with a ___",
+   "keyword": "",
+   "secondSentenceTemplate": "She worked hard with a ______",
+   "answer": "She worked hard with a view to being promoted.",
+   "acceptedAnswers": [
+    "She worked hard with a view to being promoted.",
+    "view to being promoted.",
+    "She worked hard with a view to getting promoted.",
+    "view to getting promoted.",
+    "She worked hard with a view to promotion.",
+    "view to promotion.",
+    "She worked hard with a view to gaining promotion.",
+    "view to gaining promotion.",
+    "She worked hard with a view to getting a promotion.",
+    "view to getting a promotion.",
+    "She worked hard with a view to gaining a promotion.",
+    "view to gaining a promotion.",
+    "She worked hard with a view to earning a promotion.",
+    "view to earning a promotion."
+   ],
+   "explanation": "Thành ngữ with a view to + V-ing/N mang nghĩa nhằm mục đích làm gì; ở đây dùng dạng bị động để giữ nghĩa được thăng chức.",
+   "hint": "Dùng cụm giới từ chỉ mục đích theo sau bởi danh động từ hoặc danh từ bị động.",
+   "translation": "Dịch: Cô ấy làm việc chăm chỉ với mong muốn được thăng chức."
+  },
+  {
+   "id": "e8_5",
+   "number": 5,
+   "firstSentence": "Câu 5. It is thought that the treasure was hidden in the old castle.\n→ The treasure ___",
+   "keyword": "",
+   "secondSentenceTemplate": "The treasure ______",
+   "answer": "The treasure is thought to have been hidden in the old castle.",
+   "acceptedAnswers": [
+    "The treasure is thought to have been hidden in the old castle.",
+    "is thought to have been hidden in the old castle."
+   ],
+   "explanation": "Cấu trúc S + be thought to have been + V3/ed dùng khi hành động được nhắc tới xảy ra trước thời điểm suy đoán hiện tại.",
+   "hint": "Chuyển sang bị động gián tiếp lấy tân ngữ mệnh đề sau làm chủ ngữ và dùng nguyên mẫu hoàn thành bị động.",
+   "translation": "Dịch: Kho báu được cho là đã được giấu trong tòa lâu đài cổ."
+  }
+ ]
+}

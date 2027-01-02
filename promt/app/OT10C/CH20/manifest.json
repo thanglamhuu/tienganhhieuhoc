@@ -1,0 +1,52 @@
+{
+ "lesson": "[Bình Thuận] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bình Thuận",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (THPT Chuyên Trần Hưng Đạo) Bình Thuận năm học 2024–2025, môn Tiếng Anh chuyên (Lớp 10 chuyên – HS2, dành cho thí sinh thi vào lớp chuyên Anh): ngữ âm, trắc nghiệm từ vựng – ngữ pháp – giao tiếp, đồng nghĩa – trái nghĩa, tìm lỗi sai, đọc điền từ, đọc hiểu, điền câu vào đoạn văn, dạng đúng của từ, điền một từ và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 11–14. Ngữ âm (phát âm, trọng âm)"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 15–39. Từ vựng, ngữ pháp và giao tiếp"
+  },
+  {
+   "file": "E3_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 40–45. Đồng nghĩa, trái nghĩa và tìm lỗi sai"
+  },
+  {
+   "file": "E4_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 46–53. Đọc điền từ: Online shopping"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Câu 54–60. Đọc hiểu: The history of clinical nutrition"
+  },
+  {
+   "file": "E6_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 61–65. Điền câu vào đoạn văn: Artificial intelligence"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 66–73. Dạng đúng của từ: Water and rainforests"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Câu 74–80. Điền một từ vào đoạn văn: Dreams"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Câu 81–90. Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

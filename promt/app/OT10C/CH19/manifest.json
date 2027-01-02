@@ -1,0 +1,52 @@
+{
+ "lesson": "[Quảng Trị] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Quảng Trị",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên (Sở GD&ĐT Quảng Trị) năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh: trắc nghiệm từ vựng – ngữ pháp, tìm và sửa lỗi sai, dạng đúng của từ, điền một từ, đọc điền từ, đọc hiểu, đọc ghép thông tin, chọn tiêu đề đoạn và viết lại câu với từ cho sẵn; đề gốc 150 phút (không có phần nghe, đã bỏ bài luận).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Từ vựng – ngữ pháp – Part 1 (câu 1–10). Chọn đáp án đúng"
+  },
+  {
+   "file": "E2_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 2 (câu 1–5). Tìm và sửa lỗi sai trong câu"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Từ vựng – ngữ pháp – Part 3 (câu 1–5). Dạng đúng của từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 1 (câu 1–10). Điền một từ vào đoạn văn: Blogaholics"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 2 (câu 1–10). Đọc điền từ: Criticism"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 3 (câu 1–5). Đọc hiểu: Distant space travel better as family affair"
+  },
+  {
+   "file": "E7_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Đọc – Part 4 (câu 1–10). Đọc ghép thông tin: Environmental Awareness Day"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Đọc – Part 5 (câu 1–5). Chọn tiêu đề cho đoạn: A price to pay"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Viết – Part 1 (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

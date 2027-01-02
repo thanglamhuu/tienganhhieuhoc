@@ -1,0 +1,52 @@
+{
+ "lesson": "[Vĩnh Long] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Vĩnh Long",
+ "description": "Đề chính thức tuyển sinh vào lớp 10 THPT chuyên tỉnh Vĩnh Long năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 01/06/2024): ngữ âm, từ vựng – ngữ pháp, tiểu từ, dạng từ, đọc điền từ, đọc hiểu, điền câu vào bài, đọc tìm thông tin và viết lại câu với từ cho sẵn; đề gốc 120 phút (không có phần nghe, đã bỏ bài viết đoạn văn).",
+ "theory": "ly_thuyet.md",
+ "exercises": [
+  {
+   "file": "E1_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of Language – Section A (câu 1–4). Phát âm và trọng âm"
+  },
+  {
+   "file": "E2_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Use of Language – Section A (câu 5–20). Từ vựng và ngữ pháp"
+  },
+  {
+   "file": "E3_dien_tu.json",
+   "type": "wordbank",
+   "title": "Use of Language – Section B (câu 21–25). Điền tiểu từ / giới từ"
+  },
+  {
+   "file": "E4_dien_tu.json",
+   "type": "wordbank",
+   "title": "Use of Language – Section C (câu 26–30). Dạng đúng của từ"
+  },
+  {
+   "file": "E5_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Section A (câu 1–6). Đọc điền từ: City living"
+  },
+  {
+   "file": "E6_trac_nghiem.csv",
+   "type": "csv",
+   "title": "Reading – Section B (câu 7–14). Đọc hiểu: Kite fighting in Kabul"
+  },
+  {
+   "file": "E7_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Section C (câu 15–20). Điền câu vào bài: I think the captain’s dead"
+  },
+  {
+   "file": "E8_dien_tu.json",
+   "type": "wordbank",
+   "title": "Reading – Section D (câu 21–30). Đọc tìm thông tin: Food Traditions Around the World"
+  },
+  {
+   "file": "E9_viet_lai.json",
+   "type": "keyword",
+   "title": "Writing – Section A (câu 1–5). Viết lại câu với từ cho sẵn"
+  }
+ ]
+}

@@ -1,0 +1,719 @@
+{
+ "lesson": "[Bắc Giang] [2024–2025] Đề thi vào 10 chuyên – Tiếng Anh chuyên – Sở GD&ĐT Bắc Giang",
+ "order": 15,
+ "description": "Đề chính thức tuyển sinh lớp 10 THPT chuyên Bắc Giang năm học 2024–2025, môn Tiếng Anh chuyên – dành cho thí sinh thi vào lớp chuyên Anh (thi ngày 05/6/2024): trắc nghiệm từ vựng – ngữ pháp – giao tiếp, điền một từ, tìm và sửa lỗi, dạng từ, đọc điền từ, điền câu vào đoạn văn, đọc hiểu, viết lại câu và viết lại với từ cho sẵn; đề gốc 150 phút (không có phần nghe trên web, đã bỏ bài viết đoạn văn).",
+ "source": "Đề chính thức Sở GD&ĐT Bắc Giang 2024 (Tiếng Anh chuyên)",
+ "notes": [
+  "Đề in “SỞ GIÁO DỤC VÀ ĐÀO TẠO BẮC GIANG – ĐỀ THI CHÍNH THỨC – KỲ THI TUYỂN SINH LỚP 10 THPT NĂM HỌC 2024-2025, MÔN THI: TIẾNG ANH (CHUYÊN), Ngày thi: 05/06/2024, Thời gian làm bài: 150 phút” (đề 08 trang) → gắn nhãn chính thức, đúng là đề Tiếng Anh CHUYÊN. Đề không in mã đề.",
+  "PDF có lớp chữ: chép đề theo chữ trích bằng PyMuPDF, đối chiếu ảnh trang; từ in đậm gạch chân ở phần VIII (grumble, count to ten, that) xem trên ảnh trang 5. Mỗi phần đánh số lại từ 1 → giữ số gốc, tên phần ghi trong tiêu đề bài.",
+  "Đáp án: trong khoảng trang không có hướng dẫn chấm của Sở, chỉ có lời giải của người biên soạn → đáp án tham khảo, đã tự giải lại từng câu. Đã sửa: phần II câu 6 → C (arise) – lời giải giải thích đúng “arise” nhưng ghi chữ D.",
+  "Phần IV (tìm và sửa lỗi, đề ghi 10 lỗi): bản đề chỉ xác định được 9 lỗi. Lời giải tham khảo tính lỗi “a altitude → an altitude” nhưng đề in sẵn “at an altitude” → bỏ lỗi đó, web còn 9 câu. Lỗi ở “because a layer of oxygen, called the ozone layer encircling …” nhận hai cách sửa: because → because of, hoặc encircling → encircles (điền dạng hai ô, nhận cả hai cặp). Bỏ cột “Your correction”, viết dạng điền 2 ô (từ sai → từ sửa) theo thứ tự lỗi.",
+  "Phần III thêm biến thể: (3) needs/requirements/demands, (5) this/that. Phần V (2) nhận discussion/discussions. Phần IX, X thêm biến thể tương đương (when/before; becomes/gets/is, harder; getting promoted/promotion; relocating/moving; do/work wonders; prevented him (from); get/put … across; behaviour/behavior, however badly behaved he was).",
+  "Sửa lỗi gõ hiển nhiên: phần IX câu 1 “Scarcey” → “Scarcely”.",
+  "Bỏ phần I LISTENING (Part 1–3, 20 câu) vì không có file nghe. Bỏ phần XI Writing (đoạn văn 160–180 từ về việc thiếu niên nên ngủ ít nhất 8 tiếng mỗi ngày) vì là bài viết tự do. Còn 69 câu (phần II–X).",
+  "Phần IV lỗi 4: chỉ nhận because → because of (bỏ cách encircling → encircles để tránh chấm nhận cặp lẫn lộn).",
+  "Section VI câu 7: sửa đáp án tham khảo D → A (involve + tân ngữ + V-ing; \"results\" thiếu \"in\")."
+ ],
+ "item_notes": {
+  "E1": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E2": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E3": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E4": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E5": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E6": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E7": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E8": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  },
+  "E9": {
+   "1": "📌 Đề thi tuyển sinh lớp 10 THPT năm học 2024–2025 – Sở GD&ĐT Bắc Giang, môn Tiếng Anh (chuyên) (đề chính thức, thi ngày 05/06/2024)"
+  }
+ },
+ "corrections": {},
+ "exercises": [
+  {
+   "id": "E1",
+   "kind": "mcq",
+   "title": "Phần II (câu 1–10). Từ vựng, ngữ pháp và giao tiếp",
+   "instruction": "Chọn đáp án A, B, C hoặc D đúng nhất để hoàn thành mỗi câu.",
+   "items": [
+    [
+     "Câu 1. If he ___ his IT skills, he ___ a job easily.",
+     [
+      "improved / would have got",
+      "didn’t improve / would get",
+      "improved / would get",
+      "didn’t improve / will get"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. It’s no good pretending. You’ve got to ___ reality.",
+     [
+      "come up to",
+      "face up to",
+      "come up with",
+      "get round to"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. The future of the company will depend crucially ___ how consumers respond.",
+     [
+      "on",
+      "for",
+      "with",
+      "of"
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. Children usually turn to their parents rather than ___ for protection from threats in the environment.",
+     [
+      "they turn to other figures of authority",
+      "authority figures to other",
+      "to other figures of authority",
+      "their turning to other figures of authority"
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Le and Hoa are talking about music.\n- Le: “I think music can heal our soul and enhance our mood.”\n- Hoa: “___. Listening to music is an effective way to release stress and bring us good feelings.”",
+     [
+      "It’s hard to say so",
+      "I completely agree",
+      "I’m afraid it is not true",
+      "I like music, too"
+     ],
+     "B"
+    ],
+    [
+     "Câu 6. When difficulties ___, we shouldn’t give up trying.",
+     [
+      "lift",
+      "rise",
+      "arise",
+      "raise"
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. Today’s children eat more junk food and get less exercise than previous generations of children. It is not surprising, ___, that rates of childhood obesity are on the increase.",
+     [
+      "in case",
+      "otherwise",
+      "however",
+      "therefore"
+     ],
+     "D"
+    ],
+    [
+     "Câu 8. After months of hard work, the team finally turned ___ and launched their new product successfully.",
+     [
+      "a blind eye",
+      "over a new leaf",
+      "a deaf ear",
+      "the corner"
+     ],
+     "D"
+    ],
+    [
+     "Câu 9. England is one of the few countries ___ people drive on the left.",
+     [
+      "that",
+      "which",
+      "who",
+      "where"
+     ],
+     "D"
+    ],
+    [
+     "Câu 10. The mass media are ___ of communication, such as books, newspapers, recordings, radio, movies, television, mobile phones and the Internet.",
+     [
+      "models",
+      "parts",
+      "types",
+      "means"
+     ],
+     "D"
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "fill",
+   "title": "Phần III (câu 1–8). Điền một từ vào đoạn văn: Vegetarians",
+   "instruction": "Điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "passage": "Around 5% of British households now have at least one family member who is vegetarian, (1) ___ means that in the region of 3 million British people are vegetarians. About 25% of all females between the ages of 16 and 24 are vegetarian.\n\nVegetarians do not eat meat, fish or poultry. Among the many reasons (2) ___ being a vegetarian are health, compassion for animals, and religious beliefs.\n\nA vegetarian diet can meet all known nutrient (3) ___. The key to a healthy vegetarian diet, as with (4) ___ other diet, is to eat a wide variety of foods, including fruits, vegetables, plenty of leafy greens, whole-grain products, nuts, seeds and legumes. Sweets and fatty foods should be limited.\n\nStatistically, if you choose (5) ___ diet, you are choosing an option which should boost your chances of living a long and healthy life. But why? The reason is that a good vegetarian diet contains more carbohydrate, more vitamin C and more fibre (6) ___ one where a high proportion of the calories come from meat.\n\nThere is documentary evidence of (7) ___ Vegetarian Day being as early as 1936, but National Vegetarian Week as we know it today has its roots in the National Vegetarian Day held by the Vegetarian Society in October 1991. It proved (8) ___ successful that they extended it to a whole week.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "which"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "for"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "needs/requirements/demands"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "any"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "this/that"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "than"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "a"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "so"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "kind": "fill",
+   "title": "Phần IV (câu 1–9). Tìm và sửa lỗi sai trong đoạn văn: The ozone layer",
+   "instruction": "Đoạn văn có CHÍN lỗi sai (đề gốc ghi 10 lỗi nhưng bản đề chỉ có 9). Tìm từ sai và sửa lại; câu 1–9 theo thứ tự lỗi xuất hiện trong đoạn. Ô thứ nhất: từ sai, ô thứ hai: từ sửa.",
+   "passage": "Although only a small percentage of the electromagnetic radiation that is emitted by the Sun is ultraviolet (UV) radiation, the number that is emitted would be enough to cause severe damage for most forms of life on Earth were it all to reach the surface of the Earth. Unfortunately, all of the Sun’s ultraviolet radiation does not reach the Earth because a layer of oxygen, called the ozone layer encircling the Earth in the stratosphere at an altitude of about 15 miles above the Earth. The ozone layer absorbs much of the Sun’s ultraviolet radiation and prevents them from reaching the Earth.\n\nOzone is a form of oxygen in which each molecule consists of three atoms (O3) instead of the two atoms (O2) usually finding in an oxygen molecule. Ozone forms in the stratosphere in a process that initiates by ultraviolet radiation from the Sun. UV radiation from the Sun splits oxygen molecules with two atoms into free oxygen atoms, and each of these unattached oxygen atoms then joins up with an oxygen molecule to form ozone. UV radiation is also capable of splitting up ozone molecules; thus, ozone is constantly forming, splitting, and reform in the stratosphere. When UV radiation is absorbed during the procession of ozone formation and reformation, it is unable to reach Earth and cause damage there.",
+   "items": [
+    [
+     "Câu 1. Lỗi thứ 1: ___ → ___",
+     [
+      "number",
+      "amount"
+     ]
+    ],
+    [
+     "Câu 2. Lỗi thứ 2: ___ → ___",
+     [
+      "for",
+      "to"
+     ]
+    ],
+    [
+     "Câu 3. Lỗi thứ 3: ___ → ___",
+     [
+      "Unfortunately",
+      "Fortunately"
+     ]
+    ],
+    [
+     "Câu 4. Lỗi thứ 4: ___ → ___",
+     [
+      "because",
+      "because of"
+     ]
+    ],
+    [
+     "Câu 5. Lỗi thứ 5: ___ → ___",
+     [
+      "them",
+      "it"
+     ]
+    ],
+    [
+     "Câu 6. Lỗi thứ 6: ___ → ___",
+     [
+      "finding",
+      "found"
+     ]
+    ],
+    [
+     "Câu 7. Lỗi thứ 7: ___ → ___",
+     [
+      "initiates",
+      "is initiated"
+     ]
+    ],
+    [
+     "Câu 8. Lỗi thứ 8: ___ → ___",
+     [
+      "reform",
+      "reforming"
+     ]
+    ],
+    [
+     "Câu 9. Lỗi thứ 9: ___ → ___",
+     [
+      "procession",
+      "process"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "kind": "fill",
+   "title": "Phần V (câu 1–10). Dạng đúng của từ: A new way to view masterpieces",
+   "instruction": "Đọc đoạn văn, viết dạng đúng của từ in hoa cho mỗi chỗ trống.",
+   "passage": "**A NEW WAY TO VIEW MASTERPIECES**\n\nIn the future, the way we see art in a close-up way may well change (1) ___ (CONSIDERABLE) due to a number of factors. There has been a lot of (2) ___ (DISCUSS) concerning how to increase the numbers of people who can view a world class work of art. Generally, this means the painting or sculpture has to travel and be exhibited. However, apart from the fact that this is extremely (3) ___ (CONVENIENT), it has been proven that is also very (4) ___ (HARM) to keep moving paintings around. For example, curators at the Reina Sofia Museum in Madrid have recently made an (5) ___ (ANNOUNCE) that Picasso’s anti-war masterpiece, *Guernica*, has been damaged, probably as a result of being transported to exhibitions all over the world. There is a great (6) ___ (NECESSARY) for something to be done before irreparable damage is done to these masterpieces. But what can be done? On the one hand, there is a strong (7) ___ (ARGUE) for banning all this travelling and waiting until better art conservation techniques have been developed. On the other hand, there is the hope that the (8) ___ (EXPLODE) in computer technology, particularly in virtual (9) ___ (REAL), can be the answer. Perhaps a (10) ___ (COMBINE) of the two is the way we will experience great art in the future.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___ (CONSIDERABLE)",
+     [
+      "considerably"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___ (DISCUSS)",
+     [
+      "discussion/discussions"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___ (CONVENIENT)",
+     [
+      "inconvenient"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___ (HARM)",
+     [
+      "harmful"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___ (ANNOUNCE)",
+     [
+      "announcement"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___ (NECESSARY)",
+     [
+      "necessity"
+     ]
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___ (ARGUE)",
+     [
+      "argument"
+     ]
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___ (EXPLODE)",
+     [
+      "explosion"
+     ]
+    ],
+    [
+     "Câu 9. Chỗ trống (9) ___ (REAL)",
+     [
+      "reality"
+     ]
+    ],
+    [
+     "Câu 10. Chỗ trống (10) ___ (COMBINE)",
+     [
+      "combination"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "kind": "mcq",
+   "title": "Phần VI (câu 1–8). Đọc điền từ: Future History",
+   "instruction": "Đọc đoạn văn và chọn đáp án A, B, C hoặc D phù hợp nhất cho mỗi chỗ trống.",
+   "passage": "**FUTURE HISTORY**\n\nA Future History is a(n) (1) ___ of the future used in the field of science fiction to construct a background for a story. Early examples of Future History were (2) ___ as they claimed to be excerpts from a history book from the future, describing the development of nations and societies over centuries. An example of this was H. G. Wells’ *The Shape of Things to Come* (1933). It was written in the form of a history book (3) ___ on events of the 20th century as if published in 2016. Future History should not be confused with Alternate History, where alternative (4) ___ to past events are given. There are several (5) ___ to Future History, the main one being that one day it will be outdated and will be overtaken by real historical events. For (6) ___, in H. Beam Piper’s *Terro-Human Future History*, a nuclear war in 1973 destroys the planet and this (7) ___ the human race almost reaching the point of (8) ___. There are various ways to deal with this problem, such as writing a book about the very distant future, or setting the story in a society where there is an indefinite future.",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "assignment",
+      "platform",
+      "prediction",
+      "status"
+     ],
+     "C"
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "lying",
+      "misleading",
+      "harmful",
+      "accessible"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "keeping",
+      "playing",
+      "trying",
+      "focusing"
+     ],
+     "D"
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "outcomes",
+      "sources",
+      "ingredients",
+      "calculations"
+     ],
+     "A"
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "negatives",
+      "faults",
+      "drawbacks",
+      "concerns"
+     ],
+     "C"
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "the sake of",
+      "instance",
+      "sure",
+      "good"
+     ],
+     "B"
+    ],
+    [
+     "Câu 7. Chỗ trống (7) ___",
+     [
+      "involves",
+      "invests",
+      "combines",
+      "results"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Chỗ trống (8) ___",
+     [
+      "impact",
+      "extinction",
+      "exhibition",
+      "exhaustion"
+     ],
+     "B"
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "kind": "fill",
+   "title": "Phần VII (câu 1–6). Điền câu vào đoạn văn: Time for some fun",
+   "instruction": "Chọn câu A–G phù hợp với mỗi chỗ trống (1)–(6); có một câu không dùng. Điền chữ cái.",
+   "passage": "**TIME FOR SOME FUN**\n\nWhen you have time for yourself, you probably hang out with friends, go to the cinema or go shopping. But what about when you fancy doing something new and exciting in your free time that’s not expensive? Finding activities that are fun, accessible and don’t cost the earth is impossible, right? Wrong!\n\nIf you want a night in with a difference, invite a group of friends round for a games evening where each person has to bring a board game or video game. (1) ___. If you think they’re just for kids, think again - you’ll be surprised at how much fun it is and just how competitive people can be!\n\nGet out and about in your community! Check local newspapers and find out what’s going on. (2) ___. You might be surprised at the range of events on offer, from music festivals to food tasting, park runs to free films. There really is something for everyone! Go online and find out about local museums and art galleries - and then visit one.\n\nFor fans of the outdoors, geocaching is a must. (3) ___. You use the GPS (global positioning system) receiver on a smartphone or GPS device to find caches. These are small waterproof containers holding a log book (that you sign to show you found it) and small inexpensive objects that you can swap with something you have brought along. It’s free to sign up to most geocaching websites and there are over 70,000 geocaches hidden in the UK alone. Just sign up, choose the cache you want to find, log the coordinates into your GPS and off you go. You’ll explore some amazing locations, get fit and have fun with technology all at the same time!\n\nIf you aren’t sporty, then dance is a great form of exercise. It can be as simple as dancing along to your favourite tunes at home alone or with friends. If you want to learn a specific style such as Salsa or Hip Hop but can’t afford lessons, there are thousands of tutorials on YouTube or sites such as LearntoDance. However, going to a dance class is very sociable and you meet new friends with similar interests. One thing is clear, though, dancing has many benefits. You learn new skills which can help increase your self-confidence. (4) ___. In addition to getting you fit, it’s a great creative outlet.\n\nTalking about creativity, if you enjoy performing, why not have a go at an open mic night? These are free events where audience members can perform poetry, rap, music or comedy at the microphone. They’re usually held at venues such as libraries, cafes, theatres or bookshops and performers usually sign up in advance for a time slot, so that everyone gets a chance to have a go. (5) ___. Participants say open mics are fun and sociable, and research shows that getting creative is really good for you. It helps you express yourself, reduces stress and makes you a better problem-solver.\n\nAnother way of challenging yourself and enhancing your problem-solving skills is to learn to code. Writing computer programmes and apps really isn’t that difficult. There are free lessons in various scripts and languages online on sites such as Code Academy and Coursera. (6) ___. Become proficient and it will not only look good on your CV, it will give you more job opportunities too. You never know, you could become the next Bill Gates!\n\n- **A.** Not only that, but it’s great for reducing stress, keeping the brain active and improving your strength and flexibility\n- **B.** It’s a valuable skill too, and one which could lead to a great career or allow you to earn some money\n- **C.** It’s basically treasure hunting with gadgets in places of interest or natural beauty\n- **D.** The idea of this is for you all to try ones you don’t have or haven’t used for ages\n- **E.** They are a fantastic opportunity to get experience of taking part in live shows\n- **F.** This involves learning a skill that everyone will find useful\n- **G.** They often have the best information about free and cheap events in your area",
+   "items": [
+    [
+     "Câu 1. Chỗ trống (1) ___",
+     [
+      "D"
+     ]
+    ],
+    [
+     "Câu 2. Chỗ trống (2) ___",
+     [
+      "G"
+     ]
+    ],
+    [
+     "Câu 3. Chỗ trống (3) ___",
+     [
+      "C"
+     ]
+    ],
+    [
+     "Câu 4. Chỗ trống (4) ___",
+     [
+      "A"
+     ]
+    ],
+    [
+     "Câu 5. Chỗ trống (5) ___",
+     [
+      "E"
+     ]
+    ],
+    [
+     "Câu 6. Chỗ trống (6) ___",
+     [
+      "B"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "kind": "mcq",
+   "title": "Phần VIII (câu 1–8). Đọc hiểu: Teenagers and parents",
+   "instruction": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi. Từ gạch chân là từ được hỏi.",
+   "passage": "**TEENAGERS AND PARENTS - IT’S THE SAME OLD STORY …**\n\n*Many readers have described the ups and downs of living with teenage children.*\n*This week, we hear from Barry Davros, 15.*\n\nOK, I’ll admit it. Things haven’t been so easy at home in the last couple of years. I’d like to think I’m old enough and wise enough to know that it’s almost certainly because I’m a teenager now. Teenagers <u>grumble</u> to their friends about their parents. And I think we can be pretty certain that the parents do the same about their kids. I argue with mine. We don’t talk as much as we did when I was a kid. It’s not that this is the way I want it – I’d prefer it if we never argued, but found a way to talk about what was bothering us. That would be so much better, not just for me and my mum and dad, but for any teenager and their family. So I’ve been reading a lot – books like *The Teenage Brain*, and lots of online stuff. And I’m sure that if people understood more about what goes on inside a teenager’s mind, half of the arguments over the dinner table wouldn’t even start in the first place. So I’d like to share what I’ve learnt.\n\nThere are so many things that parents have a go at their teenagers for that it’s almost impossible to know where to start. So let’s just pick mornings. Mornings are for sleeping. For as long as you need to, or at least as long as you can. Every teenager knows that. But not parents - they think that we should get up at 7.30, just because they get up at 7.30, ready for another busy day. So who’s right? Well, the science says that an adolescent’s body clock isn’t programmed in the same way, and is on a schedule about three hours behind that of older adults (that means both going to bed and getting up).\n\nAnother ‘issue’ that parents make a big deal about is tidiness. Clothes were dumped on the bathroom floor, an old plate of food was under the bed, and house keys were lost. OK, I admit, I’ve been guilty of all of these things recently (but at least I owned up!). Sorting stuff like this takes planning, and the way the teenage brain develops means that it’s just not our strong point. Sorry! The brain develops a chemical called myelin, and it’s created over time. Until it’s fully developed in all parts of the brain, it does unfortunately mean that even very bright teens can do really stupid things. So just bear with us guys!\n\nBecause as already mentioned, the teenage brain goes through all sorts of changes, sometimes teenagers can get angry. This usually makes parents angry. Which makes us angrier, which … OK, you get the picture. But parents need to understand more about what’s going on inside our heads. Like, there might be a perfectly understandable (to us) reason why we don’t want to do that maths homework this instant. So, listen parents out there, try and understand! Don’t always respond to us by getting angry. Just don’t! Calm down, <u>count to ten</u>, and think twice.\n\nCommunication. That’s a big one. Sure, teens and parents need to hang out together too, not live in separate worlds. But I’m 15, so the topics of conversation I was into when I was 11 don’t work for me now. Same for all kids my age. The sooner parents realize <u>that</u>, the better. It’s not that we stop loving them just because we’re in our teens, it’s just that we need more space. To grow up and find out who we are.\n\nHere’s a tip - if there’s something that needs to be discussed, do it on a car journey. Whether it’s the whole family together or just two of you, the fact that you’re in a car means that you’re gazing ahead, rather than staring at each other. For me, it just makes it easier to talk somehow, because I sometimes feel they’re judging me or something if they’re observing me. Try it. It works. And you heard it from me.",
+   "items": [
+    [
+     "Câu 1. Why shouldn’t parents be surprised if their teenagers sleep late?",
+     [
+      "Many teenagers find their busy schedule tiring.",
+      "Some teenagers need more hours of sleep than adults.",
+      "Teenagers prefer not to see their parents in the mornings.",
+      "It’s natural for teenagers to have different sleep patterns from adults."
+     ],
+     "D"
+    ],
+    [
+     "Câu 2. In the third paragraph, the writer admits that teenagers tend not to be very ___.",
+     [
+      "honest",
+      "organized",
+      "confident",
+      "intelligent"
+     ],
+     "B"
+    ],
+    [
+     "Câu 3. What does the writer mean when he advises parents to “<u>count to ten</u>” in the passage?",
+     [
+      "don’t react too quickly.",
+      "repeat what you have said.",
+      "find ten reasons for the behavior.",
+      "don’t tell teenagers things they already know."
+     ],
+     "A"
+    ],
+    [
+     "Câu 4. What does “<u>that</u>” refer to in the passage?",
+     [
+      "Teenagers need to spend time away from their parents.",
+      "Teenagers love their parents less than they did as children.",
+      "Teenagers want to talk about different things as they mature.",
+      "Teenagers need to spend more time talking to their parents."
+     ],
+     "C"
+    ],
+    [
+     "Câu 5. Car journeys are a good opportunity to speak because ___.",
+     [
+      "the speakers don’t need to look at each other",
+      "the vehicle provides more privacy",
+      "families can travel somewhere nice together",
+      "teenagers cannot avoid their parents when they are in the same car"
+     ],
+     "A"
+    ],
+    [
+     "Câu 6. According to Barry, why might teenagers struggle with tasks like tidiness and losing things?",
+     [
+      "They are too busy with schoolwork and social activities.",
+      "They deliberately try to test their parents’ patience.",
+      "The chemical myelin is not fully developed in all parts of the brain.",
+      "They prioritize fun over responsibilities."
+     ],
+     "C"
+    ],
+    [
+     "Câu 7. The word “<u>grumble</u>” in the passage is CLOSEST in meaning to ___.",
+     [
+      "complain",
+      "compliment",
+      "explain",
+      "disapprove"
+     ],
+     "A"
+    ],
+    [
+     "Câu 8. Why has Barry written this blog post?",
+     [
+      "To help families get along better.",
+      "To explain why his parents annoy him.",
+      "To encourage parents, doctors, and teachers to read more about teenagers.",
+      "To suggest that it is important for teenagers to be responsible."
+     ],
+     "A"
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "kind": "rewrite",
+   "title": "Phần IX (câu 1–5). Viết lại câu",
+   "instruction": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng phần cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. As the plane landed on the narrow runway, all the passengers began to cheer.\n→ Scarcely ___",
+     "Scarcely",
+     [
+      "Scarcely had the plane landed on the narrow runway when all the passengers began to cheer.",
+      "Scarcely had the plane landed on the narrow runway before all the passengers began to cheer."
+     ]
+    ],
+    [
+     "Câu 2. Maybe the package was delivered to the wrong address.\n→ The package could ___",
+     "The package could",
+     [
+      "The package could have been delivered to the wrong address."
+     ]
+    ],
+    [
+     "Câu 3. As Taylor Swift becomes more famous, it is more difficult for her to avoid reporters.\n→ The more ___",
+     "The more",
+     [
+      "The more famous Taylor Swift becomes, the more difficult it is for her to avoid reporters.",
+      "The more famous Taylor Swift becomes, the more difficult it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift becomes, the more difficult it gets for her to avoid reporters.",
+      "The more famous Taylor Swift becomes, the harder it is for her to avoid reporters.",
+      "The more famous Taylor Swift becomes, the harder it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift becomes, the harder it gets for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the more difficult it is for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the more difficult it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the more difficult it gets for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the harder it is for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the harder it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift gets, the harder it gets for her to avoid reporters.",
+      "The more famous Taylor Swift is, the more difficult it is for her to avoid reporters.",
+      "The more famous Taylor Swift is, the more difficult it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift is, the more difficult it gets for her to avoid reporters.",
+      "The more famous Taylor Swift is, the harder it is for her to avoid reporters.",
+      "The more famous Taylor Swift is, the harder it becomes for her to avoid reporters.",
+      "The more famous Taylor Swift is, the harder it gets for her to avoid reporters."
+     ]
+    ],
+    [
+     "Câu 4. She worked hard because she wanted to be promoted.\n→ She worked hard with a ___",
+     "She worked hard with a",
+     [
+      "She worked hard with a view to being promoted.",
+      "She worked hard with a view to getting promoted.",
+      "She worked hard with a view to promotion.",
+      "She worked hard with a view to gaining promotion.",
+      "She worked hard with a view to getting a promotion.",
+      "She worked hard with a view to gaining a promotion.",
+      "She worked hard with a view to earning a promotion."
+     ]
+    ],
+    [
+     "Câu 5. It is thought that the treasure was hidden in the old castle.\n→ The treasure ___",
+     "The treasure",
+     [
+      "The treasure is thought to have been hidden in the old castle."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "rewrite",
+   "title": "Phần X (câu 1–5). Viết lại câu với từ cho sẵn",
+   "instruction": "Viết lại câu cho nghĩa không đổi, dùng từ in hoa trong ngoặc (không được thay đổi từ đó), phần thêm vào KHÔNG QUÁ SÁU từ kể cả từ cho sẵn. Viết cả câu.",
+   "items": [
+    [
+     "Câu 1. It’s not a bad idea to relocate to the suburbs, where house prices are lower. (WORTH)\n→ It ___ to the suburbs, where house prices are lower.",
+     "It",
+     [
+      "It is worth relocating to the suburbs, where house prices are lower.",
+      "It is worth moving to the suburbs, where house prices are lower.",
+      "It's worth relocating to the suburbs, where house prices are lower.",
+      "It's worth moving to the suburbs, where house prices are lower.",
+      "It would be worth relocating to the suburbs, where house prices are lower.",
+      "It would be worth moving to the suburbs, where house prices are lower.",
+      "It'd be worth relocating to the suburbs, where house prices are lower.",
+      "It'd be worth moving to the suburbs, where house prices are lower."
+     ]
+    ],
+    [
+     "Câu 2. I am certain that this syrup will have a good effect on your sore throat. (WONDERS)\n→ I am certain that this syrup ___ your sore throat.",
+     "I am certain that this syrup",
+     [
+      "I am certain that this syrup will do wonders for your sore throat.",
+      "I am certain that this syrup will work wonders for your sore throat."
+     ]
+    ],
+    [
+     "Câu 3. Because he was injured, he couldn’t play in the next game. (PREVENTED)\n→ His ___ in the next game.",
+     "His",
+     [
+      "His injury prevented him from playing in the next game.",
+      "His injury prevented him playing in the next game.",
+      "His injuries prevented him from playing in the next game.",
+      "His injuries prevented him playing in the next game.",
+      "His being injured prevented him from playing in the next game."
+     ]
+    ],
+    [
+     "Câu 4. We tried to make him understand our point, but he just wouldn’t listen. (ACROSS)\n→ We tried to ___, but he just wouldn’t listen.",
+     "We tried to",
+     [
+      "We tried to get our point across, but he just wouldn't listen.",
+      "We tried to get our point across to him, but he just wouldn't listen.",
+      "We tried to put our point across, but he just wouldn't listen.",
+      "We tried to put our point across to him, but he just wouldn't listen.",
+      "We tried to get across our point, but he just wouldn't listen.",
+      "We tried to get across our point to him, but he just wouldn't listen.",
+      "We tried to put across our point, but he just wouldn't listen.",
+      "We tried to put across our point to him, but he just wouldn't listen."
+     ]
+    ],
+    [
+     "Câu 5. It doesn’t matter how badly he behaved, you shouldn’t have been so rude. (HOWEVER)\n→ You shouldn’t have been so rude, ___ was.",
+     "You shouldn't have been so rude,",
+     [
+      "You shouldn't have been so rude, however bad his behaviour was.",
+      "You shouldn't have been so rude, however bad his behavior was.",
+      "You shouldn't have been so rude, however badly behaved he was."
+     ]
+    ]
+   ]
+  }
+ ],
+ "gem_override": {
+  "E5": {
+   "7": {
+    "answer": "A",
+    "check": "",
+    "hint": "Sau chỗ trống là “the human race almost reaching…”: động từ nào đi trực tiếp với tân ngữ + V-ing, không cần giới từ?",
+    "explain": "**A. involves** đúng. Cấu trúc *involve + tân ngữ + V-ing* nghĩa là “kéo theo việc…”: cuộc chiến tranh hạt nhân **kéo theo việc** loài người gần như đi đến chỗ tuyệt chủng. *Results* phải có *in* mới dùng được (*results in*); *invests* (đầu tư) và *combines* (kết hợp) không hợp nghĩa."
+   }
+  }
+ }
+}
